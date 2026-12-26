@@ -55,10 +55,10 @@ PATHS = {
 # These add to the subfield mapping above, so thin paths such as Medical devices for Mechanical still get postings.
 SEMI = r"micron|intel\b|applied materials|lam research|\bkla\b|globalfoundries|tsmc|samsung semiconductor|texas instruments|onsemi|asml|wolfspeed|skywater|entegris|semiconductor"
 PHARMA = r"pharma|biotech|bioscience|therapeutics|genentech|amgen|pfizer|merck|bristol myers|astrazeneca|takeda|regeneron|novartis|abbvie|eli lilly|gilead|moderna|sanofi|boehringer|\bgsk\b|biogen|vertex"
-AUTO = r"automotive|tesla|\bford\b|general motors|\bgm\b|toyota|honda|nissan|rivian|lucid motors|stellantis|hyundai|\bkia\b|\bbmw\b|volkswagen|mercedes|subaru|volvo|cummins|paccar|daimler|aptiv|\bbosch\b|magna|borgwarner|\bzf\b|denso"
-MEDDEV = r"medtronic|boston scientific|stryker|abbott|intuitive|zimmer|baxter|edwards lifesciences|becton|\bbd\b|philips|ge healthcare|siemens healthineers|hologic|dexcom|insulet|penumbra|resmed|medtech|medical"
+AUTO = r"automotive|tesla|\bford\b|general motors|\bgm\b|toyota|honda|nissan|rivian|lucid motors|stellantis|hyundai|\bkia\b|\bbmw\b|volkswagen|mercedes|subaru|volvo|cummins|paccar|daimler|\baptiv\b|\bbosch\b|\bmagna\b|borgwarner|\bzf\b|\bdenso\b"
+MEDDEV = r"medtronic|boston scientific|stryker|abbott|intuitive(?! machines)|zimmer|baxter|edwards lifesciences|becton|\bbd\b|philips|ge healthcare|siemens healthineers|hologic|dexcom|insulet|penumbra|resmed|medtech|medical"
 KEYWORDS = {
-    "Biomedical": {"Medical devices": r"medical device|\bdevice|biomedical|clinical|implant|" + MEDDEV,
+    "Biomedical": {"Medical devices": r"medical device|\bdevice|biomedical|clinical|implantable|orthop|" + MEDDEV,
                    "Pharma and biotech": r"bioprocess|drug|cell therapy|gene therapy|biologic|" + PHARMA,
                    "Quality": r"\bquality|validation|regulatory|\bqa\b|\bqc\b",
                    "Biomaterials and imaging": r"biomaterial|imaging|tissue|biomechanic|neural"},
@@ -98,7 +98,7 @@ KEYWORDS = {
                    "Data and operations research": r"analy|data|operations research|optimization|continuous improvement|\blean\b|simulation",
                    "Human factors": r"human factors|ergonomic|usability|user research|\bux\b|human.centered|safety engineer",
                    "Systems engineering": r"systems engineer|system engineer|systems integration|industrial engineer"},
-    "Mechanical": {"Medical devices": r"medical device|biomedical|surgical|implant|" + MEDDEV,
+    "Mechanical": {"Medical devices": r"medical device|biomedical|surgical|implantable|orthop|" + MEDDEV,
                    "Controls and automation": r"controls|automation|\bplc\b|mechatronic|instrumentation",
                    "Robotics and autonomy": r"robot|autonom|mechatronic|\bdrone|\buav\b",
                    "Thermal and fluids": r"thermal|\bhvac|fluid|heat transfer|\bcfd\b|propulsion|combustion|turbine|cooling",
