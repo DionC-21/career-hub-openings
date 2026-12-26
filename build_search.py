@@ -14,7 +14,8 @@ from build_feed import HUB, kind_for, paths_for
 
 HERE = pathlib.Path(__file__).parent
 OPEN_DAYS = 90
-PER_COMPANY = 12
+# Newest postings kept for each company, by kind, so a search for internships is not crowded out by entry-level jobs.
+PER_KIND = {"Internship": 10, "New grad": 6, "Research": 4}
 
 
 def shard(name):
@@ -55,7 +56,13 @@ def main():
         rows = sorted(co["rows"].values(), key=lambda r: r["p"], reverse=True)
         majors = sorted({m for r in rows for m in r["m"]})
         names.append([co["name"], len(rows), majors])
-        shards.setdefault(shard(co["name"]), {})[co["name"]] = rows[:PER_COMPANY]
+        kept, used = [], {}
+        for r in rows:
+            group = "Internship" if r["k"] == "Co-op" else r["k"]
+            if used.get(group, 0) < PER_KIND.get(group, 4):
+                kept.append(r)
+                used[group] = used.get(group, 0) + 1
+        shards.setdefault(shard(co["name"]), {})[co["name"]] = kept
     names.sort(key=lambda n: (-n[1], n[0].lower()))
     (out / "companies.json").write_text(json.dumps({"updated": today.isoformat(), "companies": names}, ensure_ascii=False, separators=(",", ":")))
     for key, group in shards.items():
