@@ -135,6 +135,7 @@ def main():
               "| `scraper.py`, `majors.py` | Collect and filter postings. See `SCRAPER.md`. |",
               "| `build_pages.py` | Writes `majors/`, `archive/` and this page. |",
               "| `build_feed.py` | Writes `data/` for the career hub. |",
+              "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
               "| `.github/workflows/daily.yml` | Runs all three every day. Start it by hand from the Actions tab. |", ""]
     (HERE / "README.md").write_text("\n".join(lines))
     print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))

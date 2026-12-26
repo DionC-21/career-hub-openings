@@ -1,0 +1,67 @@
+"""Writes the company search index the career hub uses, so every company in this list can be found from the hub.
+
+data/companies.json : every company with a posting in the last OPEN_DAYS days: [name, postings, majors].
+data/co/<x>.json    : the newest postings for each company, in one file per first letter (0 for anything else).
+The hub searches the first file, then reads only the letter files it needs.
+Row keys: t title, l location, u link, p posted, k kind, m hub majors, x career paths.
+"""
+import datetime as dt
+import json
+import pathlib
+import shutil
+
+from build_feed import HUB, kind_for, paths_for
+
+HERE = pathlib.Path(__file__).parent
+OPEN_DAYS = 90
+PER_COMPANY = 12
+
+
+def shard(name):
+    ch = name.strip()[:1].lower()
+    return ch if "a" <= ch <= "z" else "0"
+
+
+def main():
+    today = dt.date.today()
+    since = (today - dt.timedelta(days=OPEN_DAYS)).isoformat()
+    by_co = {}
+    for src, hub in HUB.items():
+        f = HERE / "out" / f"{src}_listings.json"
+        if not f.exists():
+            continue
+        rows = json.loads(f.read_text())
+        rows = rows.get("listings", rows) if isinstance(rows, dict) else rows
+        for r in rows:
+            if r.get("active") is False or not str(r.get("url", "")).startswith("https://") or (r.get("posted") or "") < since:
+                continue
+            name = str(r.get("company") or "").strip()[:80]
+            if not name:
+                continue
+            kind = kind_for(r)
+            co = by_co.setdefault(name.lower(), {"name": name, "rows": {}})
+            item = co["rows"].setdefault(r["url"], {"t": r["title"][:120], "l": (r.get("location") or "")[:80], "u": r["url"],
+                                                    "p": r["posted"], "k": kind, "m": [], "x": []})
+            if hub not in item["m"]:
+                item["m"].append(hub)
+            for p in paths_for(src, str(r.get("subfield", "")).lower(), kind, r["title"], name):
+                if p not in item["x"] and len(item["x"]) < 4:
+                    item["x"].append(p)
+    out = HERE / "data"
+    shutil.rmtree(out / "co", ignore_errors=True)
+    (out / "co").mkdir(parents=True, exist_ok=True)
+    names, shards = [], {}
+    for co in by_co.values():
+        rows = sorted(co["rows"].values(), key=lambda r: r["p"], reverse=True)
+        majors = sorted({m for r in rows for m in r["m"]})
+        names.append([co["name"], len(rows), majors])
+        shards.setdefault(shard(co["name"]), {})[co["name"]] = rows[:PER_COMPANY]
+    names.sort(key=lambda n: (-n[1], n[0].lower()))
+    (out / "companies.json").write_text(json.dumps({"updated": today.isoformat(), "companies": names}, ensure_ascii=False, separators=(",", ":")))
+    for key, group in shards.items():
+        (out / "co" / f"{key}.json").write_text(json.dumps(group, ensure_ascii=False, separators=(",", ":")))
+    print(json.dumps({"companies": len(names), "files": len(shards)}))
+
+
+if __name__ == "__main__":
+    main()

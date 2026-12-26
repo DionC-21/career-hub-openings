@@ -22,7 +22,7 @@ jobs:
       - name: Collect the last 180 days for every major
         run: python3 scraper.py --major all --since "$(date -u -d '180 days ago' +%F)"
       - name: Build the files the hub reads
-        run: python3 build_feed.py && python3 build_pages.py
+        run: python3 build_feed.py && python3 build_pages.py && python3 build_search.py
       - name: Commit the new files
         run: |
           git config user.name "career-hub-bot"
