@@ -8,7 +8,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,14 +19,14 @@ jobs:
           path: cache
           key: source-lists-${{ github.run_id }}
           restore-keys: source-lists-
-      - name: Collect the last 30 days for every major
-        run: python3 scraper.py --major all --since "$(date -u -d '30 days ago' +%F)"
+      - name: Collect the last 180 days for every major
+        run: python3 scraper.py --major all --since "$(date -u -d '180 days ago' +%F)"
       - name: Build the files the hub reads
-        run: python3 build_feed.py
+        run: python3 build_feed.py && python3 build_pages.py
       - name: Commit the new files
         run: |
           git config user.name "career-hub-bot"
           git config user.email "career-hub-bot@users.noreply.github.com"
-          git add data
+          git add data majors archive README.md
           git diff --cached --quiet || git commit -m "Daily openings $(date -u +%F)"
           git push

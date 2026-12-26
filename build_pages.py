@@ -1,0 +1,144 @@
+"""Writes the pages people read on GitHub: one folder per major, one page per career type.
+
+Open postings (posted in the last OPEN_DAYS days) go under majors/. Older ones, up to
+ARCHIVE_DAYS days, go under archive/. Anything older than that is dropped.
+A page holds at most PAGE_ROWS postings so GitHub can still show it.
+"""
+import datetime as dt
+import json
+import pathlib
+import re
+import shutil
+
+HERE = pathlib.Path(__file__).parent
+OPEN_DAYS = 90
+ARCHIVE_DAYS = 180
+PAGE_ROWS = 1500
+NAMES = {"aerospace": "Aerospace engineering", "biomedical": "Biomedical engineering", "chemical": "Chemical engineering",
+         "civil": "Civil engineering", "compsci": "Computer science", "computer": "Computer engineering",
+         "electrical": "Electrical engineering", "environmental": "Environmental engineering",
+         "industrial": "Industrial engineering", "mechanical": "Mechanical engineering"}
+KINDS = {"internship": "Internship", "job": "Entry-level job", "research": "Research"}
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def cell(text):
+    return str(text or "").replace("|", "/").replace("\n", " ").strip()
+
+
+CAPS = {"ai": "AI", "fpga": "FPGA", "asic": "ASIC", "ehs": "EHS", "it": "IT", "qa": "QA", "sre": "SRE",
+        "devops": "DevOps", "pcb": "PCB", "rf": "RF", "simplify": "Simplify"}
+
+
+def title_case(text):
+    words = re.split(r"(\W+)", text)
+    words = [CAPS.get(w, w) if i or w in CAPS and w != "it" or text.startswith("it and") else w for i, w in enumerate(words)]
+    text = "".join(words)
+    return text[:1].upper() + text[1:]
+
+
+def table(rows):
+    out = ["| Company | Role | Location | Type | Posted | Link |", "| --- | --- | --- | --- | --- | --- |"]
+    last = None
+    for r in rows:
+        company = cell(r["company"])
+        shown = "↳" if company == last else f"**{company}**"
+        last = company
+        where = cell(r.get("location")).replace(", United States", "")
+        out.append(f"| {shown} | {cell(r['title'])} | {where} | {KINDS.get(r.get('kind'), 'Internship')} | {r['posted']} | [Apply]({r['url']}) |")
+    return "\n".join(out)
+
+
+def page(folder, major, sub, rows, today, archived):
+    name = NAMES[major]
+    head = f"# {name}: {title_case(sub)}" + (" (archive)" if archived else "")
+    if archived:
+        lead = f"{len(rows):,} postings from {OPEN_DAYS} to {ARCHIVE_DAYS} days ago. Many of these have closed."
+    else:
+        lead = f"{len(rows):,} postings from the last {OPEN_DAYS} days, newest first. Updated {today.isoformat()}."
+    back = "[All majors](../../README.md) · [" + name + "](README.md)"
+    note = ""
+    if sub.startswith(("engineering role at", "hardware (simplify", "software (simplify")):
+        note = "\n\nThe title of these roles does not name the field, so read the posting before you apply."
+    (folder / f"{slug(sub)}.md").write_text(f"{head}\n\n{back}\n\n{lead}{note}\n\n{table(rows)}\n")
+
+
+def main():
+    today = dt.date.today()
+    open_since = (today - dt.timedelta(days=OPEN_DAYS)).isoformat()
+    old_since = (today - dt.timedelta(days=ARCHIVE_DAYS)).isoformat()
+    week = (today - dt.timedelta(days=7)).isoformat()
+    for name in ("majors", "archive"):
+        shutil.rmtree(HERE / name, ignore_errors=True)
+    summary = []
+    for major in sorted(NAMES, key=lambda m: NAMES[m]):
+        f = HERE / "out" / f"{major}_listings.json"
+        if not f.exists():
+            continue
+        rows = json.loads(f.read_text())
+        rows = [r for r in rows if r.get("active") is not False and str(r.get("url", "")).startswith("https://") and (r.get("posted") or "") >= old_since]
+        groups = {}
+        for r in rows:
+            groups.setdefault(str(r.get("subfield") or "general").lower(), []).append(r)
+        index, total_open, total_week, total_old = [], 0, 0, 0
+        for sub in sorted(groups, key=lambda s: -len(groups[s])):
+            items = sorted(groups[sub], key=lambda r: (r["posted"], r["company"]), reverse=True)
+            fresh = [r for r in items if r["posted"] >= open_since]
+            live, old = fresh[:PAGE_ROWS], (fresh[PAGE_ROWS:] + [r for r in items if r["posted"] < open_since])[:PAGE_ROWS * 2]
+            if live:
+                folder = HERE / "majors" / major
+                folder.mkdir(parents=True, exist_ok=True)
+                page(folder, major, sub, live, today, False)
+            if old:
+                folder = HERE / "archive" / major
+                folder.mkdir(parents=True, exist_ok=True)
+                page(folder, major, sub, old, today, True)
+            new = sum(1 for r in live if r["posted"] >= week)
+            total_open += len(live); total_week += new; total_old += len(old)
+            index.append((sub, len(live), new, len(old)))
+        lines = [f"# {NAMES[major]}", "", "[All majors](../../README.md)", "",
+                 f"{total_open:,} open postings in {sum(1 for i in index if i[1])} career types. Updated {today.isoformat()}.", "",
+                 "| Career type | Open | New this week | Archive |", "| --- | --- | --- | --- |"]
+        for sub, n, new, old in index:
+            link = f"[{title_case(sub)}]({slug(sub)}.md)" if n else title_case(sub)
+            arch = f"[{old:,}](../../archive/{major}/{slug(sub)}.md)" if old else ""
+            lines.append(f"| {link} | {n:,} | {new:,} | {arch} |")
+        if (HERE / "majors" / major).exists():
+            (HERE / "majors" / major / "README.md").write_text("\n".join(lines) + "\n")
+        if (HERE / "archive" / major).exists():
+            (HERE / "archive" / major / "README.md").write_text(f"# {NAMES[major]} (archive)\n\n[Back to the open postings](../../majors/{major}/README.md)\n")
+        summary.append((major, total_open, total_week, total_old, index))
+    lines = ["# Engineering openings by major", "",
+             "Internships, entry-level jobs and research openings for engineering students, sorted by major and then by career type. "
+             f"Updated {today.isoformat()}.", "",
+             "| Major | Open postings | New this week | Archived |", "| --- | --- | --- | --- |"]
+    for major, n, new, old, _ in summary:
+        lines.append(f"| [{NAMES[major]}](majors/{major}/README.md) | {n:,} | {new:,} | {old:,} |")
+    lines += ["", "## Career types by major", ""]
+    for major, n, new, old, index in summary:
+        lines += [f"### {NAMES[major]}", ""]
+        lines += [f"- [{title_case(sub)}](majors/{major}/{slug(sub)}.md) ({k:,})" for sub, k, _, _ in index if k]
+        lines.append("")
+    lines += ["## How this list works", "",
+              f"- A posting stays on its page for {OPEN_DAYS} days after it was posted, then moves to the archive.",
+              f"- The archive keeps it until it is {ARCHIVE_DAYS} days old, then it is removed.",
+              "- A posting can sit under more than one major. A manufacturing engineer role shows under mechanical and industrial.",
+              "- United States postings only.",
+              "- The Theta Tau Phi Delta career hub reads the files in `data/`, which hold the newest 30 days for each major.", "",
+              "## Sources", "",
+              "Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and Handshake are not used.", "",
+              "## For the maintainer", "",
+              "| File | What it does |", "| --- | --- |",
+              "| `scraper.py`, `majors.py` | Collect and filter postings. See `SCRAPER.md`. |",
+              "| `build_pages.py` | Writes `majors/`, `archive/` and this page. |",
+              "| `build_feed.py` | Writes `data/` for the career hub. |",
+              "| `.github/workflows/daily.yml` | Runs all three every day. Start it by hand from the Actions tab. |", ""]
+    (HERE / "README.md").write_text("\n".join(lines))
+    print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))
+
+
+if __name__ == "__main__":
+    main()

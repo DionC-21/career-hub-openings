@@ -227,9 +227,7 @@ def src_jobright(stats, since):
             if line[0] != "+":
                 continue
             url_ = m.group(3).split("?")[0]
-            if url_ in seen:
-                continue
-            seen.add(url_)
+            seen.add(url_)                           # a row listed again later comes back with its newer date
             d = dt.datetime.strptime(f"{m.group(6)} {commit_day[:4]}", "%b %d %Y").date()
             if d > dt.date.fromisoformat(commit_day) + dt.timedelta(days=2):   # Dec row seen in a Jan commit
                 d = d.replace(year=d.year - 1)
@@ -371,6 +369,8 @@ def run(since, live=False, today=None, include_senior=False, all_countries=False
                     o["also_in"] = sorted(set(o.get("also_in", [])) | {r["source"]})
                     if r.get("active") is not None and o.get("active") is None:
                         o["active"] = r["active"]
+                    if r["posted"] > o["posted"]:        # listed again later: still open, so keep the newer date
+                        o["posted"] = r["posted"]; o["url"] = r["url"]
                     continue
                 seen[major][k] = r; kept[major].append(r)
     for m in majors:

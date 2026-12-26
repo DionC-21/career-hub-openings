@@ -1,0 +1,14 @@
+# Chemical engineering: Food and consumer (archive)
+
+[All majors](../../README.md) · [Chemical engineering](README.md)
+
+6 postings from 90 to 180 days ago. Many of these have closed.
+
+| Company | Role | Location | Type | Posted | Link |
+| --- | --- | --- | --- | --- | --- |
+| **OSI Group** | Quality Assurance/ Food Science Summer Internship 2027- Riverside, CA | Riverside, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab3e4377bd08137133145be) |
+| **Link Snacks** | R&D Meat-Food Scientist Intern | 600 Hennepin Avenue, Minneapolis, MN | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9923628e24cb38513aeba) |
+| **Grainwell Puffed Grains** | Food Scientist Internship | Dyersville, IA | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a95bcdd3843db0159906d9e) |
+| **Forever Cheese** | Food Science Intern | Secaucus, NJ | Internship | 2026-08-14 | [Apply](https://jobright.ai/jobs/info/6a7f2a98b56bea5779c090c4) |
+| **Carolina CoPacking** | Food Scientist Internship | Henderson, NC | Internship | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a6a834148355b3f12bf17ee) |
+| **Conagra Brands** | Food Process Engineering Internship - Summer/Fall 2026 | Oakdale, California | Internship | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a5a4b0f63a8f619507c6261) |
