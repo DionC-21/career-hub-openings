@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,108 postings from 90 to 180 days ago. Many of these have closed.
+1,110 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | **Deloitte** | Backend Developer, Palantir | Richmond, VA | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6) |
 | **SpaceX** | Full Stack Software Engineer - Components | Hawthorne, CA | Entry-level job | 2026-09-24 | [Apply](https://boards.greenhouse.io/spacex/jobs/8839057002) |
 | **Skyworks Solutions, Inc.** | RF Front-End Engineer Summer/Fall Co-Op (June-Dec '27) | San Jose, CA | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab589cc4873fd3fd852a3f4) |
+| **People, Technology and Processes** | Web Developer / Graphics Design Specialist | New Mexico; Fort Cavazos, TX | Entry-level job | 2026-09-24 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103) |
+| ↳ | Web Developer / Graphics Design Specialist | Aberdeen Proving Ground, MD | Entry-level job | 2026-09-24 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223) |
 | **Hyliion** | Engineering Intern, Full Stack Software | Austin, TX | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab54000c6fe0dec8119ff26) |
 | **Chicago Venture Partners** | Full-Stack Software Engineer Intern - Summer 2027 | Chicago, IL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab553b6d85922de20ce0771) |
 | **89.5 WNIJ & 90.5 WNIU** | Web Development Internship | DeKalb, IL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab58974d85922de20ce1c1c) |
@@ -1096,8 +1098,8 @@
 | **Capgemini** | Junior Full-Stack Developer | Atlanta, GA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4349dab0f2553559ecfa60) |
 | ↳ | Junior Full-Stack Developer Job Details / Capgemini | Atlanta, GA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43ba55d820f8296e35cf78) |
 | **CACI bv** | Python Developer | Chantilly, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4401c157ffc22029405e59) |
-| **Berkshire Hathaway GUARD Insurance Companies** | Full Stack Developer | Parsippany, NJ, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3f125e4d047136e0938b22) |
-| ↳ | Full Stack Developer | Alpharetta, GA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3f125e4d047136e0938b23) |
+| **Berkshire Hathaway GUARD Insurance Companies** | Full Stack Developer | Alpharetta, GA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3f125e4d047136e0938b23) |
+| ↳ | Full Stack Developer | Parsippany, NJ, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3f125e4d047136e0938b22) |
 | **Albertsons Companies** | Front End Entry Level | 600 W FRANKLIN ST, SHELTON, WA, 98584, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4423e165e80d3c99f2bb31) |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a43435d4461bf091787b979) |
 | ↳ | Intern Python Developer | Enterprise, NV | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a433f3be09ecb4959643abb) |

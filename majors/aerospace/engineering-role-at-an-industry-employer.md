@@ -16,7 +16,8 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineer I- Onsite Portsmouth, RI | Portsmouth, Rhode Island | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ab404e30e0ae54eeea46070) |
 | **Pursuit Aerospace** | Engineering Intern | Morton, IL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b126787d9699dd7c0d93626) |
 | ↳ | Quality Engineer I | Whitesboro, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1303ac1d0a5ca530b3fd18) |
-| **Mission Technologies, a division of HII** | Electrical Engineer (Field Engineer) 30215 Job Details / HII's Mission Technologies division | Huntsville, AL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b124837085aa0770a933306) |
+| **Mission Technologies, a division of HII** | Engineering Intern | Syracuse, New York | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c96c2f936e4a53dae1cd) |
+| ↳ | Electrical Engineer (Field Engineer) 30215 Job Details / HII's Mission Technologies division | Huntsville, AL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b124837085aa0770a933306) |
 | **L3Harris Technologies** | Manufacturing Engineering Intern | Mason, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fdacc241a73c892d44bda) |
 | **Huntington Ingalls Industries** | Engineering Intern | Syracuse, NY | Internship | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Syracuse,-NY-Engineering-Intern-New/1428177600/?ats=successfactors) |
 | ↳ | Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | Entry-level job | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors) |
@@ -1044,7 +1045,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Controls Engineer Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a85daa3cc81eb647e9efb63) |
 | **RTX** | Systems Engineering I, Largo, FL (Onsite) | Largo, FL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1325b27a4d7d5d6e91cf1f) |
 | **Mission Technologies, a division of HII** | Engineering Intern Job Details / HII's Mission Technologies division | Syracuse, New York | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af8627e4ddfc50167b97a67) |
-| ↳ | Engineering Intern | Syracuse, New York | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa1c96c2f936e4a53dae1cd) |
 | **Lockheed Martin** | Systems Integration and Test Engineer - Grand Prairie, TX / 4179 | Grand Prairie, TX | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1328f927e95e21ac717a67) |
 | ↳ | Manufacturing Engineer Associate - E1 | Lexington, KY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13670019a2251d9057d4a2) |
 | **Leonardo DRS** | Mechanical Engineer Co-Op (Spring 2027) | Bridgeton, MO | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13d9c5de6c72603b51390d) |

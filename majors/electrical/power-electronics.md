@@ -8,6 +8,7 @@
 | --- | --- | --- | --- | --- | --- |
 | **Shield** | Power Electronics - Electrical Engineer I | Seattle, Washington | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine) | Bangor, ME | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |
+| **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280aaf) |
 | **Daikin Applied Americas** | Power Electronics Intern | Staunton, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad8bee739284cd52427ff1b) |
 | **BorgWarner** | Advanced Inverter Electrical Engineering Intern | Kokomo, IN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad93ffb39284cd524285d4e) |
 | **Astranis Space Technologies** | Power Electronics Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0fcfa79889c88010515900) |
@@ -51,7 +52,6 @@
 | **Texas Instruments** | Magnetics Systems Engineering Intern | Santa Clara, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b133a6c64a918e3999f992e) |
 | **Tesla** | Internship, Power Electronics Engineer, Drive Inverter (Summer 2027) | Palo Alto, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1362fdde6c72603b512042) |
 | ↳ | Manufacturing Engineer, Power Module | Palo Alto, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13639005340fd786c502e6) |
-| **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280aaf) |
 | **CisLunar Industries** | Associate Power Electronics Engineer | Loveland, CO | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11a3de2334ce8f253c0340) |
 | **SpaceX** | Power Electronics Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a78cab1bb6ca93ae5616665) |
 | **Micro Precision Calibration** | Power Electronics Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a78cab1bb6ca93ae5616665) |

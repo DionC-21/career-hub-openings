@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-638 postings from the last 90 days, newest first. Updated 2026-12-26.
+637 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -98,7 +98,6 @@
 | **FIS** | Mainframe DB2 Database Administrator 1 | Georgia | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b1a0993488581ad6430d5dc) |
 | **Aggreko** | Graduate Data Engineer | Glasgow, UK | Entry-level job | 2026-12-18 | [Apply](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Graduate-Data-Engineer---Glasgow_JR22787) |
 | **Vantor** | Junior Data Engineer (TS/SCI) | Herndon, VA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aea1bb2fc85f3a39433062f) |
-| **University of Phoenix** | Data Engineer Intern | Remote in USA | Internship | 2026-12-17 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | **TRIUMPH** | Data Engineer | San Francisco, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6af83b444ddfc50167b96553) |
 | **SpaceX** | Data Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b11d33d16fb26a9adf2c83c) |
 | **Signet Jewelers** | DBA Intern – Database Operations & Automation | Irving, TX | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24319279cb96bfd8bf1315) |

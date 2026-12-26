@@ -22,6 +22,7 @@
 | **Oceaneering** | Mechanical Engineering Intern | Morgan City, LA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abece15064da25272e031ab) |
 | **Midrex Technologies, Inc.** | Intern - Engineering: Mechanical Engineering | Charlotte, North Carolina | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7233882422864006420ce) |
 | **Michael Baker International** | Mechanical Engineering Intern, Summer 2027 | 2550 Fifth Avenue, San Diego, CA 92103 | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1e64d3272060a8e3f2b11) |
+| **Marmon Foodservice Technologies** | Mechanical Engineering Intern | Amherst, NH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1324638871bada0e27fef2) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Mechanical | Huntington Beach, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa54086654b2a9424cf3897) |
 | **Intuitive Machines** | Intern, Mechanical Engineering | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2f618e76ff64cd1eb48f7e) |
 | **Honeywell Technologies** | Mechanical Engineering - Recent Grad/Full Time | United States | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0cf0870e1b3fb037a066e8) |
@@ -1505,4 +1506,3 @@
 | ↳ | Engineer, Mechanical Systems | Malta, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17965637079c74d5587ae0) |
 | **Cleveland-Cliffs** | Mechanical Engineering Intern | East Chicago, IN | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa3c2c0959a10d7230d3d2a) |
 | ↳ | Mechanical Engineering Intern | Burns Harbor, IN | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa3a0f2959a10d7230d2d5e) |
-| **CRB** | Mechanical Engineer Intern (Summer 2027) | Kansas City, MO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa9581909ae03adcacdcde4) |

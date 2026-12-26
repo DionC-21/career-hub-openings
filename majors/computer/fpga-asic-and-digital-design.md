@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-704 postings from the last 90 days, newest first. Updated 2026-12-26.
+705 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,8 @@
 | **STMicroelectronics** | ASIC Design Verification Intern - Mixed Verification Engineering | Coppell, TX | Internship | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) |
 | **RTX** | Digital Hardware Engineering I - Onsite | Huntsville, AL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abac415be5f1e93251173d7) |
 | **Qualcomm** | SOC Design Verification Engineer | San Diego, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aabea00636cddf7396f1338) |
+| **NVIDIA** | NVIDIA 2027 Internships: Hardware Physical Design / VLSI | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b073a2cfbcb892eea5e19b6) |
+| ↳ | NVIDIA 2027 Internships: Hardware ASIC Design | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b073a246c5083822fdc8022) |
 | **MediaTek** | High-Speed Analog IC Design Engineer (New graduate) | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada7e763a69033df2259e40) |
 | **MACOM** | IC Design Intern | Milpitas, CA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3688/application?c=macomtech) |
 | ↳ | Microwave and RF IC Design Intern | Lowell, MA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) |
@@ -220,13 +222,11 @@
 | **Synopsys Inc** | Summer 2027: R&D Intern - Zebu Emulation | Marlborough, MA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b127c8cd9699dd7c0d93dd9) |
 | **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251) |
 | **Qualcomm** | ASIC Design Engineer – SoC Interconnect, Cache & Memory Systems | San Diego, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ada9b884c3adc437ceceaad) |
-| **NVIDIA** | NVIDIA 2027 Internships: Hardware Physical Design / VLSI | Santa Clara, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b073a2cfbcb892eea5e19b6) |
-| ↳ | NVIDIA 2027 Internships: Hardware Design for Test (DFT) | Santa Clara, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b073a4afbcb892eea5e19cf) |
+| **NVIDIA** | NVIDIA 2027 Internships: Hardware Design for Test (DFT) | Santa Clara, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b073a4afbcb892eea5e19cf) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27) |
 | **Thales Defense & Security, Inc.** | Associate FPGA Engineer (TVI) Job Details / Thales Defense & Security, Inc. | Aurora, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af905535c0a9086f36142cb) |
 | **Synopsys Inc** | Summer 2027: ASIC/SoC RTL Design Internship | Sunnyvale, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b112d447b95ec2d6bf97a8a) |
 | **Rivian** | Engineering Intern - ASIC DFT (Spring 2027 Co-Op) | Palo Alto, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6abd3f7d0e027c0f3b39451e) |
-| **NVIDIA** | NVIDIA 2027 Internships: Hardware ASIC Design | Santa Clara, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b073a246c5083822fdc8022) |
 | **WebstaurantStore** | SOC Intern | Lancaster, PA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11f314ceef8eadd2d71d96) |
 | **Thornton Tomasetti** | Design Verification Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a56880653b3962b910b0e2b) |
 | **SpaceX** | Design Verification Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a56880653b3962b910b0e2b) |
@@ -387,6 +387,7 @@
 | **Ayar Labs** | Intern, ASIC Design | San Jose, CA | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af49db61b2c5dcbbcd628ea) |
 | **SK hynix memory solutions America Inc.** | ASIC Design Intern | San Jose, CA | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6ad7fc803dc655658d8f23a2) |
 | **Qualcomm** | GPU Design Verification Engineer | Boxborough, MA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6abefa0d0e027c0f3b39bf3c) |
+| **Navitas Semiconductor** | Power Management IC Designer | Torrance, CA | Entry-level job | 2026-11-10 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/367539) |
 | **NVIDIA** | ASIC Verification Engineer, Memory Management - New College Grad 2027 | Durham, NC | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af369f580020ca3a89757cb) |
 | ↳ | ASIC Verification Engineer - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af368354ac248020e8d0953) |
 | **MediaTek** | Design-for-Test (DFT) Engineer – High-Performance CPU (New Grad) | Austin, TX | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6ad68b4b54bbabbab06f97e0) |

@@ -8,7 +8,11 @@
 | --- | --- | --- | --- | --- | --- |
 | **Westlake** | 2027 Intern- Electrical Engineer | Lake Charles, LA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa04d5cea127c37946963ed) |
 | **Waupaca Foundry** | Electrical Engineer (Internship-Summer 2027) | Waupaca, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fbf91241a73c892d44938) |
-| **WSP in the U.S.** | Electrical Engineering (Generation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa18181500b01124c77cebb) |
+| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84) |
+| ↳ | Electrical Engineering (Generation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa18181500b01124c77cebb) |
+| ↳ | Electrical Engineering Intern - Summer 2027 | Arlington, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1) |
+| ↳ | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf) |
+| ↳ | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b04b8f213646880439e4c12) |
 | **Vexra Engineering** | Electrical Engineering Intern | Milpitas, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b300108253dbcd7bb0238ef) |
 | **Ulteig** | Graduate Engineer - Electrical | Rancho Cordova, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b131c4c7a4d7d5d6e91c77d) |
 | **Tech World Networking** | Electrical Engineering Intern | Milpitas, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fab174eb7c84abdda9ae1) |
@@ -404,9 +408,7 @@
 | ↳ | Electrical Engineer Intern (Summer 2027) Job Details / Amrize | Paulding, OH | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b06302345a65b5da366f027) |
 | **Advanced Energy** | Intern - Electrical Engineer, Undergraduate Job Details / Advanced Energy Industries, Inc | Eden Prairie, MN | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b1b0b1133da2cbc90ec504d) |
 | **ASM** | Intern, Electrical Engineering | Phoenix, AZ | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6aed5272ab48a70793822521) |
-| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Arlington, VA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1) |
-| ↳ | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b04b8f213646880439e4c12) |
-| ↳ | Electrical Engineering Intern- Summer 2027 | Lexington, KY | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b0a2e94b80cc2b409d86d56) |
+| **WSP in the U.S.** | Electrical Engineering Intern- Summer 2027 | Lexington, KY | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b0a2e94b80cc2b409d86d56) |
 | ↳ | Electrical Engineering Intern- Summer 2027 | Madison, WI | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6acff227fe7a9bd5a6b9adf8) |
 | ↳ | Electrical Engineering Intern - Summer 2027 | Minneapolis, MN | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ae0d6a705a39c3e2c70d226) |
 | ↳ | Electrical Engineering Intern - Summer 2027 | Milwaukee, WI | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ae50bf2c3139b475b5b86da) |
@@ -462,8 +464,6 @@
 | ↳ | Summer Intern -Electrical Engineering | Rock Hill, SC | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a965ad8cabc9f6703e1d18b) |
 | ↳ | Summer Intern - Electrical Engineering Job Details / Westinghouse Electric Company, LLC | Ogden, UT | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b21df7d232bf49fe2e765ab) |
 | ↳ | Summer Intern - Electrical Engineer Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b1a251c82dc2339512e38ed) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84) |
-| ↳ | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf) |
 | **WSP** | Electrical Engineering Intern - Summer 2027 | Seattle, WA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b23f981155d4348d2e2ae68) |
 | **Vexra Engineering** | Electrical Engineer Intern | Milpitas, CA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24411ad32cd76f641e7303) |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027) | United States | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b244ea3426e365208325c5e) |

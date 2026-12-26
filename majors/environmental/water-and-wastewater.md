@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Stormwater (Summer 2027) | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0e21fa2266b538d2327af) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Montgomery, AL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fedd876ff64cd1eb49b53) |
 | **HDR** | Water/Wastewater Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a8dc4b925fc4e7ae3dbd913) |
 | ↳ | Water/Wastewater Engineering Intern- KY | Lexington, KY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a95afea4c22023a079351f9) |
@@ -22,6 +23,7 @@
 | **DOWL** | Water and Wastewater Internship - Summer 2027 | Reno, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa409bdf7baf881567cce81) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Elko, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3e0a2c1928370a285b025) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa42d36f3aa936e2cdb01ad) |
+| **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) | Tampa, FL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b20c90b0f54700d33890422) |
 | **Photonic Inc.** | Entry Level Water Engineer | Warwick, RI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab1557cf9692ca98b048d6b) |
 | ↳ | Entry Level Water Engineer | 500 Edgewater Drive, Suite 511, Wakefield, MA 01880 | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa8b23e10b1cd4f416037f8) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Water Infrastructure (Summer 2027) | Frisco, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b10b0273cc7346fb0b2904c) |
@@ -328,8 +330,7 @@
 | **GFT** | Wastewater Treatment Process Designer | Denver, CO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abed1e1064da25272e03307) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) Job Details / Black & Veatch Family of Companies | Tampa, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6afb704ec96cba79575bef0c) |
 | **STV** | Water/Wastewater Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad9342267bec1d0d9c8466e) |
-| **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Stormwater (Summer 2027) | San Antonio, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0e21fa2266b538d2327af) |
-| ↳ | Engineer in Training, Wastewater (Summer 2027) | Oakbrook Terrace, IL | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0e6323b5aa83237b0b4d7) |
+| **Lockwood, Andrews & Newnam, Inc. (LAN)** | Engineer in Training, Wastewater (Summer 2027) | Oakbrook Terrace, IL | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0e6323b5aa83237b0b4d7) |
 | **Kleinfelder** | Water & Wastewater Engineering Intern | New Providence, NJ | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12e3cd27e95e21ac7149f3) |
 | **Jacobs** | Water Resource Engineering Intern - Summer 2027 | Reston, VA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa03aa7a2266b538d22edee) |
 | ↳ | Entry-level Water Resources Engineer (EIT) | Houston, TX | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6adb026acb58d64fcd3723ed) |
@@ -907,7 +908,6 @@
 | **WSP** | Water Resources Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd1a37064da25272dfb56b) |
 | **Ciorba Group, Inc.** | Water Resources Intern | Chicago, IL | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aaaef77f6bd9d2d17c1a791) |
 | **Bowman Consulting** | Water / Wastewater Intern - Summer 2027 | Pensacola, FL | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd5a3a8ff3fb9b3bc702e5) |
-| **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) | Tampa, FL | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa4c301a77a53f5a156df1e) |
 | **Baxter & Woodman** | Water Resources Engineer I | Crystal Lake, IL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aab17658e1bf0f764af86dd) |
 | **AE2S (Advanced Engineering and Environmental Services, LLC)** | Water Engineering Internship | Billings, Montana | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a95a7559fcec5442372e252) |
 | **Muller Engineering Company** | Design Engineer - Stormwater for Transportation | Lakewood, CO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6aa1d8b50ffb3d4fea6b76d0) |

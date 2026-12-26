@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Waymo** | 2027 Summer Intern, PhD, AI Foundations - Recipes | Mountain View, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada728a3a69033df225914c) |
+| ↳ | 2027 Summer Intern, PhD, Research Scientist | Mountain View, CA | Research | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae4fca9d7424a2a828ea9e8) |
 | **Valley National Bank** | AI & Data Science Intern | Morristown, NJ | Internship | 2026-12-26 | [Apply](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244033300) |
 | **Torentify** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fd5e576ff64cd1eb49875) |
 | **TikTok USDS Joint Venture** | Machine Learning Engineer Intern (E-Commerce) - 2027 Start (PhD) | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a864397d34f700f87fc13de) |
@@ -27,6 +28,8 @@
 | **Parker Hannifin** | AI/ML Engineering Co-op | Elyria, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa01c965b2d5633ef3bc746) |
 | **New York Power Authority** | AI Engineer Intern | White Plains, NY | Internship | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Payments AI Engineer) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa16333ef23570cae2439e9) |
+| **NVIDIA** | PhD Research Intern, Robotic Perception and Learning - 2027 | Redmond, WA | Research | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0763026c5083822fdc91e3) |
+| ↳ | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Santa Clara, CA | Research | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae56a79d7424a2a828ed2eb) |
 | **Mitsubishi Electric Research Laboratories** | Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply) |
 | ↳ | Multimodal Embodied AI Intern | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply) |
 | ↳ | Generative Modeling, Inference, and Uncertainty Quantification Intern | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply) |
@@ -121,7 +124,6 @@
 | ↳ | Bell Labs Applied AI/ML Research Solutions Intern | Murray Hill, NJ | Research | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b24395e4f423626a864d6a3) |
 | ↳ | Bell Labs AI-RAN Systems Intern | Murray Hill, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b24395be1324869ae9fe1ba) |
 | **NVIDIA** | PhD Research Intern, AI Accelerator Design and VLSI - 2027 | Santa Clara, CA | Research | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0770c208b131a5c657a942) |
-| ↳ | PhD Research Intern, Robotic Perception and Learning - 2027 | Redmond, WA | Research | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0763026c5083822fdc91e3) |
 | ↳ | Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b07ab50bdbb485d4ec68d68) |
 | ↳ | AI and Quant DevTech Engineer - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11e8ffd9699dd7c0d900e6) |
 | **Minth Group** | AI Engineer - Embedded Enablement & Agentic AI | Wixom, MI | Entry-level job | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7) |
@@ -1504,5 +1506,3 @@
 | **Teradata** | Agentic AI Intern | San Diego, CA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b03be70adf53adef40e1321) |
 | ↳ | Software Engineering Intern — AI Observability | San Diego, CA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b03be5b754c32e575312f89) |
 | **Synopsys Inc** | Summer 2027: Agentic AI for Design & Verification Intern | Sunnyvale, CA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1c7dfc5ce7b69084d9e2ad) |
-| **Symbotic** | Intern - Physical AI Engineering | Wilmington, MA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b184e11cba916cb1a635d4a) |
-| **Seattle Children's** | Research Scientist I - Heczey Lab | Seattle, WA | Research | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1c4dd949b4975ff6bde258) |

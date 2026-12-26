@@ -9,6 +9,7 @@
 | **Jacobs** | Piping Design Intern - Summer 2027 | Tempe, AZ | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135c388871bada0e282222) |
 | ↳ | Piping Design Intern - Summer 2027 | Moon, Pennsylvania | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135c0377e3753873e1e081) |
 | ↳ | Piping Design Intern - Summer 2027 | Portland, OR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1359ca19a2251d9057ceaa) |
+| **Day & Zimmermann** | Piping Designer | Greenville, SC | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abf4fe2d9621c5b2839354d) |
 | **General Atomics** | Intern - Nuclear Engineering | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a0ca4b80cc2b409d8694f) |
 | **Antares** | Nuclear Engineering Intern (MS/PhD) - Summer 2027 | Torrance, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b120c4ccb4e76ecee63db29) |
 | **Worley** | Piping Designer Level I | Long Beach, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af4386ed47c7d8d2400755b) |
@@ -51,7 +52,6 @@
 | ↳ | Entry Level Nuclear Engineer and Physicist Nuclear | Schenectady, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b18580f9ba6f7c1231d44ac) |
 | **Jacobs** | Piping Engineering Intern - Summer 2027 | Cary, NC | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1853fd2577beec1bc15f78) |
 | **Antares** | Nuclear Operations & Licensing Engineering Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa7a39582e82a31997c235e) |
-| **Day & Zimmermann** | Piping Designer | Greenville, SC | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6abf4fe2d9621c5b2839354d) |
 | **GE Vernova** | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
 | ↳ | GE Vernova Product Definition Engineer - Gas Turbine Systems | Greenville, South Carolina | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab32f831e4847ddae91889b) |
 | ↳ | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |

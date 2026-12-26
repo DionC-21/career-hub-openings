@@ -12,7 +12,8 @@
 | **OMNIVISION** | Analog Mixed-Signal Design Engineer | Santa Clara, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ab7456e3a2ec87116e25df7) |
 | **Motorola Solutions** | RF Design Engineer | Schaumburg, IL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adaa7a83a69033df225b11c) |
 | **Mitsubishi Electric Research Laboratories** | Radar/Sensor Reasoning Models Intern | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) |
-| **MediaTek** | Analog Circuit Design Engineer – New Grad | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad97fdfe4b94611ab856213) |
+| **MediaTek** | (2027 Intern) – Analog and Mixed Signal Design | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af64563a4a5218a07e851bf) |
+| ↳ | Analog Circuit Design Engineer – New Grad | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad97fdfe4b94611ab856213) |
 | ↳ | High-Speed Analog IC Design Engineer (New graduate) | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada7e763a69033df2259e40) |
 | **MACOM** | Signal Integrity Engineer Intern | Newport Beach, CA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3799/application?c=macomtech) |
 | ↳ | Microwave and RF IC Design Intern | Lowell, MA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) |
@@ -245,7 +246,6 @@
 | ↳ | Electrical Engineer Intern - Piedmont EMC | Hillsborough, NC | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1311468871bada0e27f277) |
 | ↳ | Electrical Engineer Intern - Edgecombe-Martin County EMC | Tarboro, NC | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13113a1d0a5ca530b404dc) |
 | ↳ | Electrical Engineer Intern - Jones-Onslow EMC | Jacksonville, North Carolina | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13113727e95e21ac7169ce) |
-| **MediaTek** | (2027 Intern) – Analog and Mixed Signal Design | San Jose, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af64563a4a5218a07e851bf) |
 | **Intellian Technologies** | Antenna Test Engineer Intern - Summer 2027 | Rockville, MD | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12d73eb7f88d2004a8a6c0) |
 | **IBM** | Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN | Rochester, MN | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b129f89cb4e76ecee640721) |
 | **Astranis Space Technologies** | RF Hardware Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6abd90354ac55253f5d5e336) |

@@ -56,6 +56,7 @@
 | ↳ | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b073a67fbcb892eea5e19e7) |
 | ↳ | Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1239dfd9699dd7c0d9286a) |
 | **MrBeast** | Software Engineer, Data | San Mateo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1c35dd49b4975ff6bddb52) |
+| **MonoSol** | Application Development Intern | Chicago, IL | Internship | 2026-12-26 | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | **Mission Technologies, a division of HII** | Software Engineer - 30476 | Pocasset, MA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af82d344ddfc50167b962c8) |
 | **Merchants Insurance Group** | Jr. SQL Developer | Buffalo, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5f83a79862a378dcef503) |
 | **MedPro Group** | Application Developer Intern | Fort Wayne, IN | Internship | 2026-12-26 | [Apply](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou) |
@@ -1505,4 +1506,3 @@
 | **The Clearing House** | Chips Tech Intern | Winston-Salem, NC; NYC | Internship | 2026-12-11 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
 | **Tektronix** | Software Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6aff93fedd029d798066d983) |
 | **TECH(x)** | Software Developer | Aberdeen, MD | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c9e40be37db81c2bc8db0) |
-| **StudentNest Inc.** | Python, Java Coding Trainer | Stockton, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c3dbc959ce4f699bfa825) |

@@ -11,6 +11,7 @@
 | **Toyota Material Handling** | Production Engineer | Columbus, IN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada4d0f4c3adc437cecb7c6) |
 | **SpaceX** | Tooling Engineer, Starship Components (Materials Engineering) | Hawthorne, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae14b9a1f9d9308370a942b) |
 | **Regal Rexnord** | Manufacturing Engineer I | Radford, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30062c253dbcd7bb02396a) |
+| **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **Opal Nest** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fb958241a73c892d4490a) |
 | **Nexiora Holdings** | Manufacturing Engineering Intern | New York City metropolitan area | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fbe102b2cc6cccfe7589a) |
 | **Mondelēz International** | Manufacturing Intern– Process Engineering | East Hanover, New Jersey | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a96df63d13b4819f39dd663) |
@@ -812,7 +813,6 @@
 | **Stored Energy Systems LLC (SENS)** | Manufacturing Engineering Intern | Longmont, CO | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1315768871bada0e27f3dd) |
 | **RTX** | Manufacturing Electrical Engineering Co-Op (Summer/Fall 2027) | Manchester, IA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad9961639284cd524287b37) |
 | **PACCAR** | Machining Intern Spring 2027 | Columbus, MS | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af7df49cb5a5d4a77fc8cac) |
-| ↳ | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **NC Software Solutions (NCSS)** | CNC Application Engineer Intern | Cedar City, UT | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12e0df1d0a5ca530b3e36a) |
 | **Medtronic** | Manufacturing Engineer I - Jacksonville | Jacksonville, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b06304071c8f4e3660ec34e) |
 | **MSI** | Server Production Engineer | Rowland Heights, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b137acfb9c61e97cf3d02ea) |

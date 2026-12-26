@@ -18,6 +18,7 @@
 | ↳ | Plant Intern - Westmoreland | Smithton, PA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fd4262b2cc6cccfe75b3f) |
 | **SpaceX** | Tooling Engineer, Starship Components (Materials Engineering) | Hawthorne, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae14b9a1f9d9308370a942b) |
 | **Regal Rexnord** | Manufacturing Engineer I | Radford, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30062c253dbcd7bb02396a) |
+| **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **Nexiora Holdings** | Manufacturing Engineering Intern | New York City metropolitan area | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fbe102b2cc6cccfe7589a) |
 | **Mondelēz International** | Manufacturing Intern– Process Engineering | East Hanover, New Jersey | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a96df63d13b4819f39dd663) |
 | **Meta** | Production Engineer | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b21f1f07f1a1669054d46c4) |
@@ -1271,7 +1272,6 @@
 | **Quanta Manufacturing Fremont** | Data Center - Process Engineer | Fremont, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13115027e95e21ac7169e0) |
 | **Pentagon Technologies** | Process Engineer I/II (31307) | Hayward, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12eed77a4d7d5d6e91a988) |
 | **PECO FOODS INC** | Winter Intern - Feed Mill Manufacturing | Lake, Mississippi | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1336417a4d7d5d6e91d9f1) |
-| **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **North Carolina's Electric Cooperatives** | Combustion Turbine Plant Engineering Intern | Hamlet, North Carolina | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1331748871bada0e28078d) |
 | **Medtronic** | Manufacturing Engineer I - Jacksonville | Jacksonville, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b06304071c8f4e3660ec34e) |
 | **MSI** | Server Production Engineer | Rowland Heights, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b137acfb9c61e97cf3d02ea) |

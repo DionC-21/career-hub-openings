@@ -6,9 +6,9 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Manufacturing](manufacturing.md) | 1,500 | 428 | [3,000](../../archive/industrial/manufacturing.md) |
-| [Quality](quality.md) | 1,500 | 275 | [2,908](../../archive/industrial/quality.md) |
-| [Supply chain and logistics](supply-chain-and-logistics.md) | 1,065 | 104 | [666](../../archive/industrial/supply-chain-and-logistics.md) |
+| [Manufacturing](manufacturing.md) | 1,500 | 429 | [3,000](../../archive/industrial/manufacturing.md) |
+| [Quality](quality.md) | 1,500 | 277 | [2,909](../../archive/industrial/quality.md) |
+| [Supply chain and logistics](supply-chain-and-logistics.md) | 1,065 | 105 | [666](../../archive/industrial/supply-chain-and-logistics.md) |
 | [Operations and analytics](operations-and-analytics.md) | 623 | 69 | [298](../../archive/industrial/operations-and-analytics.md) |
 | [Industrial engineering](industrial-engineering.md) | 501 | 43 | [258](../../archive/industrial/industrial-engineering.md) |
 | [Continuous improvement and lean](continuous-improvement-and-lean.md) | 306 | 45 | [155](../../archive/industrial/continuous-improvement-and-lean.md) |

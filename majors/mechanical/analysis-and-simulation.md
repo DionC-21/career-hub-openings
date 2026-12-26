@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **STMicroelectronics** | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Internship | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) |
+| **Bloom Energy** | Structural Analysis (FEA) Intern, Modeling | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280ab0) |
 | **SpaceX** | Loads and Dynamics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ae90bc4061d6d7ff3d7fe85) |
 | ↳ | Loads & Dynamics Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7b9093b933773d16be85fd) |
 | ↳ | Dynamics Engineer (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aa9cc2810b1cd4f41607f8e) |
@@ -75,7 +76,6 @@
 | **Kimley-Horn** | Structural Analyst | Eden Prairie, MN | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b0620c93e56157448ed3ac4) |
 | **Zachary Piper Solutions** | Structural Analysis Engineer | Dallastown, PA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12f4b61d0a5ca530b3f252) |
 | **Lam Research** | Summer 2027 - Process Simulation Engineering Intern - MS/PhD | Fremont, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ada8b214c3adc437cece27f) |
-| **Bloom Energy** | Structural Analysis (FEA) Intern, Modeling | San Jose, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280ab0) |
 | **Applied Materials** | 2027 Spring Structural Dynamics Analyst Co-op - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ac4106f0e027c0f3b3a9192) |
 | **Stanley Black & Decker, Inc.** | Engineering Intern, CAE and Materials – Summer 2027 | Towson, MD | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b122266085aa0770a932939) |
 | **Lockheed Martin** | Stress Analyst/Engineer | Sunnyvale, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1090b647161f4e18f5d275) |

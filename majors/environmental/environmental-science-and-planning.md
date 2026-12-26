@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-589 postings from the last 90 days, newest first. Updated 2026-12-26.
+591 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Los Alamos National Laboratory** | Natural Resources Post-bac Student Internship (Wildlife Biologist) | Los Alamos, NM | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13d2af19a2251d9057e681) |
+| ↳ | Natural Resources Internship (Wildlife Biologist) Undergraduate Student Position | Los Alamos, NM | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1329f67a4d7d5d6e91d2e1) |
 | **Interfor** | Forestry Intern | Molalla, OR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada525f54bbabbab0714d7f) |
 | ↳ | Forestry Intern | Port Angeles, WA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aece328a9ea762a04093017) |
 | **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Natural Resources (Chicago) | Chicago, IL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fc71d253dbcd7bb022f8a) |

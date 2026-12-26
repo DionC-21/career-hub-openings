@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-357 postings from 90 to 180 days ago. Many of these have closed.
+359 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@
 | **Quest Analytics®,LLC** | Quest Analytics Internship Program - Summer 2027 in Kansas City | Overland Park, KS | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9495610b1cd4f4160531f) |
 | **QTS** | Tableau Analytics and Business Intelligence Intern | Overland Park, KS | Internship | 2026-09-15 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090) |
 | **Q2** | Data Science Intern | Austin, TX | Internship | 2026-09-15 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12796) |
+| **Navitas Semiconductor** | Wafer Yield & Data Analytics Intern | Torrance, CA | Internship | 2026-09-15 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156) |
 | **John Deere** | Part-Time Student - Analytics Data Engineer - Moline, IL or Remote | Moline, IL | Entry-level job | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9cd5b10b1cd4f41608016) |
 | **HF Sinclair** | IT Data Analytics Intern | Dallas, TX | Internship | 2026-09-15 | [Apply](https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors) |
 | ↳ | Engineering Analytics Intern | Dallas, TX | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa957b628e24cb385139d5d) |
@@ -78,6 +79,7 @@
 | **APEX Analytix** | Data Science Intern | Greensboro, NC | Internship | 2026-09-15 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0cfde729-9d23-4186-91a7-464a4b87af53) |
 | **Waymo** | Human Behavior Analytics Intern - Safety Research | Mountain View, CA | Research | 2026-09-14 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8197899) |
 | **NCR Atleos** | Data Science Intern | Frisco, TX; Atlanta, GA | Internship | 2026-09-14 | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Data-Science-Intern_R1154686) |
+| **MP+F** | Data Analytics Intern | Nashville, TN | Internship | 2026-09-14 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) |
 | **Kenworth Truck Co.** | Current Product Data Analysis | Mount Vernon, WA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa9d75f09ae03adcacdfab6) |
 | **IM Global LLC** | Process Optimization Specialist - Data Analytics Focused (Bilingual in Mandarin) | Elk Grove Village, IL | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa841a482e82a31997c4c4d) |
 | **Google** | Business Data Scientist Intern | Palo Alto, CA; Cambridge, MA; Madison, WI; Seattle, WA; Washington, DC; SF; Austin, TX; LA; San Jose, CA; Irvine, CA; South SF; Redwood City, CA; Raleigh, NC; San Bruno, CA; Redmond, WA; Durham, NC; Ann Arbor, MI; Santa Cruz, CA; Chicago, IL; Goleta, CA; Pittsburgh, PA; Kirkland, WA; Reston, VA; NYC; Bellevue, WA; Sunnyvale, CA; Mountain View, CA; Portland, OR; Boulder, CO; Atlanta, GA; San Diego, CA | Internship | 2026-09-14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/134577198026629830) |

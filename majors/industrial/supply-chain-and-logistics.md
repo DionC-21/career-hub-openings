@@ -21,7 +21,8 @@
 | ↳ | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine) | Bangor, ME | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |
 | **Burns & McDonnell** | Procurement Intern - Construction (Kansas City) | Kansas City, MO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fe85b241a73c892d44d65) |
-| **Applied Materials** | Buyer I, New College Grad- Bachelor's (Austin, TX) | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a971b1e455eaf6a08c1ab22) |
+| **Applied Materials** | Summer 2027 Buyer Intern- Advanced Materials Sourcing- Bachelor's (Austin, TX) | Austin, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aebb34e82f0ac077443c54a) |
+| ↳ | Buyer I, New College Grad- Bachelor's (Austin, TX) | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a971b1e455eaf6a08c1ab22) |
 | **Yazaki North America** | Data Management Intern, General Purchasing Job Details / Yazaki International Corporation | Canton, MI | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11d49bceef8eadd2d7039f) |
 | **Westinghouse Electric Company** | Project Procurement Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11d715085aa0770a92fd15) |
 | ↳ | Project Procurement Engineer | Cranberry Township, PA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11b2741ea92104b5f84c03) |
@@ -577,7 +578,6 @@
 | **HDR** | Electrical Distribution Engineering Intern | St. Louis Park, MN | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af589d5014271e063db85a1) |
 | **Fehr & Peers** | Transportation Internship (Summer 2027) | San Diego, CA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae3af12fb2cd420ace53183) |
 | **Casey's** | Associate Procurement Systems Analyst | Ankeny, IA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af5af4ef10ae27369e12f12) |
-| **Applied Materials** | Summer 2027 Buyer Intern- Advanced Materials Sourcing- Bachelor's (Austin, TX) | Austin, TX | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aebb34e82f0ac077443c54a) |
 | **Vestis Corporation** | Production procurement. Operator | Atlanta, GA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6adb6c210a4cc7090f972bdd) |
 | ↳ | Production Procurement Operator | Memphis, Tennessee | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af4c75a1b2c5dcbbcd64105) |
 | **Unified Global Solutions LLC** | Purchasing / Installations Assistant | Continental United States | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af4c5369144106c56a21482) |

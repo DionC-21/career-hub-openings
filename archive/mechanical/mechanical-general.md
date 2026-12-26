@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **CRB** | Mechanical Engineer Intern (Summer 2027) | Rockville, MD | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ab534c74873fd3fd85282e5) |
+| **CRB** | Mechanical Engineer Intern (Summer 2027) | Kansas City, MO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa9581909ae03adcacdcde4) |
+| ↳ | Mechanical Engineer Intern (Summer 2027) | Rockville, MD | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ab534c74873fd3fd85282e5) |
 | **Avynera Studios** | Mechanical Engineering Intern | Peachtree City, GA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b16b81ee00bdd2555937ba4) |
 | **Austin Sensing Company** | Mechanical Engineering Intern | Austin, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b172204cdbb1ec8fa4abe5b) |
 | **Ascendria Consulting** | Mechanical Engineer Intern (ASC0066) | El Segundo, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b16fc6c0e5f00f17d069d40) |
@@ -3005,4 +3006,3 @@
 | ↳ | Engineer, Mechanical or Electrical | Verona, IL | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2de8d1508734c1530c5d1) |
 | ↳ | Engineer, Mechanical or Electrical | Dwight, IL | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2de8d1508734c1530c5d0) |
 | ↳ | Engineer, Mechanical or Electrical | Crest Hill, IL | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2de9b8254c44790e57c63) |
-| **The Lubrizol Corporation** | Mechanical Engineering Co-op (Spring/Summer 2027) Job Details / Lubrizol Corporation | Wickliffe, OH | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6a99041e83fc633357632d16) |

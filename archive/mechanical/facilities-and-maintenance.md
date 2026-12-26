@@ -852,12 +852,12 @@
 | **Pacific Medical Centers** | Associate Facilities Engineer | Redmond, WA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42ad126faf7560609678b7) |
 | **Mission Technologies, a division of HII** | Steam and Electric Plant Engineer (Engineer Test Operations 1) - 27619 | Newport News, VA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/69b4ba9756973837413990c1) |
 | **Kolter Hospitality** | Maintenance Engineer | Hyatt Place West Palm Beach - West Palm Beach, FL 33401 | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a34217ff6b55d12c791b274) |
-| **Kiewit** | Equipment Engineer - Kiewit Equipment Services 2026 | Seattle, WA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e70e6c5277c00c647f84f) |
-| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Gillette, WY | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e713409442629a6853ac1) |
-| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Denver, CO | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e7152b61b2c65b37aba41) |
-| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Mebane, NC | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a29077840ac8e32932a4ecd) |
+| **Kiewit** | Equipment Engineer - Kiewit Equipment Services 2026 | Mebane, NC | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a29077840ac8e32932a4ecd) |
 | ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Fort Worth, TX | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e70f9b61b2c65b37aba39) |
 | ↳ | Traveling Equipment Engineer | Soda Springs, ID | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/697969e852f3c27ec645e015) |
+| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Seattle, WA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e70e6c5277c00c647f84f) |
+| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Gillette, WY | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e713409442629a6853ac1) |
+| ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Denver, CO | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1e7152b61b2c65b37aba41) |
 | ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Lenexa, KS | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a2a71341de59e0682a848c3) |
 | ↳ | Equipment Engineer - Kiewit Equipment Services 2026 | Lone Tree, CO | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a2907292d6c332ee52e9677) |
 | **Intel** | Facilities Engineering Undergraduate Intern | Phoenix, AZ | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a431e84620da04f9b578eaa) |

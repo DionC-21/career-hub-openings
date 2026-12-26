@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,908 postings from 90 to 180 days ago. Many of these have closed.
+2,909 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hamilton Beach Brands Inc.** | Quality Engineering Intern | Glen Allen, VA | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee271ebd2f33eea72d847e) |
 | **HII** | QUALITY ANALYST 1 Job Details / Huntington Ingalls | Newport News, VA | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee0a38caf8e660b87da041) |
 | **Exsurco Medical** | Quality Engineering and Regulatory Affairs Intern | Wakeman, OH | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6a606df82a30b8563787405f) |
 | **Dorman Products** | Quality Intern | Colmar, Pennsylvania | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6ad105ca18608b6f36f80c13) |

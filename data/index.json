@@ -3,7 +3,7 @@
  "majors": {
   "Mechanical": {
    "kept": 1121,
-   "found": 4782
+   "found": 4786
   },
   "Biomedical": {
    "kept": 89,
@@ -15,11 +15,11 @@
   },
   "Civil": {
    "kept": 1084,
-   "found": 4307
+   "found": 4308
   },
   "Computer": {
    "kept": 1200,
-   "found": 8690
+   "found": 8692
   },
   "Electrical": {
    "kept": 1122,
@@ -27,11 +27,11 @@
   },
   "Environmental": {
    "kept": 1096,
-   "found": 1577
+   "found": 1578
   },
   "Industrial": {
    "kept": 1092,
-   "found": 3380
+   "found": 3382
   }
  }
 }

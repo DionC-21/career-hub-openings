@@ -37,6 +37,7 @@
 | **Hikma Pharmaceuticals** | Intern -Process & Combination Products Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c63312e69ff207dfbb783) |
 | ↳ | Intern -Pharmaceutical Manufacturing Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c633d5ce7b69084d9db22) |
 | ↳ | Intern -3P Supply Chain Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c63322e69ff207dfbb785) |
+| **Ford Motor Company** | Controls Engineer | Ypsilanti, MI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad63c7252aa6152bb692bf5) |
 | **Click Bond** | Intern Automation Engineering | Carson City, NV | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aac523c636cddf7396f387d) |
 | **Burns & McDonnell** | Instrument & Controls Engineering Intern (Kansas City) | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aa4241a73c892d42db4) |
 | ↳ | Instrument & Controls Engineering Intern - Power (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ac0253dbcd7bb0213e7) |
@@ -853,7 +854,6 @@
 | **Newell Brands** | Associate Automation Engineer | Atlanta, GA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b117f043e3468f6f3db71a2) |
 | **Myriad360** | Junior AI and Automation Engineer | United States | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aeb6a9082f0ac0774439850) |
 | **L3Harris Technologies** | Associate, Instrumentation and Controls Test Integration Engineer | Orange, VA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11ca5fa7230599b17dc537) |
-| **Ford Motor Company** | Controls Engineer | Ypsilanti, MI | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6af463b79144106c56a1ded3) |
 | **Folia Materials** | Instrumentation Intern - Spring 2027 | Waltham, MA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b117d691ea92104b5f81868) |
 | **Entegris** | Controls Engineering Co-Op | Austin, TX | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6af36e0480020ca3a8975978) |
 | **Cipher Tech Solutions, Inc.** | PENDING CONTRACT AWARD: Linux Automation Engineer - Junior Level and Above (Applicants must already | Baltimore, MD | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1216df16fb26a9adf2f5f5) |

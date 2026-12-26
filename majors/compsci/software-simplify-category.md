@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-733 postings from the last 90 days, newest first. Updated 2026-12-26.
+737 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -112,6 +112,7 @@ The title of these roles does not name the field, so read the posting before you
 | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | Internship | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | **Engelhart** | Power & Gas Research Intern | Houston, TX | Research | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | **City of San Jose** | Associate Energy Specialist - Customer Programs, Energy Department | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763-0) |
+| **City of Huntsville** | GIS Technical Assistant Intern | Huntsville, AL | Internship | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
 | **CACI** | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Internship | 2026-12-23 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Entry-level job | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635) |
 | **Tesla** | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | Internship | 2026-12-22 | [Apply](https://www.tesla.com/careers/search/job/293429) |
@@ -263,6 +264,7 @@ The title of these roles does not name the field, so read the posting before you
 | **GE Vernova** | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC; Cambridge, UK | Internship | 2026-12-09 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
 | **FS Studio** | Robot Teleoperator | Redmond, WA | Entry-level job | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
 | **Emerson Collective** | Data Intern | Chicago, IL | Internship | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
+| **City of Redlands** | Work Experience Program Intern - Geographic Information Systems, GIS | Redlands, CA | Internship | 2026-12-09 | [Apply](https://www.governmentjobs.com/careers/redlands/jobs/5529500-0) |
 | **Becton Dickinson** | Distribution Optimization Analyst | Four Oaks, NC | Entry-level job | 2026-12-09 | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033) |
 | **Baxter International** | Digital Applications SW-Systems Intern | Raleigh, NC | Internship | 2026-12-09 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | **American University** | OMA Program Assistant Intern - Data - Student | Washington, DC | Internship | 2026-12-09 | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
@@ -274,6 +276,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Kentucky Farm Bureau** | Business Research Assistant Intern | Louisville, KY | Research | 2026-12-08 | [Apply](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) |
 | **Eversource Energy** | GIS Intern | Springfield, MA | Internship | 2026-12-08 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636) |
 | **City of Sheboygan** | GIS Intern | Sheboygan, WI | Internship | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0) |
+| **City of Eagan** | Geographic Information Systems Intern - GIS, Utilities | Eagan, MN | Internship | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0) |
 | **Baltimore County** | Geographic Information System Specialist 1 | Towson, MD | Entry-level job | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0) |
 | **Air Distribution Technologies** | Manufacturing Support Specialist | Tarboro, NC | Entry-level job | 2026-12-08 | [Apply](https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=08d5209f-2a68-4c1e-b7e9-8ffb32de0ebe) |
 | **ASML** | Proto Operations Engineer Intern | Wilton, CT | Internship | 2026-12-08 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
@@ -373,6 +376,7 @@ The title of these roles does not name the field, so read the posting before you
 | **KLA** | Import/Export Analyst | Phoenix, AZ | Entry-level job | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Phoenix-AZ/Import-Export-Analyst_2643307) |
 | **Johns Hopkins Applied Physics Laboratory** | Robotics Intern | Laurel, MD | Internship | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us) |
 | **HighTower Advisors** | Enterprise Data Governance and Operations Intern | Chicago, IL | Internship | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
+| **Fairfax Water** | Technical Services Aide Intern | Fairfax, VA | Internship | 2026-11-24 | [Apply](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) |
 | **Draper** | Simulation Engineer Intern | Cambridge, MA | Internship | 2026-11-24 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | **Clark Construction** | Construction Schedule Analyst | San Diego, CA | Entry-level job | 2026-11-24 | [Apply](https://clark.wd503.myworkdayjobs.com/clarkexternal/job/San-Diego-CA/Construction-Scheduling-Analyst_R5024712) |
 | **Charles Schwab** | Treasury Modeling Intern | Lone Tree, CO | Internship | 2026-11-24 | [Apply](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) |

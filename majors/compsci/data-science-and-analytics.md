@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-779 postings from the last 90 days, newest first. Updated 2026-12-26.
+780 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | ↳ | Data Scientist Apprentice | Farnborough, UK | Internship | 2026-12-26 | [Apply](https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors) |
 | ↳ | Data Scientist Apprentice - UKI | Lincolnshire, UK | Internship | 2026-12-26 | [Apply](https://careers.qinetiq.com/job/Lincoln-Data-Scientist-Apprenticeship-Level-6-UKI-2027-Engl/1466763733/?ats=successfactors) |
 | ↳ | Data Scientist Graduate | Malvern, UK; Farnborough, UK | Entry-level job | 2026-12-26 | [Apply](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) |
+| **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Data Scientist) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa168bc3272060a8e3ef97a) |
 | **Mativ Holdings** | Data Science and Business Analytics Intern | Alpharetta, GA | Internship | 2026-12-26 | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | Research | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors) |
@@ -184,6 +185,7 @@
 | **HUB** | Business Intelligence Associate | Wilmington, MA | Entry-level job | 2026-12-17 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113) |
 | **General Dynamics** | Data Engineering and Analytics Intern | Scottsdale, AZ | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b11241754b2ba99e32ce53c) |
 | **FormFactor Inc.** | Intern, Quality Systems, Analytics & Compliance | Beaverton, OR | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b05cd092cb8a4d8561c6e19) |
+| **Central Arizona Project** | Data Science Intern - Water Resources | Phoenix, AZ | Internship | 2026-12-17 | [Apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
 | **1KOMMA5°** | Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d) | United States | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b23d318155d4348d2e2a2ac) |
 | **WPS Health Solutions** | Data Analyst Intern | Madison, WI | Internship | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | **University of Houston** | Enterprise Systems & Data Analytics Developer I | Houston, TX | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b24738e155d4348d2e2f04e) |
@@ -308,7 +310,6 @@
 | **Tata Consultancy Services** | Analytics / Data Engineer | New York, NY | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12a5a5ceef8eadd2d757b6) |
 | **Tactile Medical** | Data Analytics Intern - Enablement | Minneapolis, MN | Internship | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | **Parsons** | Data Science Intern | Huntsville, AL | Internship | 2026-12-04 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
-| **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **Marsh & McLennan** | Entry-level Data Analyst - Excel - Powerbi | Norwich, UK | Entry-level job | 2026-12-04 | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) |
 | **Marmon Holdings** | Data Science and Business Analytics Intern | Manchester, NH | Internship | 2026-12-04 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) |
 | ↳ | Data Scientist Intern | Hartselle, AL | Internship | 2026-12-04 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387) |

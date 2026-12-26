@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650) |
+| ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
 | **WSP** | Electrical Engineering (Substation) Intern - Summer 2027 | Meridian, ID | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae240f0eb7e8f715a60bf75) |
 | **TRC Companies, Inc.** | Substation Engineering Intern | Irvine, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af747248242286400643899) |
 | ↳ | Transmission Engineer I | Augusta, ME | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2f95a4253dbcd7bb022c12) |
@@ -132,8 +134,6 @@
 | **Invenergy** | Grid Integration Engineer I | Chicago, IL | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a58a0279f1f56462cf6b26a) |
 | **HDR** | Transmission Line Intern | Ann Arbor, MI | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6ab2f2c11e4847ddae9174db) |
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Oradell, NJ | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6afd11e4d96a0d1196c72c00) |
-| ↳ | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650) |
-| ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
 | ↳ | Entry Level Substation Engineer | Syracuse, NY | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ada5ad403d2da752891443a) |
 | ↳ | Early Career Substation Electrical Engineer | Lakewood, Colorado | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ab2eed130340229a323068f) |
 | **Renewable Careers** | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b256e12b389ac6326ac0bec) |

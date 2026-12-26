@@ -404,8 +404,8 @@
 | ↳ | Mechatronic Apprentice I | Phoenix, AZ | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6acd05963c831dc4086c0221) |
 | **AeroMatrix 12** | Vehicle Structure & Mechanisms Engineering Intern - Remote | San Diego, CA | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad6a099950ef68d5183bd38) |
 | **AeroNex Systems** | Vehicle Structures & Mechanisms Engineer Intern | Mississippi | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3ceaeebd52f378af8c537) |
-| **ScriptPro** | Robotics Field Service Engineer | Miami, FL, US | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a215253338c01230511dc21) |
-| ↳ | Robotics Field Service Engineer | Philadelphia, PA, US | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a293dcfd3ec8317fe13d1bb) |
+| **ScriptPro** | Robotics Field Service Engineer | Philadelphia, PA, US | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a293dcfd3ec8317fe13d1bb) |
+| ↳ | Robotics Field Service Engineer | Miami, FL, US | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a215253338c01230511dc21) |
 | **Ascendria Consulting** | Vehicle Structures & Mechanisms Engineer Intern (Remote). | Los Angeles, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad2b1fc25289a0b3bf58539) |
 | **TalentSphere Global** | Vehicle Structures & Mechanisms Engineer Intern | California | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad104233d3a5aa909b370ed) |
 | **Siemens** | Building Automation Design Engineer Internship | Rolling Meadows, IL | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad1a8b353547a88ce9eaaa8) |

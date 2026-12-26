@@ -16,6 +16,7 @@
 | **ASML** | Software Quality Assurance Engineer | San Jose, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e7b2a2b2cc6cccfe742c1) |
 | **Radwell International** | QA Receiving Associate | Willingboro, NJ | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2d6980baa602310700cbdd) |
 | **Lynx** | Software Engineer (Test Automation) | United States | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2c08928933287d3733703c) |
+| **Jubilant Pharma Limited** | Auditor- QA | Spokane, MO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af7d1d4d0eefb7d11b8f870) |
 | **JBS USA** | 2ND SHIFT QA TECH | Beardstown, IL | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aed064f3a3fa7f03ea8b574) |
 | **Filed** | Tax Software QA & Support Analyst | New York, NY | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad826ea67bec1d0d9c7c2b4) |
 | **West Pharmaceutical Services** | QA Document Control Internship Job Details / West Pharmaceutical Services | Exton, Pennsylvania | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b1b816962673928271be45c) |
@@ -147,7 +148,6 @@
 | **Marketeq Digital Solutions** | Software QA Internship (U.S.A Only) | United States | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1193963a8d78505c9bc04c) |
 | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 | Newark, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aff800add029d798066d13a) |
 | **LiveOnNY** | Clinical QA Coordinator | Long Island City, NY | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad8cdd039284cd5242806c2) |
-| **Jubilant Pharma Limited** | Auditor- QA | Spokane, MO | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6af7d1d4d0eefb7d11b8f870) |
 | **Insulet Corporation** | Co-op, Software Development Engineer in Test: January - June 2027 (Hybrid) | Acton, MA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6abc32e97119e56191cec0ed) |
 | **IBM** | Entry Level QA/Test Developer | Poughkeepsie, NY | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11f693085aa0770a931679) |
 | **Clover Health** | QA Analyst | Houston, TX | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11f20016fb26a9adf2e386) |

@@ -11,6 +11,7 @@
 | **Traylor Bros., Inc.** | Summer 2027 Engineer Intern/Co-op - Underground Construction & Tunneling | Tempe, AZ | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3e2dcf7baf881567cbdd1) |
 | ↳ | Summer 2027 Engineer Intern/Co-op - Underground Construction & Tunneling | Secaucus, NJ | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3dad3f7baf881567cbabd) |
 | **The Beck Group** | Construction - Intern | Tampa, FL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa17ab6dbc0e60e37e11750) |
+| **Smith Seckman Reid, Inc.** | Construction Management Intern | Memphis, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c0b10ffb3d4fea6b6db8) |
 | **Skanska** | Field Engineer I (Heavy Civil Construction) | Queens, New York | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a812a2be51a1e18a241d0f6) |
 | ↳ | Field Engineer I (Heavy Civil Construction) | Seattle, WA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa5d9d1654b2a9424cf575b) |
 | ↳ | Field Engineer I (Heavy Civil Construction) | Bothell, Washington | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad5dd3ee4b94611ab837c64) |
@@ -685,7 +686,6 @@
 | **Valor Contracting** | Construction Intern | West Fargo, ND | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad93a87950ef68d5184f608) |
 | **TMG Construction Corporation** | Construction Engineer | Falls Church, VA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad922aa39284cd5242848df) |
 | **State of Connecticut** | Engineering and Construction Seasonal Worker #261202-5704VR-001 | New Haven, CT | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12ae5259467c9f3c09c199) |
-| **Smith Seckman Reid, Inc.** | Construction Management Intern | Memphis, TN | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa1c0b10ffb3d4fea6b6db8) |
 | **PCL Construction** | Project Engineer Job Details / PCL Construction | Ventura, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af8228b42ae65e2c8f3b06e) |
 | ↳ | Field Engineer Job Details / PCL Construction | Denver, CO | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af8221f4ddfc50167b95cb2) |
 | ↳ | Project Engineer Job Details / PCL Construction | Minneapolis, MN | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6adb92bfc5c64fa3d9cb01f8) |

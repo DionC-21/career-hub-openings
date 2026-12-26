@@ -13,6 +13,7 @@
 | **Subaru of America** | NASI-Body Electrical - Quality Investigation Engineer (Pennsauken, NJ) | Pennsauken, NJ | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b05daa60a025d0ca4ff60ab) |
 | **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | Internship | 2026-12-26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors) |
 | **Saputo Inc.** | Quality Assurance Intern​ | Milwaukee, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd361b372c01f6cd71ee17) |
+| **SWIVEL** | Quality Engineering Intern | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0c1e7ea127c3794698e43) |
 | **STMicroelectronics** | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) |
 | ↳ | Preamp Validation Engineer Intern | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abc25d692b2612ef0f8d499) |
 | **Rittal LLC** | Customer Quality Engineer | Urbana, OH | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad9781767bec1d0d9c86350) |
@@ -29,6 +30,7 @@
 | **GE Vernova** | Quality Assurance Operator – Liquid Penetrant and Magnetic Particle (08A) - 2nd Shift | Greenville, South Carolina | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5a38ea3ac7627fe9002c4c) |
 | **Entegris** | Quality Intern - Summer 2027 | San Luis Obispo, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af6283fa4a5218a07e83d28) |
 | **Charter Steel** | Quality Engineer Intern (Summer 2027) | Shawano, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada94763a69033df225ab28) |
+| **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Internship | 2026-12-26 | [Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) |
 | **Alarm.com** | Quality Engineer I | Tysons, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1357e11d0a5ca530b43347) |
 | **AbbVie** | 2027 Validation Engineer Co-Op (July - Dec) (Undergraduate) | Worcester, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada412d3a69033df22571d1) |
 | **Yardi** | Associate Quality Assurance Engineer | Cleveland, OH | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad90717e4b94611ab851eab) |
@@ -786,7 +788,6 @@
 | **Charles River Laboratories** | Quality Assurance Auditor I | Shrewsbury, MA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af861d34ddfc50167b97971) |
 | **BAE Systems, Inc.** | Quality Engineer I | Westminster, CO | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b173062cdbb1ec8fa4ac79b) |
 | **Zekelman Industries** | Intern, Quality Engineer | Warren, OH | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd42b64ac55253f5d5c517) |
-| **SWIVEL** | Quality Engineering Intern | San Antonio, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa0c1e7ea127c3794698e43) |
 | **Pilgrim's** | HACTHERY - QUALITY ASSURANCE MONITOR | Sumter, SC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b14529e19a2251d9057ff7d) |
 | **Parker Hannifin** | Intern Quality | Naples, Florida | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af73b49c7349029d709361d) |
 | **Mortenson** | Energy Storage-Quality Engineer I and II | Minnesota | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abf27104ac55253f5d64537) |
@@ -1505,4 +1506,3 @@
 | **Kenworth Truck Co.** | Quality Intern Job Details / PACCAR | Chillicothe, OH | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aeeacd78022f8ddd319b367) |
 | **Invio Automation** | Process Quality Engineering Intern | Webster, NY | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aede9825c81f621d310f575) |
 | **Hydranautics - A Nitto Group Company** | Quality Assurance Specialist I Job Details / Nitto Denko Corp. | Cincinnati, OH | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee05b7caf8e660b87d9ac1) |
-| **Hamilton Beach Brands Inc.** | Quality Engineering Intern | Glen Allen, VA | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee271ebd2f33eea72d847e) |

@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,286 postings from 90 to 180 days ago. Many of these have closed.
+1,287 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Freddie Mac** | Forward Deployed Software Engineer - Intel | Washington, D.C. | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a58c8e9686b4755d1e0c420) |
+| **Freddie Mac** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C. | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a5544be268af95237bea633) |
+| ↳ | Forward Deployed Software Engineer - Intel | Washington, D.C. | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a58c8e9686b4755d1e0c420) |
 | ↳ | Forward Deployed Software Engineer, New Grad - US Government | Washington, D.C. | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a5ade9e4da96a42cfd97a98) |
 | **FlightSafety International** | Platform Solutions Engineer NCG (EE) | Cary, NC | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac74582744463a18c9314cd) |
 | **Ericsson** | Integration Engineer (Entry Level) | Plano, TX | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7b05ffe8f33a85d4fca96) |

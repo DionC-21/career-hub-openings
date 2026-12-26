@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Toyota Material Handling** | Production Engineer | Columbus, IN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada4d0f4c3adc437cecb7c6) |
+| **SWIVEL** | DevOps Intern | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0bcaaea127c3794698cc9) |
 | **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a4298466c326942b4e835ad) |
 | ↳ | Software Engineer, New Grad - Production Infrastructure | Washington, D.C. | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7) |
 | ↳ | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86) |
@@ -478,7 +479,6 @@
 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - East | Herndon, VA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7c323487034fbf7631576) |
 | **Acuity, Inc.** | Systems Administrator - T1 | Denver, CO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adb77cf5dc7953215a32cbf) |
 | **Trace Systems Inc.** | Network Engineer I (JRSS) | Scott AFB, Illinois | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6a423d56adab21425e9fcf3b) |
-| **SWIVEL** | DevOps Intern | San Antonio, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0bcaaea127c3794698cc9) |
 | **SWBC** | DevOps Intern | San Antonio, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0848fdbc0e60e37e0e2f6) |
 | **STC, an Arcfield Company** | CANES Network Engineer | Newport, RI | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12e42264a918e3999f5f99) |
 | **Rochester Regional Health** | Platform Engineer - Associate | United States | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12e88c27e95e21ac714d85) |

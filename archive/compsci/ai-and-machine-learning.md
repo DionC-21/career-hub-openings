@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Symbotic** | Intern - Physical AI Engineering | Wilmington, MA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b184e11cba916cb1a635d4a) |
+| **Seattle Children's** | Research Scientist I - Heczey Lab | Seattle, WA | Research | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1c4dd949b4975ff6bde258) |
 | **Rivian** | Software Engineering Intern - AI Platform, Autonomy (Summer 2027) | Palo Alto, CA | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b0087bf0f536e0ba7274be4) |
 | ↳ | Early Career - AI Platform, Autonomy | Palo Alto, CA | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b00befa89d8ca1e84959354) |
 | **Qualcomm** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6afcd3682ac165125e4ccfb3) |
@@ -534,7 +536,6 @@
 | **Oak Ridge Institute for Science and Education** | USDA-ARS Computational Biology & Machine Learning for Avian Influenza Surveillance | Gainesville, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131008593d8542eff53cee) |
 | **National Grid** | Network Development Engineer, ML Nework Engineering | Seattle, WA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6a6a5e1a48355b3f12bf0912) |
 | **NVIDIA** | Agentic AI Engineer Intern - Summer 2027 | Canada; Santa Clara, CA; United States | Internship | 2026-12-04 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
-| ↳ | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Santa Clara, CA | Research | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ae56a79d7424a2a828ed2eb) |
 | **Microsoft** | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA; Hillsboro, OR | Research | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
 | **Micron Technology** | Intern - SMAI Probe AI Engineer | Boise, ID | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad7d1ea52aa6152bb69fbff) |
 | **Meta** | Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD) | Menlo Park, CA | Research | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aceab2c680c80c8753be2b3) |
@@ -3005,4 +3006,3 @@
 | **Genentech** | Machine Learning Engineer (AI Enablement) | South San Francisco, CA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae242a4de23f466ec8c4858) |
 | **FormFactor Inc.** | Electrical Design Automation Intern – AI & EDA Automation | Livermore, CA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae276751f9d9308370b251b) |
 | **FieldAI** | Robotics Research, Embodied AI Intern (Spring & Summer 2027) | Irvine, CA | Research | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6acecfdd680c80c8753becac) |
-| **EY** | Government and Infrastructure - AI & Data - Data Scientist - Top Secret Clearance | McLean, VA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ac4486f0e027c0f3b3aa67e) |

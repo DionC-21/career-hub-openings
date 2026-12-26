@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-472 postings from 90 to 180 days ago. Many of these have closed.
+471 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -472,9 +472,8 @@
 | **Amazon** | Data Engineer I, SSD/ R2L Infrastructure | Bellevue, WA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43ec72b156014e414bac7f) |
 | **Walker Consultants** | Data Platform Engineer | Chicago, IL | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dfde6faf7560609685e7) |
 | **UnitedHealth Group** | Data Engineer - 2373625 | Eden Prairie, Minnesota | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a46c7cf0dd56c76cc2fadb9) |
-| **TikTok** | Data Engineer Intern (Data Platform - Global Live) - 2026 Start (MS) | San Jose, CA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a301debeace377055eb4745) |
 | **Tesla** | Internship, Data Engineer, Applications Engineering (Fall 2026) | Fremont, CA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a432ffcb0f2553559ece9bd) |
 | **Small Business Consulting Corporation (SBCC)** | Data Engineer AMC Level One | 10 Seibert Road, Scott Air Force Base, IL, USA, 62225 | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d6b86faf756060968317) |
 | **Desert Financial Credit Union** | Database Developer Intern | Phoenix, AZ, USA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42e20a6a9c2774b3fa7b58) |
-| **CBTS** | Junior Data Engineer - DataStage ETL (Only W2) | Cincinnati, OH | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42bc5f1cc9cc2b12feca6e) |
-| ↳ | Junior Data Engineer (Only W2) | Cincinnati, OH | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d547a5e15b106837a5ae) |
+| **CBTS** | Junior Data Engineer (Only W2) | Cincinnati, OH | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d547a5e15b106837a5ae) |
+| ↳ | Junior Data Engineer - DataStage ETL (Only W2) | Cincinnati, OH | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42bc5f1cc9cc2b12feca6e) |

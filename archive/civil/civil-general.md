@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-2,243 postings from 90 to 180 days ago. Many of these have closed.
+2,242 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -2242,7 +2242,6 @@
 | **CDM Smith** | Civil Engineer 1 | Cincinnati, Ohio | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a423cf3ff87fd527f983a62) |
 | **Wilson & Company, Inc., Engineers and Architects** | Civil Engineering in Training | Salt Lake City, UT | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a3c6ce2d261407de97fda84) |
 | **WSP in the U.S.** | Junior Civil Technologist | 9, 4905 - 48 Street, Yellowknife, NT, X1A 3S3, CA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a429383ff87fd527f984b23) |
-| **RESPEC** | Student Engineering Intern - Civil | Fort Myers, FL, USA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4251c26faf756060966940) |
 | **Langan Engineering & Environmental Services** | Civil Engineer | Chicago, IL | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/69271f5fd47de4798ecda1a8) |
 | **HDR** | Civil Site EIT / Engineer | Arlington, VA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/69881a818da7a612046332d1) |
 | **H2M architects + engineers** | Staff Civil Engineer | Wall Township, NJ, USA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42bff21cc9cc2b12fecb52) |

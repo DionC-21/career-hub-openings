@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **StudentNest Inc.** | Python, Java Coding Trainer | Stockton, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c3dbc959ce4f699bfa825) |
 | **SpaceX** | Software Engineer New Grad - Software | Hawthorne, CA | Entry-level job | 2026-12-11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002) |
 | ↳ | New Graduate Engineer, Software (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c8738f37a0e9d31bf7e74) |
 | **Space Kinetic Corp.** | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c2127ca2a1f46a5943280) |
@@ -3005,4 +3006,3 @@
 | ↳ | Software Engineer - Early Career | King of Prussia, PA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae25698eb7e8f715a60cc63) |
 | ↳ | Software Engineer - Early Career | Marietta, GA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad7f8ea52aa6152bb6a177f) |
 | ↳ | Software Engineer Asc - Early Career | King of Prussia, PA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad15cb3ae21edea94fd5c59) |
-| ↳ | Software Engineer - Early Career | Huntsville, AL | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad5c286cfd70948fba47206) |

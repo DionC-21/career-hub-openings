@@ -381,8 +381,8 @@
 | ↳ | RF Radhaz Survey Engineer | Dahlgren, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/69825888348f733a5c352858) |
 | ↳ | Junior RF Engineer | Dahlgren, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a0d2c0aa235d749afa9400d) |
 | **Zebra Technologies** | RF Engineer I | Holtsville, New York, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a1dd725b524ae49285a8eb3) |
-| **SkyGig** | RFIC Design Engineer Intern | San Jose, California | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a348e601232144fb1560984) |
-| ↳ | RFIC Design Intern | San Jose, California | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d69c6faf756060968309) |
+| **SkyGig** | RFIC Design Intern | San Jose, California | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d69c6faf756060968309) |
+| ↳ | RFIC Design Engineer Intern | San Jose, California | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a348e601232144fb1560984) |
 | **Raytheon Australia** | Raytheon Full-time RF/Microwave Antenna Electrical Engineer I (Onsite) | El Segundo, CA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4295506a9c2774b3fa67af) |
 | ↳ | 2026 Fulltime- RF Electrical Engineer I- Onsite | Tewksbury, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4285f56a9c2774b3fa6527) |
 | ↳ | Raytheon Full Time 2026 - RF Antenna and Radome Engineer I | Tucson, AZ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42848f6a9c2774b3fa6478) |

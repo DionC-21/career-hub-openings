@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-369 postings from the last 90 days, newest first. Updated 2026-12-26.
+371 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
+| ↳ | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
 | **QinetiQ** | Graduate Mission Systems Engineer | Malvern, UK; Lincolnshire, UK | Entry-level job | 2026-12-26 | [Apply](https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors) |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
 | **Boeing** | Satellite Systems Engineer (Associate) | CO | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b22da5d1088b4cc18e4483d) |

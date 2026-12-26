@@ -98,6 +98,7 @@
 | **Ilitch Companies** | Intern, Developer IT | Detroit, MI | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ac916fa9450e2fd07be1a) |
 | **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Entry-level job | 2026-12-21 | [Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0) |
 | **Formlabs** | Production Support Engineer - Austin, TX | Austin, TX | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b297c50b389ac6326acd913) |
+| **City of Mountain View** | Information Technology Intern - GIS | Mountain View, CA | Internship | 2026-12-21 | [Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
 | **CATHEXIS** | Junior Systems Analyst | Arlington, VA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b292b2a14df4cb6e63cee02) |
 | **AutoRABIT** | Customer Support Engineer | United States | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29b6d08adab3bec561854a) |
 | **Arzana** | Forward Deployed Engineer | New York, NY | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2970c66b78cb638371195f) |
@@ -1505,4 +1506,3 @@
 | **INVAR Technologies Inc.** | System Support Engineer (IT / Desktop Support) – Hybrid | Jersey City, NJ | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7d4e351a1b3e4219eed5e) |
 | **Horrocks** | Platform Solutions Engineer NCG (EE) | Cary, NC | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac74582744463a18c9314cd) |
 | **HDR** | Platform Solutions Engineer NCG (EE) | Cary, NC | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac74582744463a18c9314cd) |
-| **Freddie Mac** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C. | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a5544be268af95237bea633) |

@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Zekelman Industries** | MEP Designer Intern | Troy, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd409b064da25272dfc4b0) |
+| **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa181a82f936e4a53dabf97) |
 | **PM Group** | Plumbing & Fire Protection Engineering Co-op, For Drexel University Students - Spring/Summer 2027 Cycle | Conshohocken, PA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada7aaf3a69033df2259bd5) |
 | **Mitsubishi Electric Research Laboratories** | Research Intern - AI-Aided Fluid Modeling and Engineering Design | Cambridge, MA | Research | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply) |
 | **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
@@ -205,7 +206,6 @@
 | **Anduril Industries** | Thermal Engineer, Hypersonic Air Vehicles | Costa Mesa, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a8a08ac25fc4e7ae3db42f8) |
 | **ASML** | Internship - Thermal design | San Jose, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17071d846376c5e53c7793) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6afd1a40d96a0d1196c72f7f) |
-| ↳ | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa181a82f936e4a53dabf97) |
 | **Vertiv** | Mechanical/Thermal Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a85ed2a2f4f0014cae26fec) |
 | **Tesla** | Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027) | Palo Alto, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1609729f42096f7bd8c403) |
 | **Mortenson** | MEP Project Engineer I | Rayville, LA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/69a0eb1481476f6176bb46a2) |

@@ -8,12 +8,15 @@
 | --- | --- | --- | --- | --- | --- |
 | **Yazaki North America** | Cyber Security Intern | Canton, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135e018871bada0e282334) |
 | **Transaction Network Services (TNS)** | Application Security Analyst I | Virginia | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa37ba06b9ea4538f928b8f) |
+| **Paylocity** | Associate Security Engineer Response Automation | United States | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13656a19a2251d9057d418) |
 | **Origin Bank** | Cybersecurity Intern | Ruston, LA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b23b2df155d4348d2e29c3e) |
 | **Oceaneering** | IT Security Architecture Intern | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd791e0e027c0f3b395de0) |
 | ↳ | IT/OT CyberSecurity Intern | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abe74704ac55253f5d60992) |
 | **Nissan Motor Corporation** | Cyber Security Intern - Summer 2027 - Smyrna, TN | Smyrna, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada2e48950ef68d51854b71) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Product Security Engineer) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa16835500b01124c77c797) |
+| ↳ | Summer Associate Internship (Identity & Access Management) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c1) |
 | ↳ | Summer Associate Internship (Security Automation) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa16317500b01124c77c6bc) |
+| ↳ | Summer Associate Internship (Information Security Analyst) | Vienna, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1631b0ffb3d4fea6b481d) |
 | **Microsoft** | Research Intern - Cryptography | Redmond, WA | Research | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fd40d241a73c892d44b8e) |
 | **MANTECH** | Acquisition Program Security Analyst | Quantico, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2adee00f76006e96e0d50b) |
 | **Lindsay Corporation** | Cybersecurity Intern | Omaha, Nebraska | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13291227e95e21ac717a7b) |
@@ -469,8 +472,6 @@
 | ↳ | Cybersecurity Intern - Lumbee River EMC | Pembroke, NC | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13318227e95e21ac717f4f) |
 | ↳ | Cybersecurity Intern | Raleigh, NC | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13317427e95e21ac717f4a) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Zero Trust Information Security Analyst) | Vienna, VA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa168552f936e4a53dab854) |
-| ↳ | Summer Associate Internship (Identity & Access Management) | Vienna, VA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c1) |
-| ↳ | Summer Associate Internship (Information Security Analyst) | Vienna, VA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa1631b0ffb3d4fea6b481d) |
 | **Lindsay Corporation** | Cybersecurity Intern | Omaha, NE | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12fd0c7a4d7d5d6e91b363) |
 | **Frost** | College Intern - Security Analyst | San Antonio, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13530c1d0a5ca530b43098) |
 | **Early Warning** | Identity & Access Management (IAM) Engineer I | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12feb28871bada0e27e548) |
@@ -487,7 +488,6 @@
 | **ServiceNow** | Product Security Intern | San Diego, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b119540a7230599b17d920a) |
 | ↳ | Information Security Analyst Intern | San Diego, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b119536ffcc4a68edc4f4b6) |
 | **Quantum Sky** | Defensive Cyber Analyst | Colorado Springs, CO | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11b32c1ea92104b5f84cb4) |
-| **Paylocity** | Associate Security Engineer Response Automation | United States | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1394cb77e3753873e1eebf) |
 | **Northrop Grumman** | 2027 Cyber Systems Engineer Intern-Tampa FL | Tampa, FL | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1052c00e58d1ef57a415a3) |
 | ↳ | Associate Industrial Security Analyst - 19764 | Roy, UT | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ada5437950ef68d518563ad) |
 | **Naval Nuclear Laboratory (FMP)** | Cybersecurity Analyst, Associate (Entry Level) | West Mifflin, PA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b0de054621caf01dbd9f636) |

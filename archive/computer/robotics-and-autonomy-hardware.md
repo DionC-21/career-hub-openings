@@ -171,8 +171,8 @@
 | **Anyware Robotics** | Mechatronics Intern - Hardware & Supply Chain (2026 Fall) | Fremont, CA | Internship | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a5980ee63a8f619507c2ae1) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - AL - Bessemer - 975 Powder Plant Rd of America | Internship | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a5a39813ac7627fe9002c74) |
 | ↳ | Mechatronics & Robotics Apprentice | Akron, Ohio, USA | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a5e79c667b2850e77df15fd) |
-| **Amazon** | Robotics Systems Engineer, Tech Deployment | Austin, Texas, USA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/69f90431db88714bcdfbd0e2) |
-| ↳ | Robotics Systems Engineer I, Tech Deployment | Nashville, Tennessee, USA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a3434a1ce501060b5ceff61) |
+| **Amazon** | Robotics Systems Engineer I, Tech Deployment | Nashville, Tennessee, USA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a3434a1ce501060b5ceff61) |
+| ↳ | Robotics Systems Engineer, Tech Deployment | Austin, Texas, USA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/69f90431db88714bcdfbd0e2) |
 | ↳ | Mechatronic Apprentice I | Dallas, Texas, USA | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a54f21e4119652ff3862539) |
 | ↳ | Mechatronic Apprentice I | Cleburne, TX | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a5546c0ae07d60a8d010219) |
 | ↳ | Mechatronic Apprentice I | Las Vegas, NV | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a575f2c10c4d945d864de16) |
@@ -237,12 +237,12 @@
 | **Anyware Robotics** | Mechatronic Intern | Fremont, CA | Internship | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a4b4a036189f64e437ee979) |
 | **Magna International** | Mechatronics Engineering Co-op | Newmarket, Ontario, CA | Internship | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a2962ab0c4972328e7e311a) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Johnston, RI of America | Internship | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4826043dbab558e29ac20f) |
-| **Amazon** | Robotics Systems Engineer, Tech Deployment | North Reading, Massachusetts, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f9042d582f810f9c8cfc6e) |
+| **Amazon** | Robotics Systems Engineer, Tech Deployment | Nashville, Tennessee, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f90429b1fc847fc1aea3d6) |
 | ↳ | Robotics Systems Engineer I, Tech Deployment | Bellevue, Washington, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a34a531f6b55d12c791d9c2) |
-| ↳ | Robotics Systems Engineer, Tech Deployment | Seattle, Washington, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f90429a3d34b4f76f5f8fd) |
-| ↳ | Robotics Systems Engineer, Tech Deployment | Nashville, Tennessee, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f90429b1fc847fc1aea3d6) |
-| ↳ | Robotics Systems Engineer, Tech Deployment | Bellevue, Washington, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f9042d0b36ff035475c829) |
 | ↳ | Robotics Systems Engineer, Tech Deployment | Westboro, Wisconsin, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f90431db88714bcdfbd0e3) |
+| ↳ | Robotics Systems Engineer, Tech Deployment | Bellevue, Washington, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f9042d0b36ff035475c829) |
+| ↳ | Robotics Systems Engineer, Tech Deployment | Seattle, Washington, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f90429a3d34b4f76f5f8fd) |
+| ↳ | Robotics Systems Engineer, Tech Deployment | North Reading, Massachusetts, USA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/69f9042d582f810f9c8cfc6e) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - CA - Rialto - 1568 N LINDEN AVE of America | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a527b418576ec69c014c266) |
 | **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |
 | ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |

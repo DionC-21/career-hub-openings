@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-404 postings from the last 90 days, newest first. Updated 2026-12-26.
+405 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **Solid Power, Inc.** | Materials Engineer I | Thornton, CO | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afe2a658cffea7c97c90f11) |
 | **Microsoft** | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | Research | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fd2dc4eb7c84abdda9f26) |
 | **Hydromenta Systems** | Material Engineering Intern | Atlanta, GA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fc68f253dbcd7bb022f76) |
+| **Doncasters Group** | Metallurgist I 2027 Engineering Development Program | Groton, CT | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b302a2c2b2cc6cccfe76550) |
 | **BAE Systems** | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Iowa | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1ce8d500b01124c77f2a4) |
 | **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7d012c7349029d7098b61) |
 | **Vortexion Labs** | Materials Engineering Intern | Milwaukee, WI | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2ec9ffa1c613142a3b24c6) |

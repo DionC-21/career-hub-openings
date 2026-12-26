@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-200 postings from 90 to 180 days ago. Many of these have closed.
+202 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -14,6 +14,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Charles Schwab** | Model Risk Governance & Validation Intern | Southlake, TX | Internship | 2026-09-25 | [Apply](https://career-schwab.icims.com/jobs/126262/job?mobile=true&needsRedirect=false) |
 | **Synchrony Financial** | Digital Technology Center Intern | Stamford, CT | Internship | 2026-09-24 | [Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661) |
 | **Skyworks** | Agentic Mixed-Signal Verification Platform Co-op | United States | Internship | 2026-09-24 | [Apply](https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors) |
+| **People, Technology and Processes** | GIS Analyst | White Sands Missile Range, NM | Entry-level job | 2026-09-24 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113) |
 | **West Bend Insurance** | Data Solution Engineer Intern | Madison, WI; West Bend, WI | Internship | 2026-09-23 | [Apply](https://careers-thesilverlining.icims.com/jobs/3786/job?mobile=true&needsRedirect=false) |
 | **Vanasse Hangen Brustlin** | Transportation Safety Analyst | Washington, DC; Raleigh, NC; Charlotte, NC | Entry-level job | 2026-09-23 | [Apply](https://careers-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false) |
 | **Pramaana Labs** | Research Intern | Palo Alto, CA; Bengaluru, Karnataka, India | Research | 2026-09-23 | [Apply](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true) |
@@ -33,6 +34,7 @@ The title of these roles does not name the field, so read the posting before you
 | **InterSystems** | Technical Graduate | Edinburgh, UK; Windsor, UK | Entry-level job | 2026-09-21 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/7998006003) |
 | **AeroVironment** | Autonomy & Robotics Engineer Intern | Moorpark, CA | Internship | 2026-09-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551) |
 | **The Brattle Group** | Energy Analyst Intern - Economics | Boston, MA | Internship | 2026-09-18 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) |
+| **City of Panama City Beach** | GIS Intern | Panama City Beach, FL | Internship | 2026-09-18 | [Apply](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) |
 | **onsemi** | Data and Visualization Intern | Hopewell Junction, NY | Internship | 2026-09-17 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506638) |
 | **Waymo** | Conflict Behavior Intern - MS/PhD | Mountain View, CA | Internship | 2026-09-17 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8210138) |
 | **Vanguard** | Co-op - Multiple Teams | Dallas, TX | Internship | 2026-09-17 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/DallasFt-Worth-TX/XMLNAME-2027-Spring-Summer-Co-op-Opportunities---Dallas_182410) |

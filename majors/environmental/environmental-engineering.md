@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-621 postings from the last 90 days, newest first. Updated 2026-12-26.
+622 postings from the last 90 days, newest first. Updated 2026-12-26.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Waupaca Foundry** | Environmental (Internship-Summer 2027) | Waupaca, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12ab9859467c9f3c09c0ed) |
 | **STERIS** | Health, Safety & Environmental Intern - Summer 2027 | Mentor, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13261c593d8542eff54bbf) |
+| **Los Alamos National Laboratory** | Post-baccalaureate Student Intern - Environmental Stewardship | Los Alamos, NM | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13d2b605340fd786c51698) |
 | **HDR** | Industrial Environmental Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1868b0ffb3d4fea6b522c) |
 | **Granite Construction** | Environmental Engineer I | Anchorage, AK | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13670fb9c61e97cf3cff02) |
 | **Burns & McDonnell** | Right of Way Intern - Environmental Services, Stakeholder Management Services (Akron) | Akron, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1e2363272060a8e3f2a3b) |
