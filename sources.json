@@ -1,0 +1,7 @@
+{
+  "_note": "Company boards for --live. ats is greenhouse, lever, smartrecruiters or workday. For workday, id is tenant|wdN|site, read off the careers URL: https://TENANT.wdN.myworkdayjobs.com/SITE. Firms on iCIMS or SuccessFactors (Kimley-Horn, Dewberry, CHA, Kiewit) have no public JSON feed; they are covered through the GitHub lists instead.",
+  "companies": [
+    {"name": "TKDA", "ats": "lever", "id": "tkda"},
+    {"name": "Foth", "ats": "lever", "id": "foth"}
+  ]
+}
