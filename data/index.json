@@ -2,8 +2,8 @@
  "updated": "2026-12-27",
  "majors": {
   "Mechanical": {
-   "kept": 1121,
-   "found": 4726
+   "kept": 1154,
+   "found": 4737
   },
   "Biomedical": {
    "kept": 88,
@@ -14,28 +14,28 @@
    "found": 520
   },
   "Civil": {
-   "kept": 1084,
+   "kept": 1086,
    "found": 4246
   },
   "Computer": {
-   "kept": 1200,
-   "found": 8589
+   "kept": 1235,
+   "found": 8728
   },
   "Computer Science": {
-   "kept": 1200,
-   "found": 7358
+   "kept": 1235,
+   "found": 7481
   },
   "Electrical": {
-   "kept": 1121,
-   "found": 3366
+   "kept": 1156,
+   "found": 3384
   },
   "Environmental": {
    "kept": 1096,
    "found": 1555
   },
   "Industrial": {
-   "kept": 1092,
-   "found": 3333
+   "kept": 1101,
+   "found": 3337
   }
  }
 }

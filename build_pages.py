@@ -145,6 +145,7 @@ def main():
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
               "| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |",
+              "| `ai_companies.json` | AI companies the hub always keeps, with their majors, careers page and job board. Add a line to add a company. |",
               "| `sources.json` | Job boards of companies the public lists miss (Oura, Reddit, Discord, Wisk). Read with `--live`. |",
               "| `watchlist.json`, `check_watchlist.py` | Well-known employers by field, and the check that writes `MISSING.md`. |",
               "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]

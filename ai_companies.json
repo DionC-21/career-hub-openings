@@ -1,0 +1,537 @@
+{
+ "_note": "AI companies the hub always keeps. majors: hub majors that see it; a posting under any other major is treated as mislabeled and dropped. careers: opened from the company's own card. note: shown on the card. also: other spellings. board: read directly with --live (see sources.json for the kinds).",
+ "skip_titles": "campus undergraduate",
+ "companies": [
+  {
+   "name": "Anthropic",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/anthropic",
+   "note": "No regular internships. The Fellows Program is the student route: paid, about four months and full time, so plan around classes",
+   "board": {
+    "ats": "greenhouse",
+    "id": "anthropic"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://openai.com/careers/emerging-talent",
+   "note": "Lists internships, a research residency and early-career roles. No 2027 internship was posted as of December 23, 2026",
+   "board": {
+    "ats": "ashby",
+    "id": "openai"
+   }
+  },
+  {
+   "name": "Google DeepMind",
+   "also": [
+    "DeepMind"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://deepmind.google/careers/internships/",
+   "note": "The Student Researcher Program takes enrolled bachelor's, master's and PhD students for 12 to 24 weeks, in person",
+   "board": null
+  },
+  {
+   "name": "xAI",
+   "also": [
+    "x.ai"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Civil"
+   ],
+   "careers": "https://job-boards.greenhouse.io/xai",
+   "note": "Has offered engineering internships before, including mechanical and electrical ones in Memphis",
+   "board": {
+    "ats": "greenhouse",
+    "id": "xai"
+   }
+  },
+  {
+   "name": "Mistral AI",
+   "also": [
+    "Mistral"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/mistral.ai",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "mistral.ai"
+   }
+  },
+  {
+   "name": "Cohere",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/cohere",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "cohere"
+   }
+  },
+  {
+   "name": "Perplexity",
+   "also": [
+    "Perplexity AI"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/perplexity",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "perplexity"
+   }
+  },
+  {
+   "name": "Scale AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/scaleai",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "scaleai"
+   }
+  },
+  {
+   "name": "Databricks",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://www.databricks.com/company/careers/university-recruiting",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "databricks"
+   }
+  },
+  {
+   "name": "Together AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/togetherai",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "togetherai"
+   }
+  },
+  {
+   "name": "ElevenLabs",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/elevenlabs",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "elevenlabs"
+   }
+  },
+  {
+   "name": "Cursor",
+   "also": [
+    "Anysphere"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/cursor",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "cursor"
+   }
+  },
+  {
+   "name": "Replit",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/replit",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "replit"
+   }
+  },
+  {
+   "name": "Ai2",
+   "also": [
+    "The Allen Institute for AI",
+    "Allen Institute for AI"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/thealleninstitute",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "thealleninstitute"
+   }
+  },
+  {
+   "name": "Cerebras",
+   "also": [
+    "Cerebras Systems"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical"
+   ],
+   "careers": "https://jobs.ashbyhq.com/cerebras",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "cerebras"
+   }
+  },
+  {
+   "name": "Tenstorrent",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical"
+   ],
+   "careers": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+   "note": "Its board for university students",
+   "board": {
+    "ats": "greenhouse",
+    "id": "tenstorrentuniversity"
+   }
+  },
+  {
+   "name": "CoreWeave",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://coreweave.com/careers",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "coreweave"
+   }
+  },
+  {
+   "name": "Lambda",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical"
+   ],
+   "careers": "https://jobs.ashbyhq.com/lambda",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "lambda"
+   }
+  },
+  {
+   "name": "Crusoe",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Civil"
+   ],
+   "careers": "https://jobs.ashbyhq.com/crusoe",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "crusoe"
+   }
+  },
+  {
+   "name": "Physical Intelligence",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://jobs.ashbyhq.com/physicalintelligence",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "physicalintelligence"
+   }
+  },
+  {
+   "name": "Figure",
+   "also": [
+    "Figure AI"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Industrial"
+   ],
+   "careers": "https://job-boards.greenhouse.io/figureai",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "figureai"
+   }
+  },
+  {
+   "name": "Skild AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://job-boards.greenhouse.io/skildai-careers",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "skildai-careers"
+   }
+  },
+  {
+   "name": "Waymo",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Industrial"
+   ],
+   "careers": "https://careers.withwaymo.com",
+   "note": "",
+   "board": null
+  },
+  {
+   "name": "Shield AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Industrial"
+   ],
+   "careers": "https://jobs.lever.co/shieldai",
+   "note": "",
+   "board": {
+    "ats": "lever",
+    "id": "shieldai"
+   }
+  },
+  {
+   "name": "Palantir",
+   "also": [
+    "Palantir Technologies"
+   ],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.lever.co/palantir",
+   "note": "",
+   "board": {
+    "ats": "lever",
+    "id": "palantir"
+   }
+  },
+  {
+   "name": "Glean",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/gleanwork",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "gleanwork"
+   }
+  },
+  {
+   "name": "Harvey",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/harvey",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "harvey"
+   }
+  },
+  {
+   "name": "Sierra",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/sierra",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "sierra"
+   }
+  },
+  {
+   "name": "Decagon",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/decagon",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "decagon"
+   }
+  },
+  {
+   "name": "Abridge",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/abridge",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "abridge"
+   }
+  },
+  {
+   "name": "Baseten",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/baseten",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "baseten"
+   }
+  },
+  {
+   "name": "Fireworks AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/fireworks",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "fireworks"
+   }
+  },
+  {
+   "name": "Modal",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/modal",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "modal"
+   }
+  },
+  {
+   "name": "Liquid AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://jobs.ashbyhq.com/liquid-ai",
+   "note": "",
+   "board": {
+    "ats": "ashby",
+    "id": "liquid-ai"
+   }
+  },
+  {
+   "name": "Snorkel AI",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science"
+   ],
+   "careers": "https://job-boards.greenhouse.io/snorkelai",
+   "note": "",
+   "board": {
+    "ats": "greenhouse",
+    "id": "snorkelai"
+   }
+  }
+ ]
+}

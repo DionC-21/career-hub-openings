@@ -29,7 +29,7 @@ To run it daily for free, put it in a GitHub Actions workflow on a cron schedule
 and commit `out/` back to the repo.
 
 Tested: the two GitHub sources (Simplify, Jobright), on 2026-12-26.
-Not yet run against live servers: greenhouse, lever, smartrecruiters, workday, usajobs.
+Not yet run against live servers: greenhouse, ashby, lever, smartrecruiters, workday, usajobs.
 
 Chemical results carry a `confidence` column. `high` means the title names a
 chemical field or the employer is in a process industry. `check` means a bare

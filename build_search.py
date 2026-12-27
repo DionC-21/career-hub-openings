@@ -10,7 +10,7 @@ import json
 import pathlib
 import shutil
 
-from build_feed import HUB, hubs_for, kind_for, paths_for
+from build_feed import AI, HUB, PAGE, ai_company, hubs_for, kind_for, mislabeled, page_row, paths_for
 
 HERE = pathlib.Path(__file__).parent
 OPEN_DAYS = 90
@@ -40,15 +40,24 @@ def main():
             if not name:
                 continue
             kind = kind_for(r)
+            ai = ai_company(name)
+            name = ai["name"] if ai else name
+            hubs = [h for h in hubs_for(src, r["title"]) if not mislabeled(ai, h, r["title"])]
+            if not hubs:
+                continue
             co = by_co.setdefault(name.lower(), {"name": name, "rows": {}})
             item = co["rows"].setdefault(r["url"], {"t": r["title"][:120], "l": (r.get("location") or "")[:80], "u": r["url"],
                                                     "p": r["posted"], "k": kind, "m": [], "x": []})
-            for hub in hubs_for(src, r["title"]):
+            for hub in hubs:
                 if hub not in item["m"]:
                     item["m"].append(hub)
             for p in paths_for(src, str(r.get("subfield", "")).lower(), kind, r["title"], name):
                 if p not in item["x"] and len(item["x"]) < 4:
                     item["x"].append(p)
+    for c in AI["companies"]:               # every AI company can be found, even with nothing open
+        r = page_row(c, today.isoformat())
+        co = by_co.setdefault(c["name"].lower(), {"name": c["name"], "rows": {}})
+        co["rows"][r["u"]] = {**{k: r[k] for k in "tlupkxn"}, "m": c["majors"]}
     out = HERE / "data"
     shutil.rmtree(out / "co", ignore_errors=True)
     (out / "co").mkdir(parents=True, exist_ok=True)
@@ -56,7 +65,7 @@ def main():
     for co in by_co.values():
         rows = sorted(co["rows"].values(), key=lambda r: r["p"], reverse=True)
         majors = sorted({m for r in rows for m in r["m"]})
-        names.append([co["name"], len(rows), majors])
+        names.append([co["name"], sum(r["k"] != PAGE for r in rows), majors])
         kept, used = [], {}
         for r in rows:
             group = "Internship" if r["k"] == "Co-op" else r["k"]

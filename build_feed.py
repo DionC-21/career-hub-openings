@@ -2,7 +2,7 @@
 
 One file per hub major in data/ (ComputerScience.json for Computer Science): only postings the scraper is sure about, from the
 last 30 days, newest first, trimmed to MAX_ROWS so the hub stays fast.
-Row keys: t title, c company, l location, u link, p posted (YYYY-MM-DD),
+Row keys: n note, d days to keep it (AI companies), t title, c company, l location, u link, p posted (YYYY-MM-DD),
 k kind (Internship, Co-op, New grad, Research), s subfield, x career paths.
 """
 import datetime as dt
@@ -117,6 +117,13 @@ CS_PATHS = ["Software", "AI and machine learning", "Data and analytics", "Cybers
 HARDWARE = re.compile(r"embedded|firmware|microcontroller|\brtos\b|device driver|\bbsp\b|\bfpga|\basics?\b|\brtl\b|verilog|\bvlsi|silicon|\bchips?\b"
                       r"|\bsoc\b(?! analyst)|hardware|\bpcb\b|digital design|design verification|semiconductor|circuit|electronic|electrical|mechanical"
                       r"|computer engineer|computer architect|robotics engineer|mechatronic|\bphotonic|\bantenna|\brf\b|manufactur|\blab technician", re.I)
+# AI companies (ai_companies.json). They post few student roles, so the newest-first cut would push them out of the big list.
+# Their postings are kept for AI_DAYS, up to AI_EACH for each company, and each company also gets a card that opens its careers page.
+AI = json.loads((HERE / "ai_companies.json").read_text())
+AI_DAYS, AI_EACH = 90, 8
+AI_BY_NAME = {n.lower(): c for c in AI["companies"] for n in [c["name"], *c["also"]]}
+AI_SKIP = re.compile(AI["skip_titles"], re.I)
+PAGE = "Careers page"
 SPACE = re.compile(r"space|launch|rocket|satellite|orbital|aero|aircraft|aviation|missile|avionic|flight", re.I)
 AUTO_RE = re.compile(AUTO + r"|powertrain|chassis|vehicle dynamics|\bev\b|electric vehicle|drivetrain", re.I)
 KEY_RE = {hub: {path: re.compile(rx, re.I) for path, rx in table.items()} for hub, table in KEYWORDS.items()}
@@ -161,7 +168,32 @@ def paths_in(hub, paths):
     return ([p for p in paths if p in CS_PATHS] or ["Software"]) if hub == CS else paths
 
 
+def ai_company(name):
+    return AI_BY_NAME.get(str(name or "").strip().lower())
+
+
+def mislabeled(company, hub, title):
+    """The public lists sometimes put another firm's job under an AI company's name."""
+    return company is not None and (hub not in company["majors"] or bool(AI_SKIP.search(title)))
+
+
+def season_over(title, today):
+    """True for "Fall 2026" once that season started more than a month ago."""
+    m = re.search(r"\b(winter|spring|summer|fall)\s+(20\d\d)\b", title, re.I)
+    if not m:
+        return False
+    month = {"winter": 1, "spring": 1, "summer": 6, "fall": 9}[m.group(1).lower()]
+    return dt.date(int(m.group(2)), month, 1) + dt.timedelta(days=31) < today
+
+
+def page_row(company, today):
+    return {"t": f"{company['name']} careers", "c": company["name"], "l": "", "u": company["careers"], "p": today,
+            "k": PAGE, "s": "AI company", "x": ["AI and machine learning"], "n": company["note"]}
+
+
 def kind_for(row):
+    if re.search(r"\bfellows? program|\bresidency\b", row.get("title", ""), re.I) and ai_company(row.get("company")):
+        return "Research"        # a paid research term, not a job that waits for graduation
     if row.get("kind") == "research":
         return "Research"
     if re.search(r"\bco-?op\b", row.get("title", ""), re.I):
@@ -172,6 +204,7 @@ def kind_for(row):
 def main():
     today = dt.date.today()
     since = (today - dt.timedelta(days=30)).isoformat()
+    ai_since = (today - dt.timedelta(days=AI_DAYS)).isoformat()
     merged = {}
     for src in HUB:
         f = HERE / "out" / f"{src}_listings.json"
@@ -182,13 +215,20 @@ def main():
         for r in rows:
             if r.get("confidence") != "high" or r.get("active") is False or not str(r.get("url", "")).startswith("https://"):
                 continue
-            if (r.get("posted") or "") < since:
+            ai = ai_company(r["company"])
+            if (r.get("posted") or "") < (ai_since if ai else since):
+                continue
+            if ai and season_over(r["title"], today):
                 continue
             kind = kind_for(r)
             sub = str(r.get("subfield", "")).lower()
-            item = {"t": r["title"][:120], "c": r["company"][:80], "l": (r.get("location") or "")[:80], "u": r["url"],
+            item = {"t": r["title"][:120], "c": (ai["name"] if ai else r["company"])[:80], "l": (r.get("location") or "")[:80], "u": r["url"],
                     "p": r["posted"], "k": kind, "s": r.get("subfield", ""), "x": paths_for(src, sub, kind, r["title"], r["company"])}
+            if ai:
+                item["d"] = AI_DAYS
             for name in hubs_for(src, r["title"]):
+                if mislabeled(ai, name, r["title"]):
+                    continue
                 mine = {**item, "x": paths_in(name, item["x"])}
                 seen = merged.setdefault(name, {}).setdefault(r["url"], mine)
                 if seen is not mine:
@@ -198,12 +238,20 @@ def main():
     counts = {}
     for hub, by_url in merged.items():
         rows = sorted(by_url.values(), key=lambda r: (r["p"], r["c"]), reverse=True)
-        kept, used = [], {}
-        for r in rows:                      # newest first, with a share for each kind
+        kept, used, held = [], {}, {}
+        for r in rows:                      # AI companies first, so the cut below cannot drop them
+            if "d" in r and held.get(r["c"], 0) < AI_EACH:
+                kept.append(r)
+                held[r["c"]] = held.get(r["c"], 0) + 1
+        for r in rows:                      # then newest first, with a share for each kind
+            if "d" in r:
+                continue
             group = "Internship" if r["k"] == "Co-op" else r["k"]
             if used.get(group, 0) < SHARE[group] and len(kept) < MAX_ROWS:
                 kept.append(r)
                 used[group] = used.get(group, 0) + 1
+        kept.sort(key=lambda r: (r["p"], r["c"]), reverse=True)
+        kept += [page_row(c, today.isoformat()) for c in AI["companies"] if hub in c["majors"]]
         counts[hub] = {"kept": len(kept), "found": len(rows)}
         (out / f"{hub.replace(' ', '')}.json").write_text(json.dumps({"updated": today.isoformat(), "found": len(rows), "rows": kept},
                                                     ensure_ascii=False, separators=(",", ":")))

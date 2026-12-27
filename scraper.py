@@ -249,6 +249,16 @@ def src_lever(co):
         yield row("lever", co["name"], j["text"], (j.get("categories") or {}).get("location"),
                   j["hostedUrl"], day(j["createdAt"] / 1000), active=True)
 
+def src_ashby(co):
+    for j in json.loads(http(f"https://api.ashbyhq.com/posting-api/job-board/{co['id']}")).get("jobs", []):
+        if j.get("isListed") is False:
+            continue
+        # Every place the job is offered, so one with a US office is not lost because London is listed first.
+        places = [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations") or []]
+        country = ((j.get("address") or {}).get("postalAddress") or {}).get("addressCountry") or ""
+        yield row("ashby", co["name"], j["title"], "; ".join(p for p in places + [country] if p),
+                  j["jobUrl"], (j.get("publishedAt") or "")[:10], active=True)
+
 def src_smartrecruiters(co):
     off = 0
     while True:
@@ -315,11 +325,12 @@ def src_usajobs(today, since):
                 break
             page += 1
 
-LIVE = {"greenhouse": src_greenhouse, "lever": src_lever, "smartrecruiters": src_smartrecruiters}
+LIVE = {"greenhouse": src_greenhouse, "ashby": src_ashby, "lever": src_lever, "smartrecruiters": src_smartrecruiters}
 
 def src_live(stats, today, since):
     cfg = json.loads((HERE / "sources.json").read_text())
-    for co in cfg["companies"]:
+    ai = json.loads((HERE / "ai_companies.json").read_text())["companies"]      # AI companies keep their board in their own file
+    for co in cfg["companies"] + [{"name": c["name"], **c["board"]} for c in ai if c.get("board")]:
         try:
             rows = list(src_workday(co, today) if co["ats"] == "workday" else LIVE[co["ats"]](co))
             stats[f"{co['ats']}:{co['name']}"] = len(rows)
