@@ -19,6 +19,10 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 [Certificates and free courses for each major](learning/README.md): what each certificate costs a student, free ones first, and course lists grouped by topic.
 
+## Hackathons and conferences
+
+[Upcoming hackathons and conferences](events/README.md): hackathons for computer science and computer engineering, and conferences for every major, soonest first.
+
 ## Career types by major
 
 ### Aerospace engineering
@@ -168,4 +172,5 @@ Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and H
 | `build_pages.py` | Writes `majors/`, `archive/` and this page. |
 | `build_feed.py` | Writes `data/` for the career hub. |
 | `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |
+| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |
 | `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |

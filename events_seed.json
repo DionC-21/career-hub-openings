@@ -1,0 +1,165 @@
+{
+ "checked": "2026-12-26",
+ "note": "Society and career conferences, checked by hand. Dates are ISO (YYYY-MM-DD). majors is a list of major keys or [\"all\"]. Remove nothing by hand: an event drops off the pages the day after it ends.",
+ "conferences": [
+  {
+   "name": "AIAA SciTech Forum 2027",
+   "org": "AIAA",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "location": "Orlando, FL",
+   "majors": [
+    "aerospace",
+    "mechanical"
+   ],
+   "url": "https://scitech.aiaa.org/about/future-scitech-dates/",
+   "note": "The largest aerospace research event of the year; ask AIAA about student rates"
+  },
+  {
+   "name": "BMES Cellular and Molecular Bioengineering Conference 2027",
+   "org": "BMES",
+   "start": "2027-01-03",
+   "end": "2027-01-07",
+   "location": "San Diego, CA",
+   "majors": [
+    "biomedical"
+   ],
+   "url": "https://www.bmes.org/events",
+   "note": "Smaller research meeting on cell and molecular bioengineering"
+  },
+  {
+   "name": "ASCE2027",
+   "org": "ASCE",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "location": "Philadelphia, PA",
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "url": "https://experience.asce.org/",
+   "note": "Advance registration ends Feb 4, 2027. First year all ASCE institute conferences meet together"
+  },
+  {
+   "name": "AIChE Spring Meeting and Global Congress on Process Safety 2027",
+   "org": "AIChE",
+   "start": "2027-03-21",
+   "end": "2027-03-25",
+   "location": "Oklahoma City, OK",
+   "majors": [
+    "chemical"
+   ],
+   "url": "https://www.aiche.org/resources/conferences/events",
+   "note": "Industry-heavy meeting; process safety is the main track"
+  },
+  {
+   "name": "NSBE Annual Convention 2027",
+   "org": "National Society of Black Engineers",
+   "start": "2027-03-31",
+   "end": "2027-04-04",
+   "location": "Boston, MA",
+   "majors": [
+    "all"
+   ],
+   "url": "https://convention.nsbe.org/home-copy/",
+   "note": "Career fair with 16,000+ attendees; open to every engineering major"
+  },
+  {
+   "name": "IISE Annual Conference and Expo 2027",
+   "org": "IISE",
+   "start": "2027-05-22",
+   "end": "2027-05-25",
+   "location": "Louisville, KY",
+   "majors": [
+    "industrial"
+   ],
+   "url": "https://allai.events/event/iise-annual-conference--expo-2027",
+   "note": "Dates come from event listing sites, not IISE itself. Confirm before you book"
+  },
+  {
+   "name": "A&WMA Annual Conference and Exhibition (ACE 2027)",
+   "org": "Air & Waste Management Association",
+   "start": "2027-06-28",
+   "end": "2027-07-01",
+   "location": "Long Beach, CA",
+   "majors": [
+    "environmental"
+   ],
+   "url": "https://www.awma.org/ace2027",
+   "note": "Air quality, waste and environmental management"
+  },
+  {
+   "name": "Design Automation Conference (DAC 2027)",
+   "org": "IEEE and ACM",
+   "start": "2027-07-11",
+   "end": "2027-07-14",
+   "location": "San Jose, CA",
+   "majors": [
+    "computer",
+    "electrical"
+   ],
+   "url": "https://ieee-ceda.org/event/conference/2027-64th-ieeeacm-design-automation-conference",
+   "note": "Chip design and design automation, with an exhibit floor of semiconductor employers"
+  },
+  {
+   "name": "SHPE National Convention 2027",
+   "org": "Society of Hispanic Professional Engineers",
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "location": "Houston, TX",
+   "majors": [
+    "all"
+   ],
+   "url": "https://shpe.org/2027",
+   "note": "Career fair; some listing sites show a different city and week, the dates here are from shpe.org"
+  },
+  {
+   "name": "BMES Annual Meeting 2027",
+   "org": "BMES",
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "location": "Columbus, OH",
+   "majors": [
+    "biomedical"
+   ],
+   "url": "https://www.bmes.org/events",
+   "note": "The main biomedical engineering meeting of the year"
+  },
+  {
+   "name": "AIChE Annual Meeting 2027",
+   "org": "AIChE",
+   "start": "2027-10-31",
+   "end": "2027-11-04",
+   "location": "San Diego, CA",
+   "majors": [
+    "chemical"
+   ],
+   "url": "https://www.aiche.org/conferences/aiche-annual-meeting/2027",
+   "note": "The 2027 student conference dates were not posted when this was checked"
+  },
+  {
+   "name": "ASME IMECE 2027",
+   "org": "ASME",
+   "start": "2027-10-31",
+   "end": "2027-11-04",
+   "location": "Orlando, FL",
+   "majors": [
+    "mechanical"
+   ],
+   "url": "https://event.asme.org/IMECE",
+   "note": "Poster and presentation abstracts are due June 29, 2027"
+  },
+  {
+   "name": "SWE WE27",
+   "org": "Society of Women Engineers",
+   "start": "2027-11-04",
+   "end": "2027-11-06",
+   "location": "Denver, CO",
+   "majors": [
+    "all"
+   ],
+   "url": "https://mediakit.swe.org/events/",
+   "note": "Large career fair; open to every engineering major"
+  }
+ ]
+}

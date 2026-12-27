@@ -120,6 +120,9 @@ def main():
     lines += ["", "## Certificates and courses", "",
               "[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, "
               "free ones first, and course lists grouped by topic.",
+              "", "## Hackathons and conferences", "",
+              "[Upcoming hackathons and conferences](events/README.md): hackathons for computer science and computer engineering, "
+              "and conferences for every major, soonest first.",
               "", "## Career types by major", ""]
     for major, n, new, old, index in summary:
         lines += [f"### {NAMES[major]}", ""]
@@ -140,6 +143,7 @@ def main():
               "| `build_feed.py` | Writes `data/` for the career hub. |",
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
+              "| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |",
               "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]
     (HERE / "README.md").write_text("\n".join(lines))
     print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))
