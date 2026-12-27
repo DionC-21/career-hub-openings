@@ -26,7 +26,7 @@ assert [j["k"] for j in shards["a"]["Acme"]] == [PAGE, "Internship"] and shards[
 
 programs = json.loads((HERE / "research_seed.json").read_text())["programs"]
 for p in programs:
-    assert p["url"].startswith("https://") and (p["majors"] == ["all"] or set(p["majors"]) <= set(NAMES)), p["name"]
+    assert p["org"] and p["url"].startswith("https://") and (p["majors"] == ["all"] or set(p["majors"]) <= set(NAMES)), p["name"]
 rows = open_programs(programs, "2027-02-02")
 assert all(not p["deadline"] or p["deadline"] >= "2027-02-02" for p in rows) and rows[-1]["deadline"] == ""
 

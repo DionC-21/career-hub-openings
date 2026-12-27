@@ -4,6 +4,7 @@
  "programs": [
   {
    "name": "Texas A&M Engineering Undergraduate Summer Research",
+   "org": "Texas A&M University",
    "where": "College Station, TX",
    "majors": [
     "all"
@@ -17,6 +18,7 @@
   },
   {
    "name": "DOE Science Undergraduate Laboratory Internships (SULI)",
+   "org": "U.S. Department of Energy",
    "where": "National laboratories",
    "majors": [
     "all"
@@ -30,6 +32,7 @@
   },
   {
    "name": "National High Magnetic Field Laboratory REU",
+   "org": "National High Magnetic Field Laboratory",
    "where": "Tallahassee, FL and partner sites",
    "majors": [
     "electrical",
@@ -45,6 +48,7 @@
   },
   {
    "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+   "org": "NIST",
    "where": "Gaithersburg, MD and Boulder, CO",
    "majors": [
     "all"
@@ -58,6 +62,7 @@
   },
   {
    "name": "Florida SURF, UF Pharmacology",
+   "org": "University of Florida",
    "where": "Gainesville, FL",
    "majors": [
     "biomedical"
@@ -71,6 +76,7 @@
   },
   {
    "name": "Wertheim UF Scripps SURF",
+   "org": "UF Scripps",
    "where": "Florida",
    "majors": [
     "biomedical"
@@ -84,6 +90,7 @@
   },
   {
    "name": "USF Cardiovascular SURF",
+   "org": "University of South Florida",
    "where": "Tampa, FL",
    "majors": [
     "biomedical"
@@ -97,6 +104,7 @@
   },
   {
    "name": "Johns Hopkins NanoBio REU",
+   "org": "Johns Hopkins University",
    "where": "Baltimore, MD",
    "majors": [
     "biomedical",
@@ -111,6 +119,7 @@
   },
   {
    "name": "AI @ Illinois REU",
+   "org": "University of Illinois Urbana-Champaign",
    "where": "Urbana-Champaign, IL",
    "majors": [
     "electrical",
@@ -126,6 +135,7 @@
   },
   {
    "name": "STEPS Center REU (phosphorus sustainability)",
+   "org": "STEPS Center",
    "where": "Several universities, one site in Belle Glade, FL",
    "majors": [
     "environmental",
@@ -141,6 +151,7 @@
   },
   {
    "name": "MIT Haystack Observatory REU",
+   "org": "MIT Haystack Observatory",
    "where": "Westford, MA",
    "majors": [
     "electrical",
@@ -157,6 +168,7 @@
   },
   {
    "name": "Syracuse Chemistry REU",
+   "org": "Syracuse University",
    "where": "Syracuse, NY",
    "majors": [
     "chemical"
@@ -170,6 +182,7 @@
   },
   {
    "name": "Kellogg Biological Station REU",
+   "org": "Michigan State University",
    "where": "Michigan State University",
    "majors": [
     "environmental"
@@ -183,6 +196,7 @@
   },
   {
    "name": "RIT Advanced Manufacturing for Biomedical Applications REU",
+   "org": "Rochester Institute of Technology",
    "where": "Rochester, NY",
    "majors": [
     "biomedical",
@@ -198,6 +212,7 @@
   },
   {
    "name": "COLDEX REU (oldest ice, Antarctic research)",
+   "org": "COLDEX",
    "where": "Several universities",
    "majors": [
     "environmental"
@@ -211,6 +226,7 @@
   },
   {
    "name": "NHERI natural hazards REU",
+   "org": "NHERI",
    "where": "Several testing facilities",
    "majors": [
     "civil",
@@ -225,6 +241,7 @@
   },
   {
    "name": "Northwestern Materials Research Center REU",
+   "org": "Northwestern University",
    "where": "Evanston, IL",
    "majors": [
     "chemical",
@@ -239,6 +256,7 @@
   },
   {
    "name": "Columbia Materials Research Center REU",
+   "org": "Columbia University",
    "where": "New York, NY",
    "majors": [
     "chemical",
@@ -254,6 +272,7 @@
   },
   {
    "name": "Georgia Tech SURE",
+   "org": "Georgia Tech",
    "where": "Atlanta, GA",
    "majors": [
     "all"
@@ -267,6 +286,7 @@
   },
   {
    "name": "Ohio State NeXUS REU (ultrafast lasers)",
+   "org": "Ohio State University",
    "where": "Columbus, OH",
    "majors": [
     "chemical",
@@ -281,6 +301,7 @@
   },
   {
    "name": "UW-Eau Claire High-Performance Computing REU",
+   "org": "University of Wisconsin-Eau Claire",
    "where": "Eau Claire, WI",
    "majors": [
     "compsci"
@@ -294,6 +315,7 @@
   },
   {
    "name": "Quantum@UW REU",
+   "org": "University of Washington",
    "where": "Seattle, WA",
    "majors": [
     "compsci",
@@ -309,6 +331,7 @@
   },
   {
    "name": "Boston University Photonics REUs",
+   "org": "Boston University",
    "where": "Boston, MA",
    "majors": [
     "biomedical",
@@ -325,6 +348,7 @@
   },
   {
    "name": "Wake Forest Biomedical Engineering and Informatics",
+   "org": "Wake Forest University",
    "where": "Winston-Salem, NC",
    "majors": [
     "biomedical"
@@ -338,6 +362,7 @@
   },
   {
    "name": "Cornell NanoScale Facility summer programs",
+   "org": "Cornell University",
    "where": "Ithaca, NY",
    "majors": [
     "electrical",

@@ -10,6 +10,7 @@ import json
 import pathlib
 import shutil
 
+import company_pages
 from build_feed import AI, HUB, PAGE, ai_company, hubs_for, kind_for, mislabeled, page_row, paths_for
 
 HERE = pathlib.Path(__file__).parent
@@ -82,3 +83,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    company_pages.main()        # this file rewrites the index, so the careers pages go back in every time
