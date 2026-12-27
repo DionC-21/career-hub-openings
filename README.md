@@ -162,7 +162,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 ## Sources
 
-Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and Handshake are not used.
+Public GitHub lists kept by SimplifyJobs and jobright-ai, plus the job boards in `sources.json`. LinkedIn, Indeed and Handshake are not used. [Employers with no posting here](MISSING.md).
 
 ## For the maintainer
 
@@ -173,4 +173,6 @@ Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and H
 | `build_feed.py` | Writes `data/` for the career hub. |
 | `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |
 | `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |
+| `sources.json` | Job boards of companies the public lists miss (Oura, Reddit, Discord, Wisk). Read with `--live`. |
+| `watchlist.json`, `check_watchlist.py` | Well-known employers by field, and the check that writes `MISSING.md`. |
 | `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |

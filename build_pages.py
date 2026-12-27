@@ -135,7 +135,8 @@ def main():
               "- United States postings only.",
               "- The Theta Tau Phi Delta career hub reads the files in `data/`, which hold the newest 30 days for each major.", "",
               "## Sources", "",
-              "Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and Handshake are not used.", "",
+              "Public GitHub lists kept by SimplifyJobs and jobright-ai, plus the job boards in `sources.json`. "
+              "LinkedIn, Indeed and Handshake are not used. [Employers with no posting here](MISSING.md).", "",
               "## For the maintainer", "",
               "| File | What it does |", "| --- | --- |",
               "| `scraper.py`, `majors.py` | Collect and filter postings. See `SCRAPER.md`. |",
@@ -144,6 +145,8 @@ def main():
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
               "| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |",
+              "| `sources.json` | Job boards of companies the public lists miss (Oura, Reddit, Discord, Wisk). Read with `--live`. |",
+              "| `watchlist.json`, `check_watchlist.py` | Well-known employers by field, and the check that writes `MISSING.md`. |",
               "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]
     (HERE / "README.md").write_text("\n".join(lines))
     print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))
