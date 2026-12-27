@@ -48,3 +48,5 @@ Major keys are the scraper's ten (`compsci` and `computer` are separate, `aerosp
   exists on GitHub yet. Add one to `learning_sources.json` when you find it.
 - "Free to audit" on Coursera and edX means the videos are free and the certificate is paid.
 - If a list changes its layout the count for it drops. Check `lists` in `index.json`.
+
+Rows added from December 27, 2026 on carry their own `checked` date: the linked page was read that day.

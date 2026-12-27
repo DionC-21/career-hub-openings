@@ -3,6 +3,92 @@
  "note": "Checked by hand. Edit this file to add or fix a certificate; majors is a list of major keys or [\"all\"].",
  "certificates": [
   {
+   "name": "FEMA Independent Study certificates",
+   "area": "Emergency management and safety",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work",
+   "url": "https://training.fema.gov/ndemu/start/",
+   "cost_source": "",
+   "majors": [
+    "civil",
+    "environmental",
+    "chemical",
+    "industrial"
+   ],
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "IHI Basic Certificate in Quality and Safety",
+   "area": "Healthcare quality",
+   "cost": "Free for enrolled students",
+   "free": true,
+   "best_paid": false,
+   "notes": "13 online courses from the Institute for Healthcare Improvement",
+   "url": "https://my.ihi.org/portal/content/knowledge/freeos.aspx",
+   "cost_source": "",
+   "majors": [
+    "biomedical",
+    "industrial"
+   ],
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Ansys Innovation Course badges",
+   "area": "Simulation: structures, fluids, electronics",
+   "cost": "Free courses with a course completion badge; other certifications can cost money",
+   "free": true,
+   "best_paid": false,
+   "notes": "Badges are issued through Credly. Check the price shown on each one before you start",
+   "url": "https://innovationspace.ansys.com/certifications/",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "civil",
+    "electrical",
+    "biomedical"
+   ],
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "FAA Recreational UAS Safety Test (TRUST)",
+   "area": "Drones",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175",
+   "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
+   "cost_source": "",
+   "majors": [
+    "aerospace",
+    "civil",
+    "electrical",
+    "mechanical"
+   ],
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "MATLAB and Simulink Onramp",
+   "area": "MATLAB",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB",
+   "url": "https://www.freecodecamp.org/news/free-certificates/",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "electrical",
+    "computer",
+    "biomedical",
+    "chemical"
+   ],
+   "checked": "2026-12-27"
+  },
+  {
    "name": "Cisco Networking Academy: Introduction to Cybersecurity, Network Defense, Cyber Threat Management",
    "area": "Cybersecurity",
    "cost": "Free",

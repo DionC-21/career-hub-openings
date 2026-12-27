@@ -28,7 +28,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEAD_FILE = os.path.join(HERE, "dead_links.json")
-LISTS = ("certificates", "courses", "conferences", "hackathons")
+LISTS = ("certificates", "courses", "conferences", "seminars", "hackathons", "programs")
 AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
          "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 GONE = (404, 410)
@@ -37,6 +37,7 @@ GONE = (404, 410)
 def data_files():
     files = glob.glob(os.path.join(HERE, "data", "learning", "*.json"))
     files += glob.glob(os.path.join(HERE, "data", "events", "*.json"))
+    files += glob.glob(os.path.join(HERE, "data", "research", "*.json"))
     return sorted(f for f in files if not f.endswith("index.json"))
 
 

@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/compsci/README.md) · [Certificates and courses](../learning/compsci/README.md)
 
-54 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-26.
+58 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-27.
 
 Hackathons are on [their own page](hackathons.md).
 
@@ -12,8 +12,12 @@ Checked by hand on 2026-12-26. These are the ones with career fairs and student 
 
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
+| [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |
+| [National Conference on Undergraduate Research (NCUR) 2027](https://www.cur.org/events-services/ncur/) | Apr 12–14, 2027 | Grand Rapids, MI | Council on Undergraduate Research | Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027 |
+| [MOPTA 2027: Modeling and Optimization](https://connect.informs.org/discussion/mopta-2027-august-17-18-lehigh-university-1) | Aug 17–18, 2027 | Bethlehem, PA | Lehigh University | Small operations research meeting. Abstracts are due April 15, 2027 |
 | [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
+| [AISES National Conference 2027](https://aises.org/events/2027-national-conference/) | Oct 14–16, 2027 | Aurora, CO | AISES | STEM careers and education for Indigenous peoples |
 | [SWE WE27](https://mediakit.swe.org/events/) | Nov 4–6, 2027 | Denver, CO | Society of Women Engineers | Large career fair; open to every engineering major |
 
 ## Developer conferences
@@ -80,3 +84,11 @@ Where papers are published. The date in the last column is the next paper deadli
 | [ASE 2027](https://conf.researchr.org/home/ase-2027) | Oct 24–28, 2027 | El Paso, Texas, United States | security | Mar 10, 2027 |
 | [IMC 2027](https://conferences.sigcomm.org/imc/2027/) | Oct 25–29, 2027 | Atlanta, GA, USA | security | Apr 7, 2027 |
 | [ICSE 2028](https://conf.researchr.org/home/icse-2028) | Apr 29 – May 7, 2028 | Hawaii, USA | security | Jul 1, 2027 |
+
+## Free seminars and webinars
+
+Online and free to join live. Each page was read on the date shown.
+
+| Series | Run by | When | Note | Checked |
+| --- | --- | --- | --- | --- |
+| [IEEE free webinars and virtual events](https://innovate.ieee.org/free-webinars-from-ieee/) | IEEE | Live and recorded | Mostly on using IEEE Xplore for research and patents | Dec 27, 2026 |

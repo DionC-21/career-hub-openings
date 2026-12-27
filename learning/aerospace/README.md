@@ -8,6 +8,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [Ansys Innovation Course badges](https://innovationspace.ansys.com/certifications/) | Simulation: structures, fluids, electronics | Free courses with a course completion badge; other certifications can cost money | Badges are issued through Credly. Check the price shown on each one before you start |
+| [FAA Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) | Drones | Free | Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175 |
+| [MATLAB and Simulink Onramp](https://www.freecodecamp.org/news/free-certificates/) | MATLAB | Free | About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB |
 | [SOLIDWORKS CAD Design Associate (CSWA)](https://www.solidworks.com/educertification) | CAD | Free if your school is an Academic Certification Provider | Through the SkillForce program, student interns can also get a free CSWA voucher |
 | [SOLIDWORKS Simulation Associate (CSWA-S)](https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/) | Finite element analysis | Free through a provider school | 20 questions in 120 minutes; useful for mechanical, structural and civil |
 | [SOLIDWORKS Additive Manufacturing Associate (CSWA-AM)](https://www.solidworks.com/certifications/academic-certification.md) | 3D printing | Free through a provider school |  |

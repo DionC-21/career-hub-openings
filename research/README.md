@@ -1,0 +1,20 @@
+# Summer research for undergraduates
+
+[Openings by major](../README.md)
+
+25 summer 2027 programs still open. Each one was read on the program's own page on Dec 27, 2026. Many NSF-funded programs take only US citizens and permanent residents, so check before you apply.
+
+| Major | Programs | Next deadline |
+| --- | --- | --- |
+| [Aerospace engineering](aerospace.md) | 5 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Biomedical engineering](biomedical.md) | 12 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Chemical engineering](chemical.md) | 12 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Civil engineering](civil.md) | 6 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Computer engineering](computer.md) | 8 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Computer science](compsci.md) | 8 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Electrical engineering](electrical.md) | 12 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Environmental engineering](environmental.md) | 8 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Industrial engineering](industrial.md) | 5 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+| [Mechanical engineering](mechanical.md) | 9 | Texas A&M Engineering Undergraduate Summer Research, Jan 3, 2027 |
+
+More programs: [Pathways to Science](https://www.pathwaystoscience.org/programs.aspx) searches summer research across the country.

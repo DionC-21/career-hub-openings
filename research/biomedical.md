@@ -1,0 +1,20 @@
+# Biomedical engineering: summer research
+
+[All majors](README.md) · [Openings](../majors/biomedical/README.md)
+
+12 programs, soonest deadline first.
+
+| Program | Apply by | Dates | Pay | Where | Note |
+| --- | --- | --- | --- | --- | --- |
+| [Texas A&M Engineering Undergraduate Summer Research](https://engineering.tamu.edu/admissions-and-aid/undergraduate-summer-research-grants/application.html) | Jan 3, 2027 |  |  | College Station, TX | US citizens and permanent residents, 3.0 GPA, graduating December 2027 or later |
+| [DOE Science Undergraduate Laboratory Internships (SULI)](https://science.osti.gov/wdts/suli) | Jan 6, 2027 |  | Paid | National laboratories | Closes at 5 pm ET |
+| [NIST Summer Undergraduate Research Fellowship (SURF)](https://www.nist.gov/surf) | Jan 26, 2027 | Jun 2 – Aug 13, 2027 (other start dates too) |  | Gaithersburg, MD and Boulder, CO | Date shown is for Boulder; letters are due January 29. Check the page for Gaithersburg |
+| [Florida SURF, UF Pharmacology](https://pharmacology.med.ufl.edu/education/surf-program/) | Jan 29, 2027 |  |  | Gainesville, FL | Florida residents or students at a Florida school, with one semester of lab research already |
+| [Johns Hopkins NanoBio REU](https://inbt.jhu.edu/nanobio-reu/) | Feb 1, 2027 |  |  | Baltimore, MD |  |
+| [USF Cardiovascular SURF](https://health.usf.edu/medicine/graduatestudies/surf) | Feb 1, 2027 | May 17 – Jul 28, 2027 | Up to $6,000 | Tampa, FL | Five places, funded by the American Heart Association |
+| [Wertheim UF Scripps SURF](https://wertheim.scripps.ufl.edu/education/surf/) | Feb 1, 2027 | Jun 7 – Aug 13, 2027 |  | Florida | Biomedical research |
+| [RIT Advanced Manufacturing for Biomedical Applications REU](https://www.rit.edu/engineeringtechnology/nsf-reu-advanced-manufacturing-biomedical-applications) | Feb 5, 2027 | May 30 – Aug 7, 2027 | $7,000, housing, $1,000 for meals | Rochester, NY | No research experience needed |
+| [Georgia Tech SURE](https://sure.gatech.edu/) | Feb 15, 2027 | 10 weeks |  | Atlanta, GA | Rising juniors and seniors in any computing, engineering or science major at a US school |
+| [Boston University Photonics REUs](https://www.bu.edu/photonics-programs/reu/programs/) | See page | May 30 – Aug 7, 2027 |  | Boston, MA | Several programs; no research experience needed |
+| [Cornell NanoScale Facility summer programs](https://cnf.cornell.edu/education/reu) | See page | Summer 2027 |  | Ithaca, NY | Microelectronics and materials, plus a cardiac engineering program |
+| [Wake Forest Biomedical Engineering and Informatics](https://school.wakehealth.edu/departments/biomedical-engineering/center-for-injury-biomechanics/summer-research-opportunities) | See page | May 25 – Jul 30, 2027 |  | Winston-Salem, NC | Injury biomechanics, imaging and informatics. Up to 50 students |

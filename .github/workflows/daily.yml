@@ -25,7 +25,7 @@ jobs:
           SINCE="$(date -u -d '180 days ago' +%F)"
           python3 scraper.py --major all --live --since "$SINCE" || python3 scraper.py --major all --since "$SINCE"
       - name: Build the files the hub reads
-        run: python3 build_feed.py && python3 build_pages.py && python3 build_search.py
+        run: python3 build_feed.py && python3 build_pages.py && python3 build_search.py && python3 company_pages.py
       - name: List the watched employers with no posting
         continue-on-error: true
         run: python3 check_watchlist.py
@@ -35,6 +35,9 @@ jobs:
       - name: Collect hackathons and conferences
         continue-on-error: true   # a broken event list must not stop the openings
         run: python3 events.py
+      - name: Write the summer research pages
+        continue-on-error: true
+        run: python3 research.py
       - name: Take out dead course and event links
         continue-on-error: true   # a slow site must not stop the openings
         run: python3 check_links.py
@@ -42,6 +45,6 @@ jobs:
         run: |
           git config user.name "career-hub-bot"
           git config user.email "career-hub-bot@users.noreply.github.com"
-          git add data majors archive learning events README.md MISSING.md dead_links.json
+          git add data majors archive learning events research README.md MISSING.md dead_links.json
           git diff --cached --quiet || git commit -m "Daily openings $(date -u +%F)"
           git push

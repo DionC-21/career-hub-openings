@@ -1,0 +1,250 @@
+{
+ "_note": "Employers the public lists miss, with the page a student should open. Only pages whose live text was read go in; checked is that date. also: other spellings already used in data/companies.json. AI companies live in ai_companies.json.",
+ "companies": [
+  {
+   "name": "Oura",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical",
+    "Biomedical"
+   ],
+   "careers": "https://job-boards.greenhouse.io/Oura",
+   "note": "Full job board. US intern roles have usually opened between November and April; the 2027 summer trainee role found so far is in Finland",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Peloton",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://careers.onepeloton.com/",
+   "note": "Careers site covering hardware, mechanical and software teams. No student role was found",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Logitech",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://www.logitech.com/en-us/careers",
+   "note": "Describes the Global Internship Program. Most 2027 intern roles found were in Taiwan",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "iRobot",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://careers.irobot.com/students",
+   "note": "Student page with the seasonal internship schedule",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Dyson",
+   "also": [],
+   "majors": [
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://careers.dyson.com/en-gb/what-you-can-do/early-careers/",
+   "note": "Global early careers page: internships, placements and graduate roles, many outside the US",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "MathWorks",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship",
+   "note": "Engineering Development Group internship posting from the makers of MATLAB",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Discord",
+   "also": [],
+   "majors": [
+    "Computer Science"
+   ],
+   "careers": "https://discord.com/jobs",
+   "note": "Full job list. No intern role was found",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NextEra Energy",
+   "also": [
+    "Florida Power & Light",
+    "FPL"
+   ],
+   "majors": [
+    "Civil",
+    "Electrical",
+    "Environmental",
+    "Industrial",
+    "Mechanical"
+   ],
+   "careers": "https://www.nexteraenergy.com/careers/join-our-team/recent-grads.html",
+   "note": "Parent of Florida Power & Light. Programs for recent graduates in engineering and IT; the same menu has an Internships page",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "ExxonMobil",
+   "also": [],
+   "majors": [
+    "Chemical",
+    "Civil",
+    "Electrical",
+    "Environmental",
+    "Mechanical"
+   ],
+   "careers": "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Students-Seeking-Internship-or-Co-op-Opportunities-TX-77389/1415276000/",
+   "note": "One application for STEM summer internships (about 3 months) and fall or spring co-ops (about 4 months)",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Sherwin-Williams",
+   "also": [],
+   "majors": [
+    "Chemical",
+    "Industrial",
+    "Mechanical"
+   ],
+   "careers": "https://careers.sherwin-williams.com/content/dam/sherwin/corp/careers-aem-sherwin/Early%20Talent%20Programs%20Brochure.pdf",
+   "note": "Brochure of its internship, co-op and development programs, including R&D",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "SC Johnson",
+   "also": [],
+   "majors": [
+    "Chemical",
+    "Industrial",
+    "Mechanical"
+   ],
+   "careers": "https://jobs.scjohnson.com/en/students",
+   "note": "Student page. The US summer program covers R&D, engineering and supply chain",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "QuantumScape",
+   "also": [],
+   "majors": [
+    "Chemical",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://careers.quantumscape.com/",
+   "note": "Solid-state battery maker's own careers site",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Milwaukee Tool",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Electrical",
+    "Industrial",
+    "Mechanical"
+   ],
+   "careers": "https://www.milwaukeetool.jobs/GradsAndInterns/Internships",
+   "note": "Lists Summer 2027 internships, including automation engineering",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Wisk",
+   "also": [],
+   "majors": [
+    "Computer",
+    "Computer Science",
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://wisk.aero/internships",
+   "note": "Self-flying electric aircraft. 12-week full-time internship page",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Whisper Aero",
+   "also": [],
+   "majors": [
+    "Electrical",
+    "Mechanical"
+   ],
+   "careers": "https://job-boards.greenhouse.io/whisperaerointerns",
+   "note": "A job board only for its interns. It showed no open role, but you can set a job alert",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Florida Department of Transportation",
+   "also": [
+    "FDOT"
+   ],
+   "majors": [
+    "Civil",
+    "Industrial"
+   ],
+   "careers": "https://fia.fdot.gov/Internship/ViewPosition/25",
+   "note": "State internship site. This one is civil and structural engineering in DeLand, for juniors, seniors and graduate students",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NOAA",
+   "also": [],
+   "majors": [
+    "Computer Science",
+    "Civil",
+    "Electrical",
+    "Environmental"
+   ],
+   "careers": "https://oceanexplorer.noaa.gov/careers/student-opportunities/",
+   "note": "Student opportunities at the US ocean and weather agency, with a link to its full database",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Bureau of Reclamation",
+   "also": [],
+   "majors": [
+    "Civil",
+    "Electrical",
+    "Environmental",
+    "Mechanical"
+   ],
+   "careers": "https://www.usbr.gov/tsc/interns/interns.html",
+   "note": "12-week summer program at the federal dams and water agency's engineering center in Denver",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "USGS",
+   "also": [
+    "U.S. Geological Survey"
+   ],
+   "majors": [
+    "Civil",
+    "Computer Science",
+    "Environmental"
+   ],
+   "careers": "https://www.usgs.gov/human-capital/students-and-recent-graduates",
+   "note": "Paid Pathways internships at the US Geological Survey. Openings are posted on USAJOBS",
+   "checked": "2026-12-27"
+  }
+ ]
+}

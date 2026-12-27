@@ -8,6 +8,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [Ansys Innovation Course badges](https://innovationspace.ansys.com/certifications/) | Simulation: structures, fluids, electronics | Free courses with a course completion badge; other certifications can cost money | Badges are issued through Credly. Check the price shown on each one before you start |
+| [FAA Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) | Drones | Free | Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175 |
+| [MATLAB and Simulink Onramp](https://www.freecodecamp.org/news/free-certificates/) | MATLAB | Free | About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB |
 | [Altium Education PCB Design Certificate](https://www.altium.com/education/student-licenses) | PCB design | Free | Comes with a free Altium Designer license; finish every module to earn it |
 | [SOLIDWORKS Electrical Design Associate (CSWA-E)](https://www.solidworks.com/certifications/academic-certification.md) | Electrical schematics and harnesses | Free if your school is a SOLIDWORKS Academic Certification Provider | Ask the department whether FAMU-FSU is a provider |
 | [NI Certified LabVIEW Associate Developer (CLAD)](https://education.ni.com/badges/resources/1254) | Test, measurement and data acquisition | Free through some campus LabVIEW boot camps (example); otherwise paid | One-hour multiple-choice exam, no prerequisite |

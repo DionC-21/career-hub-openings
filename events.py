@@ -270,6 +270,15 @@ def seed_conferences():
     return seed["checked"]
 
 
+def seminars():
+    """Free talks and webinar series per major, from events_seed.json. They repeat, so they have no end date."""
+    out = {m: [] for m in NAMES}
+    for s in json.loads((HERE / "events_seed.json").read_text()).get("seminars", []):
+        for m in s["majors"]:
+            out[m].append({k: v for k, v in s.items() if k != "majors"})
+    return out
+
+
 def conferences(offline, today, stats):
     rows = list(seed_conferences())
     for key, reader in (("confs", lambda f: confs_tech(f, today)), ("ai", ai_deadlines), ("sec", sec_deadlines)):
@@ -345,7 +354,7 @@ def hackathon_page(rows, today):
     return "\n".join(lines)
 
 
-def conference_page(major, rows, today, checked):
+def conference_page(major, rows, today, checked, talks=()):
     lines = [f"# {NAMES[major]}: conferences", "",
              f"[All events](README.md) · [Openings](../majors/{major}/README.md) · [Certificates and courses](../learning/{major}/README.md)", "",
              f"{len(rows)} upcoming conferences in the United States, Canada or online, soonest first. Collected on {today}."]
@@ -365,6 +374,10 @@ def conference_page(major, rows, today, checked):
         for r in part:
             tail = cell(r.get("note")) if kind == "society" else short(r.get("deadline"))
             lines.append(f"| [{cell(r['name'])}]({r['url']}) | {span(r['start'], r['end'])} | {cell(r['location'])} | {cell(r['topic'])} | {tail} |")
+    if talks:
+        lines += ["", "## Free seminars and webinars", "", "Online and free to join live. Each page was read on the date shown.", "",
+                  "| Series | Run by | When | Note | Checked |", "| --- | --- | --- | --- | --- |"]
+        lines += [f"| [{cell(s['name'])}]({s['url']}) | {cell(s['org'])} | {cell(s['when'])} | {cell(s['note'])} | {short(s['checked'])} |" for s in talks]
     return "\n".join(lines) + "\n"
 
 
@@ -384,17 +397,17 @@ def write(hacks, confs, today, checked, stats):
              f"{sum(1 for r in shown if r['region'] == 'US')} in the United States, "
              f"{sum(1 for r in shown if r['region'] == 'Canada')} in Canada, {sum(1 for r in shown if r['region'] == 'Online')} online.", "",
              "## Conferences", "",
-             "| Major | Society and career | Developer | Research | Next one |", "| --- | --- | --- | --- | --- |"]
-    counts = {}
+             "| Major | Society and career | Developer | Research | Free seminars | Next conference |", "| --- | --- | --- | --- | --- | --- |"]
+    counts, talks = {}, seminars()
     for m in sorted(NAMES, key=lambda k: NAMES[k]):
         rows = confs[m]
-        (root / f"{m}.md").write_text(conference_page(m, rows, today, checked))
-        (data / f"{m}.json").write_text(json.dumps({"updated": today, "major": NAMES[m], "conferences": rows},
+        (root / f"{m}.md").write_text(conference_page(m, rows, today, checked, talks[m]))
+        (data / f"{m}.json").write_text(json.dumps({"updated": today, "major": NAMES[m], "conferences": rows, "seminars": talks[m]},
                                                    separators=(",", ":"), ensure_ascii=False))
         k = {kind: sum(1 for r in rows if r["kind"] == kind) for kind in ("society", "developer", "research")}
-        counts[m] = dict(k, total=len(rows))
+        counts[m] = dict(k, total=len(rows), seminars=len(talks[m]))
         nxt = f"{cell(rows[0]['name'])}, {span(rows[0]['start'], rows[0]['end'])}" if rows else ""
-        index.append(f"| [{NAMES[m]}]({m}.md) | {k['society']} | {k['developer']} | {k['research']} | {nxt} |")
+        index.append(f"| [{NAMES[m]}]({m}.md) | {k['society']} | {k['developer']} | {k['research']} | {len(talks[m])} | {nxt} |")
     index += ["", "## Where this comes from", ""]
     index += [f"- [{repo}](https://github.com/{repo})" for repo in REPOS.values()]
     index += ["- `events_seed.json` in this repository, for the society conferences", ""]

@@ -8,6 +8,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [IHI Basic Certificate in Quality and Safety](https://my.ihi.org/portal/content/knowledge/freeos.aspx) | Healthcare quality | Free for enrolled students | 13 online courses from the Institute for Healthcare Improvement |
+| [Ansys Innovation Course badges](https://innovationspace.ansys.com/certifications/) | Simulation: structures, fluids, electronics | Free courses with a course completion badge; other certifications can cost money | Badges are issued through Credly. Check the price shown on each one before you start |
+| [MATLAB and Simulink Onramp](https://www.freecodecamp.org/news/free-certificates/) | MATLAB | Free | About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB |
 | [ISO 13485:2016 Medical Device QMS Essentials (Great Learning)](https://www.mygreatlearning.com/academy/learn-for-free/courses/iso-13485-2016-medical-device-qms-essentials) | Medical device quality systems | Free | About 3.75 hours with quizzes and a completion certificate; an introduction, not the auditor credential |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
 | [CITI Good Clinical Practice for Clinical Investigations of Devices](https://about.citiprogram.org/course/gcp-for-clinical-investigations-of-devices/) | Clinical research on devices | $129 on your own; often free through a university CITI subscription | About 3 hours; follows FDA rules and ISO 14155. Ask your research office before paying |

@@ -1,0 +1,355 @@
+{
+ "checked": "2026-12-27",
+ "note": "Summer research programs for undergraduates. Each row was read on the program's own page on the date in checked. deadline is YYYY-MM-DD, or empty when the page text did not show one.",
+ "programs": [
+  {
+   "name": "Texas A&M Engineering Undergraduate Summer Research",
+   "where": "College Station, TX",
+   "majors": [
+    "all"
+   ],
+   "deadline": "2027-01-03",
+   "dates": "",
+   "pay": "",
+   "url": "https://engineering.tamu.edu/admissions-and-aid/undergraduate-summer-research-grants/application.html",
+   "note": "US citizens and permanent residents, 3.0 GPA, graduating December 2027 or later",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "DOE Science Undergraduate Laboratory Internships (SULI)",
+   "where": "National laboratories",
+   "majors": [
+    "all"
+   ],
+   "deadline": "2027-01-06",
+   "dates": "",
+   "pay": "Paid",
+   "url": "https://science.osti.gov/wdts/suli",
+   "note": "Closes at 5 pm ET",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "National High Magnetic Field Laboratory REU",
+   "where": "Tallahassee, FL and partner sites",
+   "majors": [
+    "electrical",
+    "mechanical",
+    "chemical"
+   ],
+   "deadline": "2027-01-08",
+   "dates": "May 24 – Jul 30, 2027",
+   "pay": "$6,500; housing provided",
+   "url": "https://nationalmaglab.org/education/college-students/reu/",
+   "note": "Physics, chemistry, materials, biology and magnet engineering",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+   "where": "Gaithersburg, MD and Boulder, CO",
+   "majors": [
+    "all"
+   ],
+   "deadline": "2027-01-26",
+   "dates": "Jun 2 – Aug 13, 2027 (other start dates too)",
+   "pay": "",
+   "url": "https://www.nist.gov/surf",
+   "note": "Date shown is for Boulder; letters are due January 29. Check the page for Gaithersburg",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Florida SURF, UF Pharmacology",
+   "where": "Gainesville, FL",
+   "majors": [
+    "biomedical"
+   ],
+   "deadline": "2027-01-29",
+   "dates": "",
+   "pay": "",
+   "url": "https://pharmacology.med.ufl.edu/education/surf-program/",
+   "note": "Florida residents or students at a Florida school, with one semester of lab research already",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Wertheim UF Scripps SURF",
+   "where": "Florida",
+   "majors": [
+    "biomedical"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "Jun 7 – Aug 13, 2027",
+   "pay": "",
+   "url": "https://wertheim.scripps.ufl.edu/education/surf/",
+   "note": "Biomedical research",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "USF Cardiovascular SURF",
+   "where": "Tampa, FL",
+   "majors": [
+    "biomedical"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "May 17 – Jul 28, 2027",
+   "pay": "Up to $6,000",
+   "url": "https://health.usf.edu/medicine/graduatestudies/surf",
+   "note": "Five places, funded by the American Heart Association",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Johns Hopkins NanoBio REU",
+   "where": "Baltimore, MD",
+   "majors": [
+    "biomedical",
+    "chemical"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "",
+   "pay": "",
+   "url": "https://inbt.jhu.edu/nanobio-reu/",
+   "note": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "AI @ Illinois REU",
+   "where": "Urbana-Champaign, IL",
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "Jun 1 – Jul 30, 2027",
+   "pay": "Housing and travel support",
+   "url": "https://ece.illinois.edu/research/reu",
+   "note": "AI tied to physics, simulation and measurement. Eight places, with part-time work through May 2028",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "STEPS Center REU (phosphorus sustainability)",
+   "where": "Several universities, one site in Belle Glade, FL",
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "May 19 – Jul 27, 2027",
+   "pay": "$7,000 plus housing and travel",
+   "url": "https://steps-center.org/reu/",
+   "note": "Priority deadline; later applications are read until places fill. Info session January 15 at 3 pm ET",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "MIT Haystack Observatory REU",
+   "where": "Westford, MA",
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci",
+    "aerospace"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "Jun 1 – Aug 7, 2027",
+   "pay": "$620 a week",
+   "url": "https://www.haystack.mit.edu/haystack-public-outreach/research-experiences-for-undergraduates-reu/",
+   "note": "Radio science, instruments and software. Depends on NSF funding",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Syracuse Chemistry REU",
+   "where": "Syracuse, NY",
+   "majors": [
+    "chemical"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "Jun 7 – Aug 12, 2027",
+   "pay": "$7,000 plus housing",
+   "url": "https://artsandsciences.syracuse.edu/chemistry/research/reu/",
+   "note": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Kellogg Biological Station REU",
+   "where": "Michigan State University",
+   "majors": [
+    "environmental"
+   ],
+   "deadline": "2027-02-01",
+   "dates": "May 16 – Jul 24, 2027",
+   "pay": "$7,000 plus room and board",
+   "url": "https://www.kbs.msu.edu/education/undergraduate-program/research-experiences-for-undergraduates-reu/",
+   "note": "Ecology and field research",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "RIT Advanced Manufacturing for Biomedical Applications REU",
+   "where": "Rochester, NY",
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "industrial"
+   ],
+   "deadline": "2027-02-05",
+   "dates": "May 30 – Aug 7, 2027",
+   "pay": "$7,000, housing, $1,000 for meals",
+   "url": "https://www.rit.edu/engineeringtechnology/nsf-reu-advanced-manufacturing-biomedical-applications",
+   "note": "No research experience needed",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "COLDEX REU (oldest ice, Antarctic research)",
+   "where": "Several universities",
+   "majors": [
+    "environmental"
+   ],
+   "deadline": "2027-02-05",
+   "dates": "From June 2027",
+   "pay": "$6,000, housing and travel",
+   "url": "https://coldex.org/reu",
+   "note": "Includes a trip to the center's August meeting",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NHERI natural hazards REU",
+   "where": "Several testing facilities",
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "deadline": "2027-02-07",
+   "dates": "Jun 14 – Aug 20, 2027",
+   "pay": "$7,000, housing subsidy, travel",
+   "url": "https://designsafe-ci.org/media/filer_public/93/49/934948d5-487a-49d6-9aed-8444fc27403d/2027_nheri_reu_summer_program_flyer.pdf",
+   "note": "Wind, earthquake and storm engineering",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Northwestern Materials Research Center REU",
+   "where": "Evanston, IL",
+   "majors": [
+    "chemical",
+    "mechanical"
+   ],
+   "deadline": "2027-02-12",
+   "dates": "Jun 14 – Aug 13, 2027",
+   "pay": "$6,000 plus travel allowance",
+   "url": "https://mrsec.northwestern.edu/education/undergraduate-opportunities.html",
+   "note": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Columbia Materials Research Center REU",
+   "where": "New York, NY",
+   "majors": [
+    "chemical",
+    "mechanical",
+    "electrical"
+   ],
+   "deadline": "2027-02-12",
+   "dates": "",
+   "pay": "",
+   "url": "https://mrsec.columbia.edu/content/research-experiences-undergraduates-reu",
+   "note": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Georgia Tech SURE",
+   "where": "Atlanta, GA",
+   "majors": [
+    "all"
+   ],
+   "deadline": "2027-02-15",
+   "dates": "10 weeks",
+   "pay": "",
+   "url": "https://sure.gatech.edu/",
+   "note": "Rising juniors and seniors in any computing, engineering or science major at a US school",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Ohio State NeXUS REU (ultrafast lasers)",
+   "where": "Columbus, OH",
+   "majors": [
+    "chemical",
+    "electrical"
+   ],
+   "deadline": "2027-02-15",
+   "dates": "10 weeks",
+   "pay": "$7,000, housing and travel",
+   "url": "https://nsf-nexus.osu.edu/education-and-outreach/nexus-reu",
+   "note": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "UW-Eau Claire High-Performance Computing REU",
+   "where": "Eau Claire, WI",
+   "majors": [
+    "compsci"
+   ],
+   "deadline": "2027-03-01",
+   "dates": "Jun 7 – Aug 6, 2027",
+   "pay": "",
+   "url": "https://hpc.uwec.edu/explore-opportunities/nsf-reu/",
+   "note": "US citizens and permanent residents",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Quantum@UW REU",
+   "where": "Seattle, WA",
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "deadline": "",
+   "dates": "10 weeks, summer 2027",
+   "pay": "NSF-funded",
+   "url": "https://quantumreu.cs.washington.edu/",
+   "note": "Quantum algorithms, cryptography and hardware",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Boston University Photonics REUs",
+   "where": "Boston, MA",
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "deadline": "",
+   "dates": "May 30 – Aug 7, 2027",
+   "pay": "",
+   "url": "https://www.bu.edu/photonics-programs/reu/programs/",
+   "note": "Several programs; no research experience needed",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Wake Forest Biomedical Engineering and Informatics",
+   "where": "Winston-Salem, NC",
+   "majors": [
+    "biomedical"
+   ],
+   "deadline": "",
+   "dates": "May 25 – Jul 30, 2027",
+   "pay": "",
+   "url": "https://school.wakehealth.edu/departments/biomedical-engineering/center-for-injury-biomechanics/summer-research-opportunities",
+   "note": "Injury biomechanics, imaging and informatics. Up to 50 students",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Cornell NanoScale Facility summer programs",
+   "where": "Ithaca, NY",
+   "majors": [
+    "electrical",
+    "chemical",
+    "biomedical"
+   ],
+   "deadline": "",
+   "dates": "Summer 2027",
+   "pay": "",
+   "url": "https://cnf.cornell.edu/education/reu",
+   "note": "Microelectronics and materials, plus a cardiac engineering program",
+   "checked": "2026-12-27"
+  }
+ ]
+}

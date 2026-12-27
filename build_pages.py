@@ -120,6 +120,8 @@ def main():
     lines += ["", "## Certificates and courses", "",
               "[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, "
               "free ones first, and course lists grouped by topic.",
+              "", "## Summer research", "",
+              "[Paid summer research programs for undergraduates](research/README.md), by major, soonest deadline first.",
               "", "## Hackathons and conferences", "",
               "[Upcoming hackathons and conferences](events/README.md): hackathons for computer science and computer engineering, "
               "and conferences for every major, soonest first.",
@@ -146,6 +148,8 @@ def main():
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
               "| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |",
               "| `ai_companies.json` | AI companies the hub always keeps, with their majors, careers page and job board. Add a line to add a company. |",
+              "| `research.py`, `research_seed.json` | Writes `research/` and `data/research/`: summer research programs, each read on its own page. |",
+              "| `company_pages.json`, `company_pages.py` | Employers the public lists miss, each with a careers page the hub can open. |",
               "| `sources.json` | Job boards of companies the public lists miss (Oura, Reddit, Discord, Wisk). Read with `--live`. |",
               "| `watchlist.json`, `check_watchlist.py` | Well-known employers by field, and the check that writes `MISSING.md`. |",
               "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]

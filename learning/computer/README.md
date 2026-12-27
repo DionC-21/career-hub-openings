@@ -8,6 +8,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [MATLAB and Simulink Onramp](https://www.freecodecamp.org/news/free-certificates/) | MATLAB | Free | About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB |
 | [Cisco Networking Academy CCNA courses](https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html) | Networking | Free | Three courses: Introduction to Networks, Switching and Routing, Enterprise Networking; finishers can earn a discount voucher for the exam |
 | [Altium Education PCB Design Certificate](https://www.altium.com/education/student-licenses) | PCB design | Free | Comes with a free Altium Designer license; finish every module to earn it |
 | [SOLIDWORKS Electrical Design Associate (CSWA-E)](https://www.solidworks.com/certifications/academic-certification.md) | Electrical schematics and harnesses | Free if your school is a SOLIDWORKS Academic Certification Provider | Ask the department whether FAMU-FSU is a provider |
