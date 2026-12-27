@@ -10,7 +10,7 @@ import json
 import pathlib
 import shutil
 
-from build_feed import HUB, kind_for, paths_for
+from build_feed import HUB, hubs_for, kind_for, paths_for
 
 HERE = pathlib.Path(__file__).parent
 OPEN_DAYS = 90
@@ -27,7 +27,7 @@ def main():
     today = dt.date.today()
     since = (today - dt.timedelta(days=OPEN_DAYS)).isoformat()
     by_co = {}
-    for src, hub in HUB.items():
+    for src in HUB:
         f = HERE / "out" / f"{src}_listings.json"
         if not f.exists():
             continue
@@ -43,8 +43,9 @@ def main():
             co = by_co.setdefault(name.lower(), {"name": name, "rows": {}})
             item = co["rows"].setdefault(r["url"], {"t": r["title"][:120], "l": (r.get("location") or "")[:80], "u": r["url"],
                                                     "p": r["posted"], "k": kind, "m": [], "x": []})
-            if hub not in item["m"]:
-                item["m"].append(hub)
+            for hub in hubs_for(src, r["title"]):
+                if hub not in item["m"]:
+                    item["m"].append(hub)
             for p in paths_for(src, str(r.get("subfield", "")).lower(), kind, r["title"], name):
                 if p not in item["x"] and len(item["x"]) < 4:
                     item["x"].append(p)

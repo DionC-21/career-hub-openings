@@ -1,6 +1,6 @@
 """Turns the scraper's out/<major>_listings.json into the small files the career hub reads.
 
-One file per hub major in data/: only postings the scraper is sure about, from the
+One file per hub major in data/ (ComputerScience.json for Computer Science): only postings the scraper is sure about, from the
 last 30 days, newest first, trimmed to MAX_ROWS so the hub stays fast.
 Row keys: t title, c company, l location, u link, p posted (YYYY-MM-DD),
 k kind (Internship, Co-op, New grad, Research), s subfield, x career paths.
@@ -34,7 +34,9 @@ PATHS = {
     "computer": {"embedded": "Embedded systems", "fpga": "Chips and hardware", "hardware": "Chips and hardware",
                  "computer architecture": "Chips and hardware", "networking": "Chips and hardware",
                  "validation": "Systems engineering", "robotics": "Robotics and autonomy", "systems software": "Software"},
-    "compsci": {"ai and machine": "AI and machine learning", "data science": "AI and machine learning"},
+    "compsci": {"ai and machine": "AI and machine learning", "data science": "Data and analytics", "data engineering": "Data and analytics",
+                "quant": "Data and analytics", "security": "Cybersecurity", "cloud": "Cloud and IT", "it and support": "Cloud and IT",
+                "networking": "Cloud and IT"},
     "chemical": {"process engineering": "Chemical process", "process control": "Chemical process",
                  "oil": "Chemical process", "chemical": "Chemical process", "food": "Chemical process",
                  "water": "Environmental and safety", "process safety": "Environmental and safety",
@@ -78,9 +80,12 @@ KEYWORDS = {
     "Computer": {"Embedded systems": r"embedded|firmware|microcontroller|\brtos\b|device driver|\bbsp\b",
                  "Robotics and autonomy": r"robot|autonom|perception|\bslam\b|motion planning|self-driving|\bdrone|\buav\b",
                  "AI and machine learning": r"machine learning|\bml\b|\bai\b|deep learning|computer vision|\bnlp\b|\bllm|data scien",
+                 "Data and analytics": r"\bdata (scien|engineer|analy)|\banalytics|business intelligence|\bquant(itative)?\b",
+                 "Cybersecurity": r"cyber|information security|\binfosec|security (engineer|analyst|software|research|operations|intern)|application security|penetration test",
+                 "Cloud and IT": r"\bcloud|devops|site reliability|\bsre\b|infrastructure engineer|system administrator|it support|help ?desk|information technology",
                  "Chips and hardware": r"\bfpga|\basic\b|\brtl\b|verilog|\bvlsi|silicon|chip|\bsoc\b|hardware|\bpcb\b|digital design|design verification|" + SEMI,
                  "Systems engineering": r"systems engineer|system engineer|systems integration|validation|\btest engineer",
-                 "Software": r"software|developer|full stack|backend|frontend|\bweb\b|mobile|\bcloud|devops"},
+                 "Software": r"software|developer|full.?stack|back.?end|front.?end|\bweb\b|mobile"},
     "Electrical": {"Power and energy": r"\bpower\b|substation|transmission|distribution|utility|\bgrid|protection|renewable|solar|\bwind\b|nuclear|\benergy",
                    "Chips and hardware": r"\bfpga|\basic\b|\brtl\b|\bvlsi|silicon|chip|\bpcb\b|hardware|circuit|analog|mixed.signal|" + SEMI,
                    "RF and communications": r"\brf\b|antenna|microwave|wireless|radar|signal processing|\bdsp\b|communications|photonic",
@@ -105,6 +110,13 @@ KEYWORDS = {
                    "Manufacturing": r"manufactur|production|tooling|\bcnc\b|process engineer|weld",
                    "Mechanical design": r"mechanical design|design engineer|product design|\bcad\b|mechanical engineer|\bfea\b|structures"},
 }
+# Computer Science is its own hub major. It reads only the compsci list, with hardware roles left out.
+# Computer (computer engineering) reads both lists, so it keeps hardware and software.
+CS = "Computer Science"
+CS_PATHS = ["Software", "AI and machine learning", "Data and analytics", "Cybersecurity", "Cloud and IT", "Research"]
+HARDWARE = re.compile(r"embedded|firmware|microcontroller|\brtos\b|device driver|\bbsp\b|\bfpga|\basics?\b|\brtl\b|verilog|\bvlsi|silicon|\bchips?\b"
+                      r"|\bsoc\b(?! analyst)|hardware|\bpcb\b|digital design|design verification|semiconductor|circuit|electronic|electrical|mechanical"
+                      r"|computer engineer|computer architect|robotics engineer|mechatronic|\bphotonic|\bantenna|\brf\b|manufactur|\blab technician", re.I)
 SPACE = re.compile(r"space|launch|rocket|satellite|orbital|aero|aircraft|aviation|missile|avionic|flight", re.I)
 AUTO_RE = re.compile(AUTO + r"|powertrain|chassis|vehicle dynamics|\bev\b|electric vehicle|drivetrain", re.I)
 KEY_RE = {hub: {path: re.compile(rx, re.I) for path, rx in table.items()} for hub, table in KEYWORDS.items()}
@@ -139,6 +151,16 @@ def paths_for(major, subfield, kind, title="", company=""):
     return out[:4]
 
 
+def hubs_for(major, title):
+    """The hub majors one posting belongs to."""
+    hub = HUB[major]
+    return [hub, CS] if major == "compsci" and not HARDWARE.search(title) else [hub]
+
+
+def paths_in(hub, paths):
+    return ([p for p in paths if p in CS_PATHS] or ["Software"]) if hub == CS else paths
+
+
 def kind_for(row):
     if row.get("kind") == "research":
         return "Research"
@@ -151,7 +173,7 @@ def main():
     today = dt.date.today()
     since = (today - dt.timedelta(days=30)).isoformat()
     merged = {}
-    for src, hub in HUB.items():
+    for src in HUB:
         f = HERE / "out" / f"{src}_listings.json"
         if not f.exists():
             continue
@@ -166,9 +188,11 @@ def main():
             sub = str(r.get("subfield", "")).lower()
             item = {"t": r["title"][:120], "c": r["company"][:80], "l": (r.get("location") or "")[:80], "u": r["url"],
                     "p": r["posted"], "k": kind, "s": r.get("subfield", ""), "x": paths_for(src, sub, kind, r["title"], r["company"])}
-            seen = merged.setdefault(hub, {}).setdefault(r["url"], item)
-            if seen is not item:
-                seen["x"] = (seen["x"] + [p for p in item["x"] if p not in seen["x"]])[:4]
+            for name in hubs_for(src, r["title"]):
+                mine = {**item, "x": paths_in(name, item["x"])}
+                seen = merged.setdefault(name, {}).setdefault(r["url"], mine)
+                if seen is not mine:
+                    seen["x"] = (seen["x"] + [p for p in mine["x"] if p not in seen["x"]])[:4]
     out = HERE / "data"
     out.mkdir(exist_ok=True)
     counts = {}
@@ -181,7 +205,7 @@ def main():
                 kept.append(r)
                 used[group] = used.get(group, 0) + 1
         counts[hub] = {"kept": len(kept), "found": len(rows)}
-        (out / f"{hub}.json").write_text(json.dumps({"updated": today.isoformat(), "found": len(rows), "rows": kept},
+        (out / f"{hub.replace(' ', '')}.json").write_text(json.dumps({"updated": today.isoformat(), "found": len(rows), "rows": kept},
                                                     ensure_ascii=False, separators=(",", ":")))
     (out / "index.json").write_text(json.dumps({"updated": today.isoformat(), "majors": counts}, indent=1))
     print(json.dumps(counts))
