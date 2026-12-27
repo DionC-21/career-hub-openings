@@ -1,0 +1,82 @@
+{
+ "updated": "2026-12-26",
+ "certificates_checked": "2026-12-26",
+ "majors": {
+  "aerospace": {
+   "certificates": 13,
+   "free_certificates": 5,
+   "courses": 109,
+   "courses_with_certificate": 4
+  },
+  "biomedical": {
+   "certificates": 7,
+   "free_certificates": 2,
+   "courses": 123,
+   "courses_with_certificate": 4
+  },
+  "chemical": {
+   "certificates": 7,
+   "free_certificates": 3,
+   "courses": 45,
+   "courses_with_certificate": 4
+  },
+  "civil": {
+   "certificates": 12,
+   "free_certificates": 3,
+   "courses": 7,
+   "courses_with_certificate": 4
+  },
+  "compsci": {
+   "certificates": 27,
+   "free_certificates": 15,
+   "courses": 1775,
+   "courses_with_certificate": 134
+  },
+  "computer": {
+   "certificates": 14,
+   "free_certificates": 6,
+   "courses": 315,
+   "courses_with_certificate": 15
+  },
+  "electrical": {
+   "certificates": 12,
+   "free_certificates": 5,
+   "courses": 116,
+   "courses_with_certificate": 10
+  },
+  "environmental": {
+   "certificates": 8,
+   "free_certificates": 1,
+   "courses": 7,
+   "courses_with_certificate": 4
+  },
+  "industrial": {
+   "certificates": 11,
+   "free_certificates": 4,
+   "courses": 48,
+   "courses_with_certificate": 16
+  },
+  "mechanical": {
+   "certificates": 13,
+   "free_certificates": 5,
+   "courses": 123,
+   "courses_with_certificate": 6
+  }
+ },
+ "lists": {
+  "Developer-Y/cs-video-courses": 1381,
+  "prakhar1989/awesome-courses": 217,
+  "ossu/computer-science": 53,
+  "ossu/data-science": 32,
+  "PanXProject/awesome-certificates": 140,
+  "kitspace/awesome-electronics": 12,
+  "kevingreenman/awesome-chemical-engineering-education": 41,
+  "m2n037/awesome-mecheng": 21,
+  "mahran-sayed/awesome-aerospace-engineering": 98,
+  "awelist/awesome-civil-engineering": 3,
+  "awelist/awesome-environmental-engineering": 3,
+  "awelist/awesome-mechanical-engineering": 2,
+  "awelist/awesome-aerospace-engineering": 2,
+  "ossu/bioinformatics": 42
+ }
+}

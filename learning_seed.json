@@ -1,0 +1,898 @@
+{
+ "checked": "2026-12-26",
+ "note": "Checked by hand. Edit this file to add or fix a certificate; majors is a list of major keys or [\"all\"].",
+ "certificates": [
+  {
+   "name": "Cisco Networking Academy: Introduction to Cybersecurity, Network Defense, Cyber Threat Management",
+   "area": "Cybersecurity",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced courses with badges",
+   "url": "https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Microsoft Applied Skills (security labs)",
+   "area": "Cybersecurity",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Hands-on lab assessments, for example identity and access with Microsoft Entra",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "freeCodeCamp Information Security",
+   "area": "Cybersecurity",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Project-based",
+   "url": "https://www.freecodecamp.org/news/free-certificates/",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "ISC2 Certified in Cybersecurity (CC)",
+   "area": "Cybersecurity",
+   "cost": "No longer free",
+   "free": false,
+   "best_paid": false,
+   "notes": "The free program stopped taking new people on May 20, 2026",
+   "url": "https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "CompTIA Security+",
+   "area": "Cybersecurity",
+   "cost": "$439 list; about $209 through CompTIA’s academic store",
+   "free": false,
+   "best_paid": false,
+   "notes": "The usual first paid security certification; new SY0-801 version since November 17, 2026",
+   "url": "https://hackerdna.com/blog/costo-certificacion-security-plus",
+   "cost_source": "https://comparitech.com/blog/information-security/how-much-security-plus-certification-cost",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "CISSP",
+   "area": "Cybersecurity",
+   "cost": "$749",
+   "free": false,
+   "best_paid": true,
+   "notes": "Needs five years of work in two of eight domains. Pass it earlier and you become an Associate of ISC2, with six years to earn the experience",
+   "url": "https://www.isc2.org/Insights/2026/05/CISSP-Experiene-Waiver-Updates",
+   "cost_source": "https://destcert.com/resources/cissp-exam-requirements/",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "AWS Educate",
+   "area": "Cloud",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced training and hands-on labs, no credit card",
+   "url": "https://aws.amazon.com/educate",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "AWS Student Rewards",
+   "area": "Cloud",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Earn 21 badges on AWS Builder Center for a free Cloud Practitioner or AI Practitioner exam voucher (about $100)",
+   "url": "https://builder.aws.com/content/3IPtEZXa9emZLfewk5Sq1V9M64t/certifications-guide",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Google Cloud skill badges",
+   "area": "Cloud",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Students get 200 free lab credits; badges come from hands-on challenge labs",
+   "url": "https://cloud.google.com/edu/students",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Google Cloud GEAR Get Certified",
+   "area": "Cloud",
+   "cost": "Free, by cohort",
+   "free": true,
+   "best_paid": false,
+   "notes": "Finish the labs and badges on time to earn a free exam voucher; spots are first come, first served",
+   "url": "https://developers.google.com/program/gear/getcertified?hl=en",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Microsoft Applied Skills",
+   "area": "Cloud",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Verified students also get discounts on Microsoft certification exams",
+   "url": "https://learn.microsoft.com/en-us/training/student-hub/credentials",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "AWS Solutions Architect Associate",
+   "area": "Cloud",
+   "cost": "Check AWS for the current price",
+   "free": false,
+   "best_paid": true,
+   "notes": "The most requested cloud certification for entry-level roles",
+   "url": "",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Cisco Networking Academy CCNA courses",
+   "area": "Networking",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Three courses: Introduction to Networks, Switching and Routing, Enterprise Networking; finishers can earn a discount voucher for the exam",
+   "url": "https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html",
+   "cost_source": "https://lk.linkedin.com/in/osindu",
+   "majors": [
+    "compsci",
+    "computer"
+   ]
+  },
+  {
+   "name": "CCNA",
+   "area": "Networking",
+   "cost": "Discounted through the course above",
+   "free": false,
+   "best_paid": true,
+   "notes": "The standard networking credential",
+   "url": "",
+   "cost_source": "",
+   "majors": [
+    "compsci",
+    "computer"
+   ]
+  },
+  {
+   "name": "NVIDIA Deep Learning Institute",
+   "area": "Data and AI",
+   "cost": "Many courses free; paid ones start at $30",
+   "free": false,
+   "best_paid": false,
+   "notes": "Select courses give a certificate of competency after an assessment",
+   "url": "https://www.nvidia.com/en-us/learn/training/support/",
+   "cost_source": "https://www.nvidia.com/en-us/training/online",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "freeCodeCamp data and machine learning certifications",
+   "area": "Data and AI",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Project-based",
+   "url": "https://www.freecodecamp.org/news/free-certificates/",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Kaggle Learn",
+   "area": "Data and AI",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Short courses with certificates",
+   "url": "",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "AWS AI Practitioner",
+   "area": "Data and AI",
+   "cost": "Free through AWS Student Rewards",
+   "free": true,
+   "best_paid": false,
+   "notes": "Foundational AI and machine learning",
+   "url": "https://builder.aws.com/content/3IPtEZXa9emZLfewk5Sq1V9M64t/certifications-guide",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "AWS Machine Learning Engineer Associate or Google Professional Machine Learning Engineer",
+   "area": "Data and AI",
+   "cost": "Check the provider for the current price",
+   "free": false,
+   "best_paid": true,
+   "notes": "For machine learning engineering roles",
+   "url": "",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "freeCodeCamp",
+   "area": "Software and DevOps",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Courses, projects and certifications are all free",
+   "url": "https://freecodecamp.org/",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "GitHub Foundations",
+   "area": "Software and DevOps",
+   "cost": "Free for verified students",
+   "free": true,
+   "best_paid": false,
+   "notes": "Git and GitHub basics",
+   "url": "https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Linux Foundation introductory courses",
+   "area": "Software and DevOps",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "For example Introduction to Linux",
+   "url": "",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Certified Kubernetes Administrator (CKA)",
+   "area": "Software and DevOps",
+   "cost": "$445 list; often half price in sales",
+   "free": false,
+   "best_paid": true,
+   "notes": "The standard DevOps and platform certification",
+   "url": "https://itsfoss.com/news/lf-cyber-monday-offer-26/",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ]
+  },
+  {
+   "name": "Altium Education PCB Design Certificate",
+   "area": "PCB design",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Comes with a free Altium Designer license; finish every module to earn it",
+   "url": "https://www.altium.com/education/student-licenses",
+   "cost_source": "https://education.altium.com/",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS Electrical Design Associate (CSWA-E)",
+   "area": "Electrical schematics and harnesses",
+   "cost": "Free if your school is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "best_paid": false,
+   "notes": "Ask the department whether FAMU-FSU is a provider",
+   "url": "https://www.solidworks.com/certifications/academic-certification.md",
+   "cost_source": "https://www.solidworks.com/educertification",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "NI Certified LabVIEW Associate Developer (CLAD)",
+   "area": "Test, measurement and data acquisition",
+   "cost": "Free through some campus LabVIEW boot camps (example); otherwise paid",
+   "free": true,
+   "best_paid": false,
+   "notes": "One-hour multiple-choice exam, no prerequisite",
+   "url": "https://education.ni.com/badges/resources/1254",
+   "cost_source": "https://engineering.tamu.edu/news/2014/04/labview-boot-camp-2014.html",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "NVIDIA Deep Learning Institute CUDA courses",
+   "area": "GPU and embedded AI",
+   "cost": "Some free; CUDA C++ courses about $30–$90",
+   "free": false,
+   "best_paid": false,
+   "notes": "Certificate of competency on select courses",
+   "url": "https://www.nvidia.com/en-eu/training/online.md",
+   "cost_source": "",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "Cisco CCNA courses",
+   "area": "Networking",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Free Networking Academy courses that prepare for the paid CCNA exam",
+   "url": "https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html",
+   "cost_source": "",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "NABCEP PV Associate",
+   "area": "Solar and power",
+   "cost": "$25 application plus $125 exam",
+   "free": false,
+   "best_paid": false,
+   "notes": "Needs an approved course first; NC State’s course is $350 for students, exam included",
+   "url": "https://www.nabcep.org/?p=28940",
+   "cost_source": "https://nccleantech.ncsu.edu/scheduled-courses/",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "IPC Certified Interconnect Designer (CID)",
+   "area": "Professional PCB design",
+   "cost": "About $1,500–$2,200, including two days of class",
+   "free": false,
+   "best_paid": true,
+   "notes": "Exam of 100+ questions, 73% to pass. Worth it once you design boards for a job",
+   "url": "https://www.electronics.org/ipc-designer-certification-program",
+   "cost_source": "https://www.raypcb.com/?p=43962",
+   "majors": [
+    "electrical",
+    "computer"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS CAD Design Associate (CSWA)",
+   "area": "CAD",
+   "cost": "Free if your school is an Academic Certification Provider",
+   "free": true,
+   "best_paid": false,
+   "notes": "Through the SkillForce program, student interns can also get a free CSWA voucher",
+   "url": "https://www.solidworks.com/educertification",
+   "cost_source": "https://www.solidworks.com/skillforce",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS Simulation Associate (CSWA-S)",
+   "area": "Finite element analysis",
+   "cost": "Free through a provider school",
+   "free": true,
+   "best_paid": false,
+   "notes": "20 questions in 120 minutes; useful for mechanical, structural and civil",
+   "url": "https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS Additive Manufacturing Associate (CSWA-AM)",
+   "area": "3D printing",
+   "cost": "Free through a provider school",
+   "free": true,
+   "best_paid": false,
+   "notes": "",
+   "url": "https://www.solidworks.com/certifications/academic-certification.md",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS CAD Design Professional (CSWP), academic version",
+   "area": "Advanced CAD",
+   "cost": "Free through a provider school",
+   "free": true,
+   "best_paid": false,
+   "notes": "The step up from CSWA",
+   "url": "https://www.solidworks.com/certifications/academic-certification.md",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "Autodesk certification prep courses",
+   "area": "Fusion, Inventor, CAM",
+   "cost": "Courses free; exams paid",
+   "free": false,
+   "best_paid": false,
+   "notes": "Beta exams have sometimes given passers a free voucher",
+   "url": "https://www.autodesk.com/certification/support",
+   "cost_source": "https://forums.autodesk.com/t5/fusion-design-validate-document/take-an-autodesk-beta-exam-and-get-75-off-fusion-360/m-p/10361932",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "Autodesk Certified Professional in Design for Manufacturing (Fusion)",
+   "area": "CAD and manufacturing",
+   "cost": "$200",
+   "free": false,
+   "best_paid": false,
+   "notes": "Valid three years",
+   "url": "https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "Autodesk Certified Professional in CAM for 3-Axis Milling",
+   "area": "Machining",
+   "cost": "$200",
+   "free": false,
+   "best_paid": false,
+   "notes": "120-minute exam",
+   "url": "https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "ASME GD&T Professional (GDTP) Technologist, Y14.5-2018",
+   "area": "Drawings and tolerancing",
+   "cost": "$395",
+   "free": false,
+   "best_paid": true,
+   "notes": "The credential for reading and applying GD&T; Senior level is $495",
+   "url": "https://www.asme.org/getmedia/8d258559-2179-491e-8a60-b4aaee94d557/ASME_GDTP_Pricing_Structure.pdf",
+   "cost_source": "",
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ]
+  },
+  {
+   "name": "Procore certifications",
+   "area": "Construction management",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "A student certification plus role-based ones; links straight to LinkedIn",
+   "url": "https://www.procore.com/en-ae/certification",
+   "cost_source": "https://learn.procore.com/product-certification-student",
+   "majors": [
+    "civil"
+   ]
+  },
+  {
+   "name": "SOLIDWORKS Simulation Associate (CSWA-S)",
+   "area": "Structural analysis",
+   "cost": "Free through a provider school",
+   "free": true,
+   "best_paid": false,
+   "notes": "Recommended for structural and civil undergraduates",
+   "url": "https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/",
+   "cost_source": "",
+   "majors": [
+    "civil"
+   ]
+  },
+  {
+   "name": "Autodesk certification prep courses",
+   "area": "Civil 3D, Revit",
+   "cost": "Courses free; exams paid",
+   "free": false,
+   "best_paid": false,
+   "notes": "Prepare for the Autodesk exams below",
+   "url": "https://www.autodesk.com/certification/support",
+   "cost_source": "",
+   "majors": [
+    "civil"
+   ]
+  },
+  {
+   "name": "OSHA 10-Hour Construction",
+   "area": "Site safety",
+   "cost": "About $59–$89",
+   "free": false,
+   "best_paid": false,
+   "notes": "Official Department of Labor card; useful for civil, mechanical, chemical and industrial",
+   "url": "https://www.osha.gov/training/outreach",
+   "cost_source": "",
+   "majors": [
+    "civil",
+    "environmental"
+   ]
+  },
+  {
+   "name": "LEED Green Associate",
+   "area": "Sustainable buildings",
+   "cost": "$100 for verified students ($250 standard)",
+   "free": false,
+   "best_paid": false,
+   "notes": "A harder exam version replaced the old one in spring 2026",
+   "url": "https://umbrex.com/resources/professional-credentials-directory/leed-ga/",
+   "cost_source": "https://advisingblog.ece.uw.edu/2026/03/31/leed-final-training-workshops-4-26/",
+   "majors": [
+    "civil",
+    "environmental"
+   ]
+  },
+  {
+   "name": "Autodesk Certified Professional: Civil 3D for Infrastructure Design",
+   "area": "Civil design software",
+   "cost": "$200 voucher",
+   "free": false,
+   "best_paid": false,
+   "notes": "Autodesk suggests roughly 400–1,200 hours of software use first",
+   "url": "https://thinkedu.com/products/autodesk-certified-professional-exam-acp-voucher-copy",
+   "cost_source": "",
+   "majors": [
+    "civil"
+   ]
+  },
+  {
+   "name": "FE Civil, then the PE Civil",
+   "area": "Licensure",
+   "cost": "$225 for the FE; $400 for the PE later",
+   "free": false,
+   "best_paid": true,
+   "notes": "Civil is the major where the PE license matters most",
+   "url": "https://ncees.org/engineering/fe/",
+   "cost_source": "",
+   "majors": [
+    "civil"
+   ]
+  },
+  {
+   "name": "SAChE process safety certificates",
+   "area": "Process safety",
+   "cost": "Free with a free AIChE undergraduate membership",
+   "free": true,
+   "best_paid": false,
+   "notes": "Non-members pay $159–$239 per course; each course is its own certificate",
+   "url": "https://aiche.org/sache",
+   "cost_source": "https://www.aiche.org/ili/academy/courses/ela984/sacher-inherently-safer-design",
+   "majors": [
+    "chemical"
+   ]
+  },
+  {
+   "name": "CCPS Process Safety Fundamentals Certificate (CCPSf)",
+   "area": "Process safety",
+   "cost": "Free for students who complete the SAChE courses",
+   "free": true,
+   "best_paid": false,
+   "notes": "Awarded for passing 24 of the 36 SAChE courses with at least 80% on each",
+   "url": "https://chenected.aiche.org/2024/06/chat-louisa-nara-process-safety-resources-every-level-expertise",
+   "cost_source": "",
+   "majors": [
+    "chemical"
+   ]
+  },
+  {
+   "name": "OSHA 10-Hour General Industry",
+   "area": "Plant safety",
+   "cost": "About $59–$89",
+   "free": false,
+   "best_paid": false,
+   "notes": "Official Department of Labor card; useful for civil, mechanical, chemical and industrial",
+   "url": "https://www.osha.gov/training/outreach",
+   "cost_source": "",
+   "majors": [
+    "chemical"
+   ]
+  },
+  {
+   "name": "ASQ Six Sigma Yellow Belt",
+   "area": "Process improvement",
+   "cost": "$434",
+   "free": false,
+   "best_paid": false,
+   "notes": "No experience required",
+   "url": "https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ",
+   "cost_source": "",
+   "majors": [
+    "chemical"
+   ]
+  },
+  {
+   "name": "FE Chemical",
+   "area": "Licensure",
+   "cost": "$225",
+   "free": false,
+   "best_paid": true,
+   "notes": "68% first-time pass rate for recent graduates in NCEES’s January 2026 table",
+   "url": "https://ncees.org/engineering/fe/",
+   "cost_source": "https://open-exam-prep.com/blog/fe-chemical-exam-guide-2026",
+   "majors": [
+    "chemical"
+   ]
+  },
+  {
+   "name": "Microsoft Applied Skills",
+   "area": "Data and business tools",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Lab-based assessments",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "freeCodeCamp Data Analysis with Python",
+   "area": "Data analysis",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Project-based",
+   "url": "https://www.freecodecamp.org/news/free-certificates/",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "ASCM student membership",
+   "area": "Supply chain",
+   "cost": "Free for full-time students",
+   "free": true,
+   "best_paid": false,
+   "notes": "Lowers prices on ASCM exams below",
+   "url": "https://www.ascm.org/unemployment-membership/",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "ASQ Six Sigma Yellow Belt",
+   "area": "Quality",
+   "cost": "$434",
+   "free": false,
+   "best_paid": false,
+   "notes": "No experience required",
+   "url": "https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "Microsoft Power BI Data Analyst (PL-300)",
+   "area": "Dashboards and analytics",
+   "cost": "Verified students get about 45% off role-based Microsoft exams",
+   "free": false,
+   "best_paid": false,
+   "notes": "Common in operations roles",
+   "url": "https://trainingsupport.microsoft.com/en-us/mcp/forum/all/exam-discounts-for-students/7066683e-5dce-43ea-b22d-ec4dd7dde2ee",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "CAPM",
+   "area": "Project management",
+   "cost": "$225 with a $32 PMI student membership",
+   "free": false,
+   "best_paid": false,
+   "notes": "Entry step before the PMP, which needs work experience",
+   "url": "https://www.nasdaq.com/articles/capm-certification-cost-and-requirements",
+   "cost_source": "",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "ASCM CPIM",
+   "area": "Planning and inventory",
+   "cost": "$495 for ASCM PLUS members, $645 otherwise",
+   "free": false,
+   "best_paid": false,
+   "notes": "No eligibility requirements; 150 questions",
+   "url": "https://www.examcert.app/blog/cpim-requirements-2026/",
+   "cost_source": "https://massachusettsminuteman.ascm.org/CPIM_Self-Study",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "Lean Six Sigma Green Belt",
+   "area": "Process improvement",
+   "cost": "IASSC Green Belt about $402, no prerequisite",
+   "free": false,
+   "best_paid": true,
+   "notes": "ASQ’s Green Belt ($483) needs three years of work experience, so take IASSC as a student",
+   "url": "",
+   "cost_source": "https://trainingcost.com/certifications/six-sigma-certification-cost",
+   "majors": [
+    "industrial"
+   ]
+  },
+  {
+   "name": "ISO 13485:2016 Medical Device QMS Essentials (Great Learning)",
+   "area": "Medical device quality systems",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "About 3.75 hours with quizzes and a completion certificate; an introduction, not the auditor credential",
+   "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/iso-13485-2016-medical-device-qms-essentials",
+   "cost_source": "",
+   "majors": [
+    "biomedical"
+   ]
+  },
+  {
+   "name": "CITI Good Clinical Practice for Clinical Investigations of Devices",
+   "area": "Clinical research on devices",
+   "cost": "$129 on your own; often free through a university CITI subscription",
+   "free": false,
+   "best_paid": false,
+   "notes": "About 3 hours; follows FDA rules and ISO 14155. Ask your research office before paying",
+   "url": "https://about.citiprogram.org/course/gcp-for-clinical-investigations-of-devices/",
+   "cost_source": "",
+   "majors": [
+    "biomedical"
+   ]
+  },
+  {
+   "name": "40-Hour HAZWOPER",
+   "area": "Hazardous waste sites and remediation",
+   "cost": "Varies by provider; one community college lists $475",
+   "free": false,
+   "best_paid": false,
+   "notes": "Asked for by many environmental consulting jobs; needs an 8-hour refresher each year",
+   "url": "https://www.hccs.edu/programs--courses/explore-all-programs/hazwoper-40-hr-training/",
+   "cost_source": "",
+   "majors": [
+    "environmental",
+    "civil"
+   ]
+  },
+  {
+   "name": "Envision Sustainability Professional (ENV SP)",
+   "area": "Sustainable infrastructure",
+   "cost": "Student price not confirmed; an older university list shows $100 training with a free exam",
+   "free": false,
+   "best_paid": false,
+   "notes": "Run by the Institute for Sustainable Infrastructure; check its site for the current student price",
+   "url": "https://sustainableinfrastructure.org/wp-content/uploads/2021/04/Final_Student-ENV-SP.pdf",
+   "cost_source": "https://WWW.USF.EDU/pcgs/documents/sustainability-certifications-3.pdf",
+   "majors": [
+    "environmental",
+    "civil"
+   ]
+  },
+  {
+   "name": "GitHub Foundations",
+   "area": "Any major that writes code",
+   "cost": "Free for students verified through GitHub Education",
+   "free": true,
+   "best_paid": false,
+   "notes": "Version control and collaboration basics",
+   "url": "https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/",
+   "cost_source": "",
+   "majors": [
+    "all"
+   ]
+  },
+  {
+   "name": "OSHA 10-Hour (Construction or General Industry)",
+   "area": "Safety on sites and plants",
+   "cost": "About $59–$89 online",
+   "free": false,
+   "best_paid": false,
+   "notes": "Official Department of Labor card; useful for civil, mechanical, chemical and industrial",
+   "url": "https://www.osha.gov/training/outreach",
+   "cost_source": "https://www.360training.com/course/new-york-osha-10-hour-construction-training",
+   "majors": [
+    "all"
+   ]
+  },
+  {
+   "name": "CAPM (Certified Associate in Project Management)",
+   "area": "Project management",
+   "cost": "$225 for PMI members, $300 otherwise; student membership is $32",
+   "free": false,
+   "best_paid": false,
+   "notes": "Entry step before the PMP, which needs work experience",
+   "url": "https://www.nasdaq.com/articles/capm-certification-cost-and-requirements",
+   "cost_source": "https://pmstudycircle.com/pmi-membership-fee/",
+   "majors": [
+    "all"
+   ]
+  },
+  {
+   "name": "ASQ Six Sigma Yellow Belt",
+   "area": "Quality and process improvement",
+   "cost": "$434 exam; ASQ members save $100",
+   "free": false,
+   "best_paid": false,
+   "notes": "Green Belt is the version employers ask for most",
+   "url": "https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ",
+   "cost_source": "",
+   "majors": [
+    "all"
+   ]
+  },
+  {
+   "name": "FE exam",
+   "area": "Licensure (Engineer in Training)",
+   "cost": "$225 paid to NCEES, plus any state board fee",
+   "free": false,
+   "best_paid": true,
+   "notes": "110 questions; take it in your final year while coursework is fresh. It is the first step toward a PE license",
+   "url": "https://ncees.org/engineering/fe/",
+   "cost_source": "",
+   "majors": [
+    "all"
+   ]
+  }
+ ]
+}

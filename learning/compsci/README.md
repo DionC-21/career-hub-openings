@@ -1,0 +1,118 @@
+# Computer science: certificates and courses
+
+[All majors](../README.md) · [Openings](../../majors/compsci/README.md)
+
+## Certificates
+
+Prices are what a student pays, checked on 2026-12-26. Free ones come first; the row marked best paid is the one employers ask for most.
+
+| Certificate | Area | Cost for a student | Notes |
+| --- | --- | --- | --- |
+| [Cisco Networking Academy: Introduction to Cybersecurity, Network Defense, Cyber Threat Management](https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html) | Cybersecurity | Free | Self-paced courses with badges |
+| [Microsoft Applied Skills (security labs)](https://learn.microsoft.com/en-us/credentials/applied-skills) | Cybersecurity | Free | Hands-on lab assessments, for example identity and access with Microsoft Entra |
+| [freeCodeCamp Information Security](https://www.freecodecamp.org/news/free-certificates/) | Cybersecurity | Free | Project-based |
+| [AWS Educate](https://aws.amazon.com/educate) | Cloud | Free | Self-paced training and hands-on labs, no credit card |
+| [AWS Student Rewards](https://builder.aws.com/content/3IPtEZXa9emZLfewk5Sq1V9M64t/certifications-guide) | Cloud | Free | Earn 21 badges on AWS Builder Center for a free Cloud Practitioner or AI Practitioner exam voucher (about $100) |
+| [Google Cloud skill badges](https://cloud.google.com/edu/students) | Cloud | Free | Students get 200 free lab credits; badges come from hands-on challenge labs |
+| [Google Cloud GEAR Get Certified](https://developers.google.com/program/gear/getcertified?hl=en) | Cloud | Free, by cohort | Finish the labs and badges on time to earn a free exam voucher; spots are first come, first served |
+| [Microsoft Applied Skills](https://learn.microsoft.com/en-us/training/student-hub/credentials) | Cloud | Free | Verified students also get discounts on Microsoft certification exams |
+| [Cisco Networking Academy CCNA courses](https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html) | Networking | Free | Three courses: Introduction to Networks, Switching and Routing, Enterprise Networking; finishers can earn a discount voucher for the exam |
+| [freeCodeCamp data and machine learning certifications](https://www.freecodecamp.org/news/free-certificates/) | Data and AI | Free | Project-based |
+| Kaggle Learn | Data and AI | Free | Short courses with certificates |
+| [AWS AI Practitioner](https://builder.aws.com/content/3IPtEZXa9emZLfewk5Sq1V9M64t/certifications-guide) | Data and AI | Free through AWS Student Rewards | Foundational AI and machine learning |
+| [freeCodeCamp](https://freecodecamp.org/) | Software and DevOps | Free | Courses, projects and certifications are all free |
+| [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Software and DevOps | Free for verified students | Git and GitHub basics |
+| Linux Foundation introductory courses | Software and DevOps | Free | For example Introduction to Linux |
+| [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion) | Cybersecurity | No longer free | The free program stopped taking new people on May 20, 2026 |
+| [CompTIA Security+](https://hackerdna.com/blog/costo-certificacion-security-plus) | Cybersecurity | $439 list; about $209 through CompTIA’s academic store | The usual first paid security certification; new SY0-801 version since November 17, 2026 |
+| [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/learn/training/support/) | Data and AI | Many courses free; paid ones start at $30 | Select courses give a certificate of competency after an assessment |
+| [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
+| [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
+| [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality and process improvement | $434 exam; ASQ members save $100 | Green Belt is the version employers ask for most |
+| **Best paid:** [CISSP](https://www.isc2.org/Insights/2026/05/CISSP-Experiene-Waiver-Updates) | Cybersecurity | $749 | Needs five years of work in two of eight domains. Pass it earlier and you become an Associate of ISC2, with six years to earn the experience |
+| **Best paid:** AWS Solutions Architect Associate | Cloud | Check AWS for the current price | The most requested cloud certification for entry-level roles |
+| **Best paid:** CCNA | Networking | Discounted through the course above | The standard networking credential |
+| **Best paid:** AWS Machine Learning Engineer Associate or Google Professional Machine Learning Engineer | Data and AI | Check the provider for the current price | For machine learning engineering roles |
+| **Best paid:** [Certified Kubernetes Administrator (CKA)](https://itsfoss.com/news/lf-cyber-monday-offer-26/) | Software and DevOps | $445 list; often half price in sales | The standard DevOps and platform certification |
+| **Best paid:** [FE exam](https://ncees.org/engineering/fe/) | Licensure (Engineer in Training) | $225 paid to NCEES, plus any state board fee | 110 questions; take it in your final year while coursework is fresh. It is the first step toward a PE license |
+
+## Courses
+
+1,775 courses in 74 topics, collected from public lists. [See every course](courses.md).
+
+| Topic | Courses | With a certificate |
+| --- | --- | --- |
+| [Advanced Information Security](courses.md#advanced-information-security) | 6 | 0 |
+| [Advanced math](courses.md#advanced-math) | 4 | 0 |
+| [Advanced programming](courses.md#advanced-programming) | 5 | 0 |
+| [Advanced systems](courses.md#advanced-systems) | 3 | 0 |
+| [Advanced theory](courses.md#advanced-theory) | 3 | 0 |
+| [Algorithms](courses.md#algorithms) | 21 | 0 |
+| [Artificial Intelligence](courses.md#artificial-intelligence) | 42 | 11 |
+| [Back-End](courses.md#back-end) | 19 | 19 |
+| [Big Data](courses.md#big-data) | 3 | 3 |
+| [Blockchain Development](courses.md#blockchain-development) | 12 | 0 |
+| [Business Analytics](courses.md#business-analytics) | 3 | 3 |
+| [C](courses.md#c) | 2 | 2 |
+| [Cloud Computing](courses.md#cloud-computing) | 3 | 3 |
+| [Computational Biology](courses.md#computational-biology) | 39 | 0 |
+| [Computational Finance](courses.md#computational-finance) | 18 | 0 |
+| [Computational Physics](courses.md#computational-physics) | 14 | 0 |
+| [Computer Graphics](courses.md#computer-graphics) | 31 | 0 |
+| [Computer Networks](courses.md#computer-networks) | 32 | 0 |
+| [Computer Organization and Architecture](courses.md#computer-organization-and-architecture) | 48 | 0 |
+| [Computer Theories and Concepts](courses.md#computer-theories-and-concepts) | 9 | 9 |
+| [Core applications](courses.md#core-applications) | 6 | 0 |
+| [Core ethics](courses.md#core-ethics) | 3 | 0 |
+| [Core math](courses.md#core-math) | 4 | 0 |
+| [Core programming](courses.md#core-programming) | 3 | 0 |
+| [Core security](courses.md#core-security) | 5 | 0 |
+| [Core systems](courses.md#core-systems) | 3 | 0 |
+| [Core theory](courses.md#core-theory) | 2 | 0 |
+| [Cross-platform Development](courses.md#cross-platform-development) | 5 | 5 |
+| [CS Theory](courses.md#cs-theory) | 13 | 0 |
+| [CS Tools](courses.md#cs-tools) | 1 | 0 |
+| [Cypher](courses.md#cypher) | 1 | 1 |
+| [Data Analysis and Visualization](courses.md#data-analysis-and-visualization) | 8 | 8 |
+| [Data Science](courses.md#data-science) | 4 | 4 |
+| [Data Science Tools & Methods](courses.md#data-science-tools--methods) | 3 | 0 |
+| [Data Structures and Algorithms](courses.md#data-structures-and-algorithms) | 111 | 0 |
+| [Database Systems](courses.md#database-systems) | 22 | 0 |
+| [Databases](courses.md#databases) | 12 | 6 |
+| [DevOps](courses.md#devops) | 4 | 4 |
+| [Embedded Systems](courses.md#embedded-systems) | 25 | 0 |
+| [Front-End](courses.md#front-end) | 6 | 6 |
+| [Game Development](courses.md#game-development) | 5 | 5 |
+| [Image Processing and Computer Vision](courses.md#image-processing-and-computer-vision) | 38 | 0 |
+| [Introduction to Computer Science](courses.md#introduction-to-computer-science) | 39 | 0 |
+| [Introduction to CS](courses.md#introduction-to-cs) | 19 | 0 |
+| [Introduction to Data Science](courses.md#introduction-to-data-science) | 1 | 0 |
+| [Java](courses.md#java) | 1 | 1 |
+| [JavaScript](courses.md#javascript) | 2 | 2 |
+| [Machine and Deep Learning](courses.md#machine-and-deep-learning) | 11 | 11 |
+| [Machine Learning](courses.md#machine-learning) | 451 | 0 |
+| [Machine Learning/Data Mining](courses.md#machine-learningdata-mining) | 6 | 0 |
+| [Math for Computer Scientist](courses.md#math-for-computer-scientist) | 122 | 0 |
+| [Misc](courses.md#misc) | 30 | 0 |
+| [Multivariable Calculus](courses.md#multivariable-calculus) | 1 | 0 |
+| [Native Development](courses.md#native-development) | 2 | 2 |
+| [Network Science](courses.md#network-science) | 5 | 0 |
+| [Networking](courses.md#networking) | 2 | 2 |
+| [Operating Systems](courses.md#operating-systems) | 3 | 3 |
+| [Prerequisites](courses.md#prerequisites) | 1 | 0 |
+| [Programming Languages / Compilers](courses.md#programming-languages--compilers) | 24 | 0 |
+| [Project Management](courses.md#project-management) | 4 | 4 |
+| [Python](courses.md#python) | 7 | 7 |
+| [Quantum Computing](courses.md#quantum-computing) | 29 | 0 |
+| [R](courses.md#r) | 2 | 2 |
+| [Real time system evaluation](courses.md#real-time-system-evaluation) | 14 | 0 |
+| [Robotics and Control](courses.md#robotics-and-control) | 94 | 0 |
+| [Security](courses.md#security) | 60 | 10 |
+| [Single Variable Calculus](courses.md#single-variable-calculus) | 3 | 0 |
+| [Software Engineering](courses.md#software-engineering) | 52 | 0 |
+| [Statistics](courses.md#statistics) | 2 | 1 |
+| [Statistics & Probability](courses.md#statistics--probability) | 4 | 0 |
+| [Systems](courses.md#systems) | 37 | 0 |
+| [Systems Programming](courses.md#systems-programming) | 63 | 0 |
+| [Theoretical CS and Programming Languages](courses.md#theoretical-cs-and-programming-languages) | 67 | 0 |
+| [Web Programming and Internet Technologies](courses.md#web-programming-and-internet-technologies) | 16 | 0 |
