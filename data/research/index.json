@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-27",
+ "checked": "2026-12-27",
+ "programs": 25,
+ "majors": {
+  "aerospace": 5,
+  "biomedical": 12,
+  "chemical": 12,
+  "civil": 6,
+  "computer": 8,
+  "compsci": 8,
+  "electrical": 12,
+  "environmental": 8,
+  "industrial": 5,
+  "mechanical": 9
+ }
+}

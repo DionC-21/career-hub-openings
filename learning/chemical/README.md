@@ -8,6 +8,8 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [FEMA Independent Study certificates](https://training.fema.gov/ndemu/start/) | Emergency management and safety | Free | Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work |
+| [MATLAB and Simulink Onramp](https://www.freecodecamp.org/news/free-certificates/) | MATLAB | Free | About two hours each, with a certificate. The link is freeCodeCamp's list; look under MATLAB |
 | [SAChE process safety certificates](https://aiche.org/sache) | Process safety | Free with a free AIChE undergraduate membership | Non-members pay $159–$239 per course; each course is its own certificate |
 | [CCPS Process Safety Fundamentals Certificate (CCPSf)](https://chenected.aiche.org/2024/06/chat-louisa-nara-process-safety-resources-every-level-expertise) | Process safety | Free for students who complete the SAChE courses | Awarded for passing 24 of the 36 SAChE courses with at least 80% on each |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |

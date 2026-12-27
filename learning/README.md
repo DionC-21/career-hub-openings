@@ -2,20 +2,20 @@
 
 [Openings by major](../README.md)
 
-Certificates were checked by hand on 2026-12-26. Course lists were collected on 2026-12-26.
+Certificates were checked by hand on 2026-12-26. Course lists were collected on 2026-12-27.
 
 | Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |
 | --- | --- | --- | --- | --- |
-| [Aerospace engineering](aerospace/README.md) | 13 | 5 | 4 | 105 |
-| [Biomedical engineering](biomedical/README.md) | 7 | 2 | 4 | 119 |
-| [Chemical engineering](chemical/README.md) | 7 | 3 | 4 | 41 |
-| [Civil engineering](civil/README.md) | 12 | 3 | 4 | 3 |
-| [Computer engineering](computer/README.md) | 14 | 6 | 15 | 300 |
+| [Aerospace engineering](aerospace/README.md) | 16 | 8 | 4 | 105 |
+| [Biomedical engineering](biomedical/README.md) | 10 | 5 | 4 | 119 |
+| [Chemical engineering](chemical/README.md) | 9 | 5 | 4 | 41 |
+| [Civil engineering](civil/README.md) | 15 | 6 | 4 | 3 |
+| [Computer engineering](computer/README.md) | 15 | 7 | 15 | 300 |
 | [Computer science](compsci/README.md) | 27 | 15 | 134 | 1,641 |
-| [Electrical engineering](electrical/README.md) | 12 | 5 | 10 | 106 |
-| [Environmental engineering](environmental/README.md) | 8 | 1 | 4 | 3 |
-| [Industrial engineering](industrial/README.md) | 11 | 4 | 16 | 32 |
-| [Mechanical engineering](mechanical/README.md) | 13 | 5 | 6 | 117 |
+| [Electrical engineering](electrical/README.md) | 15 | 8 | 10 | 106 |
+| [Environmental engineering](environmental/README.md) | 9 | 2 | 4 | 3 |
+| [Industrial engineering](industrial/README.md) | 13 | 6 | 16 | 32 |
+| [Mechanical engineering](mechanical/README.md) | 16 | 8 | 6 | 117 |
 
 ## Where the courses come from
 

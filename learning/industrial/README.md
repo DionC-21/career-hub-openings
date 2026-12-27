@@ -8,6 +8,8 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [FEMA Independent Study certificates](https://training.fema.gov/ndemu/start/) | Emergency management and safety | Free | Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work |
+| [IHI Basic Certificate in Quality and Safety](https://my.ihi.org/portal/content/knowledge/freeos.aspx) | Healthcare quality | Free for enrolled students | 13 online courses from the Institute for Healthcare Improvement |
 | [Microsoft Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills) | Data and business tools | Free | Lab-based assessments |
 | [freeCodeCamp Data Analysis with Python](https://www.freecodecamp.org/news/free-certificates/) | Data analysis | Free | Project-based |
 | [ASCM student membership](https://www.ascm.org/unemployment-membership/) | Supply chain | Free for full-time students | Lowers prices on ASCM exams below |

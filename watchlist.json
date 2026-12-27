@@ -177,7 +177,8 @@
    "Ursa Major",
    "Airbus",
    "Safran",
-   "Rolls-Royce"
+   "Rolls-Royce",
+   "Whisper Aero"
   ],
   "Automotive and energy": [
    "Rivian",
@@ -615,6 +616,57 @@
    "Cognition",
    "LangChain",
    "Thinking Machines|Thinking Machines Lab"
+  ],
+  "Public agencies and utilities": [
+   "NOAA",
+   "USGS",
+   "Bureau of Reclamation",
+   "EPA|Environmental Protection Agency",
+   "NAVFAC",
+   "Army Corps of Engineers",
+   "NREL|National Laboratory of the Rockies",
+   "TVA|Tennessee Valley Authority",
+   "Tampa Electric|TECO",
+   "JEA",
+   "Orlando Utilities",
+   "South Florida Water Management",
+   "City of Tallahassee",
+   "Smithsonian"
+  ],
+  "Sports, toys, music and outdoor gear": [
+   "LEGO",
+   "Hasbro",
+   "Mattel",
+   "Trek",
+   "Specialized",
+   "Callaway",
+   "Acushnet|Titleist",
+   "Burton",
+   "Fender",
+   "Yamaha",
+   "Harman",
+   "Shure",
+   "Dolby",
+   "YETI",
+   "Patagonia",
+   "Herman Miller|MillerKnoll",
+   "Hendrick Motorsports",
+   "Joe Gibbs",
+   "NASCAR",
+   "Team Penske",
+   "STIHL",
+   "Husqvarna",
+   "Toro"
+  ],
+  "Prosthetics, hearing and orthopedics": [
+   "Össur|Ossur|Embla Medical",
+   "Ottobock",
+   "Cochlear",
+   "Starkey",
+   "Invacare",
+   "Hanger",
+   "Arthrex",
+   "Exactech"
   ]
  }
 }

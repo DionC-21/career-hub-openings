@@ -43,3 +43,9 @@ Every row has `name`, `url`, `start`, `end`, `location` and `region`.
   conferences. No public list of their conferences exists on GitHub.
 - The two YAML lists are read with a small reader, not a YAML library. If their layout
   changes, the count for that list in `index.json` drops to zero.
+
+## Seminars and summer research
+
+`seminars` in `events_seed.json` holds free online talks. They repeat, so they have no end date; `when` is plain text,
+so update it when you check them. Summer research programs live in `research_seed.json` and are written by `research.py`.
+Only add a row after reading the program's own page, and set `checked` to that day.

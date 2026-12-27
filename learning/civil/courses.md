@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Civil engineering certificates](README.md)
 
-7 courses collected on 2026-12-26. The links come from public lists and were not opened one by one, so a few may be dead.
+7 courses collected on 2026-12-27. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## General civil engineering
 

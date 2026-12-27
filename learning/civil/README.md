@@ -8,6 +8,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [FEMA Independent Study certificates](https://training.fema.gov/ndemu/start/) | Emergency management and safety | Free | Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work |
+| [Ansys Innovation Course badges](https://innovationspace.ansys.com/certifications/) | Simulation: structures, fluids, electronics | Free courses with a course completion badge; other certifications can cost money | Badges are issued through Credly. Check the price shown on each one before you start |
+| [FAA Recreational UAS Safety Test (TRUST)](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) | Drones | Free | Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175 |
 | [Procore certifications](https://www.procore.com/en-ae/certification) | Construction management | Free | A student certification plus role-based ones; links straight to LinkedIn |
 | [SOLIDWORKS Simulation Associate (CSWA-S)](https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/) | Structural analysis | Free through a provider school | Recommended for structural and civil undergraduates |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |

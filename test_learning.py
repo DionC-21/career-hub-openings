@@ -52,7 +52,7 @@ def test_seed():
         assert any(c["free"] for c in rows), f"{major} has no free certificate"
         names = [c["name"] for c in rows]
         assert len(names) == len(set(names)), major
-        assert sum(1 for n in names if n.startswith("OSHA 10")) <= 1 and sum(1 for n in names if n.startswith("FE")) <= 1, names
+        assert sum(1 for n in names if n.startswith("OSHA 10")) <= 1 and sum(1 for n in names if n.startswith("FE ")) <= 1, names
         frees = [c["free"] for c in rows]
         assert frees == sorted(frees, reverse=True), f"{major}: free certificates must come first"
         for c in rows:

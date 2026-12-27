@@ -160,6 +160,233 @@
    ],
    "url": "https://mediakit.swe.org/events/",
    "note": "Large career fair; open to every engineering major"
+  },
+  {
+   "name": "IEEE PES Electrical Energy Storage Applications and Technologies (EESAT)",
+   "org": "IEEE Power & Energy Society",
+   "start": "2027-01-13",
+   "end": "2027-01-15",
+   "location": "St. Pete Beach, FL",
+   "majors": [
+    "electrical"
+   ],
+   "url": "https://ieee-pes.org/events/",
+   "note": "Energy storage and batteries on the grid. In Florida",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Emerging Researchers National (ERN) Conference in STEM",
+   "org": "AAAS and NSF",
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "location": "Atlanta, GA",
+   "majors": [
+    "all"
+   ],
+   "url": "https://emerging-researchers.org/",
+   "note": "For undergraduates and graduate students. Registration was extended to January 8, 2027",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "TMS Annual Meeting and Exhibition 2027",
+   "org": "The Minerals, Metals & Materials Society",
+   "start": "2027-03-14",
+   "end": "2027-03-18",
+   "location": "Orlando, FL",
+   "majors": [
+    "mechanical",
+    "chemical",
+    "aerospace"
+   ],
+   "url": "https://www.tms.org/TMS2027/TMS2027/Default.aspx",
+   "note": "Materials science and metallurgy. In Florida; discounted registration ends January 31, 2027",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "ANS Student Conference 2027",
+   "org": "American Nuclear Society",
+   "start": "2027-04-08",
+   "end": "2027-04-10",
+   "location": "Berkeley, CA",
+   "majors": [
+    "mechanical",
+    "electrical",
+    "chemical"
+   ],
+   "url": "https://www.ans.org/meetings/student2027/",
+   "note": "Run for students, with a career fair. The call for papers was open",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "National Conference on Undergraduate Research (NCUR) 2027",
+   "org": "Council on Undergraduate Research",
+   "start": "2027-04-12",
+   "end": "2027-04-14",
+   "location": "Grand Rapids, MI",
+   "majors": [
+    "all"
+   ],
+   "url": "https://www.cur.org/events-services/ncur/",
+   "note": "Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NASCC: The Steel Conference 2027",
+   "org": "American Institute of Steel Construction",
+   "start": "2027-04-14",
+   "end": "2027-04-16",
+   "location": "Denver, CO",
+   "majors": [
+    "civil"
+   ],
+   "url": "https://www.nascc.aisc.org/",
+   "note": "Steel design, fabrication and bridges. Registration opens in January",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "IEEE PES Grid Edge Technologies Conference and Expo",
+   "org": "IEEE Power & Energy Society",
+   "start": "2027-04-19",
+   "end": "2027-04-22",
+   "location": "Salt Lake City, UT",
+   "majors": [
+    "electrical"
+   ],
+   "url": "https://ieee-pes.org/events/",
+   "note": "Smart grid, distributed energy and grid software",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "AISTech 2027",
+   "org": "Association for Iron & Steel Technology",
+   "start": "2027-05-03",
+   "end": "2027-05-05",
+   "location": "Nashville, TN",
+   "majors": [
+    "industrial",
+    "mechanical",
+    "chemical",
+    "electrical"
+   ],
+   "url": "https://www.aist.org/getmedia/61dcfb2f-64ff-4a8e-924a-9e6ec4e6df93/AISTech-2027-Call-for-Papers.pdf",
+   "note": "Steelmaking, plant equipment and process automation",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "IEEE PES General Meeting 2027",
+   "org": "IEEE Power & Energy Society",
+   "start": "2027-07-25",
+   "end": "2027-07-29",
+   "location": "San Francisco, CA",
+   "majors": [
+    "electrical"
+   ],
+   "url": "https://ieee-pes.org/events/",
+   "note": "The main power engineering meeting of the year",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "MOPTA 2027: Modeling and Optimization",
+   "org": "Lehigh University",
+   "start": "2027-08-17",
+   "end": "2027-08-18",
+   "location": "Bethlehem, PA",
+   "majors": [
+    "industrial",
+    "compsci"
+   ],
+   "url": "https://connect.informs.org/discussion/mopta-2027-august-17-18-lehigh-university-1",
+   "note": "Small operations research meeting. Abstracts are due April 15, 2027",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "AISES National Conference 2027",
+   "org": "AISES",
+   "start": "2027-10-14",
+   "end": "2027-10-16",
+   "location": "Aurora, CO",
+   "majors": [
+    "all"
+   ],
+   "url": "https://aises.org/events/2027-national-conference/",
+   "note": "STEM careers and education for Indigenous peoples",
+   "checked": "2026-12-27"
+  }
+ ],
+ "seminars": [
+  {
+   "name": "IEEE SpaceTech webinars",
+   "org": "IEEE",
+   "majors": [
+    "aerospace",
+    "electrical"
+   ],
+   "url": "https://space.ieee.org/webinars/",
+   "when": "Next: January 20, 2027, 11 am ET",
+   "note": "Data centers in space. Free on Zoom, with recordings posted later",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NAFEMS webinars",
+   "org": "NAFEMS",
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "civil"
+   ],
+   "url": "https://www.nafems.org/events/webinars/",
+   "when": "Next: January 26 and 28, 2027",
+   "note": "Engineering simulation. Free to attend live; recordings are for members",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "IEEE Power & Energy Society webinars",
+   "org": "IEEE PES",
+   "majors": [
+    "electrical"
+   ],
+   "url": "https://ieee-pes.org/education/webinars/",
+   "when": "Next: January 27, 2027, 10 am",
+   "note": "One-hour live talks with free registration; recordings are free for members",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "AWWA free webinar: Water Loss Funding Best Practices",
+   "org": "American Water Works Association",
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "url": "https://www.awwa.org/webinars/",
+   "when": "January 28, 2027, 11 am MT",
+   "note": "This one is free; most AWWA webinars need a subscription",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "EPA Small Drinking Water Systems webinars",
+   "org": "US EPA",
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "url": "https://www.epa.gov/water-research/small-drinking-water-systems-webinar-series",
+   "when": "Monthly; see the page for the next date",
+   "note": "Free, and each one gives a certificate of attendance",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "IEEE free webinars and virtual events",
+   "org": "IEEE",
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "url": "https://innovate.ieee.org/free-webinars-from-ieee/",
+   "when": "Live and recorded",
+   "note": "Mostly on using IEEE Xplore for research and patents",
+   "checked": "2026-12-27"
   }
  ]
 }

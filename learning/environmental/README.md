@@ -8,6 +8,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 | Certificate | Area | Cost for a student | Notes |
 | --- | --- | --- | --- |
+| [FEMA Independent Study certificates](https://training.fema.gov/ndemu/start/) | Emergency management and safety | Free | Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
 | [OSHA 10-Hour Construction](https://www.osha.gov/training/outreach) | Site safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [LEED Green Associate](https://umbrex.com/resources/professional-credentials-directory/leed-ga/) | Sustainable buildings | $100 for verified students ($250 standard) | A harder exam version replaced the old one in spring 2026 |

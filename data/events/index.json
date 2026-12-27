@@ -1,68 +1,78 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "seed_checked": "2026-12-26",
  "hackathons": 187,
  "hackathons_shown": 135,
  "conferences": {
   "aerospace": {
-   "society": 4,
+   "society": 8,
    "developer": 0,
    "research": 0,
-   "total": 4
+   "total": 8,
+   "seminars": 2
   },
   "biomedical": {
-   "society": 5,
+   "society": 8,
    "developer": 0,
    "research": 0,
-   "total": 5
+   "total": 8,
+   "seminars": 0
   },
   "chemical": {
-   "society": 5,
+   "society": 11,
    "developer": 0,
    "research": 0,
-   "total": 5
+   "total": 11,
+   "seminars": 1
   },
   "civil": {
-   "society": 4,
+   "society": 8,
    "developer": 0,
    "research": 0,
-   "total": 4
+   "total": 8,
+   "seminars": 3
   },
   "computer": {
-   "society": 4,
+   "society": 7,
    "developer": 3,
    "research": 28,
-   "total": 35
+   "total": 38,
+   "seminars": 1
   },
   "compsci": {
-   "society": 3,
+   "society": 7,
    "developer": 20,
    "research": 31,
-   "total": 54
+   "total": 58,
+   "seminars": 1
   },
   "electrical": {
-   "society": 4,
+   "society": 12,
    "developer": 0,
    "research": 2,
-   "total": 6
+   "total": 14,
+   "seminars": 3
   },
   "environmental": {
-   "society": 5,
+   "society": 8,
    "developer": 0,
    "research": 0,
-   "total": 5
+   "total": 8,
+   "seminars": 2
   },
   "industrial": {
-   "society": 4,
+   "society": 9,
    "developer": 4,
    "research": 0,
-   "total": 8
+   "total": 13,
+   "seminars": 0
   },
   "mechanical": {
-   "society": 5,
+   "society": 11,
    "developer": 0,
    "research": 1,
-   "total": 6
+   "total": 12,
+   "seminars": 1
   }
  },
  "lists": {
