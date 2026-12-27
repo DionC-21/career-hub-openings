@@ -1,0 +1,33 @@
+# Chemical engineering: certificates and courses
+
+[All majors](../README.md) · [Openings](../../majors/chemical/README.md)
+
+## Certificates
+
+Prices are what a student pays, checked on 2026-12-26. Free ones come first; the row marked best paid is the one employers ask for most.
+
+| Certificate | Area | Cost for a student | Notes |
+| --- | --- | --- | --- |
+| [SAChE process safety certificates](https://aiche.org/sache) | Process safety | Free with a free AIChE undergraduate membership | Non-members pay $159–$239 per course; each course is its own certificate |
+| [CCPS Process Safety Fundamentals Certificate (CCPSf)](https://chenected.aiche.org/2024/06/chat-louisa-nara-process-safety-resources-every-level-expertise) | Process safety | Free for students who complete the SAChE courses | Awarded for passing 24 of the 36 SAChE courses with at least 80% on each |
+| [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
+| [OSHA 10-Hour General Industry](https://www.osha.gov/training/outreach) | Plant safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
+| [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Process improvement | $434 | No experience required |
+| [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
+| **Best paid:** [FE Chemical](https://ncees.org/engineering/fe/) | Licensure | $225 | 68% first-time pass rate for recent graduates in NCEES’s January 2026 table |
+
+## Courses
+
+45 courses in 9 topics, collected from public lists. [See every course](courses.md).
+
+| Topic | Courses | With a certificate |
+| --- | --- | --- |
+| [Chemical Kinetics & Reactor Engineering/Design](courses.md#chemical-kinetics--reactor-engineeringdesign) | 7 | 0 |
+| [Computational / Numerical / Math Methods / AI / ML](courses.md#computational--numerical--math-methods--ai--ml) | 12 | 0 |
+| [Introduction to Chemical Engineering / Material & Energy Balances](courses.md#introduction-to-chemical-engineering--material--energy-balances) | 4 | 0 |
+| [Laboratory](courses.md#laboratory) | 3 | 0 |
+| [Other chemical engineering courses](courses.md#other-chemical-engineering-courses) | 8 | 0 |
+| [Process Control](courses.md#process-control) | 3 | 0 |
+| [Project Management](courses.md#project-management) | 4 | 4 |
+| [Safety](courses.md#safety) | 2 | 0 |
+| [Thermodynamics](courses.md#thermodynamics) | 2 | 0 |

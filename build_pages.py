@@ -117,7 +117,10 @@ def main():
              "| Major | Open postings | New this week | Archived |", "| --- | --- | --- | --- |"]
     for major, n, new, old, _ in summary:
         lines.append(f"| [{NAMES[major]}](majors/{major}/README.md) | {n:,} | {new:,} | {old:,} |")
-    lines += ["", "## Career types by major", ""]
+    lines += ["", "## Certificates and courses", "",
+              "[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, "
+              "free ones first, and course lists grouped by topic.",
+              "", "## Career types by major", ""]
     for major, n, new, old, index in summary:
         lines += [f"### {NAMES[major]}", ""]
         lines += [f"- [{title_case(sub)}](majors/{major}/{slug(sub)}.md) ({k:,})" for sub, k, _, _ in index if k]
@@ -136,7 +139,8 @@ def main():
               "| `build_pages.py` | Writes `majors/`, `archive/` and this page. |",
               "| `build_feed.py` | Writes `data/` for the career hub. |",
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
-              "| `.github/workflows/daily.yml` | Runs all three every day. Start it by hand from the Actions tab. |", ""]
+              "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
+              "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]
     (HERE / "README.md").write_text("\n".join(lines))
     print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))
 

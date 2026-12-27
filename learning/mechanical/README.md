@@ -1,0 +1,46 @@
+# Mechanical engineering: certificates and courses
+
+[All majors](../README.md) · [Openings](../../majors/mechanical/README.md)
+
+## Certificates
+
+Prices are what a student pays, checked on 2026-12-26. Free ones come first; the row marked best paid is the one employers ask for most.
+
+| Certificate | Area | Cost for a student | Notes |
+| --- | --- | --- | --- |
+| [SOLIDWORKS CAD Design Associate (CSWA)](https://www.solidworks.com/educertification) | CAD | Free if your school is an Academic Certification Provider | Through the SkillForce program, student interns can also get a free CSWA voucher |
+| [SOLIDWORKS Simulation Associate (CSWA-S)](https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/) | Finite element analysis | Free through a provider school | 20 questions in 120 minutes; useful for mechanical, structural and civil |
+| [SOLIDWORKS Additive Manufacturing Associate (CSWA-AM)](https://www.solidworks.com/certifications/academic-certification.md) | 3D printing | Free through a provider school |  |
+| [SOLIDWORKS CAD Design Professional (CSWP), academic version](https://www.solidworks.com/certifications/academic-certification.md) | Advanced CAD | Free through a provider school | The step up from CSWA |
+| [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
+| [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Fusion, Inventor, CAM | Courses free; exams paid | Beta exams have sometimes given passers a free voucher |
+| [Autodesk Certified Professional in Design for Manufacturing (Fusion)](https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional) | CAD and manufacturing | $200 | Valid three years |
+| [Autodesk Certified Professional in CAM for 3-Axis Milling](https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional) | Machining | $200 | 120-minute exam |
+| [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
+| [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
+| [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality and process improvement | $434 exam; ASQ members save $100 | Green Belt is the version employers ask for most |
+| **Best paid:** [ASME GD&T Professional (GDTP) Technologist, Y14.5-2018](https://www.asme.org/getmedia/8d258559-2179-491e-8a60-b4aaee94d557/ASME_GDTP_Pricing_Structure.pdf) | Drawings and tolerancing | $395 | The credential for reading and applying GD&T; Senior level is $495 |
+| **Best paid:** [FE exam](https://ncees.org/engineering/fe/) | Licensure (Engineer in Training) | $225 paid to NCEES, plus any state board fee | 110 questions; take it in your final year while coursework is fresh. It is the first step toward a PE license |
+
+## Courses
+
+123 courses in 16 topics, collected from public lists. [See every course](courses.md).
+
+| Topic | Courses | With a certificate |
+| --- | --- | --- |
+| [Calculus and Linear Algebra](courses.md#calculus-and-linear-algebra) | 2 | 0 |
+| [Control Engineering](courses.md#control-engineering) | 2 | 0 |
+| [Fluid Mechanics](courses.md#fluid-mechanics) | 1 | 0 |
+| [General mechanical engineering](courses.md#general-mechanical-engineering) | 5 | 0 |
+| [Heat Transfer](courses.md#heat-transfer) | 1 | 0 |
+| [Learning and Tutorials](courses.md#learning-and-tutorials) | 1 | 0 |
+| [Manufacturing](courses.md#manufacturing) | 2 | 0 |
+| [Mechanism Design](courses.md#mechanism-design) | 2 | 0 |
+| [Numerical Analysis](courses.md#numerical-analysis) | 2 | 0 |
+| [Project Management](courses.md#project-management) | 4 | 4 |
+| [Robotics and Control](courses.md#robotics-and-control) | 94 | 0 |
+| [Robotics and IoT](courses.md#robotics-and-iot) | 2 | 2 |
+| [Sheet Metal Forming](courses.md#sheet-metal-forming) | 1 | 0 |
+| [Strength of Materials](courses.md#strength-of-materials) | 2 | 0 |
+| [Technique](courses.md#technique) | 1 | 0 |
+| [Thermodynamics](courses.md#thermodynamics) | 1 | 0 |

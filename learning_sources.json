@@ -1,0 +1,205 @@
+{
+ "note": "Public GitHub lists of free courses. sections: only headings matching this are read. route: a heading that matches sends its courses to those majors instead. require_course_like: keep a link only if it points at a course site or its text says course or lecture.",
+ "lists": [
+  {
+   "repo": "Developer-Y/cs-video-courses",
+   "majors": [
+    "compsci"
+   ],
+   "sections": "^Courses / ",
+   "skip_sections": "related|misc|introduction",
+   "route": {
+    "Embedded Systems|Real time system|Computer Organization and Architecture": [
+     "computer",
+     "compsci"
+    ],
+    "Robotics and Control": [
+     "mechanical",
+     "electrical",
+     "computer",
+     "compsci"
+    ],
+    "Computational Biology": [
+     "biomedical",
+     "compsci"
+    ],
+    "Image Processing and Computer Vision": [
+     "biomedical",
+     "computer",
+     "compsci"
+    ],
+    "Computer Networks": [
+     "computer",
+     "compsci"
+    ]
+   }
+  },
+  {
+   "repo": "prakhar1989/awesome-courses",
+   "majors": [
+    "compsci"
+   ],
+   "top_level_only": true,
+   "route": {
+    "/ Systems$": [
+     "computer",
+     "compsci"
+    ]
+   }
+  },
+  {
+   "repo": "ossu/computer-science",
+   "majors": [
+    "compsci"
+   ],
+   "sections": "Curriculum"
+  },
+  {
+   "repo": "ossu/data-science",
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "sections": "Curriculum"
+  },
+  {
+   "repo": "PanXProject/awesome-certificates",
+   "majors": [
+    "compsci"
+   ],
+   "kind": "certificate",
+   "columns": {
+    "provider": 1,
+    "level": 2,
+    "hours": 3
+   },
+   "skip_sections": "design|illustrator|photoshop|marketing|finance|entreprenuership|support|chatbots|business|professional development / communication|blockchain",
+   "route": {
+    "Electrical Engineering": [
+     "electrical",
+     "computer"
+    ],
+    "Robotics and IoT": [
+     "electrical",
+     "computer",
+     "mechanical"
+    ],
+    "Project Management": [
+     "industrial",
+     "civil",
+     "mechanical",
+     "chemical",
+     "electrical",
+     "aerospace",
+     "biomedical",
+     "environmental",
+     "computer",
+     "compsci"
+    ],
+    "Business Analytics|Statistics|Data Analysis and Visualization": [
+     "industrial",
+     "compsci"
+    ],
+    "Networking|Operating Systems": [
+     "computer",
+     "compsci"
+    ]
+   }
+  },
+  {
+   "repo": "kitspace/awesome-electronics",
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "sections": "^Learning",
+   "require_course_like": true,
+   "label": "General electronics"
+  },
+  {
+   "repo": "kevingreenman/awesome-chemical-engineering-education",
+   "majors": [
+    "chemical"
+   ],
+   "sections": "^Courses$",
+   "subtopics": true,
+   "label": "Other chemical engineering courses"
+  },
+  {
+   "repo": "m2n037/awesome-mecheng",
+   "majors": [
+    "mechanical"
+   ],
+   "require_course_like": true,
+   "sections": "^(Open Courses|Mathematics|Mechanics|Theory of Machines|Thermal Engineering|Manufacturing|Finite Element Analysis)",
+   "route": {
+    "Thermal Engineering|Mechanics / (Continuum|Statics|Strength)|Control Engineering|Finite Element": [
+     "mechanical",
+     "aerospace"
+    ]
+   },
+   "label": "General mechanical engineering"
+  },
+  {
+   "repo": "mahran-sayed/awesome-aerospace-engineering",
+   "majors": [
+    "aerospace"
+   ],
+   "files": [
+    "docs/core/*.md"
+   ],
+   "sections": "courses",
+   "topic_from_title": true,
+   "route": {
+    "^(Fluid Mechanics|Thermodynamics|Heat and Mass Transfer|Mechanics of Materials|Control Theory|Mechanical Engineering Design|CFD|Composite Materials)": [
+     "aerospace",
+     "mechanical"
+    ]
+   }
+  },
+  {
+   "repo": "awelist/awesome-civil-engineering",
+   "majors": [
+    "civil"
+   ],
+   "sections": "^Educational Resources$",
+   "require_course_like": true,
+   "label": "General civil engineering"
+  },
+  {
+   "repo": "awelist/awesome-environmental-engineering",
+   "majors": [
+    "environmental"
+   ],
+   "sections": "^Educational Resources$",
+   "require_course_like": true,
+   "label": "General environmental engineering"
+  },
+  {
+   "repo": "awelist/awesome-mechanical-engineering",
+   "majors": [
+    "mechanical"
+   ],
+   "sections": "^Educational Resources$",
+   "require_course_like": true,
+   "label": "General mechanical engineering"
+  },
+  {
+   "repo": "awelist/awesome-aerospace-engineering",
+   "majors": [
+    "aerospace"
+   ],
+   "sections": "^Educational Resources$",
+   "require_course_like": true,
+   "label": "General aerospace engineering"
+  },
+  {
+   "repo": "ossu/bioinformatics",
+   "majors": [
+    "biomedical"
+   ],
+   "sections": "Curriculum",
+   "topic": "Bioinformatics curriculum"
+  }
+ ]
+}

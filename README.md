@@ -15,6 +15,10 @@ Internships, entry-level jobs and research openings for engineering students, so
 | [Industrial engineering](majors/industrial/README.md) | 5,606 | 987 | 7,367 |
 | [Mechanical engineering](majors/mechanical/README.md) | 7,946 | 1,219 | 9,286 |
 
+## Certificates and courses
+
+[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, free ones first, and course lists grouped by topic.
+
 ## Career types by major
 
 ### Aerospace engineering
@@ -163,4 +167,5 @@ Public GitHub lists kept by SimplifyJobs and jobright-ai. LinkedIn, Indeed and H
 | `scraper.py`, `majors.py` | Collect and filter postings. See `SCRAPER.md`. |
 | `build_pages.py` | Writes `majors/`, `archive/` and this page. |
 | `build_feed.py` | Writes `data/` for the career hub. |
-| `.github/workflows/daily.yml` | Runs all three every day. Start it by hand from the Actions tab. |
+| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |
+| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |
