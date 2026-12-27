@@ -40,7 +40,10 @@ Major keys are the scraper's ten (`compsci` and `computer` are separate, `aerosp
 
 ## Limits
 
-- Course links are not opened, so some are dead. Old lists carry old links.
+- `learning.py` does not open the course links. `check_links.py` does: it opens every certificate, course,
+  hackathon and conference link, saves the dead ones in `dead_links.json` and removes them from `data/`.
+  Run it after `learning.py` and `events.py`. `python3 check_links.py --apply-only` removes the saved
+  dead links again without opening anything. The pages under `learning/` and `events/` still list them.
 - Civil, environmental and industrial have few courses: no public list for them
   exists on GitHub yet. Add one to `learning_sources.json` when you find it.
 - "Free to audit" on Coursera and edX means the videos are free and the certificate is paid.

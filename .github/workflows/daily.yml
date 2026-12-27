@@ -35,10 +35,13 @@ jobs:
       - name: Collect hackathons and conferences
         continue-on-error: true   # a broken event list must not stop the openings
         run: python3 events.py
+      - name: Take out dead course and event links
+        continue-on-error: true   # a slow site must not stop the openings
+        run: python3 check_links.py
       - name: Commit the new files
         run: |
           git config user.name "career-hub-bot"
           git config user.email "career-hub-bot@users.noreply.github.com"
-          git add data majors archive learning events README.md MISSING.md
+          git add data majors archive learning events README.md MISSING.md dead_links.json
           git diff --cached --quiet || git commit -m "Daily openings $(date -u +%F)"
           git push
