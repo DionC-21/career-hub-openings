@@ -26,10 +26,13 @@ jobs:
       - name: Collect certificates and courses
         continue-on-error: true   # a broken course list must not stop the openings
         run: python3 learning.py
+      - name: Collect hackathons and conferences
+        continue-on-error: true   # a broken event list must not stop the openings
+        run: python3 events.py
       - name: Commit the new files
         run: |
           git config user.name "career-hub-bot"
           git config user.email "career-hub-bot@users.noreply.github.com"
-          git add data majors archive learning README.md
+          git add data majors archive learning events README.md
           git diff --cached --quiet || git commit -m "Daily openings $(date -u +%F)"
           git push

@@ -1,0 +1,63 @@
+# Computer engineering: conferences
+
+[All events](README.md) · [Openings](../majors/computer/README.md) · [Certificates and courses](../learning/computer/README.md)
+
+35 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-26.
+
+Hackathons are on [their own page](hackathons.md).
+
+## Society and career conferences
+
+Checked by hand on 2026-12-26. These are the ones with career fairs and student programs.
+
+| Conference | Dates | Where | Run by | Note |
+| --- | --- | --- | --- | --- |
+| [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |
+| [Design Automation Conference (DAC 2027)](https://ieee-ceda.org/event/conference/2027-64th-ieeeacm-design-automation-conference) | Jul 11–14, 2027 | San Jose, CA | IEEE and ACM | Chip design and design automation, with an exhibit floor of semiconductor employers |
+| [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
+| [SWE WE27](https://mediakit.swe.org/events/) | Nov 4–6, 2027 | Denver, CO | Society of Women Engineers | Large career fair; open to every engineering major |
+
+## Developer conferences
+
+From confs.tech. The date in the last column is when talk proposals close.
+
+| Conference | Dates | Where | Topic | Deadline |
+| --- | --- | --- | --- | --- |
+| [Daytona Compute](https://compute.daytona.io) | Feb 3–4, 2027 | San Francisco, CA, U.S.A. | security |  |
+| [SCaLE](https://www.socallinuxexpo.org/scale/24x) | Apr 1–4, 2027 | Pasadena, CA, U.S.A. | networking |  |
+| [SunSecCon](https://www.sunseccon.org/2027) | Apr 1–2, 2027 | Pasadena, CA, U.S.A. | security |  |
+
+## Research conferences
+
+Where papers are published. The date in the last column is the next paper deadline.
+
+| Conference | Dates | Where | Topic | Deadline |
+| --- | --- | --- | --- | --- |
+| [WACV 2027](https://wacv.thecvf.com/) | Jan 4–8, 2027 | Buena Vista, FL, USA | machine learning |  |
+| [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) | Feb 16–23, 2027 | Montréal, Canada | data mining |  |
+| [SPAIML 2027](https://spaiml.com/2027) | Mar 7–9, 2027 | Washington, D.C., USA | security |  |
+| [PAM 2027](https://pam2027.furg.br/) | Mar 22–24, 2027 | Virtual | security |  |
+| [ISDFS 2027](https://www.isdfs.org/2027/) | Mar 25–26, 2027 | San Jose, CA, USA | security | Jan 31, 2027 |
+| [CT-RSA 2027](https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/) | Apr 5–8, 2027 | San Francisco, CA, USA | security |  |
+| [ICLR 2027](https://iclr.cc/Conferences/2027) | Apr 26–30, 2027 | San Francisco, United States | machine learning |  |
+| [HOST 2027](https://host.conferences.computer.org/2027/) | May 3–6, 2027 | Washington DC, USA | security |  |
+| [PQCrypto 2027](https://pqcrypto2027.ca/) | May 12–14, 2027 | Waterloo, Canada | security |  |
+| [S&P (Oakland) 2027](https://sp2027.ieee-security.org/) | May 17–20, 2027 | Montreal, Canada | security |  |
+| [AIF 2027](https://aiforensicsworkshop.com/) | May 20, 2027 | Montreal, Canada | security | Feb 12, 2027 |
+| [USEC 2027](https://usablesec.github.io/usec27/cfp.html) | May 20, 2027 | Montreal, Canada | security |  |
+| [SECURE-AGRO 2027](https://cybersciencelab.com/events/workshop-secure-agro/secure-agro-2027/) | May 24–27, 2027 | Toronto, Canada | security | Mar 15, 2027 |
+| [SAIS 2027](https://www.usenix.org/conference/sais27) | Jun 7–8, 2027 | Santa Clara, CA, USA | security | Feb 4, 2027 |
+| [PrivaCI 2027](https://privaci.info/symposium/2027/cfp.html) | Jun 10–11, 2027 | Quebec City, Canada | security | Mar 5, 2027 |
+| [ACM SaT-CPS 2027](https://sites.google.com/view/sat-cps2027) | Jun 14, 2027 | Fort Collins, CO, USA | security | Feb 1, 2027 |
+| [CVPR 2027](https://cvpr.thecvf.com/) | Jun 19–26, 2027 | Seattle, USA | computer vision |  |
+| [SOUPS 2027](https://www.usenix.org/conference/soups2027) | Aug 8–10, 2027 | Denver, CO, USA | security | Feb 25, 2027 |
+| [VehicleSec 2027](https://www.usenix.org/conference/vehiclesec27) | Aug 9–10, 2027 | Denver, CO, USA | security | Mar 11, 2027 |
+| [WOOT 2027](https://www.usenix.org/conference/woot27/call-for-papers) | Aug 9–10, 2027 | Denver, CO, USA | security | Mar 2, 2027 |
+| [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27) | Aug 11–13, 2027 | Denver, CO, USA | security | Jan 26, 2027 |
+| [Crypto 2027](https://crypto.iacr.org/2027/) | Aug 16–19, 2027 | Santa Barbara, CA, USA | security | Feb 11, 2027 |
+| [SAC 2027](https://sacworkshop.org/SAC27/) | Aug 23–27, 2027 | Victoria, British Columbia, Canada | security | Feb 8, 2027 |
+| [CCS 2027](https://www.sigsac.org/ccs/CCS2027/) | Oct 11–15, 2027 | Atlanta, GA, USA | security | Jan 15, 2027 |
+| [MarCaS 2027](https://www.lcn-marcas.org) | Oct 18–21, 2027 | Daytona Beach, FL, USA | security | May 2, 2027 |
+| [ASE 2027](https://conf.researchr.org/home/ase-2027) | Oct 24–28, 2027 | El Paso, Texas, United States | security | Mar 10, 2027 |
+| [IMC 2027](https://conferences.sigcomm.org/imc/2027/) | Oct 25–29, 2027 | Atlanta, GA, USA | security | Apr 7, 2027 |
+| [ICSE 2028](https://conf.researchr.org/home/icse-2028) | Apr 29 – May 7, 2028 | Hawaii, USA | security | Jul 1, 2027 |

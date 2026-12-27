@@ -1,0 +1,75 @@
+{
+ "updated": "2026-12-26",
+ "seed_checked": "2026-12-26",
+ "hackathons": 187,
+ "hackathons_shown": 135,
+ "conferences": {
+  "aerospace": {
+   "society": 4,
+   "developer": 0,
+   "research": 0,
+   "total": 4
+  },
+  "biomedical": {
+   "society": 5,
+   "developer": 0,
+   "research": 0,
+   "total": 5
+  },
+  "chemical": {
+   "society": 5,
+   "developer": 0,
+   "research": 0,
+   "total": 5
+  },
+  "civil": {
+   "society": 4,
+   "developer": 0,
+   "research": 0,
+   "total": 4
+  },
+  "computer": {
+   "society": 4,
+   "developer": 3,
+   "research": 28,
+   "total": 35
+  },
+  "compsci": {
+   "society": 3,
+   "developer": 20,
+   "research": 31,
+   "total": 54
+  },
+  "electrical": {
+   "society": 4,
+   "developer": 0,
+   "research": 2,
+   "total": 6
+  },
+  "environmental": {
+   "society": 5,
+   "developer": 0,
+   "research": 0,
+   "total": 5
+  },
+  "industrial": {
+   "society": 4,
+   "developer": 4,
+   "research": 0,
+   "total": 8
+  },
+  "mechanical": {
+   "society": 5,
+   "developer": 0,
+   "research": 1,
+   "total": 6
+  }
+ },
+ "lists": {
+  "Hack-HQ/hackhq": 79,
+  "gkarpe2204/student-opportunities": 166,
+  "tech-conferences/conference-data": 657,
+  "huggingface/ai-deadlines": 119,
+  "sec-deadlines/sec-deadlines.github.io": 217
+ }
+}
