@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-74 postings from the last 90 days, newest first. Updated 2026-12-26.
+73 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20) |
 | **General Atomics Aeronautical Systems** | Intern - Computer Engineer | Fredericksburg, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1cabff959ce4f699bfc4c4) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |
@@ -27,7 +28,6 @@
 | **Parsons Corporation** | Computer Engineering - Intern (Spring 2027) | Virginia | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2c4f63a63eb5748ecc93) |
 | **Naval Nuclear Laboratory (FMP)** | Entry Level Computer Engineer/Software Developer | Niskayuna, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b14af7cb9ba3f5e952ffe4d) |
 | **Aerotech, Inc.** | Electrical/Computer Engineering Internship or Co-op 2027 | Pittsburgh, PA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a9572e60924ae4764cad94b) |
-| **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **Parsons Corporation** | Computer Engineering - Intern (Spring 2027) | United States | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b134ea78871bada0e281cbb) |
 | **North Carolina's Electric Cooperatives** | Electrical/Computer Engineer Intern - Halifax EMC | North Carolina | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13114a27e95e21ac7169da) |
 | **GE Aerospace** | Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Summer 2027 | Dayton, OH | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0efe3fb92357529f91fb53) |
@@ -79,4 +79,3 @@
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
 | ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
 | **Georgia Tech Research Institute** | Electrical and Computer Engineering Intern - Spring 2027 - ICL | Atlanta, GA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbce7dd6acfd3dd29f9fc2) |
-| **General Dynamics Mission Systems** | EE /Computer Engineer internship | Manassas, VA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abacdbc7220f52e62ae84cf) |

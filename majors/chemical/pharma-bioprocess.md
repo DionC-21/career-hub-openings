@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-101 postings from the last 90 days, newest first. Updated 2026-12-26.
+98 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Regeneron** | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abfc3cf8ff3fb9b3bc78b07) |
+| **Panther Life Sciences** | Formulation Engineer | Pittsburgh, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b309982253dbcd7bb024221) |
 | **National Laboratory of the Rockies** | Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation | Golden, CO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af72fad3ba46d7b6c163e93) |
 | **Regeneron** | Process Development Associate, Purification Development | Tarrytown, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e6000241a73c892d42f86) |
 | **Takeda** | 2027 Summer Internship Program: Manufacturing Sciences and Technology (MSAT) Intern | Thousand Oaks, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2cf58a7dc005e5d7573eba) |
@@ -35,7 +37,6 @@
 | **Regeneron** | Process Development Associate - Downstream Purification | Tarrytown, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b180c6737079c74d5589b8b) |
 | ↳ | Process Development Engineer - Downstream Purification | Tarrytown, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b17f400f28a70c9094947a7) |
 | ↳ | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
-| ↳ | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6abfb5b88ff3fb9b3bc787f5) |
 | ↳ | Process Development Engineer - Downstream Purification | Tarrytown, New York | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1ae19749662caa721ae2c9) |
 | ↳ | Process Development Associate - Downstream Purification | Tarrytown, New York | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1a245b82dc2339512e38a0) |
 | **Avid Bioservices** | Research Associate, Formulation Development | Tustin, CA | Research | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ac0478c0e027c0f3b3a0a99) |
@@ -59,9 +60,6 @@
 | **Merck** | Biologics Process Research & Development, Associate Scientist | Rahway, NJ | Research | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6a8ddd3347679c68bf5e5325) |
 | **Xtalks** | Research Associate, Purification Process Development... | Waltham, MA | Research | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afec44897dcc4fc8dca6e56) |
 | **Thermo Fisher Scientific** | MSAT Scientist I | Greenville, NC | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ae539f4d45dc30fb7d35ffe) |
-| **Pathos** | MSAT Scientist (Technology Transfer) | Greenville, NC | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aee043ac7498922fe0c6b51) |
-| ↳ | MSAT Scientist I | Greenville, NC | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6ae539f4d45dc30fb7d35ffe) |
-| **Northrop Grumman** | MSAT Scientist I | Greenville, NC | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6ae539f4d45dc30fb7d35ffe) |
 | **ADM** | Scientist I, Benchtop and Pilot-Scale Fermentation - Decatur, IL | Decatur, IL | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afceb01e8a9612f4e0dcefd) |
 | **Novareth** | Upstream Process Development Intern | Boston, MA | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afacccc1460f8021289d153) |
 | **Thermo Fisher Scientific** | Associate Scientist, Purification Process | Wilmington, DE | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af3f30ce229a09f4237981d) |
@@ -106,4 +104,3 @@
 | **Agilent Technologies** | Material Science & Technology (MSAT) Associate | Newport, DE | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac405768ff3fb9b3bc8380b) |
 | **Bayer** | Formulation Development Spectroscopy Co-Op | Morristown, NJ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe88dc8ff3fb9b3bc7451d) |
 | ↳ | Formulation Development Co-Op | Morristown, NJ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe88bc4ac55253f5d612ca) |
-| **Hatch** | 2027 Spring Co op CMC Synthetics Platform Process and Pharmaceutical Engineering Scientist | Cambridge, MA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc03c0d6acfd3dd29fb7a9) |

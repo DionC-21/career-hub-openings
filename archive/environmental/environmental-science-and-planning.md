@@ -2,10 +2,18 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-433 postings from 90 to 180 days ago. Many of these have closed.
+418 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tighe & Bond** | Entry Level Environmental Scientist- Wetlands - Summer 2027 | Providence, RI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba492dd9f95d9be16a368c) |
+| **Gannett Fleming** | Associate Environmental Scientist | Mechanicsburg, PA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8cef7220f52e62ae6d0f) |
+| **Crothall Healthcare** | Environmental Services Intern / Crothall Healthcare, University of Kentucky Hospital | Lexington, KY | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab6fe3839fd8792cb73d133) |
+| **APTIM** | Environmental Scientist | Norfolk, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab57b8c9d4843569fe49f29) |
+| **Stantec** | Environmental Scientist | 6245 Sheridan Drive Suite 100, Amherst, NY, 14221, US | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a0dabac80bf0430c762500a) |
+| ↳ | Environmental Scientist | Amherst, NY | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a59b816856af468ab0050dd) |
+| **National Wildlife Federation** | Conservation Science Fellow | Washington, DC | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb55c7d2914e9273ef1720) |
+| **Foodbuy USA** | Environmental Services Intern / Crothall Healthcare, MedStar Franklin Hospital | Rosedale, MD | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9d84fba1c25652c615015) |
 | **VHB** | Environmental Scientist | Watertown, MA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a95dc4fc8763a3a87ffc9e1) |
 | **LaBella Associates** | Environmental Analyst - Phase I | Buffalo, NY | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a6e0c87f5953013637f4203) |
 | **Foodbuy USA** | Environmental Services Intern / Crothall Healthcare, Novant Forsyth Medical Center | Winston-Salem, NC | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab7de3581e327c4bf203a87) |
@@ -117,19 +125,11 @@
 | **The LiRo Group** | Geologist/Environmental Scientist | US-NY-Brooklyn | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a15d2ab0073182bd92ad202) |
 | **State of South Dakota** | Environmental Scientist I | Vermillion, SD | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa39f224238ea18d430cfd4) |
 | ↳ | Geologist | Vermillion, SD | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa39f224238ea18d430cfd4) |
-| **Rivian** | Environmental Scientist | Houma, LA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a91dc29d18f75674827a85b) |
-| ↳ | Environmental Scientist | Lenexa, KS | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a7cbe8f77d5f033c4b90602) |
-| **Rice University** | Environmental Scientist | Houma, LA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a91dc29d18f75674827a85b) |
-| ↳ | Environmental Scientist | Lenexa, KS | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a7cbe8f77d5f033c4b90602) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist 1/2/3 | West Monroe, LA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3eee5422289703bd64301) |
 | **Kimley-Horn** | Environmental Science Intern | Charleston, SC | Internship | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a90ce810bd89e205d24c5fe) |
-| **General Atomics Aeronautical Systems** | Environmental Scientist | Houma, LA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a91dc29d18f75674827a85b) |
 | **Carlson McCain, LLC** | Environmental Scientist | Plymouth, MN | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3b0de4238ea18d430d792) |
 | **Dewberry** | Entry-Level Environmental Scientist | Fairfax, VA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a95c60b4c22023a07935ad1) |
 | ↳ | Entry-Level Environmental Scientist | Owings Mills, MD | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a95c5ffc8763a3a87ffbf59) |
-| **CenterPoint Energy** | Field Biologist Intern - Environmental Services, Environmental Studies (Minneapolis) | Minneapolis, MN | Internship | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1c6addbc0e60e37e13958) |
-| ↳ | Environmental Scientist Intern - Environmental Services, Natural Resources (Denver) | Denver, CO | Internship | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1e23cdbc0e60e37e14248) |
-| ↳ | Environmental Scientist Intern - Environmental Services, Natural Resources (Columbus) | Columbus, OH | Internship | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1e2790ffb3d4fea6b7a21) |
 | **Barton & Loguidice** | Environmental Scientist | Albany, NY | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a848e4e2f4f0014cae215e3) |
 | **Arcadis** | Entry Level Geologist/Environmental Scientist | Paramus, NJ | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa07f55500b01124c7797fb) |
 | **State of Tennessee** | TDEC-ENVIRONMENTAL SCIENTIST1* - 09042026-80838 | Nashville, TN | Entry-level job | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6a9a8724a33d28569fb9a255) |
@@ -286,7 +286,6 @@
 | ↳ | Environmental Science Analyst | Richmond, VA | Entry-level job | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a70e389cb96192a36846482) |
 | **Spheros Environmental** | Environmental Scientist I/II | Springfield, IL | Entry-level job | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a33286529c90c607e4da862) |
 | **Aqua-Aerobic Systems, Inc.** | Associate Application Engineer - Environmental Science | Loves Park, IL | Entry-level job | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a6fb275cd3bac13d3708cfa) |
-| **Cirtec Medical** | Early Career Engineer/Scientist/Geologist | Folsom, CA - Folsom, CA 95630 | Entry-level job | 2026-08-01 | [Apply](https://jobright.ai/jobs/info/6a582a2a9838a11e5d8372c1) |
 | **MANTECH** | Environmental Planner | Solana Beach, CA | Entry-level job | 2026-07-31 | [Apply](https://jobright.ai/jobs/info/6a6c08d432f9300c3a3e211d) |
 | **Fleming-Lee Shue Inc.** | Environmental Scientist/Geologist | New York, NY | Entry-level job | 2026-07-31 | [Apply](https://jobright.ai/jobs/info/6a6cd978ca1f9338466010f9) |
 | **Certerra RMA Group** | Environmental Scientist -Tucson, AZ | Tucson, AZ | Entry-level job | 2026-07-31 | [Apply](https://jobright.ai/jobs/info/6a6cfb6057120971bf3ae4c1) |
@@ -401,12 +400,6 @@
 | ↳ | Environmental Data Analytics Specialist | Portland, OR | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a31ae23c477a5075f48e7e6) |
 | **WSP** | Early Career Geologist | 30 North Lasalle Street, Chicago, IL, 60602, US | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4d57c235e45603c4bb3785) |
 | **Tetra Tech** | Environmental Scientist - Entry to Junior | Chantilly, Virginia | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a3c1f15982bb239f812e6d5) |
-| **Servco Pacific Inc.** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Pine Mountain Ski and Golf Resort** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **MWH** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Leaf Home** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **DISH TV** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Control Recruitment Solutions Ltd** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
 | **California Correctional Health Care Services** | Environmental Scientist | San Luis Obispo County, CA | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e9b099469c0662034c069) |
 | **Arcadis** | Environmental Scientist | 111-D Sanders Ln, Bluefield, VA, 24605, US | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a301050afabbe533fb88cf3) |
 | **WSP in the U.S.** | Early Career Geologist | Chicago, IL | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4d62c599523700cbff577f) |
@@ -431,11 +424,3 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist 1/2/3 | Baton Rouge, LA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45a36d4f64ba41dcb4dff5) |
 | **Earth Engineering Incorporated** | Geologist/ Scientist I | Emmaus, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c405e982bb239f812f08f) |
 | **Apex Companies** | Environmental Scientist 1 - Northern NJ | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28280f40ac8e329329f67a) |
-| **Earth Systems, LLC** | Environmental Scientist I | Bismarck, ND, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43f009105260150b720385) |
-| **Apex Companies** | Environmental Scientist 1 - Northern NJ | Newark, NJ | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a0b94530411d7417a1b295e) |
-| **APTIM** | Environmental Scientist | Norfolk, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a34d6ee29c90c607e4e0a7c) |
-| **Wilson & Company, Inc., Engineers and Architects** | Environmental Professional I, Archaeologist | Phoenix, AZ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/69e97260e0cd471b2f13d698) |
-| **State of Tennessee** | TDEC-ENVIRONMENTAL SCIENTIST1* - 06302026- 78850 | Madison County, TN | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4359aae09ecb495964445b) |
-| **St. Johns River Water Management District** | Environmental Scientist I | Palatka, FL, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42b93c6faf756060967baa) |
-| **Coneco Engineers & Scientists, Inc.** | Environmental Scientist | Westford, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a432ec44461bf091787a3fd) |
-| **Burns & McDonnell** | Assistant Environmental Scientist - Natural & Cultural Resources (Columbus) | Columbus, OH | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a430f2e1cc9cc2b12fedbf5) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-71 postings from 90 to 180 days ago. Many of these have closed.
+68 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,6 @@
 | **Laveer Engineering** | Plant Layout and Hazards Engineer | Cranberry Township, PA | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a85c1cbcc81eb647e9ef143) |
 | **DuraTech Industries** | Cost Estimator | La Crosse, WI | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a84e46bd34f700f87fbb490) |
 | **Dominion Energy** | Associate Nuclear Scheduler- North Anna Projects | Mineral, VA | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a850ea158ded76ad8fea69e) |
-| **TRIGO** | 2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer Job Details / Bechtel | United States | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a83e5d0e021cc586fb68ddb) |
 | **Linesight** | Cost Engineer Graduate (Data Centers) | Charlotte, NC | Entry-level job | 2026-08-14 | [Apply](https://jobright.ai/jobs/info/6a7f4d48927c79391ad07ad8) |
 | **Parsons Corporation** | Associate Project Controls Engineer Specialist (Remote) | United States | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7d3c70a346cb6c8d5f1e0b) |
 | **FlatironDragados** | Cost Engineer | Renton, WA | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a51af16bf63b66c7997ae81) |
@@ -75,5 +74,3 @@
 | **FlatironDragados** | Cost Engineer | Renton, WA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2098adca8f0b365d7a238c) |
 | **PACCAR** | Material Handling Intern Fall 2026 | Columbus, MS, US, 39701 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a478139971cd25b06f923e3) |
 | **Bechtel Corporation** | 2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer | United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4b693b6189f64e437eedde) |
-| **Stryker** | Project Engineer, Advanced Operations | Fort Lauderdale, FL | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42ecb8ff87fd527f9860eb) |
-| ↳ | Project Engineer, Advanced Operations | Fort Lauderdale, Florida, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a461d90971cd25b06f8b711) |

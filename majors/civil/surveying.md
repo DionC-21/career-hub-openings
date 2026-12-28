@@ -2,11 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-75 postings from the last 90 days, newest first. Updated 2026-12-26.
+75 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Ayres Associates** | Intern - Land Survey | Eau Claire, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abea3ca8ff3fb9b3bc74d4d) |
+| **Ayres Associates** | Intern - Land Survey | Eau Claire, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abea3ca8ff3fb9b3bc74d4d) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Land Survey (Summer 2027) | Cleveland, OH | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2cd54382fab0cb59f96f26) |
 | **Morrison-Maierle** | Land Survey Technician | Boise, ID | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a90702a7c32860d14cf969e) |
 | **BGE, Inc.** | HOUSTON - Survey, Internship | Houston, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a9a069a551435518ebf2a78) |

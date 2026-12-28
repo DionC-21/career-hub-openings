@@ -2,15 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-39 postings from 90 to 180 days ago. Many of these have closed.
+34 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Upstart** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3d96632d741b4585) |
-| **TruGreen** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3d96632d741b4585) |
-| **TikTok** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3d96632d741b4585) |
-| **Jacobs** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3d96632d741b4585) |
-| **Absolics Inc.** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3d96632d741b4585) |
+| **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
+| **2K** | 2k Games - Engineering Graduate Program - Novato | Novato, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa81e6b82e82a31997c3d78) |
 | **Unity** | Software Engineer, XR | Bellevue, WA | Entry-level job | 2026-09-19 | [Apply](https://jobright.ai/jobs/info/6aabd7233e3ce93970c7a71b) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Software Developer Intern | San Diego, CA | Internship | 2026-09-19 | [Apply](https://jobright.ai/jobs/info/6a9096e50bd89e205d24b317) |
 | ↳ | University, 2027 Summer Games Software Developer Intern | McLean, VA | Internship | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aa9b87feff87f571fc9af36) |
@@ -23,8 +20,6 @@
 | ↳ | University, 2027 Summer Games Software Developer Intern | Rome, NY | Internship | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91a76c9864261ccd29e03a) |
 | **The Aerospace Corporation** | 2026 Unity Developer | El Segundo, CA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8e1365cc0cf2706852702b) |
 | **Rivet Industries** | Software Engineer Intern, XR Team (Fall 2026) | Bellevue, WA | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8cab6a2f736c304f2a7273) |
-| **Firefly Aerospace** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a8863be680f314a29d3bace) |
-| **Eaton** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a8863be680f314a29d3bace) |
 | **Ferris State University College of Business** | Student Game Developer (Student Position) | Big Rapids, MI | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7e76aae2030208f2769b3d) |
 | **RTX** | Enterprise Extended Reality (XR) Intern (Summer 2027) (Remote) | New York, NY | Internship | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7b4927bc05d77f2bdddfa7) |
 | **Nintendo** | Software Engineer I, Game Development (NST) | Redmond, WA | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7a6863bb6ca93ae561b971) |

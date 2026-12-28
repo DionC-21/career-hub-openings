@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-24 postings from the last 90 days, newest first. Updated 2026-12-26.
+22 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -28,5 +28,3 @@
 | **Life Fitness  / Hammer Strength** | Biomechanical Engineering Intern | Rosemont, IL | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd7007e7a1d93332111a65) |
 | **Mount Sinai Morningside** | Associate Researcher - ISM, Orthopedics | New York, NY | Research | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac5a9a38ff3fb9b3bc8ae01) |
 | **Chenega Professional Services Strategic  Business Unit** | Biomechanical Engineer I | Fort Rucker, AL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a81cf6ce2030208f277bf7e) |
-| **Under Armour** | 2027 Summer Internship, Biomechanics | Baltimore, MD | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba98c6d2914e9273eec23e) |
-| **NXP Semiconductors** | CMP-Implant Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e6b27c94c3d5a1cc2ea) |

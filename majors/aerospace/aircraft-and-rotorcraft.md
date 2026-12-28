@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-125 postings from the last 90 days, newest first. Updated 2026-12-26.
+115 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **MIT Lincoln Laboratory** | Research Program Graduate Intern - Integrated Missile Defense Technology Group | Lexington, MA | Research | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) |
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
 | **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time) | Fremont, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60) |
@@ -25,10 +26,6 @@
 | **Mitsubishi Electric Research Laboratories** | Internship - UAV Network Methodology | Cambridge, MA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b240b3679cb96bfd8befa37) |
 | **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **Leonardo DRS** | Drone Test Engineer I or II | Germantown, MD | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b243d84e1324869ae9fe32d) |
-| **Jacobs** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Infineon Technologies** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Daiichi Sankyo** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Braun Intertec Corporation** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **BAE Systems** | Missile Test Engineer - Entry Level | Rockville, MD | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6afef7a0c1c02a9acd807a58) |
 | **Lockheed Martin** | Manufacturing Process Engineer Weekend Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b21d2d53313803f205816b9) |
 | **Leonardo DRS** | Drone Test Engineer I or II Job Details / Leonardo DRS, Inc. | Germantown, MD | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b2b8b378933287d37334aae) |
@@ -40,7 +37,6 @@
 | **Panasonic Avionics Corporation** | Electrical Aircraft Integration Engineer I | Bothell, WA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ae154df829a3bada15fc588) |
 | **West Star Aviation, LLC** | Aircraft Records Analyst | East Alton, IL | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a579163a63eb5748ed720) |
 | **Lockheed Martin** | Material Review Engineer (MRB) - Early Career | Marietta, GA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16f47eb9f85466568f15f8) |
-| **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **DAHER** | Liaison Engineer (Manufacturing Engineer) | Stuart, FL | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aea30c8913589212b1f46b6) |
 | **Boeing** | Safety & Airworthiness Support - Associate | North Charleston, SC | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1069d36aaa284d4e202030) |
 | **SpaceX** | Aviation Certification Engineer (Starlink) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8c6e56581f2d7bfdfe3810) |
@@ -73,16 +69,12 @@
 | **Envoy Air** | College Intern - Aircraft Maintenance Excellence & Program Development | Irving, TX | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6ae8446dfb2cd420ace65677) |
 | **Shield AI** | 2027 Summer Intern - Aviation Safety & Airworthiness - 6456 | Dallas, TX | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8e8529501ee962015dbcd) |
 | **Actus Consulting Group** | Aircraft Parts Associate Coordinator -/Repair (Hybrid)- Torrance, California | Torrance, CA | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af98f139501ee962015ec6c) |
-| **Wellmark Blue Cross and Blue Shield** | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
-| **Marketeq Digital Solutions** | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
 | **Lockheed Martin** | Manufacturing / Process Engineer (Missile Assembly) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac7f5570e573df8adc75483) |
 | ↳ | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
 | ↳ | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
 | ↳ | sUAS/Drone Software Engineer Asc - Early Career | San Luis Obispo, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4b853c3139b475b5b51f8) |
 | ↳ | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | ↳ | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
-| **Holland America Line** | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
-| **MTF Biologics** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | **Skywest Airlines of USA** | Aircraft Heavy Maintenance Parts Coordinator - JAX | Jacksonville, FL | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af39f73f6053e296fc7ebf5) |
 | **Shrewsberry & Associates** | Intern - Aviation Engineering | Denver, CO | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af3854710c7aed77861b5d2) |
 | **Center for Strategic and International Studies (CSIS)** | Spring Intern, Missile Defense Project | Washington, D.C. | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6ae0eea467c31ab34899ea79) |
@@ -129,5 +121,3 @@
 | **Southwest Airlines** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdcf440e027c0f3b397374) |
 | **Southwest Airline Career Page** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f37) |
 | **Enstrom Helicopter Corporation** | MRB ENGINEER - JOB # 1132 | Menominee, MI | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a971f11b22f636c81415ff1) |
-| **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
-| **Garver** | Aviation Site Civil Engineering Intern | Frisco, TX | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f62fe927c79391ad08756) |

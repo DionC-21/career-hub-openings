@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-83 postings from 90 to 180 days ago. Many of these have closed.
+82 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
+| **Garver** | Aviation Site Civil Engineering Intern | Frisco, TX | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f62fe927c79391ad08756) |
 | **Textron** | 2027 Co-Op - Systems Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab62079634ec6aa7c0d226d) |
 | ↳ | 2027 Co-Op - Mechanical Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6207d4873fd3fd852ccd5) |
 | ↳ | 2027 Intern - Aerospace Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab620799d4843569fe4d046) |
@@ -29,7 +31,6 @@
 | **DAHER** | Manufacturing Engineer Final Assembly & Aircraft Systems | Sandpoint, ID | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aabeb573d96632d741a8268) |
 | **Textron Aviation** | 2027 Intern - Electrical Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a96653926613756de6d7c1e) |
 | ↳ | 2027 Co-Op - Mechanical Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a966526455eaf6a08c1728e) |
-| ↳ | 2027 Internship - Aircraft Maintenance Engineer-Maint. Program Development | Wichita, KS | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a96643126613756de6d7bbd) |
 | ↳ | 2027 Co-Op - Software Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a96653b69b865490a631cd1) |
 | **Textron** | 2027 Intern - Mechanical Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a966432b22f636c81412542) |
 | ↳ | 2027 Internship - Aircraft Maintenance Engineer-Maint. Program Development | Wichita, KS | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a96643126613756de6d7bbd) |
@@ -46,9 +47,7 @@
 | **Garmin** | Aviation Systems Engineer Intern | Olathe, KS | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a96e864d13b4819f39ddab9) |
 | **Docking Robotics** | Drone Systems Engineering Intern (UNPAID) | Daytona Beach, FL | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a9700df246d697dcee02a3b) |
 | **SAIC** | Aviation Missiles & Fires Intern | Huntsville, AL | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9626c1cabc9f6703e1c871) |
-| **The Henry M. Jackson Foundation for the Advancement of Military Medicine** | Manufacturing / Process Engineer (Missile Assembly) - Troy, Alabama | Troy, AL | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a905b06d96ad228f1260bac) |
 | **Skywest Airlines of USA** | Aircraft Heavy Maintenance Parts Coordinator - TUS | Tucson, AZ | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a90c061d96ad228f1263258) |
-| **Analog Devices** | Manufacturing / Process Engineer (Missile Assembly) - Troy, Alabama | Troy, AL | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a905b06d96ad228f1260bac) |
 | **Newport News Shipbuilding, A Division of HII** | AIRCRAFT CARRIER ENGINEERING | Newport News, VA | Entry-level job | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8e8f69eb0ee5374a47d5d5) |
 | **Piedmont Airlines** | Aircraft Maintenance Controller | Salisbury, MD | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8c4ee8d34f700f87fcfa78) |
 | **HII** | AIRCRAFT CARRIER ENGINEERING | Newport News, VA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8e7354c137ff2317e69297) |

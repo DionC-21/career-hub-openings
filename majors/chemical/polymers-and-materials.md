@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-48 postings from the last 90 days, newest first. Updated 2026-12-26.
+44 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -28,9 +28,6 @@
 | ↳ | Elastomer Adhesives and Coatings Application Engineering Intern - Summer 2027 - Erie,PA | Erie, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa5eade2ed333b4ea5c86c9) |
 | **Oak Ridge Institute for Science and Education** | Fluorine-free Ominiphobic Coatings Research Internship | Clemson, SC | Research | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13655819a2251d9057d410) |
 | **Jabil** | Plastics Engineering Intern | Clinton, MA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11dafd16fb26a9adf2cfa5) |
-| **The Amatriot Group** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
-| **Applied Engineering, Inc.** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
-| **American Electric Power** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
 | **Lane Enterprises, LLC** | Plastics Engineer Trainee | Shippensburg, PA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f35f7adb1c9c7ace6b1cc) |
 | **Erbe USA Incorporated** | Polymers Intern | Tempe, AZ | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0df16f621caf01dbda00d0) |
 | **Textiles Coated International (TCI)** | Coating Process Engineer | Manchester, NH | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06e3650cb1362925cf1122) |
@@ -53,4 +50,3 @@
 | **Westinghouse Electric Company** | I&C Engineer - Catalyst Rotation Program | Warrendale, Pennsylvania | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfb45dc0dd9da253cf40f6) |
 | **Bosch** | Intern- Plastics Process Engineer | Albion, IN | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a988919def18223c854ff4d) |
 | **James Hardie** | R&D Polymer Science Intern - AZEK Job Details / James Hardie | Wilmington, Ohio | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ab3262430340229a3231ab8) |
-| **Procter & Gamble** | R&D PhD Summer Intern – Bio-functionality Of Polymers | Mason, OH | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad94a3db4ca81fc7c4e9b) |

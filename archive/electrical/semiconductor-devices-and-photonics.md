@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-93 postings from 90 to 180 days ago. Many of these have closed.
+96 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **nLIGHT, Inc.** | Laser Engineer | Camas, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19aa92b2612ef0f8ccee) |
+| **NXP Semiconductors** | Device Engineering Intern - Summer 2027 | Chandler, AZ | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e670ba7ba386c5d672016) |
+| ↳ | FAB Device Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e9727c94c3d5a1cc30c) |
+| **Molex** | Application Engineer - Optoelectronics | Carlsbad, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9bcc7220f52e62ae7365) |
+| **Lumos Infinitas USA inc** | Silicon Photonics Design Engineer | Irvine, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb1d2bd2914e9273eef9a5) |
+| **GlobalFoundries** | Device Engineer - ULP CMOS | Malta, NY | Entry-level job | 2026-09-27 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) |
+| **Battelle** | Photonic Engineering Co-Op (2027) | Columbus, OH | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aad5b0f6956574eac8b51bb) |
 | **Lockheed Martin** | Optical Engineer - Level 2 | Orlando, FL | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab568014873fd3fd852957a) |
 | **L3Harris Technologies** | Associate, Optical Engineer | Wilmington, MA | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab52d43d85922de20cdf9c0) |
 | **Koch Engineered Solutions** | Optical Engineer Intern | Fremont, CA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6fb3aba1c25652c610f2e) |
@@ -76,7 +83,6 @@
 | **BAE Systems, Inc.** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a68e7153b549b0b531d2aad) |
 | **Sandia National Laboratories** | Intern, Technical Graduate Year Round - III-V Photonics & HI Sensors, NM, Onsite | Albuquerque, NM | Internship | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a683637ef09852f833e7a93) |
 | **GlobalFoundries** | Device Engineering Intern, ULP CMOS (Summer 2026) | Malta, NY | Internship | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a67befc872eb74f9eadab63) |
-| **Military Spouse Jobs** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a64ad46e8d8d22e3292d2b8) |
 | **BAE Systems** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a64ad46e8d8d22e3292d2b8) |
 | **GlobalFoundries** | Photonics Packaging Characterization Engineer (2026 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a628647f805ef6ff423372c) |
 | **Micron Technology** | New College Grad - Semiconductor Design Engineer | Boise, ID | Entry-level job | 2026-07-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer_JR106463) |
@@ -96,6 +102,3 @@
 | **University of St. Thomas** | Minnesota Semiconductor AI Hub: Manufacturing AI Intern | St. Paul, MN, US | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4bf6b76189f64e437f08bb) |
 | **Nokia** | Photonic Test Engineer Co-op | 600-700 Mountain Avenue, Murray Hill, New Jersey, 07974-0636, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a11a5a769bd827926af42a4) |
 | **ByteDance** | Optical Engineer Intern (PICO) - 2026 Summer (PhD) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4572cb0dd56c76cc2f372a) |
-| **Lumentum** | Optical Engineer Co-op/Intern Student | Canada - Ottawa (Bill Leathem), CA | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/69f462bb81706a5bd2160291) |
-| **ByteDance** | Optical Engineer Intern (PICO) - 2026 Summer (PhD) | San Jose, California of America | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a439de3d820f8296e35cb85) |
-| **Mission Technologies, a division of HII** | Photonics Engineer | Adelphi, MD | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a2701a8ca77fd3096d24bce) |

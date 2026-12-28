@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-85 postings from the last 90 days, newest first. Updated 2026-12-26.
+80 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Micron Technology** | Intern - Process Integration Engineer | Boise, ID | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad9293d950ef68d5184ec33) |
+| **Micron Technology** | Intern - Advanced DRAM Process Integration | Boise, ID | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a84f94ee12474455273d43e) |
+| ↳ | Intern - Process Integration Engineer | Boise, ID | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad9293d950ef68d5184ec33) |
 | **MACOM** | Semiconductor Process & Device Failure Analysis Intern | Durham, NC | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) |
 | **Micron Technology** | Intern - Process Development Engineer, Dry Etch | Boise, ID | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e35a2253dbcd7bb02116d) |
 | ↳ | Intern - Wet Etch Process Development Engineer | Boise, ID | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8260d6e2030208f277e951) |
@@ -16,7 +17,6 @@
 | **General Atomics** | Intern - Optical Thin Film Process Engineering | Eugene, OR | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b173f4eb9f85466568f4e4e) |
 | **MACOM** | Semiconductor Process Development Intern | Durham, NC | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6abbfea6d6acfd3dd29fb566) |
 | ↳ | Photolithography Process Engineering Intern | Durham, NC | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6ac66e8d372c01f6cd73d11c) |
-| **AAF International (American Air Filter)** | Semiconductor Process Development Intern | Durham, NC | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b28361a6b78cb638370d88c) |
 | **Micron Technology** | Intern - DRAM Process Integration | Boise, ID | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a961359f28891320e860019) |
 | **Jacobs** | Entry Level Chemical/Process Engineer -Semiconductor- Summer 2027 | Portland, OR | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6adfca485dc7953215a42fb1) |
 | **Micron Technology** | Intern - Process Integration – Advanced Packaging | Boise, ID | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6aea63071ba298c777772641) |
@@ -34,8 +34,7 @@
 | **Jacobs** | Chemical/ Process Engineering Intern -Semiconductor- Summer 2027 | Tempe, AZ | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af2063d8cbcfef4a59d773a) |
 | **Micron Technology** | Intern - CMOS Process Integration | Boise, ID | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ac3d43dd9621c5b2839e109) |
 | **Intel** | Process Integration Development Engineer - Defect Metrology | Hillsboro, OR | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ae15d5b6679108488c434b0) |
-| **Micron Technology** | Intern - Advanced DRAM Process Integration | Boise, ID | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a84f94ee12474455273d43e) |
-| ↳ | Intern - Process Development Engineer, 3D DRAM Dry Etch | Boise, ID | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a7206c2ee751e0c793464ba) |
+| **Micron Technology** | Intern - Process Development Engineer, 3D DRAM Dry Etch | Boise, ID | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a7206c2ee751e0c793464ba) |
 | **GlobalFoundries** | Silicon Photonics Process Integration Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11c9bc3a8d78505c9bf401) |
 | **Keysight Technologies** | Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication | Santa Rosa, CA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6aeac575897466e69e320efc) |
 | **TSMC** | Process Integration Engineer | Camas, WA | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6af54bb92278454e18c3be57) |
@@ -70,8 +69,6 @@
 | **onsemi** | Summer 2027 - Thin Films, Implant & Diffusion Process Engineering Intern | Hopewell Junction, NY | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aece6e93a3fa7f03ea8a340) |
 | **Wolfspeed** | Process Integration Engineering Intern - Summer 2027 | Marcy, NY | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6ad65d903dc655658d8e53dc) |
 | **Intel** | Process Integration & Yield Engineering PhD Intern | Hillsboro, OR | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6acfd88afe7a9bd5a6b9a445) |
-| **QTS Data Centers** | Process Integration Development Engineer - Defect Metrology | Hillsboro, OR | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae15d48829a3bada15fce72) |
-| **Jacobs** | Process Integration Development Engineer - Defect Metrology | Hillsboro, OR | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae15d48829a3bada15fce72) |
 | **Apple** | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-03 | [Apply](https://jobs.apple.com/en-us/details/200693031) |
 | **Samsung Semiconductor** | Etch Process Engineer - Nights | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a52d2198576ec69c014d985) |
 | **Keysight Technologies** | Process Engineer – Semiconductor Wafer Fabrication | Santa Rosa, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8fb5bfb2cd420ace6af95) |
@@ -89,5 +86,3 @@
 | **Intel** | Back End( BE) Process Integration Engineer | Hillsboro, OR | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6aaad3ac4be87a72913a19ec) |
 | **GlobalFoundries** | Process Integration Intern, ULP CMOS Technology Development (Summer 2027) | Malta, NY | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aba61b51acb8fc6f09bf660) |
 | **Micron Technology** | Intern - Process Development Engineer, Thin Films | Boise, ID | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a8260dee2030208f277e952) |
-| **nLIGHT, Inc.** | Interim Wafer Fab Process Engineer | Vancouver, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1a3592b2612ef0f8cda4) |
-| **Micron Technology** | Intern - Wafer Bonding Process Development | Boise, ID | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7df892e2030208f2766c6c) |

@@ -2,12 +2,18 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-175 postings from 90 to 180 days ago. Many of these have closed.
+180 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Western Digital** | Development Engineer Co-op Intern | Rochester, MN | Internship | 2026-09-28 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
+| **Skyworks** | Power Amplifier Design Co-op | Irvine, CA | Internship | 2026-09-28 | [Apply](https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-Design-Co-Op-(June-December-20270-CA-92617/1434623700/?ats=successfactors) |
+| ↳ | Characterization Engineer Co-op | Thousand Oaks, CA | Internship | 2026-09-28 | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600/?ats=successfactors) |
+| **L3Harris Technologies** | Software Engineer Intern | Clinton, MD; Clifton, NJ | Internship | 2026-09-28 | [Apply](https://jobs.l3harris.com/job/Clifton-Software-Engineering-Intern-NJ-07014/1413358200/?ats=successfactors) |
+| **Cummins** | Electronic Systems Intern | Columbus, IN | Internship | 2026-09-28 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437302) |
+| **GlobalFoundries** | Device Engineer - ULP CMOS | Malta, NY | Entry-level job | 2026-09-27 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) |
 | **onsemi** | Test Engineer Intern - Intelligent Sensor Group - Test Engineering | Nampa, ID | Internship | 2026-09-25 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506604) |
 | ↳ | Validation Engineer Intern | Nampa, ID | Internship | 2026-09-25 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611) |
 | **Veranex** | Electrical Engineer Intern | Providence, RI | Internship | 2026-09-25 | [Apply](https://jobs.dayforcehcm.com/en-US/veranex/CANDIDATEPORTAL/jobs/4643) |
@@ -182,4 +188,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Pennsylvania State University** | Engineering Support Intern | State College, PA | Internship | 2026-07-04 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Technologist-Intern_REQ_0000077694-1) |
 | ↳ | Electrical Engineering Support Specialist - Electrical and Mechanical Solutions Department - Applied Research Laboratory | State College, PA | Research | 2026-07-02 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Support-Specialist_REQ_0000077999-2) |
 | ↳ | Electrical Engineering Designer | University Park, State College, PA | Entry-level job | 2026-07-02 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Designer_REQ_0000076206-2) |
-| **Ciena** | Software Engineer New Grad | Atlanta, GA | Entry-level job | 2026-06-29 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779) |

@@ -2,10 +2,22 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-298 postings from 90 to 180 days ago. Many of these have closed.
+307 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Xcel Energy** | Nuclear Maintenance Operations Intern - MN | Monticello, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e7b157cdb8543b877bde8) |
+| **Siemens** | Research & Development Simulation Engineering Internship | Wendell, NC | Research | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e3bc7dacf777321a90e91) |
+| **Peraton** | Controls Operations Engineer | Monrovia, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa95cdd6d0edc2d91b094a5) |
+| **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
+| **Blue Origin** | Test Operations Engineer I - TeraWave | Greater Seattle Area | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadaf6d2914e9273eedb59) |
+| **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
+| **AJM Packaging Corporation** | Operations Intern | Southgate, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab24ead8589219ef7eb68) |
+| ↳ | Operations Intern | Taylor, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaac42d2914e9273eec9ef) |
+| **Rolls-Royce** | Controls Operations Engineer | Indianapolis, IN | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abadcc4be5f1e9325117d46) |
+| **Mechronix** | Chemical Operations Engineer | Virginia | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9b6ff3a2ec87116e28b86) |
+| **Koch Engineered Solutions** | Georgia-Pacific Operations Internship - Dudley, NC (2027) | Dudley, North Carolina | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba0619ba1c25652c615925) |
+| **Enviva** | Engineering and Operations Internship | Faison, NC | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f84abe2030208f276f0b5) |
 | **Kiewit** | Midwest Aviation - Aviation Operations Intern | Omaha, NE | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9b1d0990a313642c658a56) |
 | **Fervo Energy** | Operations Engineering Internship | Houston, TX | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9b2ec31388387060597047) |
 | **Textron** | 2027 Internship - Operations Engineer (Independence, KS) | Independence, KS | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6207c9d4843569fe4d04d) |
@@ -301,6 +313,3 @@
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
 | **The Aerospace Corporation** | 2026 Network Modeling and Simulation Engineer | El Segundo, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455388c2d11a6a46668cd0) |
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
-| **hep solar North America** | Solar Operations Internship | Huntersville, NC | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a432ecfb0f2553559ece505) |
-| **SpaceX** | Operations Engineer, Environmental Health & Safety | Hawthorne, CA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6997dbb881476f6176b014c8) |
-| **RATP Dev** | VIE USA – Operations Systems Optimization Intern F/M | Fort Worth, TX | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4253ef557b3862f15e0d7a) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-92 postings from the last 90 days, newest first. Updated 2026-12-26.
+90 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd039f4ac55253f5d5acea) |
 | **Riot Games** | Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027 | Los Angeles, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af4c888cd7be4db20d886dc) |
 | **OPEX** | Unreal Engine C++ Developer - Warehouse Automation | Moorestown, NJ | Entry-level job | 2026-12-25 | [Apply](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) |
 | **Complex NTWRK** | Studio Operations (XR FOCUSED) Intern 2027 - College Credit | New York, NY | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1b0c89c431073053253e23) |
@@ -25,7 +26,6 @@
 | **Coding Mind Academy** | 3D Unity Game Developer/Instructor | Redmond, WA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1273488581ad6430dced) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Software Developer Intern - Honolulu, HI | Honolulu, HI | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b17f34bb018f2dbc2169f8f) |
 | **Activision** | Activision 2027 Summer Internships - Game Systems Engineering | Middleton, WI | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af8def2a68705504beb8daa) |
-| **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd039f4ac55253f5d5acea) |
 | **Activision Blizzard** | Activision 2027 Summer Internships - Game Systems Engineering | Middleton, WI | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7939d3ba46d7b6c168617) |
 | **Canfield Scientific** | Software Engineering/Development: Junior 3D Graphics Software Engineer | Parsippany-Troy Hills, NJ 07054 | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11de1816fb26a9adf2d1f4) |
 | **NBCUniversal** | Digital Transformation AR/VR Internships – Summer 2027 | Universal City, California | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6afb5d86317abe715a263b7f) |
@@ -96,5 +96,3 @@
 | **Activision** | Activision 2027 Summer Internships - Graphics Engineering | Playa Vista, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa5758c2ed333b4ea5c7051) |
 | ↳ | Activision 2027 Summer Internships - Graphics Engineering | Los Angeles, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa5519a930bff471a29e38e) |
 | **Pro Integrate** | Game Designer / Gameplay Developer - Remote | New York, NY | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd62638ff3fb9b3bc7057b) |
-| **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
-| **2K** | 2k Games - Engineering Graduate Program - Novato | Novato, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa81e6b82e82a31997c3d78) |

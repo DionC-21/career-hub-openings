@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-164 postings from the last 90 days, newest first. Updated 2026-12-26.
+146 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vertiv** | System Test Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac0127fd9621c5b2839624a) |
+| **Shield** | Mechanical Engineer I, Hardware Test - 6301 | Seattle, Washington | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afa63d45c0a9086f3616867) |
+| **Inversion** | Hardware Test and Automation Engineer I | Playa Vista, California | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada4ec003d2da7528913cc5) |
 | **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Entry-level job | 2026-12-26 | [Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec) |
 | **MIT Lincoln Laboratory** | Electronics and Test Engineer - Electronics, Circuits & Test Engineer | Lexington, MA | Entry-level job | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors) |
 | **IBM** | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | Internship | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) |
@@ -25,12 +28,7 @@
 | **Xona** | GNC Hardware Test Engineer | Burlingame, CA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a569e4befb06a45240d7102) |
 | **BAE Systems** | Hardware Test Engineer I / II | Saint Inigoes, Maryland | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) |
 | **Tesla** | Internship, Software Engineer, Infotainment Platform Validation (Summer 2027) | Palo Alto, CA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2486b9155d4348d2e2f8b6) |
-| **Inversion** | Hardware Test and Automation Engineer I | Playa Vista, California | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ada4ec003d2da7528913cc5) |
 | **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Jacobs** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Infineon Technologies** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Daiichi Sankyo** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Braun Intertec Corporation** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **Tesla** | Internship, System Validation Engineer, Vehicle Software (Summer 2027) | Palo Alto, CA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9) |
 | **SpaceX** | Hardware Test Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6a52e8c38ef95364ead90570) |
 | **Gaming Laboratories International, LLC** | Voting System/Hardware Test Engineer | Wheat Ridge, CO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ace9bd24f3229123da3d302) |
@@ -52,9 +50,7 @@
 | ↳ | Electrical Engineer, Hardware Reliability (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a08cca6d9897b41ee94fc) |
 | **Shield** | Electrical Engineer, Hardware Test | Dallas, TX | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b19ff574be7f62abc4984d8) |
 | **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
-| **Vertiv** | System Test Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ac0127fd9621c5b2839624a) |
 | **Tesla** | Internship, Hardware Validation Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1608bc1b008128d0ccfb42) |
-| **Shield** | Mechanical Engineer I, Hardware Test - 6301 | Seattle, Washington | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6afa63d45c0a9086f3616867) |
 | **Rivian** | Early Career - Validation Engineer, Vehicle Hardware | Irvine, CA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a985f16def18223c854f13b) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | North Reading, Massachusetts, USA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/69f100ebecbc8c2f73203020) |
 | **Skydio** | Hardware Test and Reliability Intern - Summer 2027 | San Mateo, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad9438b54bbabbab070e6d3) |
@@ -64,8 +60,6 @@
 | **Tarana Wireless** | Hardware Test Engineer Intern | Milpitas, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aff9088dd029d798066d85f) |
 | **SpaceX** | Hardware Reliability Engineer (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6abd2a3d372c01f6cd71e993) |
 | ↳ | Electrical Engineer, Hardware Reliability (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad7b168e4b94611ab847b7b) |
-| **Siemens Energy** | Hardware Reliability Engineer (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6abd2a3d372c01f6cd71e993) |
-| **Eaton** | Hardware Reliability Engineer (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6abd2a3d372c01f6cd71e993) |
 | **Anton Paar** | Hardware Test Engineer | Ashland, VA | Entry-level job | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AntonPaar1/744000165061080) |
 | **SpaceX** | Hardware Reliability Engineer, Electrical (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afc8bf71e98d304ea7f1df3) |
 | ↳ | Development Test Engineer, Battery (Starship Electronics) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a624ce8c28982326de95e18) |
@@ -74,12 +68,6 @@
 | ↳ | Hardware Reliability Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af656b9a4a5218a07e8574c) |
 | ↳ | Electrical Engineer, Hardware Reliability (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afc8c073786d28f2145a13b) |
 | **Shield AI** | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Internship | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
-| **Micro Precision Calibration** | Hardware Reliability Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af656b9a4a5218a07e8574c) |
-| ↳ | Hardware Test Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a52e8c38ef95364ead90570) |
-| ↳ | Hardware Reliability Engineer, Electrical (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afc8bf71e98d304ea7f1df3) |
-| ↳ | Development Test Engineer, Battery (Starship Electronics) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a624ce8c28982326de95e18) |
-| ↳ | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aa9d06c10b1cd4f41608198) |
-| **Boeing** | Hardware Reliability Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af656b9a4a5218a07e8574c) |
 | **OpenLight** | Photonic Hardware Test Internship | Goleta, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ad0204078d51ae69ce09cee) |
 | **Rambus** | System Validation Engineering Intern | San Jose, CA | Internship | 2026-11-30 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
 | ↳ | System Validation Engineering Intern | San Jose, CA | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0dc85e621caf01dbd9e628) |
@@ -139,13 +127,8 @@
 | **Astera Labs** | System Validation Engineer Intern | San Jose, CA | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ac745c2316e89f61e8af439) |
 | ↳ | System Validation Engineer Intern (Vancouver) | San Jose, CA | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ac745a3d9621c5b283ac22a) |
 | **MechNova** | System Test Engineer | Jackson, MS | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad51805c4290cef14132a34) |
-| **Ramboll** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Prolific** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Pacific Gas and Electric Company** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Meta** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **Lockheed Martin** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **Figure** | Hardware Reliability Intern [Winter 2027] | San Jose, CA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad131503d3a5aa909b388ca) |
-| **Ahlstrom** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **Keysight Technologies** | Intern, Solutions Engineer – Board Test | Novi, MI | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfaea52cc4e9d17e909c5f) |
 | **AV** | System Test Engineer I | Moorpark, CA | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad009e0c0dd9da253cf60c5) |
 | **Wing** | Hardware Reliability Intern, Summer 2027 | Palo Alto, CA | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6aceaa624f3229123da3d863) |
@@ -169,4 +152,3 @@
 | **Wipro** | System Validation Engineer | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abccbca0e027c0f3b3929f7) |
 | **Ognibene Hidrostática Ltda** | System Testing Engineer | WV | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abce70a064da25272dfacca) |
 | **IBM** | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, AR | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc29b292b2612ef0f8d715) |
-| **Ayar Labs** | Engineer, Hardware Test Software | San Jose, CA | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a2c0349fc06447490547c7a) |

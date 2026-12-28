@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-191 postings from the last 90 days, newest first. Updated 2026-12-26.
+182 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
 | **General Atomics** | Intern - Aerospace/ Aeronautical Engineering | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a0ccfb80cc2b409d86961) |
 | **Consolidated Precision Products Corp** | Aerospace Non-Destructive Testing (UT & FPI) (Chittenango, NY) | Chittenango, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2f62034eb7c84abdda96b3) |
 | **SpaceX** | Aerospace Software Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af5fe3c323c531f31e2ea90) |
@@ -19,7 +20,6 @@
 | **Capstone Research Corporation** | Aerospace Engineer Intern | Huntsville, AL | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b17d982ee6486b0b55a47) |
 | **Mach Industries** | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, CA | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6ab6bbced85922de20ce6891) |
 | **MACOM** | Aerospace Module Product & Reliability Engineering Intern | Northampton, MA | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b281a89095adb918528d2c1) |
-| **AAF International (American Air Filter)** | Aerospace Module Product & Reliability Engineering Intern | Northampton, MA | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b281a89095adb918528d2c1) |
 | **Leidos** | Aerospace Modeling and Simulation Engineer | Charlottesville, VA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b25b8ec095adb91852878c2) |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op | United States | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a973387b22f636c814166bd) |
 | **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b22db3b1088b4cc18e449d3) |
@@ -29,8 +29,6 @@
 | ↳ | Mechanical, Aeronautical Engineering Full-Time Employee - Recent Grad 2027 (U.S. Person required) | United States | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6a95fac3f28891320e85f643) |
 | **Airspace** | Operations Specialist I, Aerospace & Defense (US) | United States | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b1387e994d171c12f0e2507) |
 | **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
-| **Jacobs** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
-| **Daiichi Sankyo** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
 | **M4 Engineering, Inc.** | Aerospace Engineering Internship – Shakopee, MN | Shakopee, MN | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22f80693b485be543434e7) |
 | **GE Aerospace** | GE Aerospace Research - Mechanical Components and Systems Internship, 2027 | Niskayuna, NY | Research | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b229f77714c4b0694cec951) |
 | ↳ | GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship | Niskayuna, NY | Research | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22d932a6f00505d4e63344) |
@@ -56,7 +54,6 @@
 | **GE Aerospace** | GE Aerospace Research - Composites Internship, 2027 | Niskayuna, NY | Research | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6afc82a43786d28f21459b50) |
 | **Curtiss-Wright Corporation** | Manufacturing Engineer - Aerospace | Farmingdale, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6a8873e225fc4e7ae3db0725) |
 | **Parker Hannifin** | Product Design Engineering Co-Op - Aerospace January-August 2027 | Fort Worth, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa5f2bd82e82a31997bf61d) |
-| **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
 | **Fitch Group, Inc.** | Analyst, Aerospace & Defense / Transports (New York) | New York, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7ea21c7349029d709958d) |
 | **Consolidated Precision Products Corp** | Aerospace Non-Destructive Testing (UT & FPI) | Chittenango, NY | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12865cd9699dd7c0d93ffd) |
 | **Attalon, Inc.** | Quality Engineer - Aerospace and Defense | Richmond, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b126fc759467c9f3c09b2dc) |
@@ -101,8 +98,6 @@
 | **Molex** | Molex Procurement Internship 2027 - Aerospace & Defense Solutions (Georgetown, TX) | Georgetown, TX | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6ad2cd95c4290cef1412cd64) |
 | **Koch Engineered Solutions** | Molex Procurement Internship 2027 - Aerospace & Defense Solutions (Georgetown, TX) | Georgetown, TX | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6ad4872a83ada13a9da0c325) |
 | **Northrop Grumman** | 2027 Associate Engineer / Engineer Aeronautical - WAFB MO | Whiteman Air Force Base, Missouri | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aed32fd3a3fa7f03ea8c8fd) |
-| **NYU Langone Health** | 2027 Associate Engineer / Engineer Aeronautical - WAFB MO | Whiteman Air Force Base, Missouri | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aed32fd3a3fa7f03ea8c8fd) |
-| **Captiveaire - Region 114 Western PA** | 2027 Associate Engineer / Engineer Aeronautical - WAFB MO | Whiteman Air Force Base, Missouri | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aed32fd3a3fa7f03ea8c8fd) |
 | **Burns & McDonnell** | Civil Engineering Intern - Global Facilities, Aerospace & Industrial (Greenville) | Greenville, SC | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6ab4e4403362fb9a8705f3eb) |
 | **Sierra Lobo, Inc.** | Aerospace Engineer Intern - Spring/Summer 2027 | Milan, OH | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aecbc37a9ea762a0409197c) |
 | **Starfish Space** | Aerospace Engineer | Littleton, CO | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeb847382f0ac077443a8f9) |
@@ -127,9 +122,6 @@
 | **ACL Digital** | Industrial Engineer 1 (Aerospace) | Everett, WA | Entry-level job | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6ade2f4b389e06bb41ada2af) |
 | **Scientific Applications & Research Associates (SARA), Inc.** | EM / RF Engineer I – Aerospace EMP - 1670 | Cypress, CA | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6ae33f23fb2cd420ace4f642) |
 | **G. W. Lisk** | Engineer - Military & Aerospace | Clifton Springs, NY | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adac99e2a12e28317a0645d) |
-| **ORION** | Spring 2027 - AI Product Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9615c950ef68d518508ae) |
-| ↳ | Summer 2027 - IEF - Flight/System Simulation Engineer Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9613539284cd524286b4c) |
-| ↳ | Spring 2027 - IEF - Materials and Processes Engineering College Associate Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9610a54bbabbab070f1f2) |
 | **Northrop Grumman** | 2027 Associate Pathways Aerospace Engineer / Pathways Aerospace Engineer - Linthicum MD | Linthicum, MD | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad7810e3dc655658d8ece36) |
 | ↳ | 2027 Associate Engineer / Engineer Aeronautical - OKC & ND | Oklahoma City, OK | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad7b24452aa6152bb69e55d) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Materials and Process Engineering (NDT) College Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9615c39284cd524286b70) |
@@ -196,4 +188,3 @@
 | **Re:Build Manufacturing** | Aerospace Engineer - Level 1 | Englewood, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe8158d9621c5b2838fbc2) |
 | **Aerodyne Industries LLC** | Aerospace Systems Engineer (R0171391) (A) | Huntsville, AL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab5608db3db59402d0fc56d) |
 | **Burns & McDonnell** | Civil Engineering Intern - Global Facilities, Aerospace & Industrial (Fort Worth) | Fort Worth, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa09100a2266b538d23127b) |
-| **Judd Wire, Inc.** | Application Engineer - Aerospace | Turners Falls, MA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1b033217d1d13329d1f5) |

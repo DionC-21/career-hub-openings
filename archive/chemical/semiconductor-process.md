@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-45 postings from 90 to 180 days ago. Many of these have closed.
+40 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **nLIGHT, Inc.** | Interim Wafer Fab Process Engineer | Vancouver, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1a3592b2612ef0f8cda4) |
+| **Micron Technology** | Intern - Wafer Bonding Process Development | Boise, ID | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7df892e2030208f2766c6c) |
 | **Skyworks Solutions, Inc.** | Semiconductor Process Engineering Winter/Spring Co-Op (Jan-June '27) | Thousand Oaks, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4437dd2f5fbd604be2837) |
 | **Headway Technologies** | Photolithography Process Engineer | Milpitas, CA | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2b4f878c69ff506c4017f) |
 | **UST HealthProof** | Semiconductor Process Engineer | Santa Clara, CA | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab1630ef9692ca98b0494ad) |
@@ -34,14 +36,9 @@
 | **Intel** | Intel Process Integration Engineer - (BE) | Hillsboro, OR | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7a0aed67a1ad0bc53d1417) |
 | **Samsung Semiconductor** | Etch Process Engineer - Days | Taylor, TX | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/69811f2149964d25b5e3ed6b) |
 | **Intel** | Advanced Packaging Process Integration Engineer | US, New Mexico, Albuquerque of America | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a5a5bcc856af468ab008208) |
-| **Vistra Corp.** | Intern - Process Development Engineer, Dry Etch | Boise, ID | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a720c81cb96192a3684b9b9) |
-| ↳ | Intern - Process Development Engineer, 3D DRAM Dry Etch | Boise, ID | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a7206c2ee751e0c793464ba) |
 | **SRI** | Wafer Fab Process Engineer | Princeton, NJ | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a5135bb78e364789ca59bfe) |
 | **Micron Technology** | Intern - Process Development Engineer, DRAM Thin Films | Boise, ID | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a7206b971acd469eeda570c) |
-| **Infineon Technologies** | Intern – Process Development Engineer, 3D DRAM Wet Etch | Boise, ID | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a63de3b5c7e2d715ebae65e) |
-| ↳ | Intern - Photolithography Process | Boise, ID | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a72ed396ffeee418e5b7c7c) |
 | **BAE Systems, Inc.** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a68e7153b549b0b531d2aad) |
-| **Military Spouse Jobs** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a64ad46e8d8d22e3292d2b8) |
 | **BAE Systems** | Semiconductor Process Engineer | Nashua, NH | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a64ad46e8d8d22e3292d2b8) |
 | **TSMC** | Process Engineer - Thin Film | Camas, WA, US | Entry-level job | 2026-07-16 | [Apply](https://jobright.ai/jobs/info/6a597eed686b4755d1e10bca) |
 | **Wolfspeed** | Fab Process Engineer - SiC Power R&D | Marcy, New York, US | Entry-level job | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a0a698b403fc339507f6aa0) |
@@ -49,5 +46,3 @@
 | **Applied Materials** | 2026 Fall Process Integration Engineer Co-op (Cambridge, MA) | Hudson,MA, US | Internship | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/69e874c34b0fa35a707668ae) |
 | **Intel** | Intel Process Integration Engineer - (FE) | US, Oregon, Hillsboro, US | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a284a482d6c332ee52e50c2) |
 | ↳ | Intel Process Integration Engineer - (FE) | US, Arizona, Phoenix, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a284cc3fd37e62bb47a8328) |
-| **GlobalFoundries** | Process Integration Engineer (2026 New College Graduate) | Malta, NY | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dd1ea5e15b106837a835) |
-| ↳ | Process Integration Engineer (2026 New College Graduate) | USA - New York - Malta of America | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a477ddb0dd56c76cc2fce66) |

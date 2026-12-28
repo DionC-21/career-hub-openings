@@ -2,28 +2,10 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-131 postings from 90 to 180 days ago. Many of these have closed.
+110 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **WilmerHale** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Weeks Marine, Inc.** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Warner Bros. Discovery** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Siemens** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Sargent & Lundy** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| **Molex** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **L3Harris Technologies** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **FlatironDragados** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| **Exponent** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| ↳ | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a51c66f78e364789ca5c9e7) |
-| **Applied Materials** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Ampirical** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Amazon** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
 | **E-Space** | DSP SW Engineer | Santa Clara, CA | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab58955b3db59402d0fd53e) |
 | **Booz Allen Hamilton** | AI RAN Telecommunications Engineer Intern | McLean, VA | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab4ed7be9a8f953ef8312e7) |
 | **KPBS** | NIWC - Undergraduate Student III - Communications Division Engineering Support (Task No. 55-152614) | San Diego, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab46392d2f5fbd604be3524) |
@@ -134,6 +116,3 @@
 | ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |
 | **Microchip Technology Inc.** | Intern (Communication Systems) | CA - Irvine, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46258d07627158752a0739) |
 | **The Aerospace Corporation** | 2026 Communications and Signal Processing Engineer | Chantilly, VA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4551384f64ba41dcb4cfb2) |
-| ↳ | 2026 Satellite Communication Systems and DSP Engineer | El Segundo, CA, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dc73a5e15b106837a80c) |
-| ↳ | 2026 Satellite Communication Systems and DSP Engineer | El Segundo, CA of America | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dc73a5e15b106837a80c) |
-| **Raytheon Australia** | 2026 Signal Processing Engineer I - Onsite | Tucson, AZ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a427bf7a5e15b106837913d) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-69 postings from the last 90 days, newest first. Updated 2026-12-26.
+68 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,6 @@
 | **Mueller Sports Medicine, Inc.** | Biomedical Engineering Intern | Prairie du Sac, WI | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff7dbf6f4ca73dfeb450e4) |
 | **Analog Devices** | Biomedical Engineering Intern | Wilmington, MA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff3e56aea17e3f50eaedcb) |
 | **UHS** | Application Analyst Intern - Biomedical Device Integration* | Tredyffrin, Pennsylvania | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6ad5c911361c015bf0cfb078) |
-| **Pathos** | Systems Design Engineer - Bioengineering | Pleasanton, CA | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6ae53a1dfb2cd420ace5d9c8) |
 | **Cedars-Sinai** | Research Associate I - Li Lab - Biomedical Imaging Research Institute | Los Angeles, CA | Research | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afb8b6dc2bd7db01b882c58) |
 | **Merck** | 2027 Future Talent Program - AI/ML Biomedical Imaging and Computational Pathology - Intern | Cambridge, MA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6adb9661389e06bb41ad2d0d) |
 | **ZOLL Medical Corporation** | Biomedical Engineering Intern | Chelmsford, MA | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af1d28f62fb9f5fcd89133a) |

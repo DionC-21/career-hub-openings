@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-306 postings from the last 90 days, newest first. Updated 2026-12-26.
+291 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Menasha Corporation** | Continuous Improvement Intern | Lakeville, MN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b08b61cfd1407e7fdfde5) |
+| **Eaton** | Continuous Improvement Engineer | Richmond, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa027f05b2d5633ef3bcad2) |
 | **The Hershey Company** | Future Opportunities Continuous Improvement Intern (Spring 2027) | Memphis, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af85fc934e2d29dcb75497d) |
 | **Ross Stores, Inc.** | Analyst, Process Improvement | Dublin, California | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd4029064da25272dfc472) |
 | **Entegris** | Continuous Improvement Intern | Bloomington, MN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7495ac7349029d709410f) |
@@ -31,7 +33,6 @@
 | **Parker Hannifin** | Lean Intern - Summer 2027 | Woburn, MA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0da99b2899ca3847388e67) |
 | ↳ | Summer Intern Lean Operations May - August 2027 | Devens, MA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ae3b990afa188b0bcf20c) |
 | **GE Vernova** | GE Vernova Lean Manufacturing Engineering Intern - Summer 2027 | Chamblee, GA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ab9f20ca95bbbff87cc85) |
-| **Eaton** | Continuous Improvement Engineer | Richmond, VA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6aa027f05b2d5633ef3bcad2) |
 | **DwyerOmega** | Continuous Improvement Intern | Kingsbury, IN | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6af1cd798cbcfef4a59d5acd) |
 | **Trane Technologies** | Operational Excellence Intern | Vidalia, Georgia | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b1b019c33da2cbc90ec4bbe) |
 | **Takeda** | Business Excellence Intern | Round Lake, IL | Internship | 2026-12-21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) |
@@ -72,7 +73,6 @@
 | **creative werks** | Sanitation Continuous Improvement Specialist / Company Hiring | Cook County, IL | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b2068ef8c0267a49446444b) |
 | **United States Steel Corporation** | Operational Excellence Engineer | Mountain Iron, MN 55768 | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b216dd8f16ddea9fb4be883) |
 | **Mortenson** | Construction Lean Engineer I and II - Solar | Minneapolis, MN | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6ac91d1aaf788e6ad3b59f3d) |
-| **Menasha Corporation** | Continuous Improvement Intern | Lakeville, MN | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b1b08b61cfd1407e7fdfde5) |
 | **Entegris** | AI Continuous Improvement Co-Op | Decatur, TX | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20718eb60c288f0739d052) |
 | **ABB** | Continuous Improvement Intern | Phoenix, AZ | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b205a9c8c0267a494464011) |
 | **Eaton** | Continuous Improvement - Intern / Co-op | Pinckneyville, IL | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6abf1807372c01f6cd727361) |
@@ -193,7 +193,6 @@
 | **RTX** | Operational Excellence (OPEX) Co-Op (January 2027) (Onsite) | Santa Isabel, PR | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4e190c3139b475b5b6d95) |
 | **Martin Brower** | Continuous Improvement Manufacturing Internship | Milwaukee, WI | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4c584eab1f9673097c754) |
 | **Findorff** | Engineering Internship - Documentation & Process Improvement | Sheboygan, WI | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad677fe52aa6152bb6958cb) |
-| **EY** | 27 New Grad / US / Quality/Six Sigma Job Details / Bechtel | United States | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4ceff77c09cb3bd4af02f) |
 | **Bechtel Corporation** | 27 Intern / US / Quality/Six Sigma Job Details / Bechtel | United States | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4cee5eab1f9673097cef4) |
 | ↳ | 27 New Grad / US / Quality/Six Sigma Job Details / Bechtel | United States | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4ceff77c09cb3bd4af02f) |
 | **Textron** | 2027 Summer Intern - Continuous Improvement - Johnson City, TN | Piney Flats, TN | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6a97eb0869d7730385d6ce21) |
@@ -239,15 +238,7 @@
 | **Ingredion Incorporated** | Continuous Improvement Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ab4603655e9168cf5ea6336) |
 | **Growvix** | Continuous Improvement Intern | Mayfield Heights, OH | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad12289a4f99fef819423c2) |
 | **Grande Cheese Company** | Continuous Improvement Intern | Brownsville, Wisconsin | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6a7b5345ecf5194164fbd451) |
-| **SpaceX** | Continuous Improvement Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca922f936e4a53dae246) |
-| ↳ | Continuous Improvement Co-Op | Colorado Springs, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
 | **Robynex Automation** | Continuous Improvement Engineer | Virginia | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf98f52cc4e9d17e909683) |
-| **IMEG** | Continuous Improvement Co-Op | Colorado Springs, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
-| ↳ | Continuous Improvement Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca922f936e4a53dae246) |
-| **Henkel** | Continuous Improvement Co-Op | Colorado Springs, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
-| ↳ | Continuous Improvement Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca922f936e4a53dae246) |
-| **Getinge** | Continuous Improvement Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca922f936e4a53dae246) |
-| ↳ | Continuous Improvement Co-Op | Colorado Springs, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
 | **Entegris** | Continuous Improvement Co-Op | Colorado Springs, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
 | **Corning Incorporated** | Digital - Lean Engineer | Hickory, NC | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfc506c0dd9da253cf46fe) |
 | **BioSpace** | 2027 Summer Intern FFIP Continuous Improvement Packaging Swiftwater PA | Swiftwater, PA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad057ea52a37835d5e3fb95) |
@@ -306,9 +297,3 @@
 | **Heraeus** | Continuous Improvement Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abb7c747e39348a2648ebf1) |
 | **BorgWarner** | Continuous Improvement Intern | Arden, NC | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbeb79d6acfd3dd29fabb0) |
 | **Barnes** | Continuous Improvement Intern | Warren, MI | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbc9e492b2612ef0f8ac99) |
-| **SPX Technologies** | Continuous Improvement Intern Job Details / our team | Monroe City, MO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb0a9a1acb8fc6f09c2a6d) |
-| **Mercedes-Benz in the UK** | Internship in System (MPS) & Continuous Improvement (International Student) | Vance, AL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba6708ad8589219ef7d222) |
-| **Mercedes-Benz Group AG** | Internship in System (MPS) & Continuous Improvement (International Student) | Vance, AL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba7989ee0b348be7299b11) |
-| **Kroger** | Summer 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba93bfee0b348be729a34e) |
-| **James Hardie** | Engineering Intern, Continuous Improvement | Tacoma, WA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab92f8a39fd8792cb74060b) |
-| **Heraeus Electro-Nite** | Continuous Improvement Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb0b301acb8fc6f09c2a91) |

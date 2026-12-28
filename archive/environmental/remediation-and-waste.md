@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-66 postings from 90 to 180 days ago. Many of these have closed.
+61 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -67,8 +67,3 @@
 | **VHB** | Environmental Scientist - Site Investigation & Remediation | Manasquan, NJ, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a329c3129c90c607e4d734d) |
 | **North Dakota Department of Environmental Quality** | Environmental Engineer for Solid Waste | Bismarck, ND | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4bb54e971cd25b06f97f61) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a111dbe619335383fb36d69) |
-| **NJ Department of Environmental Protection** | CSRR-2026-11i Environmental Measures and Site Assessment Intern | Trenton, NJ | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44069065e80d3c99f2b3bb) |
-| **Augment** | Landfill Laborer | Harper, KS, USA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/68cd600a1ad6b16f02898dce) |
-| ↳ | Landfill Laborer | Muskego, WI, USA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/68cd604a1ad6b16f02898df3) |
-| ↳ | Landfill Laborer | York, PA, USA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/68cd66371ad6b16f028993dc) |
-| ↳ | Landfill Laborer | Leland, MS, USA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/68cd5e4ab2a74e1837ed6345) |

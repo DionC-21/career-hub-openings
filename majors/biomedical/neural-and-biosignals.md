@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-16 postings from the last 90 days, newest first. Updated 2026-12-26.
+14 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -20,5 +20,3 @@
 | **Meta** | Research Scientist Intern, AI-Driven Neural Interfaces (PhD) | Menlo Park, CA | Research | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad7e5a6950ef68d5184521b) |
 | ↳ | Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces | Burlingame, CA; Menlo Park, CA; NYC | Research | 2026-10-20 | [Apply](https://www.metacareers.com/jobs/1436615821934863) |
 | **Microsoft** | Research Intern - Brain-Computer Interfaces | Redmond, WA | Research | 2026-10-08 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557027378) |
-| **Neuralink** | Neuroengineer Intern | Fremont, California | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a064b96320bff2205eab17d) |
-| **Mindspan Institute** | Research Assistant, Optical Physiology and Neurotechnology | Cambridge, MA | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9d7473a2ec87116e28e27) |

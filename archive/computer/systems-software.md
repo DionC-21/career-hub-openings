@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-103 postings from 90 to 180 days ago. Many of these have closed.
+94 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -41,7 +41,6 @@
 | **The Walt Disney Company** | Glendale System Software Engineering Internship, Spring 2027 | Glendale, CA | Internship | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8bf6c0cde3717f9e9bb6f1) |
 | **Rivian** | UIUC Research Park Intern - Machine Learning Compiler | Champaign, IL | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a7310006a034212ea025a35) |
 | ↳ | UIUC Research Park Intern - Machine Learning Compiler | Champaign, IL, US | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a56921ef7517b519ad5687c) |
-| **Osmo** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f173fd7c91d0cf446d876) |
 | **Walt Disney World** | Glendale System Software Engineering Internship, Spring 2027 | Glendale, CA | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c30941d96e6541c8bf85c) |
 | **Infleqtion** | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c9feb1d96e6541c8c1fe4) |
 | ↳ | Quantum Software Engineer (Compiler) | Chicago, IL | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c9e25cde3717f9e9be36b) |
@@ -55,13 +54,7 @@
 | **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a559cbc78d1443bd1e810b7) |
 | **NVIDIA** | PhD Research Intern, System Software and I/O Architecture - Fall 2026 | Santa Clara, CA | Research | 2026-08-07 | [Apply](https://jobright.ai/jobs/info/6a3c6e26982bb239f812fa02) |
 | **ByteDance** | Operating System Engineer Graduate - Operating System-System Technologies and Engineering | San Jose, CA | Entry-level job | 2026-08-06 | [Apply](https://jobs.bytedance.com/en/position/7668461589331642677/detail) |
-| **Tower Communications Expert, LLC** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
-| **TheCoTeam** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
 | **NVIDIA AI** | Systems Software Engineer - New College Grad 2026 | Hillsboro, OR | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a73009ce55c73319eb1535d) |
-| **Howmet Aerospace** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
-| **Eli Lilly and Company** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
-| **DOC** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
-| **CentraCom** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a734bc6e55c73319eb164f6) |
 | **ByteDance** | Student Researcher - Compiler - Seed Infra | San Jose, CA | Research | 2026-08-05 | [Apply](https://jobs.bytedance.com/en/position/7670317975513794869/detail) |
 | **Bolt Graphics** | GPU Compiler Developer | Sunnyvale, CA | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a72dc936ffeee418e5b77f2) |
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, California of America | Research | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a4a51305d7b097d2df3c190) |
@@ -89,7 +82,6 @@
 | **NVIDIA** | Compiler Engineer, AI Inference- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a556355268af95237beb673) |
 | **Luminal** | Compiler Engineer | San Francisco, CA, US | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a56f06befb06a45240d8beb) |
 | **NVIDIA** | System Software Engineer, Dynamo-Triton Inference Server - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a55b02cef22935f2e3f5c52) |
-| **TikTok** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, California of America | Research | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a4a51305d7b097d2df3c190) |
 | **NVIDIA AI** | System Software Engineer, Dynamo-Triton Inference Server - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a55d676ec54dd532d81488b) |
 | ↳ | Compiler Engineer, AI Inference- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a56093221f64463ad351ff5) |
 | ↳ | Backend Compiler Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a55d93505c65f7c8f4c8a73) |
@@ -108,4 +100,3 @@
 | **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
 | **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45aa62971cd25b06f897b6) |
-| **NVIDIA** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42e9cb1cc9cc2b12fed4cd) |

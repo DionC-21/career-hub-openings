@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-388 postings from 90 to 180 days ago. Many of these have closed.
+364 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tighe & Bond** | Mechanical HVAC Design Internship - Summer 2027 | Westwood, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa8d36b3387a3d9b67d3368) |
+| **RTX** | Co-op: Columbus Forge Disk (CFD) Systems Controls Engineer (January 2027 Start) | Macon, GA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abac48fbe5f1e93251173f0) |
+| ↳ | Thermal Analysis Intern (Summer 2027) | Huntsville, AL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abae5367220f52e62ae8d94) |
+| ↳ | Co-op: Columbus Forge Disks (CFD) Digital Technology (January 2027 Start) | Macon, GA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaae3cee0b348be729ae01) |
+| **Parker Hannifin** | Electrical Engineer I - Fluid Systems Division | Irvine, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab237d2914e9273eecbeb) |
+| **Halff** | Intern, MEP | McAllen, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba910bad8589219ef7ddfb) |
+| **Ace Hardware Corporation** | Unique Indoor Comfort of Philadelphia - HVAC Install Coordinator | King of Prussia, PA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab134ad8589219ef7eb37) |
 | **Haag, a Salas O'Brien Company** | Entry-level Plumbing Designer | Vista, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a920212d18f75674827b180) |
 | **Salas O'Brien** | Entry-level Plumbing / Fire Protection Design Engineer | Rochester, NY | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab719c8d7fde2c08ec8abdf) |
 | **RTX** | Thermal Analyst I (Onsite) | Huntsville, AL | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5c4a0d85922de20ce351f) |
@@ -40,11 +47,7 @@
 | **A & A Plumbing, Heating, & Cooling** | HVAC Installer | Schertz, TX 78154 | Entry-level job | 2026-09-19 | [Apply](https://jobright.ai/jobs/info/68cc0fb716d00d2beeb19323) |
 | **Mortenson** | MEP Estimator I - Electrical | Minneapolis, MN | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6a65e0490c8e2b4f36dd44c3) |
 | **Johnson Controls** | HVAC Controls Systems Engineer 1 | Calumet City, Illinois | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aac83593dbb1f8967ceaeab) |
-| **Johnson & Johnson** | Graduate Plumbing / Public Health Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad9c61de327d3e210d37c6) |
-| ↳ | Graduate Plumbing / Public Health Engineer (Available 2027) | Houston, TX | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aadd48ade327d3e210d4831) |
 | **Haag, a Salas O'Brien Company** | Plumbing Engineering Intern | Lafayette, LA | Internship | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad76730ebc8fb2313e9a57) |
-| **Cincinnati Children's** | Graduate Plumbing / Public Health Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad9c61de327d3e210d37c6) |
-| ↳ | Graduate Plumbing / Public Health Engineer (Available 2027) | Seattle, Washington | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad9c5c0ebc8fb2313ea953) |
 | **Blach Construction Company** | MEP Engineer | San Jose, California | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6971cde0b707bf728a4b5ad6) |
 | ↳ | MEP Engineer | San Jose, CA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6a55cc4c05c65f7c8f4c7b2c) |
 | **Arup** | Graduate Plumbing / Public Health Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad9c61de327d3e210d37c6) |
@@ -60,7 +63,6 @@
 | **SpaceX** | Mechanical Engineer, HVAC & Controls (Facilities Infrastructure) | Vandenberg, CA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aaaf9b840807b73bd39310e) |
 | **RTX** | Aero Thermal Fluid Intern (Summer 2027)(Onsite) | East Hartford, CT | Internship | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aaad99076707040fb082a73) |
 | **Milrose Consultants** | Project Associate 2, MEP Engineering | New York, NY | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aab14b64be87a72913a32a1) |
-| **Hewlett Packard Enterprise** | Entry Level Plumbing Design Engineer - Seattle, WA | Seattle, WA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aab396bf6bd9d2d17c1c0a2) |
 | **Corning Incorporated** | Intern, Thermal Equipment Design - Summer 2027 | Painted Post, NY | Internship | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aaaf60340807b73bd392faa) |
 | **SmithGroup** | Plumbing & Fire Protection Engineer Intern - Summer 2027 | Boston, MA | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9e6d7eff87f571fc9c695) |
 | **Sandia National Laboratories** | Intern, Technical Graduate Year-Round - Thermal Sciences and Engineering, Remote | Albuquerque, NM | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aaa1c55a2db131437b60a07) |
@@ -179,14 +181,7 @@
 | **Skyworks Solutions, Inc.** | IC Packaging Thermal / Mechanical Simulation Co-Op (Winter/Spring, January - June 2027) | Irvine, CA | Internship | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a8455e82f4f0014cae1febb) |
 | **American Residential Services** | HVAC Sheet Metal Fabricator | Las Vegas, NV | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a84b3122f4f0014cae223e8) |
 | **The Whiting-Turner Contracting Company** | Mechanical, Electrical & Plumbing (MEP) Construction Intern | Towson, MD | Internship | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a8320753eeac101cfa9d97f) |
-| **R.V. Anderson Associates Limited** | Thermal Systems Engineer I Job Details / Hyundai Motor Company | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a82c9c69b859b227766b046) |
-| **OpenAI** | Thermal Systems Engineer I Job Details / Hyundai Motor Company | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a82c9c69b859b227766b046) |
-| ↳ | Thermal Systems Engineer I | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a7a37e0a26ccc369f83d312) |
-| **Mirion Technologies** | Thermal Systems Engineer I | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a7a37e0a26ccc369f83d312) |
-| **Gemini, Inc.** | Thermal Systems Engineer I | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a7a37e0a26ccc369f83d312) |
 | **Daikin Austria** | HVAC Estimator | Hawthorne, NJ | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a8424dad34f700f87fb7610) |
-| **Crescent Hotels & Resorts** | Thermal Systems Engineer I | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a7a37e0a26ccc369f83d312) |
-| **Anduril Industries** | Thermal Systems Engineer I | California City, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a7a37e0a26ccc369f83d312) |
 | **Analytical Mechanics Associates** | Graduate Co-op – Computational Fluid Dynamics | Mountain View, CA | Internship | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a8383c2379c304e892f7e02) |
 | **Westinghouse Electric Company** | Thermal Hydraulic Analysis Engineer | Cranberry Township, PA | Entry-level job | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0bf5cc0411d7417a1b5376) |
 | ↳ | Thermal Hydraulic Analysis Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a5c582d856af468ab00ee90) |
@@ -250,12 +245,9 @@
 | **GE Vernova** | GE Vernova Fluid Systems Engineer - Aeroderivative | Houston, TX | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a73db998cd88e7ccbf5ab4b) |
 | **American Civil Constructors West Coast LLC,  a MasTec Company** | Project Field Engineer (MEP) | Gardner, KS | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a7394938dc3d52d8eda04ba) |
 | **Alloy Enterprises Inc** | Co-Op, Thermal Test Engineer, Fall 2026 (July-December) | Burlington, MA | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a739b9a8cd88e7ccbf5978e) |
-| **University of Kentucky** | Fluid Systems Engineer | Cranberry Township, PA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a72616eee751e0c79348a94) |
 | **Tighe & Bond** | Mechanical Project Engineer 1 (MEP Project Professional 1 ) | Worcester, MA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a71ddb302d93145bf890e36) |
-| **Sphinx Defense** | Fluid Systems Engineer | Cranberry Township, PA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a72616eee751e0c79348a94) |
 | **Ragnar Benson Construction, LLC, a MasTec Company** | Project Field Engineer (MEP) | Edgerton, Kansas | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a738dd46a034212ea02844e) |
 | **RTX** | Aerothermal Fluid Engineer I (Onsite) | East Hartford, CT | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a73a9b632ebbc14ffb50724) |
-| **Mayo Clinic Healthcare London** | Fluid Systems Engineer | Cranberry Township, PA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a72616eee751e0c79348a94) |
 | **Henderson Engineers** | Entry Level Plumbing Designer – Multiple Sectors | Philadelphia, PA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a71dd5ecb96192a3684a550) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | Kennesaw, GA | Internship | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a72be3271acd469eeda9115) |
 | **CMTA, Inc.** | Project Engineer - MEP | Madison, NJ | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a5c59cc856af468ab00eef9) |
@@ -307,8 +299,8 @@
 | **Boom Supersonic** | Propulsion Engineer, Combustion Systems Aerodynamics and Design | Centennial, CO | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a26ee2212f0202342261548) |
 | **Siemens** | Smart Buildings Service Coordinator HVAC and Fire Alarm | Plano, TX | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5f7f2b8c7fd835513b936d) |
 | **MEC** | Mechanical HVAC Engineer/Designer | Denver, CO | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5f31ea64865a3d94472695) |
-| **Leonardo DRS** | Thermo-Aero Engineer I | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a27e07e883c0d3be653eba9) |
-| ↳ | Thermo-Aero Engineer I Job Details / Leonardo DRS, Inc. | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a4c4f56c2d11a6a4667aa02) |
+| **Leonardo DRS** | Thermo-Aero Engineer I Job Details / Leonardo DRS, Inc. | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a4c4f56c2d11a6a4667aa02) |
+| ↳ | Thermo-Aero Engineer I | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a27e07e883c0d3be653eba9) |
 | ↳ | Thermo-Aero Engineer I | Fitchburg, MA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5600da10c4d945d86468f0) |
 | **Amca** | Junior Fluid Test Engineer | El Segundo, CA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5838d772fe7a7b98dcd7b1) |
 | **AMD** | AI/HPC Cluster Thermal Design Engineer | Austin,Texas,United States | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a40c9de3bfa967791ec0866) |
@@ -378,19 +370,3 @@
 | **American Residential Services** | HVAC Appointment Specialist | US-CA-Baldwin Park | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a205eb8902d19201c7b1c9a) |
 | ↳ | HVAC Appointment Specialist | Baldwin Park, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a205eb6902d19201c7b1c99) |
 | **Amentum** | Intern - Thermal Analysis Fall Intern | Huntsville, AL | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45a4a248d2f00f2a86e36b) |
-| **Pyka** | Propulsion Mechanical Engineer (Combustion) - Dropship | Alameda, CA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4456e665e80d3c99f2c67a) |
-| **Mortenson** | MEP Project Engineer - Data Center Construction | Omaha, NE | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a445c6157ffc2202940728c) |
-| **Leoforce** | Project Engineer - Commercial HVAC | Gardena, CA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44d2b607db2d13da75c04d) |
-| **Interface Engineering, Inc.** | Electrical Designer I (MEP - Entry Level) | Portland, OR | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44122b105260150b720bbb) |
-| ↳ | Electrical Designer I (MEP - Entry Level) | Bend, OR | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a441226105260150b720bba) |
-| **Gannett Fleming** | Entry-Level Hydrologic & Hydraulic Engineer | Phoenix, AZ, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a441625105260150b720ca2) |
-| **GFT** | Entry-Level Hydrologic & Hydraulic Engineer | Phoenix, AZ, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44433e0153061b8b3dfea4) |
-| **Cushing Terrell** | Refrigeration Engineer in Training | Boise, ID | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a444e1957ffc220294070bf) |
-| **Wrench Group** | HVAC Install Helper | Hollywood,Maryland,United States | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a47a5495d7b097d2df382bd) |
-| **Tesla** | Internship, Thermal Controls Engineer, Vehicle Controls (Fall 2026) | Palo Alto, CA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a43c8f00153061b8b3dc88d) |
-| **SEH** | MEP Electrical Engineer | Denver CO, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a461c7e0dd56c76cc2f603b) |
-| **Mitsubishi Electric US, Inc.** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4299066faf756060967364) |
-| **Mitsubishi Electric** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42b80fff87fd527f985492) |
-| **MAHLE** | Production Assembly Intern (HVAC Area) | Murfreesboro, TN, US, 37127 | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a31ed52c477a5075f48fe99) |
-| **Consulting Engineering Services (CES)** | Entry Level Electrical Engineer in MEP | Louisville, CO | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d5ffff87fd527f985b6c) |
-| **Blue Origin** | Spring 2027 Fluid Systems Engineering Internship - Undergraduate | Greater Seattle Area, US | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42fce96a9c2774b3fa8124) |

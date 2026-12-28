@@ -6,6 +6,14 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LandDesign** | Civil Engineering Intern, Land Development | Alexandria, VA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadc571acb8fc6f09c1fa5) |
+| ↳ | Civil Engineering Intern, Land Development | Charlotte, NC | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadc543db4ca81fc7c4f76) |
+| ↳ | Civil Engineering Intern, Land Development | Orlando, FL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadc4f3db4ca81fc7c4f73) |
+| **Kimley-Horn** | Civil Engineering Intern - Land Development | Plymouth Meeting, PA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab95d663a2ec87116e285d6) |
+| ↳ | Civil Engineering Intern - Land Development | Orange, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad3363db4ca81fc7c4bd8) |
+| ↳ | Civil Engineering Analyst - Land Development | Orange, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad3b2d2914e9273eed890) |
+| **Hyundai Engineering Co. Ltd.** | Site Civil Engineer | Chesapeake, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abacaaabe5f1e93251175b0) |
+| **Garver** | Aviation Site Civil Engineering Intern | Frisco, TX | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f62fe927c79391ad08756) |
 | **Farnsworth Group, Inc.** | Municipal Engineer - Entry Level | Effingham, IL | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/69d58338891d7b11cfd0294f) |
 | **VHB** | Land Development Civil Designer | Charlotte, NC | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a99bd6b040e5c3d075986f3) |
 | **Farnsworth Group, Inc.** | Municipal Engineer - Entry Level | Effingham, IL | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a55d1ba2ce8bf79a13a1817) |
@@ -66,10 +74,6 @@
 | **Halff** | Intern, Land Development | Bentonville, AR | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a96dc0fd13b4819f39dd52c) |
 | ↳ | Intern, Land Development | Frisco, TX | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a96fb2b455eaf6a08c19a91) |
 | ↳ | Intern, Land Development | Dallas, TX | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a96f860f5337b2cf731ef15) |
-| **Prysmian** | Entry Level Site/Civil Engineer | Lanham, MD | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a95b0f3c8763a3a87ffb71f) |
-| ↳ | Entry Level Site/Civil Engineer | Leesburg, VA | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a5fe3128c7fd835513bbc8a) |
-| ↳ | Entry Level Site/Civil Engineer | Gainesville, VA | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a95c60ac8763a3a87ffbf5e) |
-| ↳ | Entry Level Site/Civil Engineer | Fairfax, VA | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a95b11ac8763a3a87ffb737) |
 | **Fehr Graham Engineering & Environmental** | Municipal Engineer | Freeport, IL | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a958bf0cabc9f6703e184fa) |
 | ↳ | Municipal Engineer | Monroe, WI | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a958bb2f28891320e85c507) |
 | ↳ | Municipal Engineer | East Peoria, IL | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a958ba3cabc9f6703e184e6) |
@@ -156,12 +160,11 @@
 | **Kimley-Horn** | Civil Design Technician - Land Development | Walnut Creek, CA | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a580d999f1f56462cf68635) |
 | **Fehr Graham Engineering & Environmental** | Municipal Engineer | Schaumburg, IL | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a72389b02d93145bf8935c8) |
 | **InfiniTek** | Civil Engineer - Land Development (0-2 Years of Experience) | Orlando, FL | Entry-level job | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a70877302d93145bf88aae0) |
-| **Rich Products Corporation** | Site Civil EIT/Coordinator | Saint Louis Park, MN | Entry-level job | 2026-07-31 | [Apply](https://jobright.ai/jobs/info/6a6b0eb72674685f04ac2149) |
 | **Kier + Wright** | Project Engineer I (Land Development) | Livermore, CA | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a513d7dae4052672fe9827c) |
 | **Dewberry** | Site/Civil Engineering Intern | Tallahassee, FL | Internship | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a68bb4ae53d5546ebf594ac) |
 | ↳ | Site/Civil Engineering Intern | Frederick, MD | Internship | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6b592a57120971bf3a63ed) |
-| **Atwell, LLC** | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
-| ↳ | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
+| **Atwell, LLC** | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
+| ↳ | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
 | **Trilon** | Civil Project Engineer - Land Development | Sanford, FL | Entry-level job | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a69f9dc8693c23e7fb78149) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Fall 2026) | New Haven, CT | Internship | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a4e3d38397d8d353c28835a) |
 | ↳ | Intern/Co-op - Site/Civil Engineering (Fall/Winter 2026) | Philadelphia, PA | Internship | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a4e3d3afc327f422fef2183) |
@@ -176,8 +179,8 @@
 | **Atwell, LLC** | Civil Engineer - Land Development | Rochester Hills, MI | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69efb82d4b0fa35a7078b301) |
 | **SAM** | Civil Engineering Intern - Land Development | Baton Rouge, LA | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5df71595356634d79e2f11) |
 | **Gannett Fleming** | Junior Site/Civil Design Engineer | Mechanicsburg, PA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a58927c0304e26a7e7e6d5a) |
-| **KCI** | Site Civil Engineer-in-Training | Newark, DE, US | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a1ca4182b206f3955ebdb20) |
-| ↳ | Site Civil Engineer-in-Training | Newark, DE | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a55592dae07d60a8d010bb3) |
+| **KCI** | Site Civil Engineer-in-Training | Newark, DE | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a55592dae07d60a8d010bb3) |
+| ↳ | Site Civil Engineer-in-Training | Newark, DE, US | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a1ca4182b206f3955ebdb20) |
 | **Artheon** | Municipal Engineer | Howell, NJ | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a36f3dc1232144fb1566cd2) |
 | ↳ | Municipal Engineer | East Brunswick, NJ | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a36f3c829c90c607e4e5c9a) |
 | **Trilon** | Project Designer - Land Development | Jacksonville, FL | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5605e4f7517b519ad53083) |
@@ -214,6 +217,3 @@
 | **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |
 | **BKF Engineers** | Civil Design Engineer - Land Development | Roseville, California | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a27134a2056260dd6e84fbe) |
 | **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a34e522f6b55d12c791e578) |
-| **Colliers Engineering & Design** | Engineering Designer - Civil/Site Land Development | New Windsor, NY | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a440966ef17a815538a2a6b) |
-| **DRMP** | Municipal Engineer | East Brunswick, NJ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a433773501d340b4a82e9ec) |
-| ↳ | Municipal Engineer | Barnegat, NJ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a433770501d340b4a82e9e4) |

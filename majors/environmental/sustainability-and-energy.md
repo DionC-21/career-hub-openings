@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-382 postings from the last 90 days, newest first. Updated 2026-12-26.
+307 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SOCOTEC** | Sustainability and Energy Intern | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac026138ff3fb9b3bc7b03f) |
 | **Sensience** | Sustainability Intern | Columbus, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0bd862de8d0a95e27d9cda) |
 | **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |
 | **Michaels Energy- an Inc. 5000 Company** | Energy Efficiency Engineer (Virginia) | Glen Allen, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af4d41a9144106c56a21c5d) |
@@ -71,26 +72,7 @@
 | **Buro Happold** | Advisory Intern / Building Performance - Boston, New York and Los Angeles - Summer 2027 | New York, NY | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21e1463313803f20581f3d) |
 | ↳ | Advisory Intern / Building Performance - Boston, New York and Los Angeles - Summer 2027 | Los Angeles, CA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21e11c1622c669628ff3d3) |
 | **WSP in the U.S.** | Sustainability Intern | Pittsburgh, PA | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b208e60a3e8a71b2c7e11b5) |
-| **UK Shared Business Services Ltd (UKSBS)** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| **TruX Retail Partner** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| **The Shade Store** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
-| **Symbotic** | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| **Mortenson** | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
 | **Eaton** | Multi-Family & Sustainability Analyst | Fairfax, Virginia | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20281f999440b862fdae0f) |
-| **DISH TV** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
-| **Culina** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| **Coffman Engineers** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| **Arrow Electronics** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100b22255db1d5b298db) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Philadelphia, PA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afed) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20100be336e7f922a2afee) |
 | **Allegiant** | Sustainability Associate Analyst - Temporary, Part-Time | Las Vegas, NV | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b206646cc9b43b09beb55a7) |
 | **ACR (AmerCareRoyal)** | Product Sustainability & Source Reduction Intern | Exton, Pennsylvania | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b2021365db7d5b78193aa73) |
 | **ACCIONA** | Quality, Safety, Environmental, and Sustainability Internship | Chicago, IL | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b0448744c822a415e66f78c) |
@@ -118,41 +100,14 @@
 | **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
 | **Trex Company** | 2027 Summer Internship Program - Sustainability | Winchester, VA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa422a2f3aa936e2cdafef5) |
 | **Fortifi Food Processing Solutions** | Sustainability & Manufacturing Engineering Co-Op | Wakeman, OH | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aede97cc7498922fe0c5886) |
-| **SOCOTEC** | Sustainability and Energy Intern | New York, NY | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac026138ff3fb9b3bc7b03f) |
-| **Worley** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
 | **Veolia / North America** | Sustainability Analyst | Boston, MA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b134a1c1d0a5ca530b42b5a) |
 | **Veolia** | Sustainability Analyst | Boston, MA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b132daf27e95e21ac717d04) |
 | **TÜV SÜD** | Sustainable Building Certification Intern | Alpharetta, GA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12ffa064a918e3999f737e) |
-| **The University of Kansas School of Business** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
 | **Tesla** | Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1362f694d171c12f0e1bba) |
-| **Tech Defenders** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| **Seyfarth Shaw LLP** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| **SGS** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
 | **Populous** | Building Performance Analyst | New York, NY | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aee06625c81f621d3110a7a) |
 | **PAE** | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
-| **Outlier** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| **Mayo Clinic Healthcare London** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| **Mayo Clinic** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
 | **LP Building Solutions** | Sustainability Intern | Nashville, TN | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12cb51df06825c356f6168) |
-| **KPFF Consulting Engineers** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| **Gosiger** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
-| **GFR Pharma Ltd.** | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
 | **Bonnell Aluminum** | Environmental Sustainability intern | Newnan, GA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12ff1f593d8542eff53115) |
-| **BAE Systems** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
-| **Alexion Pharmaceuticals, Inc.** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| **Absolute Haitian Corporation** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf31d0a5ca530b40a22) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c716) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Newark, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131bf37a4d7d5d6e91c717) |
 | **TÜV SÜD** | Sustainability & ESG Reporting Intern | Atlanta, GA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b12118aceef8eadd2d72d65) |
 | **RMR Group** | Intern, Energy & Sustainability (Spring 2027) | Newton, MA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11e44fcb4e76ecee63beb5) |
 | **IBM** | Supply Chain Sustainability Intern 2027 | Research Triangle Park, NC | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11a6113e3468f6f3db94cd) |
@@ -178,13 +133,6 @@
 | **Siemens** | Associate Energy Engineer | Cincinnati, OH | Entry-level job | 2026-11-28 | [Apply](https://jobright.ai/jobs/info/6aee7699d20350c7a507d7cd) |
 | ↳ | Associate Energy Engineer | United States | Entry-level job | 2026-11-28 | [Apply](https://jobright.ai/jobs/info/6b099a95dd884ad2cc58d921) |
 | **PT Indorama Petrochemical** | Sustainability ESG Data Intern 2027 | Hilton Head Island, SC | Internship | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b0a647f0dcf7f64923b6ef2) |
-| **Mass. Electric Construction Co.** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa2) |
-| **Integer Holdings Corporation** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa0) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa2) |
-| **FormFactor Inc.** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa2) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa0) |
-| **Cook Medical** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa2) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b09c53eaaf0c31c7c96ffa0) |
 | **Barton Malow** | Sustainability Intern Job Details / Barton Malow | Southfield, MI | Internship | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b00410b89d8ca1e84954ea1) |
 | **Tesla** | Internship, Thermal System Modeling Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6b08d42703dd5bd15ba48649) |
 | ↳ | Internship, System Controls Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6b08d41503dd5bd15ba48641) |
@@ -197,8 +145,7 @@
 | **Tesla** | Internship, System Test Engineer, Off-Board Vehicle Charging, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b062ce145a65b5da366ee3a) |
 | ↳ | Internship, Grid Compliance Test Engineer, Energy Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b062cff460ce5352ae3ed32) |
 | ↳ | Internship, Program Manager, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b062cec45a65b5da366ee46) |
-| **Anthropic** | Renewable Energy Analyst (Entry-Level) | Jersey City, NJ | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b05b7b22cb8a4d8561c5fb4) |
-| **Tesla** | Internship, Field Quality Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04da1158147eafa2996ac9) |
+| ↳ | Internship, Field Quality Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04da1158147eafa2996ac9) |
 | ↳ | Internship, Manufacturing Electrical Engineer, Energy Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04e6747bec27df08f95337) |
 | ↳ | Internship, Reliability Electronics Design Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04e6777fd2e33bde09831a) |
 | ↳ | Internship, Solar Hardware Engineer, PV Cell, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04da0b7fd2e33bde097e55) |
@@ -220,10 +167,8 @@
 | **Universal Leaf Tobacco Company** | Sustainability ESG Intern | Richmond, VA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b0095b8d1fe3bc162e3cfb2) |
 | **Tesla** | Internship, Compliance Test Engineer, Energy Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00f5daaf6fea8c089b5b68) |
 | ↳ | Internship, Power Systems Modeling , Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00e7580ae14188d58c2440) |
-| **Regal Rexnord** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b008a66dfa58e4c244dc1db) |
 | **New York State Department of Labor** | Sustainability Intern - Hourly - Albany | Albany, NY | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00f43faf6fea8c089b5b15) |
 | **HII** | 2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY Job Details / Huntington Ingalls | Pascagoula, MS | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aee0ab0c7498922fe0c73c5) |
-| **AdventHealth** | Renewable Energy Engineer (Entry-Level) | New York, NY | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b008a66dfa58e4c244dc1db) |
 | **Tesla** | Internship, Mechanical Design Engineer, Energy Infrastructure Power Electronics, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6af904ccf015f35e7418cba1) |
 | **OPTERRA Energy Services** | Associate Energy Engineer | Edison, NJ | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6affe410dd029d798066efa8) |
 | **Esync Technologies** | Sustainability & Supply Chain Analytics Intern - Summer 2027 | Atlanta, GA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff3090aea17e3f50eae60c) |
@@ -250,10 +195,6 @@
 | **Dr. Bronner's** | Fair Trade Sustainability Intern | Vista, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc9b75fed10357f942fc69) |
 | **Allison Transmission** | Sustainability Analyst Intern | Indianapolis, IN | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af5e651a4a5218a07e81221) |
 | **Tesla** | Internship, Mechanical Design Engineer, Vehicle Power Electronics, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afba9a2c2bd7db01b883be5) |
-| **Marotta Controls** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb46b87d1820d918c285d3) |
-| **L3Harris Technologies** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb46b87d1820d918c285d3) |
-| **ICON Strategic Solutions** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb46b87d1820d918c285d3) |
-| **City of Orlando Careers** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb46b87d1820d918c285d3) |
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **KCI** | Clean Energy Engineering Intern (Summer 2027) | Sparks, MD | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6adbe9839e3e874dbfba2b00) |
 | **Holland America Line** | Intern, Marine and Port Operation Waste & Sustainability Analytics | Seattle, WA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af795a0c7349029d7097775) |
@@ -310,29 +251,17 @@
 | **Peraton** | Spring & Summer 2027 Sustainability Engineer Co-op | San Diego, CA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6abd45020e027c0f3b394a34) |
 | **Tetra Tech** | Energy Analyst | Seattle, WA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae0d7821f9d9308370a4c1c) |
 | **Scout Clean Energy** | Renewable Energy Analyst Intern | Boulder, CO | Internship | 2026-10-26 | [Apply](https://apply.workable.com/scout-clean-energy/j/30CCB1602D/apply) |
-| **Meyer Contracting, Inc.** | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b065c4e77efaf7e6a) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b5dc7953215a3f3ef) |
 | **Glumac** | Energy Analyst | Los Angeles, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ad8163e67bec1d0d9c7bd1f) |
 | ↳ | Energy Analyst | San Francisco, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf8eb6065c4e77efaf8d77) |
 | ↳ | Energy Analyst | Portland, OR | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf8eae9e3e874dbfbad89a) |
 | ↳ | Energy Analyst | Seattle, WA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf8eb25dc7953215a4033f) |
 | ↳ | Energy Analyst | Irvine, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf8eac5dc7953215a40339) |
 | ↳ | Energy Analyst | San Diego, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf8eb19e3e874dbfbad8a0) |
-| **Dealer Tire** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b5dc7953215a3f3ef) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b065c4e77efaf7e6a) |
-| **Applied Technical Services, LLC** | Renewable Energy Engineer (Entry-Level) | Chicago, IL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b5dc7953215a3f3ef) |
-| ↳ | Renewable Energy Engineer (Entry-Level) | Tampa, FL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7b4b065c4e77efaf7e6a) |
 | **Samsonite** | Sustainability Intern | Mansfield, MA | Internship | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6ab59febb3db59402d0fe46a) |
 | **Haag, a Salas O'Brien Company** | Entry Level Energy Engineer | New York, NY | Entry-level job | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6a6b880957120971bf3a7716) |
 | **Tetra Tech** | Energy Engineer | Madison, WI | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6acfab1312303667b989f88b) |
-| **SpaceX** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
-| **RWS** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
-| **Pilgrim's** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
 | **North Carolina Department of Agriculture and Consumer Services** | Engineering/Environmental/Sustainability Intern | Roseville, MN | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbd21646a8cabdc1ff54bb) |
-| **Constellation** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
 | **CLEAResult** | Junior Energy Engineer | Michigan | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbd5aa0a4cc7090f975505) |
-| **BCG X** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
-| **Apple** | Renewable Energy Analyst (Remote Working) | Texas | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb855446a8cabdc1ff340a) |
 | **Xcel Energy** | Associate Energy Efficiency Engineer | Denver, CO | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ada601203d2da75289147bb) |
 | **Tetra Pak** | Denton Sustainability Intern | Denton, TX | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adacac7b9ed271a52335415) |
 | **SOCOTEC** | Sustainability Analyst | New York, NY | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad22cee83ada13a9da03902) |
@@ -350,14 +279,12 @@
 | **BNSF Railway** | Environmental Sustainability Summer Intern 2027 | Fort Worth, TX | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a9e834cdacf777321a9223f) |
 | **val's services** | Environmental/Safety/Sustainability Co-op/Intern - Summer 2027 | Marysville, OH | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3a106ebd52f378af8bef8) |
 | **Samsonite Latinoamérica** | Sustainability Intern | Mansfield, MA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6aa3997d4238ea18d430cd69) |
-| **Teck Resources Limited** | Sustainability Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5715382e82a31997bda98) |
 | **PAE** | Entry Level Building Performance Specialist - New York, NY | New York, NY | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aab391740807b73bd394750) |
 | ↳ | Entry Level Building Performance Specialist - Denver, CO | Denver, CO | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfce93c0dd9da253cf4b73) |
 | **Mortenson** | Sustainability Intern | Denver, CO | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a79fb62bb6ca93ae5619265) |
 | **Emeren Group** | Renewable Energy Project Development Internship | Illinois | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf43ac372126beaf1f7d45) |
 | **ECS Group of Companies** | Building Science + Infrastructure Internship (Level 1) | Austin, TX | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf90f712303667b989eed7) |
 | ↳ | Building Science + Infrastructure Internship (Level 1) | Carrollton, TX | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf90f52cc4e9d17e9091a9) |
-| **Burns & McDonnell** | Sustainability Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5715382e82a31997bda98) |
 | **Brown and Caldwell** | Energy Engineering Intern - Summer 2027 (Houston, TX) | Houston, TX | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfada1c9f40bec907fd6e4) |
 | **Sol design + consulting** | LEED Project Coordinator | Cincinnati, OH | Entry-level job | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd1e8d002e496d4bef0a31) |
 | **ENFRA** | Sustainability Intern | New Orleans, LA | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd496b002e496d4bef1923) |
@@ -386,5 +313,3 @@
 | **PAE** | Building Performance Regenerative Design Internship Summer 2027 - New York, NY | New York, NY | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aab39584be87a72913a3df8) |
 | **Molson Coors Beverage Company** | Supply Chain Environmental & Sustainability Intern | Milwaukee, WI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbb6c064da25272dfef53) |
 | **Kawi Energy Group Corp** | Energy Engineer 9.26 | New Brunswick, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a98998911f73b6462c8f991) |
-| **Xcel Energy** | Commercial Energy Efficiency Engineering Intern- CO, MN | Denver, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e544149f4604c7894e913) |
-| **Willdan** | Energy Efficiency Auditor | Maspeth, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a60c1efe3f5ff347d7c57eb) |

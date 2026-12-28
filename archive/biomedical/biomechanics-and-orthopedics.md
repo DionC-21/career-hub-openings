@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-20 postings from 90 to 180 days ago. Many of these have closed.
+22 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Under Armour** | 2027 Summer Internship, Biomechanics | Baltimore, MD | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba98c6d2914e9273eec23e) |
+| **NXP Semiconductors** | CMP-Implant Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e6b27c94c3d5a1cc2ea) |
 | **Emory University** | Intern - School of Medicine Orthopaedics | Flowery Branch, GA | Internship | 2026-09-11 | [Apply](https://jobright.ai/jobs/info/6a91b2e99864261ccd29e42d) |
 | **DELTA /v/ Forensic Engineering** | Associate Biomechanical Engineer | Charlotte, NC | Entry-level job | 2026-09-03 | [Apply](https://jobright.ai/jobs/info/6a99dc0bad752e2ad5502829) |
 | **Emory Healthcare** | Intern - School of Medicine Orthopaedics | Flowery Branch, GA | Internship | 2026-08-28 | [Apply](https://jobright.ai/jobs/info/6a91b017d18f75674827959f) |

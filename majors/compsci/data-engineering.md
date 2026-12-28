@@ -2,28 +2,28 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-637 postings from the last 90 days, newest first. Updated 2026-12-26.
+570 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
+| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b17dee537079c74d5588e48) |
 | **West Monroe** | Data Engineer | Chicago, IL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abbec0ca9a644f965688e73) |
 | **United Wheels** | Junior Data Engineer | Miamisburg, OH | Entry-level job | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) |
 | **MACOM** | Big Data Factory Automation Intern | Durham, NC | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech) |
 | **Huntington Ingalls Industries** | Data Engineer Intern | Augusta, GA | Internship | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-(Skillbridge-Intern)-28499-Geor/1390994800/?ats=successfactors) |
 | **CDK Global** | Associate Database Engineer | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5f3c7f10ae27369e1514e) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Intern (Global Engineering CDN) - 2026 Fall (BS/MS) | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1fc7edb85f755e2216c036) |
-| ↳ | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1b1a50e958dcd034887692) |
 | ↳ | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ac55d47064da25272e16895) |
 | **Tenet Healthcare** | Data Engineer Intern | Dallas, TX | Internship | 2026-12-25 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) |
-| **Naval Nuclear Laboratory (FMP)** | Data Engineer- SPLUNK | Sterling, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a096e62c6023db3023710) |
 | **McLaren** | Data Engineering Industrial Placement Intern | Woking, UK | Internship | 2026-12-25 | [Apply](https://mclaren.avature.net/careers/JobDetail/59976) |
 | **Lockheed Martin** | Data Engineer Intern - Enterprise Business Services | Colorado Springs, CO | Internship | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
 | **IBM** | Data Engineer Intern - Data Services | Baton Rouge, LA | Internship | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) |
-| **General Atomics Aeronautical Systems** | Data Engineer- SPLUNK | Sterling, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a096e62c6023db3023710) |
 | **BAE Systems** | Data Engineer- SPLUNK | Sterling, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b09f915aaf0c31c7c9709ce) |
 | ↳ | Data Engineer- SPLUNK | Virginia | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a0d12aaf0c31c7c970f06) |
 | **Arkansas Blue Cross and Blue Shield** | Data Engineer Intern | Little Rock, AR | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11e1edd9699dd7c0d8fb5f) |
 | **PatientPoint®** | Data Engineer Intern | Cincinnati, OH | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b062413dbad4c4bd2504af9) |
+| **FedWriters** | Data Engineer | Arlington County, Arlington, VA | Entry-level job | 2026-12-24 | [Apply](https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009) |
 | **FWI (FedWriters, Inc.)** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad27dbe25289a0b3bf57143) |
 | **Chartway Credit Union** | Summer Internship - Data Engineering | Virginia Beach, VA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2d5ed81ed0bb05350712f4) |
 | **CHS** | Data Engineer - Associate | Inver Grove Heights, MN | Entry-level job | 2026-12-24 | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
@@ -33,17 +33,11 @@
 | ↳ | Big Data Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a7c2ec5a346cb6c8d5ed29e) |
 | ↳ | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
 | ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a9e8df0352f093fc756bb63) |
-| **The Kinetic Group** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
 | **The Campbell's Company** | Data Engineer - Operational Support (Co-op) | Camden, NJ | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a2c15dafc064474905481d0) |
-| **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
 | **Neurocrine Biosciences** | Data Platform Intern | San Diego, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c1b9b8933287d37337b06) |
-| **General Motors** | Big Data Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a7c2ec5a346cb6c8d5ed29e) |
-| ↳ | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
 | **Gen II Fund Services** | Jr Data Engineer | New York, NY | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6abc3a1ba9a644f96568b039) |
 | **Esri** | Spatial Data Engineer I | Redlands, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c42e4a09435ffa577194f) |
 | **Booz Allen Hamilton** | Platform and Data Engineer | Honolulu, HI | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c37dd7906d2159fe49c93) |
-| **Boeing** | Big Data Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a7c2ec5a346cb6c8d5ed29e) |
 | **Bandwidth Inc.** | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0ed26eee8438c63c015d65) |
 | **Travelers** | Engineering Development Program (EDP) - Data Engineering | Hartford, CT | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a9678eee4e60e4b8da5903e) |
 | **Rio Tinto** | Data Engineer Intern | Superior, AZ | Internship | 2026-12-22 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
@@ -122,9 +116,7 @@
 | **The Waldinger Corporation** | Intern - Data Engineering | Des Moines, IA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ad241a35290d4375c4518e3) |
 | **Takeda** | Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22ffb91088b4cc18e463cd) |
-| **Southeastern Pennsylvania Transportation Authority (SEPTA)** | Data Engineer | Englewood, CO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba788bc4b81ca059c4e0) |
 | **Sierra Controls, LLC** | Data Engineer / SCADA Developer | Reno, NV | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22cf6dd650a1260a42728f) |
-| **Redwire** | Data Engineer | Gaithersburg, MD | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba7a4bab701e690c7eb2) |
 | **Leidos** | Data Engineer | Gaithersburg, MD | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba7a4bab701e690c7eb2) |
 | ↳ | Data Engineer | Englewood, CO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba788bc4b81ca059c4e0) |
 | ↳ | Data Engineer | St. Louis, MO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba755eb9f35750a96ffb) |
@@ -138,7 +130,6 @@
 | **Boeing** | Database Engineer - Entry Level | Annapolis Junction, MD | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ae8f98afb2cd420ace6ae0f) |
 | **Barracuda Networks** | Data Engineer Intern | Campbell, CA | Internship | 2026-12-16 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) |
 | **Barracuda** | Data Engineer Intern | Campbell, California | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22b720d650a1260a425e73) |
-| **BAE Systems** | Data Engineer | Englewood, CO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1aba788bc4b81ca059c4e0) |
 | **AAA Auto Club Enterprises** | D&A Data Engineer | Costa Mesa, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b2330a41088b4cc18e48009) |
 | **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Verkada** | Software Engineer - Data Platform | San Mateo, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6a7645caa26ccc369f8348f3) |
@@ -215,39 +206,12 @@
 | **Torentify** | Cloud/Data Engineer - Remote | Colorado | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1265d3cb4e76ecee63f816) |
 | **TikTok** | Data Engineer Intern (Monetization Data) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a79e1c267a1ad0bc53d03fa) |
 | **Southern Farm Bureau Life Insurance Company** | Data Engineer Intern | Jackson, MS | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa054a85b2d5633ef3bdee2) |
-| **Resilience** | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| **RedBuilt, LLC** | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| **Reach plc** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| **OVHcloud** | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| **Northrop Grumman** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Associate Data Engineer) | Vienna, VA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa1630cdbc0e60e37e110e4) |
 | **Mill** | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Internship | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | ↳ | Data Infrastructure Intern, Spring 2027 | San Bruno, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11b9c33e3468f6f3dba87e) |
 | **Military Spouse Jobs** | Data Engineer Asc - Early Career - Fort Worth, TX | Fort Worth, TX | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11d8decb4e76ecee63b877) |
-| **MediaTek** | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| **Massachusetts General Hospital** | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
 | **Judi Health** | Data Engineering Fall Intern (Part Time) | Denver, CO | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa1d81f0ffb3d4fea6b76ac) |
-| **Intel** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| **GE Vernova** | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
 | **Eaton** | Data Engineer Asc - Early Career - Fort Worth, TX | Fort Worth, TX | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11d4e416fb26a9adf2ca9d) |
-| **Cytiva** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| **Booz Allen Hamilton** | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| **Bechtel Plant Machinery, Inc. (BPMI)** | Data Engineer Graduate (Data Platform E-commerce) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a8f41baf841e649a7191705) |
-| ↳ | Data Engineer Graduate (Monetization Data) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a71a418cb96192a36849999) |
-| ↳ | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
 | **Arkansas Blue Cross** | Data Engineer Intern | Little Rock, AR | Internship | 2026-12-03 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
 | **Allergan Aesthetics, an AbbVie Company** | Associate Data Engineer I | Mettawa, IL | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b123c5aceef8eadd2d739f9) |
 | **Tesla** | Internship, Software Engineer, SI Data Infrastructure (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f73575f38f8f66eaa0f90) |
@@ -255,13 +219,9 @@
 | ↳ | Data Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad8f390b0725dc268dd783f) |
 | **Softheon** | Data Platform Engineer I | NY | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b103cb84594df9bdec1b144) |
 | **Navatech** | Jr Data Engineer | Richmond, VA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b108f5d8ada6a6f3d8d8d90) |
-| **Micro Precision Calibration** | Data Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad8f390b0725dc268dd783f) |
-| ↳ | Data Engineer, Ground Network Engineering (Gateway) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aa480c7422289703bd66d7f) |
 | **Marcus Thomas** | Associate Data Engineer | Cleveland, OH | Entry-level job | 2026-12-02 | [Apply](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
-| **Lam Research** | Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) |
 | **Jefferies** | Data Engineering Analyst - Corporate Technology | Jersey City, NJ | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1054370e58d1ef57a41648) |
 | **HarperCollins Christian Publishing** | Junior Systems Database Administrator (remote US) | United States | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b05bc322cb8a4d8561c61d5) |
-| **Boeing** | Data Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad8f390b0725dc268dd783f) |
 | **Air** | Data Engineer | Pittsburgh, PA | Entry-level job | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/air/jobs/4531343009) |
 | **Tencent** | Multimodal Large Language Model Data Engineer | Palo Alto, CA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f776ea82a4233599bb36c) |
 | **Resultant** | Junior Data Engineer - Databricks | Indianapolis, IN | Entry-level job | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
@@ -373,10 +333,8 @@
 | **Riot Games** | Data Engineer Intern | Remote in USA | Internship | 2026-11-11 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
 | **Lennar** | Data Engineer Intern | Miami, FL | Internship | 2026-11-11 | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) |
 | **Gotham Technology Group** | Data Engineer | New York, NY | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6aee2cc9c7498922fe0c94ca) |
-| **Celnor Group** | Big Data Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start | San Jose, CA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6a7c2ec5a346cb6c8d5ed29e) |
 | **CDPHP** | Software Engineer - ETL | Rochester, NY | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af6107479862a378dcf05ff) |
 | **Bose Corporation** | Data Engineer Co-Op | Framingham, MA | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af4b5e53a9a26aee709febf) |
-| **Arcadis** | Big Data Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start | San Jose, CA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6a7c2ec5a346cb6c8d5ed29e) |
 | **Amazon** | Data Engineer Intern | London, UK | Internship | 2026-11-11 | [Apply](https://amazon.jobs/en/jobs/10602219/data-engineer-internship) |
 | **A Full Renovation – Interiors & Design** | Data Engineer | United States | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af46ce5cbd2ee75d1559dc0) |
 | **Walker Advertising** | Data Engineer | United States | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af250e10cb834dad93263a1) |
@@ -524,7 +482,6 @@
 | **State Street** | Junior SIEM Data Engineer | Quincy, MA | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad261c4810010ec72f57b53) |
 | **Louisiana Economic Development** | Oracle Database Administrator - Jr | Continental United States | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad2606dc4290cef1412a918) |
 | **IBM** | Data Engineer | Yorktown Heights, NY | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6accf1e0ddd23cce28a0fcb5) |
-| **FedWriters** | Data Engineer | Arlington County, Arlington, VA | Entry-level job | 2026-10-16 | [Apply](https://careers-fedwriters.icims.com/jobs/2536/job?mobile=true&needsRedirect=false) |
 | **Capital One** | Data Engineer | United States | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6acfa68ac9f40bec907fd49b) |
 | **Apple** | Platform & Data Engineer | Cupertino, CA | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6acd4369a56e5406e57c0703) |
 | **hussh 🤫** | Data Engineer Internship | Kirkland, WA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad165d9e2d41540d4a7090f) |
@@ -556,8 +513,6 @@
 | **Ensign Services** | Data Engineering Internship - AZ, CA, CO, ID, TX | AZ | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac894f2fe8f33a85d5004c4) |
 | **Canaria** | Python Data Pipeline Intern | United States | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8d72bd4a5a0370740f724) |
 | **Veryable** | Data Engineer | Dallas, TX | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7c2f4a444ac5d36f858bd) |
-| **Simpson Gumpertz & Heger (SGH)** | Data Engineer Associate - Early Career | Highlands Ranch, CO | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac6a2d04ac55253f5d7b4c4) |
-| **Pratt Miller** | Data Engineer Associate - Early Career | Highlands Ranch, CO | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac6a2d04ac55253f5d7b4c4) |
 | **National Laboratory of the Rockies** | Undergraduate/graduate intern - software and data infrastructure for autonomous thin film experimentation (Year-Round) | Golden, CO | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a8f58db309e5f224870ba15) |
 | **Lockheed Martin** | Data Engineer Associate - Early Career | Highlands Ranch, CO | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac6a2d04ac55253f5d7b4c4) |
 | **IBM** | Co-Op Data Engineer 2027 | University Park, PA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a9e250b2c964816f65ebcda) |
@@ -587,19 +542,9 @@
 | ↳ | Data Engineer Co-Op - PD | Boston, Massachusetts | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a8c198be8b6601d1290d3bc) |
 | **Atlassian** | Data Engineer Intern | Seattle, WA | Internship | 2026-10-05 | [Apply](https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job) |
 | ↳ | Data Engineer New Grad | Seattle, WA | Entry-level job | 2026-10-05 | [Apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
-| **WSP in the U.S.** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **Safe Fleet** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **Prolific** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **Northern Tool + Equipment** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **North Carolina Department of Agriculture and Consumer Services** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
 | **Netrolynx AI** | Database Administrator | Chicago, IL | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac254a48ff3fb9b3bc7e5d5) |
-| **MV Transportation** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **Huawei Canada** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **Barr Engineering Co.** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac29ddf4ac55253f5d6cf31) |
-| **WSP in the U.S.** | Site Reliability Graduate (Data Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac14c6a064da25272e0a6c7) |
 | **Labcorp** | Intern - AWS PostgreSQL Database Administrator | Durham, NC | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac00b574ac55253f5d67391) |
 | **GigFinder.ai** | test Database Developer | Indiana | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac1336a0e027c0f3b3a25e4) |
-| **Eckert & Ziegler Isotope Products** | Site Reliability Graduate (Data Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac14c6a064da25272e0a6c7) |
 | **Transcard** | SQL DBA Intern | Chattanooga, TN | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aad1d91ea4712a195b143b5) |
 | **TD** | 2027 Spring Co-op - Global Technology & Solutions - Data Engineer | Mount Laurel, NJ | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aa412b98275e3a21175ec6d) |
 | **Strong Tower Consulting** | Data Engineer (I) | Portland, OR | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac006dd4ac55253f5d67273) |
@@ -631,15 +576,3 @@
 | **Mastercard** | Data Engineer I, Launch Program 2027 – Arlington, VA, US | Arlington, VA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd74ed372c01f6cd72093e) |
 | **Marathon TS** | Junior Graph Data Engineer | Arlington, VA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbff8bb23c6fb2b81a47a0) |
 | **Cognizant** | Data Engineer | Plano, TX | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abab899be5f1e9325116fed) |
-| **Peraton** | Junior Software Data Engineer | Fort Meade, MD | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a50e087f6097229bfd3f4d8) |
-| **IBM** | Associate Data Engineer – Data Services - 2027 | Baton Rouge, LA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e23692c964816f65ebcab) |
-| **IAT Insurance Group** | Data Engineering & Visualization Intern | Raleigh, NC | Internship | 2026-09-28 | [Apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441) |
-| **Cognizant** | Data Engineer | Mountain View, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab899be5f1e9325116fed) |
-| **Center for Energy and Environment** | Data Engineer I | Minneapolis, MN | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad012ee0b348be729b9b5) |
-| **Amazon** | Data Engineer, Workforce Solutions - Talent Mobility | Bellevue, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab416947bd0813713315aac) |
-| **Altice USA** | Intern - Data Engineer Job Details / Optimum | Long Island City, NY | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad3041acb8fc6f09c1bef) |
-| **ISO New England Inc.** | Student Internship - Database Engineer | Holyoke, MA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab945c762bb1fbd451e0485) |
-| **IAT Insurance Group** | Data Engineering & Visualization Internship | Raleigh, NC | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9f80281e327c4bf206b51) |
-| **Audax Group** | Data Engineer Co-Op - PD | Boston, MA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab96cfe39fd8792cb7408bf) |
-| **American Express** | Campus Undergraduate Summer Internship Program - 2027 Data Engineer, Enterprise Technology Services- Charlotte, NC | Charlotte, North Carolina | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a9659e7f28891320e8611d2) |
-| ↳ | Campus Graduate Masters Summer Internship Program - 2027 Data Engineer, Enterprise Technology Services- Phoenix, AZ | Phoenix, AZ | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a965f4ac8763a3a87fff5c6) |

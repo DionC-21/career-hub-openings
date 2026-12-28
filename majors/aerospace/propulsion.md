@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-244 postings from the last 90 days, newest first. Updated 2026-12-26.
+184 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Solar Turbines** | 2027 Internship Turbomachinery Operations | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8fa1977c32860d14cf6602) |
+| **Vast** | Manufacturing Engineering, Propulsion | Long Beach, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af9103248f3528e5a72ea91) |
+| **Solar Turbines** | 2027 Gas Turbine Product Engineering Internship | San Diego, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a8fa1902e254e06fb9ede33) |
+| ↳ | 2027 Internship Turbomachinery Operations | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8fa1977c32860d14cf6602) |
 | ↳ | 2027 Entry Level Gas Turbine Product Engineer (GTPE) | San Diego, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8f517ff841e649a7191d26) |
 | **Varda Space Industries** | Propulsion Engineer I - Hardware and Bus Systems | El Segundo, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7f1963dc655658d8f1f87) |
 | **True Anomaly** | Fluids and Propulsion Production Engineer | Long Beach, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
@@ -31,25 +33,6 @@
 | ↳ | Test Engineer - Electric Propulsion, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aebc2c882f0ac077443cd3e) |
 | ↳ | Propulsion Engineer, Foundry (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afcbc14e8a9612f4e0db047) |
 | ↳ | Propulsion Engineer, Components Manufacturing Fabrication (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b04e1bdb4933fb9f4362167) |
-| **STERIS** | Propulsion Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7cc5fe4b94611ab848e07) |
-| ↳ | Manufacturing Engineer (Raptor Turbomachinery Machining) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac6a5594ac55253f5d7b553) |
-| ↳ | Propulsion Engineer, Chamber and Nozzle Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aac8ca795c707f49dff1b96) |
-| **R.V. Anderson Associates Limited** | Propulsion Engineer, Combustion Devices Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a95e62c4c22023a07936a21) |
-| ↳ | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad2ab9f83ada13a9da07455) |
-| ↳ | Test Engineer - Electric Propulsion, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aebc2c882f0ac077443cd3e) |
-| ↳ | Propulsion Software Engineer (Falcon Engineering) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aea3576913589212b1f491d) |
-| ↳ | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b00eeaaaf6fea8c089b5a0d) |
-| **NVIDIA** | Software Engineer, Propulsion Simulation & Data Analysis | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a51cb5502522b5b722eb9ff) |
-| **MYR Group** | Propulsion Engineer, Combustion Devices Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a95e62c4c22023a07936a21) |
-| ↳ | Propulsion Engineer, Foundry (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afcbc14e8a9612f4e0db047) |
-| **Lockheed Martin** | Propulsion Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7cc5fe4b94611ab848e07) |
-| ↳ | Manufacturing Engineer (Raptor Turbomachinery Machining) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac6a5594ac55253f5d7b553) |
-| ↳ | Propulsion Engineer, Chamber and Nozzle Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aac8ca795c707f49dff1b96) |
-| ↳ | Propulsion Analyst, Structures (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b0644e40e7eacd1ea647225) |
-| **Crown Technical Systems** | Propulsion Software Engineer (Falcon Engineering) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aea3576913589212b1f491d) |
-| ↳ | Propulsion Engineer, Combustion Devices Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a95e62c4c22023a07936a21) |
-| **CGI** | Propulsion Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7cc5fe4b94611ab848e07) |
-| ↳ | Propulsion Analyst, Structures (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b0644e40e7eacd1ea647225) |
 | **Boom Supersonic** | Turbomachinery Engineer (Early Career, Exceptional Talent) | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a81da32927c79391ad1989a) |
 | ↳ | Turbomachinery Structural Analysis Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a8fb45c8ffa38557e6c9f51) |
 | **Solar Turbines** | 2027 Entry Level Engineer Rotation Turbomachinery Operations | San Diego, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a91aed28e59685453376efe) |
@@ -89,14 +72,11 @@
 | **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
 | ↳ | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
 | **Virgin Galactic** | Associate Engineer, Propulsion Operations Job Details / VRGNHCM20 | Truth or Consequences, New Mexico | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b13cf21de6c72603b5133a1) |
-| **Vast** | Manufacturing Engineering, Propulsion | Long Beach, CA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af9103248f3528e5a72ea91) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Propulsion | San Luis Obispo, CA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa3b7be5c11cce360365da1) |
 | **GE Vernova** | GE Vernova Product Definition Engineer - Gas Turbine Systems | Greenville, South Carolina | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab32f831e4847ddae91889b) |
-| **Solar Turbines** | 2027 Gas Turbine Product Engineering Internship | San Diego, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6a8fa1902e254e06fb9ede33) |
 | **North Carolina's Electric Cooperatives** | Combustion Turbine Plant Engineering Intern | Hamlet, North Carolina | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1331748871bada0e28078d) |
 | **True Anomaly** | Propulsion Engineer I (New Grad) | Centennial, CO | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad91f29b0725dc268dd9f84) |
 | **Hermeus** | Propulsion Test Engineering Intern - Summer/Fall 2027 | Jacksonville, FL | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ab32b7930340229a3231bc7) |
-| **Filed** | Propulsion Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad7cc5fe4b94611ab848e07) |
 | **SpaceX** | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a51dd9dae4052672fe9c1a9) |
 | ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
 | ↳ | Software Engineer, Propulsion Simulation & Data Analysis | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a238098d46c0f7996084f82) |
@@ -104,27 +84,7 @@
 | ↳ | Propulsion Engineer (Raptor Flight) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a6da28357120971bf3b0e4d) |
 | ↳ | Electric Propulsion Engineer, Avionics (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ab3f8fe7bd0813713314b7f) |
 | ↳ | Integration & Test Engineer (Starlink Propulsion) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afdf73b8cffea7c97c8ee41) |
-| **Packaging Corporation of America** | Propulsion Engineer (Raptor Flight) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a6da28357120971bf3b0e4d) |
-| **Micro Precision Calibration** | Test Engineer - Electric Propulsion, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aebc2c882f0ac077443cd3e) |
-| ↳ | Electric Propulsion Engineer, Avionics (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ab3f8fe7bd0813713314b7f) |
-| ↳ | Propulsion Engineer, Chamber and Nozzle Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aac8ca795c707f49dff1b96) |
-| ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
-| ↳ | Integration & Test Engineer (Starlink Propulsion) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afdf73b8cffea7c97c8ee41) |
-| ↳ | Propulsion Test Engineer (Raptor Components) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad688a067bec1d0d9c7025d) |
-| ↳ | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a51dd9dae4052672fe9c1a9) |
-| ↳ | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b00eeaaaf6fea8c089b5a0d) |
-| ↳ | Propulsion Fluids Analyst (Raptor Systems Engineering) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a3b3aae649fdf16293079dd) |
-| ↳ | Propulsion Engineer (Raptor Components) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b072dc52c2b1d2eebe12b4f) |
 | **Joby Aviation** | Powertrain Mechanical Engineer (Propulsion/Motors) | San Carlos, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10d5bb21c4a2a667e9499c) |
-| **Boeing** | Test Engineer - Electric Propulsion, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aebc2c882f0ac077443cd3e) |
-| ↳ | Electric Propulsion Engineer, Avionics (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ab3f8fe7bd0813713314b7f) |
-| ↳ | Propulsion Engineer, Chamber and Nozzle Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aac8ca795c707f49dff1b96) |
-| ↳ | Integration & Test Engineer (Starlink Propulsion) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afdf73b8cffea7c97c8ee41) |
-| ↳ | Propulsion Test Engineer (Raptor Components) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad688a067bec1d0d9c7025d) |
-| ↳ | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b00eeaaaf6fea8c089b5a0d) |
-| ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
-| ↳ | Propulsion Fluids Analyst (Raptor Systems Engineering) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a3b3aae649fdf16293079dd) |
-| ↳ | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a51dd9dae4052672fe9c1a9) |
 | **Blue Origin** | Engineer - Materials & Processes I (Propulsion) - Early Career (Evergreen) | Huntsville, AL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b016f59df73191d2e6b13b0) |
 | **Constellation** | Steam Turbine Engineer | Pasadena, TX | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f1b469494bbeafd9b0881) |
 | **Rocket Lab** | Propulsion Engineer I - Engine Systems | Long Beach, CA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0dd3c64ecd54c2a7ecb27d) |
@@ -133,7 +93,6 @@
 | **The Aerospace Corporation** | 2027 Propulsion Engineer | El Segundo, CA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6a862682cc81eb647e9f1bd9) |
 | **Hermeus** | Propulsion Engineering Intern - Spring/Fall 2027 | Los Angeles, CA | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b0478c84c822a415e6711a1) |
 | **General Galactic** | Electric Propulsion Test Engineer | El Segundo, CA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b03fe63a72582cade08b405) |
-| **Tesla** | Summer Intern 2027 / Propulsion Design Engineer | Durango, CO | Internship | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6b021cfc505c87ccb3a2e830) |
 | **Amca** | Junior Propulsion Component Engineer | El Segundo, CA | Entry-level job | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6a58636d72fe7a7b98dce35d) |
 | **Agile Space Industries** | Summer Intern 2027 / Propulsion Design Engineer | Durango, CO | Internship | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6b021cfc505c87ccb3a2e830) |
 | **The Aerospace Corporation** | 2026 Propulsion Engineer | El Segundo, CA | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6a862682cc81eb647e9f1bd9) |
@@ -174,13 +133,8 @@
 | **Astro Mechanica** | Propulsion Engineering Intern | San Francisco, CA | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8eebf061d6d7ff3d7e97a) |
 | **Ameren** | Turbine Engineer - Electrical | St. Louis, MO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae919b2777c336eb6d69a2e) |
 | **Amca** | Junior Propulsion Component Test Engineer | El Segundo, CA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6a5838d772fe7a7b98dcd7b1) |
-| **Volga Partners** | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6a53987b8ef95364ead92a92) |
-| ↳ | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/69cb34788fc6090c5d455b02) |
 | **SpaceX** | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/69cb34788fc6090c5d455b02) |
-| **Skanska** | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6a53987b8ef95364ead92a92) |
 | **GE Aerospace** | Engineer - Propulsion and Power Systems | Niskayuna, NY | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6aee2578e0c9de7b05f8b017) |
-| **City of New York** | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6a53987b8ef95364ead92a92) |
-| ↳ | Propulsion Analyst, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/69cb34788fc6090c5d455b02) |
 | **Robynex Automation** | Propulsion Engineer Intern | Long Beach, CA | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4ee1777c09cb3bd4b0418) |
 | **Amazon** | Hardware Dev Engineer I, Prime Air Electric Propulsion Subsystem | Seattle, WA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6aaadc124be87a72913a1d22) |
 | **SpaceX** | Propulsion Engineer, Components Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/69e2b38abe46fa3a4ef58580) |
@@ -198,13 +152,8 @@
 | **StructaLink Group** | Propulsion Engineer Intern | California | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ada1c1154bbabbab0712a81) |
 | ↳ | Propulsion Engineer Internship | California | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adaf4fa9e3e874dbfb9d2f9) |
 | **Impulse Space** | Electric Propulsion Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6aa5f5c882e82a31997bf7ae) |
-| **Walmart** | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
-| **Southern Star, Inc.** | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
 | **Gulfstream Aerospace** | Summer 2027 - Flight Sciences - Propulsion Collegiate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9615c39284cd524286b6f) |
 | ↳ | Summer 2027 - IEF - Powerplant/Propulsion Engineer Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad96135e4b94611ab855802) |
-| **Foundation Medicine** | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
-| **FNS, Inc.** | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
-| **Boeing** | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad340c5c4290cef1412e55c) |
 | ↳ | Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad3409ac4290cef1412e4f9) |
 | **Avynera Studios** | Propulsion Engineer Intern | Long Beach, CA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad8c6fb54bbabbab0708948) |
@@ -222,18 +171,10 @@
 | **General Dynamics Electric Boat** | Propulsion Plant and Ship Systems – VIRGINIA - 2027 Engineering Summer Internship | New London, CT | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace2cd5a0453f9ba6247437) |
 | **Gulfstream Aerospace** | Spring 2027 - Flight Sciences - Propulsion College Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd4cd63c831dc4086c1a4f) |
 | **Northrop Grumman** | 2026 Associate Propulsion Engineer/Propulsion Engineer - Promontory UT | Corinne, UT | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac81581fcdafb60c6a477d5) |
-| **McElhanney** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
 | **Lockheed Martin** | Propulsion Engineer | Orlando, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac83245fe8f33a85d4ff774) |
 | **Impulse Space** | Avionics Electric Propulsion Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6aa44410f7baf881567ce1b2) |
 | **Hermeus** | Propulsion Engineering Intern - Spring/Summer/Fall 2027 | Los Angeles, CA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6aa16e0bef23570cae243c5b) |
-| **Greystar** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
 | **GE Aerospace** | High-Speed propulsion Design Engineer | Bohemia | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8e7dffcdafb60c6a49d0a) |
-| **Ford Motor Company** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
-| ↳ | Propulsion Engineer | Orlando, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac83245fe8f33a85d4ff774) |
-| **CBTS** | Propulsion Engineer | Orlando, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac83245fe8f33a85d4ff774) |
-| ↳ | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
-| **Association of American Railroads** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
-| ↳ | Propulsion Engineer | Orlando, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac83245fe8f33a85d4ff774) |
 | **Sierra Space** | Mechanical Engineer I (Environmental/Propulsion) | Centennial, CO | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6d7540e027c0f3b3b4a58) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Powerplant/Propulsion Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a8bc9644afae74a083516e6) |
 | ↳ | Summer 2027 - Flight Sciences - Propulsion Collegiate Intern | Savannah, GA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac41238372c01f6cd733d92) |
@@ -249,4 +190,3 @@
 | **StructaLink Group** | Propulsion Engineer Intern | Los Angeles, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfde7f0e027c0f3b39e552) |
 | **RoboNexis** | Propulsion Engineer Intern | California | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe774c4ac55253f5d60ae3) |
 | **StructaLink Group** | Propulsion Engineering Intern | California, Maryland | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd7c844ac55253f5d5dbfc) |
-| **RTX** | Mechanical Engineer I – Energetics & Propulsion (Onsite) | Tucson, AZ | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbf606b23c6fb2b81a4200) |

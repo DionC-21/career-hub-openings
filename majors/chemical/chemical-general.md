@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-227 postings from the last 90 days, newest first. Updated 2026-12-26.
+219 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Chemours Company** | Chemical Engineer | New Johnsonville, TN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a6a7ac816c69119640fe97d) |
 | **Packaging Corporation of America** | Chemical Engineer - International Falls | International Falls, MN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad0444a1db1f75ea469f965) |
 | **Women In Science** | Intern, R&D Undergraduate Year Round - Biological & Chemical Sensors, Onsite | Albuquerque, NM | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e60e12b2cc6cccfe74001) |
 | **Westlake** | 2027 Intern- Chemical Engineering | Lake Charles, LA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa04d78dbc0e60e37e0cbca) |
@@ -83,9 +84,6 @@
 | ↳ | Chemical Engineering Intern | Butler, PA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa5e7a9a77a53f5a157283c) |
 | ↳ | Chemical Engineering Intern | Coatesville, Pennsylvania | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa5ee9882e82a31997bf41d) |
 | ↳ | Chemical Engineering Intern | Tilden, MI | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa3c394626f9945308b2ffa) |
-| **Impulse Space** | Engineer, Chemical | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179686d3076a5cf9a9d0f0) |
-| **Elevate Aircraft Seating** | Engineer, Chemical | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179686d3076a5cf9a9d0f0) |
-| ↳ | Engineer, Chemical | Lower Lake, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179656846376c5e53cc0be) |
 | **Constellation** | Engineer, Chemical | Middletown, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179699d3076a5cf9a9d103) |
 | ↳ | Engineer, Chemical | Kelseyville, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1796a6752291562189ea4f) |
 | ↳ | Engineer, Chemical | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179686d3076a5cf9a9d0f0) |
@@ -93,7 +91,6 @@
 | ↳ | Engineer, Chemical | Calistoga, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17966b846376c5e53cc13a) |
 | ↳ | Engineer, Chemical | Oakville, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179662de7588c096cb379c) |
 | ↳ | Engineer, Chemical | Lower Lake, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179656846376c5e53cc0be) |
-| **The Chemours Company** | Chemical Engineer | New Johnsonville, TN | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a6a7ac816c69119640fe97d) |
 | **Olin** | Chemical Engineer Co-Op - Fall 2027 | Freeport, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa03d3b500b01124c777ab5) |
 | **Pacific Northwest National Laboratory** | Master's Intern - Chemical & Bio Processing | United States | Internship | 2026-12-04 | [Apply](https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us) |
 | ↳ | Masters Intern - Chemical & Bio Processing | United States | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b131ef6593d8542eff546e2) |
@@ -228,8 +225,3 @@
 | **Boston Materials** | Development Engineer Co-op — Chemical or Mechanical Engineering | Billerica, MA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd5110d9621c5b2838b89a) |
 | **Merck** | 2027 Future Talent Program - Chemical Biology - Intern | Cambridge, MA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a9f5af568f82b403673cdd8) |
 | **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
-| **Mechvanta Engineering** | Chemical Engineer | Virginia | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad7ff7220f52e62ae897b) |
-| **Linde** | Intern - Chemical Engineer | Tonawanda, NY | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba74d0d2914e9273eeb5b8) |
-| **Crane Currency** | Chemical Engineering Co-Op | Nashua, NH | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab562d2914e9273eecd5e) |
-| **Mechronix** | Chemical Operations Engineer | Virginia | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9b6ff3a2ec87116e28b86) |
-| **Crane NXT** | Chemical Engineering Co-Op | Nashua, NH | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abac4f5be5f1e93251173fb) |

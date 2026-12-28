@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-130 postings from 90 to 180 days ago. Many of these have closed.
+122 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Judd Wire, Inc.** | Application Engineer - Aerospace | Turners Falls, MA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1b033217d1d13329d1f5) |
 | **Textron** | 2027 Summer Intern - Aerospace Engineering – Fort Worth | Fort Worth, TX | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6207bc6fe0dec811a44b2) |
 | **MITRE** | Aerospace Engineering Intern | Orlando, FL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5d5c79d4843569fe4c33f) |
 | **Bron Tapes** | Aerospace Project Coordinator (Estimator) | Magnolia, TX | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5a5a74873fd3fd852b4b8) |
@@ -22,7 +23,6 @@
 | **Guidehouse** | IDOS Aerospace Professionals | Ogden, UT | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6a614ef3ab9bd4676324ad72) |
 | **Axiom Space** | Mechanical/Aerospace Engineering Intern (Spring 2027) | Houston, TX | Internship | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aad38426956574eac8b4843) |
 | **Northrop Grumman** | 2027 Associate Aeronautical Engineer/Aeronautical Engineer - Chandler AZ | Chandler, AZ | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6aab144c40807b73bd393bbf) |
-| **Thermo Fisher Scientific** | Associate Aeronautical Engineer/Aeronautical Engineer | San Diego, CA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aaa04c409ae03adcace0bfd) |
 | **The Aerospace Corporation** | 2027 Aerospace Software Engineer Undergraduate Intern | El Segundo, CA | Internship | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aaa22a328e24cb38513e5c8) |
 | **PPG** | Sourcing Specialist - Aerospace | Sylmar, CA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aac06f93e3ce93970c7b34b) |
 | **Northrop Grumman** | Aeronautical Engineer (Level 1/2) | San Diego, CA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aa9c3533387a3d9b67d6ad4) |
@@ -99,8 +99,8 @@
 | **Commonwealth of Massachusetts** | Aeronautics Civil Engineering Co-op Fall 2026 | Boston, MA | Internship | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a6087d9129b652e9cd290aa) |
 | **Business Integra Inc** | Aerospace Manufacturing Engineer (AS9145/APQP) | Littleton, CO | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a61a26dab9bd4676324c27a) |
 | **Boeing** | GFH - Aerospace Products Repair/Mod | Heath, OH | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a6161cbab9bd4676324b1d1) |
-| **Leonardo DRS** | Thermo-Aero Engineer I | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a27e07e883c0d3be653eba9) |
-| ↳ | Thermo-Aero Engineer I Job Details / Leonardo DRS, Inc. | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a4c4f56c2d11a6a4667aa02) |
+| **Leonardo DRS** | Thermo-Aero Engineer I Job Details / Leonardo DRS, Inc. | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a4c4f56c2d11a6a4667aa02) |
+| ↳ | Thermo-Aero Engineer I | Fitchburg, MA, US, 01420 | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a27e07e883c0d3be653eba9) |
 | ↳ | Thermo-Aero Engineer I | Fitchburg, MA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5600da10c4d945d86468f0) |
 | **ACL Digital** | Non-Destructive Testing (NDT) Specialist – UT & ET (Aerospace) | Tukwila, WA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5f9290f68dd368023e7462) |
 | **Trelleborg Sealing Solutions** | Aerospace Project Engineer | Northborough, Town of, Massachusetts | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5e6bc4270e3033b045dc68) |
@@ -128,11 +128,3 @@
 | **Blue Origin** | Spring 2027 Aerospace Systems Engineering Internship - Undergraduate | Denver, CO | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a2cc40c4972328e7e74ee) |
 | **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |
 | **TRIGO Aerospace Defense & Rail** | Aerospace Quality Specialist | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a31931de7b7d514a3bd4346) |
-| **Space Kinetic Corp.** | Aerospace/Mechanical Engineering Internship (Path to Full Time Hire) | El Segundo, CA | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a444f5457ffc220294070db) |
-| **Raytheon Australia** | Leadership Development Program - Engineering, Aerospace/Mechanical (Starts June 2027) | Arlington, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43e191ef17a815538a210f) |
-| **RTX** | Leadership Development Program - Engineering, Aerospace/Mechanical (Starts June 2027) | Arlington, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a438a793a78a4293d166b27) |
-| **Intertek** | Military and Aerospace Engineer | Cortland, NY | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4433a90153061b8b3dfb90) |
-| **Scalence L.L.C.** | Engineer Aeronautical 1 | Chandler, AZ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d17e1cc9cc2b12fecf32) |
-| **RTX** | Leadership Development Program - Engineering, Aerospace/Mechanical (Starts June 2027) | US-VA-ARLINGTON-108 ~ 1100 Wilson Blvd ~ ROSSLYN HQ, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a462be807627158752a0c3e) |
-| **Parker Hannifin** | Intern – Mechanical Engineering (Aerospace) | Kent, WA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42cd286a9c2774b3fa755d) |
-| **Intertek** | Military and Aerospace Engineer | 3933 US Route 11, CORTLAND, NY, 13045, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a46fc624f64ba41dcb55a26) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-111 postings from the last 90 days, newest first. Updated 2026-12-26.
+104 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
+| ↳ | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b112b4754b2ba99e32ce734) |
 | **Torentify** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fd5e576ff64cd1eb49875) |
 | **TetraMem** | Software Engineer 1 - Compiler & Runtime | San Jose, CA | Entry-level job | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
 | **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af75ee9d0eefb7d11b8bbe6) |
@@ -42,15 +44,10 @@
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start | San Jose, CA | Research | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b17fafe75229156218a0587) |
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1339117a4d7d5d6e91daf4) |
 | **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
-| **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
-| ↳ | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b112b4754b2ba99e32ce734) |
 | **Rivian** | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6abd3f51372c01f6cd71f252) |
 | **Amazon** | Software Development Engineer - AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-04 | [Apply](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
 | **SpaceX** | Satellite Systems Software Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c) |
-| **Space Dynamics Laboratory** | Software Engineer, Linux Kernel | Seattle, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417) |
 | **Raytheon** | Associate Software Engineer I – CDS / Engine System Software - Onsite | East Hartford, CT | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b108454311724ec505fa453) |
-| **Kratos Defense and Security Solutions** | Software Engineer, Linux Kernel | Seattle, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417) |
-| **Boeing** | Software Engineer, Linux Kernel | Seattle, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417) |
 | **Intel** | Compiler Engineer Graduate Intern | Folsom, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0e968a9494bbeafd9ac74e) |
 | **Coco Robotics** | System Software Engineer | Palo Alto, CA; SF; LA; United States | Entry-level job | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true) |
 | **Peraton** | Mission Systems Software & Edge Computing Intern – Norman, OK | Oklahoma City, OK | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e) |
@@ -91,10 +88,6 @@
 | **AMD** | Distributed Systems Software Engineer - Collectives | Austin, TX; San Jose, CA | Entry-level job | 2026-10-28 | [Apply](https://careers.amd.com/jobs/93894?icims=1) |
 | **SambaNova Systems** | Compiler Engineer New Grad | Austin, TX; San Jose, CA | Entry-level job | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
 | **Springs Window Fashions** | Business Operating System Intern | Middleton, WI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf7a6ec5c64fa3d9cbbeb1) |
-| **Supermicro** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6adc8a7246a8cabdc1ff77bc) |
-| **Rivian** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6adc8a7246a8cabdc1ff77bc) |
-| **Qualcomm** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6adc8a7246a8cabdc1ff77bc) |
-| **Barton & Loguidice** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6adc8a7246a8cabdc1ff77bc) |
 | **CACI International Inc** | Linux Systems Engineer | High Point, NC | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6acfdd4ffe7a9bd5a6b9a55f) |
 | **SpaceX** | Software Engineer - Linux Kernel - Starlink | Redmond, WA | Entry-level job | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852114002) |
 | ↳ | Software Engineer, Linux Kernel - Linux Kernel | Bellevue, WA | Entry-level job | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852121002) |

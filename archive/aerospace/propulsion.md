@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-119 postings from 90 to 180 days ago. Many of these have closed.
+108 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RTX** | Mechanical Engineer I – Energetics & Propulsion (Onsite) | Tucson, AZ | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbf606b23c6fb2b81a4200) |
 | **Sierra Space** | Propulsion Engineer I | Madison, WI | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a4fcd2f4649561ec08aeffd) |
 | **The Aerospace Corporation** | 2027 Propulsion Engineering Graduate Intern | El Segundo, CA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6e378ba1c25652c610820) |
 | **Northrop Grumman** | 2027 Associate Propulsion Engineer - Palm Beach Gardens FL | Palm Beach Gardens, FL | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab5e1f0634ec6aa7c0d170e) |
@@ -52,15 +53,7 @@
 | **Lockheed Martin** | Mechanical Propulsion Engineer Associate-Entry Level | Englewood, CO | Entry-level job | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a919a81a27a2d3c98488d0e) |
 | **SpaceX** | Propulsion Engineer, Combustion Devices Manufacturing (Raptor) | Hawthorne, CA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/69e30e1d3ce36005badc04a4) |
 | **Pyka** | Propulsion Mechanical Engineer (Combustion) - Dropship | Alameda, CA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a4456e665e80d3c99f2c67a) |
-| **Shaw Construction** | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fa3808b1fc847fc1aeed05) |
-| **Jacobs** | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fa3808b1fc847fc1aeed05) |
-| ↳ | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a51e6958d7d3e6cf1cc48c5) |
-| **Industrial Electric Mfg. (IEM)** | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a51e6958d7d3e6cf1cc48c5) |
-| **ByteDance** | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a51e6958d7d3e6cf1cc48c5) |
-| ↳ | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fa3808b1fc847fc1aeed05) |
 | **Brunswick Corporation** | Engineer - Drives & Propulsion Systems | Oshkosh, WI | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fbef453160b250eb1ba67c) |
-| **Applied Materials** | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a51e6958d7d3e6cf1cc48c5) |
-| ↳ | Propulsion Engineer (Raptor Final Assembly & Tube Shop) | Hawthorne, CA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fa3808b1fc847fc1aeed05) |
 | **Quest Defense** | Mechanical Design Engineer- Gas Turbine Programs | Cincinnati, OH | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a678e845d2a117fb9cec0b5) |
 | **HX5, LLC** | Electrified Aircraft Propulsion Documentation Intern | Brook Park, OH | Internship | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a7902a6bb6ca93ae5616a6a) |
 | **Northrop Grumman** | Associate Engineer Propulsion | Palm Beach Gardens, FL | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a84bedfe459fa3baa860709) |
@@ -121,7 +114,3 @@
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
 | ↳ | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
 | **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
-| **The Aerospace Corporation** | 2026 Propulsion Engineer | El Segundo, CA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a440283ef17a815538a28cc) |
-| ↳ | 2026 Propulsion Engineer | El Segundo, CA of America | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a440283ef17a815538a28cc) |
-| **Sierra Space** | Propulsion Engineer I | Madison, WI, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a461e170dd56c76cc2f624c) |
-| **Pyka** | Propulsion Mechanical Engineer (Combustion) - Dropship | Alameda, CA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4456e665e80d3c99f2c67a) |

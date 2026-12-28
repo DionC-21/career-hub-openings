@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-176 postings from the last 90 days, newest first. Updated 2026-12-26.
+156 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GE Vernova** | GE Vernova Nuclear LOCA & Containment Engineer | Wilmington, NC | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aeb697d65311d97105b850d) |
 | **Jacobs** | Piping Design Intern - Summer 2027 | Tempe, AZ | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135c388871bada0e282222) |
 | ↳ | Piping Design Intern - Summer 2027 | Moon, Pennsylvania | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135c0377e3753873e1e081) |
 | ↳ | Piping Design Intern - Summer 2027 | Portland, OR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1359ca19a2251d9057ceaa) |
@@ -13,15 +14,10 @@
 | **General Atomics** | Intern - Nuclear Engineering | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a0ca4b80cc2b409d8694f) |
 | **Antares** | Nuclear Engineering Intern (MS/PhD) - Summer 2027 | Torrance, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b120c4ccb4e76ecee63db29) |
 | **Worley** | Piping Designer Level I | Long Beach, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af4386ed47c7d8d2400755b) |
-| **Vir Biotechnology, Inc.** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **Starpath** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **Qualcomm** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **Longshot Space Technologies Corporation** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
 | **Kiewit** | Piping Engineer Intern (Summer 2027) - Kiewit OGC Engineering | Houston, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1fb572e8907145b65b4083) |
 | **General Atomics Aeronautical Systems** | Intern - Nuclear Engineering | San Diego, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a99ab44ad752e2ad550115b) |
 | **Boom Supersonic** | Turbine Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a6d063c5c54bc4752cf0a94) |
 | ↳ | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **ALTEN Technology USA** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
 | **Tetra Tech** | Piping Designer Jr. | Arvada, CO | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b1b24df4bab701e690cc045) |
 | **GE Vernova** | MRP - Turbine Assembly | Greenville, SC | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2af9130f76006e96e0e3f6) |
 | **Valar Atomics** | Nuclear Engineer/Analyst - Graduate | Torrance, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b174c2cd3076a5cf9a9b825) |
@@ -55,7 +51,6 @@
 | **GE Vernova** | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
 | ↳ | GE Vernova Product Definition Engineer - Gas Turbine Systems | Greenville, South Carolina | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab32f831e4847ddae91889b) |
 | ↳ | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
-| ↳ | GE Vernova Nuclear LOCA & Containment Engineer | Wilmington, NC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aeb697d65311d97105b850d) |
 | **Jacobs** | Piping Engineering Intern - Summer 2027 | Tempe, AZ | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b135c3a1d0a5ca530b43502) |
 | ↳ | Piping Design Intern - Summer 2027 | Houston, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b135c1d8871bada0e28221a) |
 | ↳ | Piping Engineering Intern - Summer 2027 | Moon, Pennsylvania | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b135c0ab9c61e97cf3cf997) |
@@ -86,18 +81,9 @@
 | **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineer Internship | San Leandro, CA | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
 | **McDermott International, Ltd** | Piping Engineer | Plainfield, IL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb0f757f9ead6668e9dd98) |
 | **PPL Corporation** | Nuclear Engineering Intern | Lexington, KY 40507 | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6abf74874ac55253f5d64f86) |
-| **Walter P Moore** | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
-| ↳ | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
 | **VertoTech** | Nuclear Engineer Intern | El Segundo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af777ac82422864006458e6) |
-| **SAMCO Technologies** | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
 | **Pacific Gas and Electric Company** | Power Generation Project Engineer, Associate (Mechanical) | Angels Camp, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af601b1f10ae27369e15a2c) |
-| **New York State Office of Mental Health** | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
-| ↳ | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
-| **NYS Department of Transportation** | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
-| **Giant Eagle, Inc.** | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
-| ↳ | Nuclear Field Engineering Program | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6acea7c670e50ec1b37f1359) |
 | **GE Vernova** | GE Vernova Wind Mechanical Engineer | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa3f4231d92e2d05d11279a) |
-| **Federal Signal Corporation** | GE Vernova Nuclear Engineer - Stability Analysis 1 | Wilmington, NC | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb698aa0b134121d99a69c) |
 | **Antares** | Nuclear Engineering Intern - Summer 2027 | Torrance, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa40391c1928370a285c0b4) |
 | **Stantec** | Junior Mechanical Piping Technologist / Designer | Bakersfield, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af5f99f79862a378dcef5c2) |
 | **NuScale Power** | Mechanical Engineer 1 (NSSS Piping & Integration Pipe Stress) | Corvallis, Oregon | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af63844a4a5218a07e8464a) |
@@ -118,7 +104,6 @@
 | **Kyndrix** | Nuclear Engineer Intern | El Segundo, CA | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9bef62b0b1eb5805b4017) |
 | ↳ | Nuclear Engineer Intern – Summer 2027 | El Segundo, CA | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea8e4c913589212b1f7e45) |
 | **General Matter** | Nuclear Engineer (New Grad) | Los Angeles, CA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6a97080b246d697dcee02f87) |
-| **BAE Systems** | Intern - Power Generation Engineering Job Details / Career finder | Oak Creek, WI | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea7fe14f991d64376ce75c) |
 | **Arizona Public Service - APS** | Palo Verde Engineering Summer Internship (Nuclear Engineer) Job Details / APS | Tonopah, AZ | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8fba5fb2cd420ace6afde) |
 | **Ameren** | Turbine Engineer - Electrical | St. Louis, MO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae919b2777c336eb6d69a2e) |
 | **Savannah River Mission Completion** | 2027 Summer Intern-Chemical, Biochemical, or Nuclear Engineering | Aiken, SC | Internship | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae7eed86c51033758f3de23) |
@@ -177,8 +162,3 @@
 | **Dominion Energy** | Nuclear Intern - Engineering Mechanics | Glen Allen, VA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abad1117220f52e62ae8611) |
 | **Westinghouse Electric Company** | Nuclear Reactor Engineer (early career) | Etna, PA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd77e44ac55253f5d5d939) |
 | **TalentSphere Global** | Nuclear engineer intern | Los Angeles, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbc0f67119e56191ce90d1) |
-| **Xcel Energy** | Nuclear Reactor Engineer Intern - MN | Welch, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e544027c94c3d5a1cc3c1) |
-| ↳ | Prairie Island Nuclear Engineering Intern - MN | Welch, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e54d9a7ba386c5d671c42) |
-| **RTX** | Pump Engineering Co-op (Summer/Fall 2027) | Rockford, IL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaae301acb8fc6f09c0ef7) |
-| **Dynareon** | Nuclear Engineer Intern | El Segundo, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb21b63db4ca81fc7c6e0b) |
-| **Dominion Energy** | Intern - Power Generation Engineering (Virginia City Hybrid Center) | St. Paul, VA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab30ac71508734c1530d860) |

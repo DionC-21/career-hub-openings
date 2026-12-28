@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-61 postings from 90 to 180 days ago. Many of these have closed.
+58 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Dynamics Mission Systems** | EE /Computer Engineer internship | Manassas, VA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abacdbc7220f52e62ae84cf) |
 | **Barrios** | Data and Computer Engineering/Computer Science Intern | Houston, TX | Internship | 2026-09-25 | [Apply](https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer (Electrical and/or Computer Engineer) Transmission & Distribution - Network, Integration, & Automation (Morristown) | Morristown, NJ | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2a37a30340229a322e990) |
 | **KBR, Inc.** | JR Electrical & Computer Engineer | Chantilly, VA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6a9099e57c32860d14cfa592) |
@@ -45,9 +46,6 @@
 | **Arizona Public Service - APS** | Palo Verde Engineering Summer Internship (Electrical/Computer Engineer) | Tonopah, AZ | Internship | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a892350d34f700f87fcb29f) |
 | **MGM Resorts International** | Computer Engineer - Park MGM | Pensacola, FL | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a8580c474e02153f14573df) |
 | **CACI International Inc** | Computer Engineer | King George, VA, US | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a2d3c5ffc0644749054c00b) |
-| **SpaceX** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Spring 2027 | Dayton, OH | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a8279fd9b859b227766a0a5) |
-| **North Carolina Department of Agriculture and Consumer Services** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Spring 2027 | Dayton, OH | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a8279fd9b859b227766a0a5) |
-| **Blackwell Earthmoving Limited** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Spring 2027 | Dayton, OH | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a8279fd9b859b227766a0a5) |
 | **Georgia Tech Research Institute** | ECE Intern - Fall 2026 - ICL | Atlanta, GA | Internship | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7e738319ce4e6e9d93363d) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical or Computer Engineer - Transmission and Distribution - Network, Integration, & Automation (Morristown) | US-NJ-Morristown | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a57f01168d16a30e24109fd) |
 | **KBR Careers** | Junior Computer Engineer | Beavercreek, OH | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7a651567a1ad0bc53d330b) |
@@ -66,4 +64,3 @@
 | **Penn State University** | Computer Engineer | Penn State University Park of America | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
 | **Pennsylvania State University** | Computer Engineer | State College, PA | Entry-level job | 2026-07-04 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Computer-Engineer_REQ_0000077378-2) |
 | **Penn State University** | Computer Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
-| **Woods Hole Oceanographic Institution** | Electrical/Computer Engineer I/II | Woods Hole, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/69fb3b0c38179b6f1ae76cd0) |

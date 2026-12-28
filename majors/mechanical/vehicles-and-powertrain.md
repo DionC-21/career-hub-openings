@@ -2,13 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-151 postings from the last 90 days, newest first. Updated 2026-12-26.
+148 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Varda Space Industries** | Vehicle Integration & Test Internship - Spring 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a760cd37b3417772ade666d) |
 | ↳ | Vehicle Integration & Test Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
-| **Slayden Constructors Inc.** | Vehicle Integration & Test Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
 | **Hatch** | Rail Vehicle Engineering Intern Job Details / Hatch | Brooklyn, NY | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b15238e741fcdbeaa4729eb) |
 | **STV** | Junior Vehicle Engineering Specialist | Baltimore, MD | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2af34a2c400b47be4a47b0) |
 | **John Deere** | Powertrain Engineer | Dubuque, IA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0f1abf8da39f9dd1b960d7) |
@@ -155,5 +154,3 @@
 | **RTX** | Engine Design & Systems Integration Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef3174ac55253f5d63ab2) |
 | **Varda Space Industries** | Vehicle Integration & Test Internship - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
 | **Rivian** | Early Career - Validation Engineer, Powertrain | Plymouth, MI | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a985f0dc8ed473c5c763b18) |
-| **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a8ca8062f736c304f2a7110) |
-| **MechNova** | Vehicle Integration & Test Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20d5ee0b348be729dcb8) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-43 postings from the last 90 days, newest first. Updated 2026-12-26.
+41 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -46,6 +46,4 @@
 | **Clearwater Paper Corporation** | Process Control Engineer | Lewiston, ID | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6aaa028509ae03adcace0b12) |
 | **Regeneron** | Process Controls and Validation Engineer | Temple | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acef533ba99f15ef412764b) |
 | **Tate & Lyle** | Process Controls Engineer | Okmulgee, OK | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a51be2b57513b72e0c6717d) |
-| **Mindrift Data Annotation Projects** | Engineer, Advanced Process Controls Job Details / Corning | Painted Post, NY | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3a0b08ff3fb9b3bc81611) |
 | **Cleveland-Cliffs** | Process Control Engineering Co-Op | Middletown, OH | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa45845422289703bd66413) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Process Controls Engineer Intern | St. James, LA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a8773f2d34f700f87fc58eb) |

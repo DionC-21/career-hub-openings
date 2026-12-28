@@ -2,12 +2,22 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-618 postings from the last 90 days, newest first. Updated 2026-12-26.
+623 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Oceaneering** | Electrical Engineer 1 | Houston, TX | Entry-level job | 2026-12-28 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218) |
+| **Toyota Automated Logistics** | Software Developer | Noblesville, IN | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
+| **Simmonds Precision Products** | Software Engineer Co-op | Vergennes, VT | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406) |
+| **Lockheed Martin** | Software Engineer Early Career - Space | Sunnyvale, CA | Entry-level job | 2026-12-27 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006) |
+| **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Entry-level job | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1) |
+| **HORIBA** | Technical Intern | United States | Internship | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
+| **Data Device Corporation** | Software Engineer Intern - Software | Poway, CA | Internship | 2026-12-27 | [Apply](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
+| ↳ | Electrical Engineer Intern | Poway, CA | Internship | 2026-12-27 | [Apply](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) |
+| **Advantest** | Electrical Engineer Intern | San Jose, CA | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) |
+| ↳ | Entry-Level Application Engineer - Semiconductor Test | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100) |
 | **Teradyne** | Test Engineer Co-op | North Reading, MA | Internship | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) |
 | ↳ | Factory Applications Engineer New Grad | North Reading, MA | Entry-level job | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1459187400/?ats=successfactors) |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | Internship | 2026-12-26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors) |
@@ -51,6 +61,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Entry-level job | 2026-12-26 | [Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors) |
 | **Design Ready Controls** | Test and Automation Intern | Brooklyn Park, MN | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) |
 | **DZYNE Technologies** | Electrical Engineering Intern | Irvine, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272) |
+| **Brewer Science** | Electro-Mechanical Systems Intern | Strafford, MO | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) |
 | **Babcock International Group** | Electronic and Communication Engineering Apprentice | Bristol, UK | Internship | 2026-12-26 | [Apply](https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors) |
 | **Ayar Labs** | Photonics Design Intern - Advanced Filter Design | San Jose, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a) |
 | ↳ | Photonics Design Intern - Multiphysics Design | San Jose, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004) |
@@ -620,9 +631,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Intel** | Foundry Advanced Device Development Engineer | Hillsboro, OR | Entry-level job | 2026-09-29 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Advanced--Device-Development-Engineer_JR0287391) |
 | **GlobalFoundries** | Device Compact Modeling Engineer | Malta, NY | Entry-level job | 2026-09-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318) |
 | **Garmin** | Software Engineering Intern | Boulder, CO | Internship | 2026-09-29 | [Apply](https://careers.garmin.com/jobs/20255?icims=1) |
-| **Western Digital** | Development Engineer Co-op Intern | Rochester, MN | Internship | 2026-09-28 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
-| **Skyworks** | Power Amplifier Design Co-op | Irvine, CA | Internship | 2026-09-28 | [Apply](https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-Design-Co-Op-(June-December-20270-CA-92617/1434623700/?ats=successfactors) |
-| ↳ | Characterization Engineer Co-op | Thousand Oaks, CA | Internship | 2026-09-28 | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600/?ats=successfactors) |
-| **L3Harris Technologies** | Software Engineer Intern | Clinton, MD; Clifton, NJ | Internship | 2026-09-28 | [Apply](https://jobs.l3harris.com/job/Clifton-Software-Engineering-Intern-NJ-07014/1413358200/?ats=successfactors) |
-| **Cummins** | Electronic Systems Intern | Columbus, IN | Internship | 2026-09-28 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437302) |
-| **GlobalFoundries** | Device Engineer - ULP CMOS | Malta, NY | Entry-level job | 2026-09-27 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) |

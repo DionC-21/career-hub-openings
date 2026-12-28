@@ -2,18 +2,31 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-585 postings from the last 90 days, newest first. Updated 2026-12-26.
+574 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **WSP in the U.S.** | Geotechnical Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b21ee7a3313803f205823a4) |
-| ↳ | Geotechnical Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa537e282e82a31997bccc5) |
-| ↳ | Geotechnical Engineering Intern- Summer 2027 | Saint Louis, Missouri | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ac417358ff3fb9b3bc8403d) |
-| ↳ | Geotechnical Engineering Intern - Summer 2027 | Elko, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af4ba27cbd2ee75d155ca79) |
-| ↳ | Geotechnical Engineering Intern - Summer 2027 | Reno, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af4ba24cbd2ee75d155ca76) |
-| ↳ | Geotechnical Engineering Intern- Summer 2027 | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afca4ede0cdcfc91142e4eb) |
-| ↳ | Geotechnical Engineering Intern- Summer 2027 | Baltimore, MD | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b295946b389ac6326acc619) |
-| ↳ | Early Career Civil/Geotechnical Engineer | Madison, WI | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afd1a4556aa9772e7d56ca6) |
+| **WSP in the U.S.** | Geotechnical Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21ee7a3313803f205823a4) |
+| ↳ | Geotechnical Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b11c8e81ea92104b5f85941) |
+| ↳ | Geotechnical Engineering Intern- Summer 2027 | Saint Louis, Missouri | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac417358ff3fb9b3bc8403d) |
+| ↳ | Geotechnical Engineering Intern - Summer 2027 | Elko, NV | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af4ba27cbd2ee75d155ca79) |
+| ↳ | Geotechnical Engineering Intern - Summer 2027 | Reno, NV | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af4ba24cbd2ee75d155ca76) |
+| ↳ | Geotechnical Engineering Intern- Summer 2027 | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afca4ede0cdcfc91142e4eb) |
+| ↳ | Geotechnical Engineering Intern- Summer 2027 | Baltimore, MD | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b295946b389ac6326acc619) |
+| **Novo Nordisk** | Geotechnical Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e885a1c613142a3b5bff) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Salt Lake City, UT | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa8247a654b2a9424cfaf4f) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Denver, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa824692ed333b4ea5cd8cb) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Jacksonville, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa183f13272060a8e3f0171) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Arlington, VA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c8aa28e24cb38513c3b1) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Orlando, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9d1f709ae03adcacdf836) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Cleveland, OH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9ae0010b1cd4f41606f64) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Pittsburgh, PA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c6a9eff87f571fc9b763) |
+| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Fort Lauderdale, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada6e393a69033df2258da7) |
+| ↳ | Entry-Level Geotechnical Engineer | Syracuse, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a5b6d8f63a8f619507cb2e0) |
+| ↳ | Entry-Level Geotechnical Engineer | Parsippany, NJ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af82ada86a9b19681af800f) |
+| **Haley & Aldrich** | Staff Geotechnical Engineer 1 | Parsippany, NJ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af7522541166cab7564a2eb) |
+| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
+| **WSP in the U.S.** | Early Career Civil/Geotechnical Engineer | Madison, WI | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afd1a4556aa9772e7d56ca6) |
 | **Terracon** | Geotechnical Field Engineer | Earth City, MO | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd3e87d9621c5b2838adb8) |
 | **STV** | Geotechnical Engineering Specialist | Glasgow, KY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af6385579862a378dcf1e2e) |
 | **Mott MacDonald** | Graduate Geotechnical Engineer- 2027 Job Details / Mott MacDonald | Los Angeles, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b139ad9b9c61e97cf3d08de) |
@@ -22,7 +35,6 @@
 | **Braun Intertec Corporation** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Bismarck) | Bismarck, ND | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0848d500b01124c779930) |
 | **Black & Veatch** | Civil Engineer Intern - Geotech Job Details / Black & Veatch Family of Companies | Overland Park, KS | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afb7085c96cba79575bef52) |
 | **Benesch** | Geotechnical Engineering Internship | Lincoln, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad97bcdb0725dc268ddcc7a) |
-| **Novo Nordisk** | Geotechnical Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2df421c470f06583e49e8e) |
 | **Mott MacDonald** | Geotechnical Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af7eed234e2d29dcb7527c4) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Denver, CO | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad9df33e4b94611ab8575b9) |
 | ↳ | Entry-Level Geotechnical Engineer | White Plains, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad9df554c3adc437cec7c66) |
@@ -56,10 +68,8 @@
 | ↳ | Geotechnical Intern | North Charleston, SC | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6ae0fdcf829a3bada15f961b) |
 | **Stantec** | Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2a804b90afa188b0bcc22e) |
 | **SanCrest** | Construction Materials Testing Intern | Catskill, NY | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ab6240f76006e96e0be62) |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Syracuse, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a5b6d8f63a8f619507cb2e0) |
-| ↳ | Entry Level-Geotechnical Engineer | New York, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a4e3d2a9469c0662034aa14) |
+| **Langan Engineering & Environmental Services** | Entry Level-Geotechnical Engineer | New York, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a4e3d2a9469c0662034aa14) |
 | ↳ | Entry-Level Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6aa1bc1cef23570cae245d32) |
-| ↳ | Entry-Level Geotechnical Engineer | Parsippany, NJ | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a5315bdd007ee02d95fa317) |
 | ↳ | Entry-Level Geotechnical Engineer | Chicago, IL | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a5d2928686b4755d1e1d156) |
 | ↳ | Entry-Level Geotechnical Engineer | Sacramento, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6aa1bc2d2f936e4a53dadaff) |
 | ↳ | Entry-Level Geotechnical Engineer | Boston, MA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b298e4314df4cb6e63d20be) |
@@ -201,7 +211,6 @@
 | ↳ | Entry-Level Geotechnical Engineer (EIT) | Springfield, MO | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6aff14bbc1c02a9acd80849d) |
 | **WSP in the U.S.** | Associate Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6aa9c6b410b1cd4f41607cfe) |
 | ↳ | Associate Consultant, Geotechnical Engineering | San Francisco, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6aff650ab88323bd981be976) |
-| **Tutor Perini Corporation** | Geotechnical Engineer | Newark, NJ | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a79f01b9ee17f276dbf0414) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Geotechnical Engineering | New York, NY | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c1fa249b4975ff6bdd347) |
 | **Terracon** | Materials Testing Technician I | Colorado Springs, CO | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c68da49b4975ff6bdeb58) |
 | **Simpson Gumpertz & Heger (SGH)** | Entry-Level Engineer, Geotechnical | Waltham, MA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c214b90b92e4d0cd55e5b) |
@@ -258,7 +267,6 @@
 | **Geosyntec Consultants** | Geotechnical Engineering Intern | Chattanooga, TN | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b170bcbbacfefb9f725bbe8) |
 | **Gannett Fleming** | Entry Level Geotechnical Engineer | East Brunswick, NJ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b173095bacfefb9f725d4e6) |
 | **GFT** | Entry Level Geotechnical Engineer | Mechanicsburg, PA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ae3bba7d45dc30fb7d2c316) |
-| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
 | **Terracon** | Construction Materials Testing (CMT) Intern | Auburn, AL | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b062eb5460ce5352ae3ee4d) |
 | ↳ | Construction Materials Testing Intern | Morgantown, WV | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b12fb6164a918e3999f7036) |
 | ↳ | Construction Materials Testing Intern | Pittsburgh, PA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b12fb2d593d8542eff52e0f) |
@@ -271,18 +279,8 @@
 | ↳ | Staff Geotechnical Engineer | North Charleston, SC | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a8de80d25fc4e7ae3dbe8f2) |
 | ↳ | Staff Geotechnical Engineers | Seattle, WA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b12f4481d0a5ca530b3f1c4) |
 | **Braun Intertec Corporation** | 2027 Geotechnical Engineering Internship | Bloomington, MN | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6adbb0185dc7953215a33fa2) |
-| **Amazon** | Geotechnical Field Engineer | Somerset, NJ | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ae27344829a3bada1605274) |
 | **UES** | Geotechnical Staff Engineer | Charleston, SC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b118a5b1ea92104b5f820ac) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Salt Lake City, UT | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa8247a654b2a9424cfaf4f) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Denver, CO | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa824692ed333b4ea5cd8cb) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Jacksonville, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa183f13272060a8e3f0171) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Philadelphia, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac56430064da25272e16c2d) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Arlington, VA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa9c8aa28e24cb38513c3b1) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Orlando, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa9d1f709ae03adcacdf836) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Cleveland, OH | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa9ae0010b1cd4f41606f64) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Pittsburgh, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa9c6a9eff87f571fc9b763) |
-| ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Fort Lauderdale, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ada6e393a69033df2258da7) |
-| **Haley & Aldrich** | Staff Geotechnical Engineer 1 | Parsippany, NJ | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7522541166cab7564a2eb) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Philadelphia, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac56430064da25272e16c2d) |
 | **Whitestone Associates, Inc.** | Geotechnical Intern | Rocky Hill, CT | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa37f4a626f9945308b0fe7) |
 | ↳ | Geotechnical Engineer | Allentown, PA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ac955596355f8776ff18a40) |
 | **Tectonic Engineering Consultants, Geologists & Land Surveyors, D.P.C.** | Geotechnical Geologist / Engineer (Entry Level) | Jersey City, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b005ed5d1fe3bc162e3b0ea) |
@@ -379,7 +377,6 @@
 | **WSP in the U.S.** | Geotechnical Engineering Intern - Summer 2027 | Anchorage, AK | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6ac41777d9621c5b2839f9fc) |
 | **State of Indiana** | Seasonal Geotechnical Engineering Assistant | Indianapolis, IN | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af5e803323c531f31e2dd91) |
 | **Gannett Fleming** | Intern - Geotechnical Engineering | Mechanicsburg, PA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afcc797e0cdcfc91142fab4) |
-| **The University of Texas at Austin** | Graduate Geotechnical Engineer (Available 2027) | New York, NY | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afaf4607f9ead6668e9d471) |
 | **TTL, Inc.** | Field Geologist / Geotechnical Engineer | Tuscaloosa, AL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6af738d78242286400642d45) |
 | **Olsson** | Student Internship - Construction Materials Testing | La Vista, NE | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb8caf06c0aac84dd96f16) |
 | ↳ | Student Internship - Construction Materials Testing | Lincoln, NE | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb8cabc96cba79575c02dc) |
@@ -401,10 +398,6 @@
 | ↳ | Entry Level Geotechnical Engineer | Pittsburgh, PA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6aeb71f4a0b134121d99aba3) |
 | **GEI Consultants, Inc.** | Geotechnical Staff Professional | Wakefield, MA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af4e6953a9a26aee70a1709) |
 | **Certerra RMA Group** | Geotech Field Engineer | Flagstaff, AZ | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af4b1571b2c5dcbbcd635d1) |
-| **PsiQuantum** | Entry-Level (Staff) Geotechnical Engineer | Seattle, Washington | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a95f650c8763a3a87ffd7ed) |
-| ↳ | Entry-Level (Staff) Geotechnical Engineer | Wilmington, NC | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a95fe71c8763a3a87ffdb60) |
-| ↳ | Entry-Level (Staff) Geotechnical Engineer | Chadds Ford, PA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a95fe77f28891320e85f8a6) |
-| ↳ | Entry-Level (Staff) Geotechnical Engineer | Glen Allen, VA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a96f84b246d697dcee0247b) |
 | **Mott MacDonald** | Geotechnical Engineer Job Details / Mott MacDonald | New York, NY, US | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a2a2467d3ec8317fe141eb9) |
 | **Advanced Infrastructure Design, Inc. (AID)** | Materials Testing Technicians | 1 Crossroads Drive, Hamilton, NJ, US | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6a0caa800411d7417a1bafbe) |
 | ↳ | Materials Testing Technicians | 1 Crossroads Drive, Hamilton, NJ 08691 | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/698d88f70f6f7e7a2ce9732d) |
@@ -415,7 +408,6 @@
 | **Jacobs** | Geotechnical Engineering Intern - Summer 2027 | Milwaukee, WI | Internship | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6a7e51d9e51a1e18a240d3eb) |
 | **Shannon & Wilson** | Geotechnical Engineer (Entry-Level) | Seattle, WA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aef60c7676e3f91d326bec2) |
 | **Intertek** | Geotechnical Laboratory Technician Internship | Fort Lauderdale, FL | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6ad2be08810010ec72f59bb2) |
-| **Celestica** | Geotechnical Engineering Internship - 2027 Job Details / Mott MacDonald | New York, NY | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefcacf676e3f91d326de2a) |
 | **Barr Engineering Co.** | Internship – Geotechnical Engineer – 6 Month (Hybrid) | Minneapolis, MN | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6a99e144040e5c3d075998ad) |
 | ↳ | Internship – Geotechnical Engineer (Hybrid) | Minneapolis, MN | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6a9ae94ffe45b8490f604d73) |
 | **Virgina Dept Of Transporation** | 23922 - Engineer Geotechnical | Salem, VA | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee36bcc7498922fe0ca4d4) |
@@ -579,8 +571,6 @@
 | **Terracon** | Geotechnical Field Engineer Spring 2027 | Plymouth, MN | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6abff1760e027c0f3b39ee07) |
 | **WSP in the U.S.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa4e45ba77a53f5a156e82e) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | San Francisco, CA | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa1bc2d2f936e4a53dadaff) |
-| **Entegris** | Entry-Level Geotechnical Engineer | Denver, CO | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a4e3d220ea38951a6ff2745) |
-| ↳ | Entry-Level Geotechnical Engineer | New York, NY | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a4e3d2a9469c0662034aa14) |
 | **WSP** | Early Career Geotechnical Engineer | Las Cruces, NM | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef5b08ff3fb9b3bc76ceb) |
 | **Maine Department of Transportation** | Assistant Transportation Engineer - Geotechnical | Augusta, ME | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac00de38ff3fb9b3bc7a63c) |
 | **ECS Group of Companies** | Geotechnical Internship (Level 2) | West Chester, OH | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a74d6bbb17cba5690357cc9) |
@@ -590,4 +580,3 @@
 | **Barr Engineering Co.** | Geotechnical Engineer – Entry Level (Hybrid) | Bismarck, ND | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a675b11872eb74f9ead8b39) |
 | **AngloGold Ashanti** | Geotechnical Engineering Intern | Las Vegas, NV | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a9e7450dacf777321a91daa) |
 | **Advanced Infrastructure Design, Inc. (AID)** | Civil Engineer Pavement and Geotechnical Engineering | 1 Crossroads Drive, Hamilton, NJ, US | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a4407cc0153061b8b3defc2) |
-| **Mott MacDonald** | Graduate Geotechnical Engineer- 2027 Job Details / Mott MacDonald | San Jose, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9eb4dbf6ea002358296618) |

@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-136 postings from 90 to 180 days ago. Many of these have closed.
+135 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wolverine Trading** | Quantitative Developer - Options Market Making | Chicago, IL | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa843fd2ed333b4ea5ce55f) |
+| **IBM** | Quantum Information Software Intern 2027 | San Jose, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadb751acb8fc6f09c1f56) |
+| **Five Rings** | Summer Intern 2027 - Quantitative Researcher (PhD) | New York, NY | Research | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a567bb6efb06a45240d60f2) |
+| **QuEra Computing** | Quantum Error Correction Research Intern | Boston, MA | Research | 2026-09-27 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435899008) |
+| **IMC Trading** | Graduate Quantitative Trader | Chicago, IL | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a4556fa3dbab558e29a0f32) |
+| **Booz Allen Hamilton** | University, Quantum Research Professional | Washington, DC | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad47c1acb8fc6f09c1cbe) |
 | **Winton** | Quantitative Developer - Fundamental Commodities | London, UK | Entry-level job | 2026-09-25 | [Apply](https://job-boards.eu.greenhouse.io/winton/jobs/4986765101) |
 | **Voloridge** | Quantitative Trading Intern | Jupiter, FL | Internship | 2026-09-24 | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009) |
 | ↳ | Quantitative Developer Grad | Jupiter, FL | Entry-level job | 2026-09-24 | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009) |
@@ -101,7 +107,6 @@
 | **Voloridge** | Quantitative Research Intern | Jupiter, FL | Research | 2026-07-14 | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) |
 | **Trexquant** | Quantitative Researcher | Stamford, CT; NYC | Research | 2026-07-14 | [Apply](https://apply.workable.com/trexquant/j/974C6CE712/apply) |
 | **Five Rings Capital** | Quantitative Trader - Quantitative Trader | London, UK | Entry-level job | 2026-07-14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008) |
-| **Five Rings** | Summer Intern 2027 - Quantitative Trader | New York, NY | Internship | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a5677f2e9b77f668bd6385f) |
 | **DV Trading LLC** | Quantitative Developer (DV Equities) | New York, NY | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a5715d2efb06a45240d91ef) |
 | **Susquehanna International Group** | Quantitative Strategy Developer Internship: Summer 2027 | Bala Cynwyd (Philadelphia Area), PA | Internship | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a54b00ca79e4e4bbb37299e) |
 | **Old Mission** | Quantitative Trader New Grad | London, UK | Entry-level job | 2026-07-13 | [Apply](https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d/application?embed=true) |
@@ -136,9 +141,3 @@
 | ↳ | Quantitative Researcher PhD Intern | London, UK | Research | 2026-07-01 | [Apply](https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-intern-europe/) |
 | ↳ | Quantitative Research Engineer Intern | Miami, FL; NYC | Research | 2026-07-01 | [Apply](https://www.citadelsecurities.com/careers/details/quantitative-research-engineer-phd-intern-us/) |
 | **Citadel** | Quantitative Research Engineer Intern | Greenwich, CT; Houston, TX; Miami, FL; NYC | Research | 2026-07-01 | [Apply](https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-us/) |
-| **Susquehanna International Group (SIG)** | Quantitative Research Intern | Philadelphia, PA; NYC | Research | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/10818/job?mobile=true&needsRedirect=false) |
-| ↳ | Quantitative Systematic Trading Intern | Philadelphia, PA; NYC | Internship | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false) |
-| ↳ | Quantitative Systematic Trading Intern - PhD | Philadelphia, PA; NYC | Internship | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/10822/job?mobile=true&needsRedirect=false) |
-| ↳ | Quantitative Systematic Trader | Ardmore, PA | Entry-level job | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/11019/job?mobile=true&needsRedirect=false) |
-| ↳ | Quantitative Researcher | Ardmore, PA | Research | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/11016/job?mobile=true&needsRedirect=false) |
-| ↳ | Quantitative Researcher | Philadelphia, PA; NYC | Research | 2026-06-29 | [Apply](https://careers-sig.icims.com/jobs/11018/job?mobile=true&needsRedirect=false) |

@@ -2,23 +2,29 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,066 postings from the last 90 days, newest first. Updated 2026-12-26.
+848 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Thermo Fisher Scientific** | LCMS Field Service Engineer 1 | Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aeca135a9ea762a040907c8) |
+| **Solar Turbines** | 2027 - Entry Level Field Service Engineer | San Diego, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a94e99b360363009919a558) |
+| **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd857d064da25272dfe289) |
+| **Hitachi Energy** | Field Service Engineer - AIS | Mount Pleasant, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a84aaff58ded76ad8fe8ad1) |
+| **Emerson** | Early Career Field Service Engineer, Power & Water Solutions | Cranberry Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3d5ac8275e3a21175d5e2) |
+| ↳ | Early Career Field Service Engineer, Power & Water Solutions | Pittsburgh, PA 15146 | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3db14f3aa936e2cdae3f5) |
+| **Analog Devices** | Associate Equipment Engineer | Beaverton, OR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1196562334ce8f253bf276) |
 | **Mortenson** | Commissioning Engineer I | Lebanon, IN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a30340689f8f147d373420c) |
 | **Micron Technology** | New College Grad - Equipment Engineer | Manassas, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2f894e76ff64cd1eb491c0) |
 | **Marmon Foodservice Technologies** | Maintenance Engineering Intern | Mount Pleasant, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12e9c6593d8542eff521fe) |
 | **JD.COM** | Equipment Engineer | New Jersey | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd9f4dd9621c5b2838d405) |
 | **Hydromenta Systems** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fdbbb76ff64cd1eb499a8) |
-| **Hitachi Energy** | Field Service Engineer - AIS | Mount Pleasant, PA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a84aaff58ded76ad8fe8ad1) |
+| **Hitachi Energy** | Field Service Engineer - AIS | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7242441166cab75648578) |
 | **Entegris** | Equipment Engineering Intern | Billerica, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af36de2f6053e296fc7c7ea) |
 | ↳ | Equipment Engineering Intern | Rockrimmon, Colorado Springs, CO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5ed7779862a378dceef02) |
-| **Emerson** | Early Career Field Service Engineer, Power & Water Solutions | Cranberry Township, PA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3d5ac8275e3a21175d5e2) |
-| ↳ | Early Career Field Service Engineer, Power & Water Solutions | Pittsburgh, PA 15146 | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3db14f3aa936e2cdae3f5) |
 | **EAE USA** | Junior Field Service Engineer | Tucker, GA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af6f3e6e3d8d612bf41f68a) |
 | **Applied Materials** | Field Service Engineer | Boise, ID | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aea2091897466e69e31bd43) |
 | ↳ | Summer 2027 Field Service Engineer - New College Graduate Rotational Program - Bachelor's Degree (Multiple Locations) | Boise, ID | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b11db0a59467c9f3c097116) |
+| **Aeravox Dynamics** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b3038d976ff64cd1eb4a26f) |
 | **Thermo Fisher Scientific** | Field Service Engineer 1 - Columbus / Cincinnati OH | Ohio | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af54f81cbd2ee75d1560e1d) |
 | **TLC Engineering Solutions** | Summer 2027 Commissioning Intern | Orlando, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a9faf8fa7ba386c5d675a7a) |
 | **StructaLink Group** | Facilities Engineering Intern Role Application | Andover, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e8a10a1c613142a3b2024) |
@@ -27,7 +33,6 @@
 | **Hitachi Energy** | Field Service Engineer - AIS | Norwalk, CT | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af5d514323c531f31e2d258) |
 | **HNI Corporation** | Maintenance Engineer, Oak Laminate | Muscatine, IA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad7ca3be4b94611ab848c01) |
 | **Flint Hills Resources** | ELECTRICAL PLANT ENGINEER | Rosemount, MN | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af57a8fcbd2ee75d156140e) |
-| **Aeravox Dynamics** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e73e2a1c613142a3b1db4) |
 | **ASML** | Field Service Engineer - HMI | Chandler, AZ | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ac6c1698ff3fb9b3bc8ee4f) |
 | **Thermo Fisher Scientific** | Field Service Engineer | Michigan | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afc88496919d6792ef9ed31) |
 | ↳ | Field Service Engineer | Oregon | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2c163ac59bb841665fb598) |
@@ -92,7 +97,6 @@
 | **ASM** | Intern, Field Service Engineer | Hillsboro, OR | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6aed4eeec3da5933b813681c) |
 | **Urenco Global** | Project Engineer - Electrical or Mechanical | Eunice, NM | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ab320378254c44790e593a7) |
 | **Ultima Genomics** | Field Service Engineer I, Development Program | Fremont, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b24d7b4c828c070f4aa1421) |
-| **Thermo Fisher Scientific** | LCMS Field Service Engineer 1 | Massachusetts | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6aeca135a9ea762a040907c8) |
 | **Tesla** | Internship, Equipment Engineer, Implant, Terafab (Summer 2027) | Austin, TX | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b25d7a86b78cb6383708659) |
 | **TRC Companies, Inc.** | Testing and Commissioning Engineer | Dallas, TX | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6a8e431f4b1bf456469628d1) |
 | **Robertet Group** | Facilities Engineer | Piscataway, NJ | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ac808edfe8f33a85d4febb3) |
@@ -190,80 +194,17 @@
 | **BD** | Field Service Engineer - Bay Area, CA | San Diego, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b21d02f232bf49fe2e75e3c) |
 | **Agilent Technologies** | Field Service Engineer | Wood Dale, IL | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b10652c0e58d1ef57a425ad) |
 | **Abbott** | Field Service Engineer I - Baton Rouge, LA | Baton Rouge, LA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b229ad6714c4b0694cec792) |
-| **Wesco** | Field Service Engineer - Industrial Automation | Elgin, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5097f1a1669054d3a70) |
-| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IN | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5013e9ec7da8310ea94) |
-| ↳ | Field Service Engineer - Industrial Automation | Saint Paul, MN | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4fb3e9ec7da8310ea86) |
-| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
-| ↳ | Field Service Engineer - Industrial Automation | Henderson, NV | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec5f) |
-| ↳ | Field Service Engineer - Industrial Automation | Ogden, UT | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f33e9ec7da8310ea78) |
-| ↳ | Field Service Engineer - Industrial Automation | Houston, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec61) |
-| ↳ | Field Service Engineer - Industrial Automation | Plano, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f23313803f20581799) |
 | **Veolia / Water Tech** | Instrumentation & Equipment Engineering Intern | Cary, NC | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b212b523313803f2057b126) |
 | **TSMC** | Equipment Engineer-Thin Film-CVD | Camas, WA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21e13c3313803f20581f34) |
 | **StructaLink Group** | Facilities Engineering Internship | Andover, MA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2151f97f1a1669054ce13f) |
 | **Seagate Technology** | Semiconductor Equipment Engineering Summer Intern | Bloomington, MN | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21caba7f1a1669054d357e) |
 | **Samsung Semiconductor** | Diffusion Equipment Engineer - All Shifts | Taylor, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6a51f68f02522b5b722ed7c3) |
-| **RBC Bearings** | Field Service Engineer - Industrial Automation | Barrington, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5091622c669628fec82) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakewood, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d509232bf49fe2e75fb7) |
-| ↳ | Field Service Engineer - Industrial Automation | Golden, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d501f16ddea9fb4c31da) |
-| ↳ | Field Service Engineer - Industrial Automation | Saint Paul, MN | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4fb3e9ec7da8310ea86) |
-| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea82) |
-| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
-| ↳ | Field Service Engineer - Industrial Automation | Cicero, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f3f16ddea9fb4c31c9) |
-| ↳ | Field Service Engineer - Industrial Automation | Henderson, NV | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec5f) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Evanston, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d506f16ddea9fb4c31e2) |
 | ↳ | Field Service Engineer - Industrial Automation | Alpharetta, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5087f1a1669054d3a6f) |
-| **PACCAR** | Field Service Engineer - Industrial Automation | Elgin, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5097f1a1669054d3a70) |
-| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
-| ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec64) |
-| ↳ | Field Service Engineer - Industrial Automation | Harrisburg, North Carolina | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f67f1a1669054d3a51) |
-| ↳ | Field Service Engineer - Industrial Automation | Carrollton, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f63e9ec7da8310ea7c) |
-| ↳ | Field Service Engineer - Industrial Automation | Ogden, UT | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f33e9ec7da8310ea78) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakewood, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d509232bf49fe2e75fb7) |
-| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IN | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5013e9ec7da8310ea94) |
-| ↳ | Field Service Engineer - Industrial Automation | Kennesaw, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea83) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Los Angeles, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f73313803f205817a4) |
-| ↳ | Field Service Engineer - Industrial Automation | Newark, NJ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f3232bf49fe2e75fa2) |
-| ↳ | Field Service Engineer - Industrial Automation | Henderson, NV | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec5f) |
-| ↳ | Field Service Engineer - Industrial Automation | Plano, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f23313803f20581799) |
-| ↳ | Field Service Engineer - Industrial Automation | Monroe, NC | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4fb1622c669628fec6f) |
-| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea82) |
-| ↳ | Field Service Engineer - Industrial Automation | Provo, UT | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f7232bf49fe2e75fa9) |
-| ↳ | Field Service Engineer - Industrial Automation | Houston, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec61) |
-| ↳ | Field Service Engineer - Industrial Automation | Golden, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d501f16ddea9fb4c31da) |
-| ↳ | Field Service Engineer - Industrial Automation | Saint Paul, MN | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4fb3e9ec7da8310ea86) |
-| ↳ | Field Service Engineer - Industrial Automation | Cicero, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f3f16ddea9fb4c31c9) |
-| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f21622c669628fec5d) |
 | **Mortenson** | Commissioning Engineer - Data Center Construction | Miami, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b23332293b485be543457a9) |
 | **KB Signaling** | Field Service Engineer | Grain Valley, MO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b0477cb566251ad7b8622ae) |
-| **Herrera Environmental Consultants** | Field Service Engineer - Industrial Automation | Elgin, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5097f1a1669054d3a70) |
-| ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec64) |
-| ↳ | Field Service Engineer - Industrial Automation | Harrisburg, North Carolina | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f67f1a1669054d3a51) |
-| ↳ | Field Service Engineer - Industrial Automation | Los Angeles, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f73313803f205817a4) |
-| ↳ | Field Service Engineer - Industrial Automation | Cicero, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f3f16ddea9fb4c31c9) |
-| ↳ | Field Service Engineer - Industrial Automation | Houston, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec61) |
-| ↳ | Field Service Engineer - Industrial Automation | Monroe, NC | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4fb1622c669628fec6f) |
-| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea82) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Provo, UT | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f7232bf49fe2e75fa9) |
-| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
-| ↳ | Field Service Engineer - Industrial Automation | Ogden, UT | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f33e9ec7da8310ea78) |
-| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f21622c669628fec5d) |
 | **Granite Construction** | Plant Engineer I | Greater Sacramento | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21142a7f1a1669054ccdda) |
 | ↳ | Plant Engineer I | Esparto, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2114281622c669628f7e7e) |
-| **Dewberry** | Field Service Engineer - Industrial Automation | Barrington, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d5091622c669628fec82) |
-| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea82) |
-| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
-| ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec64) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
-| ↳ | Field Service Engineer - Industrial Automation | Newark, NJ | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f3232bf49fe2e75fa2) |
-| ↳ | Field Service Engineer - Industrial Automation | Plano, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21d4f23313803f20581799) |
 | **Danaher** | Field Service Engineer (Territory: Marlborough, MA) | Marlborough, MA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b04bb2558147eafa299592e) |
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b1f7968cc9b43b09beb2664) |
 | **Wunderlich-Malec Engineering, Inc.** | Associate Commissioning Engineer | Saco, ME | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6aea2aab897466e69e31c3e0) |
@@ -281,56 +222,10 @@
 | **CNH** | Plant Engineering Intern | New Holland, PA | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6aa52926654b2a9424cf3156) |
 | **BWXT** | Intern, Facilities Engineer | Barberton, Ohio | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b1c9b7c5ce7b69084d9e947) |
 | **Trex Company** | Equipment Engineer I | Winchester, VA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6ae50f29d7424a2a828eb513) |
-| **Terracon** | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
-| ↳ | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7447be37db81c2bcb15e) |
-| ↳ | Plant Engineer | Mohave Valley, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7435959ce4f699bfe4ba) |
-| ↳ | Plant Engineer | Topock, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74284818b9566e31cdb5) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| ↳ | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
-| ↳ | Plant Engineer | Stanton, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7413ca2a1f46a5947aee) |
-| **Skild AI** | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
-| ↳ | Plant Engineer | Goldsmith, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743949b4975ff6be1aa9) |
-| ↳ | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7447be37db81c2bcb15e) |
-| ↳ | Plant Engineer | Stanton, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7413ca2a1f46a5947aee) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| ↳ | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
-| ↳ | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Topock, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74284818b9566e31cdb5) |
-| ↳ | Plant Engineer | Mohave Valley, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7435959ce4f699bfe4ba) |
 | **ST Engineering** | Facilities Engineer I | Baltimore, MD | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b20bf87e8907145b65b7d6d) |
-| **Robinson Helicopter Company** | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
-| **Qualcomm** | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7447be37db81c2bcb15e) |
-| ↳ | Plant Engineer | Mohave Valley, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7435959ce4f699bfe4ba) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| ↳ | Plant Engineer | Goldsmith, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743949b4975ff6be1aa9) |
-| ↳ | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
-| ↳ | Plant Engineer | Topock, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74284818b9566e31cdb5) |
 | **QTS Data Centers** | Summer 2027 Internship: Facilities Engineering and Commissioning | Atlanta, GA | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6aac272c95c707f49dfefc5c) |
-| **KLA** | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74362e69ff207dfbe898) |
-| ↳ | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| **IMA Life North America** | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
-| ↳ | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74362e69ff207dfbe898) |
-| ↳ | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Stanton, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7413ca2a1f46a5947aee) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| ↳ | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
 | **Hologic, Inc.** | Field Service Engineer - Columbus OH | Columbus, OH | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6ae39a1ed45dc30fb7d2afe9) |
 | **Emerson** | Associate Field Service Engineer | Tinley Park, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6a91d6c73603630099194d74) |
-| ↳ | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
-| **Dodge Industrial** | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Topock, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74284818b9566e31cdb5) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| **Deloitte** | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
-| ↳ | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7447be37db81c2bcb15e) |
-| ↳ | Plant Engineer | Mohave Valley, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7435959ce4f699bfe4ba) |
-| ↳ | Plant Engineer | Fort Mohave, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74294818b9566e31cdb7) |
-| ↳ | Plant Engineer | Kermit, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740dc556152b40924eda) |
-| ↳ | Plant Engineer | Topock, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74284818b9566e31cdb5) |
-| ↳ | Plant Engineer | Stanton, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7413ca2a1f46a5947aee) |
-| ↳ | Plant Engineer | Goldsmith, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743949b4975ff6be1aa9) |
-| ↳ | Plant Engineer | Midkiff, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745e959ce4f699bfe513) |
 | **Constellation** | Plant Engineer | Penwell, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7453ca2a1f46a5947b66) |
 | ↳ | Plant Engineer | Bullhead City, AZ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e746b90b92e4d0cd5a6d4) |
 | ↳ | Plant Engineer | Needles, CA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74798765b02ed79ba49d) |
@@ -406,17 +301,9 @@
 | **Corning Incorporated** | Mechanical Equipment Engineer | Painted Post, NY | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b184e9b125a56f8b6ca1d3b) |
 | **CooperCompanies** | Field Service Engineer I | Livingston, NJ | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6afb6bcac5917ce34b5daa5c) |
 | **Arup** | Commissioning Intern (Summer 2027) | Austin, TX | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6afaf45d04af1c9f075c2ea5) |
-| **Western Health** | Plant Engineer | Oatman, AZ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968637079c74d5587b81) |
-| ↳ | Plant Engineer | Needles, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179683752291562189ea3a) |
-| ↳ | Plant Engineer | Crane, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968037079c74d5587b6c) |
-| ↳ | Plant Engineer | Bullhead City, AZ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179687d3076a5cf9a9d0f4) |
 | **Swisslog** | Field Service Engineer - Rover (High Travel) - Denver / Dallas / Chicago / Philadelphia | Denver, CO | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b0da80939539c788e6daaf7) |
 | **Kuka Systems GMBH Branch Office Paris** | Field Service Engineer - Rover (HIGH TRAVEL) - Florida, North Carolina, or Maryland | Orlando, FL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b177f0e37079c74d55874c7) |
 | **Impulse Space** | Ground Support Equipment Engineer | Redondo Beach, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b04c4d613646880439e55ac) |
-| ↳ | Plant Engineer | Oatman, AZ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968637079c74d5587b81) |
-| **Elevate Aircraft Seating** | Plant Engineer | Bullhead City, AZ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179687d3076a5cf9a9d0f4) |
-| ↳ | Plant Engineer | Needles, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179683752291562189ea3a) |
-| ↳ | Plant Engineer | Crane, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968037079c74d5587b6c) |
 | **Constellation** | Plant Engineer | Oatman, AZ | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968637079c74d5587b81) |
 | ↳ | Plant Engineer | Crane, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968037079c74d5587b6c) |
 | ↳ | Plant Engineer | Gardendale, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17965fde7588c096cb3788) |
@@ -428,23 +315,18 @@
 | ↳ | Graduate Field Service Engineer Electrical-5 | United States | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af76317c7349029d7095287) |
 | **TSMC** | Equipment Engineer-Parts Development Center | Camas, WA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af77c9bc7349029d709658a) |
 | **North American Lighting, Inc.** | Equipment Engineer - I Job Details / North American Lighting | Paris, Illinois | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1c64fb49b4975ff6bdea28) |
-| **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd857d064da25272dfe289) |
-| ↳ | Energy Storage-Electrical Commissioning Engineer I and II | Texas | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac021de0e027c0f3b3a007a) |
+| **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Texas | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac021de0e027c0f3b3a007a) |
 | **Kiewit** | Equipment Engineer - Kiewit Mining Group 2027 | Lone Tree, CO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7555d82422864006441d5) |
 | ↳ | Equipment Engineer - Kiewit Mining Group 2027 | Dillon, MT | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7511be3d8d612bf422179) |
 | ↳ | Equipment Engineer - Kiewit Mining Group 2027 | Soda Springs, ID | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af769bc41166cab7564b3ab) |
 | ↳ | Equipment Engineer - Kiewit Mining Group 2027 | Tok, AK | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b146e277a738ffbabad6281) |
-| **Hitachi Energy** | Field Service Engineer - AIS | New York, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7242441166cab75648578) |
 | **AMERICAN SYSTEMS** | Field Service Engineer (Procurement) | Orlando, FL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abeb4f08ff3fb9b3bc752bc) |
 | **York Space Systems** | Ground Support Equipment Engineer I | Denver, CO | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1305ba593d8542eff53616) |
 | **Westinghouse Electric Company** | Field Service Engineer | Madison, PA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b134b1794d171c12f0e1073) |
-| **Solar Turbines** | 2027 - Entry Level Field Service Engineer | San Diego, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6a94e99b360363009919a558) |
-| **Renewable Careers** | Field Service Engineer - HMI | Chandler, AZ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ac6c1698ff3fb9b3bc8ee4f) |
 | **Merrick & Company** | Mechanical Equipment Engineer Intern | Aiken, SC | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12917659467c9f3c09bb96) |
 | **Hitachi Energy** | Field Service Engineer - AIS | Delbarton, WV | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ada29364c3adc437cec9f72) |
 | ↳ | Field Service Engineer - AIS | Cincinnati, OH | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af5d724f10ae27369e13f5c) |
 | **GlobalFoundries** | Photolithography Track Equipment Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b04aac658147eafa2995016) |
-| **Eaton** | Field Service Engineer - HMI | Chandler, AZ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ac6c1698ff3fb9b3bc8ee4f) |
 | **Cupertino Electric, Inc.** | Commissioning Engineer - Energy | California | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af63817323c531f31e310e4) |
 | **Bystronic Inc.** | Field Service Engineer I | Madison, WI | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ab60139b3db59402d0ff9f0) |
 | **Westinghouse Electric Company** | Field Service Engineer Job Details / Westinghouse Electric Company, LLC | Madison, Pennsylvania | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b13608f1d0a5ca530b4376f) |
@@ -496,33 +378,19 @@
 | **Helix Electric** | Commissioning Engineer | Manassas, VA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ae3d606c3139b475b5b0993) |
 | **Eight Sleep** | Field Service Engineer (Contract or Intern) | San Francisco, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6af9ec6848f3528e5a730133) |
 | **Arrowhead Pharmaceuticals** | Equipment Engineering Co-Op | Verona, WI | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6abc30143217d1d13329dc24) |
-| **Analog Devices** | Associate Equipment Engineer | Beaverton, OR | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1196562334ce8f253bf276) |
-| ↳ | Associate Equipment Engineer | US, OR, Beaverton of America | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a554e17268af95237beac03) |
+| **Analog Devices** | Associate Equipment Engineer | US, OR, Beaverton of America | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a554e17268af95237beac03) |
 | **Abbott** | Field Service Engineer I- Nebraska, Omaha | United States | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b128ad2ceef8eadd2d75340) |
 | **Velocity EPC** | Facilities Engineer I | Norman, OK | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10a7da21c4a2a667e93459) |
-| **UCSF Health** | Field Service Engineer - Industrial Automation | Boulder, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035399889c88010517177) |
 | **Thermo Fisher Scientific** | Field Service Engineer I (Analytical Instrumentation) Various Locations | Texas | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ab13236d43eb922ca0bd5cf) |
 | **The Ritedose Corporation** | Technical Services Intern (Equipment Engineering) | Columbia, SC | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1085c86aaa284d4e2030c3) |
 | **Stratus Systems LLC** | Project Engineer - Mechanical Construction (Semiconductor) | Sherman, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1072df311724ec505f9966) |
-| **Merck Life Science** | Field Service Engineer - Industrial Automation | Miami, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035430e58d1ef57a3fc1f) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakeland, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035426aaa284d4e1ff35c) |
-| ↳ | Field Service Engineer - Industrial Automation | Boulder, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035399889c88010517177) |
-| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035324594df9bdec1adbd) |
 | **LotusWorks** | Mechanical Commissioning Internship - Full Time | Sunnyvale, CA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aea36dc897466e69e31cc3f) |
-| **Lockheed Martin** | Field Service Engineer - Industrial Automation | Arlington, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104dd49889c880105188c1) |
-| ↳ | Field Service Engineer - Industrial Automation | Minneapolis, MN | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104dc82359c0f0a54ea31e) |
-| ↳ | Field Service Engineer - Industrial Automation | Whitney, NV | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104dd40e58d1ef57a41323) |
-| ↳ | Field Service Engineer - Industrial Automation | Pineville, NC | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104dc80e58d1ef57a41313) |
 | **Kiewit** | Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027) | Tampa, FL | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a9e57ce49f4604c7894e970) |
 | **Integration International Inc.** | Commissioning Engineer | Santa Teresa, NM | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1094a047161f4e18f5d499) |
-| **Howmet Aerospace** | Field Service Engineer - Industrial Automation | Pineville, NC | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104dc80e58d1ef57a41313) |
 | **FormFactor Inc.** | Intern, Facilities Engineering | Farmers Branch, TX | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad76f8654bbabbab06fe5c6) |
 | **Bright Power** | Commissioning Engineer I | New York, NY | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a4543e9c2d11a6a46668948) |
 | **Block Imaging** | Field Service Engineer Apprentice | Las Vegas, NV | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f224df9455b0083abea98) |
 | ↳ | Field Service Engineer Apprentice | Detroit, MI | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b00c24a3a9a0230ab02a6ba) |
-| **Amentum** | Field Service Engineer - Industrial Automation | Miami, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035430e58d1ef57a3fc1f) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakeland, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035426aaa284d4e1ff35c) |
-| ↳ | Field Service Engineer - Industrial Automation | Decatur, GA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1035390e58d1ef57a3fc18) |
 | **Agilent Technologies** | Field Service Engineer | Remote, IN | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af86ad24ddfc50167b97fa9) |
 | **Schweitzer Engineering Laboratories (SEL)** | Commissioning Engineer | Pullman, WA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a526f7f8576ec69c014be51) |
 | **Mevion Medical Systems** | Field Service Engineer - China (2082) | Littleton, MA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a53fd148ef95364ead940c5) |
@@ -647,25 +515,13 @@
 | **Amentum** | Plant Engineer | Richland, WA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afcee81d86c15318a38fc68) |
 | **ASML** | Internship - Field Service Engineer | Albany, NY | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afce73dd86c15318a38f7f6) |
 | **Superior** | Commissioning Internship - Spring 2027 | Columbus, OH | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb52357f9ead6668ea0e9d) |
-| **Southwest Boulder & Stone** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6a61d958ab9bd4676324d2bf) |
-| **Souder, Miller & Associates** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6a61d958ab9bd4676324d2bf) |
-| **Salas O'Brien** | Field Service Engineer I | San Diego, California | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edab3cfd986aa6f88106) |
 | **Saalex Solutions - A Saalex Company** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edf99b6eb37e26f82943) |
 | ↳ | Field Service Engineer I | San Diego, California | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edab3cfd986aa6f88106) |
 | **SMA America** | Field Service Engineer, Medium Voltage I, Midwest | San Diego Metropolitan Area | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6aa5424a42411952ff9a7e55) |
-| **RTX** | Field Service Engineer - Industrial Automation | Smyrna, GA | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb923ec96cba79575c0688) |
-| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb923ebe8589f0b74bf543) |
-| ↳ | Field Service Engineer - Industrial Automation | Elk Grove Village, IL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb923dc2bd7db01b88302d) |
-| ↳ | Field Service Engineer - Industrial Automation | Brandon, FL | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb923b06c0aac84dd97265) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakewood, CO | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb9239c96cba79575c067b) |
-| ↳ | Field Service Engineer - Industrial Automation | Summerlin South, NV | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb9236c2bd7db01b88301f) |
-| **NIKSUN** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edf99b6eb37e26f82943) |
 | **Merrick & Company** | Electrical Facilities Engineer I | San Antonio, TX | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb7e3cb2e06df257974c7d) |
 | **LJC** | Project Engineer, Mechanical Procurement Intern | St. Louis, MO | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb8026b2e06df257974dda) |
 | **Horizon Lane** | Equipment Engineering Intern | El Segundo, CA | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afafef204af1c9f075c31da) |
 | **GAF** | Maintenance Engineer Co-Op | Ennis, TX | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afcaa68d163750294925729) |
-| **Corning Incorporated** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edf99b6eb37e26f82943) |
-| **Boehringer Ingelheim** | Field Service Engineer I | Tidewater, Virginia | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/69e6edf99b6eb37e26f82943) |
 | **BD** | Field Service Engineer 1 (Field Based/Houston, TX / Shift: Saturday to Wednesday / 12pm to 9:00pm) | Houston, TX | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afa4ecda68705504bebb76b) |
 | **Vistra Corp.** | Plant Engineer | Sayreville, NJ | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6a6ce49357120971bf3adc70) |
 | **Beckman Coulter Life Sciences** | Field Service Engineer - Daily Field Travel - Ohio Valley Territory | Central Ohio | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6afb54cf7d1820d918c290c1) |
@@ -779,41 +635,10 @@
 | **Beckman Coulter Life Sciences** | Field Service Engineer (Territory: Atlanta, GA) | Augusta, GA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae8c53b03f4a1104b25628c) |
 | ↳ | Field Service Engineer (Augusta, GA or Greenville, SC) | Augusta, GA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae915bd03f4a1104b2599d2) |
 | **Danaher** | Field Service Engineer I | Morgantown, WV | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6aaccbfd3d96632d741abe30) |
-| **Therma** | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
 | **TSMC** | Equipment Engineer - Photo Job Details / TSMC | Camas, WA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ada0b6a03d2da752891142b) |
 | **Sycamore Mission Critical** | Electrical or Mechanical Commissioning Engineer | Wilmer, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4fa23d45dc30fb7d341fc) |
-| **Renewable Careers** | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
 | **RTX** | Project Engineer - 30K Mechanical Systems (Onsite) | East Hartford, CT | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4ebcdd7424a2a828ea051) |
-| **North American Lighting, Inc.** | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| **NYC Department of Health and Mental Hygiene** | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| **Marotta Controls** | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| **Leaf Home** | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| **L3Harris Technologies** | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
 | **Kiewit** | Equipment Engineer - Kiewit Equipment Services 2027 Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad107ff3d3a5aa909b37396) |
-| **General Motors** | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
 | **ECNS GLOBAL CONSULTANTS, PLLC** | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
 | ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
 | ↳ | Commissioning Engineer | Mesa, AZ | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd225c54bc4752cef526) |
@@ -821,31 +646,9 @@
 | ↳ | Commissioning Engineer | Pryor, OK | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd1c5c54bc4752cef523) |
 | ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
 | ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| **Connection** | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| **CommScope** | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| **Castrol** | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| **ByteDance** | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Kansas City, MO | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ce914ca1f93384660164b) |
-| **Ahlstrom** | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
-| ↳ | Commissioning Engineer | Red Oak, TX | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd20acb0a61f9dbc71c5) |
 | **Agilent Technologies** | Field Service Engineer, Spectroscopy | Grand Rapids, MI | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ad9285f54bbabbab070d4ff) |
 | ↳ | Field Service Engineer | Georgia | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae37e7beab1f9673097492a) |
 | ↳ | Field Service Engineer | Gary, IN | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae52235d7424a2a828ebdbd) |
-| **AAA Club Alliance** | Commissioning Engineer | Cedar Rapids, IA | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd135c54bc4752cef521) |
-| ↳ | Commissioning Engineer | Reno, NV | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd8532f9300c3a3e5357) |
-| ↳ | Commissioning Engineer | Lincoln, NE | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6a6ccd24ba7efe79c2f669e3) |
 | **S&C Electric Company** | Test Equipment Engineering & Maintenance Intern- Franklin,WI | Franklin, WI | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ac6565a0e027c0f3b3b1e13) |
 | **Qorvo, Inc.** | Facilities Engineering Intern Job Details / Qorvo | Greensboro, NC | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae3b32577c09cb3bd4a84d4) |
 | **Lonza** | Summer 2027 Plant Engineer Internship | Portsmouth, NH | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6aaaa3a776707040fb0813e6) |
@@ -901,7 +704,6 @@
 | **CooperCompanies** | Field Service Engineer I | Northridge, CA | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6abd6d7e372c01f6cd7206a6) |
 | **Centinela Hospital Medical Center** | Field Service Engineer I (Life Support) | Lynwood, CA | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6a59c76e686b4755d1e11cd2) |
 | **American Honda Motor Company, Inc.** | Facilities Engineer | Marysville, OH | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ac3fef0d9621c5b2839efe3) |
-| **TikTok** | Commissioning Engineer Associate | South Hill, VA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6a810c6ae2030208f2776ea6) |
 | **Swisslog** | Field Service Engineer - Rover (High Travel) Job Details / KUKA Group | Chicago, IL | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9244367bec1d0d9c83bc6) |
 | **S&C Electric Company** | Test Equipment & Maintenance Engineer Intern- Franklin, WI | Franklin, WI | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6abc033cb23c6fb2b81a4946) |
 | **Philips** | Field Service Engineer 1 | Detroit, MI | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6abbfecea9a644f965689823) |
@@ -912,7 +714,6 @@
 | ↳ | Commissioning Engineer Associate | Annapolis Junction, MD | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6a8258fc19ce4e6e9d948660) |
 | ↳ | Commissioning Engineer Associate | Frederick, MD | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6a9e3264a7ba386c5d670fc5) |
 | **Kiewit** | Traveling Equipment Engineer | Vancouver, WA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad90621e4b94611ab851d0e) |
-| **Honeywell Aerospace** | Commissioning Engineer Associate | Caroline County, Virginia | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6a819991e2030208f277ae7a) |
 | **Danaher** | Field Service Engineer - Hematology/Urinalysis (Bay Area) | San Francisco, CA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9110639284cd524283ce9) |
 | **Blue Origin** | Facilities Engineering Design Mechanical Engineer I | Space Coast, Florida | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad340b1c4290cef1412e528) |
 | **Beckman Coulter Life Sciences** | Associate Field Service Engineer - Harrisburg | Harrisburg, PA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ada66833a69033df2258872) |
@@ -946,7 +747,6 @@
 | **TRC Companies, Inc.** | Testing & Commissioning Intern | Lancaster, PA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad143b9e2d41540d4a6f88f) |
 | **Samsung Electronics** | CVD Equipment Engineer | Taylor, TX | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad2eaff5290d4375c45588b) |
 | **Kiewit** | Traveling Equipment Engineer Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad107f2256e49282e651f28) |
-| **Eagle Pipe Heating & Air** | Traveling Equipment Engineer Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad107f2256e49282e651f28) |
 | **Driftwood Hospitality Management** | Maintenance Engineer - FT | Miami, FL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6a8766fd680f314a29d38ae2) |
 | **Cytek Biosciences** | Field Service Engineer, New York | New York City, NY | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad1666ee2d41540d4a7093a) |
 | **Commonwealth Fusion Systems** | Intern - Mechanical Equipment Engineer - Spring 2027 | Devens, MA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad127c4256e49282e6531de) |
@@ -963,8 +763,6 @@
 | **Siemens Healthineers** | Field Service Engineer - HW - Raleigh, NC | Raleigh, NC | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a99d5918a8b765bc55f5c83) |
 | ↳ | Field Service Engineer - HW - Salisbury, NC | Salisbury, NC | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6abefd67d9621c5b2839277b) |
 | **McCrometer, Inc.** | Field Service Engineer I | Lincoln, NE | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ab196aa23005eee3545b5ad) |
-| **Fate Therapeutics Inc.** | Commissioning Engineer Associate | Richmond, VA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a8091b619ce4e6e9d93ee0d) |
-| ↳ | Commissioning Engineer Associate | Caroline County, Virginia | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a819991e2030208f277ae7a) |
 | **Boston Scientific** | Equipment Engineering AI Vision Engineer Intern Job Details / Boston Scientific | Maple Grove, MN | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace669e680c80c8753bc7bd) |
 | **Thermo Fisher Scientific** | Field Service Engineer (Electron Microscopy)(REMOTE) | Wisconsin | Entry-level job | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6aaffc8dd3af3856cd99240d) |
 | ↳ | Field Service Engineer (Electron Microscopy)(REMOTE) | Round Rock, TX | Entry-level job | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6ab12b8f23005eee35458d15) |
@@ -1002,11 +800,8 @@
 | **Fishbeck** | Commissioning Intern – Summer 2027 | Cincinnati, OH | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7e6a40e573df8adc75057) |
 | **BD** | Field Service Engineer - Bay Area, CA | San Francisco, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6aaaff3cc85610f4a4842e57) |
 | ↳ | Field Service Engineer - Los Angeles, CA | Los Angeles, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6aaafef076707040fb0837bf) |
-| **Take-Two Interactive** | Maintenance Engineer Co-Op | Ennis, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6ba418ff3fb9b3bc8ecaf) |
-| ↳ | Maintenance Engineer Co-Op | Shafter, CA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6ba42064da25272e1c0fd) |
 | **North American Lighting, Inc.** | Equipment Engineer - I | Paris, IL 61944 | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac8177ba444ac5d36f878cf) |
 | **Micron Technology** | Intern - EDE Thin Films Equipment Engineering | Boise, ID | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a8c6d482f736c304f2a5975) |
-| **MasTec Communications Group** | Maintenance Engineer Co-Op | Ennis, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6ba418ff3fb9b3bc8ecaf) |
 | **EQT Corporation** | Midstream Facilities Engineer Intern | Canonsburg, PA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa9b2526d0edc2d91b0ab22) |
 | **BD** | Traveling Field Service Engineer - Wisconsin / Chicago | Wisconsin | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ab6fd71d7fde2c08ec8a726) |
 | **Tesla** | Internship, Equipment Engineer, Equipment/Mechanical, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac57436064da25272e1709a) |
@@ -1038,8 +833,6 @@
 | **Momentive** | Summer 2027 Maintenance Engineer Intern | Friendly, West Virginia | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aa3e0a81d92e2d05d111f5a) |
 | **John Deere** | Part-Time Student - Facilities and Maintenance Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfe003372c01f6cd7292d4) |
 | **Infineon Technologies** | Internship - Test and Finish Equipment Engineering | Leominster, MA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aab6a078e1bf0f764af97cf) |
-| **HDR** | Internship - Calibration Equipment Engineering | Leominster, MA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aab69f44be87a72913a44d5) |
-| ↳ | Internship - Test and Finish Equipment Engineering | Leominster, MA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aab6a078e1bf0f764af97cf) |
 | **Grumman/Butkus Associates** | Commissioning Intern (Summer/Co-Op 2027) | Hoboken, NJ | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac06e74d9621c5b28397ba7) |
 | **CentiMark Corporation** | Building Systems & Compliance Specialist | Canonsburg, PA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfcbd10e027c0f3b39ded5) |
 | **CDM Smith** | Bachelors - Electrical/Commissioning Intern (Summer 2027!) | Florida | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac09dc3372c01f6cd72c5cb) |
@@ -1061,14 +854,3 @@
 | **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
 | **Beckman Coulter Life Sciences** | Field Service Engineer I - Kansas City, MO | Kansas City, MO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd5faf372c01f6cd7201bf) |
 | **Baker Hughes** | Jr. Field Service Engineer | Sharonville, OH | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc2e8f3217d1d13329dbb6) |
-| **Xcel Energy** | Riverside Plant Engineering Intern - MN | Minneapolis, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e54b868f82b4036739a5a) |
-| ↳ | Plant Engineering Intern - MN | Becker, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e543ddacf777321a9181f) |
-| ↳ | Plant Engineering Intern - MN | Burnsville, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e543d68f82b4036739a47) |
-| ↳ | Reliability/Plant Engineering Intern- CO | Pueblo, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e543e2c964816f65ecaf3) |
-| **Schweitzer Engineering Laboratories (SEL)** | Commissioning Engineer | Washington | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a526f7f8576ec69c014be51) |
-| **NXP Semiconductors** | Etch Equipment Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e9da7ba386c5d671b5e) |
-| ↳ | Equipment Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e6e68f82b4036739971) |
-| ↳ | DCP Equipment Engineering Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e69dacf777321a91754) |
-| **E.M.A. Hospitality** | Maintenance engineer | Highland Park, IL | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba05af39fd8792cb7419e5) |
-| **BD** | Field Service Engineer (Miami/Fort Lauderdale FL) | Miami, FL | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc27b33217d1d13329d8d2) |
-| **Relativity Space** | Facilities Engineer I | Mississippi | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a453ad4c2d11a6a46668694) |

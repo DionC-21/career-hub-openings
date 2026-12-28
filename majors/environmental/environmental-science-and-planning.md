@@ -2,37 +2,36 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-591 postings from the last 90 days, newest first. Updated 2026-12-26.
+561 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
+| ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
+| **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Atlanta) | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3137e5a1c613142a3b512b) |
+| ↳ | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Chicago) | Chicago, IL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3117582b2cc6cccfe77285) |
+| ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Atlanta) | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3137f82b2cc6cccfe77456) |
+| ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Newton, MA) | Newton, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3137e72b2cc6cccfe77451) |
+| **APTIM** | Environmental Scientist | Concord, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac7de5dfe8f33a85d4fdc28) |
 | **Los Alamos National Laboratory** | Natural Resources Post-bac Student Internship (Wildlife Biologist) | Los Alamos, NM | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13d2af19a2251d9057e681) |
 | ↳ | Natural Resources Internship (Wildlife Biologist) Undergraduate Student Position | Los Alamos, NM | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1329f67a4d7d5d6e91d2e1) |
 | **Interfor** | Forestry Intern | Molalla, OR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada525f54bbabbab0714d7f) |
 | ↳ | Forestry Intern | Port Angeles, WA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aece328a9ea762a04093017) |
+| **ERM** | Consulting Associate, Geologist or Scientist | Walnut Creek, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b25d9aa095adb91852885c9) |
+| ↳ | Consulting Associate, Geologist, Engineer, or Scientist | Hartford, CT | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b297e858adab3bec5616418) |
 | **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Natural Resources (Chicago) | Chicago, IL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fc71d253dbcd7bb022f8a) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Minneapolis) | Minneapolis, MN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fc71fa1c613142a3b3673) |
 | **Terracon** | Assistant Geologist | Gardena, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b259adf8adab3bec560aab3) |
-| **Photonic Inc.** | Geologist/Environmental Scientist | Lenexa, KS | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6adf73b1065c4e77efaf79e5) |
-| ↳ | Environmental Scientist/Geologist | Sandy Hook, CT | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b22ad93665b591caac3b1ca) |
 | **Pheasants Forever and Quail Forever** | Conservation Interns | Benson, MN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c475ff37a0e9d31bf6cd9) |
 | **Onterris** | Junior Environmental Scientist | Little Rock, AR | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b118c7d1ea92104b5f821ca) |
 | **LaBella Associates** | Entry Level Environmental Scientist/Geologist/Engineer | Ithaca, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad907da39284cd52428336d) |
 | ↳ | Entry Level Environmental Scientist/Geologist/Engineer | Rochester, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad907c9950ef68d5184d126) |
-| **KZF Design** | Environmental Scientist Intern - Environmental Services, Environmental Studies (Atlanta) | Atlanta, GA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4abea1c613142a3b1a54) |
-| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
-| ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
-| **ERM** | Consulting Associate, Geologist or Scientist | Walnut Creek, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b25d9aa095adb91852885c9) |
-| ↳ | Consulting Associate, Geologist, Engineer, or Scientist | Hartford, CT | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b297e858adab3bec5616418) |
-| **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Atlanta) | Atlanta, GA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a78241a73c892d42d44) |
-| ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Kansas City) | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a78253dbcd7bb021316) |
-| ↳ | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Chicago) | Chicago, IL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a722b2cc6cccfe73de3) |
+| **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental Studies (Kansas City) | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a78253dbcd7bb021316) |
 | ↳ | GIS Intern - Environmental Services, Environmental Studies (Minneapolis) | Minneapolis, MN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aae4eb7c84abdda8126) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Newton, MA) | Newton, Massachusetts | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ab6253dbcd7bb0213cb) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Natural Resources (Kansas City) | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4acd76ff64cd1eb479a9) |
 | ↳ | Field Biologist Intern - Environmental Services, Environmental Studies (Minneapolis) | Minneapolis, MN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aa4a1c613142a3b19ed) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Natural Resources (Columbus) | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aa2253dbcd7bb02137b) |
-| ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Atlanta) | Atlanta, GA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4abea1c613142a3b1a54) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Chicago) | Chicago, IL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ab376ff64cd1eb47965) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Natural Resources (Fort Worth) | Fort Worth, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ab8253dbcd7bb0213d1) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Austin) | Austin, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4acb76ff64cd1eb479a1) |
@@ -60,7 +59,6 @@
 | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | Internship | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | **Holden Forests & Gardens** | Conservation Intern | Kirtland, OH | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c18428933287d3733798e) |
 | ↳ | Forestry Intern | Kirtland, OH | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c33e9b9c5ea21ace0c0ed) |
-| **General Motors** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
 | **AECOM** | Entry-Level Geologist/Geophysicist | Germantown, MD | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c1745a09435ffa577034f) |
 | **Tetra Tech** | Environmental Field Scientist | Santa Maria, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b1ec4edf37a0e9d31bfab4f) |
 | **California Correctional Health Care Services** | ENVIRONMENTAL SERVICES INTERN | Columbia, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2afd4e2c400b47be4a4dc4) |
@@ -70,16 +68,10 @@
 | ↳ | Environmental Scientist | Wall Township, NJ | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b0f2510adb1c9c7ace6a002) |
 | **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
 | **St. Johns River Water Management District** | Environmental Scientist I | Lake Apopka, Florida | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2955a58adab3bec56149bd) |
-| **PCL Construction** | Geologist/Environmental Scientist/Engineer | San Luis Obispo, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ad83ff254bbabbab0705f08) |
 | **New York Power Authority** | Forestry Intern | Marcy, New York | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b1b830a49662caa721b2118) |
 | **Massachusetts Executive Office of Labor and Workforce Development (LWD)** | Seasonal Conservation Biologist I - Shorebird Monitor - Salisbury Beach - Summer 2027 | Dartmouth, MA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2980c214df4cb6e63d1aa6) |
-| **Ludo Robotics** | Geologist/Environmental Scientist | Lenexa, KS | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6adf73b1065c4e77efaf79e5) |
 | **HDR** | Environmental Planning Intern | Dallas, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a9b0b56fe45b8490f6068f5) |
-| **Capgemini** | Geologist/Environmental Scientist | Lenexa, KS | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6adf73b1065c4e77efaf79e5) |
-| ↳ | Geologist/Environmental Scientist | Houston, TX | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ae7d16ffb2cd420ace63b94) |
 | **Caldwell Zoo** | Conservation Internship | Tyler, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29542814df4cb6e63cfe2d) |
-| **ByteDance** | Geologist/Environmental Scientist/Engineer | San Luis Obispo, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ad83ff254bbabbab0705f08) |
-| ↳ | Environmental Scientist/Geologist | Sandy Hook, CT | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b22ad93665b591caac3b1ca) |
 | **Arcadis** | Field Environmental Engineer, Geologist, or Scientist | Clifton Park, New York | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aea05a0fc85f3a39432ee20) |
 | **AECOM** | Entry-Level Geologist – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b246fe24f423626a864f35c) |
 | ↳ | Entry-Level Environmental Scientist | Stevens Point, WI | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2a06b06b78cb6383715a00) |
@@ -241,7 +233,6 @@
 | **State of Tennessee** | TDEC ENVIRONMENTAL SCIENTIST1* - 12032026-83289 | Nashville, TN | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1499297a738ffbabad6655) |
 | **Los Alamos National Laboratory** | Natural Resources Post-bac Student Internship (Wildlife Biologist) | Los Alamos, New Mexico | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13d2af19a2251d9057e681) |
 | **Kleinfelder** | Entry-level Engineering and Environmental Sciences Professional / Intern | New Providence, NJ | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab42b5a64816213f2d97a64) |
-| **APTIM** | Environmental Scientist | Concord, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac7de5dfe8f33a85d4fdc28) |
 | **University of Virginia** | Scientific Specialist - Virginia Coast Reserve Long Term Ecological Research Project | Oyster, VA | Research | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b0daa1a39539c788e6dac5a) |
 | **Tectonic Engineering Consultants, Geologists & Land Surveyors, D.P.C.** | Geotechnical Geologist / Engineer (Entry Level) | Jersey City, NJ | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b005ed5d1fe3bc162e3b0ea) |
 | **Los Alamos National Laboratory** | Natural Resources Internship (Wildlife Biologist) Undergraduate Student Position | Los Alamos, New Mexico | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1329f67a4d7d5d6e91d2e1) |
@@ -249,18 +240,8 @@
 | **Commonwealth of Pennsylvania** | Coastal Environmental Planning Intern - Northwest Region, Coastal Resources Management | Erie, PA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12c1f0b7f88d2004a89b1c) |
 | **WSP** | Restoration Ecology Intern - Spring 2027 | San Diego, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11cd5c2334ce8f253c2872) |
 | **State of Iowa - Executive Branch** | GIS/Environmental Intern | Johnston, IA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11b252ffcc4a68edc519a4) |
-| **Resilience** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **RedBuilt, LLC** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **Reach plc** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
 | **Penn State University** | Shaver's Creek Greenway Conservation Intern | Stone Valley Area | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b12091a16fb26a9adf2ee6c) |
-| **OVHcloud** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **Northrop Grumman** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **Massachusetts General Hospital** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **Intel** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **GE Vernova** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
 | **Certerra RMA Group** | Environmental Scientist Flagstaff | Flagstaff, AZ | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1237ed16fb26a9adf2ff91) |
-| **Booz Allen Hamilton** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
-| **Bechtel Plant Machinery, Inc. (BPMI)** | Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) |
 | **AECOM** | Geologist | Oakland, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11a78affcc4a68edc50ff7) |
 | **The Mannik & Smith Group, Inc.** | Environmental Scientist I | Waynesburg, PA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad771c652aa6152bb69b8f9) |
 | **Olsson** | Student Internship - Environmental Sciences | Denver, CO | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b105c772359c0f0a54eae8c) |
@@ -502,9 +483,6 @@
 | ↳ | TDEC-ENVIRONMENTAL SCIENTIST 1* - 10132026-81877 | Memphis, TN | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace070c75dd5a17ccb00159) |
 | **Ramboll** | Associate Environmental Consultant | Oakland, CA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ac90341fcdafb60c6a4a44a) |
 | **New York State Office of Mental Health** | Environmental Analyst 1 / Trainee 1 / 2 - NY HELPS | Albany, NY | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace329cba99f15ef41237b5) |
-| **New York Power Authority** | Entry-Level Environmental Scientist - Networking Event with AECOM - Arlington, VA | Arlington, VA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ab2da701e4847ddae916d4e) |
-| ↳ | Entry-Level Environmental Scientist - Hiring Event with AECOM – Boston, MA | Boston, MA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6abd820c064da25272dfe1cc) |
-| ↳ | Entry-Level Environmental Scientist - Hiring Event with AECOM - New York City | New York, NY | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6abb35091acb8fc6f09c4238) |
 | **Kimley-Horn** | Environmental Science Intern | Indianapolis, IN | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ac932d6fe8f33a85d502c34) |
 | **AECOM** | Entry-Level Environmental Scientist - Hiring Event with AECOM - New York City | New York, NY | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6abb35091acb8fc6f09c4238) |
 | ↳ | Entry-Level Environmental Scientist - Hiring Event with AECOM – Boston, MA | Boston, MA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6abd86dd064da25272dfe2c0) |
@@ -589,11 +567,3 @@
 | ↳ | TENNESSE DEPARTMENT OF ENVIRONMENT AND CONSERVATION (TDEC) ENVIRONMENTAL SCIENTIST 1 - 09232026-81240 | Nashville, TN | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6ab3959416511e254891c4ac) |
 | **LSA** | Assistant Environmental Planner | Irvine, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc71c62668e0eab35c2434) |
 | **Austin Brockenbrough & Associates, LLC** | Environmental Science Intern | Wilkesboro, NC | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abb3f423db4ca81fc7c7453) |
-| **Tighe & Bond** | Entry Level Environmental Scientist- Wetlands - Summer 2027 | Providence, RI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba492dd9f95d9be16a368c) |
-| **Gannett Fleming** | Associate Environmental Scientist | Mechanicsburg, PA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8cef7220f52e62ae6d0f) |
-| **Crothall Healthcare** | Environmental Services Intern / Crothall Healthcare, University of Kentucky Hospital | Lexington, KY | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab6fe3839fd8792cb73d133) |
-| **APTIM** | Environmental Scientist | Norfolk, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab57b8c9d4843569fe49f29) |
-| **Stantec** | Environmental Scientist | 6245 Sheridan Drive Suite 100, Amherst, NY, 14221, US | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a0dabac80bf0430c762500a) |
-| ↳ | Environmental Scientist | Amherst, NY | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a59b816856af468ab0050dd) |
-| **National Wildlife Federation** | Conservation Science Fellow | Washington, DC | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb55c7d2914e9273ef1720) |
-| **Foodbuy USA** | Environmental Services Intern / Crothall Healthcare, MedStar Franklin Hospital | Rosedale, MD | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9d84fba1c25652c615015) |

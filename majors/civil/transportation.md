@@ -2,43 +2,56 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,285 postings from the last 90 days, newest first. Updated 2026-12-26.
+1,251 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **WSP in the U.S.** | Transportation Planning Intern - Spring 2027 | Los Angeles, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada7e1054bbabbab0716f62) |
-| ↳ | Transportation Planning Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5d89779862a378dcee17a) |
-| ↳ | Transportation Planning Intern - Summer 2027 | Boston, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0a08c80dcf7f64923b620d) |
-| ↳ | Transportation Planning Intern - Summer 2027 | Austin, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aff13ebc1c02a9acd8083a7) |
+| **WSP in the U.S.** | Transportation Planning Intern - Spring 2027 | Los Angeles, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada7e1054bbabbab0716f62) |
+| ↳ | Traffic Engineering Intern- Summer 2027 | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae22b6005a39c3e2c717712) |
+| ↳ | Transportation Planning Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af5d89779862a378dcee17a) |
+| ↳ | Transportation Planning Intern - Summer 2027 | Boston, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b0a08c80dcf7f64923b620d) |
+| ↳ | Transportation Planning Intern - Summer 2027 | Austin, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aff13ebc1c02a9acd8083a7) |
+| **Sundt Construction** | Transportation - Intern - Engineer | Texas | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf6889e3e874dbfba2c8f) |
+| **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1bccd0ffb3d4fea6b6be5) |
+| ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1c057500b01124c77ec18) |
+| **Novo Nordisk** | Graduate Rail Engineer - 2027 Job Details / Mott MacDonald | San Ramon, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e8872b2cc6cccfe77f26) |
+| **Michael Baker International** | Roadway Design Intern, Summer 2027 | Tampa, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd37520e027c0f3b394206) |
+| ↳ | Highways Intern, Summer 2027 | Madison, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3c50f4238ea18d430e150) |
+| **Kittelson & Associates, Inc.** | Transportation Engineering and Planning Intern (Summer 2027) | Boston, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30f321241a73c892d460a7) |
+| **Kentucky Personnel Cabinet** | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Internship | 2026-12-27 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
+| **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
+| ↳ | Roadway Intern-RR | Round Rock, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a9b43352cdc5958f53ebb4a) |
+| ↳ | Roadway Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1865b3272060a8e3f02b0) |
+| ↳ | Roadway Intern | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa4d05f930bff471a29bb4c) |
+| ↳ | Transportation Engineering Intern/Co-Op (Highways/Roadways)- Raleigh | Raleigh, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd73f20e027c0f3b395b86) |
+| ↳ | Transportation Engineering Intern/Co-Op (Hydraulics) | Raleigh, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abe73148ff3fb9b3bc73b65) |
+| ↳ | ITS / Traffic Designer / EIT | Vienna, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abf5eab064da25272e04e61) |
+| ↳ | Civil/Highway Designer/EIT | New York, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af79283d0eefb7d11b8e1dc) |
+| **Farnsworth Group, Inc.** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adcbb315dc7953215a37c7a) |
+| ↳ | Civil Engineering Associate – Transportation – Entry-Level | Effingham, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af86c1d42ae65e2c8f3d2a1) |
+| **David Evans and Associates, Inc.** | Engineer-in-Training: Roads and Highways | Coeur d'Alene, ID | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa46912f3aa936e2cdb126b) |
+| **DOWL** | Traffic Internship - Summer 2027 | Spokane, WA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3e18ef7baf881567cbd53) |
 | **WSP** | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ae8e2966c51033758f43e0f) |
-| **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c05f0ffb3d4fea6b6dac) |
-| ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c09c500b01124c77ec25) |
 | **STV** | Transportation Engineering Specialist | Franklin, TN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adbacf3c5c64fa3d9cb0a80) |
+| **NYS Department of Transportation** | Professional Engineer 1 (Civil/Transportation) NYHELPS - Region 7 | Watertown, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adbf0ab9e3e874dbfba2bf4) |
 | **Michael Baker International** | Highways Intern | Chicago, IL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa19afc2f936e4a53dace5d) |
 | ↳ | Highway Intern, Summer 2027 | Allentown, PA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad93de9b0725dc268ddb475) |
-| ↳ | Highways Intern, Summer 2027 | Madison, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3c50f4238ea18d430e150) |
 | ↳ | Highways Intern, Summer 2027 | Madison, WI 53717 | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa40f01422289703bd64e02) |
 | ↳ | Roadway EIT | Tampa, FL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abe896d0e027c0f3b3996ad) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern - Transportation Safety and Resilience Group | Lexington, MA | Research | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Transportation (Summer 2027) | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0e1c3dbc0e60e37e0fd16) |
-| **Kittelson & Associates, Inc.** | Transportation Engineering and Planning Intern (Summer 2027) | Boston, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2ff0baa1c613142a3b3bc7) |
 | **HDR** | BIM Transportation Intern | United States-Nebraska-Omaha | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5b5dd14da96a42cfd9a2d1) |
 | ↳ | BIM Transportation Intern | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5f56848c7fd835513b8862) |
-| ↳ | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
-| ↳ | Roadway Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1865b3272060a8e3f02b0) |
-| ↳ | ITS / Traffic Designer / EIT | Vienna, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a6065c3cf6cf477a0560cc8) |
 | ↳ | ITS / Traffic Designer / EIT | Roanoke, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad9df0b54bbabbab071100a) |
 | **Burns & McDonnell** | Civil Engineering Intern - Transportation, Roadway (Springdale) | Springdale, AR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fdcc1253dbcd7bb0232d4) |
 | ↳ | Civil Engineering Intern - Transportation, Traffic (Springdale) | Springdale, AR | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fdcc3253dbcd7bb0232d5) |
-| **WSP in the U.S.** | Traffic Engineering Intern- Summer 2027 | New York, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ae22b6005a39c3e2c717712) |
-| ↳ | Traffic Engineering Intern- Summer 2027 | Austin, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af4d7b13a9a26aee70a0fe0) |
+| **WSP in the U.S.** | Traffic Engineering Intern- Summer 2027 | Austin, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af4d7b13a9a26aee70a0fe0) |
 | **Volkert, Inc.** | Roadway Engineer in Training | Atlanta, GA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b229fc1a6f00505d4e60890) |
 | ↳ | Roadway Engineer in Training | Tampa, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b229fb4d650a1260a425304) |
 | **Stanley Consultants** | Student Intern 2027 - Transportation Traffic | DeBary, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab1a41e191d8c340dbdc0ed) |
 | ↳ | Student Intern 2027 - Transportation Construction Services | Salt Lake City, UT | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab1a40223005eee3545bbf2) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1210ddcb4e76ecee63de4e) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil/Transportation), NY HELPS, Region 3 | Syracuse, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af65e77a4a5218a07e85a7b) |
-| **David Evans and Associates, Inc.** | Engineer-in-Training: Roads and Highways | Coeur d'Alene, ID | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa46912f3aa936e2cdb126b) |
 | **Burns & McDonnell** | Civil Engineering Intern - Transportation, Ports & Maritime (Chesapeake) | Norfolk, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a952b2cc6cccfe73e3a) |
 | ↳ | Civil Engineering Intern - Transportation, Owners Field Engineering (Chicago) | Chicago, IL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ab92b2cc6cccfe73ead) |
 | **Benesch** | Transportation Planner | Chicago, IL | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e713e253dbcd7bb021694) |
@@ -98,7 +111,6 @@
 | ↳ | Transportation Planning Intern | Dallas, TX | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a9b0b081388387060596540) |
 | ↳ | Transportation Planning Intern | Fort Worth, TX | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a9b0afcd5ff1f3f1c39d586) |
 | ↳ | Traffic Intern | Dallas, TX | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a9b0af89c24314c35f9777d) |
-| ↳ | Roadway Intern-RR | Round Rock, TX | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a9b43362cdc5958f53ebb4c) |
 | ↳ | Traffic Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6aa497d01d92e2d05d115693) |
 | ↳ | Traffic Engineering Intern | Irvine, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6ab688834873fd3fd852d9c5) |
 | ↳ | Traffic Engineering Intern | Boise, ID | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6abab538be5f1e9325116eb5) |
@@ -151,7 +163,6 @@
 | ↳ | Associate Roadway Engineer | Altamonte Springs, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b299bdd8c05d77f41272ec7) |
 | ↳ | Associate Roadway Engineer | Savannah, GA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a99916390a313642c650f9b) |
 | ↳ | Associate Civil Engineer - Transportation Infrastructure | San Diego, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b232b48714c4b0694cf28b4) |
-| **PCL Construction** | Traffic/Transportation Engineer | Atlanta, GA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2462e6d32cd76f641e84ca) |
 | **Novo Nordisk** | Graduate Transportation Planner - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2b19770f76006e96e0f02d) |
 | **North Dakota Department of Transportation** | Transportation Engineer 3034124 | Minot, ND | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b298b5a14df4cb6e63d1ee3) |
 | **North Carolina Department of Agriculture and Consumer Services** | Public Works Intern (Transportation) | Mountain View, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b28e3e26b78cb638370ec7c) |
@@ -164,7 +175,6 @@
 | ↳ | Transportation Intern | Atlanta, GA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa1dab8ef23570cae2468f8) |
 | **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1) | San Francisco, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6af2174662fb9f5fcd8938cf) |
 | **C&S Companies** | Summer 2027 Intern - Civil Engineering (Transportation) | Syracuse, NY | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b294ede8c05d77f4127015f) |
-| **ByteDance** | Traffic/Transportation Engineer | Nashville, TN | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b246302e1324869ae9ff73c) |
 | **Benesch** | Roadway Designer | Chicago, IL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6af091600fe787d00ed1e98d) |
 | **BGE, Inc.** | HOUSTON - Roadway - Transportation, Internship | Houston, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b297554b389ac6326acd5bb) |
 | **Arcadis** | Roadway Design Engineer | New York, NY | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2a813afa9450e2fd079d5f) |
@@ -178,7 +188,6 @@
 | **Patel, Greene & Associates, LLC (PGA)** | Roadway Engineer Intern | Temple Terrace, Florida | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a54f0beae07d60a8d00ddef) |
 | **Mass. Electric Construction Co.** | Field Engineer- MEC Transportation | Homer City, PA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a7a68e067a1ad0bc53d3454) |
 | **Jacobs** | Aviation Civil Engineer | San Antonio, TX | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6aebc91a765815f7d7463b0b) |
-| **HDR** | Roadway Intern | Atlanta, GA | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6aa4936cc1928370a285e854) |
 | **Benesch** | Transportation Engineering - Roadway/Highway Design Internship | Atlanta, GA | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a972d6d246d697dcee03c2a) |
 | ↳ | Transportation Engineering - Roadway/Highway Design Internship | Chicago, IL | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a997c2e040e5c3d075967f2) |
 | ↳ | Transportation Engineering - Roadway Design Internship | Raleigh, NC | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6ab0abae3dbb1f8967cf3553) |
@@ -440,22 +449,13 @@
 | **LaBella Associates** | Junior Highway Engineer | Charlotte, NC | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/69d95b865356a60f40fd9222) |
 | **Farnsworth Group, Inc.** | Civil Engineering Associate – Transportation – Entry-Level | Belleville, IL | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af8754e35427cce9bb2de72) |
 | **Sundt Construction** | Transportation Intern - Estimating | Irving, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac02d150e027c0f3b3a03d3) |
-| ↳ | Transportation - Intern - Engineer | Texas | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbf6889e3e874dbfba2c8f) |
 | **STV** | Rail/Transit Engineering Intern - Summer 2027 | Philadelphia, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13405b593d8542eff55bfd) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7 | Watertown, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbf0e746a8cabdc1ff5c69) |
-| ↳ | Professional Engineer 1 (Civil/Transportation) NYHELPS - Region 7 | Watertown, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbf0ab9e3e874dbfba2bf4) |
-| **Michael Baker International** | Roadway Design Intern, Summer 2027 | Tampa, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd37520e027c0f3b394206) |
 | **Mead & Hunt** | Transportation Engineering Intern | Baltimore, MD | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa458b3c1928370a285d9c1) |
 | **Jacobs** | Civil Engineering Intern (Roadway Design) - Summer 2027 | Boise, ID | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a99f1a28a8b765bc55f672d) |
-| **HDR** | Transportation Engineering Intern/Co-Op (Highways/Roadways)- Raleigh | Raleigh, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abd64964ac55253f5d5d2f7) |
-| ↳ | Transportation Engineering Intern/Co-Op (Highways/Roadways)- Charlotte | Charlotte, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13ea4477e3753873e1ff1a) |
-| ↳ | Transportation Engineering Intern/Co-Op (Hydraulics) | Raleigh, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abe60f14ac55253f5d602e2) |
+| **HDR** | Transportation Engineering Intern/Co-Op (Highways/Roadways)- Charlotte | Charlotte, NC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13ea4477e3753873e1ff1a) |
 | ↳ | ITS / Traffic Designer / EIT | Glen Allen, VA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abf85f20e027c0f3b39d46a) |
-| ↳ | Civil/Highway Designer/EIT | New York, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13ea12de6c72603b513b15) |
-| **Farnsworth Group, Inc.** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adcbb315dc7953215a37c7a) |
-| ↳ | Civil Engineering Associate – Transportation – Entry-Level | Effingham, IL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af86c1d42ae65e2c8f3d2a1) |
-| **DOWL** | Traffic Internship - Summer 2027 | Spokane, WA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa3e18ef7baf881567cbd53) |
-| ↳ | Traffic Internship - Summer 2027 | Helena, MT | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa40189f3aa936e2cdaf444) |
+| **DOWL** | Traffic Internship - Summer 2027 | Helena, MT | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa40189f3aa936e2cdaf444) |
 | **VHB** | Transportation Design Intern- Summer 2027 | Atlanta, GA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ab6ac4cd85922de20ce61db) |
 | ↳ | Transportation Design Intern- Fall 2027 | Atlanta, GA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ab6ac934873fd3fd852e90f) |
 | **Target Engineering Group** | Transportation Intern | Seattle, WA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13587219a2251d9057ce23) |
@@ -611,7 +611,6 @@
 | **Colliers Engineering & Design** | Highway & Traffic Engineer | Hamilton, NJ | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6ae92748fb2cd420ace6c860) |
 | **City of Arlington** | Graduate Engineer - Traffic Engineering | United States | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b07200bb624dcc57de77a24) |
 | **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2) | San Francisco, CA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6aee8650d20350c7a507dd2b) |
-| **Cisco** | Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500) | San Francisco, CA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b0648a20e7eacd1ea6472e6) |
 | **Bell & Evans** | Summer 2027 Internship - Transportation | Fredericksburg, PA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b05c05d2cb8a4d8561c669b) |
 | **Arcadis** | Traffic Internship | Atlanta, GA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b04a3adb4933fb9f435feed) |
 | ↳ | Roadway Design Engineer | Nashville, TN | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b05f6843e56157448ed23c4) |
@@ -700,8 +699,6 @@
 | **Kimley-Horn** | Transportation Planning Intern | Austin, TX | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8603342ae65e2c8f3c93a) |
 | **Horrocks** | Engineer-In-Training - Roadway | Reno, Ohio | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6ac0257a8ff3fb9b3bc7b009) |
 | **FlatironDragados** | Electrical Estimator, Roadway Electric | Scottsdale, AZ | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6ada4af403d2da7528913b28) |
-| **WSP in the U.S.** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af71051824228640064194c) |
-| ↳ | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7 | Watertown, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af710513ba46d7b6c162fe2) |
 | **Trilon** | Entry-Level Transportation Engineer | Virginia Beach, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af77acbe3d8d612bf423e73) |
 | **State of Arizona Enterprise Technology (ASET)** | Transportation Engineer In Training | Phoenix, AZ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7b19416215fdeb90d3124) |
 | **Rinker Design Associates** | Entry-Level Transportation Engineer | Virginia Beach, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7760141166cab7564bbe2) |
@@ -713,19 +710,13 @@
 | ↳ | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 10 | North Merrick, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7105641166cab75647c05) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 10 | Babylon, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af750408242286400643dba) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 10 | Babylon, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af758d5e3d8d612bf422783) |
-| **Michael Baker International** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7 | Watertown, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af710513ba46d7b6c162fe2) |
-| **Mercury Systems** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af71051824228640064194c) |
 | **LJA** | Civil Engineering Intern - Transportation | Dallas, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa04b3e5b2d5633ef3bdb5b) |
 | **Kitchens To Go by Mobile Modular** | Summer 2027 Transportation Analyst Intern | Pasadena, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af79aaac7349029d7097a3a) |
 | **Kimley-Horn** | Transportation Planning Intern | Sacramento, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac67ebb8ff3fb9b3bc8d6e3) |
 | **KCI** | Transportation Engineering Intern | Duluth, GA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af72f8441166cab75648b23) |
-| **Inversion** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af71051824228640064194c) |
 | **Houston Engineering, Inc.** | Civil Engineer Intern - Transportation/Municipal | Maple Grove, MN | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af72d643ba46d7b6c163d82) |
 | ↳ | Civil Engineer Intern- Transportation/Municipal | Eden Prairie, MN | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af72d61824228640064267a) |
 | **HDR** | Roadway Intern - Summer 2027 | Pittsburgh, PA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abebf94372c01f6cd725579) |
-| **Enterprise Fleet Management** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7 | Watertown, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af710513ba46d7b6c162fe2) |
-| **Amazon** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af71051824228640064194c) |
-| ↳ | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS - Region 7 | Watertown, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af710513ba46d7b6c162fe2) |
 | **AECOM** | Traffic Engineering Intern - Hiring Event with AECOM - Raleigh | Raleigh, NC | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad4d61d810010ec72f5f06e) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af6320b80054650a5e7d019) |
 | **Mott MacDonald** | Graduate Highways Engineer - 2027 | Houston, TX | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6abd273b372c01f6cd71e876) |
@@ -979,7 +970,6 @@
 | **HDR** | Roadway Engineering Intern | Minneapolis, MN | Internship | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6adc8683389e06bb41ad6780) |
 | **Consor** | Transportation Intern | Walnut Creek, CA | Internship | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6abff73ed9621c5b28395876) |
 | **Whitman, Requardt and Associates, LLP** | Highway Engineer - Entry Level | Wilmington, DE | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb5f589e3e874dbfb9f8dc) |
-| **Sundt Construction** | Student Intern 2027 - Transportation Construction Services | Salt Lake City, UT | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6ab1a40223005eee3545bbf2) |
 | **North Carolina Department of Agriculture and Consumer Services** | Engineering Technician - Asset Management (Roadway Data Group) | Medina, MN | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb6f8c46a8cabdc1ff2c0b) |
 | **Mead & Hunt** | Transportation Planning Intern | Denver, CO | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6ad5dbde950ef68d51832c92) |
 | **Jacobs** | Transportation/ Civil Engineering Intern - Summer 2027 | St. Louis, MO 63102 | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6aa1d99e0ffb3d4fea6b7729) |
@@ -1183,22 +1173,15 @@
 | **BNSF Railway** | Engineering (Roadway Equipment) Summer Intern 2027 Job Details / BNSF | Brainerd, MN | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a9bd6512c964816f65e8876) |
 | **Arup** | Transportation Planning Intern | San Francisco, CA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8325ffcdafb60c6a480a1) |
 | **Alliant Engineering, Inc.** | Graduate Traffic Engineer | Minneapolis, MN | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a9b4a7a90a313642c6599c1) |
-| **Summit Integrated Systems** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
-| **Oratomic** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
 | **North Carolina Department of Agriculture and Consumer Services** | Transportation Engineering Associate I (61033663) | Charleston County, South Carolina | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac71c6f0e027c0f3b3b5624) |
 | **NV5** | Assistant Transportation Engineer - 4 day work week! - Lower Manhattan! | New York, NY | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6faa2372c01f6cd73fbd2) |
-| **MasTec Communications Group** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
 | **Leonardo DRS** | 2027 Summer - Electrical Sensors & Aviation Engineering Intern - Dallas TX Job Details / Leonardo DRS, Inc. | Dallas, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac67d54064da25272e1aa90) |
 | **Langan Engineering & Environmental Services** | Co-Op - Traffic Engineering | Chicago, IL | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d4) |
 | **Kimley-Horn** | Transit Planning Analyst | Oakland, CA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac67ebc064da25272e1aafe) |
-| **Haley & Aldrich** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
 | **Gresham Smith** | Transportation Student Intern - Traffic (Fall 2026) | Tampa, FL | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6b1598ff3fb9b3bc8e974) |
 | **Garver** | Transportation Intern - Municipal | Kansas City, MO | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a5a5e4b3ac7627fe9003b1a) |
 | **GFT** | Intern - Roadway Engineering | Wichita, KS | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa9dbde09ae03adcacdfcaa) |
-| **Carollo Engineers** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
-| **Bonded Lightning Protection Systems, Ltd.** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
 | **Apex Companies** | Transportation Engineering Co-Op | Quincy, MA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac661dd4ac55253f5d79e19) |
-| **Amazon Web Services (AWS)** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fe0b4ac55253f5d7cc7c) |
 | **Woolpert** | Transportation Intern - Ohio (Spring 2027) | Cincinnati, OH | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a8c6087581f2d7bfdfe3342) |
 | **VHB** | Entry-Level Traffic Engineer | Augusta, ME | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac4bec2d9621c5b283a1e87) |
 | **Ulteig** | Graduate Engineer - Surface Transportation | Fargo, ND | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac509b6064da25272e145b8) |
@@ -1228,11 +1211,9 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Transportation Planning (Bike/Ped) Intern | Atlanta, GA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3b494372c01f6cd731a2e) |
 | **KPFF Consulting Engineers** | Civil Transportation Intern | Seattle, WA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a9717d3246d697dcee0350a) |
 | **JMT** | Roadway Engineering Intern | Knoxville Metropolitan Area, Tennessee | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac41c300e027c0f3b3a9540) |
-| **Henkel** | Transportation Engineering & Highway Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f8340e027c0f3b3a870b) |
 | **HNTB** | Co-op Engineer: Highway and Transportation - Spring/Summer 2027 | Philadelphia, PA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f91d0e027c0f3b3a876c) |
 | **Garver** | Transportation Intern - Roadway | San Antonio, TX | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a6be11b57120971bf3a95b7) |
 | **Fishbeck** | Transportation Engineering Intern (Drainage Focus) | Grand Rapids, MI | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3d636064da25272e0fae4) |
-| **AIMRIGHT** | Transportation Engineering & Highway Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3e273d9621c5b2839e671) |
 | **Hanson Professional Services Inc.** | Aviation Civil Engineer (EIT) | Orlando, FL | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6a591ffe63a8f619507c0609) |
 | ↳ | Aviation Civil Engineer (EIT) | Springfield, IL | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6a5109beae4052672fe96515) |
 | **Mass. Electric Construction Co.** | Field Engineer Intern - MEC Transportation (Summer 2027) | Washington, DC | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa50bd5930bff471a29cc8f) |
@@ -1276,18 +1257,3 @@
 | **ICF** | 2027 Summer Intern, Transportation Planner (Arlington, VA) | Arlington, VA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbf7b3d6acfd3dd29fb1ab) |
 | **GigFinder.ai** | Civil Engineering Intern (Transportation Development) - Summer 2027 | Indiana | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbfe8f3217d1d13329c705) |
 | **AKRF** | Traffic and Transportation Intern | New York, NY | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbd7d1d6acfd3dd29fa21a) |
-| **WSP** | Transportation Engineering Intern- Spring Intern 2027 | Tucson, AZ | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaa95a7220f52e62ae7866) |
-| **Tighe & Bond** | Entry Level Staff Engineer - Roadway Design - Summer 2027 | Shelton, CT | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa83b2882e82a31997c4924) |
-| **State of Indiana** | Highway Engineering Assistant Job Details / State of Indiana | West Lafayette, IN | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba2977d9f95d9be16a32ff) |
-| **RS&H** | Airfield Engineering Associate I | Minneapolis, MN | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a513dd1ae4052672fe982d9) |
-| **RK&K** | Engineer I - Roadway Designer | Richmond, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab6c0a8d85922de20ce6a82) |
-| **Goodwyn Mills Cawood (GMC)** | Transportation Intern (University of Tennessee - Knoxville) | Brentwood, TN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf0717220f52e62ae9164) |
-| **Garver** | Transportation Intern - Roadway | Tulsa, OK | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba60f0be5f1e9325115379) |
-| **CRW Engineering Group, Inc.** | Civil Engineering, Transportation Intern | Anchorage, AK | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaed5fd2914e9273eee183) |
-| **AtkinsRéalis** | ITS & Traffic Engineering Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb1e78d2914e9273eefa05) |
-| **SKXYWTF** | Student Intern 2027 - Transportation Traffic | DeBary, FL | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab1a41e191d8c340dbdc0ed) |
-| **HNTB** | Intern Engineer- Roadway- Summer 2027 | Las Vegas, NV | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab97d1462bb1fbd451e06ee) |
-| **Garver** | Transportation Intern - Environmental | Rogers, AR | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f4a19927c79391ad07983) |
-| ↳ | Transportation Intern - Roadway | Del City, OK | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab915f7ba1c25652c61424a) |
-| **Enervexa PowerLabs** | Student Intern 2027 - Transportation Traffic | DeBary, FL | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab1a41e191d8c340dbdc0ed) |
-| **AECOM** | Roadway Design Engineer | Tampa, FL | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab52ea9b3db59402d0fb353) |

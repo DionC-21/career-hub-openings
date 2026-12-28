@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-65 postings from 90 to 180 days ago. Many of these have closed.
+59 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |
 | **LifePort** | Composite Manufacturing Engineer I | Woodland, WA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aadbf983dbb1f8967cef5e6) |
 | **Civil & Environmental Consultants, Inc.** | Architectural Structures Intern | Oklahoma City, OK | Internship | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6a9af8921388387060595a80) |
 | **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, California | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6a133f9b12f8b43cf398eaf8) |
@@ -35,14 +36,7 @@
 | **TYPSA US** | Structures Designer/EIT-1 | Phoenix, AZ | Entry-level job | 2026-08-28 | [Apply](https://jobright.ai/jobs/info/6a92084c8e59685453378c2e) |
 | **LiquidPiston** | Composite Engineering Intern - Fall 2026 | Suffield, CT | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8ccc0a2f736c304f2a7f38) |
 | **Boeing** | Entry-Level Loads and Dynamics Engineer | Berkeley, MO | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8ddab847679c68bf5e523b) |
-| **We Energies** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| **Tatham Engineering** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a281d797061b51a3a5f34c5) |
-| **NVIDIA** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
 | **Karman Space & Defense** | Composites Manufacturing Engineer I | Huntington Beach, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a88752a680f314a29d3bff5) |
-| **Eurofins** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/69fa5368b1fc847fc1aefab4) |
-| ↳ | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| **Asda** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| ↳ | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/69fa5368b1fc847fc1aefab4) |
 | **Reflect Orbital** | Composites Engineering Intern (Fall 2026) | Hawthorne, CA | Internship | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a5f853833ef5c58b4ffe607) |
 | **RTX** | Structures Engineer I (Onsite) | Middletown, CT | Entry-level job | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a834e341081a745e970e50c) |
 | **Janicki** | Stress Engineer | Sedro-Woolley, WA | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a65902c8d536034496085d0) |

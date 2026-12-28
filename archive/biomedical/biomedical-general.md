@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-109 postings from 90 to 180 days ago. Many of these have closed.
+107 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -113,5 +113,3 @@
 | **TRIMEDX** | Biomedical Engineering Intern | Stamford, CT, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4665e9c2d11a6a4666edfe) |
 | **Nuvance Health** | Biomedical Engineer I | Norwalk, Connecticut | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4686c3c2d11a6a4666f5b3) |
 | **Northwell Health** | Biomedical Engineer I | Norwalk, CT | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47447c8204a812e98cb73c) |
-| **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a447b6857ffc220294076c0) |
-| **Brainlab** | Biomedical Engineer (Clinical Associate) | 92801 Orange County, California | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a396ea0649fdf1629300d8b) |

@@ -2,30 +2,35 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-925 postings from the last 90 days, newest first. Updated 2026-12-26.
+887 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sundt Construction** | Water/Wastewater Intern - Engineer | AZ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf68746a8cabdc1ff5cef) |
+| **Michael Baker International** | Civil Associate I, Water Resources | Dearborn, MI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a95acd4c8763a3a87ffb440) |
+| ↳ | Civil Design Associate, Water/Wastewater | Moon Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adb87d40a4cc7090f973569) |
+| ↳ | Civil Associate I, Water Resources | Moon Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adb87d4c5c64fa3d9cafd5e) |
+| **HDR** | Water/Wastewater Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a8dc4b925fc4e7ae3dbd913) |
+| ↳ | Water/Wastewater Engineering Intern- KY | Lexington, KY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a967d41455eaf6a08c17bf3) |
+| ↳ | Water/Wastewater Intern | Kansas City, MO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a984c06def18223c854e84e) |
+| ↳ | Water/Wastewater Intern | Dallas, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1c4763272060a8e3f1fdd) |
+| ↳ | Water/Wastewater Intern (Summer 2027) | Cedar Rapids, IA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1866f0ffb3d4fea6b521d) |
+| ↳ | Water/Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1866cdbc0e60e37e11b01) |
+| ↳ | Water/Wastewater Engineering Intern | Billings, MT | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1a0e92a6d9897b41ee9a5b) |
+| ↳ | Industrial Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa186610ffb3d4fea6b5217) |
+| ↳ | Water/Wastewater Engineering Intern | Lansing, MI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af608bef10ae27369e15ffa) |
+| ↳ | Water/Wastewater Intern | Purchase, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afe45c7758942b6422b8f86) |
+| ↳ | Water/Wastewater Engineering Intern | Madison, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b11d68459467c9f3c096d47) |
+| **GFT** | Wastewater Treatment Process Designer | Denver, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abed1e1064da25272e03307) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Stormwater (Summer 2027) | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0e21fa2266b538d2327af) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Montgomery, AL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fedd876ff64cd1eb49b53) |
-| **HDR** | Water/Wastewater Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a8dc4b925fc4e7ae3dbd913) |
-| ↳ | Water/Wastewater Engineering Intern- KY | Lexington, KY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a95afea4c22023a079351f9) |
-| ↳ | Water/Wastewater Intern | Kansas City, MO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ab617579d4843569fe4cf7c) |
-| ↳ | Water/Wastewater Intern | Dallas, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c4763272060a8e3f1fdd) |
-| ↳ | Water/Wastewater Intern (Summer 2027) | Cedar Rapids, IA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1866f0ffb3d4fea6b521d) |
-| ↳ | Water/Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1866cdbc0e60e37e11b01) |
-| ↳ | Water/Wastewater Engineering Intern | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1a14d704b7a4c0cd6a28e5) |
-| ↳ | Water/Wastewater Engineering Intern | Lansing, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5fd4e8cc703bba47aeab2) |
-| ↳ | Water/Wastewater Intern | Purchase, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afe45c7758942b6422b8f86) |
-| ↳ | Water/Wastewater Engineering Intern | Madison, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b11d469d9699dd7c0d8f270) |
-| ↳ | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
+| **HDR** | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
 | ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b101fd99889c880105169c5) |
 | **DOWL** | Water and Wastewater Internship - Summer 2027 | Reno, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa409bdf7baf881567cce81) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Elko, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3e0a2c1928370a285b025) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa42d36f3aa936e2cdb01ad) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) | Tampa, FL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b20c90b0f54700d33890422) |
-| **Photonic Inc.** | Entry Level Water Engineer | Warwick, RI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab1557cf9692ca98b048d6b) |
-| ↳ | Entry Level Water Engineer | 500 Edgewater Drive, Suite 511, Wakefield, MA 01880 | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa8b23e10b1cd4f416037f8) |
+| **Arcadis** | Entry Level Water Engineer | Plantation, FL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af32d187c81de7a524bcd3e) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Water Infrastructure (Summer 2027) | Frisco, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b10b0273cc7346fb0b2904c) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Huntsville, AL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa0ea54500b01124c77b43a) |
 | ↳ | Water/ Wastewater Engineering Intern - Summer 2027 | Orlando, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af208801116f6f0a076496c) |
@@ -34,8 +39,6 @@
 | ↳ | Entry Level Water Engineer | Madison, WI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6adf9cabc5c64fa3d9cbd914) |
 | **Egis in the U.S.** | Intern, Water / Wastewater | Dallas, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af71884c7349029d7092247) |
 | **Black & Veatch** | Civil Engineer Intern - Water (South Central Region) Job Details / Black & Veatch Family of Companies | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6afb70b7c96cba79575bef94) |
-| **Arkansas Blue Cross and Blue Shield** | Water Engineer Intern | Phoenix, AZ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ada621c4c3adc437cecc468) |
-| ↳ | Water Engineer Intern | Wakefield, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2979f86b78cb6383711ee7) |
 | **Arcadis** | Water Engineer Intern | Syracuse, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a9f15672c964816f65ef3a0) |
 | ↳ | Water/Wastewater Intern - Summer 2027 | Clifton Park, New York | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aabf8b03e3ce93970c7aeed) |
 | ↳ | Water Engineer Intern | Guaynabo, PR | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b25be1b14df4cb6e63c71a8) |
@@ -51,7 +54,6 @@
 | ↳ | Industrial Wastewater Process Engineer | Houston, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6acf74c5c0dd9da253cf293b) |
 | ↳ | Industrial Wastewater Process Engineer | Raleigh, NC | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad0f51c256e49282e6512a0) |
 | ↳ | Industrial Wastewater Process Engineer | Tampa, FL | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad61b7752aa6152bb6918f4) |
-| ↳ | Entry Level Water Engineer | Plantation, FL | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad6d08154bbabbab06fb540) |
 | ↳ | Industrial Wastewater Process Engineer | Indianapolis, IN | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aec92a4ab48a7079381c65d) |
 | **Sundt Construction** | Water Wastewater Group Intern - Engineer | Irving, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b10b2da54b2ba99e32cc3b5) |
 | **Michael Baker International** | Intern, Water Resources -Summer 2027 | Moon Township, PA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad63d0e3dc655658d8e3880) |
@@ -106,19 +108,12 @@
 | **Whitman, Requardt and Associates, LLP** | Transportation - Water Resources Engineer - Intern | Raleigh, NC | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b294b43095adb91852900d9) |
 | **WestLand, a Trinity Consultants Team** | Engineer In Training (Water/Wastewater) | Tucson, AZ | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ac4259b8ff3fb9b3bc84497) |
 | **The University of Kansas** | Assistant Water Quality Researcher | Lawrence, KS | Research | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b295b04095adb9185290bdb) |
-| **Tetra Tech** | Water Engineer 1 | Tampa, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa0ef95dbc0e60e37e0ff9f) |
 | **Simpson Gumpertz & Heger (SGH)** | Structural Engineer, Water Infrastructure | Waltham, MA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a513b8978e364789ca59f95) |
-| **SPX Technologies** | Water Engineer Intern | Phoenix, AZ | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ada621c4c3adc437cecc468) |
-| ↳ | Water Engineer Intern | Guaynabo, PR | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b25be1b14df4cb6e63c71a8) |
-| **PCL Construction** | Entry Level Water Engineer | Middletown, CT | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ab15563d43eb922ca0be152) |
-| ↳ | Entry Level Water Engineer | Plantation, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ad6d08154bbabbab06fb540) |
 | **North Carolina Department of Agriculture and Consumer Services** | Land & Water Resources Intern | Balsam Lake, WI | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2970856b78cb638371191b) |
 | **HDR** | Stormwater Intern-WG | Austin, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a9b49a7d5ff1f3f1c39ea57) |
 | **Gwinnett County Government** | Contracts Intern (Water Resources – Facility Operations) | Buford, GA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b298adeb389ac6326ace0c7) |
-| **ESPO - Public Sector Procurement** | Water Engineer 1 | Tampa, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa0ef95dbc0e60e37e0ff9f) |
 | **City of Lenexa** | Stormwater Intern - Community Development | Lenexa, KS | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29897b095adb91852924b9) |
 | **Center for Public Partnerships & Research** | Assistant Water Quality Researcher | Topeka metropolitan area | Research | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b297e1c6b78cb63837121a0) |
-| **ByteDance** | Entry Level Water Engineer | 500 Edgewater Drive, Suite 511, Wakefield, MA 01880 | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa8b23e10b1cd4f416037f8) |
 | **BGE, Inc.** | HOUSTON - Hydrology and Hydraulics, Internship | Houston, TX | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2978ecb389ac6326acd7e9) |
 | **AtkinsRéalis** | Water Infrastructure Engineering Intern - Summer 2027 | 2018 Powers Ferry Rd, Atlanta, GA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa01e873b5aa83237b07009) |
 | ↳ | Water Infrastructure Engineering Intern - Summer 2027 | Henderson, NV | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aa84a5b2ed333b4ea5ce781) |
@@ -149,8 +144,6 @@
 | ↳ | Civil Engineering Intern, Water/Wastewater | Phoenix, AZ | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b21cc811622c669628fe8a5) |
 | ↳ | Civil Engineering Intern, Water/Wastewater | Greenville, SC | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b21cc7f3e9ec7da8310e6da) |
 | ↳ | Civil Engineering Intern, Water/Wastewater | Virginia Beach, VA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b240e0e426e3652083234e6) |
-| ↳ | Civil Associate I, Water Resources | Dearborn, MI | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a95acd4c8763a3a87ffb440) |
-| ↳ | Civil Associate I, Water Resources | Moon Township, PA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6adb87d4c5c64fa3d9cafd5e) |
 | **Kimley-Horn** | CAD Intern- Water/ Wastewater | St. Petersburg, FL | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b06f005ee0b2dc8c369fe4e) |
 | ↳ | Civil Engineering Analyst - Water/Wastewater | Williamsburg, VA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aff5452aea17e3f50eaface) |
 | **Jacobs** | Entry Level Water/Wastewater Engineer | Wethersfield, CT | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6ac3c7ce0e027c0f3b3a7528) |
@@ -320,14 +313,10 @@
 | ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
 | ↳ | Civil Engineer Intern - Water (Northwest Region) Job Details / Black & Veatch Family of Companies | Tualatin, OR | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6afb705ac96cba79575bef20) |
 | ↳ | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
-| **Sundt Construction** | Water/Wastewater Intern - Engineer | AZ | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbf68746a8cabdc1ff5cef) |
-| **Michael Baker International** | Civil Design Associate, Water/Wastewater | Moon Township, PA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adb87d40a4cc7090f973569) |
 | **Kiewit** | Structural Design Intern - Kiewit Industrial & Water Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13da2977e3753873e1fd26) |
 | **Jacobs** | Civil or Environmental (Water/Wastewater) Engineering Intern – Summer 2027 | Cleveland, OH | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b142ffd19a2251d9057f908) |
 | **HDR** | Stormwater Intern-RR | Round Rock, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab6174dd85922de20ce44e3) |
-| ↳ | Industrial Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa186610ffb3d4fea6b5217) |
 | ↳ | Water/Wastewater Designer/EIT | Virginia Beach, VA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13ea9205340fd786c51d7f) |
-| **GFT** | Wastewater Treatment Process Designer | Denver, CO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abed1e1064da25272e03307) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) Job Details / Black & Veatch Family of Companies | Tampa, FL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6afb704ec96cba79575bef0c) |
 | **STV** | Water/Wastewater Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad9342267bec1d0d9c8466e) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Engineer in Training, Wastewater (Summer 2027) | Oakbrook Terrace, IL | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa0e6323b5aa83237b0b4d7) |
@@ -374,13 +363,11 @@
 | **Arcadis** | Water Engineer | Indianapolis, Indiana | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ac9172dfe8f33a85d5022a4) |
 | **Trilon** | Entry Level Water/Wastewater Engineer | East Brunswick, NJ | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6ae8c218fb2cd420ace68762) |
 | **Tarrant Regional Water District** | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6a970f6bd13b4819f39ded78) |
-| **Syska Hennessy Group** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
 | **North Dakota Office of Guardianship and Conservatorship** | Environmental Scientist for the Drinking Water Program | Bismarck, ND | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0f7d2f4b9d4901f11d4f14) |
 | **North Carolina Department of Agriculture and Consumer Services** | Water Quality Laboratory Intern | Frederick, MD | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0db300c5b0bc482623da26) |
 | **Jacobs** | Entry Level Water Resources Engineer | Denver, CO | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6ad43e78c4290cef14130d94) |
 | **City of Newton, Massachusetts** | Environmental Engineer (Stormwater) | Boston, MA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0db5a839539c788e6db3c1) |
 | **Artheon** | Entry Level Water/Wastewater Engineer | East Brunswick, NJ | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6ae8b6356c51033758f41db4) |
-| **Amazon** | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |
 | **North Carolina Department of Agriculture and Consumer Services** | Stormwater Program Intern | Des Moines, IA | Internship | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0d266b2899ca3847386c66) |
 | **Mott MacDonald** | Water Engineering Internship- 2027 Job Details / Mott MacDonald | Linthicum Heights, MD | Internship | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b02788d505c87ccb3a2f430) |
 | **Jacobs** | Entry Level Water Resources Engineer | San Antonio, TX | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0c4b894f5bb7ef3fe183e7) |
@@ -581,9 +568,6 @@
 | **Trinnex** | Environmental Engineer - Water Services - (Dec 2026 Grads!) | Latham, NY | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aec97fba2661405dc2c45e5) |
 | **STV** | Water/Wastewater Engineering Intern - Summer 2027 | Austin, TX | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aeb9bf2fbe13dfb53df5c84) |
 | ↳ | Water/Wastewater Engineering Intern - Summer 2027 | New York, NY | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aeb6bdf65311d97105b86c0) |
-| **National Grid** | Field Engineer - Water/Wastewater Job Details / Garney Construction | Suffolk, VA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aec44dc80cb7b32eb76ee70) |
-| ↳ | Field Engineer - Water/Wastewater Job Details / Garney Construction | McKinney, TX | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aec44dc55daad9c1f547941) |
-| **HelloFresh** | Field Engineer - Water/Wastewater Job Details / Garney Construction | McKinney, TX | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aec44dc55daad9c1f547941) |
 | **Gresham Smith** | Water + Environment Student Intern - Civil (Summer 2027) | Atlanta, GA | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aecb81ea9ea762a040916de) |
 | **Dewberry** | Water Resources Engineer Intern | Fairfax, VA | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aecaa933967d67f6359e5a5) |
 | ↳ | Entry Level Water/Wastewater Engineer | Fairfax, VA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6ac3e257064da25272e0ff47) |
@@ -620,9 +604,6 @@
 | ↳ | Water/Wastewater Engineering Interns - Networking Event with AECOM - Philadelphia | Philadelphia, PA | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6a9a05ad1388387060592158) |
 | ↳ | Entry-Level Water/Wastewater Engineer - Hiring Event with AECOM – Atlanta, GA | Coral Gables, FL | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea3a5d440b469a1c0abef7) |
 | **Woolpert** | Water Resource Internship (Summer 2027) | Columbia, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ac3ffa58ff3fb9b3bc8361e) |
-| **TruGreen** | Water Resources EIT | Sacramento, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae52a59d7424a2a828ec0a6) |
-| **The Walsh Group - Walsh Construction & Archer Western** | Water Resources EIT | Northampton, MA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ac7f673fe8f33a85d4fe34d) |
-| ↳ | Water Resources EIT | Sacramento, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae52a59d7424a2a828ec0a6) |
 | **Texas Water Utilities** | Civil Engineering Designer Job Details / Nexus Water Group | Covina, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8f89b6c51033758f44e6a) |
 | **Target Engineering Group** | Water & Wastewater Treatment Engineering Intern | Knoxville, TN | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae9285803f4a1104b25a2c4) |
 | **Stantec** | Water Resources EIT | Sacramento, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae52a59d7424a2a828ec0a6) |
@@ -633,7 +614,6 @@
 | **Gannett Fleming** | Intern - Water Engineering | New York, NY | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae913e2a2a252e21942c9c5) |
 | **Felsburg Holt & Ullevig** | Water Resources Engineer, Entry Level - WR0022 | Colorado Springs, CO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a5e716f270e3033b045df57) |
 | **City of Dallas** | Environmental Specialist I (Dallas Water Utilities - Civil Service) | Dallas, TX | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6adf79c70a4cc7090f97f6c0) |
-| **Bristol Myers Squibb** | Water Resources EIT | Sacramento, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae52a59d7424a2a828ec0a6) |
 | **Ardurra** | Water/Wastewater Engineering Intern | Greenville, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a95affc3843db015990688d) |
 | **AECOM** | Entry-Level Water Resources Engineer | Newark, DE | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae4fec2c3139b475b5b7e99) |
 | **Great Lakes Water Authority** | College Intern - Wastewater Engineering | Detroit, MI | Internship | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae81f2477c09cb3bd4b9e12) |
@@ -726,7 +706,6 @@
 | **Burns & McDonnell** | Civil Engineering Intern - Water, Systems (Columbus) | Columbus, OH | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6abc40ae7119e56191cec50c) |
 | **Black & Veatch** | Civil Engineer Intern - Water (South Central Region) | Kansas City, MO | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6aa0b0fb500b01124c77a9e8) |
 | **AECOM** | Entry-Level Civil Engineer - Water - Networking Event with AECOM – Raleigh | Raleigh, NC | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad7e0e252aa6152bb6a07ee) |
-| **Schnabel Engineering** | Industrial Wastewater Process Engineer | Houston, TX | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6acf74c5c0dd9da253cf293b) |
 | **Sarasota County Government** | Watershed Modeling Technical Specialist | United States | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad8dd11950ef68d5184adda) |
 | **Mott MacDonald** | Water Engineering Internship - 2027 Job Details / Mott MacDonald | New York, NY | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ab639a5c6fe0dec811a4674) |
 | **MacKay** | Civil Engineer (EIT) - Water Resources | Chicago, IL | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ace38d0ba99f15ef4123894) |
@@ -743,7 +722,6 @@
 | **Freeport-McMoRan** | 2027 Summer Internship - Geotechnical Engineering & Water Resources - TCLW - Hybrid | Phoenix, AZ | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad80f4be4b94611ab84b6c2) |
 | **CHA Consulting, Inc.** | Entry Level Water Wastewater Engineer | Albany, NY | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6abaa45fd2914e9273eec710) |
 | **Barge Design Solutions** | Civil Engineering Internship (Stormwater) - copy | Peachtree Corners, GA | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6acd226fddd23cce28a10e02) |
-| **BAE Systems** | Water/Wastewater Intern | Bellevue, WA | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad745bf3dc655658d8eb34e) |
 | **Arcadis** | Water/Wastewater Engineering Intern | Dallas, TX | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad785e2e4b94611ab845cd9) |
 | **Tetra Tech** | Civil/Water/Wastewater Engineering Intern or Engineer-in-Training (EIT) | Orlando, FL | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad6263ee4b94611ab83b5ce) |
 | **KCI** | Water Resources Intern (Summer 2027) | Nashville, TN | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6aa06e47dbc0e60e37e0d96e) |
@@ -754,7 +732,6 @@
 | **LJB Inc.** | Water Resources Engineering Co-op / Internship 2027 | Miamisburg, OH | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a889ef24afae74a0834cab4) |
 | **Felsburg Holt & Ullevig** | Water Resources Engineer, Entry Level - WR0020 | Greenwood Village, CO | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad68a0f950ef68d5183b21d) |
 | **Baxter & Woodman** | Water/Wastewater Engineer I | Bannockburn, IL | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a355500ce501060b5cf3cbe) |
-| **Tyler Technologies** | Rural Water Engineering Internship | Fargo, ND | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6aaabf39c85610f4a4841538) |
 | **Slayden Constructors Inc.** | Project Engineer (Water/Wastewater) | Eugene, OR | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6aac4a71636cddf7396f3562) |
 | **Arcadis** | Water Engineer Co-op/Intern | Cincinnati, OH | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad38c04f04335fc70ed9807) |
 | ↳ | Water Resources Intern | Toledo, OH | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6a9b31079c24314c35f9834a) |
@@ -765,7 +742,6 @@
 | ↳ | Water Resources Engineering Intern | San Antonio, TX | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a98866511f73b6462c8f17e) |
 | **Trilon** | Engineer-In-Training – Water Resources | Las Cruces, NM | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a548d898576ec69c01538dc) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Quality Analyst 9-P11/12 - Onsite Wastewater Management Unit | Grand Rapids, MI | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad2353225289a0b3bf54b75) |
-| **Mott MacDonald** | Water/Wastewater Engineering Internship | Sioux Falls, SD | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a989f5083fc6333576329bf) |
 | **LaBella Associates** | Civil Designer - Water/Wastewater | Charlotte, NC | Entry-level job | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ab53264b3db59402d0fb456) |
 | **Kiewit** | Mechanical Engineer Intern - Kiewit Industrial & Water Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad24de383ada13a9da04ca2) |
 | **Garver** | Water Infrastructure Engineering Intern | Greenville, SC | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a7cbfed7c52154b59f5c379) |
@@ -876,14 +852,11 @@
 | **Woodard & Curran** | 2027 Summer Internship - Drinking Water Engineering (Andover, MA) | Andover, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6abfdd8a8ff3fb9b3bc792bc) |
 | **VHB** | Entry Level Water Resources Engineer - 2027 Graduate | Watertown, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3a8e50e027c0f3b3a6c19) |
 | ↳ | Water Resources Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3e2744ac55253f5d6fa57) |
-| **True Anomaly** | Water Resources Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f83c372c01f6cd733230) |
 | **North Carolina Department of Agriculture and Consumer Services** | Associate Hydrologist | Oxnard, CA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac416fa064da25272e11231) |
 | **HDR** | Stormwater Permitting Intern | Austin, TX | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3d2d14ac55253f5d6f469) |
 | **Gannett Fleming** | Water Engineer | Houston, TX | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a79f1789ee17f276dbf04a9) |
 | **Dewberry** | Entry Level Water/Wastewater Engineer | Denver, CO | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6aa045e2a2266b538d22f591) |
 | **Citizens Energy Group** | Engineer I (Wastewater) | Indianapolis, IN | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3ac5f8ff3fb9b3bc8184d) |
-| **Agilent Technologies** | Water Resources Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3e2744ac55253f5d6fa57) |
-| **AIMRIGHT** | Water Resources Co-op | Watertown, MA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3e2744ac55253f5d6fa57) |
 | **AECOM** | Entry-Level Water Resources Engineer – Remediation - Networking Event with AECOM – Boston, MA | Boston, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ab1808dd2a93d5a97ebb141) |
 | **ms consultants, inc.** | Water Engineer Internship - Summer 2027 | Pittsburgh, PA | Internship | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6aaafab5f6bd9d2d17c1ab18) |
 | **Weston & Sampson** | Hydrologist I (MA/NH) | Portsmouth, NH | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac0f736064da25272e09ee6) |
@@ -920,14 +893,3 @@
 | **Douglas County** | Environmental Health Specialist I (Water Team) | Englewood, CO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbe27b7119e56191ce9a1a) |
 | **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
 | **AECOM** | Entry Level Civil/Wastewater Engineers - Hiring Event with AECOM - New York | Bloomfield, NJ | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6aaa030c6d0edc2d91b0d156) |
-| **Trilon** | Entry Level Water/Wastewater Engineer | Albany, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad5e01acb8fc6f09c1d60) |
-| **Pacific Gas and Electric Company** | Field Engineer - Water/Wastewater Job Details / Garney Construction | Nashville, TN | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb0b99d2914e9273eee6e2) |
-| **Olsson** | Engineering Internship - Water Resources | Dallas, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a95ebafc8763a3a87ffd371) |
-| **North Carolina Department of Agriculture and Consumer Services** | Engineer 1/2 - Wastewater Design | Spokane, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf8bed2914e9273eee3fb) |
-| **Knight Piesold USA** | Water Resources Engineer Internship - Summer 2027 | Denver, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa84477930bff471a2a63ab) |
-| **Halff** | Intern, Water / Wastewater | Richardson, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abae54ed2914e9273eedeb6) |
-| **Garney** | Field Engineer - Water/Wastewater Job Details / Garney Construction | Charleston, SC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb0bcfd2914e9273eee6ec) |
-| **Ecolab** | Drinking Water Regulatory Specialist (Remote-US) | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad6e67220f52e62ae891d) |
-| **CRW Engineering Group, Inc.** | Civil Engineering, Water/Wastewater Intern | Anchorage, AK | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab3eaee0b348be729afbd) |
-| **Artheon** | Entry Level Water/Wastewater Engineer | Albany, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abac6ffbe5f1e932511745a) |
-| **Stanley Consultants** | Student Intern 2027 - Water / Wastewater - Civil or Environmental | Chicago, IL | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aa5bef382e82a31997be688) |

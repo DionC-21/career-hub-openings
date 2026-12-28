@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-196 postings from 90 to 180 days ago. Many of these have closed.
+193 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Xcel Energy** | Commercial Energy Efficiency Engineering Intern- CO, MN | Denver, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e544149f4604c7894e913) |
+| **Willdan** | Energy Efficiency Auditor | Maspeth, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a60c1efe3f5ff347d7c57eb) |
 | **Vetted Solutions** | Environmental/Safety/Sustainability Co-op/Intern - Summer 2027 | Marysville, OH | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab77b1662bb1fbd451de035) |
 | ↳ | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab77b1339fd8792cb73e365) |
 | **RoShay Services** | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab81f4e62bb1fbd451deaf9) |
@@ -66,7 +68,6 @@
 | **L'Oréal** | Project Engineer, Sustainability, L'Oréal For The Future, L'Oréal Operations | Somerset, NJ | Entry-level job | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6a8cbf80581f2d7bfdfe5926) |
 | **Hydrite** | Sustainability Intern | Brookfield, WI | Internship | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6aa026b8ea127c379469534c) |
 | **City of Aspen** | Sustainability Intern (Water Conservation/ Electric Vehicle Initiatives) | Aspen, CO | Internship | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6aa05698ea127c37946967a4) |
-| **ByteDance** | Energy Engineer | Willowbrook, IL | Entry-level job | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6a95aedbf28891320e85d2f5) |
 | **Xcel Energy** | Residential Energy Efficiency Engineering Intern- CO | Denver, CO | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9e545468f82b4036739a4e) |
 | **American Honda Motor Company, Inc.** | Environmental/Safety/Sustainability Co-op/Intern - Summer 2027 | Marysville, OH | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a7f6bf2e2030208f276df22) |
 | ↳ | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a55ab3f14f1040fa611a7b9) |
@@ -198,7 +199,3 @@
 | **UC Irvine** | Specialists in Clean Energy Institute at The Henry Samueli School of Engineering | Irvine, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d7958206850566059a1e) |
 | **Tesla** | Internship, Power Electronics Firmware Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45c6614f64ba41dcb4e354) |
 | ↳ | Internship, Compliance Test Engineer, Energy Engineering (Fall 2026) | Fremont, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45fdfe3dbab558e29a3527) |
-| ↳ | Internship, Mechanical Design Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44379257ffc22029406bb5) |
-| **RMR Group** | Intern, Energy & Sustainability | Newton, MA, US | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3957fe06a4fd4b1fab96e5) |
-| **Clark Construction Group** | Energy Engineering Analyst | Irvine, CA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4451b2ef17a815538a3bed) |
-| **Altura** | Energy Engineering Analyst | Irvine, CA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4451b2ef17a815538a3bed) |

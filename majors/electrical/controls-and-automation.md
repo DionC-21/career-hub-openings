@@ -2,13 +2,23 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-26.
+1,197 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **nVent** | Electrical/Controls Engineering Co-Op (January - August 2027) | Anoka, MN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac0262b064da25272e0818a) |
+| **Zipline** | Controls Engineer Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a85daa3cc81eb647e9efb63) |
+| **Nominal** | Instrumentation Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abc8b63187b1378d873e62a) |
+| **Inversion** | Hardware Test and Automation Engineer I | Playa Vista, California | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada4ec003d2da7528913cc5) |
+| **HDR** | Control Systems Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1865def23570cae2443e5) |
+| **GE Vernova** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, SC | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b14184677e3753873e2070b) |
+| **Enterprise Automation, A Tetra Tech Company** | Controls Engineer (Irvine,CA) - March 29, 2027 | Irvine, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afa1af31465de0d45f85683) |
+| ↳ | Controls Engineer (San Diego, CA) - March 29, 2027 | San Diego, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afa1af348f3528e5a730655) |
+| **Charter Steel** | Controls Engineer Intern (Summer 2027) | Shawano, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac0448b8ff3fb9b3bc7b7bc) |
+| **Astranis Space Technologies** | Automation & Controls Engineering Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd92850e027c0f3b3968c9) |
+| ↳ | Automation & Controls Engineering Associate (Summer 2027) | San Francisco, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd9297372c01f6cd7215af) |
 | **Waupaca Foundry** | Electrical Controls Engineer (Internship-Summer 2027) | Waupaca, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12b2af085aa0770a935145) |
 | **Valorantum** | Mechanical Automation Intern | Boston, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fcbcba1c613142a3b3785) |
-| **Nominal** | Instrumentation Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abc8b63187b1378d873e62a) |
 | **MACOM** | Big Data Factory Automation Intern | Durham, NC | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech) |
 | **GE Vernova** | GE Vernova- Controls Engineer- | Schenectady, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) |
 | ↳ | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
@@ -21,13 +31,13 @@
 | **Astranis Space Technologies** | Automation & Controls Engineering Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd92998ff3fb9b3bc717fe) |
 | **Amneal Pharmaceuticals** | Associate Automation Engineer | Branchburg Township, NJ | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af623be79862a378dcf1177) |
 | ↳ | Associate Automation Engineer | Branchburg, NJ | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af61e5aa4a5218a07e83547) |
+| **Advanced Assembly Products** | AI & Automation Engineer Intern | Van Buren Twp, MI | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | **AMETEK** | AI Automation Intern | Orange, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af4f1f12278454e18c39ecf) |
 | ↳ | AI Automation Intern Job Details / Ametek, Inc. | Orange, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af54b943a9a26aee70a4018) |
 | **Trane Technologies** | Regional Controls Engineer | Metairie, LA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11eca5cb4e76ecee63c586) |
 | **The Toro Company** | Automation Engineering Intern - The Toro Company | Bloomington, MN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0f303e3537ca63765f50a2) |
 | **TRC Companies, Inc.** | Automation Engineer I | Augusta, ME | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e45dda1c613142a3b1915) |
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June) | Needham, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af5011e3a9a26aee70a2716) |
-| **Photonic Inc.** | Instrumentation and Controls Engineer | 426 N 44th Street, Suite 340, Phoenix, AZ 85008 | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b129ba4085aa0770a934bc7) |
 | **PACCAR** | Summer Internship 2027 - Control Systems Test Engineering | Mount Vernon, WA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11a2e53a8d78505c9bcf35) |
 | **MechSpire** | Mechanical Automation Intern | Boston, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2ea947a1c613142a3b22ec) |
 | **Lightmatter** | Package Layout Automation Internship - Summer 2027 | Mountain View, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af50453cd7be4db20d8a7c1) |
@@ -42,9 +52,7 @@
 | **Burns & McDonnell** | Instrument & Controls Engineering Intern (Kansas City) | Kansas City, MO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aa4241a73c892d42db4) |
 | ↳ | Instrument & Controls Engineering Intern - Power (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4ac0253dbcd7bb0213e7) |
 | **Autotech Services & Technical Solutions** | Controls Engineer I (PLC) – Entry Level | Blythewood, SC | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2f2a9f4eb7c84abdda92bc) |
-| **Astranis Space Technologies** | Automation & Controls Engineering Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abd92850e027c0f3b3968c9) |
-| ↳ | Automation & Controls Engineering Associate (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abd927cd9621c5b2838d16f) |
-| ↳ | Automation & Controls Engineering Associate (Summer 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abd9297372c01f6cd7215af) |
+| **Astranis Space Technologies** | Automation & Controls Engineering Associate (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abd927cd9621c5b2838d16f) |
 | **Arcadis** | Instrumentation and Controls Engineer | 426 N 44th Street, Suite 340, Phoenix, AZ 85008 | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b129ba4085aa0770a934bc7) |
 | **Zekelman Industries** | Electrical and Controls Engineer - Intern | Rochelle, IL | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af39e6cf6053e296fc7eabb) |
 | **WD** | Servo Control Engineer | San Jose, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7a16db67a1ad0bc53d17dd) |
@@ -55,11 +63,8 @@
 | ↳ | Environmental & Thermal Control Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7cc5d950ef68d51843f7e) |
 | **Samsung Semiconductor** | 5G Network Intelligence and Automation Intern | Plano, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af37b78769e9374033c6b2f) |
 | **Nucor Corporation** | NSMEM Level 2 Automation & Controls Engineering Intern- Summer 2027 | Memphis, TN | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1088ef0e58d1ef57a43e13) |
-| **NVIDIA** | Automation & Controls Engineer (Raptor Manufacturing Systems) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a45c6c6076271587529e014) |
-| **MYR Group** | Environmental & Thermal Control Engineer (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7cc5d950ef68d51843f7e) |
 | **Los Alamos National Laboratory** | Robotics & Automation Intern - Graduate | Los Alamos, NM | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad71fa73dc655658d8eaa2b) |
 | **ISO New England Inc.** | EMS SCADA Communications Engineer | Holyoke, MA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aea9e50897466e69e320450) |
-| **Humanscale** | Manufacturing Automation Engineer, Solar (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ae91674a2a252e21942cb1c) |
 | **Harris** | Building Automation Intern | Boise, ID | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aa0b2765b2d5633ef3c0353) |
 | ↳ | Building Automation Intern | Sioux Falls, SD | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6adbd5920a4cc7090f9754fd) |
 | **HDR** | Control Systems Engineering Intern/Co-Op | Charlotte, NC | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1082ee0e58d1ef57a43774) |
@@ -153,7 +158,6 @@
 | **WEG Electric Corp. (USA)** | Business Systems & Automation Intern | Duluth, GA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b24495c426e3652083257db) |
 | **Novelis** | Automation Engineering Intern | Guthrie, KY | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ab2d40478c69ff506c40c8d) |
 | **Johnson Controls** | Controls Systems Designer | Spokane, WA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b21992bf16ddea9fb4c0b83) |
-| **Inversion** | Hardware Test and Automation Engineer I | Playa Vista, California | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ada4ec003d2da7528913cc5) |
 | **Interlake Mecalux, Inc.** | Controls Engineer | Melrose Park, IL | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6aff7d07c1c02a9acd80cb51) |
 | **Hydromenta Systems** | Automation Engineering Intern | El Segundo, CA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2517e38adab3bec56072cb) |
 | **Harvest Midstream Company** | I-2712 - SCADA Systems Intern | Houston, TX | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2570958c05d77f41264f27) |
@@ -275,338 +279,11 @@
 | **Westinghouse Electric Company** | Summer Intern - Control System Platforms & Standards | Warrendale, Pennsylvania | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6ac95578af788e6ad3b5b1ba) |
 | ↳ | Summer Intern - Control System Platforms & Standards Job Details / Westinghouse Electric Company, LLC | Warrendale, Pennsylvania | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6adab0b454bbabbab07187f8) |
 | ↳ | Summer Intern - Control System Platforms & Standards Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6af8229042ae65e2c8f3b07a) |
-| **Terracon** | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7455959ce4f699bfe50f) |
-| ↳ | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, Electrical I&C | DeKalb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdd8) |
-| ↳ | Engineer, Electrical I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74465ce7b69084da0bf6) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, Electrical I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743ac556152b40924f59) |
-| ↳ | Engineer, Electrical I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7436be37db81c2bcb13a) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, Electrical I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742990b92e4d0cd5a650) |
-| ↳ | Engineer, I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74278765b02ed79ba417) |
-| ↳ | Engineer, Electrical I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742690b92e4d0cd5a646) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742375a7562d0085fd57) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740a959ce4f699bfe45e) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe75a7562d0085fd13) |
-| ↳ | Engineer, I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3cf) |
-| ↳ | Engineer, I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f62e69ff207dfbe7fe) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
-| ↳ | Engineer, Electrical I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73e975a7562d0085fcea) |
-| ↳ | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745790b92e4d0cd5a6c7) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41b) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7411959ce4f699bfe48c) |
-| ↳ | Engineer, I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740d2e69ff207dfbe846) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| ↳ | Engineer, I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b54) |
-| ↳ | Engineer, I&C | Marengo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74072e69ff207dfbe836) |
-| ↳ | Engineer, Electrical I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74075ce7b69084da0b53) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fabe37db81c2bcb0b1) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
-| ↳ | Engineer, I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745390b92e4d0cd5a6bf) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74518765b02ed79ba476) |
-| ↳ | Engineer, Electrical I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7431c556152b40924f32) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3d0) |
-| ↳ | Engineer, Electrical I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ee959ce4f699bfe41d) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74474818b9566e31ce12) |
-| ↳ | Engineer, Electrical I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743e8765b02ed79ba455) |
-| ↳ | Engineer, I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743d90b92e4d0cd5a680) |
-| ↳ | Engineer, Electrical I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be1a02) |
-| ↳ | Engineer, Electrical I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa50e) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74144818b9566e31cd80) |
-| ↳ | Engineer, Electrical I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f275a7562d0085fcf2) |
-| ↳ | Engineer, I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74434818b9566e31cdff) |
-| ↳ | Engineer, Electrical I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741475a7562d0085fd37) |
-| **Skild AI** | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745390b92e4d0cd5a6bf) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74518765b02ed79ba476) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74474818b9566e31ce12) |
-| ↳ | Engineer, Electrical I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74465ce7b69084da0bf6) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74434818b9566e31cdff) |
-| ↳ | Engineer, Electrical I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742e75a7562d0085fd64) |
-| ↳ | Engineer, Electrical I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742990b92e4d0cd5a650) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41b) |
-| ↳ | Engineer, I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74278765b02ed79ba417) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74144818b9566e31cd80) |
-| ↳ | Engineer, I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7411959ce4f699bfe48c) |
-| ↳ | Engineer, I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740d2e69ff207dfbe846) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740a959ce4f699bfe45e) |
-| ↳ | Engineer, I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b54) |
-| ↳ | Engineer, Electrical I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74075ce7b69084da0b53) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe75a7562d0085fd13) |
-| ↳ | Engineer, Electrical I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be1a02) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
-| ↳ | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745790b92e4d0cd5a6c7) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, Electrical I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7431c556152b40924f32) |
-| ↳ | Engineer, Electrical I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742690b92e4d0cd5a646) |
-| ↳ | Engineer, Electrical I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742375a7562d0085fd57) |
-| ↳ | Engineer, Electrical I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741475a7562d0085fd37) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3cf) |
-| ↳ | Engineer, I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fabe37db81c2bcb0b1) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
-| ↳ | Engineer, Electrical I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ee959ce4f699bfe41d) |
-| ↳ | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7455959ce4f699bfe50f) |
-| ↳ | Engineer, I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743d90b92e4d0cd5a680) |
-| ↳ | Engineer, Electrical I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743ac556152b40924f59) |
-| ↳ | Engineer, Electrical I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742bf37a0e9d31bfa595) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741a959ce4f699bfe49f) |
-| ↳ | Engineer, I&C | Marengo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74072e69ff207dfbe836) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, Electrical I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7448ca2a1f46a5947b59) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, Electrical I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f275a7562d0085fcf2) |
-| ↳ | Engineer, Electrical I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73e975a7562d0085fcea) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3d0) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, Electrical I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa50e) |
-| ↳ | Engineer, Electrical I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7436be37db81c2bcb13a) |
-| ↳ | Engineer, Electrical I&C | DeKalb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdd8) |
-| ↳ | Engineer, Electrical I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743e8765b02ed79ba455) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| **Qualcomm** | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, Electrical I&C | DeKalb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdd8) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74518765b02ed79ba476) |
-| ↳ | Engineer, Electrical I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7431c556152b40924f32) |
-| ↳ | Engineer, Electrical I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742e75a7562d0085fd64) |
-| ↳ | Engineer, Electrical I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742990b92e4d0cd5a650) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41b) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, Electrical I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742375a7562d0085fd57) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7411959ce4f699bfe48c) |
-| ↳ | Engineer, I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740d2e69ff207dfbe846) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| ↳ | Engineer, Electrical I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74075ce7b69084da0b53) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe75a7562d0085fd13) |
-| ↳ | Engineer, Electrical I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa50e) |
-| ↳ | Engineer, Electrical I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73e975a7562d0085fcea) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74434818b9566e31cdff) |
-| ↳ | Engineer, Electrical I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743e8765b02ed79ba455) |
-| ↳ | Engineer, Electrical I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743ac556152b40924f59) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74144818b9566e31cd80) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740a959ce4f699bfe45e) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fabe37db81c2bcb0b1) |
-| ↳ | Engineer, Electrical I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f275a7562d0085fcf2) |
-| ↳ | Engineer, Electrical I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ee959ce4f699bfe41d) |
-| ↳ | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745790b92e4d0cd5a6c7) |
-| ↳ | Engineer, I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745390b92e4d0cd5a6bf) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74474818b9566e31ce12) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, Electrical I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742690b92e4d0cd5a646) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b54) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3d0) |
-| ↳ | Engineer, Electrical I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7448ca2a1f46a5947b59) |
-| ↳ | Engineer, Electrical I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7436be37db81c2bcb13a) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3cf) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
 | **Nexiora Holdings** | Mechanical Automation Engineering Intern | Ohio | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1ed2e12e69ff207dfbeec5) |
-| **KLA** | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7455959ce4f699bfe50f) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74518765b02ed79ba476) |
-| ↳ | Engineer, Electrical I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7448ca2a1f46a5947b59) |
-| ↳ | Engineer, Electrical I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74465ce7b69084da0bf6) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, Electrical I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742bf37a0e9d31bfa595) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741a959ce4f699bfe49f) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, Electrical I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74075ce7b69084da0b53) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f62e69ff207dfbe7fe) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
 | **Intralox** | Controls Engineers- junior level | Baltimore, MD | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6ac94d16fe8f33a85d50338d) |
-| **IMA Life North America** | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745790b92e4d0cd5a6c7) |
-| ↳ | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, Electrical I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7448ca2a1f46a5947b59) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, Electrical I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743ac556152b40924f59) |
-| ↳ | Engineer, Electrical I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7431c556152b40924f32) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, Electrical I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742e75a7562d0085fd64) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74278765b02ed79ba417) |
-| ↳ | Engineer, Electrical I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742690b92e4d0cd5a646) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741a959ce4f699bfe49f) |
-| ↳ | Engineer, Electrical I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741475a7562d0085fd37) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740a959ce4f699bfe45e) |
-| ↳ | Engineer, I&C | Marengo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74072e69ff207dfbe836) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe75a7562d0085fd13) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fabe37db81c2bcb0b1) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
-| ↳ | Engineer, Electrical I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f275a7562d0085fcf2) |
-| ↳ | Engineer, Electrical I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ee959ce4f699bfe41d) |
-| ↳ | Engineer, Electrical I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73e975a7562d0085fcea) |
-| ↳ | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7455959ce4f699bfe50f) |
-| ↳ | Engineer, I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745390b92e4d0cd5a6bf) |
-| ↳ | Engineer, Electrical I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743e8765b02ed79ba455) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740d2e69ff207dfbe846) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3d0) |
-| ↳ | Engineer, I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f62e69ff207dfbe7fe) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
 | **Hydromenta Systems** | Automation Engineering Intern | Columbus, OH | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1ee2618765b02ed79bab60) |
 | **Hewlett Packard Enterprise** | Automation Engineering Intern | Chippewa Falls, WI | Internship | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1b557449662caa721b1468) |
 | **Drive Medical** | Cycle Counter - DCs | South Brunswick, NJ | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b003b1f0f536e0ba7272a49) |
-| **Dodge Industrial** | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74474818b9566e31ce12) |
-| ↳ | Engineer, I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743d90b92e4d0cd5a680) |
-| ↳ | Engineer, Electrical I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743ac556152b40924f59) |
-| ↳ | Engineer, Electrical I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7436be37db81c2bcb13a) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41b) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74144818b9566e31cd80) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3cf) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
-| **Deloitte** | Engineer, Electrical I&C | DeKalb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdd8) |
-| ↳ | Engineer, Electrical I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7448ca2a1f46a5947b59) |
-| ↳ | Engineer, I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74448765b02ed79ba461) |
-| ↳ | Engineer, Electrical I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743e8765b02ed79ba455) |
-| ↳ | Engineer, I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41a) |
-| ↳ | Engineer, Electrical I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742990b92e4d0cd5a650) |
-| ↳ | Engineer, Electrical I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7424c556152b40924f1d) |
-| ↳ | Engineer, Electrical I&C | Dixon, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742349b4975ff6be1a68) |
-| ↳ | Engineer, Electrical I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7423c556152b40924f19) |
-| ↳ | Engineer, I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cbe37db81c2bcb0f5) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741cf37a0e9d31bfa56f) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74144818b9566e31cd80) |
-| ↳ | Engineer, I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740475a7562d0085fd27) |
-| ↳ | Engineer, Electrical I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7402959ce4f699bfe44d) |
-| ↳ | Engineer, I&C | Poplar Grove, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be19ff) |
-| ↳ | Engineer, I&C | Mount Carroll, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa510) |
-| ↳ | Engineer, Electrical I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f275a7562d0085fcf2) |
-| ↳ | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745790b92e4d0cd5a6c7) |
-| ↳ | Engineer, I&C | Mount Morris, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745390b92e4d0cd5a6bf) |
-| ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74518765b02ed79ba476) |
-| ↳ | Engineer, I&C | Malta, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74434818b9566e31cdff) |
-| ↳ | Engineer, Electrical I&C | Baileyville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7436be37db81c2bcb13a) |
-| ↳ | Engineer, Electrical I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7431c556152b40924f32) |
-| ↳ | Engineer, Electrical I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742e75a7562d0085fd64) |
-| ↳ | Engineer, I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74278765b02ed79ba417) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741df37a0e9d31bfa571) |
-| ↳ | Engineer, Electrical I&C | Seward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741475a7562d0085fd37) |
-| ↳ | Engineer, I&C | Durand, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740d2e69ff207dfbe846) |
-| ↳ | Engineer, I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740bca2a1f46a5947acf) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740aca2a1f46a5947acb) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e740a959ce4f699bfe45e) |
-| ↳ | Engineer, Electrical I&C | Chana, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74075ce7b69084da0b53) |
-| ↳ | Engineer, I&C | Orangeville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74064818b9566e31cd57) |
-| ↳ | Engineer, I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe75a7562d0085fd13) |
-| ↳ | Engineer, Electrical I&C | Ashton, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fe49b4975ff6be1a02) |
-| ↳ | Engineer, I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3cf) |
-| ↳ | Engineer, I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fabe37db81c2bcb0b1) |
-| ↳ | Engineer, I&C | Polo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f62e69ff207dfbe7fe) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f5be37db81c2bcb098) |
-| ↳ | Engineer, Electrical I&C | Compton, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73f3f37a0e9d31bfa50e) |
-| ↳ | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7455959ce4f699bfe50f) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74474818b9566e31ce12) |
-| ↳ | Engineer, Electrical I&C | Belvidere, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742bf37a0e9d31bfa595) |
-| ↳ | Engineer, I&C | Lanark, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e741a959ce4f699bfe49f) |
-| ↳ | Engineer, I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b54) |
-| ↳ | Engineer, I&C | Genoa, Illinois | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74044818b9566e31cd53) |
-| ↳ | Engineer, Electrical I&C | Hampshire, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ee959ce4f699bfe41d) |
-| ↳ | Engineer, I&C | Beloit, WI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74532e69ff207dfbe8d5) |
-| ↳ | Engineer, Electrical I&C | Davis Junction, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742690b92e4d0cd5a646) |
-| ↳ | Engineer, I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7411959ce4f699bfe48c) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73fa8765b02ed79ba3d0) |
-| ↳ | Engineer, Electrical I&C | Rochelle, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e7426c556152b40924f23) |
-| ↳ | Engineer, Electrical I&C | Cedarville, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742375a7562d0085fd57) |
-| ↳ | Engineer, I&C | Marengo, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74072e69ff207dfbe836) |
-| ↳ | Engineer, I&C | German Valley, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e743d90b92e4d0cd5a680) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74298765b02ed79ba41b) |
-| ↳ | Engineer, Electrical I&C | Esmond, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73ff75a7562d0085fd18) |
-| ↳ | Engineer, I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e745275a7562d0085fdda) |
-| ↳ | Engineer, Electrical I&C | Rockford, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e73e975a7562d0085fcea) |
-| ↳ | Engineer, I&C | Roscoe, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e742f2e69ff207dfbe887) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74085ce7b69084da0b56) |
-| ↳ | Engineer, Electrical I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74465ce7b69084da0bf6) |
 | **Constellation** | Engineer, Electrical I&C | Pearl City, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e746275a7562d0085fde7) |
 | ↳ | Engineer, Electrical I&C | Eldena, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74465ce7b69084da0bf6) |
 | ↳ | Engineer, Electrical I&C | Eleroy, IL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1e74528765b02ed79ba47d) |
@@ -751,11 +428,6 @@
 | **Corning Incorporated** | Controls Engineer Job Details / Corning | Newton, North Carolina | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b17c7fcf28a70c909493b3b) |
 | **Cleveland-Cliffs** | Process Control Engineering Intern | East Chicago, IN | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa3c4155c11cce36036642c) |
 | **CDM Smith** | Automation Engineering Intern (Summer 2027!) | Atlanta, GA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1733b5de7588c096cb0d0f) |
-| **Arup** | Controls Engineer Job Details / Corning | Newton, North Carolina | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b17c7fcf28a70c909493b3b) |
-| **Western Health** | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968737079c74d5587b84) |
-| ↳ | Engineer, Electrical I&C | Pearl City, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17967b846376c5e53cc14f) |
-| ↳ | Automation & Controls Engineer | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179688846376c5e53cc15c) |
-| ↳ | Automation & Controls Engineer | Middletown, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179690846376c5e53cc160) |
 | **Pieper Automation** | Automation Engineering Intern | Wrightstown, WI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a5dc14663a8f619507d08e0) |
 | ↳ | Automation Engineering Intern | New Berlin, WI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aad8a116956574eac8b652e) |
 | **PPC Partners Inc.** | Automation Engineering Intern | Wrightstown, WI, 54180 | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a05fc24320bff2205ea6b60) |
@@ -764,35 +436,7 @@
 | **North Carolina's Electric Cooperatives** | SCADA/Metering Intern | Raleigh, NC | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1709830e5f00f17d06a794) |
 | **Nabors Industries** | Intern - Controls Engineering (Performance Tools) | Houston, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b00bb00dfa58e4c244de01c) |
 | **Lennox** | MES & Industrial Automation Intern | Richardson, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b120c2fceef8eadd2d72977) |
-| **Impulse Space** | Engineer, I&C | Rock City, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17968737079c74d5587b84) |
 | **Greenheck Group** | Automation Engineer Co-op | Schofield, WI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b177eaed3076a5cf9a9ca25) |
-| **Elevate Aircraft Seating** | Automation & Controls Engineer | Middletown, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179690846376c5e53cc160) |
-| ↳ | Automation & Controls Engineer | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179688846376c5e53cc15c) |
-| ↳ | Engineer, I&C | Malta, Illinois | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179675752291562189ea1d) |
-| ↳ | Engineer, I&C | Eldena, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179672d3076a5cf9a9d0b0) |
-| ↳ | Engineer, Electrical I&C | Marengo, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17966bd3076a5cf9a9d077) |
-| ↳ | Engineer, I&C | Chana, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17966ab9f85466568f6cbe) |
-| ↳ | Engineer, Electrical I&C | Byron, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179665846376c5e53cc113) |
-| ↳ | Engineer, Electrical I&C | Winnebago, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179660de7588c096cb378c) |
-| ↳ | Engineer, I&C | German Valley, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17965ab9f85466568f6c7f) |
-| ↳ | Engineer, Electrical I&C | Belvidere, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179657de7588c096cb3763) |
-| ↳ | Engineer, Electrical I&C | Polo, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17965437079c74d5587ace) |
-| ↳ | Engineer, Electrical I&C | Rock City, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179651752291562189e96b) |
-| ↳ | Engineer, I&C | Lanark, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17964b752291562189e93e) |
-| ↳ | Engineer, I&C | Rockford, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179644de7588c096cb36f4) |
-| ↳ | Engineer, I&C | Kirkland, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179642d3076a5cf9a9cf82) |
-| ↳ | Engineer, I&C | Steward, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17963fd3076a5cf9a9cf7a) |
-| ↳ | Engineer, I&C | Marengo, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17963a846376c5e53cc00b) |
-| ↳ | Engineer, Electrical I&C | Seward, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179639b9f85466568f6be0) |
-| ↳ | Engineer, I&C | Seward, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179638de7588c096cb36c0) |
-| ↳ | Engineer, Electrical I&C | Mount Morris, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179637de7588c096cb36bb) |
-| ↳ | Engineer, Electrical I&C | Cedarville, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179635846376c5e53cbfd3) |
-| ↳ | Automation & Controls Engineer | Glenhaven, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179634752291562189e8df) |
-| ↳ | Engineer, Electrical I&C | German Valley, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179633752291562189e8d8) |
-| ↳ | Engineer, I&C | Belvidere, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17962e37079c74d55879f7) |
-| ↳ | Engineer, I&C | Holcomb, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17962ede7588c096cb367a) |
-| ↳ | Engineer, I&C | Polo, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17962a846376c5e53cbf71) |
-| ↳ | Engineer, Electrical I&C | Pearl City, IL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17967b846376c5e53cc14f) |
 | **Constellation** | Engineer, Electrical I&C | Malta, Illinois | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179669d3076a5cf9a9d06e) |
 | ↳ | Automation & Controls Engineer | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179688846376c5e53cc15c) |
 | ↳ | Automation & Controls Engineer | Saint Helena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17967fb9f85466568f6d1b) |
@@ -806,16 +450,13 @@
 | **Burns & McDonnell** | Instrument & Controls Engineering Intern - Power (Denver) | Denver, CO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1791f137079c74d5587917) |
 | **Brewer Science** | Controls Engineer Intern | Vichy, MO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b046e99526905eb2bcf6f58) |
 | **Amentum** | Controls and Instrumentation Engineer Intern | Detroit, MI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17975a37079c74d5587ba4) |
-| **nVent** | Electrical/Controls Engineering Co-Op (January - August 2027) | Anoka, MN | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ac0262b064da25272e0818a) |
 | **Olin** | Process Controls Engineer 6-Month Co-Op - 2027 | McIntosh, AL | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ad9e60072a77caf5746551c) |
 | **Katalyst Space** | Guidance, Navigation, and Control Engineer | Broomfield, CO | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a63d3245c7e2d715ebae3d9) |
 | **ICE** | Summer Internship Program 2027 - Infrastructure Development & Automation Intern | Atlanta, GA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6adbc326c5c64fa3d9cb10a0) |
 | **Greenheck** | Automation Engineer Co-op | Schofield, WI | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b173505b9f85466568f44d9) |
 | **Cleveland-Cliffs** | Process Control Engineering Intern | Mansfield, Ohio | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa3d2a1959a10d7230d4551) |
 | ↳ | Process Control Engineering Intern | Butler, PA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa37a6f83233ca167c8ad6b) |
-| **Charter Steel** | Controls Engineer Intern (Summer 2027) | Shawano, WI | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6ac0448b8ff3fb9b3bc7b7bc) |
 | **Zipline** | Controls Engineer Intern (Spring 2027) | South San Francisco, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a85dad974e02153f1458d2b) |
-| ↳ | Controls Engineer Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a85daa3cc81eb647e9efb63) |
 | **Westinghouse Electric Company** | Summer Intern - Instrumentation and Controls Engineering | Hopkins, SC | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af82329cb5a5d4a77fca2f5) |
 | **Thermo Fisher Scientific** | Embedded Controls Engineer | Marietta, OH | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adcf68446a8cabdc1ff8b80) |
 | **Tesla** | Internship, Powertrain, Manufacturing Automation Controls Engineering (Summer 2027) | Sparks, NV | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b14af9b741fcdbeaa47219d) |
@@ -825,9 +466,7 @@
 | ↳ | Operations Automation Intern | Alsip, IL | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa3943f626f9945308b1a5d) |
 | **Olin** | Process Controls Engineer Co-Op - Spring 2027 | Freeport, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa1c5c0dbc0e60e37e138fd) |
 | ↳ | Process Controls Engineer Co-Op - Fall 2027 | Freeport, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab457220e0ae54eeea48267) |
-| **HDR** | Control Systems Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa1865def23570cae2443e5) |
 | **Graco** | Automation Engineering Co-Op (January - August 2027) | Rogers, MN | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa17ac20ffb3d4fea6b4e89) |
-| **GE Vernova** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, SC | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b14184677e3753873e2070b) |
 | **Cleveland-Cliffs** | Process Control Engineering Intern | Detroit, MI | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abc06557119e56191ceae89) |
 | **Bloom Energy** | Automation Engineering Intern | Fremont, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af7a4ecc7349029d7097d6d) |
 | **Arcadis** | Instrumentation and Controls Engineer | Phoenix, AZ | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b129ba4085aa0770a934bc7) |
@@ -839,7 +478,6 @@
 | **Resilience** | Automation Engineer I | West Chester, OH | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1329ba8871bada0e2803ae) |
 | **Nestlé** | Electrical & Automation Engineer - Night Shift Job Details / Nestle Operational Services Worldwide SA | Anderson, IN | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ae265561f9d9308370b1ab9) |
 | **Lincoln Electric** | Controls Engineer Job Details / Lincoln Electric | Plymouth, MI | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6afe12a5758942b6422b71a0) |
-| **GBA** | Electrical Controls Engineer (Internship-Summer 2027) | Waupaca, WI | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12b2af085aa0770a935145) |
 | **Federal Signal Corporation** | Controls Engineer I | Elgin, IL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b103671311724ec505f6873) |
 | **Eaton** | Control Systems Engineer - Philadelphia, PA | Philadelphia, PA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13263c8871bada0e280096) |
 | **Danfoss** | Controls Engineer Intern | Tallahassee, FL | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12fe2f8871bada0e27e4ff) |
@@ -868,18 +506,13 @@
 | ↳ | Automation & Controls Engineer (Starlink Optical Products) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad6a85567bec1d0d9c712f9) |
 | **RBC Bearings** | Automation Engineer OR Automation Engineer Trainee | Santa Ana, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10a7cb3cc7346fb0b28dd9) |
 | ↳ | Automation Engineer/Automation Engineer Trainee | Santa Ana, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11a1da3a8d78505c9bcc90) |
-| **Micro Precision Calibration** | Automation & Controls Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a7654abbb6ca93ae56121b7) |
-| ↳ | Manufacturing Automation Engineer, Solar (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae91674a2a252e21942cb1c) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - E1 | Littleton, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b105ecf2359c0f0a54eb121) |
-| **Lincoln Electric** | Automation & Controls Engineer (Raptor Manufacturing Systems) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a45c6c6076271587529e014) |
 | **Johnson Controls** | HVAC Controls System Designer Assistant | Honolulu, HI | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f4288adb1c9c7ace6b892) |
 | ↳ | Controls Systems Designer | Rockville, VA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11e7ee085aa0770a9307f8) |
 | **JLL** | Automation Engineering Apprentice | Niagara Falls, NY | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b04f361b4933fb9f436257c) |
 | ↳ | Automation Engineering Apprentice | Windsor, CT | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f0e3f9494bbeafd9afe3b) |
 | ↳ | Automation Engineering Apprentice | North Haven, CT | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10480d311724ec505f7796) |
-| **Eurofins** | Automation & Controls Engineer (Raptor Manufacturing Systems) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a45c6c6076271587529e014) |
 | **Dodge Industrial** | Automation Engineer OR Automation Engineer Trainee | Santa Ana, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10a41ea82eed946e874b09) |
-| **Boeing** | Manufacturing Automation Engineer, Solar (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae91674a2a252e21942cb1c) |
 | **Black & Veatch** | Instrument & Controls Intern - SCADA | Houston, TX | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1089409889c8801051b4a0) |
 | **Avynera Studios** | Mechanical Automation Intern | Boston, MA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b103d6f6aaa284d4e1ff7c9) |
 | **Anduril Industries** | 2027 Guidance, Navigation, & Control Engineer Intern | Costa Mesa, CA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad671b667bec1d0d9c6ef0b) |
@@ -1043,26 +676,13 @@
 | **BeamSphere** | Automation Engineers Internship | Los Angeles, CA | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afe6398758942b6422b98fd) |
 | ↳ | Automation Engineers Interns | Los Angeles, CA | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afdb4590cde47528ec0db7b) |
 | **Wabtec Corporation** | Controls Engineering | Erie, PA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afcdc7194232f5ac42d2c7e) |
-| **Thales** | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
-| ↳ | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
 | **Rolls-Royce** | Controls Engineering – Co-op | Mankato, MN | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afe50290324c008a17e631c) |
 | **NiSource** | Instrumentation & Control Engineer - Job Family | Columbus, OH | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc70fd40b855eb290cad63) |
-| **National Grid** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| **NYC Department of Health and Mental Hygiene** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| ↳ | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
-| **Micron Technology** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
 | **MSHS Pacific Power Group** | Field Service Engineer (Level 1), Control Systems | Mandeville, LA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc7dd440b855eb290cb2cc) |
-| **Legence** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| **Leaf Home** | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
-| ↳ | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
 | **Johnson Controls** | Controls Systems Designer | Hoover, AL | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6ada95b054bbabbab0717ce9) |
 | **Hunter Douglas, Inc.** | Automation & Controls Engineer I | Broomfield, CO | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6adfdf600a4cc7090f984171) |
 | **Greenheck** | Automation Engineer I/II | Schofield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afe6114f3e7976cc610e1a9) |
-| **Google** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| ↳ | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
 | **General Matter** | Automation & Controls Engineer, New Grads | Los Angeles, CA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afcd93c2ac165125e4cd763) |
-| **GLP Canada Ltd.** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| ↳ | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
 | **Dr. Bronner's** | Fair Trade Automation Intern | Vista, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc9c8ae0cdcfc91142dcd5) |
 | **Dematic** | Controls Engineering Intern/Co-Op | Grand Rapids, MI | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6ae90627fb2cd420ace6b622) |
 | **Delek US** | Process Controls Intern | Tyler, TX | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af26d9f0cb834dad9326e76) |
@@ -1070,8 +690,6 @@
 | **BeamSphere** | Automation Engineering Intern | Los Angeles, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc0ae71c71d952627f043f) |
 | ↳ | Automation Engineer Intern | Los Angeles, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afd22a8c9f7ca2bdfb20bbe) |
 | ↳ | Automation Engineering Interns | Los Angeles, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc905b7df9c4ceafebb156) |
-| **BAE Systems** | Instrumentation/Automation Service Engineer I | Marshfield, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af8ac584ddfc50167b98d68) |
-| ↳ | Instrumentation/Automation Service Engineer I | Madison, WI | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6aab710af6bd9d2d17c1c8af) |
 | **Arcadis** | Instrumentation & Controls (I&C) Engineer | Phoenix, AZ | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6adfaec9065c4e77efafa5e7) |
 | **ASML** | PE Electrical Test Group – Automation Engineer – for Electrical Test systems | Wilton, CT | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6adf8d265dc7953215a40232) |
 | **Voith Paper** | Automation Engineering Intern | Appleton, WI | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6abbeafdd6acfd3dd29fab69) |
@@ -1110,32 +728,21 @@
 | **John Deere** | Part-Time Student - Controls Engineering - Greeneville, TN | Greeneville, TN | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8295734e2d29dcb7534bb) |
 | **Ericsson** | AI and Automation Engineer Intern | Plano, TX | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6adb98aa9e3e874dbfba0c45) |
 | **Westinghouse Electric Company** | Summer Intern - Instrumentation and Controls Engineering Job Details / Westinghouse Electric Company, LLC | Columbia, SC | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6adab01e3a69033df225b562) |
-| **Walter P Moore** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abbe2177119e56191ce99ef) |
-| ↳ | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
-| ↳ | GE Vernova- Controls Engineer- | Schenectady, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) |
 | **ServiceNow** | Security Engineering & Automation Intern | Kirkland, WA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af75ae782422864006446c5) |
 | **Rogers Machinery Company, Inc.** | Electrical Controls Engineer Level I or Level II - Corporate | Portland, OR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af762203ba46d7b6c166301) |
-| **New York State Office of Mental Health** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abbe2177119e56191ce99ef) |
-| ↳ | GE Vernova- Controls Engineer- | Schenectady, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) |
-| ↳ | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - E1 | Grand Prairie, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad8f35a67bec1d0d9c80fd2) |
 | ↳ | Flight Test Instrumentation Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abee30cd9621c5b28392356) |
 | ↳ | Flight Test Instrumentation Mechanical Design Engineer - Early Career | Marietta, GA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aecf5d5ab48a70793820186) |
 | ↳ | Flight Test Control Engineer - Early Career | Edwards Air Force Base, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb7e9382f0ac077443a59c) |
-| **Giant Eagle, Inc.** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abbe2177119e56191ce99ef) |
-| ↳ | GE Vernova- Controls Engineer- | Schenectady, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) |
-| ↳ | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
 | **Entegris** | Automation and Controls Interns | Rockrimmon, Colorado Springs, CO | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af73940d0eefb7d11b8a019) |
 | **Cintal, Inc.** | Controls Engineer | Chillicothe, IL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af1eaa362fb9f5fcd891c65) |
 | **AxoraQ** | Engineering Design, Controls & Automation Engineer | Atlanta, GA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6e3a5c7349029d7091481) |
-| **AMERICAN SYSTEMS** | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
 | **Westinghouse Electric Company** | I&C Engineer - Early Career Leadership Development Program Job Details / Westinghouse Electric Company, LLC | Warrendale, Pennsylvania | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af8224e86a9b19681af7ba7) |
 | ↳ | I&C Engineer - Early Career Leadership Development Program Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae8bfe26c51033758f42656) |
 | **SharkNinja France** | SUMMER 2027: CONTROL SYSTEMS & ALGORITHMS INTERN (MAY TO AUGUST) | Needham, MA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af5b1198cc703bba47ac372) |
 | ↳ | SPRING 2027: CONTROL SYSTEMS & ALGORITHMS CO-OP (JANUARY TO JUNE) | Needham, MA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af5b113323c531f31e2c250) |
 | **SharkNinja** | Summer 2027: Control Systems & Algorithms Intern (May to August) | Needham, MA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af50442cbd2ee75d155f200) |
 | **Nor-Cal Controls ES, LLC** | Automation Engineering Trainee | El Dorado Hills, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af643b179862a378dcf2920) |
-| **MTF Biologics** | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ac7e1b4fe8f33a85d4fdd4f) |
 | **Lightmatter** | Package Layout Automation Intern | Mountain View, CA | Internship | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473740008) |
 | **Kleinfelder** | Entry-Level Electrical Controls Engineer | Perrysburg, OH | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aa02914dbc0e60e37e0bb85) |
 | **JST Corporation / Sales America** | Controls Engineer I | Guntersville, AL | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af625f3a4a5218a07e83bba) |
@@ -1196,15 +803,8 @@
 | **Koch Engineered Solutions** | Optical Automation Engineer | Bridgewater, NJ | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6a86ff144afae74a0834601b) |
 | **JR Automation** | Controls Engineering Internship | Nashville, TN | Internship | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af124bb7bf8e8b9eaf847d4) |
 | **Eastman Kodak Company** | Controls Engineering Co-op Job Details / Kodak | Rochester, NY | Internship | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6ab047e7d3af3856cd9929f2) |
-| **TruX Retail Partner** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
-| **Siemens** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
 | **Sabert Corporation** | Controls Engineer Intern | Fort Wayne, IN | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6ad25863c4290cef1412a5e5) |
-| **National Research Council Canada / Conseil national de recherches Canada** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
-| **Mott MacDonald** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
-| **Lockheed Martin** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
 | **Leidos** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
-| **Celestica** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
-| **Babcock International Group** | Associate Settings and Automation Engineer | Framingham, MA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2fe8022f8ddd319faea) |
 | **The Haskell Company** | Summer 2027 Automation Intern | Jacksonville, FL | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aedef6ee0c9de7b05f87eae) |
 | **Oak Ridge Institute for Science and Education** | USARIEM Biomedical Engineering & Instrumentation Internship | Natick, MA | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aee41aacaf8e660b87ddbe0) |
 | **Delkor Systems** | Automation Controls Engineer I | St. Paul, MN | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aedd5dac7498922fe0c4eab) |
@@ -1343,7 +943,6 @@
 | **Single Grain / Start Growing** | AI Automation Internship | Los Angeles, CA | Internship | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6a5a900163a8f619507c7a1d) |
 | **Fortinet** | AI Automation Engineer | Sunnyvale, CA | Entry-level job | 2026-10-24 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771) |
 | **Cleveland-Cliffs** | Process Control Engineering Intern | New Carlisle, Indiana | Internship | 2026-10-24 | [Apply](https://jobright.ai/jobs/info/6aa379b8cb2e99857c270539) |
-| **Veryable** | Summer Internship Program 2027 - Infrastructure Development & Automation Intern | Atlanta, GA | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbc326c5c64fa3d9cb10a0) |
 | **Thermagia Engineering** | Delivery Automation Engineer | Cleveland, OH | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adb7ca20a4cc7090f9731a2) |
 | **Sixense Group** | Project Engineer - Instrumentation and Monitoring | Chicago, IL | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adfef16c5c64fa3d9cc125e) |
 | **Sanofi** | 2027 Spring Co-op Laboratory Automation Engineer Process Chemistry Lab, Cambridge, MA | Cambridge, MA | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6ada65bd3a69033df2258823) |
@@ -1388,8 +987,6 @@
 | **HDR** | Digital Automation Intern | Omaha, NE | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6abaaf07ee0b348be729ae42) |
 | **AxoraQ** | Entry Level Control Engineer | Atlanta, GA | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad7855b3dc655658d8ed0ae) |
 | **We Energies** | ADMS/SCADA Modeler | Green Bay, WI | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad13aaae2d41540d4a6f34a) |
-| **Syngenta** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a6a1fe048355b3f12bef209) |
-| **Regal Rexnord** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a6a1fe048355b3f12bef209) |
 | **PECO FOODS INC** | Engineering Automation Internship Summer 2027 | West Point, Mississippi | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad643f93dc655658d8e3d52) |
 | **Kelso Building Services** | Building Automation Engineers | Ogden, UT | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad658203dc655658d8e4f0e) |
 | **Johnson Controls** | Controls Systems Designer | Salem, VA | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad76fa952aa6152bb69b7aa) |
@@ -1399,10 +996,7 @@
 | **Eugenus, Inc.** | Robotics Simulation & Controls Intern | San Jose, CA | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad6a5403dc655658d8e8365) |
 | **Centene Corporation** | Automation Engineer - Financial Systems AI | California | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad642e454bbabbab06f5ebd) |
 | ↳ | Automation Engineer - Financial Systems AI | North Carolina | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad642ee950ef68d518379dd) |
-| **BL Companies** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a99a27890a313642c651ace) |
 | **Arc** | Vehicle Controls Engineering Intern | Torrance, CA | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ac3da504ac55253f5d6f78d) |
-| **Amazon** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a974425b22f636c814170d3) |
-| ↳ | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a6a1fe048355b3f12bef209) |
 | **HDR** | Controls Intern-SA | San Antonio, TX | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a9b43a0d5ff1f3f1c39e7ec) |
 | **Enterprise Automation, A Tetra Tech Company** | Controls Engineer I (Seattle, WA) | Irvine, CA | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad54ce283ada13a9da0dec9) |
 | **Centene Corporation** | Automation Engineer - Financial Systems AI | Missouri | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad65193e4b94611ab83d42c) |
@@ -1428,7 +1022,6 @@
 | **Westinghouse Electric Company** | I&C Engineer - Catalyst Rotation Program | Warrendale, Pennsylvania | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfb45dc0dd9da253cf40f6) |
 | **WSP** | Controls Engineering Intern – Summer 2027 | Milwaukee, WI | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfd201c0dd9da253cf4c6f) |
 | **TicketManager** | AI Automation Engineer | Calabasas, CA | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad00e48c0dd9da253cf61b8) |
-| **Teck Resources Limited** | Controls Engineering Co-Op | Austin, TX | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3d09f3a768473c936994d) |
 | **Structavia Consulting Engineers** | Data & Control Systems Engineer Intern | California | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfc43d78d51ae69ce07ea0) |
 | **Nasdaq** | Intelligent Automation Intern - 2027 Summer Internship | New York, NY | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acff9acc0dd9da253cf5a4b) |
 | **Marvin** | Controls Engineer Internship | Warroad, MN | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ab2c99a8254c44790e57588) |
@@ -1439,15 +1032,11 @@
 | ↳ | HVAC Controls Systems Designer | Wilmington, North Carolina | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a8e16c025fc4e7ae3dbfa64) |
 | ↳ | HVAC Controls Systems Designer | Sioux Falls, SD | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a5465048576ec69c0152fb7) |
 | **Integrated Water Services** | Controls and Automation Engineer | Austin, TX | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a640b9487cef057612cbc01) |
-| **IMEG** | Automation & Controls Engineering Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca96500b01124c77f10c) |
-| **Henkel** | Automation & Controls Engineering Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca96500b01124c77f10c) |
-| **Getinge** | Automation & Controls Engineering Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca96500b01124c77f10c) |
 | **Entegris** | Automation & Controls Engineering Co-Op | Billerica, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa1ca96500b01124c77f10c) |
 | **Emerson** | Controls & Automation Engineering Co‑Op – Latham, NY - Summer 2027 | Latham, NY | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf87a7c0dd9da253cf3063) |
 | **EDR (Environmental Design & Research)** | Automation Engineer | Syracuse, NY | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfca7fc9f40bec907fe358) |
 | **Cushman & Wakefield** | Automation Engineer Apprentice | Eastvale, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ace6b13680c80c8753bc8dc) |
 | ↳ | Automation Engineer Apprentice | Rialto, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acea7dbbb78de94580d7864) |
-| **Burns & McDonnell** | Controls Engineering Co-Op | Austin, TX | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3d09f3a768473c936994d) |
 | **Black & Veatch** | Instrument & Controls Intern - Water (Kanas City) | Overland Park, KS | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aba9eb5d2914e9273eec561) |
 | **Trinnex** | Automation Engineer 1 (2026 Start!) | Houston, TX | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad5cc86b0d1ea25e9f7a1b0) |
 | **Stantec** | Instrumentation & Controls Engineer – EIT | Denver, CO | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace9e79680c80c8753bde3c) |
@@ -1506,3 +1095,111 @@
 | ↳ | Engineer, Electrical Design/I&C | Myerstown, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be7efcdafb60c6a4571b) |
 | ↳ | Engineer, Electrical Design/I&C | Lebanon, Pennsylvania | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be7dfe8f33a85d4fcdd6) |
 | ↳ | Engineer, Electrical Design/I&C | South Londonderry, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be7cfcdafb60c6a45713) |
+| ↳ | Engineer, Electrical Design/I&C | Mount Holly Springs, Pennsylvania | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be75fcdafb60c6a456f0) |
+| ↳ | Engineer, Electrical Design/I&C | Red Lion, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be6f44d6e65604a03e8c) |
+| ↳ | Engineer, Electrical Design/I&C | Dauphin, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be6ffe8f33a85d4fcda7) |
+| ↳ | Engineer, Electrical Design/I&C | Conestoga, Pennsylvania | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be6ffe8f33a85d4fcda6) |
+| ↳ | Engineer, Electrical Design/I&C | Duncannon, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be61a444ac5d36f856c0) |
+| ↳ | Engineer, Electrical Design/I&C | Dillsburg, PA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7be570e573df8adc73e22) |
+| **Belmark inc** | Manufacturing/Automation Engineer Intern | De Pere, WI | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7fc0c51a1b3e4219efad1) |
+| **Baird** | Internship – Quality Assurance Automation Engineer (Year-Round) | Milwaukee, WI | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac82c5e51a1b3e4219f0afa) |
+| **BTD Manufacturing** | Automation Engineering Intern | Detroit Lakes, MN | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7a9e251a1b3e4219eddca) |
+| **Westinghouse Electric Company** | I&C Engineer Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa20038ef23570cae247439) |
+| **Vistra Corp.** | OG Instrumentation Internship/CO-OP | Franklin, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6bdac064da25272e1c1ad) |
+| **Valorantum** | Data & Control Systems Engineer Intern | California | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6f2794ac55253f5d7ca8f) |
+| **Tetra Tech Digital Systems** | SCADA Engineering Intern | Lafayette, LA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6fbd64ac55253f5d7cc38) |
+| **Tetra Tech** | SCADA Engineering Intern | Lafayette, LA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6c4ba8ff3fb9b3bc8f00e) |
+| **Siemens** | Digital Industries Automation Internship Program - Application Engineering Track | Alpharetta, GA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aaa1be5a2db131437b609d6) |
+| **Schweitzer Engineering Laboratories (SEL)** | PE I - Automation Engineer | King of Prussia, PA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa8b2ec83a6750b1adf9ba0) |
+| **Novonesis** | Automation Engineering Intern | Franklinton, NC | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa9ce9b10b1cd4f41608086) |
+| ↳ | Automation Engineering Intern | West Allis, Wisconsin | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa9978beff87f571fc9a711) |
+| **Novo Nordisk** | Controls Engineer | Plymouth, MI | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac7c859a444ac5d36f85b29) |
+| **Micron Technology** | Intern - PHY Digital Design & Automation Engineer, HBM | Richardson, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa8450782e82a31997c4e3e) |
+| **Lincoln Electric** | Controls Engineer | Plymouth, MI | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac87950af788e6ad3b57972) |
+| **Heartflow** | Junior Automation Engineer | San Francisco, CA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac5a873372c01f6cd73a975) |
+| **Gulfstream Aerospace** | Summer 2027 -IEF- Environmental Control Systems Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa3eb77f3aa936e2cdaeb08) |
+| **GAF** | Controls Engineer Co-Op | Newton, KS | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac68683372c01f6cd73d9bf) |
+| ↳ | Controls Engineer Co-Op | Cedar City, UT | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6ba3dd9621c5b283aa764) |
+| ↳ | Controls Engineer Co-Op | Shafter, CA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6ba42d9621c5b283aa766) |
+| **Corning Incorporated** | Controls Engineer | Canton, NY | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6abcbb314ac55253f5d5a4a5) |
+| **Association of American Railroads** | Instrumentation Engineer | Pueblo, CO | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a8e8e98c137ff2317e694cc) |
+| **Westinghouse Electric Company** | I&C Engineer Job Details / Westinghouse Electric Company, LLC | Warrendale, US | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a2ce3017cd40a338fae7f62) |
+| ↳ | I&C Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a5c580f856af468ab00ee7b) |
+| ↳ | I&C Engineer | Cranberry Township, PA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a55ff43f7517b519ad52a00) |
+| **Veolia / North America** | SAP & ServiceNow AI Automation Intern | Trevose, PA | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ab762053a2ec87116e2604d) |
+| **SpaceX** | Automation & Controls Engineer (Asset Engineering) | Hawthorne, CA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a453a8b4f64ba41dcb4ca02) |
+| **Relativity Space** | Data & Control Systems Engineer Intern | Center, TX | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac5332b372c01f6cd738353) |
+| **Novelis** | Automation Engineering Intern | Davenport, IA | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ab1420832552369083e0e74) |
+| **Northrop Grumman** | 2026 Associate Guidance Navigation Control Engineer - Dulles VA (AHT) | Dulles, VA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac687c64ac55253f5d7a9b7) |
+| **Leidos** | Controls Engineer Intern | Walled Lake, MI | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac52832064da25272e151e3) |
+| **Horizon Lane** | Controls Engineering Intern | Houston, TX | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac4a41e064da25272e134e8) |
+| **HellermannTyton North America** | Intern - Automation Engineering | Milwaukee, WI | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac53793064da25272e157cf) |
+| **HDR** | Electrical / I&C Engineering Intern | Ann Arbor, MI | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aa81e0e654b2a9424cfaaf3) |
+| **Giesecke+Devrient** | Automation Engineer | Bolingbrook, IL | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aa85f153a9f0a4fe6f18ed5) |
+| **Burns & McDonnell** | Assistant Instrument & Controls Engineer- Global Facilities, Consumer & Life Solutions (Chicago) | Chicago, IL | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aa091015b2d5633ef3bf687) |
+| **Boeing** | Associate Test & Evaluation Engineer (Test Instrumentation) | Patuxent River, MD | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6abd50cd372c01f6cd71fcf5) |
+| **Weyerhaeuser** | OSUIT Instrumentation Technology Intern | Idabel, OK | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3c1cf372c01f6cd731ea6) |
+| **Westinghouse Electric Company** | Summer Intern - Control Systems Engineering | Warrendale, PA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac40f00d9621c5b2839f71f) |
+| ↳ | Safety SW I&C Engineer PLC Control Logic | Warrendale, Pennsylvania | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac5d10d372c01f6cd73b4c7) |
+| ↳ | I&C Engineer | New Stanton, Pennsylvania | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac59949d9621c5b283a609f) |
+| **Velastra** | Control Engineering Intern | Texas | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3ebc5064da25272e10219) |
+| **The Chemours Company** | Electrical & Instrumentation Engineer | US - TX - Corpus Christi of America | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a510008bf63b66c79977f49) |
+| **Tate & Lyle** | Process Controls Engineer | Okmulgee, OK | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a51be2b57513b72e0c6717d) |
+| **TalentSphere Global** | Controls & Automation Engineer – Leadership Development Program | Charlotte, NC | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac481734ac55253f5d72c63) |
+| **Lockheed Martin** | Guidance/Navigation/Control Engineering - E2 | Orlando, FL | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3c1d30e027c0f3b3a738e) |
+| **Lincoln Electric** | Controls Engineering Summer 2027 Internship (Bettendorf, IA) Job Details / Lincoln Electric | Bettendorf, IA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac482854ac55253f5d72c89) |
+| ↳ | Controls Engineering Summer 2027 Internship (Shelby Township, Mi) Job Details / Lincoln Electric | Shelby Township, MI | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac48281372c01f6cd735dca) |
+| ↳ | Controls Engineering Summer 2027 Internship (Plymouth, MI) Job Details / Lincoln Electric | Plymouth, MI | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4827c064da25272e130c3) |
+| **Gridvanta PowerTech** | Controls & Automation Engineer – Leadership Development Program | Raleigh, NC | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac410f2064da25272e11085) |
+| **Brock Solutions** | Control Systems Engineer | Denver, CO | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6aaa06873387a3d9b67d8a79) |
+| **Black & Veatch** | Instrument & Controls Intern - BESS Job Details / Black & Veatch Family of Companies | Overland Park, KS | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac44a724ac55253f5d720ff) |
+| **AstroForge** | Guidance, Navigation, and Controls Intern | Seal Beach, CA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac403ed064da25272e109e7) |
+| **AIR Control Concepts** | Controls Engineer Intern | Lenexa, KS | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ab1241ef9692ca98b047e62) |
+| **Westinghouse Electric Company** | Safety SW I&C Engineer PLC Control Logic Job Details / Westinghouse Electric Company, LLC | Warrendale, PA, US | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6a349421649fdf16292f68ed) |
+| ↳ | Safety SW I&C Engineer PLC Control Logic Job Details / Westinghouse Electric Company, LLC | Warrendale, Pennsylvania | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6aa20042ef23570cae247445) |
+| **Nimble** | HIL Test / Automation Engineer | San Francisco, CA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6a6784223b5e6b116a54f0d5) |
+| **Lennox** | Controls Engineer | Tifton, GA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac337488ff3fb9b3bc80cbf) |
+| **Hitachi Energy** | Controls Engineering Internship/Co-op | Holland, MI | Internship | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac33516372c01f6cd730b5b) |
+| ↳ | Controls Engineering Internship/Co-op | Auburn Hills, MI | Internship | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac335b54ac55253f5d6db31) |
+| **Enterprise Automation, A Tetra Tech Company** | Controls Engineer I (CA) | Irvine, CA | Entry-level job | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac2bb8f064da25272e0d4c2) |
+| **Johnson Controls** | Controls Systems Designer | Irving, Texas | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a7b25b5ecf5194164fbc2e5) |
+| **Horizon Lane** | Controls Engineering Intern | Austin, TX | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac13e33064da25272e0a540) |
+| **Georgia-Pacific LLC** | Instrumentation Associate I | Clatskanie, OR | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a6cd5f832f9300c3a3e5855) |
+| **Cleveland-Cliffs** | Process Control Engineering Co-Op | Middletown, OH | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa45845422289703bd66413) |
+| **Westinghouse Electric Company** | Summer Intern - Setpoint and Control Systems | Warrendale, PA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfd11cd9621c5b28394918) |
+| **Toshiba International Corporation** | Instrumentation/Automation Engineering Intern | Houston, TX | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac0128a4ac55253f5d6765c) |
+| **Stantec** | Instrumentation and Controls Engineer – EIT | 1001 Lakeside Avenue East Suite 1600, Cleveland, OH, 44114, US | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a54d71931f2d15a8d8139bd) |
+| **Relling** | Controls Engineer - New Grad | San Francisco, CA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac708994ac55253f5d7ceaf) |
+| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ab57921d85922de20ce1433) |
+| **L3Harris Technologies** | Integration and Test Engineering - Automation Intern | Northampton, MA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a84211d8d793736c6133d2d) |
+| **Koch Engineered Solutions** | Associate Controls Engineer | Little Falls, Minnesota | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfc158064da25272e05b03) |
+| **Garmin** | Automation Engineering Intern - Operations | Olathe, KS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aa5504b930bff471a29e357) |
+| **California Correctional Health Care Services** | Water Resource Control Engineer | Rancho Cordova, CA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac033a4372c01f6cd72b381) |
+| **Applied Engineering** | PLC Engineer | Fargo, ND | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac079d2d9621c5b28397d34) |
+| ↳ | PLC Engineer | West Fargo, ND | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac079c78ff3fb9b3bc7c2d1) |
+| **Allied Mineral Products** | Intern - Automation and Controls Engineering (Summer 2027) | Columbus, OH | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abfe022064da25272e065af) |
+| **AIR Control Concepts** | Controls Engineer Intern | Wichita, KS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aada9512e757fcb5c8b9c5b) |
+| **MACOM** | Embedded Hardware/Controls Intern | Morrisville, NC | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abebdb3372c01f6cd7254a3) |
+| **LG Energy Solution Michigan** | Controls Systems Engineer | Westborough, MA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abebea8d9621c5b283910e5) |
+| **HDR** | Instrumentation and Controls Engineering Intern | Bellevue, WA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abedbc8064da25272e035fa) |
+| **EMCOR Group, Inc.** | HVAC Controls Design Drafter | New York, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a99d3218a8b765bc55f5b74) |
+| **Cortex EPCM LLC** | Controls Engineer | Saint Louis, MO, US | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a5da71ac8e3a473cb8b5068) |
+| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
+| **Blue Canyon Technologies** | Guidance Navigation & Control Engineer Intern | Lafayette, CO | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abee29e064da25272e03a27) |
+| **Baxter - Made in Italy** | Controls Engineer I | Marion, NC 28752 | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac05b190e027c0f3b3a1009) |
+| **Xcel Energy** | Gas Control Intern- MN, CO | St. Paul, MN | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa03b17ea127c3794695ae4) |
+| **Quartz Health Solutions** | Data Automation Engineer Intern | Madison, WI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aaad2d2c85610f4a4841e28) |
+| **Nexus Engineering Group** | Chemical Process and Instrumentation/Controls Engineering Internship or Co-Op (Summer 2027) | Maumee, OH | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a958e1ff28891320e85c5f2) |
+| ↳ | Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027) | Cleveland, OH | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a958a69c8763a3a87ffa7a0) |
+| **NEI Electric Power Engineering, Inc.** | SCADA Designer (63215) | Lakewood, CO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aab007b4be87a72913a2a4a) |
+| **Marotta Controls** | Spring 2027 Control Systems Engineering Internship/Co-Op | Parsippany, NJ | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a99a6e1040e5c3d07597dea) |
+| **Johnsonville** | Electrical Controls Engineering Co-op - 2027 | Sheboygan Falls, WI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa03ed43b5aa83237b07d69) |
+| **HDR** | Instrumentation & Controls Intern | Kansas City, MO | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abcbaa34ac55253f5d5a49c) |
+| **Flexport** | Automation Engineer I | Atlanta, Georgia | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a46fcc6c2d11a6a466713c3) |
+| **Smart Tech Contracting, LLC** | SCADA Engineer Intern – I - Critical Infrastructure | United States | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6aa9b90310b1cd4f416074da) |
+| **RTX** | Systems Engineer Associate - Athena Control Systems (ONSITE) | Davis, Virginia | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc55f9bf15c0ae50138577) |
+| **Enervexa PowerLabs** | Controls Engineering Intern | Texas | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abb9088c11b83387262f707) |
+| **Dakota Gasification Company** | STUDENT INTERN - ELECTRICAL ENGINEERING (ELECTRICAL & INSTRUMENTATION MAINTENANCE) (DGC) | Beulah, ND | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a9f9b4ca7ba386c5d6757c9) |
+| **BioSpace** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbf565b23c6fb2b81a419d) |
+| **Basin Electric Power Cooperative** | STUDENT INTERN - MECHANICAL ENGINEERING (DCS) | Elkton, SD 57026 | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a9fc6d868f82b403673dbb4) |
+| **Avion Solutions, Inc.** | Internship 2027 - Electrical Controls Engineer | Huntsville, AL | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc57c8752643de1e5d7aaa) |

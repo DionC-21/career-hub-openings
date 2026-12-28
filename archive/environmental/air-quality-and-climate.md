@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-58 postings from 90 to 180 days ago. Many of these have closed.
+60 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **North Dakota Department of Environmental Quality** | Environmental Scientist for Air Quality | Bismarck, ND | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbbee9d6acfd3dd29f9b09) |
+| **Civil & Environmental Consultants, Inc.** | Air Quality Intern - Summer 2027 | Coraopolis, PA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaefacbe5f1e93251183d7) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Chicago) | Chicago, IL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab4e434998dd2bfaf853487) |
 | **Ohio BWC (official)** | 2026 Autumn College Intern - Division of Air Pollution Control | Twinsburg, OH | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2480823005eee3545dd51) |
 | **Dudek** | CA As-Needed Air Quality Specialist | California | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab3155d326574570a004d6e) |

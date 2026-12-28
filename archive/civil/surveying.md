@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-77 postings from 90 to 180 days ago. Many of these have closed.
+61 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -49,18 +49,6 @@
 | **KPFF Consulting Engineers** | Survey - Land Survey Intern | San Diego, CA | Internship | 2026-07-26 | [Apply](https://jobright.ai/jobs/info/6a576a1af7517b519ad5a48e) |
 | **DOWL** | Survey Intern | Anchorage, AK | Internship | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a52a94e8ef95364ead8f48e) |
 | **True Environmental** | Hybrid Survey Technician | New York, NY | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a631d5a185082502f48515c) |
-| **The Mannik & Smith Group, Inc.** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| ↳ | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
-| **Leidos Australia** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| ↳ | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
-| **Leidos** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| **Kiewit** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| ↳ | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
-| **Divergent** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| ↳ | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
-| **Cresta** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| **CaptiveAire Systems** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
-| **Berkshire Hathaway Energy** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
 | **Amentum** | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/69cfdc940b098b7a670744aa) |
 | ↳ | SkillBridge RADHAZ Survey Engineer | US-VA-Norfolk of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a566f6310c4d945d86499f2) |
 | ↳ | Junior RF RADHAZ Survey Engineer | US-VA-Dahlgren of America | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a4622b607627158752a0465) |
@@ -79,7 +67,3 @@
 | **DOWL** | Survey Intern | Anchorage, AK | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/68bf98698e65e77df55bbaff) |
 | **Michael Baker International** | Survey Technician | Columbia, SC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f366ff461b9b613a6200c3) |
 | **MaxxSouth** | Business Survey Technician | Starkville,MS,US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46430d3dbab558e29a5946) |
-| **DB Sterlin Consultants, Inc.** | Summer Survey Intern | DBS Headquarters - Chicago, IL 60606 | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43d6380153061b8b3dce34) |
-| **Amentum** | RF Radhaz Survey Engineer | Dahlgren, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/69825888348f733a5c352858) |
-| ↳ | Junior RF RADHAZ Survey Engineer | Dahlgren, VA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42852fa5e15b1068379371) |
-| ↳ | Junior RF RADHAZ Survey Engineer | US-VA-Dahlgren, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4622b607627158752a0465) |

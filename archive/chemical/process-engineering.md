@@ -2,10 +2,28 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-533 postings from 90 to 180 days ago. Many of these have closed.
+531 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **X-energy** | Process Engineering Internship - Summer 2027 | Oak Ridge, TN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb163bee0b348be729d471) |
+| **Wave Life Sciences** | Process Development Co-op (Spring 2027) | Lexington, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20d9d2914e9273eefaa2) |
+| ↳ | Process Engineering Co-op (Spring 2027) | Lexington, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20ea3db4ca81fc7c6de8) |
+| **Vexra Engineering** | Process Engineering Intern | Ada, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8170ad8589219ef7d95d) |
+| **Vertex** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc3af37119e56191cec2ed) |
+| **Tokyo Electron US** | Process Engineer-Contract | Albany, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba6fa7be5f1e9325115673) |
+| **Novonesis** | Process Engineering Intern | Franklinton, NC | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9b14b5d5ff1f3f1c39d911) |
+| **Kite Pharma** | Intern - Kite Development - Process Development (Vector Process Design) | Santa Monica, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa06e59500b01124c778fb5) |
+| ↳ | Intern - Kite Development - Tech Ops (Process Development) | Santa Monica, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa4fe8f654b2a9424cf222c) |
+| **James Hardie** | Process Engineering Intern, New Product Introduction | Wilmington, Ohio | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad5b5ee0b348be729bcac) |
+| **Ford Pro** | Process Engineer | Ypsilanti, MI | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abac066d2914e9273eed158) |
+| **BeamSphere** | Process Engineering Intern | Waller, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba81f87220f52e62ae69c7) |
+| **AtkinsRéalis** | Process Engineering Intern - Summer 2027 | Bothell, WA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb104b1acb8fc6f09c2b69) |
+| **Amcor** | Process Engineering Co-op | Oshkosh, WI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa45a488275e3a21176008b) |
+| **Raytheon** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba9bcfd2914e9273eec3dc) |
+| **Koch** | Process Engineer Intern | Wever, IA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a8592b9cc81eb647e9ee4e2) |
+| **Kite Pharma** | Intern - Kite Development - Process Development (Analytical Development) | Santa Monica, CA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a9fc7baf6ea002358298e3b) |
+| **Heraeus Electro-Nite** | Process Development Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb0b393db4ca81fc7c5a3f) |
 | **Thermo Fisher Scientific** | Scientist I Process Development - Upstream or Downstream | Plainville, MA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab7e0cf81e327c4bf203aa3) |
 | **Jacobs** | Facilities Chemical Process Engineer | Boise, ID | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab7925a3a2ec87116e262cf) |
 | **Winchester Ammunition** | Winchester Chemical/Civil Process Engineer Co-Op - Spring 2027 | East Alton, IL | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a9a1a038a8b765bc55f77eb) |
@@ -106,22 +124,16 @@
 | **Boston Scientific** | Process Development Intern Job Details / Boston Scientific | Maple Grove, MN | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa7d29842411952ff9adc3a) |
 | ↳ | Process Engineer 1 | Arden Hills, MN | Entry-level job | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa96cf528e24cb38513a5b9) |
 | **Axcelis Technologies** | Process Engineer - Ion Implant | Beverly, MA, US | Entry-level job | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6a0c6539963f7a67d95d76fa) |
-| **WSP in the U.S.** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
 | **VLS Environmental Solutions, LLC** | Process Engineer Intern | 17020 Premium Dr, Hockley, TX 77447 | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8a120f5332f8b8624362c) |
 | **TCOM, L.P.** | Process Engineering Intern | Sioux Falls, SD | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa86d9aa77a53f5a15795d9) |
-| **Souder, Miller & Associates** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
-| **SGS** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
 | **RTX** | DO Process Engineering Internship - Summer 2027 (Onsite) | Middletown, CT | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8965c2ed333b4ea5d0225) |
 | ↳ | Development Operations Process Engineer I - EDP (Onsite) | Middletown, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa895fe654b2a9424cfd761) |
 | **Nucor Corporation** | Process Engineer Intern- Material Handling- Summer 2027 | Brandenburg, KY | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8615da77a53f5a157923b) |
-| **North Carolina Department of Agriculture and Consumer Services** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
 | **KENT WORLDWIDE** | PROCESS ENGINEER INTERN | Muscatine, IA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa7f9aa930bff471a2a4830) |
 | **East Penn Manufacturing Co.** | Process Engineer Intern - Metals Division (2027 Summer) | Lyon Station, PA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa828512ed333b4ea5cda90) |
-| **ENTRUST Solutions Group** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
 | **Dennis Group** | Entry Level Process Engineer | Carlsbad, CA 92011, USA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6a157a0e128680351d961940) |
 | **Computacenter** | Intern – Process Standardization & SOP Development | Alpharetta, GA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa843ed930bff471a2a635c) |
 | **Boston Scientific** | Process Development Intern - Arden Hills, MN | United States | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa807f782e82a31997c35c6) |
-| **ZOVU** | Water/Wastewater Process Engineering Internship | Milwaukee, WI | Internship | 2026-09-13 | [Apply](https://jobright.ai/jobs/info/6aa706ff42411952ff9ac9d8) |
 | **Nitto Avecia** | Process Development Research Associate | Cincinnati, OH | Research | 2026-09-13 | [Apply](https://jobright.ai/jobs/info/6a6d4a625c54bc4752cf1ebd) |
 | **Micron Technology** | Intern - Metrology Process Development Engineer | Boise, ID | Internship | 2026-09-13 | [Apply](https://jobright.ai/jobs/info/6a89a8b625fc4e7ae3db3c0a) |
 | **MetalTek International** | Foundry Process Engineering Intern - Summer 2027 | Waukesha, WI | Internship | 2026-09-13 | [Apply](https://jobright.ai/jobs/info/6aa029085b2d5633ef3bcb36) |
@@ -294,8 +306,6 @@
 | **TTM Technologies** | Holefill Process Engineer | Syracuse, NY, US | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a0b2a744d9320363686ded8) |
 | **Merck Life Science** | Process Engineer 1 | Jaffrey, NH | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a888afecde3717f9e9b5caf) |
 | **Dendreon** | Research Associate I, Cell Process Development | Seal Beach, CA | Research | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a8806bc25fc4e7ae3daf210) |
-| **Columbus McKinnon** | Plant Process Engineer | West Union, IA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a880712e8b6601d1290578f) |
-| **Carvana** | Plant Process Engineer | West Union, IA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a880712e8b6601d1290578f) |
 | **Benjamin Moore** | Process Engineer | Flanders, NJ | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a58d08c856af468abfffdcc) |
 | **North Atlantic Industries** | Intern - Process Engineer | Rapid City, SD | Internship | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a86ff8fcde3717f9e9af8e0) |
 | **L3Harris Technologies** | Associate, Materials Process Engineer (Chemical Laboratory) | Orange County, Virginia | Entry-level job | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a861ae2e459fa3baa86618f) |
@@ -509,12 +519,11 @@
 | **Precigen** | Research Associate, Process Development | Germantown, MD, US | Research | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69d949509f97a42dc9c20923) |
 | **Moderna** | Engineer I, Process Development, Pilot Scale Operations | Norwood, Massachusetts of America | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a49dc2c5d7b097d2df3bc88) |
 | **Broad Institute of MIT and Harvard** | Clinical Lab Process Development Associate I- Cell Factory | Burlington, MA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69e0808dc5691b27c176dad2) |
-| **Procter & Gamble** | Process Engineer, Iowa City Oral Care | Iowa City, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3d6377882f121f56a3733d) |
-| ↳ | Process Engineer, Greensboro Swing Road Plant | Greensboro, North Carolina | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3660f0ce501060b5cf6cbb) |
+| **Procter & Gamble** | Process Engineer, Greensboro Swing Road Plant | Greensboro, North Carolina | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3660f0ce501060b5cf6cbb) |
 | ↳ | Process Engineer, Iowa City Beauty Care Plant | IOWA CITY, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3f2545ce7cce40b3423195) |
+| ↳ | Process Engineer, Iowa City Oral Care | Iowa City, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3d6377882f121f56a3733d) |
 | **Phoenix Tailings** | 3.5.Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1d93a66b135014dbc96d47) |
-| **Amazon Web Services (AWS)** | Process Engineer, Greensboro Swing Road Plant | GREENSBORO SWING ROAD PLANT, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a365f8d1232144fb1565a21) |
-| **Phoenix Tailings** | Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f423dd1f90bd6ae23d3a81) |
+| ↳ | Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f423dd1f90bd6ae23d3a81) |
 | **Packaging Corporation of America** | Engineer Process I | Filer City, MI 49634, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f8f2e6b1fc847fc1ae9c9d) |
 | **IKO North America** | Chemical Process Engineer Co-Op - Fall 2026 | Seville, OH | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e4338beb4d73cb6230cb2) |
 | **MilliporeSigma** | Process Engineer | Carlsbad, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3c72708bfad862bc99a76a) |
@@ -528,14 +537,3 @@
 | **CRB** | New Grad Process Engineer I (St.Louis) | Denver, CO, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a454a863dbab558e29a0cbc) |
 | **CELO** | Process Design Engineer | 32nd Street Southwest, Grand Rapids, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a29a7d3495d985b99424f31) |
 | **AtkinsRéalis** | Nuclear Process Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ec5bfd261407de980468f) |
-| **Trane Technologies** | AME Process Engineer Co-Op - Grand Rapids, MI | Grand Rapids, Michigan, US | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4613b1076271587529f594) |
-| **Thermo Fisher Scientific** | Engineer I, Process Engineer | Fair Lawn, NJ | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44a5650153061b8b3e0c28) |
-| ↳ | Engineer I, Process Engineer | Fair Lawn, New Jersey, USA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a461c6a3dbab558e29a3d74) |
-| **Rivian** | Process Engineer | Normal, IL, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a26f5837d827633afff7ac2) |
-| **Regeneron** | Process Development Associate, Synthetic and Bioconjugation Scale-Up Technologies (SBST) (1 of 2) | Tarrytown, NY | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a0b9449538d03366dc870b9) |
-| ↳ | Associate Process Engineer 2nd Shift | RENSS - TEMPEL LN, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a2712e62056260dd6e84f9a) |
-| **GlobalFoundries** | Process Engineer, Metrology Engineering (2026 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4429ec105260150b72123a) |
-| ↳ | Process Engineer, Metrology Engineering (2026 New College Graduate) | Essex Junction, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a462b994f64ba41dcb510b2) |
-| **Captiveaire - Region 114 Western PA** | Plant Process Engineer | Youngsville, NC | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4522a048d2f00f2a86c8ed) |
-| **Moderna** | Engineer I, Process Development, Pilot Scale Operations | Norwood, MA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4297496c326942b4e83564) |
-| **Applied Materials** | 2026 Fall Process Engineer Co-op - Adv Degree Gloucester, MA | Gloucester,MA, US | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4308c9ff87fd527f9865fd) |

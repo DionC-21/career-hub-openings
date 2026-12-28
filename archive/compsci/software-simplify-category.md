@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Field AI** | Robotics Research – Humanoid Manipulation Intern | Boston, MA | Research | 2026-09-27 | [Apply](https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba/apply) |
 | **Microsoft** | Research Intern - Data Systems | Redmond, WA | Research | 2026-09-26 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557008574) |
 | **Mustard Systems** | Cricket Trader | London, UK | Entry-level job | 2026-09-25 | [Apply](https://apply.workable.com/mustard-systems/j/E5B69CE521/apply) |
 | **Johns Hopkins Applied Physics Laboratory** | Neural Engineer | Laurel, MD | Entry-level job | 2026-09-25 | [Apply](https://careers.jhuapl.edu/jobs/60068?icims=1) |
@@ -209,4 +210,3 @@ The title of these roles does not name the field, so read the posting before you
 | **AES** | Wind Development Intern - Wind Development | Lafayette, CO | Internship | 2026-07-04 | [Apply](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Louisville-CO/Summer-Intern---Wind-Development_R1063534) |
 | **Micron Technology** | New College Grad - Product Yield Enhancement Engineer - High Bandwidth Memory | Boise, ID | Entry-level job | 2026-07-02 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Yield-Enhancement-Engineer--HBM_JR104805) |
 | **Gentex Corporation** | Machine Vision Development Engineer 1 | Holland, MI | Entry-level job | 2026-07-01 | [Apply](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Machine-Vision-Development-Engineer-I_REQ026227) |
-| **State of Michigan** | Evaluation Intern | Lansing, MI | Internship | 2026-06-29 | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) |

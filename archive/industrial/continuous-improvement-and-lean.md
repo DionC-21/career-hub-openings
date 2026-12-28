@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-155 postings from 90 to 180 days ago. Many of these have closed.
+156 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SPX Technologies** | Continuous Improvement Intern Job Details / our team | Monroe City, MO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb0a9a1acb8fc6f09c2a6d) |
+| **Mercedes-Benz in the UK** | Internship in System (MPS) & Continuous Improvement (International Student) | Vance, AL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba6708ad8589219ef7d222) |
+| **Mercedes-Benz Group AG** | Internship in System (MPS) & Continuous Improvement (International Student) | Vance, AL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba7989ee0b348be7299b11) |
+| **Kroger** | Summer 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba93bfee0b348be729a34e) |
+| **James Hardie** | Engineering Intern, Continuous Improvement | Tacoma, WA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab92f8a39fd8792cb74060b) |
+| **Heraeus Electro-Nite** | Continuous Improvement Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb0b301acb8fc6f09c2a91) |
 | **L3Harris Technologies** | Associate, Continuous Improvement | Clifton, NJ | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a99c3fe13883870605902b7) |
 | **Textron Specialized Vehicles** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab620744873fd3fd852ccc7) |
 | **Bristol Myers Squibb EU Policy** | Devens Spring Co-Op (Supply Chain / Operational Excellence) | Devens, MA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6f4e5d7fde2c08ec8a459) |
@@ -70,7 +76,6 @@
 | ↳ | Distribution Center - Operational Excellence Analyst | Waverly, NY | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a51cbf9ae4052672fe9afa1) |
 | **Textron Aviation** | 2027 Operational Excellence Intern | Augusta, GA | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a97438f246d697dcee048e6) |
 | **Plexus Corp.** | Intern - Continuous Improvement (Summer 2027) | Neenah, WI | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a974047e4e60e4b8da5d2ab) |
-| **Medpace** | 2027 Internship - Continuous Improvement Leader | Wichita, KS | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a966431e4e60e4b8da5887c) |
 | **Kroger** | Spring 2027 Process Improvement Intern-Supply Chain | Indianapolis, IN | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a973691d13b4819f39dfc08) |
 | **Simmons Foods** | Summer 2027 Intern: Continuous Improvement/Plant Operations | Southwest City, MO | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a959a3d4c22023a079349f6) |
 | **NiSource** | Continuous Improvement Intern | Columbus, OH | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a95d570f28891320e85e4cc) |
@@ -157,7 +162,3 @@
 | ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |
 | **Abbott** | Continuous Improvement Engineer, Distribution Center | United States - Indiana - Avon, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d88724d047136e093404f) |
 | **Golden 1 Credit Union** | Operations Continuous Improvement - Data Solutions Analyst (Hybrid schedule in Sacramento, CA) | 8945 Cal Center Dr, Sacramento, CA 95826, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69f15f178d8d624381a9bd8d) |
-| **Volvo Group** | Intern: Continuous Improvement (Fall 2026) | Macungie, PA, US | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a42a12f6faf7560609675e4) |
-| **Mortenson** | Lean Engineer I | Pampa, TX | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44aafc65e80d3c99f2d07d) |
-| **Volvo Group** | Intern: Continuous Improvement (Fall 2026) | Macungie, PA | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4299146c326942b4e8361e) |
-| **Solar Turbines** | Process Improvement Engineer | Wamego, KS | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d1b46faf7560609681cd) |

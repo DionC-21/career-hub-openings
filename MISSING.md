@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2026-12-27 against 9,417 companies with an open posting.
+Checked 2026-12-28 against 9,188 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
@@ -25,7 +25,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Civil, construction and environmental
 
-1 of 61 missing: [Florida Department of Transportation](https://fia.fdot.gov/Internship/ViewPosition/25).
+2 of 61 missing: Walsh, [Florida Department of Transportation](https://fia.fdot.gov/Internship/ViewPosition/25).
 
 ## Chemical, materials and consumer goods
 
@@ -41,7 +41,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Software and tech
 
-17 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Reddit (board added), [Discord](https://discord.com/jobs) (board added), Confluent, Shopify, Palo Alto Networks, [Perplexity](https://jobs.ashbyhq.com/perplexity), Hugging Face, Zoom, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
+18 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Reddit (board added), [Discord](https://discord.com/jobs) (board added), Confluent, Shopify, Okta, Palo Alto Networks, [Perplexity](https://jobs.ashbyhq.com/perplexity), Hugging Face, Zoom, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
 
 ## AI labs and companies
 

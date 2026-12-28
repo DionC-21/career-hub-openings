@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-36 postings from 90 to 180 days ago. Many of these have closed.
+37 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Apple** | CPU Implementation Engineer | Austin, TX | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaea7b1acb8fc6f09c23e6) |
 | **NVIDIA AI** | GPU Architecture Engineer - New College Grad 2026 | Durham, NC | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6aac43e1636cddf7396f330a) |
 | **NVIDIA** | GPU Architecture Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aab36388e1bf0f764af8ffe) |
 | **AMD** | 2027 PhD AI Systems & GPU Performance Engineering Intern | San Jose, CA | Internship | 2026-09-11 | [Apply](https://jobright.ai/jobs/info/6aa46d5d422289703bd66939) |

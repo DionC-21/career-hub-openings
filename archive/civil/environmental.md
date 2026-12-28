@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-304 postings from 90 to 180 days ago. Many of these have closed.
+282 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tysam Tech, LLC** | Environmental Engineer I | Charlotte Amalie, Saint Thomas Virgin Islands | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a8dc536a5639a48103276ea) |
+| **SCS Engineers** | Entry-level Civil or Environmental Engineer | Atlanta, GA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa5e068930bff471a2a0114) |
+| **GlobalFoundries** | Environmental Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad1e3ee0b348be729baa6) |
 | **WSP in the U.S.** | Environmental Engineering Intern - Summer 2027 | San Diego, CA | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6aa9c5fa3387a3d9b67d6d25) |
 | **WSP** | Environmental Engineering Intern - Summer 2027 | Oakland, CA | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9b2004d5ff1f3f1c39dbd5) |
 | **NetJets** | Aviation Environmental Compliance and Sustainability Intern | Columbus, OH | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9af92b2cdc5958f53e9f7d) |
@@ -13,7 +16,6 @@
 | **Bechtel Corporation** | 2027 University Hire (U.S.) - Environmental Engineer | United States | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab551fa634ec6aa7c0ce3d8) |
 | **Burns & McDonnell** | Civil Engineering Intern - Environmental Services, Environmental Engineering (Richmond/Raleigh) | Richmond, VA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a99dde88a8b765bc55f609c) |
 | **Haley & Aldrich** | Staff Environmental Engineer, Environmental Scientist, or Geologist 1 | San Jose, CA | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6a58755672fe7a7b98dce723) |
-| **Glencore** | Civil/Environmental EIT/Coordinator | Denver, CO | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab6173a4873fd3fd852cc08) |
 | **ERM** | Consulting Associate, Environmental Engineer, Geologist, or Scientist | Ewing, NJ | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab44eeb64816213f2d98813) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Chicago) | Chicago, IL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab4e434998dd2bfaf853487) |
 | **Bechtel Corporation** | 2027 Student Internship (U.S.) - Environmental Engineering | United States | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab53618b3db59402d0fb597) |
@@ -91,7 +93,6 @@
 | **CDM Smith** | Environmental Engineer 1 (2027 New Graduates!) | Carlsbad, CA | Entry-level job | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6a9ab844d5ff1f3f1c39b231) |
 | **Trinnex** | Environmental Engineering Intern - (Summer 2027) | Raleigh, NC | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9ee491a7ba386c5d673c8c) |
 | ↳ | Junior Environmental Engineer - Water Services | Cincinnati, OH | Entry-level job | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9eedd0dacf777321a93af5) |
-| **Prime Controls** | 2027 Future Talent Program - Environmental Compliance Millsboro, DE - Intern | Millsboro, DE | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9f5b5cf6ea002358298046) |
 | **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Farmington Hills, MI | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a8c5af125fc4e7ae3db7c29) |
 | **CDM Smith** | Environmental Engineering Intern - (Summer 2027) | Raleigh, NC | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9ee3adf6ea002358296dc9) |
 | **Basin Electric Power Cooperative** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
@@ -128,9 +129,6 @@
 | ↳ | Entry Environmental Engineer - Water Services (2027 New Grads!) | Cleveland, OH | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9b056c2cdc5958f53ea791) |
 | ↳ | Entry Environmental Engineer - Water Services (2027 New Grads!) | Lancaster, PA | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9b2a9990a313642c658d8d) |
 | ↳ | Entry Environmental Engineer - Water Services (2027 New Grads!) | Philadelphia, PA | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9b2a8d2cdc5958f53eb1ec) |
-| **Lumin8 Transportation Technologies** | Environmental Engineer 1 (2027 New Graduates!) | Hartford, CT | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9ab4399c24314c35f95387) |
-| **KLA** | Environmental Engineer 1 (2027 New Graduates!) | Hartford, CT | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9ab4399c24314c35f95387) |
-| **Carolina Handling** | Entry Environmental Engineer - Water Services (2027 New Grads!) | St. Paul, MN | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9b02b8fe45b8490f60665e) |
 | **CDM Smith** | Environmental Engineering Intern (Summer 2027!) | Latham, NY | Internship | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9ab831138838706059408c) |
 | ↳ | Environmental Engineering Intern (Summer 2027!) | Houston, TX | Internship | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9ab8291388387060594086) |
 | ↳ | Environmental Engineering Intern (Summer 2027!) | Massena, NY | Internship | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9ab7ec2cdc5958f53e8575) |
@@ -155,10 +153,6 @@
 | **CDM Smith** | Environmental Engineer - Water Services - (2027 New Grads!) | Tampa, FL | Entry-level job | 2026-09-03 | [Apply](https://jobright.ai/jobs/info/6a9e440f2c964816f65ec860) |
 | **Trinnex** | Environmental Engineer 1 | New York City, NY | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a9aeacc2cdc5958f53e8ebe) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Allegheny County, Pennsylvania | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a97d0d3def18223c854caf4) |
-| **MHA Müller HandelsgmbH** | Assistant Environmental Engineer - Water (Chicago) | Chicago, IL | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035e83fc633357632c4a) |
-| **Duke Energy Corporation** | Assistant Environmental Engineer - Water (Chicago) | Chicago, IL | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035e83fc633357632c4a) |
-| **Canon Information Technology Services, Inc.** | Assistant Environmental Engineer - Water (Chicago) | Chicago, IL | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035e83fc633357632c4a) |
-| **AmeriSave Mortgage Corporation** | Assistant Environmental Engineer - Water (Chicago) | Chicago, IL | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035e83fc633357632c4a) |
 | **WSP** | Environmental Engineering Intern - Summer 2027 | San Diego, CA | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a9746c7246d697dcee04a39) |
 | **Rio Tinto** | Intern - Environmental Engineer | Salt Lake City, UT | Internship | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a969bdfd13b4819f39dc967) |
 | **North Dakota Office of Guardianship and Conservatorship** | Environmental Engineer for Air Quality | Bismarck, ND | Entry-level job | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a96f9c3e4e60e4b8da5b0cf) |
@@ -175,8 +169,6 @@
 | ↳ | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Bismarck, ND | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91dd6fc12c90443efc895f) |
 | ↳ | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Denver, CO | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91dd6ba27a2d3c9848a71f) |
 | ↳ | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Minneapolis, MN | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91dd53a27a2d3c9848a710) |
-| **Ameren** | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Ann Arbor, MI | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91dd51c12c90443efc8952) |
-| ↳ | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Denver, CO | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a91dd6ba27a2d3c9848a71f) |
 | **Weston & Sampson** | Co-Op Civil/Environmental Engineer (Fall 2026) | Reading, MA | Internship | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a5662ddefb06a45240d55f4) |
 | **NJ Department of Environmental Protection** | AEMS-2026-32 (REPOST) Environmental Engineer Trainee | Trenton, NJ | Entry-level job | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8ef1ad3ac3a34f92d7ea68) |
 | **Trinnex** | Environmental Engineering Intern - (Summer 2027) | Charlotte, NC | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c3beccde3717f9e9bbf5b) |
@@ -240,8 +232,8 @@
 | **TRC Companies, Inc.** | Environmental Engineer / Geologist / Scientist | West Allis,Wisconsin,USA | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a5611f710c4d945d86478bc) |
 | **Brown and Caldwell** | Environmental Engineer | Chicago, IL | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a5ea39c050c423c792f08aa) |
 | ↳ | Environmental Engineer | Honolulu, Hawaii | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a481e55f9cbb100d1ab1ce8) |
-| **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, New Jersey | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a423ce06faf7560609662c7) |
-| ↳ | Environmental Engineer - Water Services - (2026 New Grads!) | Cincinnati, Ohio | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a4547ce971cd25b06f88518) |
+| **CDM Smith** | Environmental Engineer - Water Services - (2026 New Grads!) | Cincinnati, Ohio | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a4547ce971cd25b06f88518) |
+| ↳ | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, New Jersey | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a423ce06faf7560609662c7) |
 | ↳ | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Columbus, OH | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a44044e57ffc22029405ea2) |
 | ↳ | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Lancaster, PA | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a53cd95e726ec56126a8127) |
 | ↳ | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Manchester,New Hampshire,United States | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a44e21a497c084dcfb59eab) |
@@ -275,16 +267,10 @@
 | **Terracon** | Field Environmental Engineer | 650 W Lake St, Ste 420, Chicago, IL, 60661, US | Entry-level job | 2026-07-11 | [Apply](https://jobright.ai/jobs/info/6a5211aa8ef95364ead8cb22) |
 | **CDM Smith** | Environmental Engineer 1 | Denver, Colorado | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a423d636a9c2774b3fa57be) |
 | ↳ | Environmental Engineer 1 | Orlando, Florida | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a423d486faf75606096631c) |
-| **Servco Pacific Inc.** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Pine Mountain Ski and Golf Resort** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **MWH** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Leaf Home** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
 | **Geosyntec Consultants** | Environmental Engineering or Science Intern/Co-Op - Fall 2026 | Kennesaw, GA | Internship | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a39a9cc214ae004c7a1ffd6) |
 | ↳ | Environmental Engineering or Science Intern/Co-Op - Fall 2026 | Kennesaw, GA | Internship | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a32b548f6b55d12c791528b) |
 | ↳ | Environmental Engineering or Science Intern/Co-Op - Fall 2026 | Atlanta, GA, US | Internship | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a39a9cd214ae004c7a1ffd7) |
 | **Florida Polytechnic University** | Student Worker - Environmental Engineering and Civil Engineering | JD Alexander Florida Polytechnic Main Campus of America | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4ebee89469c0662034c92e) |
-| **DISH TV** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
-| **Control Recruitment Solutions Ltd** | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
 | **Roux** | Staff Environmental Engineer I | Oakland, CA - Oakland, CA 94607 US (Primary) | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a3ae90bdd879c60912b1013) |
 | ↳ | Staff Environmental Engineer I | Oakland, CA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/697a407fb4589b4ee87c7f19) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Specialist | Dauphin County, PA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4dd26b4c6c9f7a619f8b9d) |
@@ -302,11 +288,3 @@
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a111dbe619335383fb36d69) |
 | **City of New York** | Environmental Engineering Intern | Corona, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a33d4a7f6b55d12c7919c57) |
 | **Arizona Generation and Transmission Cooperatives** | Environmental Engineer | Cochise,AZ,US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0ce4e8963f7a67d95dcc59) |
-| **OESC (Oneida ESC Group)** | Staff Environmental Engineer - Colorado Springs OR Denver | Colorado Springs, CO | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a447f8a0153061b8b3e0808) |
-| **CDM Smith** | Environmental Engineer 1 (Water Services) | Irvine, California | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a423d956faf75606096635a) |
-| ↳ | Environmental Engineer 1 (Water Services) | Los Angeles, California | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a423d936a9c2774b3fa57e2) |
-| ↳ | Environmental Engineer 1 (Water Services Group) | Denver, Colorado | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a423d046a9c2774b3fa5764) |
-| ↳ | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Fairfax, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a41bc403bfa967791ec12f9) |
-| **AECOM** | Entry-Level Environmental Engineer | Kenova, WV | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3d4519882f121f56a36a50) |
-| **YU & Associates** | Entry Level Environmental Engineer | Elmwood Park, NJ | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4326643a9004648946ae49) |
-| **CDM Smith** | Junior Environmental Engineer - Water Services | Jacksonville, Florida | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a423ceb557b3862f15e0662) |

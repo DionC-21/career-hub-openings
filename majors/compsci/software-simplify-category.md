@@ -2,12 +2,34 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-737 postings from the last 90 days, newest first. Updated 2026-12-26.
+765 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Milwaukee Bucks** | Research and Insights Intern | Milwaukee, WI | Research | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
+| **Stats Perform** | Soccer In-Ground Correspondent | Stranraer, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5074/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Dalbeattie, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5349/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Wrexham, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5394/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Isle of Skye, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5352/application?c=statsperformacademy) |
+| ↳ | Soccer In-Stadium Analyst | Sunderland, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5557/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Inverness, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5132/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Rothes, Aberlour, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5353/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Grantown-on-Spey, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5354/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | London, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5443/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Scotland, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5350/application?c=statsperformacademy) |
+| ↳ | Soccer In-Ground Correspondent | Dundee, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5351/application?c=statsperformacademy) |
+| **Seminole Electric Cooperative** | Load Forecasting Co-op | Tampa, FL | Internship | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1) |
+| **OceanFirst Bank** | Department Intern - Data and Engineering | Red Bank, NJ | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
+| **NIKSUN** | Junior Engineer - Products, Python | Princeton, NJ | Entry-level job | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1) |
+| **Kentucky Personnel Cabinet** | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Internship | 2026-12-27 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
+| **Geronimo Power** | GIS Intern | Bloomington, MN | Internship | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1) |
+| ↳ | Meteorology Performance Analysis Intern | Bloomington, MN | Internship | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
+| **Boston Public Health Commission** | Health System Navigator Intern - School Based Health Centers | Boston, MA | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
+| ↳ | I³ Fellow | Boston, MA | Research | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243592306) |
+| **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | Internship | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
+| **Associated** | Lifecycle Analyst Intern | Hanover Park, IL | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106) |
 | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | Internship | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | **Würth Industry USA** | Article Control Specialist | Bondurant, IA; Greenwood, IN; Sanford, FL; Brooklyn Park, MN; Roanoke, VA; Gainesville, GA | Entry-level job | 2026-12-26 | [Apply](https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de) |
 | **Wayne State University** | Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences | Detroit, MI | Research | 2026-12-26 | [Apply](https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent) |
@@ -71,6 +93,10 @@ The title of these roles does not name the field, so read the posting before you
 | **Houston Rockets** | Analyst | Houston, TX | Entry-level job | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad) |
 | **Henkel** | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | Internship | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
 | **EssilorLuxottica** | Claims Operations Strategy & Innovation Intern | Mason, OH | Internship | 2026-12-26 | [Apply](https://careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533/?ats=successfactors) |
+| **ENGIE** | GIS Intern - Grid Scale Renewables | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors) |
+| ↳ | Application Integration Intern | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
+| ↳ | Performance Reporting Intern | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors) |
+| ↳ | Data Transformation Intern | Houston, TX | Internship | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors) |
 | **Chiesi** | Data Governance Intern | Cary, NC | Internship | 2026-12-26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors) |
 | **CRH** | Hydrometrist | Theale, Reading, UK | Entry-level job | 2026-12-26 | [Apply](https://jobs.crh.com/job/Theale-Hydrometrist-Theale-WBK/1466209633/?ats=successfactors) |
 | **Brim Financial** | Engineer Intern | Remote in Canada | Internship | 2026-12-26 | [Apply](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) |
@@ -110,6 +136,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Samsung Research America** | Research Intern - Agentic Browser Research Engineer | Mountain View, CA | Research | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
 | **Penta Group** | Media Intelligence Intern | Remote in USA | Internship | 2026-12-23 | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
 | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | Internship | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
+| **HCompany** | Research Intern | London, UK | Research | 2026-12-23 | [Apply](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true) |
 | **Engelhart** | Power & Gas Research Intern | Houston, TX | Research | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | **City of San Jose** | Associate Energy Specialist - Customer Programs, Energy Department | San Jose, CA | Entry-level job | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763-0) |
 | **City of Huntsville** | GIS Technical Assistant Intern | Huntsville, AL | Internship | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
@@ -135,7 +162,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Research Engineer Intern - PhD, Infrastructure | Boston, MA; Pittsburgh, PA | Research | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) |
 | **Microsoft** | Research Intern - Algorithms for Inference Acceleration | United States | Research | 2026-12-21 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557141678) |
 | **Marsh** | Government Health Consulting Financial Intern | Seattle, WA; Phoenix, AZ; Minneapolis, MN | Internship | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
-| **Eversource Energy** | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | Entry-level job | 2026-12-21 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010) |
 | **Corbion** | Data Lab Intern | Lenexa, KS | Internship | 2026-12-21 | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
 | **Carlsberg Britvic** | Supply Chain Intern | Hemel Hempstead, UK | Internship | 2026-12-21 | [Apply](https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors) |
 | **Applied Research Associates** | Computational Science Intern | Alexandria, VA | Internship | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
@@ -206,6 +232,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Intelligent Grid Solutions Intern | Houston, TX | Internship | 2026-12-15 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) |
 | **Trinzic** | Planetary Sampling Automation Development Intern | Mountain View, CA | Internship | 2026-12-15 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1) |
 | **The Aerospace Corporation** | Sensor Modeling and Simulation Engineer Intern | Chantilly, VA | Internship | 2026-12-15 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
+| **Tampa Bay Water** | Demand Management Co-op | Clearwater, FL | Internship | 2026-12-15 | [Apply](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) |
 | **Pennsylvania State University** | Undergraduate Research Assistant Intern | University Park, State College, PA | Research | 2026-12-15 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) |
 | **ORAU** | Applied Super Intelligence Intern - SI | Oak Ridge, TN | Internship | 2026-12-15 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 | **Major League Baseball** | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Internship | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
@@ -213,7 +240,6 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics Information Technology** | Technical Intern | Falls Church, VA | Internship | 2026-12-15 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3) |
 | **Future Technologies** | Junior Engineer/Analyst | King George, VA | Entry-level job | 2026-12-15 | [Apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) |
 | **Civitech** | Researcher | Austin, TX; Remote in USA | Research | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/civitech/jobs/4531059009) |
-| **Beth Israel Lahey Health** | Data Coordinator | United States | Entry-level job | 2026-12-15 | [Apply](https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1) |
 | **Avis Budget Group** | Ecommerce Intern | Parsippany-Troy Hills, NJ | Internship | 2026-12-15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | **Allen Lund Company** | Data Integrity Intern | Orlando, FL | Internship | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
 | **ASML** | Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence | Austin, TX | Internship | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) |
@@ -254,6 +280,7 @@ The title of these roles does not name the field, so read the posting before you
 | **City of Lawrence, Kansas** | Homeless Solutions Data and Performance Intern | Lawrence, KS | Internship | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) |
 | **City of College Station** | GIS Intern | College Station, TX | Internship | 2026-12-10 | [Apply](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) |
 | **CIS Secure** | Modeling and Simulation Analyst | Aberdeen Proving Ground, MD | Entry-level job | 2026-12-10 | [Apply](https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false) |
+| **Baldwin County** | Mapper 1 | Bay Minette, AL | Entry-level job | 2026-12-10 | [Apply](https://www.governmentjobs.com/careers/baldwincountyal/jobs/5576179-0) |
 | **Aevius Labs** | Research Intern - Applied Clinical Intelligence | Boston, MA; SF; NYC | Research | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true) |
 | **Adobe** | Design Engineer Intern | SF; San Jose, CA | Internship | 2026-12-10 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | **Urban Outfitters** | Productivity Coordinator | Reno, NV | Entry-level job | 2026-12-09 | [Apply](https://supplychain-na-urbn.icims.com/jobs/51565/job?mobile=true&needsRedirect=false) |
@@ -264,6 +291,7 @@ The title of these roles does not name the field, so read the posting before you
 | **GE Vernova** | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC; Cambridge, UK | Internship | 2026-12-09 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
 | **FS Studio** | Robot Teleoperator | Redmond, WA | Entry-level job | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
 | **Emerson Collective** | Data Intern | Chicago, IL | Internship | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
+| **Dare** | Trading Intern | London, UK | Internship | 2026-12-09 | [Apply](https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor) |
 | **City of Redlands** | Work Experience Program Intern - Geographic Information Systems, GIS | Redlands, CA | Internship | 2026-12-09 | [Apply](https://www.governmentjobs.com/careers/redlands/jobs/5529500-0) |
 | **Becton Dickinson** | Distribution Optimization Analyst | Four Oaks, NC | Entry-level job | 2026-12-09 | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033) |
 | **Baxter International** | Digital Applications SW-Systems Intern | Raleigh, NC | Internship | 2026-12-09 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
@@ -319,6 +347,7 @@ The title of these roles does not name the field, so read the posting before you
 | **First Citizens BancShares** | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Internship | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
 | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA; Remote in USA | Internship | 2026-12-03 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | **Twin Labs** | Research Engineer Intern - Core Platform | Remote in Finland; Remote in Poland; Remote in Portugal; Remote in Russia; Remote in Czechia; Remote in Slovenia; Remote in Germany; Remote in Belgium; Remote in North Macedonia; Paris, France; Remote in Norway; Remote in Slovakia; Remote in Belarus; Remote in Iceland; Remote in Monaco; Remote in Guernsey; Remote in Jersey; Remote in UK; Remote in Ireland; Remote in Ukraine; Remote in Greece; Remote in Faroe Islands; Remote in Andorra; Remote in Netherlands; Remote in Svalbard and Jan Mayen; Remote in Liechtenstein; Remote in Hungary; Remote in San Marino; Remote in Holy See (Vatican City State); Remote in Bulgaria; Remote in Denmark; Remote in Malta; Remote in Albania; Remote in Serbia; Remote in Moldova; Remote in Isle of Man; Remote in Spain; Remote in Luxembourg; Remote in Sweden; Remote in Switzerland; Remote in Åland Islands; Remote in Gibraltar; Remote in Croatia; Remote in Montenegro; Remote in Romania; Remote in Latvia; Remote in Bosnia and Herzegovina; Remote in Austria; Remote in Italy; Remote in Lithuania; Remote in Estonia; Remote in France | Research | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
+| **Trackman** | Baseball Data Operations Intern | Stamford, CT | Internship | 2026-12-02 | [Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1) |
 | **Tesla** | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Internship | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | **Synopsys** | Computational Mechanics & Meshing Intern | Sunnyvale, CA | Internship | 2026-12-02 | [Apply](https://synopsys.avature.net/careers/JobDetail/19909) |
 | **Langan Engineering & Environmental Services** | GIS Intern Co-op - GIS | Philadelphia, PA | Internship | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
@@ -744,4 +773,3 @@ The title of these roles does not name the field, so read the posting before you
 | **SOCOTEC UK & Ireland** | Survey Data Processor and Analyst | Burton upon Trent, Burton-on-Trent, UK | Entry-level job | 2026-09-29 | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000152460059) |
 | **Moderna** | Biometrics Intern | Cambridge, MA | Internship | 2026-09-29 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865) |
 | **Anthropic** | Claude Corps | United States | Entry-level job | 2026-09-29 | [Apply](https://job-boards.greenhouse.io/claudecorps/jobs/4402649009) |
-| **Field AI** | Robotics Research – Humanoid Manipulation Intern | Boston, MA | Research | 2026-09-27 | [Apply](https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba/apply) |

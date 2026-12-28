@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-24 postings from 90 to 180 days ago. Many of these have closed.
+25 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Procter & Gamble** | R&D PhD Summer Intern – Bio-functionality Of Polymers | Mason, OH | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad94a3db4ca81fc7c4e9b) |
 | **James Hardie** | Polymers Associate Engineer, EDP | Wilmington, Ohio | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab58fd94873fd3fd852a869) |
 | **actnano** | Coatings Engineer I/II | Malden, MA | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab3f5627bd0813713314aba) |
 | **James Hardie** | R&D Polymer Science Intern - AZEK | Wilmington, Ohio | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2f3f478c69ff506c4172c) |

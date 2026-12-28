@@ -2,14 +2,15 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-371 postings from the last 90 days, newest first. Updated 2026-12-26.
+304 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
+| **Icarus** | Payload Integration Engineer | El Segundo, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af79ef93ba46d7b6c168b6d) |
 | **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
 | ↳ | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
 | **QinetiQ** | Graduate Mission Systems Engineer | Malvern, UK; Lincolnshire, UK | Entry-level job | 2026-12-26 | [Apply](https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors) |
-| **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
 | **Boeing** | Satellite Systems Engineer (Associate) | CO | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b22da5d1088b4cc18e4483d) |
 | ↳ | Survivability Engineer - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2da55001d02c0be7f13293) |
 | **BAE Systems** | Optics Engineering - Payload Assembly Integration and Test Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b09c196b80cc2b409d858c7) |
@@ -31,18 +32,6 @@
 | ↳ | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
 | ↳ | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
 | ↳ | New Graduate Engineer, Mechanical - Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aecd4eea2661405dc2c6bb0) |
-| ↳ | Mechanical Design Engineer, Payloads (Falcon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afe481e0cde47528ec13741) |
-| **STERIS** | Mechanical Engineer - Satellite Solar Array (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a8caf84d34f700f87fd21ed) |
-| ↳ | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
-| ↳ | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
-| **Lockheed Martin** | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
-| ↳ | Mechanical Engineer - Satellite Solar Array (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a8caf84d34f700f87fd21ed) |
-| ↳ | Mechanical Design Engineer, Payloads (Falcon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afe481e0cde47528ec13741) |
-| ↳ | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
-| **Humanscale** | Launch Engineer, Ground Support Equipment (Falcon) | Vandenberg, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7b82abbc05d77f2bddf84a) |
-| **CGI** | Mechanical Engineer - Satellite Solar Array (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a8caf84d34f700f87fd21ed) |
-| ↳ | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
-| ↳ | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
 | ↳ | Mechanical Design Engineer, Payloads (Falcon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afe481e0cde47528ec13741) |
 | **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b0f0e0dbfbd3c7230fb5c4c) |
 | **BAE Systems** | Space Vehicle Simulators Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b08f8684a2300cd85fbce2b) |
@@ -71,17 +60,8 @@
 | **York Space Systems** | Space Vehicle Electrical Engineering Intern | Greenwood Village, CO | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6aee59cacaf8e660b87dedad) |
 | **Astranis Space Technologies** | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6aee55a0c7498922fe0cb994) |
 | **SpaceX** | SATELLITE POLICY ASSOCIATE (STARLINK REGULATORY AFFAIRS) | Washington, DC | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2413f9155d4348d2e2bf64) |
-| **Simpson Gumpertz & Heger (SGH)** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **STERIS** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **Post Consumer Brands** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **Pacific Gas and Electric Company** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **OHLA USA** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **INNOVIM** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **Garner Health** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **Elite Executive Solutions LLC** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
 | **Boeing** | Environmental Test Engineer - 1st Shift - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b26bc8214df4cb6e63c9bf0) |
 | **BAE Systems** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
-| **Amazon** | Engineer I - Space Vehicle Simulators | Boulder, CO | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b145147b9c61e97cf3d29fc) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | **BAE Systems** | Space Systems Engineering - System Operations and Sustainment Intern, Summer 2027 | Broomfield, CO | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b00a58989d8ca1e849581ac) |
 | ↳ | Payloads Systems Intern, Summer 2027 | Broomfield, CO | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b25bc358c05d77f4126792a) |
@@ -152,7 +132,6 @@
 | ↳ | Mission Assurance/Quality Intern (Summer 2027) | Reston, VA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b0401e9c8533c23e3c33966) |
 | **Boeing** | Associate Spacecraft Operations Systems Engineer | Las Cruces, NM | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b108ed8a32d5866a7ba7fcd) |
 | **BAE Systems** | Space Operations Spec I | Las Cruces, New Mexico | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11fe8759467c9f3c098b2a) |
-| **axogen** | Mission Integration Engineer, Mission and Ground Systems (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6acea5a870e50ec1b37f12db) |
 | **SpaceX** | Battery Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afcd11b2ac165125e4ccde6) |
 | ↳ | Integration & Test Engineer (Bus & Payload Sub-Assemblies) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff2337c1c02a9acd808f15) |
 | ↳ | Mission Integration Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a9795563a70902ca9145257) |
@@ -172,33 +151,7 @@
 | ↳ | Embedded Software Engineer, Satellite Antenna (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aea6206fc85f3a3943333a5) |
 | ↳ | Satellite Systems Software Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c) |
 | ↳ | Space Operations Software Engineer | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeca267ab48a7079381cdbc) |
-| **Packaging Corporation of America** | Mission Integration Engineer, Mission and Ground Systems (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6acea5a870e50ec1b37f12db) |
 | **Northrop Grumman** | Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs | Colorado Springs, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f17747e6652edfa94ec01) |
-| **Micro Precision Calibration** | Automation and Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6abab676ee0b348be729b0dd) |
-| ↳ | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae97c4243826864b0fb9b76) |
-| ↳ | Electrical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb93c665311d97105ba00e) |
-| ↳ | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
-| ↳ | Integration & Test Engineer (Bus & Payload Sub-Assemblies) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff2337c1c02a9acd808f15) |
-| ↳ | Thermal Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aea0eea913589212b1f2c43) |
-| ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae972d32b0b1eb5805b3063) |
-| ↳ | RF/Microwave Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb963582f0ac077443b341) |
-| ↳ | Mechanical Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8dff94a5639a4810328fdf) |
-| ↳ | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb92cd765815f7d7461b56) |
-| ↳ | New Graduate Engineer, Mechanical - Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aecd4eea2661405dc2c6bb0) |
-| ↳ | Battery Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afcd11b2ac165125e4ccde6) |
-| ↳ | Mechanical Engineer - Tooling/Controls, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a871ca2d34f700f87fc385e) |
-| ↳ | Electronic Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb92d1f40efa43f4a18b69) |
-| **Lincoln Electric** | Mission Integration Engineer, Mission and Ground Systems (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6acea5a870e50ec1b37f12db) |
-| **Brunel Law School** | Mission Integration Engineer, Mission and Ground Systems (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6acea5a870e50ec1b37f12db) |
-| **Boeing** | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
-| ↳ | Battery Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afcd11b2ac165125e4ccde6) |
-| ↳ | Electrical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb93c665311d97105ba00e) |
-| ↳ | Thermal Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aea0eea913589212b1f2c43) |
-| ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae972d32b0b1eb5805b3063) |
-| ↳ | Mechanical Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a8dff94a5639a4810328fdf) |
-| ↳ | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb92cd765815f7d7461b56) |
-| ↳ | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ae97c4243826864b0fb9b76) |
-| ↳ | Integration & Test Engineer (Bus & Payload Sub-Assemblies) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff2337c1c02a9acd808f15) |
 | **Sporting Kansas City** | Satellite Facility Operations Intern - Spring 2027 | Kansas City, MO | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f67fbadb1c9c7ace6cef2) |
 | **Anduril Industries** | Mission Engineer, Air Dominance & Strike, Early Career | Costa Mesa, CA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a3da69f122f340d29cf1a1f) |
 | **SpaceX** | Mechanical Development Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6a7e2d87b56bea5779c043a8) |
@@ -224,7 +177,6 @@
 | **Northrop Grumman** | Flight Controller Level 2 - Spacecraft Operations - Dulles VA | Dulles, VA | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afc665840b855eb290ca780) |
 | ↳ | Engineer Mission Assurance Level 1 | Rocket Center, WV | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afcd899d16375029492784e) |
 | **Saalex Corporation** | Junior Mission Planning Engineer | Lexington Park, MD | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afd7489806cd61967ea4054) |
-| **Johnson & Johnson** | Struct & Payload Design Engineer | Ridley Park, PA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afe0525f170d82b3967086b) |
 | **Saalex Solutions - A Saalex Company** | Junior Mission Planning Engineer | Lexington Park, MD | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afce601d86c15318a38f798) |
 | **Boeing** | Optical Systems Engineer (Entry Level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb636c317abe715a264247) |
 | **The Aerospace Corporation** | 2027 Space Debris and Satellite Disposal Analyst | Chantilly, VA | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6a9f08f0352f093fc756d6ff) |
@@ -255,23 +207,17 @@
 | **SpaceX** | Development Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6a3d18e9882f121f56a3619a) |
 | **Peraton** | Mission Systems Software & Edge Computing Intern - Norman, OK | Norman, OK | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6ad018702cc4e9d17e90c15d) |
 | **Anduril Industries** | System Test Engineer - Frontier & Mission Systems | Costa Mesa, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6ab319a0326574570a004e35) |
-| **SpaceX** | Satellite Mission Engineer - Early Career | Fort Belvoir, VA | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea75c64f991d64376ce2c3) |
 | **Northrop Grumman** | 2027 Associate Mission Assurance Engineer | San Diego, CA | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea31de4f991d64376cb9c0) |
 | **General Dynamics** | Payload Control System - Software/Systems Engineering Intern (Summer 2027) | Manassas, VA | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aa1947e500b01124c77d94d) |
 | **Apex** | Mission Integration Engineer Internship (Spring or Summer 2027) | Los Angeles | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6ace782cba99f15ef4124e6d) |
 | **Umbra** | Mission Operations Vehicle Engineer | Arlington, VA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aa465508275e3a211760353) |
 | **Tesla** | Associate Launch Engineer | Fremont, CA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea8154913589212b1f764f) |
 | **SpaceX** | Thermal Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6a46373e4f64ba41dcb516f5) |
-| **PingWind** | Satellite Mission Engr Asc - Early Career | White Sands Missile Range, NM | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae8fb82a2a252e21942ba4e) |
 | **PSC by Rocket Lab** | Test and Launch Operations Engineer I | Wallops Island, VA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea1f31913589212b1f3afe) |
 | **Northrop Grumman** | 2027 Engineering Intern (Software/Mission Assurance/Quality) - Chandler AZ | Chandler, AZ | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9105dfb2cd420ace6bc91) |
-| **Maximus** | Satellite Mission Engr Asc - Early Career | White Sands Missile Range, NM | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae8fb82a2a252e21942ba4e) |
-| **Massachusetts Institute of Technology** | Satellite Mission Engr Asc - Early Career | White Sands Missile Range, NM | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae8fb82a2a252e21942ba4e) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Tactical Satellite Communications (Group 06-64) Job Details / MIT Lincoln Laboratory | Lexington, MA | Research | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9dc0da291a1db4de25b1c) |
 | **Firefly Aerospace** | Internship - Mission Operations (Spacecraft) - Spring 2027 | Cedar Park, TX | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae45a80d7424a2a828e5fbe) |
 | ↳ | Internship - Launch Site Development - Spring 2027 | Cedar Park, TX | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae45a80fb2cd420ace5716c) |
-| **CLEAR** | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9765532411b3e5a2e1059) |
-| **Amazon** | Satellite Mission Engr Asc - Early Career | White Sands Missile Range, NM | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae8fb82a2a252e21942ba4e) |
 | **Varda Space Industries** | Space Systems Engineer, Flight Safety | El Segundo, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6abf2f284ac55253f5d64623) |
 | **SpaceX** | Hardware Test Automation Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a53c511c8eb0843027ada82) |
 | **Rocket Lab** | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae91fca061d6d7ff3d80a1d) |
@@ -291,10 +237,8 @@
 | **Muon Space** | Spacecraft Test Engineering Intern (Summer 2027) | San Jose, CA | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ace70c3bb78de94580d60a6) |
 | **Bluecrest Partners** | Launch Engineer Intern | Rochester, NY | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae10077de23f466ec8bb330) |
 | **Voyager Technologies** | Payload System Safety Engineer | Webster, TX | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfa5d35dc7953215a41505) |
-| **TYLin** | Entry Level Engineers - Satellite/Space Systems Rotational Program | El Segundo, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ad15eb43d3a5aa909b3a26b) |
 | **SHOTOVER Systems** | Integration Engineer I/II - Mission Systems | Boulder, CO | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfdb9e0a4cc7090f983f26) |
 | **Mission Technologies, a division of HII** | Radar Software Engineer - C++ / Python - Mission Systems - Cleared - WPAFB - 30311 * Job Details / HII's Mission Technologies division | Dayton, OH | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adff8f4065c4e77efafd5dc) |
-| **Leonardo** | Entry Level Engineers - Satellite/Space Systems Rotational Program | El Segundo, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ad15eb43d3a5aa909b3a26b) |
 | **Firefly Aerospace** | Launch Engineer I (Fluids Mechanical) | Vandenberg Space Force Base, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ad7da7b67bec1d0d9c79c4d) |
 | **Boeing** | Entry Level Engineers - Satellite/Space Systems Rotational Program | El Segundo, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ad1778318608b6f36f84411) |
 | **York Space Systems** | Engineering Intern-SV Engineering- Mission Operations | Greenwood Village, CO | Internship | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6ade25ce46a8cabdc1ffafb2) |
@@ -327,7 +271,6 @@
 | **Orvanta** | Launch Engineer Intern | California | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad370c8810010ec72f5bcd8) |
 | **Dynareon** | Launch Engineer Intern | Long Beach, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad1cccd8ef357c15886aa62) |
 | **SpaceX** | Launch Engineer, Ground Support Equipment (Falcon) | Vandenberg, CA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6a7b82abbc05d77f2bddf84a) |
-| **Jacobs** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acffb7b12303667b98a161a) |
 | **Axiom Space** | Mission Operations Engineering Intern (Summer 2027) | Houston, TX | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad1984b304865221f2f3e31) |
 | **Amazon** | Hardware Development Engineer, Launch Vehicle Integration - Electrical Engineering | Redmond, WA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6a974d5be4e60e4b8da5d772) |
 | **StructaLink Group** | Launch Engineer Intern | Los Angeles, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfd7b8fe7a9bd5a6b9a414) |
@@ -342,13 +285,6 @@
 | **StructaLink Group** | Launch Engineer Intern | Long Beach, CA | Internship | 2026-10-11 | [Apply](https://jobright.ai/jobs/info/6acbaacdd113c967e3c78f75) |
 | **Secretaria de Serviços Prefeitura de São Paulo** | Engineer, Satellite Platform Engineering | McLean, VA | Entry-level job | 2026-10-11 | [Apply](https://jobright.ai/jobs/info/6acee7eb70e50ec1b37f23ed) |
 | **Mission Technologies, a division of HII** | Radar Software Engineer - C++ / Python - Mission Systems - Cleared - WPAFB - 30311 * Job Details / HII's Mission Technologies division | Dayton, Ohio | Entry-level job | 2026-10-10 | [Apply](https://jobright.ai/jobs/info/6ab3cf47d2f5fbd604bdfdbd) |
-| **Mortenson** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **McElhanney** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **Kimberly-Clark** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **Greystar** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **Ford Motor Company** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **CBTS** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
-| **Association of American Railroads** | Satellite Mission Engr Asc - Early Career | Fort Belvoir, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac8347afcdafb60c6a48117) |
 | **The Aerospace Corporation** | 2027 Space Systems Architect Graduate Intern | Chantilly, VA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac841c70e573df8adc76b1a) |
 | ↳ | 2027 Space Systems Architecture Undergrad Intern | Chantilly, VA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac840f6a444ac5d36f883cd) |
 | **Boeing** | Ground Software Engineer - Millennium Space Systems | Chantilly, VA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac888bcfe8f33a85d5002f4) |
@@ -369,11 +305,8 @@
 | **GITAI** | Mechanical Engineering Intern / Co-op, Satellite Bus | Los Angeles, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa263dbb1f8967ceb444) |
 | **Blue Canyon Technologies** | Mission Operations Engineer Intern | Lafayette, CO | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abee2900e027c0f3b39baf6) |
 | **AstroForge** | R&D Engineering Resident — Mining & Payloads | Seal Beach, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a976958f5337b2cf7321dc0) |
-| **Robynex Automation** | Mechanisms & Payload Internship - Spring 2027 | El Segundo, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a760d0fbb6ca93ae5610a7c) |
 | **BAE Systems** | Spacecraft Systems Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd6437d9621c5b2838bf7e) |
 | **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
 | ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
 | **Boeing** | Entry Level Spacecraft Integration and Test Engineer - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abac7927220f52e62ae827b) |
 | ↳ | Mission Analysis Engineer (Entry level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd50b3372c01f6cd71fcf0) |
-| **The Aerospace Corporation** | IC 2027 Launch Vehicle Mechanisms Engineer | El Segundo, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ababeff1acb8fc6f09c14af) |
-| **Aegis Aerospace Inc.** | Mission Integration Engineer | Webster, TX | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad4bbbe5f1e9325117a51) |

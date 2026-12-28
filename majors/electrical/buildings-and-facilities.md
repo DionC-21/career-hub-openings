@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-232 postings from the last 90 days, newest first. Updated 2026-12-26.
+226 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
 | ↳ | Early Career Electrical Engineer - Buildings | Tempe, AZ | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b29722e095adb9185291898) |
 | **The Whiting-Turner Contracting Company** | Mechanical, Electrical & Plumbing (MEP) Entry-Level Engineer | Los Angeles, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad7b28552aa6152bb69e59a) |
-| **KZF Design** | Electrical Engineering Intern - Global Facilities, Aero & Industrial (Fort Worth) | Fort Worth, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4abf2b2cc6cccfe73eb8) |
 | **Jacobs** | Entry Level Lighting Engineer/Electrical Engineer | Madison, WI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6adfc99a9e3e874dbfbb0418) |
 | **Farnsworth Group, Inc.** | Electrical Engineering Associate – HVAC/Building Systems | Colorado Springs, CO | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aeca5d0465e3d237138026a) |
 | **CEC** | Electrical Project Engineer - Summer 2027 (34661) | Irving, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aff7d5172b9be36852928f4) |
@@ -159,8 +158,6 @@
 | **Haag, a Salas O'Brien Company** | Electrical Designer - Vista | Vista, CA | Entry-level job | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af257018cbcfef4a59dbade) |
 | **ArchKey Solutions** | Electrical Design Intern | Fenton, MO | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af1fb5e1aaffa49f737f65a) |
 | **Bowman Consulting** | Electrical Design Intern - Summer 2027 | Towson, MD | Internship | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6ad5bf8dcfd70948fba46d57) |
-| **Anika** | Electrical Designer 1 - Nuclear Power | Knoxville, TN | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aa15f953272060a8e3ef7e8) |
-| ↳ | Electrical Designer 1 - Nuclear Power | Warrenville, IL | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aa726ac42411952ff9acb80) |
 | **SEH** | MEP Electrical Engineer | Denver, CO | Entry-level job | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6a461c7e0dd56c76cc2f603b) |
 | **Merrick & Company** | Electrical Facilities Engineer Intern | Greenwood Village, CO | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6a9881b7c8ed473c5c7646cc) |
 | ↳ | Electrical Facilities Engineer Intern | San Antonio, TX | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6ad5d82fe4b94611ab8376e1) |
@@ -235,6 +232,3 @@
 | **MERIT ELECTRICAL GROUP, INC.** | Electrical Project Engineer Internship - Summer 2027 | Oakmont, Pennsylvania | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abeb7b5064da25272e02423) |
 | **WSP** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbd0b6b23c6fb2b81a3223) |
 | **Ford Pro** | Exterior Lighting Engineer | Dearborn, MI | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbe97fa9a644f965688d17) |
-| **Salas O'Brien** | Electrical Designer Co-op - Spring 2027 | Atlanta, GA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba66377220f52e62ae626a) |
-| **Olsson** | Electrical Engineering Internship - Facilities (Healthcare) | Omaha, NE | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9bf8ad8589219ef7e393) |
-| **Galloway & Company, LLC** | Electrical Design Intern | Greenwood Village, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa871f1a77a53f5a15797fc) |

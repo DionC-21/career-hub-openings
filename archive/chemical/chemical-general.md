@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-151 postings from 90 to 180 days ago. Many of these have closed.
+156 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mechvanta Engineering** | Chemical Engineer | Virginia | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad7ff7220f52e62ae897b) |
+| **Linde** | Intern - Chemical Engineer | Tonawanda, NY | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba74d0d2914e9273eeb5b8) |
+| **Crane Currency** | Chemical Engineering Co-Op | Nashua, NH | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abab562d2914e9273eecd5e) |
+| **Mechronix** | Chemical Operations Engineer | Virginia | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9b6ff3a2ec87116e28b86) |
+| **Crane NXT** | Chemical Engineering Co-Op | Nashua, NH | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abac4f5be5f1e93251173fb) |
 | **IMEG** | Chemical Engineering Intern / Utica, MI | Utica, MI | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a90445c0bd89e205d2494d6) |
 | **Milliken & Company** | Dewey Plant - Chemical Engineering Intern Job Details / Milliken and Company | 29349, SC | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab4afe2e9a8f953ef830c8d) |
 | **Southern Ionics Incorporated** | Chemical Engineering Co-Op Student | West Point, Mississippi | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5452b4873fd3fd8528887) |

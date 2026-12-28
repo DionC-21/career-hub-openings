@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-137 postings from the last 90 days, newest first. Updated 2026-12-26.
+133 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
+| ↳ | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Relativity Space** | Vehicle Structures Engineer I | Long Beach, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af766d7c7349029d709552e) |
 | ↳ | Vehicle Structures Engineer I (Thrust Structure) | Long Beach, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b133dc527e95e21ac7185ef) |
 | **SpaceX** | Structures and Composites Engineer | Hawthorne, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2b439ff7e7f735c23b3146) |
@@ -13,7 +15,6 @@
 | ↳ | Structures Engineer | El Segundo, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac81e36a444ac5d36f87c63) |
 | **SpaceX** | Loads and Dynamics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ae90bc4061d6d7ff3d7fe85) |
 | ↳ | Loads & Dynamics Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7b9093b933773d16be85fd) |
-| **Slayden Constructors Inc.** | Structures Engineering Internship - Spring 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1ad07de958dcd034884eb8) |
 | **Trilon** | Structures Intern | Orlando, FL | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6adf6b6ec5c64fa3d9cbb6a5) |
 | **Stoke Space** | Mechanical Design Engineer – Launch Pad Structures & Mechanisms (Cape Canaveral) | Cape Canaveral, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2942b88c05d77f4126fc9a) |
 | **Relativity Space** | Vehicle Structures Engineer I (Heat Shield) | Long Beach, CA | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6aee64cd5c81f621d3116206) |
@@ -21,7 +22,6 @@
 | ↳ | Stress Analysis Engineer Job Details / STENA | Baltimore, MD | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6ad3aa59ebd52f378af8c06c) |
 | **Intuitive Machines** | Intern, Structures Design Engineering | Mountain View, CA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b24f64fe7d9e251c4d7d177) |
 | **Zachry Group** | Engineer I Stress Analyst | Downers Grove, IL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6ae21fb96679108488c47bfc) |
-| **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
 | **The Aerospace Corporation** | 2027 Flight Loads Structural Dynamics Undergraduate Intern | El Segundo, CA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b23608dd32cd76f641e2bda) |
 | **Rocket Lab** | Spacecraft Structural Engineer I | Long Beach, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Shield** | Structures Design Engineer I, Launch & Recovery (6751) | Seattle, Washington | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21b2dc1622c669628fd85f) |
@@ -48,9 +48,7 @@
 | **Astro Mechanica** | Airframe Build Engineer (Early Career) | San Francisco, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b132d8e593d8542eff55124) |
 | **Relativity Space** | Vehicle Structures Design Engineer I | Long Beach, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa38e5c959a10d7230d25bd) |
 | **Lockheed Martin** | Stress Analyst/Engineer | Sunnyvale, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1090b647161f4e18f5d275) |
-| **Jacobs** | Stress Analyst/Engineer | Sunnyvale, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1090b647161f4e18f5d275) |
 | **Relativity Space** | Manufacturing Engineer I - Test & Launch Structures | Cape Canaveral, FL | Entry-level job | 2026-11-28 | [Apply](https://jobright.ai/jobs/info/6ad27607f04335fc70ed5b48) |
-| **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Boeing** | Associate Structures Test & Evaluation Loads Control & Instrumentation Engineer | Berkeley, Missouri | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6b06070345a65b5da366d9fc) |
 | **Varda Space Industries** | Structures Engineering Internship - Summer 2027 | El Segundo, CA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6abdf7ae4ac55253f5d5f483) |
 | **Jacobs** | Pipe Stress Engineering Intern - Semiconductor | Portland, OR | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b05f3823e56157448ed219a) |
@@ -66,7 +64,6 @@
 | **RTX** | Aftermarket and Sustainment Engineering - Structures Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6abef321d9621c5b2839262c) |
 | ↳ | Composite Engineering Intern (Summer 2027)(Onsite) | Middletown, CT | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8c641a68705504beb8873) |
 | **Lockheed Martin** | Stress Analyst | Englewood, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af62f0df10ae27369e177c2) |
-| **ByteDance** | Next Generation Air Dominance Composite Manufacturing Engineer – Entry Level/Associate | Berkeley, Missouri | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af60f698cc703bba47af82f) |
 | **Boeing** | Structural Analysis Engineer (Entry-level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af4b3a6cbd2ee75d155c5fe) |
 | **REGENT** | Composite Structures Engineering Intern | North Kingstown, RI | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af487cb1b2c5dcbbcd61a15) |
 | **Leidos** | Stress Analyst | Huntsville, AL | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af48a351b2c5dcbbcd61b1b) |
@@ -142,4 +139,3 @@
 | **AeroNex Systems** | Vehicle Structures and Mechanisms Engineer Intern | Detroit, MI | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abf6b3a064da25272e050fe) |
 | **Amentum** | Intern - Damage Tolerance Intern | Huntsville, AL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abedca2064da25272e03632) |
 | **Ciorba Group, Inc.** | Structures Intern | Chicago, IL | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aaaef01c85610f4a4842908) |
-| **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |

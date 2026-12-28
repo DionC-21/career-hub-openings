@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-115 postings from 90 to 180 days ago. Many of these have closed.
+103 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Thornton Tomasetti** | Computational Mechanics (FEA) Engineer | Washington, DC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaaa4bee0b348be729ac66) |
+| **Siemens** | Research & Development Simulation Engineering Internship | Wendell, NC | Research | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e3bc7dacf777321a90e91) |
+| **Roush** | CAE Engineering Intern - Fall 2026 | Livonia, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a95939a3843db0159905d4c) |
+| **Parker Hannifin** | Engineering Intern Summer 2027 - NVH | Cary, NC | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba978e1acb8fc6f09c060d) |
+| **Draper** | Acoustic and Vibration Technologies Co-op | Cambridge, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a62f7707c70964cbb054ecc) |
+| **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
 | **Rivian** | Durability Modeling & Simulation Engineer | Irvine, CA | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6d6f881e327c4bf2016f2) |
 | **American Honda Motor Company, Inc.** | CAE Engineer | Raymond, OH | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a9878b983fc633357631b8b) |
 | **LiquidPiston** | Simulation Engineering Intern - Spring 2027 / LiquidPiston | Bloomfield, CT | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6aa50be22ed333b4ea5c52e1) |
@@ -35,12 +41,6 @@
 | **Blue Origin** | MK1 Stress Analyst | Greater Seattle Area | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa6054aa77a53f5a157380c) |
 | **Westinghouse Electric Company** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
 | **The Aerospace Corporation** | IC 2027 Flight Loads Structural Dynamics Engineer | El Segundo, CA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1e6c3ef23570cae246c44) |
-| **Sun Auto Tire & Service** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
-| **PAR Systems** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
-| **Military Spouse Jobs** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
-| **Eaton** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
-| **AtkinsRéalis** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
-| **Amazon Web Services (AWS)** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa200372f936e4a53daf23b) |
 | **Spirit AeroSystems** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Structural Analysis, Design, & Systems Engineering | Wichita, KS | Internship | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6aa01f5ea2266b538d22e4d0) |
 | ↳ | Spirit Defense - Summer 2027 Internship Program (Paid) – Design, Structural Analysis, & Systems Engineering | Wichita, KS | Internship | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6aa05793ea127c3794696827) |
 | **Bechtel Plant Machinery, Inc. (BPMI)** | Structural Analysis Engineer Intern (Summer 2027) | Schenectady, NY | Internship | 2026-09-08 | [Apply](https://jobright.ai/jobs/info/6aa0f3a5a2266b538d232ac2) |
@@ -58,13 +58,6 @@
 | **K2 Space** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8ee92cd7c91d0cf446c772) |
 | **Data Machines** | Simulation Engineer with Security Clearance | Reston, VA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8d9be347679c68bf5e374d) |
 | **Boeing** | Entry-Level Loads and Dynamics Engineer | Berkeley, MO | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8ddab847679c68bf5e523b) |
-| **We Energies** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| **Tatham Engineering** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a281d797061b51a3a5f34c5) |
-| **NVIDIA** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| **Eurofins** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/69fa5368b1fc847fc1aefab4) |
-| ↳ | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| **Asda** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a55df6bfb802d4ff5017b14) |
-| ↳ | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/69fa5368b1fc847fc1aefab4) |
 | **Terran Orbital Corporation** | Structural Analysis Engineer (I/II) | Irvine, CA | Entry-level job | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a87a1decde3717f9e9b3437) |
 | **RTX** | Mechanical Engineer I - Structural Analyst | Marlborough, MA | Entry-level job | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a88e913d34f700f87fcb035) |
 | **University of the Pacific** | Simulation Engineer I - Digital Media Services | Sacramento, CA | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a85c2774afae74a08341083) |
@@ -78,12 +71,7 @@
 | ↳ | Stress Engineer | Sedro Woolley, Washington | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a5319898576ec69c014ea24) |
 | **Northrop Grumman** | Systems Modeling Simulation Engineer 1/2 | Colorado Springs, CO | Entry-level job | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a7a6eb0ab1385611f8ff1db) |
 | **K2 Space Corporation** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a1cb21b9111f771d1a15d13) |
-| **Royell Manufacturing Inc** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a50c63742c6dc326e8ebfb7) |
-| **Peter MacCallum Cancer Centre** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a50c63742c6dc326e8ebfb7) |
-| **FieldCore** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a50c63742c6dc326e8ebfb7) |
-| **Coffman Engineers** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a50c63742c6dc326e8ebfb7) |
-| **Broadband Construction Services Inc** | CAE CAD Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a50c63742c6dc326e8ebfb7) |
-| **K2 Space Corporation** | Loads & Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a30664f89f8f147d3735526) |
+| ↳ | Loads & Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a30664f89f8f147d3735526) |
 | **University of the Pacific** | Simulation Engineer I - Digital Media Services | Stockton, CA | Entry-level job | 2026-08-06 | [Apply](https://jobright.ai/jobs/info/6a5ddf7527bf767ea68f35e9) |
 | **Thornton Tomasetti** | Computational Mechanics (FEA) Engineer | Washington, D.C., US | Entry-level job | 2026-08-06 | [Apply](https://jobright.ai/jobs/info/6a1d91593e538a28c204a334) |
 | **York Space Systems** | Flight Dynamics Engineer I | Greenwood Village, CO | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a582c7672fe7a7b98dcd560) |

@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-443 postings from 90 to 180 days ago. Many of these have closed.
+429 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Welocalize** | English (United States) QA Audio Rater | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8be2ad8589219ef7dcc2) |
+| **Welo Data** | English (United States) QA Audio Rater | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba79a5ee0b348be7299b18) |
+| **Spectra Logic** | Software Development Engineer in Test I | Boulder, CO | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1aa9b23c6fb2b81a515d) |
+| **Pilgrim's** | QA Tech | Guntersville, Alabama | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abac8b77220f52e62ae82d6) |
+| **Philips** | Intern – Embedded Systems Test Automation Engineer – Bothell, WA – Summer 2027 | Bothell, WA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab9d3d43a2ec87116e28da8) |
+| **Peraton** | Quality Assurance Automation Engineer | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aac4145636cddf7396f31ff) |
+| **Welocalize** | Andromeda Sadiradra - QA Audio Rater - English (United States) | United States | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba09ac3a2ec87116e297f4) |
 | **Spectrum** | 2027 Summer Intern: Associate QA Analyst​ (Customer Operations) | Charlotte, NC | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab78d0b81e327c4bf203612) |
 | **Women of the Vine & Spirits** | 2027 Summer Internship QA (OneTech)- Miramar, FL | Miramar, FL | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab573eb4873fd3fd8529a62) |
 | **Ranew's Companies** | QA Specialist - Milner, GA 1st Shift | Milner, GA | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5921f4873fd3fd852ab45) |
@@ -173,7 +180,6 @@
 | ↳ | Junior Software Engineer (QA) - Pacific Time Zone | United States | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a585d083330ca6f993c4216) |
 | **Onterris** | QA Associate - Laboratory | Richmond, Virginia | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a675c63d0fb4c3df393c7e8) |
 | **Northrop Grumman** | Associate Engineer Software Quality | Buffalo, NY | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a836ff53eeac101cfa9fbff) |
-| **ByteDance** | Software Development Engineer in Test Intern (Global E-Commerce) - 2027 Summer | San Jose, CA | Internship | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a714fca71acd469eeda266d) |
 | **BioSpace** | QA, Shop Floor Specialist I/II | Raritan, NJ | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a85803813c05d441a5c666d) |
 | **Escape™ App AI** | Software QA DeBugging Intern | United States | Internship | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a833492b5a0ac0e84a24325) |
 | **Crew** | Hyrbid Software QA and Print Production Specialist | Corte Madera, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a8378a93eeac101cfaa024c) |
@@ -237,11 +243,8 @@
 | **Marketeq Talent** | Product QA Intern | United States | Internship | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a7201cdcb96192a3684b688) |
 | **Akkodis Group Nordics** | QA Software Testers | Louisville, KY | Entry-level job | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a727ddee2b7476e7b2139c1) |
 | **TikTok** | Software Development Engineer in Test Graduate (Global E-commerce) - 2027 Start | Seattle, WA | Entry-level job | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a701a40c56c0956e8adda67) |
-| **Sulzer** | Software Development Engineer in Test Intern (Global E-Commerce) - 2027 Summer | San Jose, CA | Internship | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a714fca71acd469eeda266d) |
-| **SiFive** | Software Development Engineer in Test Intern (Global E-Commerce) - 2027 Summer | Seattle, WA | Internship | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d) |
 | **Marketeq Talent** | QA Automation Internship | United States | Internship | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a717e63ee751e0c79343e4b) |
 | ↳ | QA Software Intern | United States | Internship | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a70acf2357dfc6ff2b3a4d0) |
-| **DRW** | Software Development Engineer in Test Intern (Global E-Commerce) - 2027 Summer | Seattle, WA | Internship | 2026-08-03 | [Apply](https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d) |
 | **Raytheon** | Electrical/Software Test Equipment Engineer I (onsite White Sands, NM) | White Sands, NM | Entry-level job | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a6f0c85f5953013637f5acd) |
 | **Marketeq Talent** | Software Quality Assurance - Internship | United States | Internship | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a6f80b0c56c0956e8adcb42) |
 | ↳ | QA Testing Internship | United States | Internship | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a6fc192160eda5948e8c9c0) |
@@ -316,8 +319,8 @@
 | **Marketeq Talent** | QA Analyst Intern | United States | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5f7580b0f20036bc631079) |
 | ↳ | QA Testing Intern | United States | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5ff1b9193b51130967ba97) |
 | **MarketEQ** | IT Quality Assurance Internship (QA) | United States | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5f9e4df68dd368023e7886) |
-| **Cipla USA** | Analytical QA Associate I | Fall River, MA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a0baa90538d03366dc87b71) |
-| ↳ | Analytical QA Associate I - DPI Job Details / Cipla Limited | Hauppauge, New York | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a490391c2d11a6a46675331) |
+| **Cipla USA** | Analytical QA Associate I - DPI Job Details / Cipla Limited | Hauppauge, New York | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a490391c2d11a6a46675331) |
+| ↳ | Analytical QA Associate I | Fall River, MA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a0baa90538d03366dc87b71) |
 | ↳ | Analytical QA Associate I | Fall River, MA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5602d8f7517b519ad52ca2) |
 | **2INgage** | Software Quality Assurance Analyst | Allen, TX | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5e377727bf767ea68f55ff) |
 | **Wayne-Sanderson Farms** | QA Operator - Second Shift | Mississippi - Laurel Plant | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5e7c97050c423c792ef7a0) |
@@ -357,7 +360,7 @@
 | **Zipline** | System Test Automation Intern (Fall 2026) | South San Francisco, California | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a55561c268af95237beb02d) |
 | **TikTok** | Software Development Engineer in Test Intern (TikTok-Growth)- 2026 Summer(BS/MS) | San Jose, CA | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a5846a472fe7a7b98dcd965) |
 | **Tessera Data** | Income Verification QA Analyst, Truework | Nashville, TN | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a582cf772fe7a7b98dcd59b) |
-| **Qcells North America** | Associate QA/QC Engineer | , Remote | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a3d7f7d4d047136e0933de5) |
+| **Qcells North America** | Associate QA/QC Engineer | Remote | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a3d7f7d4d047136e0933de5) |
 | **Marketeq Talent** | QA - Quality Assurance Internship - IT / Software | United States | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a583a7572fe7a7b98dcd7e5) |
 | **HME** | Software QA Engineer | Carlsbad, CA | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a57e9c73330ca6f993c1efd) |
 | **Firefly Aerospace** | Internship - Software Test - Fall 2026 | Cedar Park, TX | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a4c58c4971cd25b06f9a50d) |
@@ -365,11 +368,7 @@
 | **Diald AI** | Real Estate Modeling & QA Intern | Los Angeles County, CA | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a57e36a9f1f56462cf6724e) |
 | **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a574b03e9b77f668bd676a8) |
 | **ACE** | Junior QA Analyst | Dallas, Texas | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a582e2572fe7a7b98dcd5e0) |
-| **Tampa Electric** | Test Automation Engineer | Herndon, VA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a520ae6e726ec56126a1493) |
 | **Stride, Inc.** | Content QA Associate | United States | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a4c48a76189f64e437f1b08) |
-| **RailWorks Corporation** | Test Automation Engineer | Herndon, VA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a520ae6e726ec56126a1493) |
-| **PepsiCo** | Test Automation Engineer | Herndon, VA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a520ae6e726ec56126a1493) |
-| **Pacific Gas and Electric Company** | Test Automation Engineer | Herndon, VA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a520ae6e726ec56126a1493) |
 | **Georgia Nut Company** | QA Specialist Level II (2nd shift) | Skokie, IL | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a5715df53b3962b910b38fc) |
 | **Fullsteam** | QA Sorter | Merced, CA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a56803753b3962b910b08a5) |
 | ↳ | QA Sorter | Merced, CA, USA | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a5678cbe9b77f668bd6388c) |
@@ -436,16 +435,3 @@
 | **Columbia Energy & Environmental Services, Inc.** | QA Specialist | Richland, Washington | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4527333dbab558e29a054e) |
 | **Axcelis Technologies** | Software Quality Assurance (SQA) Engineer I | Beverly, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3dece9d261407de98023c2) |
 | **American Foods Group** | QA Sorter | Gibbon, NE, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2439b514de9460dc8464c5) |
-| **Primo Brands** | QA CIP Operator | Dallas,Texas,United States | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4424a657ffc22029406670) |
-| **Land O'Lakes, Inc.** | QA Lab Tech | Saint Joseph, Missouri of America | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a447b2a0153061b8b3e071b) |
-| **LSNE Contract Manufacturing** | QA Specialist I | San Diego, CA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44eed0824ecd73beef1b4b) |
-| **International Paper** | Production and QA - Heavy Industrial Labor | 3461 Wall Triana Hwy SW, Huntsville, AL, 35824, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a26b6222056260dd6e82c97) |
-| **Employee Navigator** | Associate QA Analyst (HR team) | Frederick, MD | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a2c713aa1d15e3c552fbd2f) |
-| **Deepiri** | QA Software Developement Intern (Open Source, Summer 2026) | United States | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a4489ae57ffc220294078ed) |
-| **Axcelis Technologies** | Software Quality Assurance (SQA) Engineer I | Beverly, MA of America | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3dece9d261407de98023c2) |
-| **AV** | Software QA Automation Engineer I | Moorpark, CA, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3420a91232144fb155e55e) |
-| ↳ | Software QA Automation Engineer I | Moorpark, CA of America | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a3420a91232144fb155e55e) |
-| **Wayne-Sanderson Farms** | QA Operator-1st Shift | Texas - Palestine Plant, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4618723dbab558e29a3a71) |
-| ↳ | QA Operator-1st Shift | Texas - Palestine Plant of America | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4618723dbab558e29a3a71) |
-| **PCI Pharma Services** | QA Specialist I | San Diego, CA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4364fe501d340b4a82f9a8) |
-| ↳ | QA Specialist I | San Diego, CA, USA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4623c43dbab558e29a4803) |

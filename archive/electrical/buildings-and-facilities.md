@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-134 postings from 90 to 180 days ago. Many of these have closed.
+129 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Salas O'Brien** | Electrical Designer Co-op - Spring 2027 | Atlanta, GA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba66377220f52e62ae626a) |
+| **Olsson** | Electrical Engineering Internship - Facilities (Healthcare) | Omaha, NE | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9bf8ad8589219ef7e393) |
+| **Galloway & Company, LLC** | Electrical Design Intern | Greenwood Village, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa871f1a77a53f5a15797fc) |
 | **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6ab83187ba1c25652c612e15) |
 | **Burns & McDonnell** | Electrical Engineering Intern - Global Facilities, Aero & Industrial (Brea) | Brea, CA | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab54648634ec6aa7c0cdefd) |
 | **CRB** | Electrical Designer I | Denver, CO | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6aa1ba290ffb3d4fea6b6af3) |
@@ -42,8 +45,6 @@
 | **Arora Engineers** | Electrical Designer | Hunt Valley, MD | Entry-level job | 2026-09-04 | [Apply](https://jobright.ai/jobs/info/6a9af61790a313642c657616) |
 | **Burns & McDonnell** | Electrical Engineering Intern - Global Facilities, Mission Critical (Dallas) | Dallas, TX | Internship | 2026-09-03 | [Apply](https://jobright.ai/jobs/info/6a99899990a313642c650cf1) |
 | **WSP** | Associate Electrical Engineer - Buildings | Minneapolis, MN | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a983787def18223c854e0bf) |
-| **Stryker** | Electrical Engineering Intern - Global Facilities, Aero & Industrial (Brea) | Brea, CA | Internship | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035fdef18223c8550b33) |
-| **Siemens** | Electrical Engineering Intern - Global Facilities, Aero & Industrial (Brea) | Brea, CA | Internship | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99035fdef18223c8550b33) |
 | **SEH** | MEP Electrical Engineer | Denver CO of America | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a461c7e0dd56c76cc2f603b) |
 | **L Design Studio** | Architectural Lighting Designer | New York City metropolitan area | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a99b096ad752e2ad550134a) |
 | **David Evans and Associates, Inc.** | Engineer-in-Training, Electrical Designer - Corvallis, OR | Corvallis, OR | Entry-level job | 2026-09-02 | [Apply](https://jobright.ai/jobs/info/6a7bedbfd77e8156a8e30a59) |
@@ -63,8 +64,6 @@
 | ↳ | Electrical Construction Project Engineer | Santa Fe Springs, California | Entry-level job | 2026-08-29 | [Apply](https://jobright.ai/jobs/info/6a52e3e1e726ec56126a4efd) |
 | ↳ | Electrical Construction Project Engineer | Santa Fe Springs, CA | Entry-level job | 2026-08-29 | [Apply](https://jobright.ai/jobs/info/6a2906267061b51a3a5f9336) |
 | **Reno James Engineering** | Electrical Engineer-MEP | Wheat Ridge, CO | Entry-level job | 2026-08-28 | [Apply](https://jobright.ai/jobs/info/6a91c03f360363009919463a) |
-| **Lumin8 Transportation Technologies** | Electrical Engineer - Buildings (New Grad) | Los Angeles, CA | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a7cef5f7c52154b59f5d4b3) |
-| **HDR** | Electrical Engineer - Buildings (New Grad) | Los Angeles, CA | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a7cef5f7c52154b59f5d4b3) |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA | Internship | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a87a736cde3717f9e9b34ec) |
 | **CEC** | Electrical Project Engineer Intern (34556) | Irving, TX | Internship | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a9085550bd89e205d24acd1) |
 | **The Whiting-Turner Contracting Company** | Mechanical, Electrical & Plumbing (MEP) Construction Intern | Plano, TX | Internship | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f0254309e5f2248709d40) |
@@ -136,7 +135,3 @@
 | **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
 | **HDR** | Electrical EIT/Designer | Billings, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f407186942c746fa6967ab) |
 | ↳ | Electrical EIT/Designer | Missoula, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f420376942c746fa696b22) |
-| **Interface Engineering, Inc.** | Electrical Designer I (MEP - Entry Level) | Portland, OR | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a44122b105260150b720bbb) |
-| ↳ | Electrical Designer I (MEP - Entry Level) | Bend, OR | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a441226105260150b720bba) |
-| **SEH** | MEP Electrical Engineer | Denver CO, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a461c7e0dd56c76cc2f603b) |
-| **Consulting Engineering Services (CES)** | Entry Level Electrical Engineer in MEP | Louisville, CO | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d5ffff87fd527f985b6c) |

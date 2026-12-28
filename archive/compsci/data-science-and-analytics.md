@@ -2,10 +2,21 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-359 postings from 90 to 180 days ago. Many of these have closed.
+350 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Xcel Energy** | Power Generation Analytics Intern- CO | Henderson, CO | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e543da7ba386c5d671c19) |
+| **William Blair** | Working in Technology (WiT) Data Science - Summer 2027 | Chicago, IL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaae3e1acb8fc6f09c0eff) |
+| **Wave Life Sciences** | Intellectual Property/Data Science Co-op (Spring 2027) | United States | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb2066ee0b348be729dc9f) |
+| **Vertex** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc3af37119e56191cec2ed) |
+| **UL Solutions** | Data Science Intern | Northbrook, IL; Chicago, IL | Internship | 2026-09-28 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629) |
+| **SJI** | Data Analytics Intern | Folsom, NJ | Internship | 2026-09-28 | [Apply](https://sjindustries.wd1.myworkdayjobs.com/SJI/job/Folsom-NJ/Engineering-Design-Intern_R4369) |
+| **Medpace** | Junior Business Intelligence Engineer Intern | Cincinnati, OH | Internship | 2026-09-28 | [Apply](https://careers.medpace.com/jobs/13026?icims=1) |
+| **Joy Baking Group** | Data Analytics Engineer | Hermitage, PA | Entry-level job | 2026-09-28 | [Apply](https://careers-joybakinggroup.icims.com/jobs/1472/job?mobile=true&needsRedirect=false) |
+| **Itron, Inc.** | Intern - Data Science, Distributed Intelligence | Liberty Lake, WA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abae3dbbe5f1e9325117f99) |
+| **Ford Pro** | Quality Analytics Engineer | Dearborn, MI | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abae1093db4ca81fc7c5135) |
+| **Blue Cross Blue Shield of Michigan** | Data Analytics Intern - HEDIS | Detroit, MI | Internship | 2026-09-28 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14838) |
 | **Oscar Health** | Analytics Engineer I | New York, NY | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a99364150bfe8474621f188) |
 | **Tampa Electric** | TECO Spring 2027 Internship - Drone & Diagnostics Center, Data Science | Lutz, Florida | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab1d24b191d8c340dbdcf6f) |
 | **Red Ventures** | Data Science Intern - Launch Program | Charlotte, NC | Internship | 2026-09-25 | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8233284) |
@@ -39,12 +50,8 @@
 | **Johnson & Johnson Innovative Medicine** | Advanced Process Analytics Co-op | Titusville, NJ | Internship | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab0fc28b837f8b2e98ff837) |
 | **Crew** | Data/Analytics Engineer | Oak Park Heights, MN | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab148a7d2a93d5a97eb9a13) |
 | **AutoZone** | Data Science Intern | Memphis, TN | Internship | 2026-09-21 | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155461) |
-| **Upstart** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3dbb1f8967cf3fda) |
 | **The Aerospace Corporation** | 2027 Reliability and Statistics Undergraduate Intern | El Segundo, CA | Internship | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6aaffd622e757fcb5c8bd2cb) |
-| **Stoke Space** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3dbb1f8967cf3fda) |
 | **Johnson & Johnson** | Advanced Process Analytics Co-op | Titusville, NJ | Internship | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0bb692e757fcb5c8be522) |
-| **Jacobs** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3dbb1f8967cf3fda) |
-| **Absolics Inc.** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-09-20 | [Apply](https://jobright.ai/jobs/info/6ab0d1ad3dbb1f8967cf3fda) |
 | **val's services** | Information Technology/Data Analytics Co-op/Intern - Summer 2027 | Marysville, OH | Internship | 2026-09-19 | [Apply](https://jobright.ai/jobs/info/6aaf3c0c3d96632d741b1e04) |
 | **RoShay Services** | Information Technology/Data Analytics Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-19 | [Apply](https://jobright.ai/jobs/info/6aaf06243d96632d741b1a85) |
 | **WTW** | Data Scientist Intern - P&C Insurance | London, UK; Reigate, UK | Internship | 2026-09-18 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605997) |
@@ -119,8 +126,6 @@
 | **MKS Inc.** | 2027 Spring Data & Analytics Intern (R20783) | Andover, MA | Internship | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1c7a2dbc0e60e37e139df) |
 | **KPMG US** | Associate Data Programmer, Global Trade Analytics | San Francisco, CA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1d0260ffb3d4fea6b7474) |
 | ↳ | Associate Data Programmer, Global Trade Analytics | Short Hills, NJ | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa1d2ee500b01124c77f39f) |
-| **American Regent, Inc.** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | Seattle, WA | Research | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a85dcc0cc81eb647e9efc53) |
-| ↳ | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a8f173dd7c91d0cf446d872) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a85127fc1a3fd7120f74699) |
 | **Amazon** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a5956df4da96a42cfd9097f) |
 | ↳ | ADC Engineer, AWS DBS ADC Analytics | Denver, Colorado, USA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6a2afa039bf7365df089b7af) |
@@ -200,11 +205,7 @@
 | **Global Lending Services** | Data Scientist - December 2026 | Greenville, SC | Entry-level job | 2026-08-27 | [Apply](https://jobs.lever.co/glsllc/d81bfc16-2ba1-41ca-ab21-7d8cffac9e07/apply) |
 | **Flatiron Health** | Data Scientist - Workflow Automation | New York, NY | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a733e1532ebbc14ffb4dae2) |
 | **Boston Scientific** | Data Scientist I | Arden Hills, MN | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a908f61a198864866761cdc) |
-| **University of Maryland, Baltimore (UMB)** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f173dd7c91d0cf446d872) |
 | **The Walt Disney Company** | Environmental Sustainability Data Analytics Intern, Spring 2027 | Lake Buena Vista, FL | Internship | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8c3f73581f2d7bfdfe28b9) |
-| **Osmo** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f173dd7c91d0cf446d872) |
-| **Honeywell Technologies** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f173dd7c91d0cf446d872) |
-| **FUJIFILM Healthcare Americas Corporation** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8f173dd7c91d0cf446d872) |
 | **Steampunk** | Data Analyst - Data Exploitation Practice | McLean, VA | Entry-level job | 2026-08-25 | [Apply](https://careers-steampunk.icims.com/jobs/8127/job?mobile=true&needsRedirect=false) |
 | **Inter-American Development Bank** | IDB. Energy Economics / Data Analysis Internship | Washington, DC | Internship | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8d47382f736c304f2a9142) |
 | **Auto-Owners Insurance** | Intern - Analytics Web Systems Developer | Lansing, MI | Internship | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f3ca5382b237ac80c4f0f) |
@@ -215,25 +216,19 @@
 | **New York Life** | Associate - Data Scientist Job Details / New York Life Insurance Co | New York, NY, US | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a2925c840ac8e32932a5918) |
 | ↳ | Associate - Data Scientist | New York,New York,United States | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a0851f1a203b1052e443bd8) |
 | ↳ | Associate - Data Scientist | New York, NY | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a6a11ea19d76667a2abd6c8) |
-| **Marathon Petroleum Corporation** | 2027 BNY Summer Internship Program - Engineering (Data Science) - Lake Mary, FL | Lake Mary, FL | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c3f5525fc4e7ae3db738f) |
 | **Johnson & Johnson MedTech** | Clin DS - Automation and Analytics Engineer | Irvine, CA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8cba93cde3717f9e9bef94) |
 | **Disneyland Resort** | Labor Systems Data Analytics & Integration Intern, Spring 2027 | Lake Buena Vista, FL | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c271f1d96e6541c8bf746) |
 | **BNY** | Data Science Intern - Engineering | Jersey City, NJ | Internship | 2026-08-24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81238) |
 | ↳ | Data Science Intern - Engineering | Pittsburgh, PA | Internship | 2026-08-24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241) |
 | ↳ | Data Science Intern - Engineering | Lake Mary, FL | Internship | 2026-08-24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81239) |
 | **Chase** | Analyst, Data Analytics, Commercial & Investment Bank, Tech Strategy and Execution | New York, NY | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a877df825fc4e7ae3dad864) |
-| **Bath & Body Works** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a89b511cde3717f9e9b8910) |
-| **Arcadis** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start | San Jose, CA | Research | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a89b511cde3717f9e9b8910) |
 | **Parsons Corporation** | Army CUAS Incumbents - Business, Finance & Analytics Professionals | Huntsville, AL | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a88c14325fc4e7ae3db239f) |
 | **C3.ai** | Data Scientist Intern | Redwood City, CA | Internship | 2026-08-21 | [Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002) |
 | **Regions Bank** | 2027 ETP Intern - Technology, Operations, Digital, and Data - Analytics | Hoover, AL | Internship | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a86554be459fa3baa867218) |
 | **Mulligan Funding, LLC** | Data Scientist I - Full Stack Management Trainee | San Diego, CA | Entry-level job | 2026-08-20 | [Apply](https://jobright.ai/jobs/info/6a873dfe25fc4e7ae3dac1e6) |
 | **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | Internship | 2026-08-20 | [Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) |
 | ↳ | Analytics & Modeling Associate - Analytics and Modeling Program | Washington, DC | Entry-level job | 2026-08-20 | [Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Analytics---Modeling-Program-Associate_JR2816-1) |
-| **Specsavers** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start (PhD) | San Jose, CA | Research | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a85dd0d2f4f0014cae26832) |
-| **Mcmtech** | Data Lake Infrastructure & Data Analytics Research Engineer Intern (AML-Ark-US) - 2027 Summer | San Jose, CA | Research | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a85c09e2f4f0014cae25c95) |
 | **John Deere** | Part-Time Student - Technical Data and Analytics - Champaign, IL | Champaign, IL | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a7df3b0b56bea5779c02928) |
-| **FormFactor Inc.** | Data Lake Infrastructure & Data Analytics Research Engineer Graduate (AML-Ark-US) - 2027 Start (PhD) | San Jose, CA | Research | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a85dd0d2f4f0014cae26832) |
 | **Caltrans District 8** | RESEARCH DATA ANALYST II | San Diego County, California | Research | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a862351e459fa3baa86653a) |
 | **We Energies** | Intern - Energy Analytics | Milwaukee, WI | Internship | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a83727f9b859b227766ee60) |
 | **SteelEye** | Financial Implementation Data Analyst | London, UK | Entry-level job | 2026-08-18 | [Apply](https://jobs.smartrecruiters.com/SteelEye/743999878774421) |
@@ -259,9 +254,7 @@
 | **PACCAR Parts** | Supply Chain BI Analyst | Renton, WA | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7e1df7ad9ff00c26ba9e82) |
 | **PACCAR** | Supply Chain BI Analyst | Renton, WA | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7df17ab56bea5779c0281a) |
 | **Cigna Healthcare** | Technology Development Program (TECDP) - Data & Analytics Engineering Track | Bloomfield, CT | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7deb7dad9ff00c26ba90be) |
-| **Valence Surface Technologies** | Research Engineer, Data Lake Infrastructure & Data Analytics Graduate (AML-Ark-US) - 2027 Start (PhD) | Seattle, WA | Research | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a7ae184b17cba5690368479) |
 | **Auburn University** | Student Developer & Data Analyst | Auburn, AL | Entry-level job | 2026-08-11 | [Apply](https://jobs.auburn.edu/jobs/10020?icims=1&lang=en-us) |
-| **Amazon Web Services (AWS)** | Research Engineer, Data Lake Infrastructure & Data Analytics Graduate (AML-Ark-US) - 2027 Start (PhD) | Seattle, WA | Research | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a7ae184b17cba5690368479) |
 | **Omya** | Data Scientist Co-op | Cincinnati, OH | Internship | 2026-08-10 | [Apply](https://omya.wd3.myworkdayjobs.com/Omya/job/CincinnatiOH/Data-Scientist-Spring-Co-Op-2027_JR018275) |
 | **SewerAI** | Junior Analytics Engineer | Walnut Creek, CA | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a3f101f4d047136e0938af1) |
 | ↳ | Junior Analytics Engineer | United States | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a6be55f5c54bc4752ceb8d1) |
@@ -363,5 +356,3 @@
 | **Applied Optimization** | Applied Mathematics & Statistics Intern | Fairborn, OH | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468f3e8204a812e98c8e25) |
 | **Allied HOA Partners** | Data Science/ Software Engineer Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d300c2d11a6a46670aa9) |
 | **SpaceX** | Data Engineer (Starlink Network Analytics, Wi-Fi) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a458e753dbab558e29a19eb) |
-| **NBCUniversal** | Analytics Engineer | New York, NY | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4284f46c326942b4e8323e) |
-| **ACLU** | Fall 2026 Undergraduate Intern, Technology and Analytics Department- Educate Pod | Remote/Hybrid- New York City | Internship | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42ec9e6faf756060968896) |

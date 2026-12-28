@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-147 postings from 90 to 180 days ago. Many of these have closed.
+145 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Aerospace Corporation** | IC 2027 Launch Vehicle Mechanisms Engineer | El Segundo, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ababeff1acb8fc6f09c14af) |
+| **Aegis Aerospace Inc.** | Mission Integration Engineer | Webster, TX | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad4bbbe5f1e9325117a51) |
 | **Northrop Grumman** | RF Payload Mechanical Engineer - Level 1/2 - Dulles | Dulles, VA | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab293f830340229a322e27f) |
 | **General Dynamics** | Space Systems Engineer- College | Scottsdale, AZ | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6aa3790483233ca167c8ac08) |
 | **CACI International Inc** | Intel Ops Controller, Space Mission | Herndon, VA | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6aaab75d8e1bf0f764af5de1) |
@@ -145,11 +147,7 @@
 | ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
 | **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
 | ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| **SpaceX** | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a442127b156014e414bb7f6) |
-| ↳ | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45aa9a3dbab558e29a1e9e) |
+| **SpaceX** | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45aa9a3dbab558e29a1e9e) |
 | ↳ | Harnessing Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ebef3bdc35f7132c4b46c8) |
+| ↳ | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a442127b156014e414bb7f6) |
 | **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a257057dedf78312c7b019c) |
-| **Northrop Grumman Australia** | RF Payload Mechanical Engineer - Level 1/2 - Dulles | United States-Virginia-Dulles, US | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a46239fc2d11a6a4666c508) |
-| **Northrop Grumman** | RF Payload Mechanical Engineer - Level 1/2 - Dulles | Dulles, Virginia | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43c20aef17a815538a03e2) |
-| **The Aerospace Corporation** | 2026 Satellite Communication Systems and DSP Engineer | El Segundo, CA, US | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dc73a5e15b106837a80c) |
-| ↳ | 2026 Satellite Communication Systems and DSP Engineer | El Segundo, CA of America | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dc73a5e15b106837a80c) |

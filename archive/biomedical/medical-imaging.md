@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-17 postings from 90 to 180 days ago. Many of these have closed.
+16 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -22,4 +22,3 @@
 | ↳ | Medical Imaging Field Engineer 1 - St. Louis, MO | St. Louis, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4671268204a812e98c85bb) |
 | ↳ | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |
 | ↳ | Medical Imaging Field Engineer- Eastern, KY | Paducah, Kentucky of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42d8616a9c2774b3fa790b) |
-| ↳ | Medical Imaging Field Engineer 1 - Louisville, KY | Louisville, Kentucky of America | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d8616a9c2774b3fa790b) |

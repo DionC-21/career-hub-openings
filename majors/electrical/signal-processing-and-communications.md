@@ -2,12 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-277 postings from the last 90 days, newest first. Updated 2026-12-26.
+188 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |
-| **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Babcock International Group** | Electronic and Communication Engineering Apprentice | Bristol, UK | Internship | 2026-12-26 | [Apply](https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors) |
 | **Nokia** | Bell Labs Radio Systems 6G Intern | Murray Hill, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b18348a125a56f8b6ca08af) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |
@@ -93,8 +93,6 @@
 | ↳ | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10c025277b2b5c22f49784) |
 | **MITRE** | Communications Engineering Intern | Bedford, MA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ac7f11651a1b3e4219ef7e1) |
 | **Shure** | Unified Communication (UC) Technology Intern | Skokie, IL | Internship | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6a9a253790a313642c65490d) |
-| **RI-MUHC / Research Institute of the MUHC / #rimuhc** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b0a59a75f0c27a3a3cee6d4) |
-| ↳ | Junior Signal Processing Engineer | Cardiff-by-the-Sea, California | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6b0a59a7aaf0c31c7c971a38) |
 | **Bose Corporation** | DSP/ML Research Engineer Co-op / Spring 2027 | Framingham, MA | Research | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6aebb376f40efa43f4a19f04) |
 | **Baylor Scott & White Institute for Rehabilitation** | 2027 Summer Internship - Network / Unified Communications (UC) Intern | Mechanicsburg, PA | Internship | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6ae352c3d7424a2a828dec15) |
 | **Tesla** | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Internship | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291227) |
@@ -136,81 +134,12 @@
 | ↳ | 2026 Communications and Signal Processing Engineer | Chantilly, VA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6ae534b5d7424a2a828ec537) |
 | ↳ | 2027 Entry Level DSP & SDR Engineer | Chantilly, VA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6ae534a2c3139b475b5b98c9) |
 | **SpaceX** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **Westinghouse Electric Company** | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **TruX Retail Partner** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| **Trane Technologies** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| **Tesla** | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| **Siemens** | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| **Quad** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| **Outlier** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| **National Research Council Canada / Conseil national de recherches Canada** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| **NVIDIA** | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | Cardiff-by-the-Sea, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2d8676e3f91d326d935) |
-| ↳ | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **NV5** | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **Mott MacDonald** | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **Modern Government Solutions (MGS)** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **Micron Technology** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| **Lockheed Martin** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| **Leaf Home** | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| **Garney** | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| ↳ | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| **Crowe** | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| **Celestica** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | Cardiff-by-the-Sea, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2d8676e3f91d326d935) |
-| ↳ | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| **Caterpillar Inc.** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| **Capgemini** | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| **Camping World** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| **Babcock International Group** | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
-| ↳ | Junior Signal Processing Engineer | El Cajon, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc31f0fe787d00ed1c7d7) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc30240b5de2d2b3124a9) |
-| ↳ | Junior Signal Processing Engineer | Rancho Santa Fe, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2f98022f8ddd319faa5) |
-| **American Express** | Junior Signal Processing Engineer | Cardiff-by-the-Sea, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc2d8676e3f91d326d935) |
-| **Abbott** | Junior Signal Processing Engineer | La Jolla, CA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daf5) |
-| **AA2IT** | Junior Signal Processing Engineer | National City, California | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32a676e3f91d326daee) |
-| ↳ | Junior Signal Processing Engineer | Arlington, VA | Entry-level job | 2026-11-07 | [Apply](https://jobright.ai/jobs/info/6aefc32440b5de2d2b3125a6) |
 | **Jacobs** | Entry Level Communication Systems Engineer | Oakland, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aed4c15a3da3840d4abaabe) |
 | **HDR** | Information Communication Technology (ICT)/Security Intern | Omaha, NE | Internship | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aeca500a9ea762a04090963) |
 | **SpaceX** | Wireless Systems Engineer (Starlink Mobile) | Sunnyvale, CA | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6a51e65678e364789ca5e8cb) |
-| **RTX** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeb92c9fbe13dfb53df558d) |
 | **Qualcomm** | Modem System Test Engineer – 6G/5G Air Interface | San Diego, CA | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea39ed913589212b1f4c8a) |
 | **Lenovo** | Communication and Media Intern (Quality Engineering Team) - Spring 2027 | Morrisville, NC | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6ac40e438ff3fb9b3bc83d41) |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea89b2913589212b1f7d24) |
-| **Eurofins** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeb92c9fbe13dfb53df558d) |
 | **Bose** | DSP/ML Research Engineer Intern | Framingham, MA | Research | 2026-11-04 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371) |
 | **Tucson Electric Power** | Student Intern, Communications Engineering | Tucson, AZ | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6acd0b73d113c967e3c7bcfe) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Electric Grid Communications Security, Energy Systems (Gr 47) Job Details / MIT Lincoln Laboratory | Lexington, MA | Research | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9dc0632411b3e5a2e273f) |
@@ -240,25 +169,7 @@
 | **HP** | Audio and DSP Development Engineering Intern | Scotts Valley, CA | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad661f2950ef68d51839433) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Denver) | Denver, CO | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad69e66950ef68d5183bc03) |
 | **MIT Lincoln Laboratory** | Strategic & Long-Range Communications Intern (Summer 2027) - Group 61 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad48b19ebd52f378af8de87) |
-| **TSMC** | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Maryland Department of Health** | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Intertek** | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| ↳ | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Interface Engineering, Inc.** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Hologic, Inc.** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| ↳ | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| **Grunley Construction Company, Inc.** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| ↳ | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| **Eaton** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Blattner** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| **Bartell Machinery Systems** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| ↳ | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| **Atelier Ten** | Junior Signal Processing Engineer | Chula Vista, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad3326625289a0b3bf59f23) |
-| ↳ | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| **Amazon** | Junior Signal Processing Engineer | San Diego, CA | Entry-level job | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad33266f04335fc70ed8ad3) |
-| **MIT Lincoln Laboratory** | Laser Communications Intern (Summer 2027) - Group 66 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad1e820097baf4fb049e5c8) |
+| ↳ | Laser Communications Intern (Summer 2027) - Group 66 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad1e820097baf4fb049e5c8) |
 | ↳ | Optical & Quantum Communications Intern (Summer 2027) - Group 67 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad1e812ac037ffd0b6200b9) |
 | **MITRE** | Communications Network Engineering Intern | McLean, VA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad014e9c0dd9da253cf62c4) |
 | **InterDigital, Inc.** | Intern, WIFI - Wireless Researcher | Melville, NY | Research | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a50db5501740136c2141f8f) |

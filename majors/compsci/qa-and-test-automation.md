@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-434 postings from the last 90 days, newest first. Updated 2026-12-26.
+419 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Grocery Outlet** | RFC QA Clerk (Auditor) | Middletown, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aadade23d96632d741af500) |
+| ↳ | RFC QA Clerk (Auditor) | Mountville, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac596a14ac55253f5d77582) |
+| **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
+| **Mission Technologies, a division of HII** | Software Test Engineer, Associate (Engineer Software Quality 1) - 29972 | Columbia, Maryland | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af861c2cb5a5d4a77fcbbc3) |
 | **Copart** | SDET Intern | Dallas, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada5472e4b94611ab85b556) |
 | **Tata Consultancy Services** | Power QA Engineer | Austin, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e599c253dbcd7bb02150a) |
 | **RoboNexis** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2ea1f076ff64cd1eb48255) |
@@ -78,7 +82,6 @@
 | **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
 | **C&S Wholesale Grocers** | IC/QA Warehouse Auditor | Brattleboro, VT | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b2180a57f1a1669054d00c0) |
 | **Red River Commodities Inc** | QA Tech | Fargo, ND | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b0f190fbfbd3c7230fb65c4) |
-| **Grocery Outlet** | RFC QA Clerk (Auditor) | Middletown, PA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6aadade23d96632d741af500) |
 | **Toyota Automated Logistics** | Software QA Co-op (Summer 2027) | Louisville, Kentucky | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6ac96b61d4a5a037074124b2) |
 | **StructaLink Group** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1d4bb249b4975ff6be0a21) |
 | **BradyPLUS** | Software Quality Assurance Intern | Plymouth, MN | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1818e475229156218a100d) |
@@ -103,7 +106,6 @@
 | **Onterris** | QA Associate - Laboratories | Richmond, VA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6afddd650324c008a17e1e20) |
 | **Mission Technologies, a division of HII** | Software Test Engineer, Associate (Engineer Software Quality 1) - 29972 Job Details / HII's Mission Technologies division | Columbia, MD | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6af861c2cb5a5d4a77fcbbc3) |
 | **JBS USA** | QA - QUALITY ASSURANCE PRODUCTION | Olympia, WA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6afce3a094232f5ac42d309f) |
-| **Grocery Outlet** | RFC QA Clerk (Auditor) | Mountville, PA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ac596a14ac55253f5d77582) |
 | **Dassault Systèmes** | INTERNSHIP - CFD QA Software Engineer | Waltham, MA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ae240be829a3bada1602e61) |
 | **ARAG Legal Insurance** | Test Automation Specialist Intern | Des Moines, IA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6adad5a7d814f9b350185ce2) |
 | **ARA** | Software Quality Assurance Intern | Baton Rouge, LA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6aab41064be87a72913a3ec7) |
@@ -129,7 +131,6 @@
 | **ADM** | QA Monitor - Hutchinson, KS | Hutchinson, KS | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b16ec7be00bdd2555939932) |
 | **ICE** | Summer Internship Program 2027 - Software Development Engineer in Test Intern | Atlanta, GA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbc327389e06bb41ad3ae4) |
 | **City of New York** | QA College Aide | Manhattan, NY | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1459898417a14ef186202d) |
-| **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
 | **Tesla** | Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1362f694d171c12f0e1bba) |
 | **Kroger** | PRODUCE MDSG/QA ASP | Westerville, OH | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1320178871bada0e27fc52) |
 | **Equitable** | QA Analyst | Charlotte, NC | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12c57cceef8eadd2d76188) |
@@ -218,7 +219,6 @@
 | **Trimble Inc.** | QA Engineer Intern | Portsmouth, NH | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afe1a46f170d82b396715b2) |
 | **Trek Bicycle** | Mobile QA Engineer Internship | Waterloo, WI | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afe369cf170d82b39672875) |
 | **Thermo Fisher Scientific** | QA Operations Quality Specialist I | Plainville, MA | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afca0c094232f5ac42d0204) |
-| **Mission Technologies, a division of HII** | Software Test Engineer, Associate (Engineer Software Quality 1) - 29972 | Columbia, Maryland | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6af861c2cb5a5d4a77fcbbc3) |
 | **BAE Systems** | Eng I - SW QA | Hill Air Force Base, Utah | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afe0d988cffea7c97c8fbc2) |
 | **Post Holdings** | QA Lab Tech-Floater | Mars Hill, Maine | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc8f4c6919d6792ef9f258) |
 | **Olli Salumeria** | QA Line Associate - 2nd Shift | Oceanside, CA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afca2622ac165125e4cb012) |
@@ -234,7 +234,6 @@
 | ↳ | Internship - Software Engineer In Test (MOD) | San Jose, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6adb7f0c5dc7953215a32e32) |
 | **Zipline** | System Test Automation Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a84a90b58ded76ad8fe8a0e) |
 | **True Anomaly** | Software Engineer I, QA (New Grad) | Denver, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ada80fde4b94611ab85d683) |
-| **TikTok** | Software Development Engineer in Test Intern - Master's | San Diego, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6d7be3ba46d7b6c1621f1) |
 | **Sony Interactive Entertainment** | Software Development Engineer in Test Intern - Master's | San Mateo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6d7d241166cab75646dea) |
 | ↳ | Software Development Engineer in Test Intern - Undergraduate | San Mateo, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6d7d0e3d8d612bf41ef09) |
 | ↳ | Software Development Engineer in Test Intern - Master's | San Diego, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6d7be3ba46d7b6c1621f1) |
@@ -375,22 +374,15 @@
 | **Eaton** | Internship: Software Quality Assurance Engineering | Plymouth, Minnesota | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ab2c038326574570a002dfc) |
 | **BioSpace** | Assoc QA Validation Specialist | Troy, NY | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad1ab2453547a88ce9eab7d) |
 | **izzio artisan bakery** | Quality Assurance (QA) Technicians | Thornton, CO | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ab1bb40d2a93d5a97ebc9f5) |
-| **SpaceX** | QA Lab Analyst Co-Op | Bedford, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3882f959a10d7230d2338) |
 | **SK hynix memory solutions America Inc.** | Test Automation Software Engineer Intern | San Jose, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa9f545eff87f571fc9cc6e) |
 | **Nomura** | Software Development Engineer in Test | New York, NY | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf7c4e12303667b989e825) |
 | **Medpace** | Quality Assurance (QA) Intern - Summer 2027 | Cincinnati, OH | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfa739c9f40bec907fd4be) |
-| **IMEG** | QA Lab Analyst Co-Op | Bedford, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3882f959a10d7230d2338) |
-| **Henkel** | QA Lab Analyst Co-Op | Bedford, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3882f959a10d7230d2338) |
-| **Getinge** | QA Lab Analyst Co-Op | Bedford, MA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa3882f959a10d7230d2338) |
 | **BioSpace** | Intern - QA | Singapore, MI | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad07cb8c8ae22bb47ef6ebb) |
 | **Wing** | Manufacturing Software Test Intern, Summer 2027 | Palo Alto, CA | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6aceaa5aba99f15ef4126450) |
 | **The Church of Jesus Christ of Latter-day Saints** | 2026 QA/Soft Dev in Test Technical Intern (Jan and May 2027 hires) | Lehi, UT | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a96809eb22f636c81412f92) |
-| **Terminix** | Assoc QA Validation Specialist | United States | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6aced317680c80c8753bed3c) |
-| **TRAC Intermodal** | Assoc QA Validation Specialist | United States | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6aced317680c80c8753bed3c) |
 | **Regeneron** | Associate QA Validation Specialist | Rensselaer, IN | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acdb3243e2155b545aa19e4) |
 | **METER Group** | Software Engineering Intern for QA | Pullman, WA | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace7e264391691a335acdd4) |
 | **Hubbell Incorporated** | Operations - QA Job Details / Hubbell Incorporated | Fenton, MO | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acdf5feee9da536dc21b6c5) |
-| **Fannie Mae** | Assoc QA Validation Specialist | United States | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6aced317680c80c8753bed3c) |
 | **Biodesix, Inc.** | Software QA Engineer I | Louisville, Colorado | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace530a680c80c8753bbf7b) |
 | **SpaceX** | Hardware Test Automation Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/69b1bae2548f140066e781e0) |
 | **SMT (SportsMEDIA Technology)** | Work in Sports! QA Intern 2027 Spring/Summer | Jacksonville, FL | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd425b3c831dc4086c15a1) |
@@ -433,10 +425,3 @@
 | **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd4855372c01f6cd71f98f) |
 | **BRIDOR** | Quality Assurance / Quality Control (QA/QC) Extern | Vineland, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf14d0e027c0f3b3977d8) |
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc043592b2612ef0f8c66c) |
-| **Welocalize** | English (United States) QA Audio Rater | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8be2ad8589219ef7dcc2) |
-| **Welo Data** | English (United States) QA Audio Rater | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba79a5ee0b348be7299b18) |
-| **Spectra Logic** | Software Development Engineer in Test I | Boulder, CO | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1aa9b23c6fb2b81a515d) |
-| **Pilgrim's** | QA Tech | Guntersville, Alabama | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abac8b77220f52e62ae82d6) |
-| **Philips** | Intern – Embedded Systems Test Automation Engineer – Bothell, WA – Summer 2027 | Bothell, WA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab9d3d43a2ec87116e28da8) |
-| **Peraton** | Quality Assurance Automation Engineer | United States | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aac4145636cddf7396f31ff) |
-| **Welocalize** | Andromeda Sadiradra - QA Audio Rater - English (United States) | United States | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba09ac3a2ec87116e297f4) |

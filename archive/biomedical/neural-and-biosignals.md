@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-6 postings from 90 to 180 days ago. Many of these have closed.
+8 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Neuralink** | Neuroengineer Intern | Fremont, California | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a064b96320bff2205eab17d) |
+| **Mindspan Institute** | Research Assistant, Optical Physiology and Neurotechnology | Cambridge, MA | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9d7473a2ec87116e28e27) |
 | **Johns Hopkins Applied Physics Laboratory** | Neural Engineer | Laurel, MD | Entry-level job | 2026-09-25 | [Apply](https://careers.jhuapl.edu/jobs/60068?icims=1) |
 | **UCLA Health** | Research Assistant (Neuromodulation Division) | Los Angeles, CA | Research | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6ab07da63d96632d741b3775) |
 | **Johns Hopkins Applied Physics Laboratory** | Neural Engineering Researcher | Laurel, MD | Research | 2026-09-15 | [Apply](https://careers.jhuapl.edu/jobs/60053?icims=1) |

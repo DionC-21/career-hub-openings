@@ -2,16 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-189 postings from the last 90 days, newest first. Updated 2026-12-26.
+176 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **STMicroelectronics** | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Internship | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) |
 | **Bloom Energy** | Structural Analysis (FEA) Intern, Modeling | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280ab0) |
 | **SpaceX** | Loads and Dynamics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ae90bc4061d6d7ff3d7fe85) |
 | ↳ | Loads & Dynamics Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7b9093b933773d16be85fd) |
 | ↳ | Dynamics Engineer (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aa9cc2810b1cd4f41607f8e) |
-| **R.V. Anderson Associates Limited** | Dynamics Engineer (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aa9cc2810b1cd4f41607f8e) |
 | **Leonardo DRS** | Mechanical Engineer I - FEA & Shock | Fitchburg, MA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a56d6c321f64463ad357294) |
 | ↳ | Mechanical Engineer I - FEA & Shock Job Details / Leonardo DRS, Inc. | Fitchburg, MA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6afd305df1e9f80d47c3376a) |
 | **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
@@ -68,7 +68,6 @@
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Tampa, FL | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6adf79d2c5c64fa3d9cbbe3e) |
 | **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **Brunswick Corporation** | Vibration Test Engineer | Fond du Lac, WI | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6afca6fad163750294925534) |
-| **RiteRug Flooring** | Structural Analyst | San Diego, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aff61371c42ea8f6b9ffee7) |
 | **PACCAR** | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b184f276e492f1d10aa8130) |
 | **Lockheed Martin** | Stress Analysis Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16f485846376c5e53c681d) |
 | **Applied Engineering, Inc.** | Mechanical Design Engineer - NVH (Noise, Vibration, Harshness) | Fargo, ND | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b04bff9b4933fb9f4361024) |
@@ -79,11 +78,7 @@
 | **Applied Materials** | 2027 Spring Structural Dynamics Analyst Co-op - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ac4106f0e027c0f3b3a9192) |
 | **Stanley Black & Decker, Inc.** | Engineering Intern, CAE and Materials – Summer 2027 | Towson, MD | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b122266085aa0770a932939) |
 | **Lockheed Martin** | Stress Analyst/Engineer | Sunnyvale, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1090b647161f4e18f5d275) |
-| **Jacobs** | Stress Analyst/Engineer | Sunnyvale, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1090b647161f4e18f5d275) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | NVH Intern (Internship - Summer 2027) | Irvine, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b10bc11277b2b5c22f4921c) |
-| **Fortress Information Security** | Structural Analyst | Deerfield, IL | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6afdcbe7f3e7976cc6108ac9) |
-| ↳ | Structural Analyst | San Diego, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aff61371c42ea8f6b9ffee7) |
-| ↳ | Structural Analyst | Seattle, WA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6af21f960cb834dad9323ec2) |
 | **Tesla** | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Internship | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | ↳ | Internship, CAE Engineer, Drive Systems (Summer 2027) | Palo Alto, CA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10bf9621c4a2a667e94001) |
 | **Siemens Digital Industries Software** | Strategic Student Program: Simulation Engineering Internship (Spring 2027, SIM) | United States | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b105bf62359c0f0a54eae1e) |
@@ -98,7 +93,6 @@
 | **Booz Allen Hamilton** | AFSIM Modeling and Simulation Engineer | King George, VA | Entry-level job | 2026-11-27 | [Apply](https://jobright.ai/jobs/info/6ab15b0132552369083e186d) |
 | **Tenet3®** | Modeling and Simulation Engineer (Onsite) | Tullahoma, TN | Entry-level job | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6af5d9df323c531f31e2d456) |
 | **ASML** | Internship-Optical Modeling and Simulation Engineering | San Jose, CA | Internship | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6affc01c1126e09fee0924c8) |
-| **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Jacobs** | Pipe Stress Engineering Intern - Semiconductor | Portland, OR | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b05f3823e56157448ed219a) |
 | **Draper** | Simulation Engineer Intern | Cambridge, MA | Internship | 2026-11-24 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | **Jacobs** | Pipe Stress Engineering Intern - Semiconductor | Tempe, AZ | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b0529757bec27df08f9612e) |
@@ -163,7 +157,6 @@
 | **BWXT** | Design Stress Engineer Intern Job Details / BWXT | Barberton, OH | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adc037bc5c64fa3d9cb2619) |
 | **Northrop Grumman** | 2027 Stress Analysis and Tooling Design Engineer Intern - Commerce CA | Commerce, CA | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ad925cf39284cd524284b90) |
 | ↳ | 2026 Associate Structural Analysis Engineer / Structural Analysis Engineer - San Diego C | San Diego, CA | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ad95f29b0725dc268ddc36a) |
-| **ORION** | Summer 2027 - IEF - Flight/System Simulation Engineer Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9613539284cd524286b4c) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Stress Engineering - Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad96173b0725dc268ddc477) |
 | ↳ | Spring 2027 - IEF - Flight/System Simulation Engineer Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9615e950ef68d518508b2) |
 | ↳ | Summer 2027 - IEF - Flight/System Simulation Engineer Collegiate Associate Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9613539284cd524286b4c) |
@@ -189,9 +182,3 @@
 | **Enstrom Helicopter Corporation** | STRUCTURAL ANALYST - JOB #1143 | Menominee, MI | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a983873def18223c854e139) |
 | **Quest Global** | Engineer - Finite Element Analysis (FEA) | Windsor, CT | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbcf92a9a644f965688251) |
 | **Bechtel Plant Machinery, Inc. (BPMI)** | Structural Analysis Engineer Intern (Summer 2027) | Monroeville, PA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abcc1f90e027c0f3b392969) |
-| **Thornton Tomasetti** | Computational Mechanics (FEA) Engineer | Washington, DC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaaa4bee0b348be729ac66) |
-| **Siemens** | Research & Development Simulation Engineering Internship | Wendell, NC | Research | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e3bc7dacf777321a90e91) |
-| **Roush** | CAE Engineering Intern - Fall 2026 | Livonia, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a95939a3843db0159905d4c) |
-| **Parker Hannifin** | Engineering Intern Summer 2027 - NVH | Cary, NC | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba978e1acb8fc6f09c060d) |
-| **Draper** | Acoustic and Vibration Technologies Co-op | Cambridge, MA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a62f7707c70964cbb054ecc) |
-| **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |

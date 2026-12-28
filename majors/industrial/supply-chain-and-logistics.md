@@ -2,15 +2,24 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,065 postings from the last 90 days, newest first. Updated 2026-12-26.
+1,016 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Winthrop Crossing** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31d55fa1c613142a3b5b01) |
+| **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30e3b2253dbcd7bb024583) |
+| **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1bccd0ffb3d4fea6b6be5) |
+| ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1c057500b01124c77ec18) |
+| **IBM** | SAP Supply Chain Intern 2027 | Baton Rouge, Louisiana | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a9e2d6875edfa11b471070e) |
+| **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
+| **Corevanta Labs** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30fdd24eb7c84abddab4f0) |
+| **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3137e9a1c613142a3b512c) |
+| **Brooks Automation** | Buyer/Planner | Chelmsford, MA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b3baa62673928271bd095) |
+| **Accuray** | Sourcing Data Management Intern | Madison, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abe886f4ac55253f5d612aa) |
+| **ASSA ABLOY Group** | Rotational Development Program, Engineering, Operations, and Supply Chain | New Haven, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af7ee90c7349029d7099a42) |
 | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | Internship | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | **SpaceX** | Inventory Specialist (Starlink) | Woodinville, WA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afdd9098cffea7c97c8d7df) |
 | ↳ | Inventory Specialist (Starlink) | Redmond, WA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aeb6b8882f0ac07744398cd) |
-| **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c05f0ffb3d4fea6b6dac) |
-| ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1c09c500b01124c77ec25) |
 | **Safari Circuits** | Web Application Developer 1 - Army Logistics | Huntsville, AL | Entry-level job | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112) |
 | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | Internship | 2026-12-26 | [Apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | **Opal Nest** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fb958241a73c892d4490a) |
@@ -18,7 +27,6 @@
 | **LaBella Associates** | Entry Level Distribution Engineer | Rochester, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13278f27e95e21ac717957) |
 | **HDR** | BIM Transportation Intern | United States-Nebraska-Omaha | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5b5dd14da96a42cfd9a2d1) |
 | ↳ | BIM Transportation Intern | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5f56848c7fd835513b8862) |
-| ↳ | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine) | Bangor, ME | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |
 | **Burns & McDonnell** | Procurement Intern - Construction (Kansas City) | Kansas City, MO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fe85b241a73c892d44d65) |
 | **Applied Materials** | Summer 2027 Buyer Intern- Advanced Materials Sourcing- Bachelor's (Austin, TX) | Austin, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aebb34e82f0ac077443c54a) |
@@ -34,7 +42,6 @@
 | **Hikma Pharmaceuticals** | Intern -3P Supply Chain Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c63322e69ff207dfbb785) |
 | **Burns & McDonnell** | Procurement Intern - Construction (Houston) | Houston, TX | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4a9b241a73c892d42d96) |
 | ↳ | Procurement Intern - Construction (Wallingford) | Wallingford, CT | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aae2b2cc6cccfe73e85) |
-| ↳ | Assistant Distribution Engineer- Distribution Modernization (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e4aa2241a73c892d42da9) |
 | **Broadridge** | Production Equipment Inventory Analyst | South Windsor, CT | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af60f4080054650a5e7ba73) |
 | **Benesch** | Transportation Planner | Chicago, IL | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e713e253dbcd7bb021694) |
 | **Arcadis** | Roadway Transportation Intern | Jacksonville, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ada474703d2da7528913910) |
@@ -103,7 +110,6 @@
 | **FirstEnergy** | Data Analyst 1/2 - Supply Chain Analytics | Akron, OH | Entry-level job | 2026-12-20 | [Apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286) |
 | **Denver North Care Center** | Purchasing and Planning Specialist | Red Wing, MN | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b282eaa8adab3bec56117de) |
 | **Brilyon Ventures** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b2804e0b389ac6326ac8b53) |
-| **Winthrop Crossing** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b26563b8c05d77f412697cb) |
 | **Pacific Gas and Electric Company** | Electric Distribution Engineer, Associate | West Sacramento, CA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2536938adab3bec560794c) |
 | ↳ | Electric Distribution Engineer, Associate Job Details / Pacific Gas And Electric Company | West Sacramento, CA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2331951088b4cc18e4808c) |
 | **Fyntrix One** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b26cc8fb389ac6326ac6177) |
@@ -132,7 +138,6 @@
 | **Leidos** | Associate Distribution Engineer | Morgantown, WV | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b259f648adab3bec560ae3d) |
 | **Ingredion Incorporated** | Procurement Tools & Systems Intern | Westchester, IL | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a95a1cccabc9f6703e18ceb) |
 | **Hub Group** | Capacity Planner | Atlanta, GA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aeb4aad65311d97105b6f68) |
-| **Haley & Aldrich** | Laboratory Logistics -Sample Splitter (2nd Shift) - Eurofins Environment Testing - 2 Shifts Available | Lancaster, PA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b1c3de58765b02ed79b6687) |
 | **Eurofins** | Laboratory Logistics -Sample Splitter (2nd Shift) - Eurofins Environment Testing - 2 Shifts Available | Lancaster, PA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b1c3de58765b02ed79b6687) |
 | **Elektro Assemblies** | Purchasing and Planning Specialist | Red Wing, MN | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2447d24f423626a864ddc7) |
 | **Dominion Energy** | Intern - Supply Chain - Electric Transmission Materials | Glen Allen, VA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b216e281622c669628fa372) |
@@ -292,7 +297,6 @@
 | **HDR** | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
 | **Dell Technologies** | Global Operations Procurement Supply Chain Co-op Intern | Franklin, MA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16fdf8de7588c096cae983) |
 | **Carvana** | HIRING EVENT - Parts Buyer (12.14.26) | Tempe, AZ | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1861872577beec1bc168fd) |
-| **Brooks Automation** | Buyer/Planner | Chelmsford, MA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1b3baa62673928271bd095) |
 | **Walden Robotics** | Fleet Operations Coordinator | Cambridge, MA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1674176bbb371406ba8f07) |
 | **SpaceX** | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b171c77cdbb1ec8fa4abb21) |
 | ↳ | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b171c76bacfefb9f725c7fd) |
@@ -324,10 +328,8 @@
 | ↳ | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Phoenix, AZ | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa41c79c1928370a285c8e4) |
 | **L3Harris Technologies** | Production Planning Intern | Rochester, NY | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa3b1e05c11cce360365b36) |
 | ↳ | Production Planning Intern Job Details / L3HHCM20 | Rochester, New York | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b140bebb9c61e97cf3d1ead) |
-| **IBM** | SAP Supply Chain Intern 2027 | Baton Rouge, Louisiana | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a9e2d6875edfa11b471070e) |
 | **GE Vernova** | GE Vernova Materials Management Internship - Summer 2027 | Greenville, South Carolina | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af75f9ed0eefb7d11b8bc39) |
 | **Wiers** | Parts Sourcing and Inventory Specialist | Denver, CO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b140a4777e3753873e203f2) |
-| **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ada1cb003d2da7528911c9c) |
 | **Sundt Construction** | Transportation Intern - Estimating | Irving, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ac02d150e027c0f3b3a03d3) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry Level) - Grid | Chicago, IL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af78913d0eefb7d11b8d82e) |
 | ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |
@@ -338,7 +340,6 @@
 | **DHL Supply Chain** | Data Center Logistics Specialist I | Kansas City, MO | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b0ab120b80cc2b409d87b2a) |
 | **Amazon Web Services (AWS)** | Data Center Logistics Tech | Woodford, VA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b1439f3de6c72603b5147da) |
 | **Allan Myers Inc.** | Logistics Engineer Internship 2027 | Malvern, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a95dfb43843db0159907d37) |
-| **Accuray** | Sourcing Data Management Intern | Madison, WI | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abe886f4ac55253f5d612aa) |
 | **AMERICAN SYSTEMS** | Field Service Engineer (Procurement) | Orlando, FL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abeb4f08ff3fb9b3bc752bc) |
 | **Target Engineering Group** | Transportation Intern | Seattle, WA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13587219a2251d9057ce23) |
 | **Solar Turbines** | 2027 Intern - Global Supply Chain – Procurement Commercial | DeSoto, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ab60af5b3db59402d0ffc67) |
@@ -363,7 +364,6 @@
 | **Clark Associates** | Procurement Maintenance Intern | Lancaster, PA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11d15f59467c9f3c0967ff) |
 | **CEVA Logistics** | WMS SuperUser and Supply Chain Engineer: Business Process Excellence Professional CL | Lawrence, IN | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b133e341d0a5ca530b420bc) |
 | **Berean Group International, Inc.** | Supply Chain Intern | El Paso, TX | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11a38d2334ce8f253c0271) |
-| **axogen** | Supply Chain Planner (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ac67d77372c01f6cd73d6f8) |
 | **UPS** | Analyst, Distribution Operations | East Hartford, CT | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10b5667b95ec2d6bf95813) |
 | **Target** | Engineer - Stores & Supply Chain | Brooklyn Park, MN | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f923830338aab090ac512) |
 | **SpaceX** | Operations Engineer, Supply Chain (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff3bc172b9be368528fc00) |
@@ -373,21 +373,10 @@
 | ↳ | Inventory Specialist | Vandenberg, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b036646f4f339a8f62b437a) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af789c38242286400646530) |
 | **Sanmina** | Jr Buyer | San Jose, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1341eb64a918e3999f9f43) |
-| **Packaging Corporation of America** | Supply Chain Planner (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ac67d77372c01f6cd73d6f8) |
-| **Micro Precision Calibration** | Operations Engineer, Supply Chain (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff3bc172b9be368528fc00) |
-| ↳ | Sourcing Specialist, Electro Mechanical Commodities (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afb8317be8589f0b74be8ec) |
-| ↳ | Inventory Specialist (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb6b8882f0ac07744398cd) |
-| ↳ | Inventory Specialist (COPVS) | Westminster, MD | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af73c7ad0eefb7d11b8a227) |
-| ↳ | Inventory Specialist (Starlink) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afdd9098cffea7c97c8d7df) |
-| **Lincoln Electric** | Supply Chain Planner (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ac67d77372c01f6cd73d6f8) |
 | **Iacofano's Catering & Events** | QA 2 – Quality & Logistics – Brook Park, OH | Brook Park, OH | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10c910277b2b5c22f49ba1) |
 | ↳ | QA 2 – Quality & Logistics – Charlotte, NC | Charlotte, NC | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10c90ea82eed946e875e40) |
 | ↳ | QA 2 – Quality & Logistics – North Charleston, SC | North Charleston, SC | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10c6a03cc7346fb0b29f36) |
 | **IBM** | Entry Level Supply Chain Hardware Developer | Poughkeepsie, New York | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af383077c81de7a524c05cf) |
-| **Boeing** | Sourcing Specialist, Electro Mechanical Commodities (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6afb8317be8589f0b74be8ec) |
-| ↳ | Inventory Specialist (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aeb6b8882f0ac07744398cd) |
-| ↳ | Inventory Specialist (COPVS) | Westminster, MD | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6af73c7ad0eefb7d11b8a227) |
-| ↳ | Operations Engineer, Supply Chain (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6aff3bc172b9be368528fc00) |
 | **AECOM Tishman** | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0e1744f91499900ee5c279) |
 | **Pacific Gas and Electric Company** | Electric Distribution Engineer, Associate | Fresno, CA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0d3a5d73801517ffcc3fdb) |
 | **Marathon Petroleum Corporation** | Logistics & Storage Engineering - Project Engineer 1 | Findlay, OH | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f2091bfbd3c7230fb6928) |
@@ -677,11 +666,9 @@
 | **Quest Global** | Production Planner | Phoenix, AZ | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ada3e69e4b94611ab85a7e6) |
 | **Northwood** | Supply Chain Data & Analytics Intern (2027 Summer Internship) | Torrance, CA | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a921f5bc12c90443efc9856) |
 | **Knorr-Bremse Lisieux – Systèmes pour Véhicules Utilitaires** | Material Planner 1 Job Details / Knorr-Bremse | Westminster, MD | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae84eaa6c51033758f3f8b7) |
-| **GEOTEK LLC** | Buyer I, New College Grad- Bachelor's (Austin, TX) | Austin, TX | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a971b1e455eaf6a08c1ab22) |
 | **Bechtel Corporation** | Supply Chain Data Analyst - Clay, NY | Clay, NY | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8d8a4fb2cd420ace695f1) |
 | **Arthrex** | Supply Chain Intern Job Details / Arthrex | Naples, FL | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae852ae061d6d7ff3d79edb) |
 | **Applied Materials** | 2027 Spring Purchasing Co-op (Billerica, MA) | Billerica, MA | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae65003d45dc30fb7d38c96) |
-| **Alarm.com** | Buyer I, New College Grad- Bachelor's (Austin, TX) | Austin, TX | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6a971b1e455eaf6a08c1ab22) |
 | **Tesla** | Logistics Industrial Engineer Intern, Cell Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae7f06403f4a1104b251b70) |
 | **Pacific Gas and Electric Company** | Associate Electric Distribution Operations Engineer | Fresno, CA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae574d277c09cb3bd4b38b9) |
 | **Honeywell Aerospace** | ISC URDP - Supply Chain - Recent Grad - Full Time Phoenix AZ (U.S. Person Required) | Phoenix, AZ | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6a908c76d96ad228f1261d84) |
@@ -698,17 +685,12 @@
 | ↳ | Summer Intern - Supply Chain | Cranberry Township, PA | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ac83be6fcdafb60c6a482cc) |
 | **T-Mobile** | Summer 2027 Analyst, Supply Chain Internship | Flower Mound, TX | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae5888ad45dc30fb7d371be) |
 | ↳ | Summer 2027 Analyst, Supply Chain Internship | Frisco, TX | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae5888ac3139b475b5bacb0) |
-| **Relativity Space** | College Student - Global Supply Chain Analyst | Camden, AR | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae35d61fb2cd420ace50370) |
-| **Procter & Gamble** | College Student - Global Supply Chain Analyst | Camden, AR | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae35d61fb2cd420ace50370) |
 | **PIPESTONE** | Supply Chain Intern | Pipestone, MN | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae4d6ebd7424a2a828e9342) |
 | **Orbital Engineering, Inc.** | Distribution Engineer - Greater St. Louis Area | Greater St. Louis, Missouri | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae9202c777c336eb6d69cd2) |
 | ↳ | Distribution Engineer - Pennsylvania | United States | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae920eb777c336eb6d69d16) |
 | **Nissan Motor Corporation** | SAP Platform Intern (Finance/Purchasing) - Summer 2027 - Franklin, TN | Franklin, TN | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ac6d795d9621c5b283ab08c) |
 | **Nissan** | Purchasing Transformation Intern | Franklin, TN | Internship | 2026-10-30 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
 | **NTPC – Northwest Territories Power Corporation** | Distribution Engineering Co-op Student - 4 Month Casual | Hay River, NT, Canada | Internship | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae5126177c09cb3bd4b195e) |
-| **Kingspan Group** | College Student - Global Supply Chain Analyst | Camden, AR | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae35d61fb2cd420ace50370) |
-| **Equity** | College Student - Global Supply Chain Analyst | Camden, AR | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae35d61fb2cd420ace50370) |
-| **Allied Universal** | College Student - Global Supply Chain Analyst | Camden, AR | Entry-level job | 2026-10-30 | [Apply](https://jobright.ai/jobs/info/6ae35d61fb2cd420ace50370) |
 | **Symbotic** | Buyer - Direct Materials | United States | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae37cfcd7424a2a828e037a) |
 | **RTX** | Intern: Columbus Engine Center Supply Chain (2027) | Macon, GA | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae3bea4d7424a2a828e2972) |
 | ↳ | Analyst, Materials Planning, SIOP | Chesapeake, VA | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae352d377c09cb3bd4a4e69) |
@@ -770,7 +752,6 @@
 | **Louisiana Economic Development** | SAP Supply Chain Intern 2027 | Baton Rouge, LA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf50e89e3e874dbfbab311) |
 | **Kraft Heinz** | Assistant Materials Planner | Fremont, OH | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae11b9fde23f466ec8bc58b) |
 | **Jacobs** | Transmission and Distribution Engineering Intern (Energy/Power) - Summer 2027 | Bellevue, WA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfdd555dc7953215a43bfb) |
-| **Hydromenta Systems** | Production Planning Intern Job Details / L3HHCM20 | Rochester, New York | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adffa13c5c64fa3d9cc18bd) |
 | **Highmark Health** | Enterprise Data Warehouse Systems Engineering Intern | Pittsburgh, PA | Internship | 2026-10-26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) |
 | **Garver** | Transportation Intern - Roadway | Overland Park, KS | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adf4caac5c64fa3d9cba761) |
 | **Emerson Electric** | Sales and Operations Planning Intern | Austin, TX | Internship | 2026-10-26 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010170) |
@@ -778,7 +759,6 @@
 | **Anthropologie Weddings** | URBN Supply Chain Intern - KC3 | Raymore, MO | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6aa80c383a9f0a4fe6f16de4) |
 | ↳ | URBN Supply Chain Intern - KC1 | Kansas City, MO | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6aa80c3d930bff471a2a4dd2) |
 | **Amica Insurance** | Sr. Student Intern - A/P & Procurement | Lincoln, RI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ac908acaf788e6ad3b59785) |
-| **Amazon** | Associate, Production Planning Job Details / L3HHCM20 | Rochester, New York | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adffa4c9a8c91d5c358b393) |
 | **TalentRise Solutions** | Integrated Supply Chain & Manufacturing Intern | Milwaukee, WI | Internship | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6ade0d18389e06bb41ad9f46) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Houston, TX | Internship | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6aa41fc7f3aa936e2cdafdfc) |
 | **Garver** | Transportation Intern - Roadway | Ridgeland, MS | Internship | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6a88d5294afae74a0834de10) |
@@ -937,31 +917,21 @@
 | **Hy-Vee, Inc.** | Supply Chain Internship - Summer 2027 | West Des Moines, IA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6aa8a1bbe52865942acfcd8e) |
 | **Honeywell Technologies** | Building Automation Supply Chain Development Program (URDP) - Summer 2027 Intern (US Person Required) | Atlanta, GA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a8f3d0c3ac3a34f92d8044e) |
 | **Energy Solutions** | Clean Transportation Intern | Remote in USA | Internship | 2026-10-09 | [Apply](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) |
-| **iPower Technologies** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
-| **UC Irvine** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Three Saints Bay, LLC** | Logistics Research Specialist (6111) | Keyport, Washington | Research | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac85b0151a1b3e4219f1135) |
-| **Texas Instruments** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Tetra Pak** | Supply Chain Intern | Winsted, MN | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac80742a444ac5d36f874fa) |
 | **Technifite** | PROJECT BUYER – Automotive Background | Novi, MI | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac888a6d4a5a0370740eaaf) |
-| **Sunbelt Rentals, Inc.** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **St. Anthony Hospital** | Supply Chain Tech | Lakewood, CO | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac79a9dfcdafb60c6a44b51) |
-| **SEH** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
-| **SCS Engineers** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Rivian** | Material Planner, Service Parts | Irvine, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6abc814e73339662c772436e) |
-| **Pfizer** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Performance Food Group** | Transportation Intern | Richmond, VA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac82ca90e573df8adc7669b) |
 | **Metallus Inc.** | Supply Chain Intern Job Details / Metallus | Canton, OH | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac757ddd9621c5b283ac419) |
 | **Ingredion Incorporated** | Global Supply Chain Systems Intern | Indianapolis, IN | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6a8f5d84382b237ac80c598d) |
-| **HDR** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Garver** | Transportation Intern - Hydrology & Hydraulics | Ridgeland, MS | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac81d36fcdafb60c6a47b36) |
-| **FlightSafety International** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Energy Northwest** | Procurement Engineer | Richland, WA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7e4e40e573df8adc74f95) |
 | **DC Army National Guard** | 92A Automated Logistical Specialist - Supply Chain | Las Vegas, NV | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac79ab2a444ac5d36f84b13) |
 | ↳ | 92A Automated Logistical Specialist - Supply Chain | Rochester, NY | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac79a870e573df8adc7321c) |
 | ↳ | 92A Automated Logistical Specialist - Supply Chain | Troy, NY | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac79985a444ac5d36f84ac7) |
 | ↳ | 92A Automated Logistical Specialist - Supply Chain | Cortlandt Manor, NY | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac798c8fe8f33a85d4fc134) |
 | **Astera Labs** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
-| **Accora** | Capacity Planning NCG | San Jose, CA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac745800e027c0f3b3b5c3d) |
 | **Yanfeng** | Supply Chain Intern - Summer 2027 | Louisville, KY | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6beaf4ac55253f5d7bd58) |
 | **Westinghouse Electric Company** | Procurement Engineer 1 | Cranberry Township, PA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a8c7739d34f700f87fd0a69) |
 | ↳ | Procurement Engineer 1 Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6aa2004f500b01124c780190) |
@@ -1052,22 +1022,3 @@
 | **Amca** | Sourcing Intern (Summer 2027) | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc667b2668e0eab35c215d) |
 | ↳ | Supply Chain Engineering Internship (Summer 2027) | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc6668bf15c0ae50138b61) |
 | **AKRF** | Traffic and Transportation Intern | New York, NY | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abbd7d1d6acfd3dd29fa21a) |
-| **Turner Construction Company** | Summer 2027 SourceBlue Supply Chain Intern - Houston | Houston, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba750cbe5f1e932511581f) |
-| ↳ | Summer 2027 SourceBlue Supply Chain Intern - Austin | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba74f67220f52e62ae65ce) |
-| ↳ | Summer 2027 SourceBlue Supply Chain Intern - Dallas | Dallas, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba74f0d2914e9273eeb5f1) |
-| **TRC** | Distribution Engineer I | Greenville, SC | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abcd41e0e027c0f3b392aa0) |
-| **RWE** | Year in Industry Procurement Job Details / RWE | Swindon, Wiltshire, GB, SN5 6PB | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a509cce42c6dc326e8e9b3a) |
-| **McCarthy Building Companies, Inc.** | Electrical Procurement Engineer - Renewable Energy | Phoenix, AZ | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19a93217d1d13329d091) |
-| ↳ | Electrical Procurement Engineer - Renewable Energy | Saint Louis, MO | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19bb7119e56191ceb429) |
-| ↳ | Electrical Procurement Engineer - Renewable Energy | Houston, TX | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19cfb23c6fb2b81a50a6) |
-| ↳ | Electrical Procurement Engineer - Renewable Energy | Sacramento, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19b292b2612ef0f8cd05) |
-| **Goodwyn Mills Cawood (GMC)** | Transportation Intern (University of Tennessee - Knoxville) | Brentwood, TN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaf0717220f52e62ae9164) |
-| **Good Samaritan Hospital** | Materials Specialist Supply Chain PRN | San Jose, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc960aa50cad631fd819db) |
-| **General Motors** | 2027 Summer Intern – Global Purchasing and Supply Chain | Warren, MI | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e451027c94c3d5a1cc1c6) |
-| **Garver** | Transportation Intern - Roadway | Tulsa, OK | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba60f0be5f1e9325115379) |
-| **Colgate-Palmolive** | Supply Chain / Engineering Summer Intern - Morristown, TN | Morristown, TN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9d5fad8589219ef7e43b) |
-| **Textron** | 2027 Internship: Supply Chain (Lavonia, GA) | Lavonia, GA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9514039fd8792cb740799) |
-| **TRC** | Distribution Engineer I | Grand Rapids, MI | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abb8996c11b83387262f5dd) |
-| **Garver** | Transportation Intern - Environmental | Rogers, AR | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a7f4a19927c79391ad07983) |
-| ↳ | Transportation Intern - Roadway | Del City, OK | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab915f7ba1c25652c61424a) |
-| **Antares** | Supply Chain Engineering Intern - Summer 2027 | Torrance, CA | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9c671d7fde2c08ec8e733) |

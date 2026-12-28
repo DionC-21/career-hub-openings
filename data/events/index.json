@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "seed_checked": "2026-12-26",
- "hackathons": 187,
- "hackathons_shown": 135,
+ "hackathons": 186,
+ "hackathons_shown": 134,
  "conferences": {
   "aerospace": {
    "society": 8,
@@ -77,7 +77,7 @@
  },
  "lists": {
   "Hack-HQ/hackhq": 79,
-  "gkarpe2204/student-opportunities": 166,
+  "gkarpe2204/student-opportunities": 165,
   "tech-conferences/conference-data": 657,
   "huggingface/ai-deadlines": 119,
   "sec-deadlines/sec-deadlines.github.io": 217

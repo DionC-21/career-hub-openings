@@ -2,19 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-50 postings from the last 90 days, newest first. Updated 2026-12-26.
+44 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Vir Biotechnology, Inc.** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
 | **Varda Space Industries** | Aerodynamics & Analysis Engineering Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6) |
-| **Starpath** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **Qualcomm** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **Pitch Aeronautics** | Aerodynamics & Analysis Engineering Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6) |
-| **Longshot Space Technologies Corporation** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
 | **Boom Supersonic** | Turbine Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a6d063c5c54bc4752cf0a94) |
 | ↳ | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
-| **ALTEN Technology USA** | Compressor Aerodynamics Engineer | Centennial, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2aed5a82ee6486b0b549b2) |
 | **Relativity Space** | New Grad 2027 - Aerodynamics Engineer I | Long Beach, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b05e7f545a65b5da366c8c6) |
 | **Leidos** | Entry Level Avionics Engineer - Hypersonics | Huntsville, AL | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ac7c51244d6e65604a0411b) |
 | **Bombardier** | Year-round Flight Sciences Engineering Intern | Wichita, KS | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af7eaa542ae65e2c8f3a23c) |

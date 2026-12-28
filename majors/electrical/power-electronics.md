@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-117 postings from the last 90 days, newest first. Updated 2026-12-26.
+109 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -13,10 +13,7 @@
 | **BorgWarner** | Advanced Inverter Electrical Engineering Intern | Kokomo, IN | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad93ffb39284cd524285d4e) |
 | **Astranis Space Technologies** | Power Electronics Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0fcfa79889c88010515900) |
 | **SpaceX** | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
-| **STERIS** | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
-| **Lockheed Martin** | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship: Electric Machines and Systems | Niskayuna, NY | Research | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1031912359c0f0a54e8ae8) |
-| **CGI** | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ac2c490372c01f6cd730170) |
 | **Tesla** | Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027) | Palo Alto, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b2710fa9450e2fd07e7e1) |
 | **Heron Power** | Intern, Power Electronics Engineer, Fall 2027 | Scotts Valley, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29a5188adab3bec561768d) |
 | **Alphabet Inc.** | 2027 PhD Residency, Utility-Scale Power Electronics | Mountain View, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2983806b78cb63837123aa) |
@@ -54,9 +51,7 @@
 | ↳ | Manufacturing Engineer, Power Module | Palo Alto, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13639005340fd786c502e6) |
 | **CisLunar Industries** | Associate Power Electronics Engineer | Loveland, CO | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11a3de2334ce8f253c0340) |
 | **SpaceX** | Power Electronics Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a78cab1bb6ca93ae5616665) |
-| **Micro Precision Calibration** | Power Electronics Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a78cab1bb6ca93ae5616665) |
 | **GE Vernova** | GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027 | Niskayuna, NY | Research | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10b34e21c4a2a667e93843) |
-| **Boeing** | Power Electronics Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6a78cab1bb6ca93ae5616665) |
 | **Tesla** | Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f733ca82a4233599bb226) |
 | **Lunar Energy** | Power Electronics Test Intern | Mountain View, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6afb9c20c96cba79575c0acc) |
 | **CisLunar Industries** | Power Electronics Engineer | Loveland, CO | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f342d31395938f8c3efdf) |
@@ -103,7 +98,6 @@
 | **DynaChrg** | Entry Level - EV Charging Systems QA Test Engineer | Calabasas, CA | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbbfb546a8cabdc1ff4862) |
 | **X, The Moonshot Factory** | PhD Residency, Utility-Scale Power Electronics (Winter 2026) | Mountain View, CA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad8bccc950ef68d51849c5a) |
 | **Toshiba International Corporation** | Power Electronics Industrial Engineering Intern | Houston, TX | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad91f8c950ef68d5184e3fe) |
-| **Jacobs** | Power Electronics Intern (Winter 2027) | San Francisco, CA | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ab35233762be1c53fc35b5b) |
 | **Elve, Inc.** | Electrical Engineer - Power Electronics | San Francisco, CA | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ac27108064da25272e0c16a) |
 | ↳ | Electrical Engineer - Power Electronics | Davis, CA | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ac275308ff3fb9b3bc7f26c) |
 | **Dominion Energy** | Associate Engineer/ Engineer- Inverter Based Resources Quality Assurance (Glen Allen, VA) | Glen Allen, VA | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6acdb79f7c7bc52e04f55a14) |
@@ -113,10 +107,8 @@
 | **BorgWarner** | Power Electronics Intern (Year-Round) | Kokomo, IN | Internship | 2026-10-10 | [Apply](https://jobright.ai/jobs/info/6aad6a960ebc8fb2313e95c6) |
 | **Collins Aerospace** | Power Electronics Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8f867c3a8af9c54a0861f) |
 | **Heron Power** | Intern, Power Electronics Controls Engineer | Scotts Valley, CA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac68d95064da25272e1b016) |
-| **Wallick** | Power Electronics Test Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f413d9621c5b2839ecb4) |
 | **RTX** | Power Electronics Test Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f413d9621c5b2839ecb4) |
 | **EMCOR Group, Inc.** | Building Management Systems (BMS) Service Coordinator | New York, NY | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ab175a7f9692ca98b049bde) |
-| **Brock Solutions** | Power Electronics Test Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac3f413d9621c5b2839ecb4) |
 | **Astranis Space Technologies** | Power Electronics Intern (Fall 2026) | San Francisco, CA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6a51bfac8d7d3e6cf1cc246e) |
 | **Amperesand** | Power Electronics Design Intern | San Francisco, CA | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6abc3329b23c6fb2b81a5d00) |
 | **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Spring 2027 | Findlay, PA | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac10d3d372c01f6cd72cf0a) |

@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-199 postings from 90 to 180 days ago. Many of these have closed.
+189 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Western Midstream** | Corrosion Prevention - Intern | The Woodlands, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad499d2914e9273eed908) |
+| **Schweitzer Engineering Laboratories (SEL)** | Welding Engineer | Pullman, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbf0513217d1d13329bf70) |
+| **RTX** | Materials Engineering Lab Co-Op (Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8aa0be5f1e9325115f2a) |
+| **Framatome North America** | Early Careers Materials Engineer I (Richland) | Richland, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9779d2914e9273eec18e) |
+| ↳ | Early Careers Materials Engineer I (Lynchburg) | Lynchburg, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba97621acb8fc6f09c05ed) |
+| **Raytheon** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba9bcfd2914e9273eec3dc) |
 | **Textron** | 2027 Internship - Materials & Processing Engineer | Wichita, KS | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6207f634ec6aa7c0d2273) |
 | **Blue Origin** | Materials and Processes Engineer I - Early Career (2027 Starts) | Kent, WA | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6a99b1e4551435518ebf06de) |
 | **Signify** | Manufacturing Engineer, 3D Printing | Littlestown, PA | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6a5e445bf29acc1a117465f2) |
@@ -13,16 +19,11 @@
 | **Consolidated Precision Products Corp** | Metallurgy Engineering Internship at CPP - Summer 2027 | Chittenango, NY | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab587b4634ec6aa7c0cf8ac) |
 | **WSP** | Construction Materials Engineering and Laboratory Testing Intern - Summer 2027 | San Diego, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4318eef911c35dffa3cd5) |
 | **Texas Department of Transportation** | Automation and Data Analysis Intern- Materials and Tests Division | Austin, TX | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4319b55e9168cf5ea4eb6) |
-| **Skyworks Solutions, Inc.** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
 | **Rio Tinto** | Intern - Metallurgical Engineering | Salt Lake City, UT | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6a96f047b22f636c814149dd) |
 | **Precision Castparts** | 2027 Summer Engineering or Metallurgy Co-op | Toronto, OH | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab46bdad2f5fbd604be363e) |
-| **KPFF Consulting Engineers** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
-| **Honeywell Aerospace** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
-| **Foot Locker** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
 | **Corning Incorporated** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
 | **Blue Origin** | Engines: Materials and Processes Engineer I - Early Career (2026 Starts) | Kent, WA | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6a7a0cc0a26ccc369f83c41c) |
 | ↳ | 2026 Intern Conversion - Materials and Process Engineer I | Greater Seattle Area | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6a7b961977e6b569c61c1b44) |
-| **Bausch + Lomb** | Engineer, Metallurgy | Corning, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4146f0e0ae54eeea46854) |
 | **Xcel Energy** | Material and Procurement Specialist - Welch, MN | Welch, MN | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2be1a78c69ff506c40462) |
 | **RTX** | Chemistry/Materials Engineer 1 (Onsite) | Branscombe, California | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab2d9e11e4847ddae916d41) |
 | **Precision Castparts** | Spring 2027 Materials Engineering Co-Op | Sanford, NC | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6a961ad84c22023a07938018) |
@@ -59,12 +60,6 @@
 | **Microsoft** | Materials Science Engineering INTERN | Redmond, WA | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa884f1654b2a9424cfd3e0) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Materials and Process Engineering College Associate Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9b36928e24cb38513b7c8) |
 | **Worthington Steel** | Welding Engineer Intern - TWB Monroe | Monroe, MI | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa7ebca654b2a9424cf9ca5) |
-| **WSP in the U.S.** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
-| **Souder, Miller & Associates** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
-| **SGS** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
-| **North Carolina Department of Agriculture and Consumer Services** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
-| **Entergy** | Materials Science Intern Job Details / BWXT | Lynchburg, VA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8cf586d0edc2d91b07bfd) |
-| **ENTRUST Solutions Group** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa80edb2ed333b4ea5ccfdf) |
 | **BWXT** | Additive Manufacturing Intern Job Details / BWXT | Lynchburg, VA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8cfce3387a3d9b67d32e8) |
 | ↳ | Materials Engineer Intern/Co-Op - Summer 2027 Job Details / BWXT | Euclid, OH | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8cf5aeff87f571fc97d91) |
 | ↳ | Materials Science Intern Job Details / BWXT | Lynchburg, VA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8cf586d0edc2d91b07bfd) |
@@ -125,11 +120,11 @@
 | **FG Clean Wipes** | Product Development Intern: Material Science (Part Time) | Chicopee, MA | Internship | 2026-08-14 | [Apply](https://jobright.ai/jobs/info/6a68f1e8ceb2691dfb206504) |
 | **Clear Edge Filtration** | Product Development Intern: Material Science (Part Time) | Chicopee, MA | Internship | 2026-08-14 | [Apply](https://jobright.ai/jobs/info/6a68bb6904784074436994de) |
 | **Westinghouse Electric Company** | Welding Engineer I | Rock Hill, SC | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a2736f0ca77fd3096d2621c) |
-| ↳ | Welding Engineer I | Rock Hill, SC, US, 29730 | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a273a36ca77fd3096d262d5) |
-| ↳ | Welding Engineer I Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC, US, 29730 | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a2ce3027cd40a338fae7f63) |
-| ↳ | Welding Engineer I Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a2ce3137cd40a338fae7f71) |
 | ↳ | Welding Engineer I Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a5c57fd3ac7627fe900a572) |
+| ↳ | Welding Engineer I | Rock Hill, SC, US, 29730 | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a273a36ca77fd3096d262d5) |
+| ↳ | Welding Engineer I Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a2ce3137cd40a338fae7f71) |
 | ↳ | Welding Engineer I | Rock Hill, SC | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a55fed8efb06a45240d2ae9) |
+| ↳ | Welding Engineer I Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC, US, 29730 | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a2ce3027cd40a338fae7f63) |
 | **Teragen Energy** | Materials Scientist / Engineer | Southborough, MA | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7d06b777d5f033c4b91e6e) |
 | **RTX** | Composites Engineer I (Onsite) | Middletown, CT | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7dcac919ce4e6e9d92f9c0) |
 | ↳ | Materials Engineer 1 (Onsite) | Rockford, IL | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7e30bce2030208f2768322) |
@@ -161,7 +156,6 @@
 | **Genie** | Welding Engineer | Redmond, WA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a27819a7415cb4a5267b05f) |
 | **Uplift Geosystems** | Research & Development Intern (Chemistry/Metallurgy) | Baltimore, MD | Research | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a42ec9d6faf756060968895) |
 | **Sun Chemical** | Material Science Analyst | Carlstadt, NJ | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a6396e28d53603449603371) |
-| **Prolific** | R&D Materials & Process (M&P) Engineer Job Details / STENA | Baltimore, MD | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a60a973cf6cf477a0561b26) |
 | **Kairos Power** | Chemical and Materials Engineering Internship - Summer 2027 | Albuquerque, NM | Internship | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a615c8bd51f6101c8fbb47b) |
 | **Diversified Services Network, Inc.** | Metallurgical Engineer | Mossville, IL | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a5fa41ab0f20036bc6320a5) |
 | **RTX** | Leadership Development Program - Engineering, Materials & Chemistry Discipline (Starts June 2027) | Arlington, Virginia | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a436aa2e09ecb4959644788) |
@@ -201,7 +195,3 @@
 | **Blue Origin** | Spring 2027 Materials & Processes Internship - Undergraduate | Huntsville, AL | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a2b76495d985b99427787) |
 | ↳ | Spring 2027 Materials & Processes Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dbcc07d4b6ae1c41b9b) |
 | ↳ | Spring 2027 Materials & Processes Internship - Undergraduate | Denver, CO | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a302d2cde2824469c0a8a) |
-| **Raytheon Australia** | Leadership Development Program - Engineering, Materials & Chemistry Discipline (Starts June 2027) | Arlington, VA | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43e14a65e80d3c99f2aac8) |
-| **RTX** | Leadership Development Program - Engineering, Materials & Chemistry Discipline (Starts June 2027) | Arlington, Virginia of America | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a436aa2e09ecb4959644788) |
-| **Uplift Geosystems** | Research & Development Intern (Chemistry/Metallurgy) | Baltimore, MD | Research | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42ec9d6faf756060968895) |
-| **Leidos** | Cold Spray Additive Manufacturing Engineer | Huntsville, AL | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a433d88c8bca56ab2246cea) |

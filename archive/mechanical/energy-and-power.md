@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-133 postings from 90 to 180 days ago. Many of these have closed.
+121 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Xcel Energy** | Nuclear Reactor Engineer Intern - MN | Welch, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e544027c94c3d5a1cc3c1) |
+| ↳ | Prairie Island Nuclear Engineering Intern - MN | Welch, MN | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e54d9a7ba386c5d671c42) |
+| **RTX** | Pump Engineering Co-op (Summer/Fall 2027) | Rockford, IL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abaae301acb8fc6f09c0ef7) |
+| **Dynareon** | Nuclear Engineer Intern | El Segundo, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb21b63db4ca81fc7c6e0b) |
+| **Dominion Energy** | Intern - Power Generation Engineering (Virginia City Hybrid Center) | St. Paul, VA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ab30ac71508734c1530d860) |
 | **GE Vernova** | GE Vernova Nuclear Engineering Intern - Summer 2027 | Wilmington, NC | Internship | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9ae33f2cdc5958f53e8ccb) |
 | **Entergy** | Student, Intern Nuclear Engineering Summer 2027 Job Details / Entergy | St. Francisville, LA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6aab058140807b73bd39369d) |
 | ↳ | Student, Intern Nuclear Engineering Summer 2027 | St. Francisville, LA | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6aab3c8476707040fb084c95) |
@@ -15,9 +20,7 @@
 | ↳ | 2027 Student Internship (U.S.) - Nuclear Engineer | United States | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab535bfd85922de20cdfc66) |
 | ↳ | 2027 University Hire (U.S.) - Plant Design & Piping Engineer | United States | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5529a4873fd3fd8528df3) |
 | ↳ | 2027 University Hire (U.S.) - Nuclear Engineer | United States | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab5521dc6fe0dec811a067c) |
-| **WSP** | Submarine Power Plant Engineer - Mechanical Associate (entry level) | Niskayuna, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6aa69b9f82e82a31997c1138) |
 | **Johnson & Johnson** | Access & Pump Engineering Co-op | Danvers, MA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab5ad00c6fe0dec811a30ef) |
-| **Hewlett Packard Enterprise** | Submarine Power Plant Engineer - Mechanical Associate (entry level) | Niskayuna, NY | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6aa69b9f82e82a31997c1138) |
 | **Entergy** | Student Intern, Power Generation Engineering, Summer 2027 | Sallis, MS | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab4785764816213f2d99438) |
 | **CF Industries** | Rotating Equipment Co-op/Intern | Sergeant Bluff, IA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6a96fb78455eaf6a08c19aae) |
 | **Mission Technologies, a division of HII** | Nuclear Engineer 1 (30060) | Newport News, VA | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6a95f3d43843db01599088dc) |
@@ -67,7 +70,6 @@
 | **LCRA** | Power Plant Engineering Intern - Summer 2027 | Marble Falls, TX | Internship | 2026-08-28 | [Apply](https://jobright.ai/jobs/info/6a919a66d18f756748278e33) |
 | **Newport News Shipbuilding, A Division of HII** | PROD PLNG AND SCHEDULER 1 (PIPING AOR) | Newport News, VA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8e3be4eb0ee5374a47cbfc) |
 | **HII** | PROD PLNG AND SCHEDULER 1 (PIPING AOR) | Newport News, VA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8e047b25fc4e7ae3dbf4a0) |
-| **Burlington Stores, Inc.** | PROD PLNG AND SCHEDULER 1 (PIPING AOR) | Newport News, VA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8e047b25fc4e7ae3dbf4a0) |
 | **US Navy** | Nuclear Engineer Officer | San Antonio, TX | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c9f78581f2d7bfdfe4c1b) |
 | **Naval Nuclear Laboratory (FMP)** | Entry Level I&C Power Plant Electrical Engineer | West Mifflin, PA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8c0406e8b6601d1290d14b) |
 | **Laveer Engineering** | Summer Intern - Nuclear Engineering | Cranberry Township, PA | Internship | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8cc14d25fc4e7ae3dba4f4) |
@@ -109,16 +111,6 @@
 | **Ocean Atomics** | Nuclear Safety Engineer | United States | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5e6d05f29acc1a1174778e) |
 | ↳ | Nuclear Fuels Engineer | United States | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5e684b270e3033b045da32) |
 | **Radiant** | Nuclear Engineer | El Segundo, CA | Entry-level job | 2026-07-19 | [Apply](https://jobright.ai/jobs/info/6994faa5e0bddb6acac37f8f) |
-| **Raytheon** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **Prolific** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **On Trac, Inc.** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **Moog Inc.** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **IAMGOLD Corporation** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **Hanley Energy** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **FortisBC** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **Eurofins** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **Booz Allen Hamilton** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
-| **AMERICAN SYSTEMS** | Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL, US, 60527 | Entry-level job | 2026-07-18 | [Apply](https://jobright.ai/jobs/info/6a5c581f3ac7627fe900a588) |
 | **Booz Allen Hamilton** | Nuclear Surety Electrical Engineer | Kirtland AFB, NM | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a503786397d8d353c28e411) |
 | **Bechtel Corporation** | HLW Piping Field Engineer | Richland, Washington | Entry-level job | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a57b7d1e9b77f668bd6a3e0) |
 | **Northrop Grumman Australia** | Nuclear Hardness & Survivability Engineer (T01/T02) - 17311 | Roy, UT | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a55504df2c46727285f1634) |
@@ -135,7 +127,3 @@
 | ↳ | Nuclear Process Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ec5bfd261407de980468f) |
 | ↳ | Nuclear Electrical Engineer | US.TN.Oak Ridge.545 Oak Ridge Turnpike, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a461d74076271587529fd73) |
 | ↳ | Nuclear Piping Engineer | 545 Oak Ridge Turnpike, Oak Ridge, TN, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a461d70971cd25b06f8b6f4) |
-| **Naval Nuclear Laboratory (FMP)** | Nuclear Engineer, Entry Level | Niskayuna, NY | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a43b933592109606e5a872d) |
-| ↳ | Nuclear Engineer, Entry Level | Niskayuna, NY | Entry-level job | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a1773d19005d858e94fa318) |
-| **Idaho National Laboratory** | Talent Bridge: Level 1 or 2 Nuclear Engineer | Idaho Falls, ID | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42bcd96a9c2774b3fa726b) |
-| **GE Vernova** | GE Vernova Nuclear Edison Engineering Development Program - US 2027 | Wilmington, NC, USA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a461432c2d11a6a4666b57e) |

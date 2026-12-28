@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-314 postings from the last 90 days, newest first. Updated 2026-12-26.
+291 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
+| **KLA** | Optical Engineer Intern | Milpitas, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd1f37064da25272dfb6c8) |
+| **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
 | **MIT Lincoln Laboratory** | Optical Engineer Intern | Lexington, MA | Internship | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) |
 | **MACOM** | Acoustic Wave Device Modeling and Design Intern | Lowell, MA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) |
 | ↳ | Semiconductor Process & Device Failure Analysis Intern | Durham, NC | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) |
@@ -14,7 +17,6 @@
 | ↳ | Experimentalist Intern - Lasers and Opto-electronic System | San Jose, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e) |
 | ↳ | Photonic Device Design Intern | San Jose, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb) |
 | ↳ | Semiconductor Laser Modeling and Characterization Intern | San Jose, CA | Internship | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1) |
-| **RTX** | Photonic Test Coop | New York, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2083f18c0267a494464d4e) |
 | **Nokia** | Photonic Test Coop | New York, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2083f18c0267a494464d4e) |
 | ↳ | Photonics and Optics International Co-Op | Murray Hill, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b22c92a93b485be54340d42) |
 | ↳ | Photonics and Optics Co-Op | Murray Hill, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b22c269665b591caac3c25c) |
@@ -24,8 +26,6 @@
 | **NY Creates** | Photonics Engineering Intern | Albany, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2ead704eb7c84abdda8a1c) |
 | ↳ | Photonics Development Co-op | Albany, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b121939ceef8eadd2d730cc) |
 | **KLA** | Optical Engineer | Milpitas, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abd3ab4372c01f6cd71f087) |
-| **Captiveaire - Region 114 Western PA** | Photonic Test Coop | New York, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2083f18c0267a494464d4e) |
-| **Astranis Space Technologies** | Photonic Test Coop | New York, NY | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2083f18c0267a494464d4e) |
 | **Nokia** | Opto-Electronic Subsystems Intern | Murray Hill, NJ | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b10882e2359c0f0a54ecd5b) |
 | ↳ | Opto-Electronic Subsystems Intl. Co-op | Murray Hill, NJ | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1088672359c0f0a54ecd87) |
 | **Micron Technology** | Intern - ATE Process Engineer ID1 | Boise, ID | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2cee7d1ed0bb053506fc02) |
@@ -43,7 +43,6 @@
 | **Meta** | Research Scientist Intern, Optical Design and Fabrication (PhD) | Redmond, WA | Research | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b1b497e33da2cbc90ec715d) |
 | **MACOM** | Acoustic Wave Device Modeling and Design Intern | Lowell, MA | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6aba91afbe5f1e93251160ee) |
 | ↳ | Semiconductor Process Development Intern | Durham, NC | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6abbfea6d6acfd3dd29fb566) |
-| **AAF International (American Air Filter)** | Semiconductor Process Development Intern | Durham, NC | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b28361a6b78cb638370d88c) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | Santa Clara, CA | Research | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2559fc6b78cb6383704418) |
 | **Micron Technology** | Intern - ID1 ATE PI Engineer | Boise, ID | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6acd5e77002e496d4bef207d) |
 | **KLA** | Semiconductor Field Service Engineer | Rio Rancho, NM | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6ab5cca2634ec6aa7c0d13bd) |
@@ -53,10 +52,6 @@
 | ↳ | Internship - Optical Engineer (Co-op) | Wilton, CT | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6afe5a9ff170d82b3967366e) |
 | **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **K2 Space Corporation** | Optical Engineer | Los Angeles, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6ab2d1b330340229a322fecb) |
-| **Jacobs** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Infineon Technologies** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Daiichi Sankyo** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Braun Intertec Corporation** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **onsemi** | Semiconductor Device Engineering Intern | Scottsdale, AZ | Internship | 2026-12-16 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | Entry-level job | 2026-12-16 | [Apply](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply) |
 | **Nokia** | Opto-Electronic Integration Research Co-op | New Providence, NJ | Research | 2026-12-16 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824) |
@@ -103,7 +98,6 @@
 | **ASML** | Internship - Optical Engineer (Co-op) | Wilton Center, CT | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b181b2b75229156218a1151) |
 | **Quantinuum** | Metasurface Resonant Photonic Design Intern - 988 | Broomfield, CO | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa4ecd2930bff471a29c224) |
 | **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
-| **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6abe794e372c01f6cd723ba3) |
 | **L3Harris Technologies** | Specialist, Optical Engineer | Palm Bay, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1301518871bada0e27e70f) |
 | **University of Arizona** | Optical Engineer, Metrology (Steward Observatory) | Tucson, AZ | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11cc80a7230599b17dc7a6) |
@@ -114,11 +108,9 @@
 | ↳ | Systems Engineering Intern -MEMS | Dallas, TX | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1069e82359c0f0a54eb9f1) |
 | **SpaceX** | Mechanical Integration & Test Engineer, User Products (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad28e8283ada13a9da06846) |
 | **Nokia** | Opto-Electronic Subsystems Summer Intern | Murray Hill, NJ | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10882e2359c0f0a54ecd5b) |
-| **Micro Precision Calibration** | Mechanical Integration & Test Engineer, User Products (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad28e8283ada13a9da06846) |
 | **L3Harris Technologies** | Associate, Optical Engineer | Palm Bay, FL | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10870f9889c8801051b26f) |
 | **Diamond Foundry** | Device Engineering Intern | South SF; Stanford, CA | Internship | 2026-12-02 | [Apply](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) |
 | ↳ | Device Engineering Intern | Stanford, CA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1074314594df9bdec1dfd7) |
-| **Boeing** | Mechanical Integration & Test Engineer, User Products (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad28e8283ada13a9da06846) |
 | **Arrow Electronics** | Device Engineer | Benton Harbor, MI | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f688631395938f8c40ed8) |
 | **OpenLight** | Photonic Hardware Test Internship | Goleta, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ad0204078d51ae69ce09cee) |
 | **KLA** | Semiconductor Field Service Engineer | Boise, ID | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ab419d5d2f5fbd604be191a) |
@@ -188,9 +180,6 @@
 | ↳ | Electro-Optical Engineer - SP Active EO Engr, LG2, Quantum | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac928636355f8776ff17add) |
 | ↳ | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
 | ↳ | Electro-Optical Engineer Asc - E1 | Goleta, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aebbdd1f40efa43f4a1a4b1) |
-| **KLA** | Optical Engineer Intern | Milpitas, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abd1f37064da25272dfb6c8) |
-| **HUXWRX Safety Co.** | Electro-Optical Engineer - SP Active EO Engr, LG2, Quantum | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac928636355f8776ff17add) |
-| **Excel Campus Activities** | Electro-Optical Engineer - SP Active EO Engr, LG2, Quantum | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac928636355f8776ff17add) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) |
 | **Ayar Labs** | Intern, Si Photonics Validation Engineer | San Jose, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af75d16c7349029d7094f19) |
 | **RTX** | EO Optical Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af225628cbcfef4a59d99c4) |
@@ -280,13 +269,8 @@
 | **Intel** | Semiconductor Packaging Research Engineer | Phoenix, AZ | Research | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad1ccd0311ec4a1e77fa3d7) |
 | **GlobalFoundries** | Silicon Photonics Test Development Engineer | Essex Junction, VT | Entry-level job | 2026-10-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Silicon-Photonics-Test-Development-Engineer--2027-New-College-Graduate-_JR-2604257) |
 | **VertoTech** | Optical Engineering Intern (R20149) | New York, NY | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad0a18bc8ae22bb47ef7322) |
-| **Ramboll** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Prolific** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Pacific Gas and Electric Company** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **Meta** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **Lockheed Martin** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **Infleqtion** | Associate Laser Systems Engineer | Boulder, CO | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad104593d3a5aa909b37101) |
-| **Ahlstrom** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
 | **The Aerospace Corporation** | 2027 Photonics Device Characterization Undergraduate Intern | El Segundo, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acf2c5c4f3229123da3f124) |
 | **Analog Devices** | Associate Test Engineer - Product Development | Chandler, AZ | Entry-level job | 2026-10-13 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Product-Development_R265969) |
 | **Enervexa PowerLabs** | Optical Engineering Intern | New York, NY | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd4620ddd23cce28a118bb) |
@@ -313,10 +297,3 @@
 | **Spectrum** | 2027 Summer Intern: Mobile Device Engineer | Greenwood Village, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc1dd33217d1d13329d3a3) |
 | **MIT Lincoln Laboratory** | Optical Engineering Intern - Optical Specialist (Summer 2027) - Group 78 | Lexington, MA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc28d4d6acfd3dd29fc845) |
 | **Koch Engineered Solutions** | Application Engineer - Optoelectronics | Carlsbad, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc04bad6acfd3dd29fb8b7) |
-| **nLIGHT, Inc.** | Laser Engineer | Camas, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc19aa92b2612ef0f8ccee) |
-| **NXP Semiconductors** | Device Engineering Intern - Summer 2027 | Chandler, AZ | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e670ba7ba386c5d672016) |
-| ↳ | FAB Device Engineer Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a9e4e9727c94c3d5a1cc30c) |
-| **Molex** | Application Engineer - Optoelectronics | Carlsbad, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9bcc7220f52e62ae7365) |
-| **Lumos Infinitas USA inc** | Silicon Photonics Design Engineer | Irvine, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb1d2bd2914e9273eef9a5) |
-| **GlobalFoundries** | Device Engineer - ULP CMOS | Malta, NY | Entry-level job | 2026-09-27 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) |
-| **Battelle** | Photonic Engineering Co-Op (2027) | Columbus, OH | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aad5b0f6956574eac8b51bb) |

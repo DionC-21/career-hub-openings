@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/industrial/README.md) · [Certificates and courses](../learning/industrial/README.md)
 
-13 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-27.
+13 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-28.
 
 ## Society and career conferences
 

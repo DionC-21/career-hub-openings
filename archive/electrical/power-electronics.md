@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-59 postings from 90 to 180 days ago. Many of these have closed.
+55 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,3 @@
 | **Triton Systems, Inc.** | Electrical Engineer – Power Electronics, Ocean Products | Chelmsford, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4d7f384c6c9f7a619f800c) |
 | **Tesla** | Internship, Power Electronics Firmware Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45c6614f64ba41dcb4e354) |
 | **Penn State University** | Battery Systems Research and Development Engineer | Penn State University Park of America | Research | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a461fbf0dd56c76cc2f6459) |
-| **ABB** | Integrated Motor Drive SW Intern - Fall 2026 | Greenville, South Carolina of America | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a442224ef17a815538a3006) |
-| ↳ | Integrated Motor Drive Co-Op - Fall 2026 | Greenville, South Carolina of America | Internship | 2026-06-30 | [Apply](https://jobright.ai/jobs/info/6a442226105260150b720e7b) |
-| **Starcloud** | Power Electronics Engineer | Redmond, WA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a4226839dd7f954cafe9aa3) |
-| **Keysight Technologies** | R&D BS / MS Electrical Engineer Full Time Power Electronics Hardware Design - Budd Lake, NJ | Budd Lake,New Jersey,United States | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42dec46a9c2774b3fa7ae8) |

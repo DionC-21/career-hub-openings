@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a8ca8062f736c304f2a7110) |
+| **MechNova** | Vehicle Integration & Test Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20d5ee0b348be729dcb8) |
 | **Ford Motor Company** | Powertrain Digital Assembly Engineer | Dearborn, MI | Entry-level job | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab57a7b9d4843569fe49ecc) |
 | **Constellium** | Automotive Packaging Engineer Intern - FALL 2026 Job Details / constellium | Van Buren Township, Michigan | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab6a75ad85922de20ce5fc4) |
 | **Rivian** | Engineering Intern - Powertrain Testing | Tustin, CA | Internship | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab54429634ec6aa7c0cde30) |
@@ -68,5 +70,3 @@
 | **Harbinger** | Intern, Powertrain Manufacturing | Garden Grove, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2cbb55f1751b183c819b99) |
 | **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Test and Development Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46250707627158752a06c9) |
-| **PACCAR** | Mechanical Design Engineer - Chassis/Frame | Kirkland, WA | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42ecffff87fd527f9860fc) |
-| **Kenworth Truck Co.** | Mechanical Design Engineer - Chassis/Frame | Kirkland, WA, US, 98033 | Entry-level job | 2026-06-29 | [Apply](https://jobright.ai/jobs/info/6a42d8efff87fd527f985c89) |

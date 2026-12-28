@@ -2,12 +2,18 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-501 postings from the last 90 days, newest first. Updated 2026-12-26.
+461 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **UPS** | 2027 Industrial Engineering Summer Intern - Bayonne NJ | Bayonne, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2d5cbb1ed0bb053507122e) |
+| **Menasha Corporation** | Industrial Engineering Intern | Neenah, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b08bb8bc4b81ca059e78f) |
+| **Kalmar** | Intern, Industrial Engineer | Ottawa, Kansas | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab1bff7191d8c340dbdcba1) |
+| **HDR** | Industrial Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa186610ffb3d4fea6b5217) |
+| **Connors Group** | Industrial Engineer, Junior Consultant | United States | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
 | **Mitsubishi Electric Research Laboratories** | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA | Internship | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
 | **HDR** | Industrial Environmental Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1868b0ffb3d4fea6b522c) |
+| **Greenheck Group** | Industrial Engineer I | Bushnell, FL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13307e593d8542eff552a1) |
 | **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **Burlington Stores, Inc.** | Industrial Engineer | Redlands, CA 92374 | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3962c959a10d7230d2906) |
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Nashua, NH | Nashua, NH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afe2970f3e7976cc610ca0e) |
@@ -20,6 +26,7 @@
 | **Tactile Medical** | Industrial Engineer Intern | New Brighton, MN | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b108adf8ada6a6f3d8d8b40) |
 | **Sierra Space** | 2027 Summer Internship - Industrial Engineering | Louisville, Colorado | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b10b36c277b2b5c22f48e0a) |
 | **Hydromenta Systems** | Industrial Engineering Intern | Houston, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2d10fb7dc005e5d757422a) |
+| **Greenheck Group** | Industrial Engineer I | Tulsa Metropolitan Area | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1096c38ada6a6f3d8d91e7) |
 | **GXO Logistics, Inc.** | Industrial Engineer - 1st Shift | Chino, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b29737fb389ac6326acd480) |
 | **BAE Systems** | Industrial Engineering Intern III (Summer 2027) - Greenlawn, NY | Greenlawn, NY | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b08d4020bd5d5fe945f59c8) |
 | **Sundt Construction** | Heavy Industrial and Mining Intern - Engineer | AZ | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6abb21b57220f52e62aea9bb) |
@@ -84,7 +91,6 @@
 | **Analog Devices** | Associate Engineer, Industrial Engineering | Camas, WA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b046fa54c822a415e670c43) |
 | **Wagner International AG** | Industrial Engineer Intern | Plymouth, MN | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b209214a3e8a71b2c7e1280) |
 | **Quanta Manufacturing Fremont** | Industrial Engineer | Fremont, CA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b204dfdb60c288f0739c3ea) |
-| **Menasha Corporation** | Industrial Engineering Intern | Neenah, WI | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b1b08bb8bc4b81ca059e78f) |
 | **MSA - The Safety Company** | Industrial Engineering Co-Op Summer 2027 | Cranberry Township, PA | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20471422255db1d5b2ab66) |
 | **DHL Supply Chain** | Industrial Engineer | Lockbourne, OH | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6adfa1cf065c4e77efaf9cf9) |
 | ↳ | Industrial Engineer | Westerville, OH | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6adfa1d05dc7953215a4129d) |
@@ -146,16 +152,9 @@
 | **John Deere** | Part Time Student- Industrial Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1532ff762b44279960e443) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Salt Lake City, UT | Salt Lake City, UT | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ae0acc7de23f466ec8b7745) |
 | ↳ | 2027 Industrial Engineering Summer Intern - Portland, OR | Portland, OR | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a98650483fc63335763143b) |
-| ↳ | 2027 Industrial Engineering Summer Intern - Bayonne NJ | Bayonne, NJ | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a988b2411f73b6462c8f3cd) |
 | ↳ | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
 | ↳ | 2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA | Los Angeles, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a983944af954907d6572036) |
-| **Toyota Research Institute** | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
 | **TTM Technologies** | Mechanical / Industrial Engineering Internship 2027 | Farmingdale, NY | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa1fca43272060a8e3f3199) |
-| **Kalmar** | Intern, Industrial Engineer | Ottawa, Kansas | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab1bff7191d8c340dbdcba1) |
-| **HDR** | Industrial Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa186610ffb3d4fea6b5217) |
-| **Connors Group** | Industrial Engineer, Junior Consultant | United States | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
-| **Camping World** | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
-| **Greenheck Group** | Industrial Engineer I | Bushnell, FL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13307e593d8542eff552a1) |
 | **Federal Express Corporation** | Industrial Engineer Co-op (Summer 2027) | Moon, Pennsylvania | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12857d16fb26a9adf31777) |
 | **Ergon Asphalt & Emulsions, Inc.** | Russell Standard - Industrial Engineering Summer Internship | Valencia, Pennsylvania | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12167aceef8eadd2d72f26) |
 | **Broan-NuTone** | Industrial Engineer Intern | Hartford, Wisconsin | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6abd3acc372c01f6cd71f099) |
@@ -174,7 +173,6 @@
 | **Northrop Grumman** | 2027 Industrial Safety Engineering Intern (Spring) - Magna UT | Magna, UT | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10dc04a82eed946e8762fe) |
 | **Hermès** | Industrial Engineering Intern - (2027 Semester 1) - Generation H | Dayton, NJ | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b103fa82359c0f0a54e92e4) |
 | **Hanwha Philly Shipyard** | Industrial Engineering Internship-Summer 2027 | Philadelphia, PA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1083bf311724ec505fa3bd) |
-| **Greenheck Group** | Industrial Engineer I | Tulsa Metropolitan Area | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b1096c38ada6a6f3d8d91e7) |
 | **Aerosonic** | Industrial Engineer Intern | Clearwater, FL | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b108d0747161f4e18f5d0ac) |
 | **RTX** | Industrial Engineer I (Onsite) | Decorah, IA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0efa107e6652edfa94d712) |
 | **Meijer** | Labor Industrial Engineering Intern- Summer 2027 | Grand Rapids, MI | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f7630a82a4233599bb2f0) |
@@ -241,8 +239,6 @@
 | **RTX** | Industrial Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc5e317df9c4ceafeb995d) |
 | **Northrop Grumman** | 2027 Associate Industrial Engineer/Industrial Engineer | Melbourne, FL | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afe3fc9758942b6422b8cc4) |
 | **Continental** | Industrial Engineer | Mount Vernon, IL | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af1d3dd1aaffa49f737e236) |
-| **ByteDance** | 2027 Industrial Engineering Summer Intern - Portland, OR | Portland, OR | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6a98650483fc63335763143b) |
-| ↳ | 2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA | Los Angeles, CA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6a983944af954907d6572036) |
 | **Boise Cascade Company** | Industrial Engineer | Chester, SC | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6adfdbbf0a4cc7090f983f41) |
 | **RTX** | Industrial Engineer I (Onsite) | Camden, AR | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb5a2b7f9ead6668ea1312) |
 | ↳ | Industrial Engineer I (Onsite) | Wilson, NC | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afca11b2ac165125e4caeb2) |
@@ -257,12 +253,6 @@
 | **TRUMPF** | Industrial Engineering Internship | Farmington, CT | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af5ec578cc703bba47ae129) |
 | **Seneca Tank** | Industrial Engineering Intern | Des Moines, IA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7acd63ba46d7b6c168f5a) |
 | **Schneider Electric** | Summer 2027 Industrial Engineering Co-Op | Red Oak, Texas | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7470de3d8d612bf421c06) |
-| **SMP Engineering Inc** | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
-| ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
-| **Rinker Design Associates** | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
-| ↳ | Industrial Engineer | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
-| **RFA Engineering** | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
 | **Nexorant LLC** | Industrial Engineer | Arizona | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7531ec7349029d70946be) |
 | **Lowe's Companies, Inc.** | Industrial Engineer Intern – Undergrad Internship – Summer 2027 - Field | Mooresville, NC | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6adab61e3a69033df225b766) |
 | **Lockheed Martin** | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
@@ -271,21 +261,9 @@
 | ↳ | Industrial Engineer - E2 | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad67e233dc655658d8e69d5) |
 | ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
 | ↳ | Industrial Engineer Asc - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4f413cbd2ee75d155eb79) |
-| **Faith Group, LLC** | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
-| **Excel Campus Activities** | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
-| ↳ | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
 | **DHL Supply Chain** | Industrial Engineer | Citrus Park, AZ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af51c37cd7be4db20d8af69) |
 | **Connors Group** | Industrial Engineer, Junior Consultant *Sign-On Bonus* | United States | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
-| **BHE Compression Services** | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
-| **Arrow Child & Family Ministries** | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| **Acuren** | Industrial Engineer | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
-| ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
-| ↳ | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| **MTF Biologics** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
-| ↳ | Industrial Engineer - E2 | Bridgeport, CT | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6acff36f78d51ae69ce09103) |
 | **Lockheed Martin** | Industrial Engineer Asc - Early Career | Pinellas Park, FL | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae9eede2b0b1eb5805b4eef) |
-| **Lelch** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
-| ↳ | Industrial Engineer - E2 | Stratford, CT | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ace816e4391691a335ad167) |
 | **Applied Materials** | Summer 2027 Industrial Engineering Intern- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6a9b4ecf2cdc5958f53ebfaf) |
 | ↳ | Summer 2027 Industrial Engineer Intern- Master's (Santa Clara, CA) | Santa Clara, CA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ac9448c6355f8776ff183fe) |
 | **Daimler Truck North America** | Heavy Duty Engine Assembly Industrial Engineer Intern | Detroit, MI | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af3f8f9fee40b4fffbdd320) |
@@ -334,11 +312,8 @@
 | **Grimco, Inc.** | Industrial Engineering Internship | Akron, OH | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9b7dc73d24ab055c585e2) |
 | ↳ | Industrial Engineering Internship | Owensville, MO | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ae9b08543826864b0fba3b8) |
 | **FedEx** | Industrial/Mechanical Engineer Co-op (Spring 2027) | Miami, FL | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeb89a082f0ac077443ac3c) |
-| **ZF Group** | Industrial Engineer | West Union, IA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae9923c2b0b1eb5805b3742) |
 | **T-Mobile** | Summer 2027 Industrial Engineering Internship | Irving, TX | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae96f6632411b3e5a2e0af7) |
-| **Moog Inc.** | Industrial Engineer | West Union, IA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae9923c2b0b1eb5805b3742) |
 | **Knorr-Bremse Lisieux – Systèmes pour Véhicules Utilitaires** | Intern, Industrial Engineering Job Details / Knorr-Bremse | Warrensburg, MO | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae84ed403f4a1104b2531f3) |
-| **Hunter New England Local Health District** | Industrial Engineer | West Union, IA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae9923c2b0b1eb5805b3742) |
 | **GlobalFoundries** | Industrial Engineering Intern (Summer 2027) | Essex Junction, VT | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae973362b0b1eb5805b306a) |
 | **Edison International** | 2027 Summer Internship - Industrial Engineering (Chino) Job Details / Southern California Edison | Chino, CA | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8bed703f4a1104b255d5d) |
 | **FedEx** | Industrial Engineer Co-op (Summer 2027) | Moon Township, PA | Internship | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae8e677fb2cd420ace69f78) |
@@ -448,14 +423,9 @@
 | **RoboNexis** | Industrial Engineering Intern | Michigan | Internship | 2026-10-10 | [Apply](https://jobright.ai/jobs/info/6acb2bc2e7a1d9333210c666) |
 | **Vortexion Labs** | Industrial Engineering Intern | Michigan | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac90d3bc3a8af9c54a08d55) |
 | **VIAVI Solutions** | Industrial Engineer | Paeonian Springs, VA | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac91a6daf788e6ad3b59e3e) |
-| **Mortenson** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
-| **McElhanney** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
 | **Jabil** | Industrial Engineer Intern | San Jose, CA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac3fd510e027c0f3b3a88cc) |
 | **Hypertherm Associates** | Associate Industrial Engineer, Warehouse | Hanover, NH | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a59a02d63a8f619507c32a4) |
 | **Generac** | Industrial Engineering Intern - Summer 2027 | Waukesha, WI | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6aac47113e3ce93970c7caf0) |
-| **Ford Motor Company** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
-| **CBTS** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
-| **Association of American Railroads** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6a85b2754afae74a08340a89) |
 | **Toshiba International Corporation** | Motor Plant Industrial Engineering Intern | Houston, TX | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac7f77844d6e65604a054e8) |
 | **L3Harris Technologies** | Intern, Industrial Engineer | Waco, TX | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac793e30e573df8adc72fa6) |
 | **Hitachi Rail** | Intern - Industrial Engineering | Batesburg-Leesville, SC | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac82dfdfe8f33a85d4ff5ec) |
@@ -485,16 +455,10 @@
 | ↳ | Industrial Engineer Asc - Early Career | Grand Prairie, TX | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abee33a372c01f6cd7267dd) |
 | **Amway** | Industrial Engineering Intern, Summer 2027 (REQ#43458) | Ada, MI | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aa3c70f4238ea18d430e25e) |
 | **Aeravox Dynamics** | Industrial Engineering Intern | Texas City, TX | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac0a0d34ac55253f5d6959e) |
-| **Westward360** | Industrial Engineer | Archbald, PA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
-| ↳ | Industrial Engineer | Troy, AL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| **The Marvin Group** | Industrial Engineer | Archbald, PA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
 | **RTX** | Industrial Engineer I (Onsite) | Manchester, IA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab6de6f81e327c4bf20197c) |
 | **Pursuit Aerospace** | Industrial Engineer Co-Op For 2027 | Malden, MA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa193032f936e4a53dac969) |
 | **Innovative Defense Technologies (IDT)** | Industrial Security Facilities Intern - JobID-0319 | Arlington, VA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abec96d4ac55253f5d62d73) |
 | **Horizon Lane** | Industrial Engineering Intern | Austin, TX | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe391e0e027c0f3b398167) |
-| **ECS Group of Companies** | Industrial Engineering Intern (Summer 2027) | Tucson, AZ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abecd9b372c01f6cd725ecf) |
-| **Amazon** | Industrial Engineer | Troy, AL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| ↳ | Industrial Engineer | Archbald, PA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
 | **Textron Specialized Vehicles** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a97ebf872b96b1c436f1afb) |
 | **Textron** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a97eb2ad356304a026886d4) |
 | **Southwire Company** | Industrial Engineer Intern Job Details / Southwire Company LLC | Starkville, MS | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abccf31064da25272dfa946) |
@@ -503,7 +467,3 @@
 | **BAE Systems, Inc.** | Engineer I - Industrial Engineer | Westminster, CO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd8fc3372c01f6cd7213ff) |
 | **Textron Aviation** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a974380d13b4819f39e0409) |
 | **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
-| **Jensen Infrastructure** | Intern - Industrial Engineering | Fontana, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad2c27220f52e62ae8725) |
-| **Brixenta** | Industrial Engineering Intern | Michigan | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba63afd2914e9273eeb1c6) |
-| **Siemens** | Industrial Engineering Intern | Raleigh, NC | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a9c40f82c964816f65e90f1) |
-| **Blue Cross and Blue Shield of Kansas** | Industrial Engineer | Topeka, KS | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aa8738f2ed333b4ea5cf8ce) |

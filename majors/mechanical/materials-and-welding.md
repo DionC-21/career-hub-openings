@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-405 postings from the last 90 days, newest first. Updated 2026-12-26.
+393 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
+| **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
+| **ATI** | Summer 2027 Intern - Metallurgical R&D | Natrona Heights, PA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adba7d99e3e874dbfba10fe) |
 | **Westinghouse Electric Company** | Welding Engineer Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af822a186a9b19681af7c61) |
 | **Waupaca Foundry** | Metallurgist (Internship - Summer 2027) | Tell City, IN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12b970085aa0770a9352db) |
 | **Solid Power, Inc.** | Materials Engineer I | Thornton, CO | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6afe2a658cffea7c97c90f11) |
@@ -137,9 +140,7 @@
 | **CHEManager International** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b15a37eb9ba3f5e9530123e) |
 | **Mechvanta Engineering** | Materials Engineering Intern | Milwaukee, WI | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b140fde05340fd786c524d0) |
 | **KLA** | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Internship | 2026-12-05 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
-| **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
 | **Applied Materials** | 2027 Summer Additive Manufacturing Intern - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ae0e940829a3bada15f876f) |
-| **ATI** | Summer 2027 Intern - Metallurgical R&D | Natrona Heights, PA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adba7dc5dc7953215a33c99) |
 | **Waupaca Foundry** | Metallurgist (Internship - Summer 2027) | Marinette, Wisconsin | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12b27ccb4e76ecee640bd3) |
 | ↳ | Metallurgist (Internship - Summer 2027) | Waupaca, WI | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12b27cd9699dd7c0d9497f) |
 | **Ecotune** | Materials Science Intern | Irvine, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12dff78871bada0e27cef7) |
@@ -218,7 +219,6 @@
 | **Northrop Grumman** | 2027 Materials & Process Engineering Intern - Northridge CA | Northridge, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af72e673ba46d7b6c163e19) |
 | **BeamSphere** | Materials Engineering Intern | El Segundo, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8f04c5c0a9086f3614022) |
 | ↳ | Materials Engineering Interns | El Segundo, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af951971465de0d45f841e1) |
-| **ByteDance** | Next Generation Air Dominance Composite Manufacturing Engineer – Entry Level/Associate | Berkeley, Missouri | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af60f698cc703bba47af82f) |
 | **Barrick Mining Corporation** | Nevada Gold Mines 2027 Metallurgical/Chemical Engineering Co-op Program | Golconda, NV | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abd1e850e027c0f3b393757) |
 | **ST Engineering MRAS** | R&D Materials & Process (M&P) Engineer Job Details / STENA | Baltimore, MD | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6a60a973cf6cf477a0561b26) |
 | **Helion** | Materials Engineering Summer Intern | Everett, WA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6abc263c3217d1d13329d7f3) |
@@ -233,8 +233,6 @@
 | **L3Harris Technologies** | Associate, Materials & Processes Engineering | Orange, VA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6aba9d291acb8fc6f09c08f1) |
 | **Freeport-McMoRan** | Metallurgist I Job Details / Freeport McMoRan | Morenci, AZ | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6ae9dc4443826864b0fbb02c) |
 | **Arconic** | Metallurgical Engineer Intern- Davenport Works | Bettendorf, IA | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6aa02c80a2266b538d22e86b) |
-| **Tampa General Hospital** | SLS Materials Scientist - June 2027 Grads | Somerville, MA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6abc38f73217d1d13329de47) |
-| **KLA** | SLS Materials Scientist - June 2027 Grads | Somerville, MA | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6abc38f73217d1d13329de47) |
 | **Boehringer Ingelheim** | Biorelevant Testing and Predictive Modeling, Material and Analytical Sciences Co-Op Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af18b8528dd2893a99e1c9b) |
 | **Winchester Ammunition** | Winchester Industrial/Mechanical/Metallurgical Process Engineer Co-Op - Spring 2027 | Independence, MO | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6a9b38569c24314c35f98635) |
 | **Olin** | Winchester Industrial/Mechanical/Metallurgical Process Engineer Co-Op - Spring 2027 | Independence, MO | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6aadbff03dbb1f8967cef638) |
@@ -337,7 +335,6 @@
 | **Lockheed Martin** | Materials Engineer Asc - E1 Early Career | Courtland, AL | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ac761a1b4b8d8fc2b43ee70) |
 | **Corning Incorporated** | Intern, Materials and Mechanics - Summer 2027 | Corning, NY | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adad6be5dc7953215a2f50d) |
 | **RTX** | Materials Engineering Lab Co-Op (Spring/Summer 2027) | Cedar Rapids, IA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad784b554bbabbab06ff316) |
-| **ORION** | Spring 2027 - IEF - Materials and Processes Engineering College Associate Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9610a54bbabbab070f1f2) |
 | **North Carolina Department of Agriculture and Consumer Services** | Construction and Materials Engineering Intern | Ames, IA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad8f6c639284cd5242820b7) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Materials and Process Engineering (NDT) College Intern Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9615c39284cd524286b70) |
 | ↳ | Spring 2027 - IEF - Materials and Processes Engineering College Associate Job Details / Gulfstream Aerospace Corporation | Savannah, GA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9610a54bbabbab070f1f2) |
@@ -358,12 +355,9 @@
 | **Revora Materials** | Materials Science and Engineering Intern | Tappan, NY | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfb1b178d51ae69ce0780d) |
 | **RTX** | Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite) | East Hartford, CT | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfb343c0dd9da253cf409c) |
 | **Philips** | Co-op - Material Scientist - New Kensington, PA - January-June 2027 | New Kensington, Pennsylvania | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a9591874c22023a0793462d) |
-| **PAE** | Materials Engineering Co-Op | Chaska, MN | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa38fec4238ea18d430c949) |
 | **MANTECH** | Corrosion Systems Analyst | Portsmouth, VA | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ab31eb11e4847ddae9184dc) |
 | **Freeport-McMoRan** | Metallurgist I | Morenci, AZ | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6acfedf778d51ae69ce08fa0) |
 | **Freeform** | Materials Engineering Intern (Summer 2027) | Hawthorne, CA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6a863469cc81eb647e9f21ff) |
-| **Eurofins** | Materials Engineering Co-Op | Chaska, MN | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa38fec4238ea18d430c949) |
-| **Argonne National Laboratory** | Materials Engineering Co-Op | Chaska, MN | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa38fec4238ea18d430c949) |
 | **Terracon** | Materials Engineering Intern 2027 | Saint Paul, MN | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ab6b92f9d4843569fe4f156) |
 | **RTX** | Chemistry/Materials Engineer 1 (Onsite) | Fairfield, CA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acfc10e78d51ae69ce07d24) |
 | **Kunin** | Summer Intern - Metallurgy and Chemistry | Chattanooga, TN | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ace4f05bb78de94580d54f8) |
@@ -405,9 +399,3 @@
 | **State of South Dakota** | Intern - Materials and Surfacing Engineering (Summer) | Pierre, SD | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc26e63217d1d13329d867) |
 | **GE Vernova** | Materials Engineer - Nondestructive Evaluation (NDE) | Greenville, SC | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc1c043217d1d13329d2ee) |
 | **FAMU National Alumni Association** | 2026-2027 Facilities Engineering Material Engineering Intern | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f2d5c3c457517cc417d) |
-| **Western Midstream** | Corrosion Prevention - Intern | The Woodlands, TX | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abad499d2914e9273eed908) |
-| **Schweitzer Engineering Laboratories (SEL)** | Welding Engineer | Pullman, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbf0513217d1d13329bf70) |
-| **RTX** | Materials Engineering Lab Co-Op (Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba8aa0be5f1e9325115f2a) |
-| **Framatome North America** | Early Careers Materials Engineer I (Richland) | Richland, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba9779d2914e9273eec18e) |
-| ↳ | Early Careers Materials Engineer I (Lynchburg) | Lynchburg, VA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aba97621acb8fc6f09c05ed) |
-| **Raytheon** | Engineer I: Engineering Development Program - Materials & Processes Engineering and Mechanical Disciplines (Onsite) | East Hartford, CT | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6aba9bcfd2914e9273eec3dc) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-162 postings from the last 90 days, newest first. Updated 2026-12-26.
+155 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
+| **Five Rings** | Summer Intern 2027 - Quantitative Trader | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a5677f2e9b77f668bd6385f) |
+| **Brevan Howard** | 2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York | New York, NY | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af63e938cc703bba47b13da) |
 | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0f85695f38f8f66eaa1998) |
 | **Nokia** | Quantum Information Research Intern | Murray Hill, NJ | Research | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1a8b024bab701e690c701d) |
 | ↳ | Quantum Optics and RF Hardware Intern | Murray Hill, NJ | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b25a7836b78cb6383706f35) |
@@ -60,10 +63,8 @@
 | **Booz Allen Hamilton** | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | Research | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6af354ec80020ca3a897493d) |
 | **Keyrock** | DeFi Quantitative Research Intern - Digital Assets Market Making | London, UK; Brussels, Belgium | Research | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) |
 | **ICE** | Summer Internship Program 2027 - Quantitative Engineer Intern | Atlanta, GA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6adbc327c5c64fa3d9cb10a3) |
-| **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
 | **Advanced Electric Systems** | Quanta Services Internship(s) -Engineering / Summer 2027 | Houston, TX | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6ab46f620e0ae54eeea487cf) |
 | **Teza Technologies** | Quantitative Research Intern | London, UK; Austin, TX; Yerevan, Armenia | Research | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
-| **Brevan Howard** | 2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York | New York, NY | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af63e938cc703bba47b13da) |
 | **IBM** | Quantum Infrastructure Intern 2027 - Platform Automation | Yorktown Heights, NY | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad64c6852aa6152bb693825) |
 | **Sygaldry Technologies** | Quantum Hardware Intern | Ann Arbor, MI | Internship | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 | ↳ | Quantum Hardware Summer 2027 Internship Program | Ann Arbor, MI | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b104f336aaa284d4e200afc) |
@@ -125,9 +126,7 @@
 | **Johnson & Johnson Innovative Medicine** | TDS Digital Ops & Strat Intern | Malvern, PA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfec409e3e874dbfbb1a63) |
 | **WorldQuant** | Quantitative Developer | Old Greenwich, CT | Entry-level job | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6ab8fd5662bb1fbd451e0041) |
 | **Point72** | Quantitative Developer | New York, NY | Entry-level job | 2026-10-25 | [Apply](https://jobright.ai/jobs/info/6aaa870c76707040fb080db4) |
-| **Lincoln Electric** | Summer Internship Program 2027 - Quantitative Engineer Intern | Atlanta, GA | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbc327c5c64fa3d9cb10a3) |
 | **Intercontinental Exchange** | Quantitative Engineer Intern | Atlanta, GA | Internship | 2026-10-23 | [Apply](https://ice.jibeapply.com/jobs/14053?icims=1) |
-| **ASML** | Summer Internship Program 2027 - Quantitative Engineer Intern | Atlanta, GA | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adbc327c5c64fa3d9cb10a3) |
 | **Graham Capital Management, L.P.** | Quantitative Trading and Research Operations Developer | Rowayton, CT | Research | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ac6a2f14ac55253f5d7b4d5) |
 | ↳ | Trading Technology Software Developer | Rowayton, CT | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad8f6d854bbabbab070a79d) |
 | **Graham Capital Management** | Trading Technology Software Developer | Norwalk, CT | Entry-level job | 2026-10-21 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005) |
@@ -162,9 +161,3 @@
 | **Booz Allen Hamilton** | University - Summer 2027 - Quantum Research Intern | Washington, DC | Research | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab452380e0ae54eeea47f3e) |
 | **Alta Genetics** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abeaa11d9621c5b28390952) |
 | **Quantinuum** | Quantum Compiler Intern - 992 | Broomfield, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6aa4231a8275e3a21175f187) |
-| **Wolverine Trading** | Quantitative Developer - Options Market Making | Chicago, IL | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6aa843fd2ed333b4ea5ce55f) |
-| **IBM** | Quantum Information Software Intern 2027 | San Jose, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abadb751acb8fc6f09c1f56) |
-| **Five Rings** | Summer Intern 2027 - Quantitative Researcher (PhD) | New York, NY | Research | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a567bb6efb06a45240d60f2) |
-| **QuEra Computing** | Quantum Error Correction Research Intern | Boston, MA | Research | 2026-09-27 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435899008) |
-| **IMC Trading** | Graduate Quantitative Trader | Chicago, IL | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a4556fa3dbab558e29a0f32) |
-| **Booz Allen Hamilton** | University, Quantum Research Professional | Washington, DC | Research | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad47c1acb8fc6f09c1cbe) |
