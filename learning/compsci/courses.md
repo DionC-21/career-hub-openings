@@ -1505,7 +1505,7 @@
 | [UCLA Stats 102C Introduction to Monte Carlo Methods fall 2023, by Miles Chen](https://www.youtube.com/playlist?list=PLIygTcviGPKDv0fZ7RxMGPuaa1Yqx_bzh) | YouTube | Free |  |  |
 | [UCLA Stats 200B Theoretical Statistics winter 2024, by Arash Amini](https://www.youtube.com/playlist?list=PLN_qg0-2-0SwfzKyD47bMBmwJnKeezZCW) | YouTube | Free |  |  |
 | [UCLA Stats 200C High-dimensional Statistics spring 2022, by Arash Amini](https://www.youtube.com/playlist?list=PLN_qg0-2-0SzyrvojbW4UZQjVG1CnBFMd) | YouTube | Free |  |  |
-| [UCLA Stats 203 Large Sample Theory fall 2021, by Jingyi Jessica Li](https://www.youtube.com/playlist?list=PLAYxx7zX5F1P5GG-9U8eJPL_MIsl1_8Zh) | YouTube | Free |  |  |
+| [UCLA Stats 203 Large Sample Theory spring 2025, by Jingyi Jessica Li](https://www.youtube.com/playlist?list=PLAYxx7zX5F1P5_ulJk5yUi3TEdWFSkTpb) | YouTube | Free |  |  |
 | [UCSD Math 280 Probability Theory and Stochastic Processes, by Todd Kemp](https://mathweb.ucsd.edu/~tkemp/ProbabilityTube/) | mathweb.ucsd.edu | Free |  |  |
 | [Undergraduate Probability with Professor Roman Vershynin](https://www.math.uci.edu/~rvershyn/teaching/ugp/ugp.html) | math.uci.edu | Free |  |  |
 | [University of Wisconsin-Madison ECE/CS/ME 532 Matrix Methods in Machine Learning fall 2017, by Laurent Lessard](https://laurentlessard.com/teaching/532-matrix-methods/) | laurentlessard.com | Free |  |  |

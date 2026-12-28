@@ -3,39 +3,39 @@
  "majors": {
   "Mechanical": {
    "kept": 1147,
-   "found": 4681
+   "found": 4688
   },
   "Biomedical": {
-   "kept": 87,
-   "found": 87
+   "kept": 88,
+   "found": 88
   },
   "Chemical": {
-   "kept": 513,
-   "found": 513
+   "kept": 514,
+   "found": 514
   },
   "Civil": {
    "kept": 1086,
-   "found": 4176
+   "found": 4180
   },
   "Computer": {
    "kept": 1235,
-   "found": 8690
+   "found": 8696
   },
   "Computer Science": {
    "kept": 1235,
-   "found": 7456
+   "found": 7459
   },
   "Electrical": {
    "kept": 1148,
-   "found": 3305
+   "found": 3315
   },
   "Environmental": {
-   "kept": 1096,
-   "found": 1548
+   "kept": 1097,
+   "found": 1551
   },
   "Industrial": {
    "kept": 1101,
-   "found": 3311
+   "found": 3312
   }
  }
 }
