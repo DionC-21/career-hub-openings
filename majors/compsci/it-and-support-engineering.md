@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,353 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,354 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710) |
 | **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f) |
+| **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | **UMS - United Medical Systems** | IT System Support Engineer | Bloomington, MN | Entry-level job | 2026-12-27 ~7:32 PM | [Apply](https://jobright.ai/jobs/info/6b112f707b95ec2d6bf97bb9) |
 | **Stoke Space** | Manufacturing Systems Analyst - Boltline | Kent, Washington | Entry-level job | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1e0080c556152b409249c8) |
 | **Vast** | Integration Engineer, Avionics Test | Long Beach, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6b21c4251622c669628fe461) |

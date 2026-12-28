@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-754 postings from the last 90 days, newest first. Updated 2026-12-28.
+755 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CareSource** | Workforce Analytics Intern | Dayton, OH; United States | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | Internship | 2026-12-27 7:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
 | **RouteOne** | Business Intelligence Intern | Farmington Hills, MI | Internship | 2026-12-27 6:51 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
 | **Plymouth Rock Assurance** | Data Science Intern | Boston, MA | Internship | 2026-12-27 6:06 PM | [Apply](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) |

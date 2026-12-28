@@ -9,7 +9,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 | [Chemical engineering](majors/chemical/README.md) | 1,949 | 195 | 1,157 |
 | [Civil engineering](majors/civil/README.md) | 8,028 | 1,145 | 6,080 |
 | [Computer engineering](majors/computer/README.md) | 3,461 | 490 | 1,834 |
-| [Computer science](majors/compsci/README.md) | 11,478 | 2,457 | 11,896 |
+| [Computer science](majors/compsci/README.md) | 11,480 | 2,459 | 11,896 |
 | [Electrical engineering](majors/electrical/README.md) | 6,121 | 879 | 5,548 |
 | [Environmental engineering](majors/environmental/README.md) | 3,575 | 441 | 2,141 |
 | [Industrial engineering](majors/industrial/README.md) | 5,452 | 935 | 6,967 |
@@ -98,11 +98,11 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Software engineering](majors/compsci/software-engineering.md) (1,500)
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
 - [Security](majors/compsci/security.md) (1,491)
-- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,353)
+- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,354)
 - [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,201)
 - [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (954)
 - [Systems and low-level](majors/compsci/systems-and-low-level.md) (720)
-- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (754)
+- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (755)
 - [Data engineering](majors/compsci/data-engineering.md) (572)
 - [Software (Simplify category)](majors/compsci/software-simplify-category.md) (768)
 - [QA and test automation](majors/compsci/qa-and-test-automation.md) (420)
