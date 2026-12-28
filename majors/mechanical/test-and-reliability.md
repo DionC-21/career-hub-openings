@@ -6,7 +6,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RTX** | Avionics Test Engineering -Systems Engineer Intern (Onsite) | Cedar Rapids, Iowa | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ac1a7cd0e027c0f3b3a2fb8) |
 | **Shield** | Structures / Mechanical Test Co-op - January 2027 Co-op | Dallas, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afa63d41465de0d45f86183) |
+| **Lockheed Martin** | Reliability Engineer - E2 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b036be8f8aac3fb5bbe4512) |
 | **Vast** | Build Reliability Engineer (Machine Shop) | Long Beach, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a4bedaf6189f64e437f05fd) |
 | **MACOM** | Reliability Engineering Intern | Lowell, MA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) |
 | **Koch** | Reliability Engineer Intern | Enid, OK | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a86040c74e02153f1459df0) |
@@ -83,7 +85,6 @@
 | **Michael Foods** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b186abb6e492f1d10aa9338) |
 | **Lockheed Martin** | Mechanical Test Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16f475de7588c096cae02c) |
 | **Tesla** | Internship, Reliability Engineer, Cell Engineering (Summer 2027) | Sparks, NV | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b16f29a0e5f00f17d0693b6) |
-| **RTX** | Avionics Test Engineering -Systems Engineer Intern (Onsite) | Cedar Rapids, Iowa | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ac1a7cd0e027c0f3b3a2fb8) |
 | **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Andover, MA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
 | ↳ | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20096) | Andover, MA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b173d59846376c5e53ca010) |
 | ↳ | 2027 Summer Reliability Engineering Co-op (R20164) | Rochester, NY | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b173d4bde7588c096cb1666) |
@@ -118,7 +119,6 @@
 | **Raytheon** | Systems Reliability Engineer 1 | Goleta, CA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6accf4bbe7a1d9333210f33d) |
 | **Delek US** | Reliability Engineering Intern | Krotz Springs, LA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6af861f8cb5a5d4a77fcbc15) |
 | **Northrop Grumman** | 2027 Associate Systems Test Engineer / Systems Test Engineer - Roy UT | Roy, UT | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b03a6966300701fae1ae2d6) |
-| **Lockheed Martin** | Reliability Engineer - E2 | Orlando, FL | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b036be8f8aac3fb5bbe4512) |
 | **Tesla** | Internship, Reliability Test Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b0389e76300701fae1ad5e4) |
 | ↳ | Internship, Compliance Test Engineer, Energy Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00f5daaf6fea8c089b5b68) |
 | **Members 1st Federal Credit Union** | Systems Reliability Engineer | Enola, PA | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b005aed3a9a0230ab0268ba) |

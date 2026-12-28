@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,545 postings from 90 to 180 days ago. Many of these have closed.
+2,546 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ADESA** | Quality Assurance Coordinator | Belton, MO | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeba20ca0b134121d99cb68) |
 | **ACL Digital** | Quality Assurance Specialist | Norwell, MA | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeb9c88f40efa43f4a192c4) |
 | **ZF Group** | Quality & Warranty Intern | Greater Lansing, Michigan | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea2e6d4f991d64376cb7c4) |
 | **Topco Associates LLC** | Quality Assurance Specialist (Supplier Management) | Itasca, IL | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea91d0440b469a1c0af106) |

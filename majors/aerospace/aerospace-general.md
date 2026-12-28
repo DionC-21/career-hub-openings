@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
+| **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
 | **General Atomics** | Intern - Aerospace/ Aeronautical Engineering | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b0a0ccfb80cc2b409d86961) |
 | **Consolidated Precision Products Corp** | Aerospace Non-Destructive Testing (UT & FPI) (Chittenango, NY) | Chittenango, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2f62034eb7c84abdda96b3) |
 | **SpaceX** | Aerospace Software Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af5fe3c323c531f31e2ea90) |
@@ -28,7 +29,6 @@
 | **Honeywell Aerospace** | Mechanical, Aeronautical Engineering Full-Time Employee - Recent Grad 2027 | United States | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6a95fac7cabc9f6703e1b56f) |
 | ↳ | Mechanical, Aeronautical Engineering Full-Time Employee - Recent Grad 2027 (U.S. Person required) | United States | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6a95fac3f28891320e85f643) |
 | **Airspace** | Operations Specialist I, Aerospace & Defense (US) | United States | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b1387e994d171c12f0e2507) |
-| **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
 | **M4 Engineering, Inc.** | Aerospace Engineering Internship – Shakopee, MN | Shakopee, MN | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22f80693b485be543434e7) |
 | **GE Aerospace** | GE Aerospace Research - Mechanical Components and Systems Internship, 2027 | Niskayuna, NY | Research | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b229f77714c4b0694cec951) |
 | ↳ | GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship | Niskayuna, NY | Research | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22d932a6f00505d4e63344) |

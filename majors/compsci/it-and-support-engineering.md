@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,352 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,353 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f) |
 | **Vast** | Integration Engineer, Fluid Systems Test | Long Beach, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af2902616c956f235783e0a) |
 | ↳ | Integration Engineer, Avionics Test | Long Beach, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21c4251622c669628fe461) |
 | **UMS - United Medical Systems** | IT System Support Engineer | Bloomington, MN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b112f707b95ec2d6bf97bb9) |

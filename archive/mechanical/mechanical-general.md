@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Legence** | Mechanical Engineer Intern/Co-op Spring 2027 - Energy Solutions | Fairfax, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ae037210a4cc7090f986275) |
+| **Koch** | Georgia-Pacific Mechanical Engineering Intern, Fort Smith, AR (Summer 2027) | Fort Smith, AR | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ae50513d45dc30fb7d348d7) |
+| **King Technology, Inc.** | Mechanical Engineering Intern | Minnetonka, MN | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff7f6f6f4ca73dfeb451c9) |
 | **Intramotev** | Associate Mechanical Engineer | St. Louis, MO | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aa3f95a422289703bd6475d) |
 | **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
 | **Honeywell Technologies** | Mechanical Engineering - Summer 2027 Intern | United States | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6a8e09d225fc4e7ae3dbf6c5) |
@@ -3003,6 +3006,3 @@
 | **dbHMS** | Entry Level Mechanical Engineer | Chicago, IL | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a5710b4e9b77f668bd66964) |
 | **Zipline** | Mechanical Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a68e73e5d01972698ee5306) |
 | **Zachry Group** | Mechanical I - Intern Nuclear | Stonington, CT | Internship | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a5c68163ac7627fe900a6e8) |
-| **WSP in the U.S.** | Movable Bridge Mechanical Engineer | Lawrenceville, NJ | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a68f88b05bae84301b59a9d) |
-| **WSP** | Movable Bridge Mechanical Engineer | Lawrenceville, NJ | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a6909d4b22f1b56a602a514) |
-| ↳ | Early Professional, Mechanical Engineering | Boston, MA | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a6a8cad16c69119640feff7) |

@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
+| ↳ | Materials Engineer Asc - E1 | Sunnyvale, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2953558c05d77f412704c3) |
+| ↳ | Materials Engineer Asc - Early Career | Littleton, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2b94deb9c5ea21ace0842c) |
 | **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
 | **ATI** | Summer 2027 Intern - Metallurgical R&D | Natrona Heights, PA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adba7d99e3e874dbfba10fe) |
@@ -22,7 +25,6 @@
 | **Liebherr USA** | Welding Engineer | Newport News, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6afa6769f015f35e7418f446) |
 | **Starpath** | Chemical / Materials Engineer – Space Solar | Carson, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a7bb2c9b933773d16be8ec9) |
 | **SpaceX** | Additive Manufacturing Engineer (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aac270795c707f49dfefc56) |
-| **Lockheed Martin** | Materials Engineer Asc - Early Career | Littleton, CO | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2b94deb9c5ea21ace0842c) |
 | **Intertek** | 2027 Construction Materials and Geotechnical Engineering Interns | Waukesha, WI | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af378b810c7aed77861ab4a) |
 | **Consolidated Precision Products Corp** | Metallurgy Engineering Internship at CPP - Summer 2027 (Chittenango, NY) | Chittenango, NY | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2cd30ea09435ffa5774065) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
@@ -40,13 +42,11 @@
 | **Tesla** | Analytical Laboratory Engineer, Solar Materials & Chemicals | Lathrop, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ae349fa9450e2fd07cc1f) |
 | **Sealing Devices Inc.** | Intern - Materials & Specifications - Summer 2027 | Lancaster, NY | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2a8fdb0f76006e96e0adee) |
 | **Rocket Lab** | Additive Manufacturing Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6aa1e7ca3272060a8e3f2b74) |
-| **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
 | **General Motors** | 2027 Summer Intern – Manufacturing Metallurgist | Toledo, OH | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ad4c42c400b47be4a380e) |
 | **CMC** | Metallurgical Engineering Intern Job Details / CMC | Durant, OK | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ae03b90afa188b0bcefad) |
 | ↳ | Metallurgical Engineering Intern | Durant, OK 74701 | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2acd37fa9450e2fd07bf16) |
 | **BWXT** | Welding Engineer 1 | Mt Vernon, Indiana | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b295700095adb918529083f) |
 | **Precision Castpart** | Metallurgy Intern (Co-Op) | California, IN | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29aa926b78cb638371394a) |
-| **Lockheed Martin** | Materials Engineer Asc - E1 | Sunnyvale, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2953558c05d77f412704c3) |
 | **General Atomics Aeronautical Systems** | Intern - Materials and Process Engineer | Poway, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29ce868c05d77f41274a96) |
 | **General Atomics** | Intern - Materials and Process Engineer | Poway, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b04e15a2d88b678f117a605) |
 | **Westinghouse Electric Company** | Materials Engineer 1 | Pittsburgh, PA | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b0b40844f5bb7ef3fe16e79) |

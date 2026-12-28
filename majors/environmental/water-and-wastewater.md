@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
+| ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b10140e0e58d1ef57a3f0ec) |
 | **Sundt Construction** | Water/Wastewater Intern - Engineer | AZ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf68746a8cabdc1ff5cef) |
 | **Michael Baker International** | Civil Associate I, Water Resources | Dearborn, MI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a95acd4c8763a3a87ffb440) |
 | ↳ | Civil Design Associate, Water/Wastewater | Moon Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adb87d40a4cc7090f973569) |
@@ -24,8 +26,6 @@
 | **GFT** | Wastewater Treatment Process Designer | Denver, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abed1e1064da25272e03307) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Stormwater (Summer 2027) | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0e21fa2266b538d2327af) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Montgomery, AL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fedd876ff64cd1eb49b53) |
-| **HDR** | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
-| ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b101fd99889c880105169c5) |
 | **DOWL** | Water and Wastewater Internship - Summer 2027 | Reno, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa409bdf7baf881567cce81) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Elko, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3e0a2c1928370a285b025) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa42d36f3aa936e2cdb01ad) |

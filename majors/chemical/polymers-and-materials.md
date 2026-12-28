@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Photolithography/Thin Film Coating Manufacturing Engineer/ Entry-Level | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a82bdf79b859b227766ada5) |
 | **SpaceX** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
 | **CACI International Inc** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2c2c087906d2159fe4969b) |
 | **B. Braun Medical Inc. (US)** | B Braun CA Intern - Plastic Engineering (Summer 2027) | Irvine, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2bffedb9c5ea21ace0a482) |
@@ -35,7 +36,6 @@
 | **General Motors** | 2027 Summer Intern - Research and Development - Aftertreatment Catalysis | Warren, MI | Research | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6ae4b5db77c09cb3bd4adebe) |
 | **National Laboratory of the Rockies** | Graduate Intern – Agentic AI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts | Golden, CO | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ae227bc05a39c3e2c7172e9) |
 | **The AZEK Company** | R&D Intern, Polymer Composite Formulation & Processing | Wilmington, OH | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af78f3fd0eefb7d11b8dc9d) |
-| **Lockheed Martin** | Photolithography/Thin Film Coating Manufacturing Engineer/ Entry-Level | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a82bdf79b859b227766ada5) |
 | **Metivo — a Part of BASF Group** | Coating Shift Engineer Job Details / BASF Catalysts | Huntsville, AL | Entry-level job | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af268f21116f6f0a076905f) |
 | **Corning Incorporated** | New Grad Polymer Engineer - Summer / Fall 2027 Start Date Job Details / Corning | Corning, NY | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aeb676da0b134121d99a525) |
 | **SprintRay Inc.** | Engineering Intern – Materials & Resin Development | Huntington Beach, CA | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae413d3fb2cd420ace561e4) |

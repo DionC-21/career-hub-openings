@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BETA TECHNOLOGIES** | Manufacturing & Production Internships - Summer 2027 | South Burlington, VT | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ad5c262b0d1ea25e9f792d6) |
 | **Applied Composites** | Manufacturing Engineer 1 | Los Alamitos, CA | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae91b3503f4a1104b259d19) |
 | **Akkodis Group Nordics** | Manufacturing Engineering Intern | North Branford, CT | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8ecb303f4a1104b257c46) |
 | **AeroNex Systems** | Manufacturing Engineering Intern | Boston, MA | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae8eb91777c336eb6d6797e) |
@@ -357,7 +358,6 @@
 | **First Solar** | Intern- Manufacturing Engineering - Integration (Spring 2027) | Walbridge, OH | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad220b4c4290cef141287c7) |
 | **Cretex Medical Component and Device Technologies** | Manufacturing Engineer Intern - Summer 2027 - rms Company | Coon Rapids, MN | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a9b0a8d1388387060596521) |
 | **Avynera Studios** | Manufacturing Intern | Colorado | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad240285290d4375c451798) |
-| **Astranis Space Technologies** | Propulsion Manufacturing Intern (Summer 2027) | San Francisco, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6aadcd030ebc8fb2313eb847) |
 | **ZOLL Medical Corporation** | Manufacturing Engineering Co-Op | Chelmsford, MA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ab43c4955e9168cf5ea5377) |
 | **TRUMPF** | CNC Programming Intern | Farmington, CT | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6a96df6cf5337b2cf731e591) |
 | **Rivian** | Material Handling Analyst, NPI | Tustin, CA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad14e7aae21edea94fd5380) |

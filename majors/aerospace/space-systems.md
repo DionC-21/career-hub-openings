@@ -7,6 +7,8 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
+| **Lockheed Martin** | Satellite Mission Engr Asc - E1 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d5) |
+| ↳ | Satellite Mission Engr Asc - E1 | Grand Forks, ND | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac445ced9621c5b283a0bb4) |
 | **Icarus** | Payload Integration Engineer | El Segundo, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af79ef93ba46d7b6c168b6d) |
 | **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
 | ↳ | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
@@ -181,9 +183,7 @@
 | **Boeing** | Optical Systems Engineer (Entry Level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb636c317abe715a264247) |
 | **The Aerospace Corporation** | 2027 Space Debris and Satellite Disposal Analyst | Chantilly, VA | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6a9f08f0352f093fc756d6ff) |
 | **Saronic Technologies** | Mission Operations Engineer (Program) | Virginia Beach, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7576fe3d8d612bf422637) |
-| **Lockheed Martin** | Satellite Mission Engr Asc - E1 | Huntsville, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d5) |
-| ↳ | Satellite Mission Engr Asc - E1 | Grand Forks, ND | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac445ced9621c5b283a0bb4) |
-| ↳ | Satellite Mission Engineer - Early Career | Fort Belvoir, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aea75c64f991d64376ce2c3) |
+| **Lockheed Martin** | Satellite Mission Engineer - Early Career | Fort Belvoir, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aea75c64f991d64376ce2c3) |
 | ↳ | Satellite Mission Engr - Early Career | White Sands Missile Range, NM | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6697a323c531f31e32a24) |
 | **Howmet Aerospace** | Launch Engineering Intern | Del Rio, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1dd00ef23570cae246993) |
 | **SpaceX** | Mission Integration Engineer, Special Programs | Hawthorne, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aa165e5ef23570cae243a3a) |

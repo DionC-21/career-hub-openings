@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | ITS / Traffic Designer / EIT | Vienna, VA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6a6065c3cf6cf477a0560cc8) |
 | **WSP in the U.S.** | Transportation Planning Intern - Spring 2027 | Los Angeles, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada7e1054bbabbab0716f62) |
 | ↳ | Traffic Engineering Intern- Summer 2027 | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae22b6005a39c3e2c717712) |
 | ↳ | Transportation Planning Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af5d89779862a378dcee17a) |
@@ -25,7 +26,6 @@
 | ↳ | Roadway Intern | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa4d05f930bff471a29bb4c) |
 | ↳ | Transportation Engineering Intern/Co-Op (Highways/Roadways)- Raleigh | Raleigh, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd73f20e027c0f3b395b86) |
 | ↳ | Transportation Engineering Intern/Co-Op (Hydraulics) | Raleigh, NC | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abe73148ff3fb9b3bc73b65) |
-| ↳ | ITS / Traffic Designer / EIT | Vienna, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abf5eab064da25272e04e61) |
 | ↳ | Civil/Highway Designer/EIT | New York, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af79283d0eefb7d11b8e1dc) |
 | **Farnsworth Group, Inc.** | Civil Engineering Associate – Transportation – Entry-Level | Peoria, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adcbb315dc7953215a37c7a) |
 | ↳ | Civil Engineering Associate – Transportation – Entry-Level | Effingham, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af86c1d42ae65e2c8f3d2a1) |

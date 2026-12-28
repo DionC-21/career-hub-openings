@@ -8,6 +8,13 @@
 | --- | --- | --- | --- | --- | --- |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Bayonne NJ | Bayonne, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2d5cbb1ed0bb053507122e) |
 | **Menasha Corporation** | Industrial Engineering Intern | Neenah, WI | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b08bb8bc4b81ca059e78f) |
+| **Lockheed Martin** | Industrial Engineer | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
+| ↳ | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b45e4b94611ab83c22a) |
+| ↳ | Industrial Engineer | Archbald, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
+| ↳ | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
+| ↳ | Industrial Engineer - E2 | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ace816e4391691a335ad167) |
+| ↳ | Industrial Engineer - E2 | Bridgeport, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6acff36f78d51ae69ce09103) |
+| ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
 | **Kalmar** | Intern, Industrial Engineer | Ottawa, Kansas | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab1bff7191d8c340dbdcba1) |
 | **HDR** | Industrial Wastewater Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa186610ffb3d4fea6b5217) |
 | **Connors Group** | Industrial Engineer, Junior Consultant | United States | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
@@ -123,9 +130,6 @@
 | **Precision Custom Components, LLC** | Industrial Engineer | York, PA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6aa824b4a77a53f5a1577946) |
 | **OPmobility** | VIE Toledo - Injection Industrial Engineer Job Details / OP Mobility | Toledo, OH | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ae1bb03eb7e8f715a6077b6) |
 | **Nissan Motor Corporation** | Industrial Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ae0ef015a5afc94bd2c8e14) |
-| **Lockheed Martin** | Industrial Engineer - E2 | Ocala, FL | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ad63b43e4b94611ab83c224) |
-| ↳ | Industrial Engineer - E2 | Stratford, CT | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ace816e4391691a335ad167) |
-| ↳ | Industrial Engineer - E2 | Bridgeport, CT | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6acff36f78d51ae69ce09103) |
 | **Intel** | Industrial Engineer | Hillsboro, OR | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a02198efeb8502719b623) |
 | **Imerys** | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA | Internship | 2026-12-09 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361) |
 | ↳ | Industrial Engineering Intern | Marble Hill, GA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0d3704b7a4c0cd6a235b) |
@@ -255,11 +259,7 @@
 | **Schneider Electric** | Summer 2027 Industrial Engineering Co-Op | Red Oak, Texas | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7470de3d8d612bf421c06) |
 | **Nexorant LLC** | Industrial Engineer | Arizona | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7531ec7349029d70946be) |
 | **Lowe's Companies, Inc.** | Industrial Engineer Intern – Undergrad Internship – Summer 2027 - Field | Mooresville, NC | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6adab61e3a69033df225b766) |
-| **Lockheed Martin** | Industrial Engineer | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab2bdc030340229a322f743) |
-| ↳ | Industrial Engineer | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abd6d1fd9621c5b2838c219) |
-| ↳ | Industrial Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6dad3372c01f6cd73f6c0) |
-| ↳ | Industrial Engineer - E2 | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad67e233dc655658d8e69d5) |
-| ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
+| **Lockheed Martin** | Industrial Engineer - E2 | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad67e233dc655658d8e69d5) |
 | ↳ | Industrial Engineer Asc - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4f413cbd2ee75d155eb79) |
 | **DHL Supply Chain** | Industrial Engineer | Citrus Park, AZ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af51c37cd7be4db20d8af69) |
 | **Connors Group** | Industrial Engineer, Junior Consultant *Sign-On Bonus* | United States | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |

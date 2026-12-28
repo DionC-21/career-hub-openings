@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-721 postings from the last 90 days, newest first. Updated 2026-12-28.
+720 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61) |
 | **Samsung Semiconductor** | Intern, SSD Firmware Development | San Jose, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af75ef7e3d8d612bf422c00) |
+| **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41) |
 | **Intuitive Machines** | Simulation Software Engineer | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad64c903dc655658d8e4483) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
 | ↳ | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b112b4754b2ba99e32ce734) |
@@ -304,7 +305,6 @@
 | ↳ | Summer 2027 - Embedded Software Engineering Internship | Melbourne, FL | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6af1ed4362fb9f5fcd891d58) |
 | **BAE Systems** | Embedded Software Engineer I | Maple Grove, MN | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f592b3537ca63765f6c90) |
 | **ASML** | Firmware Engineer Intern | San Jose, CA | Internship | 2026-12-01 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) |
-| **Trimble** | Firmware Engineer Intern | Dayton, OH | Internship | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 | **Tesla** | Internship, Embedded Systems Software Engineer, SI Platforms (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b078233c4f040f478a43d87) |
 | **Space Dynamics Laboratory** | Embedded Software Engineer | North Logan, UT | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0de0e9c5b0bc482623f896) |
 | **Peraton** | Mission Systems Software & Edge Computing Intern – Norman, OK | Oklahoma City, OK | Internship | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e) |
@@ -423,7 +423,6 @@
 | **Samsung** | Compiler Engineer Intern | San Jose, CA | Internship | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
 | ↳ | SSD Firmware Development Intern | San Jose, CA | Internship | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
 | **Lockheed Martin** | Embedded Software Engineer Intern - Summer 2027 | Huntsville, AL | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aea67fcfc85f3a3943337c9) |
-| ↳ | LRASM Embedded Software Engineer | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41) |
 | **Hemlock Semiconductor** | Manufacturing Systems Software Developer Intern | Hemlock, MI | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7b0fcd0eefb7d11b8ef88) |
 | **Cisco** | Software Engineer Compiler I (Full Time) – United States | Austin, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af72d4a41166cab756489e3) |
 | **Aurora** | Embedded Software Engineer Intern — Lidar | Bozeman, MT | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af77058e3d8d612bf4235eb) |

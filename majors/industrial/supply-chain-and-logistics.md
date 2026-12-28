@@ -10,6 +10,7 @@
 | **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30e3b2253dbcd7bb024583) |
 | **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1bccd0ffb3d4fea6b6be5) |
 | ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1c057500b01124c77ec18) |
+| **Lockheed Martin** | Supply Chain Intern | Englewood, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2a96a42c400b47be4a160a) |
 | **IBM** | SAP Supply Chain Intern 2027 | Baton Rouge, Louisiana | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a9e2d6875edfa11b471070e) |
 | **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
 | **Corevanta Labs** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30fdd24eb7c84abddab4f0) |
@@ -62,7 +63,6 @@
 | **PACCAR** | Material Planning/Material Handling/MSS Intern | Chillicothe, OH | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6af7df4534e2d29dcb751d38) |
 | **Office Depot** | Temporary Supply Planning Clerk | Deming, NM | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6af4dcb11b2c5dcbbcd64dd3) |
 | **MillerKnoll** | IT Application Analyst Intern - Manufacturing and Logistics | Zeeland, MI | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2bfc138933287d37336ba8) |
-| **Lockheed Martin** | Supply Chain Intern | Englewood, CO | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2a96a42c400b47be4a160a) |
 | **Lightmatter** | Supply Chain Internship - Summer 2027 | Mountain View, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6af4fe92cbd2ee75d155efd0) |
 | **Henderson Building Solutions** | Electrical Designer I (Business Logistics) | Las Vegas, NV | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0f0473bfbd3c7230fb5513) |
 | **HDR** | Transportation Intern - Summer 2027 | Cincinnati, OH | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0def9f621caf01dbda0006) |

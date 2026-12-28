@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent** | 2027 Summer Internship - Construction, Field Based | Ashland, VA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad8979f39284cd52427f053) |
 | **RoboNexis** | Civil & Construction Engineer Intern | Florida | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad905aa39284cd524282f8d) |
 | **Ralph L. Wadsworth Construction** | Project Engineer Internship- Heavy Civil | Salt Lake City, UT | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6aa079fba2266b538d230afd) |
 | **Quanta Services, Inc.** | Construction Management Intern | Beaumont, TX | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad923d754bbabbab070d10f) |
@@ -208,7 +209,6 @@
 | **MWH** | Construction-Focused Intern | Post Falls, ID | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac69064064da25272e1b186) |
 | **Kiewit** | Field/Office Engineer Internship - Northern California District (Summer 2027) | San Jose, CA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac656d4372c01f6cd73ca1d) |
 | **Heatherwood Construction Company** | Commercial Construction Intern | Bonita Springs, FL | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac65d0c0e027c0f3b3b20bd) |
-| **HII** | CONSTRUCTION ENGINEER SKILLBRIDGEINTERN Job Details / Huntington Ingalls | Newport News, VA | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac60cefd9621c5b283a758e) |
 | **Fortress OS** | Elmington Construction - Summer Internship | Nashville, TN | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac6cccbd9621c5b283aaec4) |
 | **Engineering & Construction Innovations, Inc. (ECI)** | Project Engineer - Heavy Civil Construction (Dams, Tunnels, Underground) | Minot, ND | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a6a271419d76667a2abdeae) |
 | **DN** | Construction Management Intern | Irving, TX | Internship | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6a8ca4571d96e6541c8c21cd) |

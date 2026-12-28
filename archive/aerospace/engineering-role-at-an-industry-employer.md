@@ -8,7 +8,26 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Scout Space** | Systems Engineering Intern | Reston, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff1a0fb88323bd981bb732) |
+| **Lockheed Martin** | Signal Processing Engineer Early Career | Manassas, VA | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff52071c42ea8f6b9ff6b4) |
+| ↳ | Test Engineer Intern | Littleton, CO | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff91621126e09fee09168b) |
+| **L3Harris Technologies** | Manufacturing Engineering Intern | Camden, AR | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5c69b88323bd981be255) |
+| ↳ | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
+| **Impulse Space** | Test Automation Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aee2b28e0c9de7b05f8b5db) |
+| ↳ | EMC Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aa4b96aa77a53f5a156dc3b) |
+| **Honeywell Aerospace** | Semiconductor Engineer Intern | United States | Internship | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
+| ↳ | Embedded Engineer Intern | United States | Internship | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843) |
+| **Dynamic Aviation** | Mechanical Engineer | Bridgewater, VA | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b0102420ae14188d58c2f84) |
+| **Butler Aerospace & Defense** | Drafting Engineer - Intern | Phoenix, AZ | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00a806d1fe3bc162e3da16) |
+| **Blue Origin** | ASIC Engineer - Early Career | Greater Seattle Area | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6af876a186a9b19681afa0c9) |
+| **BAE Systems** | Entry Level Systems Engineer | Hill Air Force Base, UT | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6ae40cd5eab1f96730979218) |
+| **Auria Space** | Jr-Mid Systems Engineer - Sentinel | Colorado Springs, CO | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aedea795c81f621d310f5d3) |
+| **Anduril Industries** | Winter 2027 Mechanical Engineer Co-op | Ashville, OH | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aa991a609ae03adcacddcec) |
+| **ADC Aerospace** | Manufacturing Engineer Intern | Buena Park, CA | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b0105b30ae14188d58c311a) |
+| **United Launch Alliance (ULA)** | Electrical Engineer 1 | Centennial, CO | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afa56de9501ee9620160506) |
+| **The Aerospace Corporation** | 2027 Electrical Characterization Graduate Intern | El Segundo, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6affba69b47661ae4a62ed2f) |
+| **SpaceX** | Mechanical Design Engineer (Starship Components) | Hawthorne, CA | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6a3c37f1882f121f56a33da2) |
+| **Scout Space** | Computer Vision (AI/ML) Engineering Intern | Reston, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff10edc1c02a9acd8082c1) |
+| ↳ | Systems Engineering Intern | Reston, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff1a0fb88323bd981bb732) |
 | ↳ | Mechanical Engineering Intern | Reston, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff19c372b9be368528e44a) |
 | ↳ | Embedded Firmware Engineering Intern | Reston, VA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff1812aea17e3f50ead15c) |
 | **Rolls-Royce** | Integrated Control Systems Engineer (Product Security) | Indianapolis, IN | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b0090c389d8ca1e849574cc) |
@@ -148,7 +167,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | 2027 Associate Systems Modeling Sim Engineer - Dulles VA | Dulles, VA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afc9d0afed10357f942fd8c) |
 | **Lockheed Martin** | Service Life Analysis Engineer Intern | Marietta, GA | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afcb421d163750294925baa) |
 | ↳ | Quality Engineer - College Student Internship | Fort Worth, TX | Internship | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afd3930661724f2a358c421) |
-| ↳ | Test Engineer Asc - E1 | Ocala, FL | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af5efe38cc703bba47ae396) |
 | ↳ | Systems Engineer Associate - Early Career | King of Prussia, PA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6af3aadd80020ca3a89784e1) |
 | ↳ | Systems Integration/Test Engineer Associate - Early Career | King of Prussia, PA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afba2dbbe8589f0b74bfd8e) |
 | ↳ | Manufacturing Engineer - E2 | Lufkin, TX | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6a995d488a8b765bc55f2aa2) |
@@ -276,27 +294,17 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineer (Configuration Management) - Intern | Fort Worth, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af669a4323c531f31e32a2c) |
 | ↳ | Hardware Engineering Intern | Moorestown, NJ | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb7ecea0b134121d99b56c) |
 | ↳ | Manufacturing Engineer Asc. | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a85d6d12f4f0014cae2649f) |
-| ↳ | Database Engineer - Entry Level | Annapolis Junction, MD | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a82bfbb9b859b227766ae0e) |
 | ↳ | System Integration & Test Engineer 1 | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac4443c372c01f6cd735122) |
-| ↳ | Mechanical/Packaging Engineer | Cape Canaveral, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae218ed6679108488c476a4) |
-| ↳ | Photolithography/Thin Film Coating Manufacturing Engineer/ Entry-Level | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a82bdf79b859b227766ada5) |
 | ↳ | Manufacturing Engineer/Weekend Shift | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a833b1c2dbaf907b076750e) |
-| ↳ | Test Engineer - Andover, MA | Andover, MA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad6b31167bec1d0d9c716e2) |
-| ↳ | Manufacturing Robotics Engineer Associate | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b72e4b94611ab83c24a) |
 | ↳ | Systems Engineer | Colorado Springs, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a8dd7ac581f2d7bfdfe9784) |
 | ↳ | Manufacturing Engineer - Second Shift | Chelmsford, Massachusetts | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a8e616fe3efd719bf57d1ab) |
-| ↳ | Early/Mid-Career Systems Administrator - International Programs | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a8f5b233ac3a34f92d80e30) |
 | ↳ | Engineering Aide(Electro-Mechanical) - Entry Level Hourly | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a9654424c22023a07938e80) |
 | ↳ | Quality Engineer - 1st Shift | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa035435b2d5633ef3bcea8) |
 | ↳ | ElectroMechanical Design Engineer (Harness Design) | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1b77eef23570cae245c34) |
 | ↳ | Electro Mechanical Engineer- E2 | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abea37d4ac55253f5d61af7) |
 | ↳ | Quality Engineer Associate - Early Career | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4f43e3a9a26aee70a21bf) |
-| ↳ | Manufacturing Engineer - Early Professional - Level 2 | Moorestown, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aaab783f6bd9d2d17c18e90) |
 | ↳ | Manufacturing Engineer Associate - Second Shift | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aac2543636cddf7396f272c) |
-| ↳ | Manufacturing Engineer Associate | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aac2539636cddf7396f2726) |
 | ↳ | Test Engineer Associate - Early Career | Owego, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aea3663fc85f3a39433174b) |
-| ↳ | Manufacturing Engineer - 1st | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab53438b3db59402d0fb4d7) |
-| ↳ | Manufacturing Engineer - Weekend Shift | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abe6674372c01f6cd723431) |
 | ↳ | Systems Engineer (Combat Systems Integration & Test) - Early Career | Moorestown, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4b4771b2c5dcbbcd63774) |
 | ↳ | Test Engineer Asc - E1 | Oldsmar, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac6a2950e027c0f3b3b38e8) |
 | ↳ | Electro Mechanical Engineer - E2 | Grand Prairie, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ada72aa4c3adc437ceccf18) |
@@ -306,7 +314,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Thermal Engineer - E2 | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ade5a119e3e874dbfba86d6) |
 | ↳ | JASSM Production: Electrical Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae11bcdde23f466ec8bc5b8) |
 | ↳ | Manufacturing Engineer - Entry Level | Manassas, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae21909de23f466ec8c2925) |
-| ↳ | RF Calibration Test Engineer | Grand Prairie, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae3a86077c09cb3bd4a7dea) |
 | ↳ | Reliability Engineer Associate | Grand Prairie, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae39cb477c09cb3bd4a7855) |
 | ↳ | Electronics Engineer Asc - Early Career | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae463c8d7424a2a828e60f4) |
 | ↳ | ASIC & FPGA Design Engineer | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae93ab932411b3e5a2df952) |
@@ -332,17 +339,14 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Asc Member Engineering Stf- Early Career | Mount Laurel, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aece3643a3fa7f03ea8a0c8) |
 | ↳ | Manufacturing Engineer Associate - Early Career | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af36ddc80020ca3a8975966) |
 | ↳ | Design Support Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb7e8cf40efa43f4a18011) |
-| ↳ | Chapter Next Returnship - Electrical Design/ Manufacturing Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa08b4fa2266b538d231051) |
 | ↳ | Manufacturing Engineer Associate | Chelmsford, Massachusetts | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa86316930bff471a2a70da) |
 | ↳ | Systems Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af1eac0905985ccaa406a79) |
 | ↳ | Systems Engineer Asc - Early Career | Boulder, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aece2fd3967d67f635a095e) |
 | ↳ | Systems Engineer - EMI/EMC | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af3aaa64ac248020e8d3b8b) |
 | ↳ | Dev Sec Engineering Asc - Early Career | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af268511aaffa49f7384646) |
-| ↳ | Electrical Engineer Asc - E1 | Kings Bay, GA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb406ea0b134121d998c91) |
 | ↳ | Hardware Engineer - Mechanical Engineer (Early Career) | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aebbddfa0b134121d99d9ec) |
 | ↳ | Control Law Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb7eea765815f7d7461016) |
 | ↳ | Radio Frequency Engineer Asc - Entry Level | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af224ba0cb834dad93244ff) |
-| ↳ | Skunk Works Manufacturing Engineer Associate Level 1 | Palmdale, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab43b4a64816213f2d97ff1) |
 | ↳ | Digital Hardware Engineer - Early Career | Moorestown, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aebbdf5a0b134121d99d9fe) |
 | ↳ | Mechanical Engineer (Analysis) - Early Career | Owego, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af6699180054650a5e7ec34) |
 | ↳ | Systems Integration/Test Engineer Asc - E1 | Sunnyvale, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af5efe9a4a5218a07e81875) |
@@ -353,7 +357,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineer Junior - MBSE Top Secret | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a8f5b4b309e5f224870baea) |
 | ↳ | Network Infrastructure Engineer - Intern | Moorestown, NJ | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4b4802278454e18c37b57) |
 | ↳ | Computer Engineer - Intern | Liverpool, New York | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af62f78323c531f31e30cb6) |
-| ↳ | Test Engineer Associate | Huntsville, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1e2e72f936e4a53dae9ca) |
 | ↳ | Dev Sec Engineering - Early Career | Herndon, VA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae8fb92a2a252e21942ba5d) |
 | ↳ | Linux Infrastructure Engineer - Early Career | Moorestown, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af2249c62fb9f5fcd8950c8) |
 | **Howmet Aerospace** | Automation / Program Engineering Intern | Del Rio, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1dc7f500b01124c77f661) |
@@ -394,7 +397,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Engineering Intern | Mount Laurel, NJ | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae3d73fc3139b475b5b0a54) |
 | ↳ | Engineering Intern | Lexington, KY | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aea68104f991d64376cdcc9) |
 | ↳ | Service Life Engineer - Intern | Fort Worth, TX | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aeb7f0cf40efa43f4a180a5) |
-| ↳ | Project Engineering - Intern | King of Prussia, PA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af32f5cf6053e296fc79f30) |
 | ↳ | Systems Engineer (Simulation and Training) - Intern | Mount Laurel, NJ | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ae39cf2d7424a2a828e16a2) |
 | ↳ | College Student - Quality Engineer Intern - Dallas Texas | Grand Prairie, TX | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af47664cbd2ee75d1559fef) |
 | ↳ | Manufacturing Engineer - 1st Shift | Camden, AR | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6aa457e78275e3a21175ffe1) |
@@ -3006,5 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Northrop Grumman** | Sentinel - Associate Mechanical Engineer/Mechanical Engineer - 18472 | Roy, UT | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a42e7be6faf756060968735) |
 | **General Dynamics** | Junior Systems Engineer (cleared) | Dedham, MA | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a70bf9a357dfc6ff2b3abeb) |
 | **Raytheon** | 2026 Fulltime - Raytheon FPGA Electrical Engineer I | Huntsville, AL | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a886f72cde3717f9e9b531b) |
-| ↳ | Raytheon 2026 EO Optical Systems Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a6c6952acb0a61f9dbc5a16) |
-| ↳ | Tooling Design Engineer I | Goleta, CA | Entry-level job | 2026-08-21 | [Apply](https://jobright.ai/jobs/info/6a88c15c25fc4e7ae3db23ae) |

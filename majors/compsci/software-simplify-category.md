@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-765 postings from the last 90 days, newest first. Updated 2026-12-28.
+767 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Trellix** | Undergraduate Intern - Technical | Aylesbury, UK | Internship | 2026-12-28 | [Apply](https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038190) |
 | **Milwaukee Bucks** | Research and Insights Intern | Milwaukee, WI | Research | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
+| **Ball** | Sustainability Engineer Intern | Westminster, CO | Internship | 2026-12-28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | **Stats Perform** | Soccer In-Ground Correspondent | Stranraer, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5074/application?c=statsperformacademy) |
 | ↳ | Soccer In-Ground Correspondent | Dalbeattie, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5349/application?c=statsperformacademy) |
 | ↳ | Soccer In-Ground Correspondent | Wrexham, UK | Entry-level job | 2026-12-27 | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5394/application?c=statsperformacademy) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-291 postings from the last 90 days, newest first. Updated 2026-12-28.
+293 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Eaton** | Co-op: Continuous Improvement | Sherman, TX | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6af79826e3d8d612bf4253a2) |
+| **Applied Technical Services, LLC** | Summer Internship - Continuous Process Improvement / Quality Assurance (58868) | Marietta, GA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b32225c241a73c892d47467) |
 | **Menasha Corporation** | Continuous Improvement Intern | Lakeville, MN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b08b61cfd1407e7fdfde5) |
 | **Eaton** | Continuous Improvement Engineer | Richmond, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa027f05b2d5633ef3bcad2) |
 | **The Hershey Company** | Future Opportunities Continuous Improvement Intern (Spring 2027) | Memphis, TN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af85fc934e2d29dcb75497d) |

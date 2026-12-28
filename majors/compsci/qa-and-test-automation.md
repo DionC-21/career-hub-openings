@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-419 postings from the last 90 days, newest first. Updated 2026-12-28.
+420 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Grocery Outlet** | RFC QA Clerk (Auditor) | Middletown, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aadade23d96632d741af500) |
 | ↳ | RFC QA Clerk (Auditor) | Mountville, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac596a14ac55253f5d77582) |
+| **EchoStar Corporation** | Test Automation Engineer | Englewood, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b27752f095adb918528ba10) |
 | **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
 | **Mission Technologies, a division of HII** | Software Test Engineer, Associate (Engineer Software Quality 1) - 29972 | Columbia, Maryland | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af861c2cb5a5d4a77fcbbc3) |
 | **Copart** | SDET Intern | Dallas, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada5472e4b94611ab85b556) |

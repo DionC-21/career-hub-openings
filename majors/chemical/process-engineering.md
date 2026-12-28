@@ -6,10 +6,13 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Graphic Packaging International** | Process Engineer | Macon, GA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6af3f2efe841cc0145ad6807) |
+| ↳ | Process Engineer | Texarkana, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b2b18f9fa9450e2fd07e495) |
 | **Tate & Lyle** | Process Engineer - McIntosh, AL, Register you Interest | McIntosh, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a5d2094c8e3a473cb8b38df) |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
 | ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
 | **Mondelēz International** | Manufacturing Intern– Process Engineering | East Hanover, New Jersey | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a96df63d13b4819f39dd663) |
+| **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
 | **ATI** | Summer 2027 Intern - Process Engineer (Coil Product) | Vandergrift, PA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad11a08a4f99fef81941da0) |
 | ↳ | Summer 2027 Intern - Process Engineer (Melt) | Lockport, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adba7dd46a8cabdc1ff40e5) |
 | **Waupaca Foundry** | Process Engineer (Internship - Summer 2027) | Tell City, IN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12b971ceef8eadd2d75cc8) |
@@ -35,8 +38,6 @@
 | **Regeneron** | Process Development Associate | Tarrytown, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2e7c672b2cc6cccfe74328) |
 | **Hikma Pharmaceuticals** | Intern -Process & Combination Products | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b10144a9889c880105166d3) |
 | ↳ | Intern -Process & Combination Products Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1c63312e69ff207dfbb783) |
-| **Graphic Packaging International** | Process Engineer | Macon, GA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af3f2efe841cc0145ad6807) |
-| ↳ | Process Engineer | Texarkana, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2b18f9fa9450e2fd07e495) |
 | **Captiveaire - Region 114 Western PA** | Plant Process Engineer | Bedford, PA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2eca1176ff64cd1eb4849d) |
 | **Arcadis** | Industrial Wastewater Process Engineer | Houston, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6acf74c5c0dd9da253cf293b) |
 | ↳ | Industrial Wastewater Process Engineer | Raleigh, NC | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad0f51c256e49282e6512a0) |
@@ -78,7 +79,6 @@
 | **Schreiber Foods** | Process Engineer Intern (Summer 2027) | Shippensburg, PA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0dc73e4ecd54c2a7ecab50) |
 | **Rivian** | Process Engineer, Paint | Normal, IL | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2a517f1f2f54c02d5f4f95) |
 | **Micron Technology** | Process Engineer Intern - VMEC | Manassas, VA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2963a1095adb91852910c2) |
-| **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
 | **LJC** | Process Design Intern | St. Louis, MO | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2af62b2c400b47be4a48b3) |
 | **Endo** | Process Engineer | Hobart, New York | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0dd4014ecd54c2a7ecb2c8) |
 | **Charter Steel** | Process Engineer Intern | Woodstock, IL | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ab09b2c400b47be4a234e) |

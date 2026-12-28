@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Langan Engineering & Environmental Services** | Staff Civil Engineer - Hydraulics and Hydrology | Chicago, IL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b171b550e5f00f17d06b4a9) |
+| **HDR** | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
+| ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b10140e0e58d1ef57a3f0ec) |
 | **Sundt Construction** | Water/Wastewater Intern - Engineer | AZ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbf68746a8cabdc1ff5cef) |
 | **Michael Baker International** | Civil Associate I, Water Resources | Dearborn, MI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a95acd4c8763a3a87ffb440) |
 | ↳ | Civil Design Associate, Water/Wastewater | Moon Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adb87d40a4cc7090f973569) |
@@ -26,8 +29,6 @@
 | **Apex Companies** | Landscape Technician (Stormwater) | Ashland, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/69fb87c887a4820e6da88aa1) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Stormwater (Summer 2027) | San Antonio, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa0e21fa2266b538d2327af) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Montgomery, AL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fedd876ff64cd1eb49b53) |
-| **HDR** | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
-| ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b101fd99889c880105169c5) |
 | **DOWL** | Water and Wastewater Internship - Summer 2027 | Reno, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa409bdf7baf881567cce81) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Elko, NV | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa3e0a2c1928370a285b025) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Billings, MT | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa42d36f3aa936e2cdb01ad) |
@@ -101,7 +102,6 @@
 | **STV** | Water Wastewater Engineering Specialist | Austin, TX | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0da64739539c788e6da9a6) |
 | **Mott MacDonald** | Water Engineering Internship - 2027 Job Details / Mott MacDonald | Pittsburgh, PA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6af7eeaf42ae65e2c8f3a5ad) |
 | **McMillen** | Civil Engineering Intern – Water Resources | Boise, ID | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ab5ac0f76006e96e0be3e) |
-| **Langan Engineering & Environmental Services** | Staff Civil Engineer - Hydraulics and Hydrology | Chicago, IL | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b171b550e5f00f17d06b4a9) |
 | **Jacobs** | Water Engineering Intern – Summer 2027 | Kansas City, MO | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6ab793efba1c25652c612384) |
 | ↳ | Water Engineering Intern – Summer 2027 | Cincinnati, OH | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6adfdc6a9a8c91d5c358a128) |
 | ↳ | Water Engineering Intern – Summer 2027 | Morristown, NJ | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6af209651116f6f0a07649bc) |

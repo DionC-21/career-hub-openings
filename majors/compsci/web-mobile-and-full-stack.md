@@ -9,6 +9,7 @@
 | **State Street** | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2c131ec59bb841665fb362) |
 | **SpaceX** | Full Stack Software Engineer (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af920d65c0a9086f3614611) |
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30f12ca1c613142a3b4d44) |
+| **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8) |
 | **ByteDance** | Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1aa6a033da2cbc90ec20ca) |
 | ↳ | Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30cf4d241a73c892d45e38) |
 | **Venmo** | Software Engineer, Backend Python | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b13675d77e3753873e1e584) |
@@ -246,7 +247,6 @@
 | **Venmo** | Software Engineer - Android | New York, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727) |
 | **True Anomaly** | Software Engineer I, Full Stack (New Grad) | Denver, CO | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6a8e13bc25fc4e7ae3dbf976) |
 | **Oakwood PMS** | UI/UX Engineer Intern – Front-End Design | United States | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1afceae958dcd034886752) |
-| **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8) |
 | **IDEMIA** | Full Stack Software Engineer Intern | Eden Prairie, MN | Internship | 2026-12-10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | **Gauss Management Research & Engineering (GMRE Inc.)** | Web Application Developer Intern | South Ogden, UT | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b00a11cfd1407e7fdfaee) |
 | **Ford Motor Company** | Full Stack Software Engineer | Dearborn, MI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b171931846376c5e53c8418) |

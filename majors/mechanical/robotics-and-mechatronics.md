@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Manufacturing Robotics Engineer Associate | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b72e4b94611ab83c24a) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
@@ -242,8 +243,7 @@
 | **Volkswagen Financial Services** | Mechatronics Engineering Fellowship (6-12 months) | Belmont, CA | Research | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7e75ec7349029d7099237) |
 | **TRUMPF** | Smart Factory Robotics & Operations Intern | Farmington, CT | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abeaf100e027c0f3b39a284) |
 | **Maven Robotics** | Robotics AI Research Engineer - CoRL | Santa Clara, CA | Research | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7944f41166cab7564d3b8) |
-| **Lockheed Martin** | Manufacturing Robotics Engineer Associate | Camden, AR | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad63b72e4b94611ab83c24a) |
-| ↳ | Engineering Aide(Electro-Mechanical) - Entry Level Hourly | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a9654424c22023a07938e80) |
+| **Lockheed Martin** | Engineering Aide(Electro-Mechanical) - Entry Level Hourly | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a9654424c22023a07938e80) |
 | ↳ | ElectroMechanical Design Engineer (Harness Design) | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1b77eef23570cae245c34) |
 | **CNH** | Robotics Intern | New Holland, PA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa184d32f936e4a53dac0c1) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) |

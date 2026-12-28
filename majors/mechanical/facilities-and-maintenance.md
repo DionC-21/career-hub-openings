@@ -6,18 +6,18 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hydromenta Systems** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b322c942b2cc6cccfe784f7) |
+| **Emerson** | Early Career Field Service Engineer, Power & Water Solutions | Cranberry Township, PA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aa3d5ac8275e3a21175d5e2) |
+| ↳ | Early Career Field Service Engineer, Power & Water Solutions | Pittsburgh, PA 15146 | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aa3db14f3aa936e2cdae3f5) |
 | **Thermo Fisher Scientific** | LCMS Field Service Engineer 1 | Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aeca135a9ea762a040907c8) |
 | **Solar Turbines** | 2027 - Entry Level Field Service Engineer | San Diego, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a94e99b360363009919a558) |
 | **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd857d064da25272dfe289) |
 | **Hitachi Energy** | Field Service Engineer - AIS | Mount Pleasant, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a84aaff58ded76ad8fe8ad1) |
-| **Emerson** | Early Career Field Service Engineer, Power & Water Solutions | Cranberry Township, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3d5ac8275e3a21175d5e2) |
-| ↳ | Early Career Field Service Engineer, Power & Water Solutions | Pittsburgh, PA 15146 | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3db14f3aa936e2cdae3f5) |
 | **Analog Devices** | Associate Equipment Engineer | Beaverton, OR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1196562334ce8f253bf276) |
 | **Mortenson** | Commissioning Engineer I | Lebanon, IN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a30340689f8f147d373420c) |
 | **Micron Technology** | New College Grad - Equipment Engineer | Manassas, VA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2f894e76ff64cd1eb491c0) |
 | **Marmon Foodservice Technologies** | Maintenance Engineering Intern | Mount Pleasant, TX | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12e9c6593d8542eff521fe) |
 | **JD.COM** | Equipment Engineer | New Jersey | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd9f4dd9621c5b2838d405) |
-| **Hydromenta Systems** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b2fdbbb76ff64cd1eb499a8) |
 | **Hitachi Energy** | Field Service Engineer - AIS | New York, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af7242441166cab75648578) |
 | **Entegris** | Equipment Engineering Intern | Billerica, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af36de2f6053e296fc7c7ea) |
 | ↳ | Equipment Engineering Intern | Rockrimmon, Colorado Springs, CO | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af5ed7779862a378dceef02) |

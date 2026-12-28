@@ -8,6 +8,8 @@
 | --- | --- | --- | --- | --- | --- |
 | **Vertiv** | System Test Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac0127fd9621c5b2839624a) |
 | **Shield** | Mechanical Engineer I, Hardware Test - 6301 | Seattle, Washington | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afa63d45c0a9086f3616867) |
+| **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
+| ↳ | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **Inversion** | Hardware Test and Automation Engineer I | Playa Vista, California | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada4ec003d2da7528913cc5) |
 | **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Entry-level job | 2026-12-26 | [Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec) |
 | **MIT Lincoln Laboratory** | Electronics and Test Engineer - Electronics, Circuits & Test Engineer | Lexington, MA | Entry-level job | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors) |
@@ -28,8 +30,7 @@
 | **Xona** | GNC Hardware Test Engineer | Burlingame, CA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6a569e4befb06a45240d7102) |
 | **BAE Systems** | Hardware Test Engineer I / II | Saint Inigoes, Maryland | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) |
 | **Tesla** | Internship, Software Engineer, Infotainment Platform Validation (Summer 2027) | Palo Alto, CA | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2486b9155d4348d2e2f8b6) |
-| **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **Tesla** | Internship, System Validation Engineer, Vehicle Software (Summer 2027) | Palo Alto, CA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9) |
+| ↳ | Internship, System Validation Engineer, Vehicle Software (Summer 2027) | Palo Alto, CA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9) |
 | **SpaceX** | Hardware Test Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6a52e8c38ef95364ead90570) |
 | **Gaming Laboratories International, LLC** | Voting System/Hardware Test Engineer | Wheat Ridge, CO | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ace9bd24f3229123da3d302) |
 | **Astranis Space Technologies** | Hardware Test Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6ab2effd8254c44790e581d5) |
@@ -95,7 +96,6 @@
 | **Reliable Robotics Corporation** | Hardware Test Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af74f30e3d8d612bf4220a7) |
 | **Reliable Robotics** | Hardware Test Engineer Intern | Mountain View, CA | Internship | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
 | **Lockheed Martin** | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
-| ↳ | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
 | **IBM** | IBM Z Engineering System Test QA/Test Developer Intern 2027 | Poughkeepsie, NY | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af627608cc703bba47b06cf) |
 | **Hakkōda, an IBM Company** | IBM Z Engineering System Test QA/Test Developer Intern - Poughkeepsie, NY - 2027 | Poughkeepsie, NY | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af67c5f8cc703bba47b2f48) |
 | **CACI International Inc** | System Test Engineer | Lisle, IL | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6aea2625fc85f3a394330be6) |

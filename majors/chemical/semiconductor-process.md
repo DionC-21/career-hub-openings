@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-80 postings from the last 90 days, newest first. Updated 2026-12-28.
+81 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chromalloy** | EB PVD Process Engineer | Oldsmar, FL | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b322414253dbcd7bb025a54) |
 | **Micron Technology** | Intern - Advanced DRAM Process Integration | Boise, ID | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a84f94ee12474455273d43e) |
 | ↳ | Intern - Process Integration Engineer | Boise, ID | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ad9293d950ef68d5184ec33) |
 | **MACOM** | Semiconductor Process & Device Failure Analysis Intern | Durham, NC | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) |

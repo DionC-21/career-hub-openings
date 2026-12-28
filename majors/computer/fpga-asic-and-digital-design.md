@@ -6,8 +6,11 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer | San Jose, CA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b178a8ed3076a5cf9a9cc84) |
+| ↳ | ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b1a9e0e4bab701e690c75e2) |
 | **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251) |
 | **Qualcomm** | ASIC Design Engineer – SoC Interconnect, Cache & Memory Systems | San Diego, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ada9b884c3adc437ceceaad) |
+| **Lockheed Martin** | FPGA Design or Verification Intern - Graduate Student | Sunnyvale, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2bc9863e6a59afa76c94f4) |
 | **Intel** | Design Verification Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3f0c0422289703bd643ca) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
@@ -21,8 +24,6 @@
 | **MediaTek** | High-Speed Analog IC Design Engineer (New graduate) | Austin, TX | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ada7e763a69033df2259e40) |
 | **MACOM** | IC Design Intern | Milpitas, CA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3688/application?c=macomtech) |
 | ↳ | Microwave and RF IC Design Intern | Lowell, MA | Internship | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) |
-| **ByteDance** | ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer | San Jose, CA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1d40fcf37a0e9d31bf94d9) |
-| ↳ | ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b1b27d54bab701e690cc26d) |
 | **Siemens** | Software Development Intern - EDA | Burlington, MA | Internship | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) |
 | ↳ | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Internship | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) |
 | **Sandia National Laboratories** | Intern, R&D Graduate Year Round - Formal Verification | Livermore, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b261970095adb91852891f1) |
@@ -53,7 +54,6 @@
 | **Rivian** | UIUC Research Park Intern - FPGA Design | Champaign, IL | Research | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2b9e35c59bb841665f8bb1) |
 | **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | Schaumburg, IL | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0f64acf9455b0083ac1abc) |
 | **Magnolia Electronics Inc** | Junior Digital IC Design Engineer | Los Angeles metropolitan area | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c7f8e3e6a59afa76ce375) |
-| **Lockheed Martin** | FPGA Design or Verification Intern - Graduate Student | Sunnyvale, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2bc9863e6a59afa76c94f4) |
 | **Analog Devices** | Design Verification Engineer Intern | Durham, NC | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b1b5ab1b24cbc6d6832d54a) |
 | **X, The Moonshot Factory** | 2027 PhD / Master's Residency - Advanced Carbon Materials Synthesis & Reactor Engineering (Early Stage Project) | Mountain View, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b0aa882ee6486b0b55650) |
 | **Siemens** | Software Engineer - C++ / Digital Logic Design | Burlington, MA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c928ac59bb841665fe5db) |

@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-570 postings from the last 90 days, newest first. Updated 2026-12-28.
+571 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
+| **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b215a203313803f2057c2a8) |
+| ↳ | Database Engineer - Entry Level | Annapolis Junction, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a82bfbb9b859b227766ae0e) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b17dee537079c74d5588e48) |
 | **West Monroe** | Data Engineer | Chicago, IL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abbec0ca9a644f965688e73) |
 | **United Wheels** | Junior Data Engineer | Miamisburg, OH | Entry-level job | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) |
@@ -318,7 +320,6 @@
 | **Procter & Gamble** | Data Engineer | London, UK; Weybridge, UK | Entry-level job | 2026-11-13 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/Weybridge/Data-Engineer_R000162789) |
 | **Nexus Cognitive Technologies** | Data Engineer Intern | Atlanta, GA | Internship | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Data Engineer) | Vienna, VA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1682c3272060a8e3ef935) |
-| **Lockheed Martin** | Database Engineer - Entry Level | Annapolis Junction, MD | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a82bfbb9b859b227766ae0e) |
 | **Le'Fant LLC** | Junior Oracle Database Administrator (BES) | Continental United States | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af77db1d0eefb7d11b8d24b) |
 | **Kenworth Truck Co.** | Purchasing Data Engineer | Bellevue, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7e6f135427cce9bb2a7e1) |
 | **Noblis** | Data Engineer/Consultant | Springfield, VA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af5dbbba4a5218a07e80a8b) |

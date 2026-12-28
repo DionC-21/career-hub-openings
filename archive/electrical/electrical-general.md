@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **O'Connell Electric Company** | Electrical Engineer Intern (Summer 2027) | Victor, New York | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aa1bdfd3272060a8e3f1ce2) |
+| **MechSpire** | Electrical Engineering Intern | Andover, MA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afee11472b9be368528d11c) |
+| **Legence** | Electrical Engineer Intern Summer 2027 (multiple locations) | Grand Forks, ND | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aa8fecdeff87f571fc98258) |
 | **Jacobs** | Electrical Engineering Intern - Summer 2027 | Boston, MA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afefc69c1c02a9acd807b87) |
 | **Itron, Inc.** | Electrical Engineer (May/June 2027) | Liberty Lake, WA | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6af87a05cb5a5d4a77fcc587) |
 | **Intramotev** | Associate Electrical Engineer | St. Louis, MO | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aa41fa2c1928370a285ca27) |
@@ -269,8 +272,6 @@
 | **Lockheed Martin** | Electrical Engineer (Digital Hardware) Intern | Moorestown, NJ | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aebbdeb765815f7d746355f) |
 | ↳ | JASSM Production: Electrical Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae11bcdde23f466ec8bc5b8) |
 | ↳ | Electrical Engineer (FPGA Design) - Early Career | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aed2a783967d67f635a2f39) |
-| ↳ | Chapter Next Returnship - Electrical Design/ Manufacturing Engineer | Stratford, CT | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa08b4fa2266b538d231051) |
-| ↳ | Electrical Engineer Asc - E1 | Kings Bay, GA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aeb406ea0b134121d998c91) |
 | **Itron, Inc.** | Intern - Electrical Engineer (Winter, 2027) | San Jose, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aef18cf7bf8e8b9eaf7dcd6) |
 | **Hargrove Engineers & Constructors** | Electrical Engineer Intern | Mobile, AL | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af76cbde3d8d612bf423430) |
 | **Haag, a Salas O'Brien Company** | Electrical Engineering Intern (Spring 2027) | Bloomington, MN | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa17f2f0ffb3d4fea6b4f3a) |
@@ -3005,4 +3006,3 @@
 | **RFA Engineering** | Electrical Engineer - Product Design and Validation | Tucson, AZ | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a79d41b67a1ad0bc53d0010) |
 | **Packaging Corporation of America** | ELECTRICAL ENG. CO-OP - FALL 2026 (VALDOSTA MILL) | Valdosta, GA | Internship | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a74a95e7b3417772ade0cf5) |
 | **Mortenson** | Electrical Engineering Intern – Summer 2027 | Minneapolis, MN | Internship | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7a0aa2bb6ca93ae561995a) |
-| ↳ | Electrical Engineering Intern – Spring 2027 | Minneapolis, MN | Internship | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7a0a52bb6ca93ae5619947) |

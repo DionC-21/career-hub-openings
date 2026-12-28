@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ac2ba08372c01f6cd7300ed) |
+| ↳ | Software Engineer Graduate (Traffic Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b112b5154b2ba99e32ce741) |
 | **Tensor Auto** | DevOps Engineer | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a987e48c8ed473c5c7645bd) |
 | **SWBC** | DevOps Intern | San Antonio, TX | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa08dc3500b01124c779c02) |
 | **Palantir Technologies** | Software Engineer, Internship - Infrastructure | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a5312428576ec69c014e7de) |
@@ -13,6 +15,8 @@
 | ↳ | Software Engineer, New Grad - Infrastructure | Palo Alto, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a4cb2ef35e45603c4bb1b4c) |
 | ↳ | Software Engineer, New Grad - Infrastructure | New York, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a5529bd2084cd792b4768ea) |
 | **Old Republic Commercial Risk** | IT Intern – DevSecOps | Blue Bell, PA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a5e8baff3674a0545d29d72) |
+| **Lockheed Martin** | Early/Mid-Career Systems Administrator - International Programs | King of Prussia, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a8f5b233ac3a34f92d80e30) |
+| ↳ | Classified IT Systems Administrator | King of Prussia, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1199731ea92104b5f827fe) |
 | **General Dynamics Information Technology** | Systems Administrator Tier I_TS/SCI Poly | Las Cruces, NM | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a52eb1fd007ee02d95f9991) |
 | **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae4f148c3139b475b5b773c) |
 | **CBTS** | Network Operations Specialist (Michigan Local Only) | Jackson, MI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b317056253dbcd7bb024d93) |
@@ -133,7 +137,6 @@
 | **Oracle** | Software Engineer, Core Infrastructure | Nashville, TN | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b1cbbb275a7562d0085de93) |
 | **Leidos** | Junior Growth Production Engineer | Reston, VA | Entry-level job | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
 | **Deloitte** | Check out this job at Deloitte, Delivery Consultant, Infrastructure Engineering Solutions | Lake Mary, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29545714df4cb6e63cfe4a) |
-| **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2902738adab3bec5613138) |
 | **Bartlett Regional Hospital** | System Administrator - Full Time Salaried | Juneau, AK | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29b4268adab3bec5618419) |
 | **BAE Systems** | Systems Administrator | Rockville, MD | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b04b5477fd2e33bde096952) |
 | **ALTEN Technology USA** | Design and Release Engineer (Ref. L-2620) | Troy, MI | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b299e2db389ac6326acec4b) |
@@ -421,7 +424,6 @@
 | **Pebl** | ENGINTS1 - DevSecOps Intern | Palo Alto, CA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aff0f53b88323bd981bb150) |
 | **ICE** | Summer Internship Program 2027 - Network & Cloud Infrastructure Intern | Atlanta, GA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6adbc2075dc7953215a344c6) |
 | **Enterprise Mobility** | Intern - Network Engineer, Summer 2027 | St. Louis, MO | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6abfde040e027c0f3b39e539) |
-| **ByteDance** | Software Engineer Graduate (Traffic Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b112b5154b2ba99e32ce741) |
 | **Anduril Industries** | Software Engineer- Infrastructure | Waltham, MA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6add402d9e3e874dbfba64d4) |
 | **Acuity, Inc.** | Systems Administrator - T1 | Washington, DC | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6adb77db5dc7953215a32cce) |
 | ↳ | Systems Administrator - T1 | Beltsville, MD | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6adb77d446a8cabdc1ff3022) |
@@ -439,7 +441,6 @@
 | **Northrop Grumman** | 2027 Network Automation Intern | Redondo Beach, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b11edeecb4e76ecee63c6e7) |
 | **Mission Technologies, a division of HII** | Systems Administrator (Systems Administrator 1) | Norfolk, VA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af825d786a9b19681af7eb6) |
 | **MSI** | Server Production Engineer | Rowland Heights, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b137acfb9c61e97cf3d02ea) |
-| **Lockheed Martin** | Classified IT Systems Administrator | King of Prussia, PA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1199731ea92104b5f827fe) |
 | **Embrava** | Systems Administrator | New York, NY | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b134a4d94d171c12f0e0fb1) |
 | **Cboe Global Markets** | Linux Engineer Intern | Chicago, IL | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ad826873dc655658d8f33c3) |
 | **Carolina Handling** | Production Engineering Co-Op (Tooling) | Muscatine, IA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12dee01d0a5ca530b3e231) |
@@ -723,7 +724,6 @@
 | **NetApp** | Software Engineer Intern - Cloud | Morrisville, NC; San Jose, CA | Internship | 2026-11-13 | [Apply](https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors) |
 | **MCSG Technologies** | JR SYSTEM ADMINISTRATOR | Greenbelt, MD | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae4941dd7424a2a828e6c21) |
 | **Lockheed Martin** | DevSecOps Intern - Summer 2027 | King of Prussia, PA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4f3e99144106c56a23106) |
-| ↳ | Early/Mid-Career Systems Administrator - International Programs | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a8f5b233ac3a34f92d80e30) |
 | ↳ | Network Infrastructure Engineer - Intern | Moorestown, NJ | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4b4802278454e18c37b57) |
 | ↳ | Linux Infrastructure Engineer - Early Career | Moorestown, NJ | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af2249c62fb9f5fcd8950c8) |
 | **Kiewit** | Drainage Engineer - Kiewit Infrastructure Engineers- Colorado Job Details / Kiewit | Lone Tree, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af821efcb5a5d4a77fca0a9) |

@@ -10,6 +10,7 @@
 | ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
 | ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
+| **Lockheed Martin** | Operations Engineer Asc - E1 | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2210808d6292601a783f19) |
 | **Koch** | Operations Intern | Dodge City, KS | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a860419e459fa3baa865601) |
 | **ByteDance** | AI Creator Operations Intern (CapCut) - 2027 Start | Los Angeles, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aca6abe3c831dc4086bc1d7) |
 | **STMicroelectronics** | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Internship | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) |
@@ -103,7 +104,6 @@
 | ↳ | LTV Simulation Engineer | Houston, TX | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b23932d4f423626a8649aa5) |
 | **Naval Nuclear Laboratory (FMP)** | Multidisciplined Engineer (Simulation Engineering), Associate (Entry Level) | West Mifflin, PA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b245aca4f423626a864e888) |
 | **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b22c1d293b485be54340976) |
-| **Lockheed Martin** | Operations Engineer Asc - E1 | Camden, AR | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b2210808d6292601a783f19) |
 | **Enviva** | Engineering and Operations Internship | Cottondale, FL | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6a91e4a89864261ccd29f7a9) |
 | **Draper** | Simulation Engineering Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b060c83dbad4c4bd2503c87) |
 | **Dematic** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b1ce0ce5ce7b69084d9f315) |

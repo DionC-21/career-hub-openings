@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-623 postings from the last 90 days, newest first. Updated 2026-12-28.
+622 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Teledyne** | College Intern - Technical | Woodridge, IL | Internship | 2026-12-28 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) |
 | **Oceaneering** | Electrical Engineer 1 | Houston, TX | Entry-level job | 2026-12-28 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218) |
 | **Toyota Automated Logistics** | Software Developer | Noblesville, IN | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
 | **Simmonds Precision Products** | Software Engineer Co-op | Vergennes, VT | Internship | 2026-12-27 | [Apply](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406) |
@@ -150,7 +151,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Tesla** | Software Integration Engineer Intern | Palo Alto, CA | Internship | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/292366) |
 | **Nokia** | RFIC Design Intern | New Providence, NJ | Internship | 2026-12-18 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011) |
 | **DwyerOmega** | Software Engineer Intern | Westerville, OH | Internship | 2026-12-18 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Software-Engineering-Intern_JR_1213) |
-| **DensityAI** | Technical Intern | Mountain View, CA | Internship | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | **Daimler Truck** | Vehicle Control and Upfit Engineer | Portland, OR | Entry-level job | 2026-12-18 | [Apply](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066) |
 | **Cirrus Logic** | Graduate Validation Engineer | Edinburgh, UK | Entry-level job | 2026-12-18 | [Apply](https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f/apply) |
 | ↳ | Graduate Validation and Characterization Engineer | Edinburgh, UK | Entry-level job | 2026-12-18 | [Apply](https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095/apply) |
@@ -331,7 +331,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Applied Materials** | Quantum Technology Engineer Intern | Santa Clara, CA | Internship | 2026-12-01 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
 | **Anduril** | Optical Engineer Intern | Waltham, MA; Boulder, CO | Internship | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | **Amentum** | Flight Software Engineer Intern - Software Engineering | Houston, TX | Internship | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) |
-| **Trimble** | Electrical Engineer Intern | Dayton, OH | Internship | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
 | **Paccar** | Electrical Validation Engineering Intern | Mount Vernon, WA | Internship | 2026-11-30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) |
 | **NVIDIA** | Optical Package Test Engineer New Grad | Santa Clara, CA; United States | Entry-level job | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) |
 | **Meta** | Research Scientist Intern - Optical Metrology | Redmond, WA | Research | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/1454731929468335) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-307 postings from the last 90 days, newest first. Updated 2026-12-28.
+308 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ball** | Sustainability Engineer Intern | Westminster, CO | Internship | 2026-12-28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | **SOCOTEC** | Sustainability and Energy Intern | New York, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac026138ff3fb9b3bc7b03f) |
 | **Sensience** | Sustainability Intern | Columbus, OH | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b0bd862de8d0a95e27d9cda) |
 | **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |

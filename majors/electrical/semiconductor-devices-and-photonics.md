@@ -7,6 +7,9 @@
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
+| **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
+| ↳ | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
+| ↳ | Electro-Optical Engineer Asc - E1 | Goleta, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aebbdd1f40efa43f4a1a4b1) |
 | **KLA** | Optical Engineer Intern | Milpitas, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd1f37064da25272dfb6c8) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
 | **MIT Lincoln Laboratory** | Optical Engineer Intern | Lexington, MA | Internship | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) |
@@ -50,7 +53,6 @@
 | **Alarm.com** | Device Engineer I | Tysons, VA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b258100095adb91852859a7) |
 | **ASML** | Optical Engineer Co-op Intern | Wilton, CT | Internship | 2026-12-18 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
 | ↳ | Internship - Optical Engineer (Co-op) | Wilton, CT | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6afe5a9ff170d82b3967366e) |
-| **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
 | **K2 Space Corporation** | Optical Engineer | Los Angeles, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6ab2d1b330340229a322fecb) |
 | **onsemi** | Semiconductor Device Engineering Intern | Scottsdale, AZ | Internship | 2026-12-16 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | Entry-level job | 2026-12-16 | [Apply](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply) |
@@ -178,8 +180,6 @@
 | **Seagate Technology** | Advanced Data Storage Device Physics Intern | Edina, Minnesota | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af778b8e3d8d612bf423cdc) |
 | **Lockheed Martin** | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
 | ↳ | Electro-Optical Engineer - SP Active EO Engr, LG2, Quantum | Orlando, FL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ac928636355f8776ff17add) |
-| ↳ | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
-| ↳ | Electro-Optical Engineer Asc - E1 | Goleta, CA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aebbdd1f40efa43f4a1a4b1) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) |
 | **Ayar Labs** | Intern, Si Photonics Validation Engineer | San Jose, CA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af75d16c7349029d7094f19) |
 | **RTX** | EO Optical Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6af225628cbcfef4a59d99c4) |

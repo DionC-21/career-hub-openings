@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GHD** | Environmental Risk Assessor Intern | Syracuse, NY | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aa421d48275e3a21175f131) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | San Francisco, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1bc5aef23570cae245d59) |
 | ↳ | Intern/Co-op - Environmental (Summer 2027) | Arlington, VA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa38ce8959a10d7230d251c) |
 | ↳ | Intern/Co-op - Environmental (Summer 2027) | Parsippany, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aada18a3dbb1f8967ceeaa0) |
@@ -293,7 +294,6 @@
 | **Calista Brice LLC** | Environmental Engineer Intern | Salt Lake City, UT | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1733efde7588c096cb0d41) |
 | **N.C. Department of Information Technology** | Assistant Roadside Environmental Engineer - Wake Co | North Carolina | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b16d4d79f42096f7bd8f3e0) |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer | Chicago, IL | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6a4e3d43397d8d353c288366) |
-| **GHD** | Environmental Risk Assessor Intern | Syracuse, NY | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa421d48275e3a21175f131) |
 | **Valeo** | Health Safety Environmental Intern | Hamilton, OH | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aaaf9c6c85610f4a4842c34) |
 | **Los Alamos National Laboratory** | Post-baccalaureate Student Intern - Environmental Stewardship | Los Alamos, New Mexico | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b13d2b605340fd786c51698) |
 | **Langan Engineering & Environmental Services** | Environmental Intern / Trainee - Summer 2027 | San Francisco, CA | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6aa1bc20500b01124c77e9fb) |

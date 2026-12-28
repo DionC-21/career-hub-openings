@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HII** | STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS | Newport News, VA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6af54c27cbd2ee75d1560a84) |
 | **WSP in the U.S.** | Structural Engineering Intern- Summer 2027 | Lawrenceville, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa47088f7baf881567cebdf) |
 | ↳ | Structural Engineering Intern- Summer 2027 | Worcester, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab6b469d85922de20ce64fd) |
 | ↳ | Structural Engineering Intern- Summer 2027 | Troy, NY | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac3f866d9621c5b2839ed77) |
@@ -666,7 +667,6 @@
 | **AECOM** | Structural Engineering Intern | Chicago, IL | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b171472bacfefb9f725c159) |
 | **AE Dynamics** | Structural Engineer Intern | Bozeman, MT | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17b6f8752291562189f358) |
 | **Tesla** | Internship, Architecture & Structural Engineer, Infrastructure (Winter/Spring 2027) | Austin, TX | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b16097a1b008128d0ccfb57) |
-| **HII** | STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS | Newport News, VA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6af54c27cbd2ee75d1560a84) |
 | **EwingCole** | Structural Engineering Intern - Summer 2027 | Philadelphia, PA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6abe8224d9621c5b2838fc08) |
 | **Barry-Wehmiller** | Entry Level Structural Engineer | Fort Worth, TX | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b174912b9f85466568f52dd) |
 | **Barr Engineering Co.** | Substation Structural Engineer – Entry Level (Hybrid) | Ann Arbor, MI | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6aa5f21882e82a31997bf5ce) |

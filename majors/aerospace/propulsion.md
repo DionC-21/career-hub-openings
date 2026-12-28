@@ -6,9 +6,11 @@
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Astranis Space Technologies** | Propulsion Manufacturing Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aadcd030ebc8fb2313eb847) |
 | **Vast** | Manufacturing Engineering, Propulsion | Long Beach, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af9103248f3528e5a72ea91) |
 | **Solar Turbines** | 2027 Gas Turbine Product Engineering Internship | San Diego, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a8fa1902e254e06fb9ede33) |
-| ↳ | 2027 Internship Turbomachinery Operations | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8fa1977c32860d14cf6602) |
+| **Lockheed Martin** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
+| **Solar Turbines** | 2027 Internship Turbomachinery Operations | San Diego, CA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8fa1977c32860d14cf6602) |
 | ↳ | 2027 Entry Level Gas Turbine Product Engineer (GTPE) | San Diego, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6a8f517ff841e649a7191d26) |
 | **Varda Space Industries** | Propulsion Engineer I - Hardware and Bus Systems | El Segundo, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6ad7f1963dc655658d8f1f87) |
 | **True Anomaly** | Fluids and Propulsion Production Engineer | Long Beach, CA | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
@@ -109,7 +111,6 @@
 | ↳ | Launch Propulsion Engineering Intern (Summer 2027) | Jupiter, FL | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afb44cc484fef921e049881) |
 | **Ursa Major** | Product Quality Engineer, In-Space Propulsion | Berthoud, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af738053ba46d7b6c16438c) |
 | **Northrop Grumman** | 2027 Propulsion Engineering Intern - Promontory UT | Corinne, UT | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4bf5fcbd2ee75d155cc89) |
-| **Lockheed Martin** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
 | **Relativity Space** | Propulsion Design Engineer I, Integrated Design | Long Beach, CA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6abd6d2a0e027c0f3b39594a) |
 | **Hermeus** | Propulsion Component Engineering Intern - Spring 2027 | Los Angeles, CA | Internship | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6a96f36bd13b4819f39dde4a) |
 | **GE Aerospace** | Engineer - Propulsion Performance | Bohemia, NY | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6ad907c2950ef68d5184d108) |
@@ -161,7 +162,6 @@
 | **BETA TECHNOLOGIES** | Electrical, Battery & Propulsion Systems Internships - Summer 2027 | South Burlington, VT | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad5c260b0d1ea25e9f792d0) |
 | **SpaceX** | Integration & Test Engineer (Starlink Propulsion) | Redmond, WA | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a492e7b971cd25b06f95013) |
 | **Avynera Studios** | Propulsion Engineer Intern | California | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad38f4283ada13a9da09ef5) |
-| **Astranis Space Technologies** | Propulsion Manufacturing Intern (Summer 2027) | San Francisco, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6aadcd030ebc8fb2313eb847) |
 | **Northrop Grumman** | 2027 Associate Propulsion Engineer/Propulsion Engineer - Promontory UT | Promontory, UT | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6acfdb2ffe7a9bd5a6b9a502) |
 | **GE Vernova** | GE Vernova Engineer - Gas Turbine Accessory Systems Design New Units | Greenville, South Carolina | Entry-level job | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ab32f771e4847ddae918899) |
 | **Radiant** | Build Engineer, Turbomachinery | El Segundo, CA | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a51b71e78e364789ca5b749) |

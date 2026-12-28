@@ -2,12 +2,27 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,490 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,491 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ab2c42830340229a322f943) |
+| ↳ | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ab2c454326574570a002f6b) |
 | **Transaction Network Services (TNS)** | Application Security Analyst I | Virginia | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa37ba06b9ea4538f928b8f) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b30cd17a1c613142a3b4ac0) |
+| **Lockheed Martin** | Cyber Software Engineer Intern - Summer 2027 | Herndon, VA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2b11a70f76006e96e0ec89) |
+| ↳ | Cyber Security Intern | Cherry Hill, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1ad65c33da2cbc90ec33dd) |
+| ↳ | Cyber Systems Security Engineering - SE0 | Hanover, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a95e52d9fcec5442372fe5d) |
+| ↳ | Classified Cyber Security - E2 | Hurlburt Field, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af5f022323c531f31e2e32f) |
+| ↳ | Cyber Software Eng - E2 | Louisville, Colorado | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af2b1f416c956f23578457d) |
+| ↳ | Classified Cyber Security Asc - E1 | Littleton, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af5f000f10ae27369e14ef9) |
+| ↳ | Cyber Software Eng Asc | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ae3d74ad7424a2a828e3548) |
+| ↳ | Cyber Systems Security Engineering Asc - E1 | King of Prussia, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af7621141166cab7564aeeb) |
+| ↳ | Classified Cyber Security - E2 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b05bad42cb8a4d8561c6141) |
+| ↳ | Cyber Software Eng Asc - Level 1 | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b20551c4ae9a950287bcd1d) |
+| ↳ | Classified Cyber Security Asc - E1 | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2054f722255db1d5b2b06c) |
+| ↳ | Embedded Cyber Software Eng | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b22da9d93b485be54341f62) |
+| ↳ | Computer Systems Security Analyst, COMSEC - E2 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2c5401c59bb841665fd4b4) |
 | **HUMAN** | Cyber Security Analyst (CST) | Chicago, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af78fcdc7349029d709712b) |
 | **ByteDance** | Network Security Software Engineer Intern (Security Engineering) - 2027 Fall | San Jose, CA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b11d423d9699dd7c0d8f22a) |
 | **Yazaki North America** | Cyber Security Intern | Canton, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b135e018871bada0e282334) |
@@ -60,7 +75,6 @@
 | **Octaura** | Intern, Security Engineering | New York, NY | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1a9df85eb9f35750a96817) |
 | **Motorola Solutions** | Cyber Security - 2027 Summer Internship (Chicago Hybrid) | Chicago, IL | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b10a657277b2b5c22f48955) |
 | **MEMX** | Information Security Engineer | United States | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1055c74594df9bdec1c82d) |
-| **Lockheed Martin** | Computer Systems Security Analyst, COMSEC - E2 | Huntsville, AL | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2c5401c59bb841665fd4b4) |
 | **Guardant Health** | Security Intern | Palo Alto, CA | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2ceb1d01d02c0be7f110da) |
 | **Ericsson** | Cybersecurity Intern | Plano, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1047334594df9bdec1bc06) |
 | **Encore** | IT Security Intern – Summer 2027 | Coppell, TX | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6af3ceee80020ca3a8979242) |
@@ -104,8 +118,6 @@
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0e7f5a7e6652edfa94aa0c) |
 | **North Carolina Department of Agriculture and Consumer Services** | Cybersecurity Intern | Marana, AZ | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2aec210ca95bbbff87ea29) |
 | **MDW Associates, LLC** | Junior IT Security Project Analyst | Quantico, VA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2aa7c690afa188b0bcd2c3) |
-| **Lockheed Martin** | Classified Cyber Security - E2 | Hurlburt Field, FL | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6af5f022323c531f31e2e32f) |
-| ↳ | Classified Cyber Security - E2 | Orlando, FL | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b05bad42cb8a4d8561c6141) |
 | **Koniag Cyber** | Cybersecurity Intern | Grand Rapids, MI | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2afdcd82ee6486b0b55209) |
 | **Flexcar** | Operator, Flexcar Global Security Operations Center | Marietta, GA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2a888e0ca95bbbff87b4f4) |
 | **FTI** | Cybersecurity Internship -Summer 2027 | Menasha, WI | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2af7ee0f76006e96e0e349) |
@@ -176,7 +188,6 @@
 | **Oklahoma State University-Oklahoma City** | Network Security Analyst - FS8993 | Oklahoma City, OK | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aebae9bf40efa43f4a19c64) |
 | **Microsoft** | Security Research: Internship Opportunities, SPEAR Team | Redmond, WA | Research | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b23eccc79cb96bfd8beed19) |
 | **Lockheed Martin** | Software Engineer (Cyber) - Intern | Hanover, MD | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b231978714c4b0694cf20c6) |
-| ↳ | Embedded Cyber Software Eng | Grand Prairie, TX | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b22da9d93b485be54341f62) |
 | **Jacobs** | Jr OT Cybersecurity Engineer | Houston, TX | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2407fc426e365208323117) |
 | **Honeywell Aerospace** | Cyber Security Full Time Employee - Recent Grad 2027 | United States | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a95fac8c8763a3a87ffd904) |
 | **Herc Rentals** | Information Technology Intern - Cyber Security | Bonita Springs, FL | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2059cce8907145b65b6831) |
@@ -239,8 +250,6 @@
 | **Neovera** | Security Analyst I | Reston, VA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b1c7cd090b92e4d0cd57a99) |
 | **Nemours Children's Health** | Intern (Information Security) | Jacksonville, FL | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2162e01622c669628f9a01) |
 | **Lockheed Martin** | Classified Cyber Security Intern- Grand Prairie, TX | Grand Prairie, TX | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b20552d0f54700d3388e909) |
-| ↳ | Cyber Software Eng Asc - Level 1 | Grand Prairie, TX | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b20551c4ae9a950287bcd1d) |
-| ↳ | Classified Cyber Security Asc - E1 | Camden, AR | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2054f722255db1d5b2b06c) |
 | **Leidos** | Cybersecurity Intern | Camp Springs, MD | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b212a8a3313803f2057b112) |
 | **JEA** | Intern - Information Security | Jacksonville, FL | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b215ece3313803f2057c4db) |
 | **Insmed Incorporated** | Summer Intern – Cloud/Application Security | Bridgewater, NJ | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6ae8ce27fb2cd420ace68ea7) |
@@ -266,8 +275,6 @@
 | ↳ | Associate IT Security Analyst (Must reside in Albuquerque, NM) | Albuquerque, NM | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b216de63313803f2057cf1c) |
 | **Palantir Technologies** | Information Security Engineer, Internship | New York, NY | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6a900e320bd89e205d24861b) |
 | **Microsoft** | Software Engineer - Red Team | Redmond, WA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b1ededd5ce7b69084da120c) |
-| **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6ab2c42830340229a322f943) |
-| ↳ | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6ab2c454326574570a002f6b) |
 | **Hexion Inc.** | Cyber Security Intern | Columbus, OH | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20594e0f54700d3388eb6f) |
 | **HEICO** | IT Cybersecurity Intern | Hollywood, FL | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b1ffe1422255db1d5b2949c) |
 | **Fortune Brands Innovations** | Information Security Governance Analyst | United States | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6afb52fb7f9ead6668ea0f07) |
@@ -790,7 +797,6 @@
 | **Optimum** | Intern - Cybersecurity Operations | Bethpage, NY | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8cc8186a9b19681afafa3) |
 | **Molina Healthcare** | Cybersecurity Internship (Remote) – Summer 2027 (Undergraduate) | United States | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af72d6de3d8d612bf420a88) |
 | **Lumen Technologies** | Cybersecurity, Risk & Digital Trust - Summer 2027 Internship Pathway | United States | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af824d642ae65e2c8f3b275) |
-| **Lockheed Martin** | Cyber Systems Security Engineering Asc - E1 | King of Prussia, PA | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af7621141166cab7564aeeb) |
 | **Lawrence Livermore National Laboratory** | National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027 | Livermore, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6aa4d735654b2a9424cf1868) |
 | **Kaiser Permanente** | Cybersecurity Master's Intern | Pasadena, CA | Internship | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af7b7aa16215fdeb90d3274) |
 | **European Energy Exchange AG** | Working Student (f/m/d) - Cyber Security Management | Energy, IL | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af8836e4ddfc50167b9843e) |
@@ -804,16 +810,11 @@
 | **Nooksack Indian Tribe** | Junior Cyber Security Analyst | Deming, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7d8a6d0eefb7d11b8f979) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Penetration Testing) | Pensacola, FL | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aa1632f0ffb3d4fea6b4827) |
 | **Lockheed Martin** | Cybersecurity Intern | Uniondale, NY | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af2681e8cbcfef4a59dc058) |
-| ↳ | Cyber Software Engineer Intern - Summer 2027 | Herndon, VA | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af4f45a2278454e18c39fc9) |
 | ↳ | Cyber Intelligence Intern - Summer 2027 | Colorado Springs, CO | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af224ab0cb834dad93244f1) |
-| ↳ | Cyber Systems Security Engineering - SE0 | Hanover, MD | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a95e52d9fcec5442372fe5d) |
 | ↳ | Classified Cyber Security Asc - E1 | Owego, NY | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6acd06b8e7a1d9333210f9cf) |
 | ↳ | Classified Cyber Security Asc - E1 | Archbald, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6adfd50f065c4e77efafc07b) |
 | ↳ | Classified Cyber Security Asc | King of Prussia, PA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae218d505a39c3e2c716651) |
-| ↳ | Cyber Software Eng - E2 | Louisville, Colorado | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af2b1f416c956f23578457d) |
 | ↳ | Cyber Systems Security Engineering Asc - Early Career | Fort Worth, TX | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af5f00479862a378dcef0c9) |
-| ↳ | Classified Cyber Security Asc - E1 | Littleton, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af5f000f10ae27369e14ef9) |
-| ↳ | Cyber Software Eng Asc | Huntsville, AL | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6ae3d74ad7424a2a828e3548) |
 | **IBSS** | Security Operations Center (SOC) Analyst 1 (Secret or Top Secret Clearance) | Boulder, CO | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6aecb290465e3d2371380a93) |
 | **Hollister Incorporated** | Cybersecurity Intern (2027) | Libertyville, IL | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af758273ba46d7b6c165b83) |
 | **HP** | Software Product Security Engineer Intern | Spring, TX | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6a9f2f6af6ea00235829795a) |

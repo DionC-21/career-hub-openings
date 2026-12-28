@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-561 postings from the last 90 days, newest first. Updated 2026-12-28.
+562 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Conservation Legacy** | Ecology Assistant (52 Weeks) - AmeriCorps | Moab, UT | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b321c7ea1c613142a3b60bc) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Atlanta) | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3137e5a1c613142a3b512b) |
