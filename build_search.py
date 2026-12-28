@@ -3,7 +3,7 @@
 data/companies.json : every company with a posting in the last OPEN_DAYS days: [name, postings, majors].
 data/co/<x>.json    : the newest postings for each company, in one file per first letter (0 for anything else).
 The hub searches the first file, then reads only the letter files it needs.
-Row keys: t title, l location, u link, p posted, k kind, m hub majors, x career paths.
+Row keys: t title, l location, u link, p posted, h and ha time (see build_feed.py), k kind, m hub majors, x career paths.
 """
 import datetime as dt
 import json
@@ -11,7 +11,7 @@ import pathlib
 import shutil
 
 import company_pages
-from build_feed import AI, HUB, PAGE, ai_company, hubs_for, kind_for, mislabeled, page_row, paths_for
+from build_feed import AI, HUB, PAGE, ai_company, hubs_for, kind_for, mislabeled, page_row, paths_for, time_keys
 
 HERE = pathlib.Path(__file__).parent
 OPEN_DAYS = 90
@@ -48,7 +48,7 @@ def main():
                 continue
             co = by_co.setdefault(name.lower(), {"name": name, "rows": {}})
             item = co["rows"].setdefault(r["url"], {"t": r["title"][:120], "l": (r.get("location") or "")[:80], "u": r["url"],
-                                                    "p": r["posted"], "k": kind, "m": [], "x": []})
+                                                    "p": r["posted"], "k": kind, "m": [], "x": [], **time_keys(r)})
             for hub in hubs:
                 if hub not in item["m"]:
                     item["m"].append(hub)
@@ -64,7 +64,7 @@ def main():
     (out / "co").mkdir(parents=True, exist_ok=True)
     names, shards = [], {}
     for co in by_co.values():
-        rows = sorted(co["rows"].values(), key=lambda r: r["p"], reverse=True)
+        rows = sorted(co["rows"].values(), key=lambda r: (r["p"], r.get("h", "")), reverse=True)
         majors = sorted({m for r in rows for m in r["m"]})
         names.append([co["name"], sum(r["k"] != PAGE for r in rows), majors])
         kept, used = [], {}

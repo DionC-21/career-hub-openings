@@ -3,6 +3,7 @@
 One file per hub major in data/ (ComputerScience.json for Computer Science): only postings the scraper is sure about, from the
 last 30 days, newest first, trimmed to MAX_ROWS so the hub stays fast.
 Row keys: n note, d days to keep it (AI companies), t title, c company, l location, u link, p posted (YYYY-MM-DD),
+          h time it came out (UTC, only when known), ha 1 when h is the hour it reached the list,
 k kind (Internship, Co-op, New grad, Research), s subfield, x career paths.
 """
 import datetime as dt
@@ -191,6 +192,11 @@ def page_row(company, today):
             "k": PAGE, "s": "AI company", "x": ["AI and machine learning"], "n": company["note"]}
 
 
+def time_keys(row):
+    """h: when the posting came out (UTC, to the minute). ha: 1 when that is the hour it reached the list, not the company's own time."""
+    return {**({"h": row["at"]} if row.get("at") else {}), **({"ha": 1} if row.get("at") and row.get("at_approx") else {})}
+
+
 def kind_for(row):
     if re.search(r"\bfellows? program|\bresidency\b", row.get("title", ""), re.I) and ai_company(row.get("company")):
         return "Research"        # a paid research term, not a job that waits for graduation
@@ -223,7 +229,7 @@ def main():
             kind = kind_for(r)
             sub = str(r.get("subfield", "")).lower()
             item = {"t": r["title"][:120], "c": (ai["name"] if ai else r["company"])[:80], "l": (r.get("location") or "")[:80], "u": r["url"],
-                    "p": r["posted"], "k": kind, "s": r.get("subfield", ""), "x": paths_for(src, sub, kind, r["title"], r["company"])}
+                    "p": r["posted"], "k": kind, "s": r.get("subfield", ""), "x": paths_for(src, sub, kind, r["title"], r["company"]), **time_keys(r)}
             if ai:
                 item["d"] = AI_DAYS
             for name in hubs_for(src, r["title"]):
@@ -237,7 +243,7 @@ def main():
     out.mkdir(exist_ok=True)
     counts = {}
     for hub, by_url in merged.items():
-        rows = sorted(by_url.values(), key=lambda r: (r["p"], r["c"]), reverse=True)
+        rows = sorted(by_url.values(), key=lambda r: (r["p"], r.get("h", ""), r["c"]), reverse=True)
         kept, used, held = [], {}, {}
         for r in rows:                      # AI companies first, so the cut below cannot drop them
             if "d" in r and held.get(r["c"], 0) < AI_EACH:
@@ -250,7 +256,7 @@ def main():
             if used.get(group, 0) < SHARE[group] and len(kept) < MAX_ROWS:
                 kept.append(r)
                 used[group] = used.get(group, 0) + 1
-        kept.sort(key=lambda r: (r["p"], r["c"]), reverse=True)
+        kept.sort(key=lambda r: (r["p"], r.get("h", ""), r["c"]), reverse=True)
         kept += [page_row(c, today.isoformat()) for c in AI["companies"] if hub in c["majors"]]
         counts[hub] = {"kept": len(kept), "found": len(rows)}
         (out / f"{hub.replace(' ', '')}.json").write_text(json.dumps({"updated": today.isoformat(), "found": len(rows), "rows": kept},
