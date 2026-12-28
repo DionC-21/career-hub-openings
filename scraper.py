@@ -209,7 +209,7 @@ def src_jobright(stats, since):
         else:
             subprocess.run(["git", "-C", str(repo), "pull", "-q", f"--shallow-since={since}"], check=False)
         # streamed: the full history diff is hundreds of MB
-        proc = subprocess.Popen(["git", "-C", str(repo), "log", "--reverse", "-p", "--unified=3",
+        proc = subprocess.Popen(["git", "-C", str(repo), "log", "--reverse", "-p", "--unified=5000",   # the whole list, so every "↳" row has its company above it
                                  "--format=@@C %cs", "--", "README.md"],
                                 stdout=subprocess.PIPE, text=True, errors="replace")
         commit_day, company, n, seen = None, "", 0, set()
@@ -219,13 +219,16 @@ def src_jobright(stats, since):
                 commit_day = line[4:]; n += 1; continue
             if not line or line[0] not in "+ ":      # skip removed lines and headers
                 continue
+            if line[0] == " ":                       # an unchanged row: only its company is needed
+                if line.startswith(" | **["):
+                    c = CO.search(line)
+                    company = c.group(1) if c else company
+                continue
             m = ROW.match(line[1:])
             if not m:
                 continue
             c = CO.search(m.group(1))
             company = c.group(1) if c else company   # "↳" rows reuse the company above
-            if line[0] != "+":
-                continue
             url_ = m.group(3).split("?")[0]
             seen.add(url_)                           # a row listed again later comes back with its newer date
             d = dt.datetime.strptime(f"{m.group(6)} {commit_day[:4]}", "%b %d %Y").date()
