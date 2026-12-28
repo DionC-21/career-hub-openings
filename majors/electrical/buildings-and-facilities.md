@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-230 postings from the last 90 days, newest first. Updated 2026-12-28.
+231 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | **Cochran** | Project Engineer I (Electrical Construction) | Boise, ID | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dbfba39539c788e6db99b) |
 | **MYR Group** | Electrical Construction Project Engineer | San Jose, CA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4ce4b50209ea6fd685039c) |
 | **David Evans and Associates, Inc.** | Electrical Designer, Distribution | Bellevue, WA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ad0b2b24cbc6d6832a375) |
+| **Anthropic** | Data Center Electrical Engineer | Remote-Friendly (Travel Required) | Entry-level job | 2026-12-11 12:26 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5508491008) |
 | **EMCOR Group, Inc.** | Electrical Project Engineer | College Point, NY | Entry-level job | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae359d2d45dc30fb7d28a89) |
 | **CMTA, Inc.** | Lighting Design Intern/Co-op Summer 2027 - Energy Solutions | Fairfax, VA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae0371b065c4e77efafe867) |
 | **Verdantas** | Electrical Designer | Wilkes-Barre, PA 18702 | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1a127e75b6738bbb62d4bd) |

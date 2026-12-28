@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,218 postings from 90 to 180 days ago. Many of these have closed.
+1,219 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Gulfstream Aerospace** | Summer 2027 - IEF - Structures/ Structural Design College Intern | Savannah, GA | Internship | 2026-10-15 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6ad12576ae21edea94fd40d1) |
 | **AECOM** | Entry-Level Structural Engineer - Bridge & Transportation Structures | Mechanicsburg, PA | Entry-level job | 2026-10-15 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6a96ee93455eaf6a08c19600) |
 | ↳ | Entry-Level Structural Engineer - Bridge & Transportation Structures | Glen Allen, VA | Entry-level job | 2026-10-15 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6a98231a11f73b6462c8cbb8) |
 | **GFT** | Intern - Structural Engineering | Chicago, IL | Internship | 2026-10-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6ad1115f256e49282e6522ba) |

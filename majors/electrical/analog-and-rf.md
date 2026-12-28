@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-651 postings from the last 90 days, newest first. Updated 2026-12-28.
+659 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | NVIDIA 2027 Internships: Mixed Signal Design | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a682c2b1d2eebe1357f) |
+| **Murata Americas** | RFIC Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) |
+| ↳ | Analog Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
+| ↳ | Analog Mixed-Signal ASIC Automation/Characterization Intern | Austin, TX | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors) |
+| **Infineon Technologies** | Analog Mixed-Signal Design Intern | San Jose, CA | Internship | 2026-12-28 2:48 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808968881692) |
+| ↳ | Analog Design Intern | Austin, TX | Internship | 2026-12-28 2:47 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972303150) |
 | **York Space Systems** | RF Engineer | Greenwood Village, CO | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) |
 | **Shield** | RF Engineer I - New Grad (R6108) | Seattle, Washington | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e648f3528e5a7310f3) |
 | **Mach Industries** | RF Engineer | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a99c2d0ad752e2ad5501ba8) |
@@ -32,7 +38,6 @@
 | ↳ | Microwave and RF IC Design Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) |
 | ↳ | RF Electrical Engineer Diode Product Engineering Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) |
 | ↳ | Product Engineer 1 - RF/Microwave Module Products | Nashua, NH | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech) |
-| ↳ | Product Engineer - RF/MMIC | Lowell, MA | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech) |
 | **STR** | Associate RF Hardware Engineer | Woburn, MA | Entry-level job | 2026-12-25 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c1b27be37db81c2bc666f) |
 | **CHAOS Industries** | Antenna Engineer | El Segundo, CA | Entry-level job | 2026-12-25 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6ae4e9c1d45dc30fb7d3393c) |
 | **BAE Systems** | Satellite Communications (RF) Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b09c15d62c6023db3022733) |
@@ -105,6 +110,7 @@
 | **Boeing** | Associate Electromagnetic Compatibility Engineer | Berkeley, Missouri | Entry-level job | 2026-12-18 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b22b8611088b4cc18e42837) |
 | **Nokia** | RFIC Design Intern | New Providence, NJ | Internship | 2026-12-18 2:12 PM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011) |
 | **MACOM** | Microwave and RF IC design intern | Lowell, MA | Internship | 2026-12-18 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6b255af214df4cb6e63c381b) |
+| **OpenAI** | Analog Design Engineer, AI for Chip Design | San Francisco; United States | Entry-level job | 2026-12-18 8:54 AM | [Apply](https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a) |
 | **Samsung Semiconductor** | Intern, Serdes Analog Design Engineer | San Jose, CA | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aff9c4772b9be3685293799) |
 | **The Aerospace Corporation** | Analog Circuit Electrical Engineer | El Segundo, CA | Entry-level job | 2026-12-18 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536) |
 | **Murata** | Engineer, RFIC Design Job Details / Murata America | San Diego, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b260b158c05d77f41268e37) |
@@ -144,6 +150,7 @@
 | **JLG Industries** | EMC and Hardware Development Engineer | McConnellsburg, PA | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b2059d4cc9b43b09beb51db) |
 | **Analog Devices** | Analog Design Engineering | Colchester, VT | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b203968cc9b43b09beb464c) |
 | **Motorola Solutions** | RF Design Engineer | Plantation, FL | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b202ca7999440b862fdb018) |
+| **Figure** | RF Systems Integration Engineer | San Jose, CA | Entry-level job | 2026-12-14 5:43 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736405006) |
 | **Columbia Technology Partners** | RF System Engineer 1 | Annapolis Junction, MD | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b205418999440b862fdbccf) |
 | **T-Mobile** | Summer 2027 RF Engineer Internship | New York, NY | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b1a493d251d77672327ea06) |
 | **Alexion Pharmaceuticals, Inc.** | Summer 2027 ADC Design and Mechanistic Modeling PhD Intern | Cambridge, MA | Internship | 2026-12-14 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6b2011b08c0267a494462509) |
@@ -209,6 +216,7 @@
 | **Amazon** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ad91c2467bec1d0d9c83544) |
 | **Skyworks Solutions, Inc.** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-08 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b04c45c7bec27df08f944eb) |
 | **MACOM** | RF Power Amplifier Designer 5G | Northampton, MA | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1042c56aaa284d4e1ffb95) |
+| **Anthropic** | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | Entry-level job | 2026-12-08 7:01 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
 | **Viasat** | Systems Integration Engineer - Antenna Systems, Early Career | Duluth, GA | Entry-level job | 2026-12-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b18681a9ba6f7c1231d4ed5) |
 | **Keysight Technologies** | Radar Test Innovation Intern | Santa Rosa, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18540acba916cb1a6362d0) |
 | **Ambiq** | Analog Summer Intern | Austin, TX | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184ec42577beec1bc15b9e) |
@@ -227,7 +235,6 @@
 | ↳ | Analog Design Intern | Duluth, GA | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b1722adbacfefb9f725cbaa) |
 | **Austin Sensing Company** | Radio frequency (RF) Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1712e50e5f00f17d06ad26) |
 | **Marvell Technology** | Signal and Power Integrity Intern, MS - Summer 2027 | Santa Clara, CA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6adf92fe065c4e77efaf90e0) |
-| **NVIDIA** | NVIDIA 2027 Internships: Mixed Signal Design | Santa Clara, CA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b073a682c2b1d2eebe1357f) |
 | **Raytheon** | Antenna Range Engineer I - 2nd Shift | McKinney, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1a4ae2acbb325ef7208a3b) |
 | **RTX** | RF / Microwave Electrical Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b185788a54f2b9c74e667ba) |
 | **Neuralink** | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a50fd30ae4052672fe95cdf) |
@@ -399,6 +406,7 @@
 | **AST SpaceMobile** | RF Systems Engineer (Antenna and Ground Stations) | Dallas, TX | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6af3b3e2769e9374033c92e0) |
 | ↳ | RF Test Engineer I (Entry-Level) | Dallas, TX | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6af3b3e37c81de7a524c2590) |
 | **Amazon** | System Development Engineer, Antenna Payload Validiation | Redmond, WA | Entry-level job | 2026-11-10 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af37a3af6053e296fc7cdab) |
+| **Anthropic** | Security Engineer, RF and Technical Surveillance Countermeasures | Remote-Friendly (Travel Required) / San Francisco, CA | Entry-level job | 2026-11-10 2:30 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5476579008) |
 | **SpaceX** | Antenna Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-11-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aba9973be5f1e93251164d9) |
 | **pSemi, A Murata Company** | Intern, RFIC Design Validation and Characterization - Spring 2026 | Arlington Heights, IL | Internship | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6af343ba7c81de7a524bdaa4) |
 | **Penn State University** | RF/Sensor Engineering Intern | University Park, Pennsylvania | Internship | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6af33e85769e9374033c4239) |

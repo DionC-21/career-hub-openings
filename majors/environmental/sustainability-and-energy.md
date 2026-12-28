@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-313 postings from the last 90 days, newest first. Updated 2026-12-28.
+314 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics Aeronautical Systems** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2021038c0267a494462ae3) |
 | **General Atomics** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b2028d8e8907145b65b55bb) |
 | **Eaton** | Multi-Family &amp; Sustainability Analyst | Fairfax, VA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b20281f999440b862fdae0f) |
 | **Trex Company** | 2027 Summer Internship Program - Sustainability | Winchester, VA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa422a2f3aa936e2cdafef5) |

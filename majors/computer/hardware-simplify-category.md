@@ -2,15 +2,29 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-620 postings from the last 90 days, newest first. Updated 2026-12-28.
+633 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Crown Equipment Corporation** | Electronic Test Engineer | New Bremen, OH | Entry-level job | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors) |
+| **Murata Americas** | RFIC Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) |
+| ↳ | Analog Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
+| **Infineon Technologies** | Analog Mixed-Signal Design Intern | San Jose, CA | Internship | 2026-12-28 2:48 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808968881692) |
+| ↳ | PDK Engineer Intern | Lexington, KY | Internship | 2026-12-28 2:48 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808971999082) |
+| ↳ | Applications Engineer Intern | Warwick, RI | Internship | 2026-12-28 2:48 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808970287558) |
+| ↳ | Graduate Unit Test Engineer | Leominster, MA | Entry-level job | 2026-12-28 2:48 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808971993995) |
+| ↳ | Analog Design Intern | Austin, TX | Internship | 2026-12-28 2:47 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972303150) |
+| ↳ | Graduate Radiation Test Engineer | Leominster, MA | Entry-level job | 2026-12-28 2:47 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972103694) |
+| ↳ | Graduate Test Development Engineer | Leominster, MA | Entry-level job | 2026-12-28 2:47 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972414360) |
+| ↳ | Design/Verification Engineering Trainee | Bristol, UK | Entry-level job | 2026-12-28 2:46 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972452713) |
+| **Leonardo DRS** | Product Engineer New Grad | Dallas, TX | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors) |
+| ↳ | Product Engineer | Dallas, TX | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors) |
+| ↳ | Test Engineer 1 New Grad | Danbury, CT | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors) |
 | **Ingersoll Rand** | Power Tools and Lifting Engineering Intern | Hampton, NJ | Internship | 2026-12-28 2:05 PM | [Apply](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) |
 | **Teledyne** | College Intern - Technical | Woodridge, IL | Internship | 2026-12-28 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) |
-| **Oceaneering** | Electrical Engineer 1 | Houston, TX | Entry-level job | 2026-12-27 9:58 PM | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218) |
+| **Micron Technology** | Engineer New Grad - Memory Innovation, Cmbu | San Jose, CA; Folsom, CA | Entry-level job | 2026-12-28 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172) |
 | **Toyota Automated Logistics** | Software Developer | Noblesville, IN | Entry-level job | 2026-12-27 6:46 PM | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
 | **HORIBA** | Technical Intern | United States | Internship | 2026-12-27 6:43 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
 | **Advantest** | Electrical Engineer Intern | San Jose, CA | Internship | 2026-12-27 6:40 PM | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) |
@@ -55,7 +69,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Diode Integration Engineer | Lowell, MA | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/2991/application?c=macomtech) |
 | ↳ | Product Engineer | Lowell, MA | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech) |
 | ↳ | IC Layout Drafter | Lowell, MA | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3935/application?c=macomtech) |
-| ↳ | Product Engineer - RF/MMIC | Lowell, MA | Entry-level job | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech) |
 | **SEACORP** | System Engineer 1 - Platforms | Newport, RI | Entry-level job | 2026-12-26 6:08 AM | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1999/application?c=seacorp) |
 | ↳ | Systems Engineer 1 - Electronic Warfare | Middletown, RI | Entry-level job | 2026-12-26 6:08 AM | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1871/application?c=seacorp) |
 | **Huntington Ingalls Industries** | Engineering Intern | Syracuse, NY | Internship | 2026-12-26 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Syracuse,-NY-Engineering-Intern-New/1428177600/?ats=successfactors) |
@@ -442,6 +455,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Entrust** | Electrical Engineer Co-op | Shakopee, MN | Internship | 2026-11-11 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Electrical-Engineer-Co-op_R004413) |
 | **SAIC** | Electronics Test Engineer | Middletown, RI | Entry-level job | 2026-11-10 6:27 PM | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619012) |
 | **Meta** | Research Scientist Intern - Audio Systems | Sunnyvale, CA | Research | 2026-11-10 6:19 PM | [Apply](https://www.metacareers.com/jobs/1100150399514897) |
+| **L3Harris Technologies** | Associate Systems Engineer | Carlsbad, CA | Entry-level job | 2026-11-10 6:09 PM | [Apply](https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors) |
 | **UL Solutions** | Engineer – Electric Meters | Research Triangle Park, Durham, NC; Melville, NY | Entry-level job | 2026-11-10 6:07 PM | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11244) |
 | **Skyworks** | Product Test Engineer Intern | United States | Internship | 2026-11-10 10:38 AM | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |
 | **NVIDIA** | Performance Engineering Intern - Platform Performance and Power | Canada; Santa Clara, CA; United States | Internship | 2026-11-10 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541) |
@@ -569,7 +583,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Sierra Space** | Software Engineer 1 - Flight Software | Centennial, CO; Louisville, CO | Entry-level job | 2026-10-13 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Software-Engineer-I---Flight-Software_R26390-1) |
 | **KLA Corporation** | Research Scientist Intern - Plasma Light Source Characterization | Ann Arbor, MI | Research | 2026-10-13 | [Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1) |
 | **KLA** | Research Scientist Intern - Plasma Light Source Characterization | Ann Arbor, MI | Research | 2026-10-13 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-2) |
-| **Draper** | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA | Internship | 2026-10-13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | **Boeing** | Entry Level Design and Analysis Engineer - Support Equipt Design, Elect | St Charles, MO | Entry-level job | 2026-10-13 | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227) |
 | **Analog Devices** | Associate Test Engineer - Product Development | Chandler, AZ | Entry-level job | 2026-10-13 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Product-Development_R265969) |
 | **Keysight Technologies** | Tech 2 Intern | Roseville, CA | Internship | 2026-10-12 6:12 PM | [Apply](https://jobs.keysight.com/jobs/54715?icims=1) |

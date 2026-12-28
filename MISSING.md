@@ -1,11 +1,11 @@
 # Employers with no posting here
 
-Checked 2026-12-28 against 9,202 companies with an open posting.
+Checked 2026-12-28 against 9,221 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
 
-16 of 25 missing: [Oura](https://job-boards.greenhouse.io/Oura) (board added), [Peloton](https://careers.onepeloton.com/), Fitbit, GoPro, [Dyson](https://careers.dyson.com/en-gb/what-you-can-do/early-careers/), [iRobot](https://careers.irobot.com/students), [Logitech](https://www.logitech.com/en-us/careers), Anker, Tonal, Withings, Coros, Wahoo, Zwift, Hydrow, Therabody, Hyperice.
+15 of 25 missing: [Peloton](https://careers.onepeloton.com/), Fitbit, GoPro, [Dyson](https://careers.dyson.com/en-gb/what-you-can-do/early-careers/), [iRobot](https://careers.irobot.com/students), [Logitech](https://www.logitech.com/en-us/careers), Anker, Tonal, Withings, Coros, Wahoo, Zwift, Hydrow, Therabody, Hyperice.
 
 ## Robotics and autonomy
 
@@ -13,7 +13,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Semiconductors and computer hardware
 
-4 of 58 missing: SiFive, [Cerebras](https://jobs.ashbyhq.com/cerebras), Groq, National Instruments.
+3 of 58 missing: SiFive, Groq, National Instruments.
 
 ## Aerospace and defense
 
@@ -41,11 +41,11 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Software and tech
 
-18 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Reddit (board added), [Discord](https://discord.com/jobs) (board added), Confluent, Shopify, Okta, Palo Alto Networks, [Perplexity](https://jobs.ashbyhq.com/perplexity), Hugging Face, Zoom, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
+15 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Confluent, Shopify, Okta, Palo Alto Networks, Hugging Face, Zoom, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
 
 ## AI labs and companies
 
-11 of 43 missing: [xAI](https://job-boards.greenhouse.io/xai), [Perplexity](https://jobs.ashbyhq.com/perplexity), [Cerebras](https://jobs.ashbyhq.com/cerebras), [Decagon](https://jobs.ashbyhq.com/decagon), [Modal](https://jobs.ashbyhq.com/modal), Hugging Face, Groq, Runway, Cognition, LangChain, Thinking Machines.
+7 of 43 missing: [xAI](https://job-boards.greenhouse.io/xai), Hugging Face, Groq, Runway, Cognition, LangChain, Thinking Machines.
 
 ## Public agencies and utilities
 

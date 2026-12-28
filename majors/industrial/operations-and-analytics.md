@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-575 postings from the last 90 days, newest first. Updated 2026-12-28.
+584 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -63,6 +63,7 @@
 | **Riddell** | Intern - Operations Engineer | North Ridgeville, OH | Internship | 2026-12-21 ~6:49 PM | [Apply](https://jobright.ai/jobs/info/6b29a31c6b78cb6383713431) |
 | **Western Midstream** | Operations Intern | Longmont, CO | Internship | 2026-12-21 6:47 PM | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | **Trane Technologies** | Intern - Operations | Vidalia, Georgia | Internship | 2026-12-21 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b1b018b8a4d453428afee20) |
+| **Anthropic** | Sanctions Operations Analyst | New York City, NY; San Francisco, CA; Washington, DC | Entry-level job | 2026-12-21 1:48 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) |
 | **Interfor** | Operations Intern | Eatonton, GA | Internship | 2026-12-21 ~10:48 AM | [Apply](https://jobright.ai/jobs/info/6aad61d00ebc8fb2313e9163) |
 | **Perdue Farms** | Engineering Management Trainee Job Details / Perdue Farms | Accomac, VA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b0e525900902d857e8afb99) |
 | **NVIDIA** | RTL Power Optimization Engineer – New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-20 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5420ca2a1f46a59442b6) |
@@ -84,6 +85,7 @@
 | **Qualcomm** | Microprocessor Silicon Validation and Optimization Engineer | San Diego, CA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b073e91fbcb892eea5e1b7a) |
 | **BAE Systems** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Iowa | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b11d8b8085aa0770a92fe5f) |
 | ↳ | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Cedar Rapids, IA | Internship | 2026-12-17 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6b11e792d9699dd7c0d8ffa3) |
+| **Lambda** | Facility Operations Engineer (Plano, TX) | Dallas, TX - Data Center; United States | Entry-level job | 2026-12-17 6:37 PM | [Apply](https://jobs.ashbyhq.com/Lambda/88681a36-3318-480c-b309-38ec821c1e03) |
 | **Regeneron** | Quality Control Operations Specialist | Saratoga Springs, NY | Entry-level job | 2026-12-17 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6aea6810fc85f3a3943337d1) |
 | **Samsung Semiconductor** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1890f9125a56f8b6ca48c7) |
 | ↳ | Photo Reticle Equipment and Operations Engineer | Taylor, TX | Entry-level job | 2026-12-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b2417ced32cd76f641e5f0d) |
@@ -208,6 +210,7 @@
 | **GE Vernova** | Americas Aero Services Operations Intern | Houston, TX | Internship | 2026-12-03 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6b11ebd9cb4e76ecee63c4d0) |
 | **Nelson Tree Service, LLC** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa4394cf7baf881567cde27) |
 | **Flowserve Corporation** | Rotating Equipment Engineer Co-Op / Operations Intern | West Chicago, IL | Internship | 2026-12-02 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6af344be10c7aed7786189e3) |
+| **CoreWeave** | Operations Engineer, Fleet Reliability | Livingston, NJ | Entry-level job | 2026-12-02 8:42 PM | [Apply](https://coreweave.com/careers/job?4733487006&board=coreweave&gh_jid=4733487006) |
 | **The Aerospace Corporation** | 2027 Space Systems and Orbit Determination Operations Engineer | Colorado Springs, CO | Entry-level job | 2026-12-02 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b106c5b4594df9bdec1dc3d) |
 | **SpaceX** | Operations Engineer (Starshield Products) | Washington, DC | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aff166c97dcc4fc8dca8659) |
 | ↳ | Operations Engineer (Starshield Products) | Palo Alto, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aff2c04aea17e3f50eae0d0) |
@@ -218,12 +221,14 @@
 | **Nasdaq** | Systems Operations Analyst | Denver, Colorado | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ad6273e54bbabbab06f4dd4) |
 | **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Spring Hill, FL | Internship | 2026-12-02 ~10:23 AM | [Apply](https://jobright.ai/jobs/info/6af38e84f6053e296fc7dce4) |
 | **Shop LC** | Gem Craft Operations Intern | Austin, TX | Internship | 2026-12-02 ~5:10 AM | [Apply](https://jobright.ai/jobs/info/6b0fd8cf6aaa284d4e1fdd3c) |
+| **CoreWeave** | Operations Engineer Fleet Reliability | Richmond, VA | Entry-level job | 2026-12-01 4:47 PM | [Apply](https://coreweave.com/careers/job?4733034006&board=coreweave&gh_jid=4733034006) |
 | **GlobalFoundries** | Tapeout Operations Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-12-01 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afe7cdc0fe3ac852ce52465) |
 | **Sporting Kansas City** | Satellite Facility Operations Intern - Spring 2027 | Kansas City, MO | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f67fbadb1c9c7ace6cef2) |
 | **Gemini** | Engineering and Operations Leadership Development Program | Taylor, TX | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b11203e21c4a2a667e958dd) |
 | **GE Aerospace** | Enterprise Optimization Intern | Niskayuna, NY | Internship | 2026-12-01 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) |
 | **ASML** | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA | Internship | 2026-12-01 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
 | **Redwood Materials** | Energy Optimization Engineering (Internship) | Berkeley, CA | Internship | 2026-11-30 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6b0e09b739539c788e6de747) |
+| **OpenAI** | Threat Operations Specialist | San Francisco; New York City; Seattle; Washington, DC; United States | Entry-level job | 2026-11-30 8:04 PM | [Apply](https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6) |
 | **Washington Nationals** | Major League Operations Intern | Washington, DC | Internship | 2026-11-30 6:38 PM | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | **JT4** | Instrumentation Operations Engineer I | Lancaster, CA | Entry-level job | 2026-11-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0db16cf91499900ee5877f) |
 | **BNSF Railway** | Engineering (Roadway Equipment) Management Trainee 2027 Job Details / BNSF | Fort Worth, TX | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0ef9768da39f9dd1b94a3e) |
@@ -256,6 +261,7 @@
 | **Beyond New Horizons** | Early Career Test Operations Engineer (Multiple Openings) | Arnold Air Force Base, TN | Entry-level job | 2026-11-24 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6aa8307f930bff471a2a5b62) |
 | **GITAI** | Field Test Operations Intern (January 2027 Start) | Los Angeles, CA | Internship | 2026-11-24 ~8:54 PM | [Apply](https://jobright.ai/jobs/info/6b061dbc0e7eacd1ea646319) |
 | **Beyond New Horizons** | Early Career Test Operations Engineer | Arnold Air Force Base, TN | Entry-level job | 2026-11-24 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b06175045a65b5da366e408) |
+| **Sierra** | RFP Strategy & Operations Analyst | San Francisco, CA; United States | Entry-level job | 2026-11-24 12:22 PM | [Apply](https://jobs.ashbyhq.com/Sierra/03424869-528d-4db1-b099-5d7f736d1a39) |
 | **HighTower Advisors** | Enterprise Data Governance and Operations Intern | Chicago, IL | Internship | 2026-11-24 1:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
 | **RTX** | Operations Engineering Intern (Summer 2027) | McKinney, TX | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b062fbc45a65b5da366efe8) |
 | **Draper** | Simulation Engineer Intern | Cambridge, MA | Internship | 2026-11-24 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
@@ -435,6 +441,7 @@
 | **Coinbase** | Crypto Inventory Operations Intern | New York, NY | Internship | 2026-10-22 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6aa096c8500b01124c779ff2) |
 | **Veolia / North America** | Operations Engineering Intern | Dayton, OH | Internship | 2026-10-22 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6ada801403d2da752891618f) |
 | **Molson Coors Beverage Company** | Brewery Operations Intern - Brewing | Fort Worth, TX | Internship | 2026-10-22 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6ada57b3950ef68d51856580) |
+| **CoreWeave** | Operations Engineer, Fleet Reliability | Plano, TX | Entry-level job | 2026-10-22 4:16 PM | [Apply](https://coreweave.com/careers/job?4724187006&board=coreweave&gh_jid=4724187006) |
 | **Veolia** | Operations Engineering Intern | Dayton, OH | Internship | 2026-10-22 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6ada4e3903d2da7528913c86) |
 | **Shift5** | Mission Operations Specialist - Fort Carson | Fort Carson, CO | Entry-level job | 2026-10-22 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6ab53a89634ec6aa7c0cdb6f) |
 | ↳ | Mission Operations Specialist - San Diego | San Diego, CA | Entry-level job | 2026-10-22 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6ab53a88b3db59402d0fb749) |
@@ -478,6 +485,7 @@
 | **MechNova** | Operations Engineering Intern | Orlando, FL | Internship | 2026-10-16 ~4:58 AM | [Apply](https://jobright.ai/jobs/info/6ad1ce686b3a581bc88176b4) |
 | **Draper** | Operations Engineering Intern (Summer 2027) | Cambridge, MA | Internship | 2026-10-15 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ad15eb9256e49282e654e76) |
 | **Sargent & Lundy** | Operations Specialist 1 – Data Analytics/Power Platform Developer | Chicago, IL | Entry-level job | 2026-10-15 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ad1266aa4f99fef81942543) |
+| **CoreWeave** | Operations Engineer, Fleet Reliability | Bellevue, WA / Sunnyvale, CA | Entry-level job | 2026-10-15 4:10 PM | [Apply](https://coreweave.com/careers/job?4721740006&board=coreweave&gh_jid=4721740006) |
 | **North Carolina Department of Agriculture and Consumer Services** | Bridge Operations Engineer I 2026-02528 | Cheyenne, WY | Entry-level job | 2026-10-15 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ad10dbf18608b6f36f80fa5) |
 | **Xcellent Technology Solutions (XTS)** | Certification Operations Associate / TS/SCI | Springfield, VA | Entry-level job | 2026-10-15 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad0ef9fe2d41540d4a6ca7a) |
 | **State of Wisconsin Investment Board** | Liquidity Optimization Intern | Madison, WI | Internship | 2026-10-15 | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Liquidity-Optimization-Intern_R-001346) |
@@ -537,6 +545,7 @@
 | **Lambda** | Data Center Operations Engineer (Austin) | Plano, TX | Entry-level job | 2026-10-06 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6aa8911b930bff471a2a7e5a) |
 | **Georgia-Pacific LLC** | Georgia-Pacific Operations Internship - Taylorsville, MS (2027) | Taylorsville, MS | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac5ac02372c01f6cd73ae8c) |
 | **Bedrock Robotics** | 2027 Internship Test Operations Engineer | Lockhart, TX | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac42ef54ac55253f5d715f9) |
+| **Figure** | Commercial Operations Associate | San Jose, CA | Entry-level job | 2026-10-05 5:23 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4719239006) |
 | **The Mennel Milling Company** | Mill Operations Intern - 2027 | Roanoke, VA | Internship | 2026-10-05 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6ac3ed214ac55253f5d6fdd6) |
 | **Morton Salt** | Operations Engineer – Operations Rotation Program | South Hutchinson, KS | Entry-level job | 2026-10-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a973022d13b4819f39df87b) |
 | **Consigli Construction Co., Inc.** | Process Optimization Analyst (UBE & Workforce Compliance) | New York, NY | Entry-level job | 2026-10-05 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac3a9d0d9621c5b2839d221) |

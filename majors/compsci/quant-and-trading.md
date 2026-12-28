@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-155 postings from the last 90 days, newest first. Updated 2026-12-28.
+157 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,8 @@
 | **ICE** | Summer Internship Program 2027 - Quantitative Engineer Intern | Atlanta, GA | Internship | 2026-12-05 ~2:13 PM | [Apply](https://jobright.ai/jobs/info/6adbc327c5c64fa3d9cb10a3) |
 | **Advanced Electric Systems** | Quanta Services Internship(s) -Engineering / Summer 2027 | Houston, TX | Internship | 2026-12-05 ~6:48 AM | [Apply](https://jobright.ai/jobs/info/6ab46f620e0ae54eeea487cf) |
 | **Teza Technologies** | Quantitative Research Intern | London, UK; Austin, TX; Yerevan, Armenia | Research | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
+| **OpenAI** | Quantitative Intelligence Analyst, Child Safety | San Francisco; New York City; Seattle; Washington, DC; United States | Entry-level job | 2026-12-03 1:15 PM | [Apply](https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695) |
+| ↳ | Quantitative Intelligence Analyst, Violent Activities | San Francisco; New York City; Seattle; Washington, DC; United States | Entry-level job | 2026-12-03 1:11 PM | [Apply](https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a) |
 | **IBM** | Quantum Infrastructure Intern 2027 - Platform Automation | Yorktown Heights, NY | Internship | 2026-12-03 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6ad64c6852aa6152bb693825) |
 | **Sygaldry Technologies** | Quantum Hardware Summer 2027 Internship Program | Ann Arbor, MI | Internship | 2026-12-02 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6b104f336aaa284d4e200afc) |
 | **IBM** | Quantum Information Software Intern 2027 | Yorktown Heights, NY | Internship | 2026-12-02 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8bf8d03f4a1104b255e24) |

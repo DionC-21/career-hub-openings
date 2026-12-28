@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-420 postings from the last 90 days, newest first. Updated 2026-12-28.
+422 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@
 | **Terrestrial** | QA Operations Specialist | Woburn, MA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b41cb5eb9f35750a9aaea) |
 | **Medtronic** | Software Development Engineer I in Test (SDET)- Onsite | Fridley, MN | Entry-level job | 2026-12-16 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b231e34a6f00505d4e662ca) |
 | **Figure** | Test Automation Intern [Summer 2027] | San Jose, CA | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b231df3d650a1260a42aea9) |
+| ↳ | Test Automation Intern [Summer 2027] | San Jose, CA | Internship | 2026-12-16 6:22 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736958006) |
 | **Anika** | QA Compliance Specialist | Bedford, MA | Entry-level job | 2026-12-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b22e3ee1088b4cc18e45410) |
 | **Thermiq Systems** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b22a3d7a6f00505d4e60b95) |
 | **RadNet** | Diagnostic Report & QA Analyst | Maryland | Entry-level job | 2026-12-16 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6afccd0b2ac165125e4ccba6) |
@@ -75,6 +76,7 @@
 | **Marketeq Digital Solutions** | Software Quality Assurance Intern ( U.S.A Only ) | United States | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b21c9f2f16ddea9fb4c2c5f) |
 | **Bandai Namco Toys & Collectibles America Inc** | Toy Coordinator, QA/QC | Irvine, CA | Entry-level job | 2026-12-15 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b21a7c7f16ddea9fb4c16ae) |
 | **Relativity Space** | Software Development Engineer in Test I | Long Beach, CA | Entry-level job | 2026-12-15 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ad6a9ce67bec1d0d9c713b2) |
+| **Discord** | QA Automation Engineer, Oracle ERP | San Francisco Bay Area or Remote (U.S.) | Entry-level job | 2026-12-15 3:10 PM | [Apply](https://job-boards.greenhouse.io/discord/jobs/8987422002) |
 | **General Dynamics Ordnance and Tactical Systems** | Intern, Technical Support (QA Engineer) | Lincoln, NE | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2181a2232bf49fe2e726ae) |
 | **SimpliSafe** | QA Analyst | Richmond, VA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1722e2cdbb1ec8fa4abee7) |
 | **The Goddard School** | Quality Assurance (QA) Monitor | Alexandria, VA, US | Entry-level job | 2026-12-15 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a1c9646c2a87d6cd3e08524) |

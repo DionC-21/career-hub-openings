@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Procter & Gamble** | R&D PhD Summer Intern – Polymer Synthesis | Mason, OH | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6ac65ed2d9621c5b283a87db) |
 | **Lockheed Martin** | Photolithography/Thin Film Coating Manufacturing Engineer/ Entry-Level | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a82bdf79b859b227766ada5) |
 | **SpaceX** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
 | **CACI International Inc** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b2c2c087906d2159fe4969b) |
@@ -23,7 +24,6 @@
 | ↳ | appLab™ Intern – Plastics and Polymer Engineering SUMMER | Bloomsburg, PA | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1ac7b24cbc6d6832c466) |
 | **CNH** | Materials Engineering Intern - Paint & Polymers | New Holland, PA | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6b1a6ffd56287530732d4c6e) |
 | **Copeland** | Materials, Metallurgy, Chemistry & Polymer Engineering Internship Program (Spring & Summer 2027) | Sidney, OH | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6afaf78f04af1c9f075c2f7a) |
-| **Procter & Gamble** | R&D PhD Summer Intern – Polymer Synthesis | Mason, OH | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6ac65ed2d9621c5b283a87db) |
 | **Hayward Holdings, Inc.** | Plastics Engineer Intern | Clemmons, NC | Internship | 2026-12-06 ~7:00 AM | [Apply](https://jobright.ai/jobs/info/6adb861e0a4cc7090f97346d) |
 | **Parker Hannifin** | Elastomer Adhesives and Coatings Application Engineering Intern - Summer 2027 - Erie,PA | Erie, PA | Internship | 2026-12-05 ~11:08 AM | [Apply](https://jobright.ai/jobs/info/6aa5eade2ed333b4ea5c86c9) |
 | ↳ | Elastomer Adhesives and Coatings Chemical Research Technology Internship - Summer 2027 - Erie, PA | Erie, PA | Research | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6abe52f08ff3fb9b3bc7338a) |

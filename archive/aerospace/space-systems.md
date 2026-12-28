@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-145 postings from 90 to 180 days ago. Many of these have closed.
+146 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -136,6 +136,7 @@
 | **BAE Systems** | Engineer I - Space Vehicle Systems – Simulators Software | Boulder, CO | Entry-level job | 2026-07-11 ~3:06 PM | [Apply](https://jobright.ai/jobs/info/6a5270d1e726ec56126a30ee) |
 | **SpaceX** | Mission Integration Engineer, AI (Starshield) - Top Secret Clearance | Hawthorne, CA | Entry-level job | 2026-07-10 ~3:00 PM | [Apply](https://jobright.ai/jobs/info/6a2b4d291de59e0682a88f9e) |
 | ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-10 ~8:57 AM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
+| **Scale AI** | Account Executive, Space Force | Colorado Springs, CO; Los Angeles, CA; Washington, DC | Entry-level job | 2026-07-09 12:47 PM | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4713532005) |
 | **Lockheed Martin** | Satellite Mission Engineer Asc | Colorado Springs, CO | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a4c136a6189f64e437f1013) |
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
 | ↳ | Mechanical Engineer - Manufacturing Machinery, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-05 ~1:53 PM | [Apply](https://jobright.ai/jobs/info/69f4d5270b36ff035474f5db) |

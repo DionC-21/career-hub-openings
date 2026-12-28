@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,009 postings from 90 to 180 days ago. Many of these have closed.
+1,028 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,8 @@
 | **Tradeweb** | Junior Application Support Engineer | Jersey City, NJ | Entry-level job | 2026-09-25 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a96a86e246d697dcee00e90) |
 | **Applied Materials** | Process Support Engineer | Malta,NY, US | Entry-level job | 2026-09-25 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a1f4caedce5db1256d1415b) |
 | **IBM** | Associates Application Developer 2027 - ServiceNow | Baton Rouge, LA | Entry-level job | 2026-09-25 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a9e236a2c964816f65ebcac) |
-| ↳ | Intern Application Developer 2027-ServiceNow | Chicago, IL | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab66e55c6fe0dec811a4bd4) |
+| **OpenAI** | Dedicated Support Engineer - Toronto | Ontario - Remote; Canada | Entry-level job | 2026-09-25 1:33 PM | [Apply](https://jobs.ashbyhq.com/openai/295464f1-7d48-468f-afe2-87f9075b7a20) |
+| **IBM** | Intern Application Developer 2027-ServiceNow | Chicago, IL | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab66e55c6fe0dec811a4bd4) |
 | ↳ | Intern Application Developer 2027-ServiceNow | New York, NY | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab66e54c6fe0dec811a4bd3) |
 | ↳ | Intern Application Developer 2027 - ServiceNow | Research Triangle Park, NC | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab66e6ab3db59402d10061b) |
 | **First Citizens Bank** | 2027 IT Summer Intern - Systems Engineer (Raleigh, NC) | Raleigh, NC | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab66f64d85922de20ce4cc1) |
@@ -58,13 +59,16 @@
 | **Hakkōda, an IBM Company** | Intern Application Developer 2027-ServiceNow | New York, NY | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab744fd3a2ec87116e25d7d) |
 | ↳ | Intern Application Developer 2027-ServiceNow | Chicago, IL | Internship | 2026-09-25 | [Apply](https://jobright.ai/jobs/info/6ab88fac3a2ec87116e27caf) |
 | **HelloFresh** | Systems Analyst | Goodyear, AZ | Entry-level job | 2026-09-24 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6ab5cc51c6fe0dec811a36b0) |
+| **OpenAI** | Forward Deployed Engineer - London | London, UK; United Kingdom | Entry-level job | 2026-09-24 10:10 PM | [Apply](https://jobs.ashbyhq.com/openai/cf83e70e-6949-480f-ad97-df0f22cd0283) |
 | **NCCI** | IT Infrastructure Internship | Boca Raton, FL | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6a9ae6799c24314c35f95c44) |
+| **OpenAI** | Dedicated Support Engineer - San Francisco | San Francisco; United States | Entry-level job | 2026-09-24 5:20 PM | [Apply](https://jobs.ashbyhq.com/openai/2348230a-295f-434d-9b16-653e01ddbd0b) |
 | **AT&T** | Network Implementation Engineer - Chandler, AZ | Chandler, AZ | Entry-level job | 2026-09-24 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6ab57ab0b3db59402d0fcdd8) |
 | **Vivie** | Associate Systems Analyst | Alexandria, MN | Entry-level job | 2026-09-24 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ab5696bc6fe0dec811a0e07) |
 | **CJ Schwan's** | IT Systems Developer Internship - Summer 2027 | Hopkins, MN | Internship | 2026-09-24 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ab421c564816213f2d97774) |
 | **The Advocates** | Systems & Integration Engineer | Seattle, WA | Entry-level job | 2026-09-24 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6ab5555cd85922de20ce0883) |
 | **NYISO** | Associate Market Solutions Engineer (Spark Program) | Rensselaer, New York | Entry-level job | 2026-09-24 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6980e52eabff4c399a9fabba) |
 | **Lockheed Martin** | Asc. IT Systems Engineer- Onsite in Grand Prairie, TX | Grand Prairie, TX | Entry-level job | 2026-09-24 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab43b53ef911c35dffa4126) |
+| **Palantir** | Forward Deployed Software Engineer - US Government | Kitsap, WA | Entry-level job | 2026-09-24 10:50 AM | [Apply](https://jobs.lever.co/palantir/a2e9ab0f-4dd1-4744-92b9-edc7ae393c58) |
 | **Northrop Grumman** | Computer Systems Analyst | Huntsville, AL | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab19a21191d8c340dbdbc44) |
 | **Intermountain Health** | Systems Analyst | United States | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab6c88281e327c4bf201267) |
 | **Gulfstream Aerospace** | Summer 2027 - ERP Development Analyst - Collegiate Intern | Savannah, GA | Internship | 2026-09-23 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6ab2a00e1e4847ddae915314) |
@@ -105,6 +109,7 @@
 | **Procter & Gamble** | Forward Deployed Software Engineer, Warehouse Innovation | Cincinnati, OH | Entry-level job | 2026-09-21 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a7e345719ce4e6e9d931ff6) |
 | **Accenture** | Junior Forward Deployed Engineer | Arlington County, Arlington, VA | Entry-level job | 2026-09-21 6:15 PM | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4715182006) |
 | **Nanonets** | Forward Deployed Engineer | Palo Alto, CA | Entry-level job | 2026-09-21 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6ab18d4332552369083e2d1b) |
+| **CoreWeave** | Technical Support Engineer (Bare Metal) | Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY | Entry-level job | 2026-09-21 4:20 PM | [Apply](https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006) |
 | **Invenergy** | Intern, Grid Integration Engineering | Chicago, IL | Internship | 2026-09-21 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6ab13af1191d8c340dbd94d9) |
 | **Signal Corps Regimental Association** | Technology Intern - Infrastructure and IT Management | Chicago, IL | Internship | 2026-09-21 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6ab0e2ffd117cfe358e58481) |
 | **Philip Morris International** | Undergraduate Intern - Information Technology Summer 2027 Job Details / PMIProd | Stamford, CT | Internship | 2026-09-21 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6ab0ef84298e33fa6abaacb8) |
@@ -150,6 +155,7 @@
 | **American Equity** | IT Intern, SAP Security | West Des Moines, IA | Internship | 2026-09-17 ~3:10 PM | [Apply](https://jobright.ai/jobs/info/6aac1a1e3d96632d741a932b) |
 | **Lockheed Martin** | Electrical System Design Integration Engineer, Early Career | Sunnyvale, CA | Entry-level job | 2026-09-17 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6aab38ef76707040fb084bf9) |
 | **nCino** | Associate Support Engineer | Lehi, UT | Entry-level job | 2026-09-17 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6aabea133e3ce93970c7aa7a) |
+| **Glean** | Designated Technical Support Engineer | Mountain View, CA; San Francisco, CA | Entry-level job | 2026-09-17 8:42 AM | [Apply](https://job-boards.greenhouse.io/gleanwork/jobs/4734005005) |
 | **The TJX Companies, Inc.** | Salesforce Developer | Marlborough, MA | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6aad5ab92e757fcb5c8b7cee) |
 | **NiSource** | Intern IT Network | Merrillville, IN | Internship | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6a96e672d13b4819f39dda09) |
 | **Selective Insurance** | IT Early Career Associate - (Hybrid) | Short Hills, NJ | Entry-level job | 2026-09-16 ~9:43 PM | [Apply](https://jobright.ai/jobs/info/6aab2bc04be87a72913a3931) |
@@ -218,6 +224,7 @@
 | **Collins Aerospace** | Production Support Engineering Co-Op (Summer/Fall 2027) | Middletown, CT | Internship | 2026-09-14 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6aa7c8c1930bff471a2a3fd8) |
 | **Belden Inc.** | IT Internship Job Details / Belden Inc | Richmond, IN | Internship | 2026-09-14 ~7:15 AM | [Apply](https://jobright.ai/jobs/info/6aa7badb82e82a31997c26ae) |
 | **Collins Aerospace** | Production Support Engineering Co-op (Winter/Spring 2027) | Middletown, CT | Internship | 2026-09-14 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6aa7c081a77a53f5a1575f7f) |
+| **Anthropic** | Forward Deployed Engineer | London, UK | Entry-level job | 2026-09-14 5:07 AM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5423029008) |
 | **Foresight** | Junior Solutions Engineer - USA | San Francisco, CA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa9d50f09ae03adcacdf9b5) |
 | **Blue Cross of Idaho** | IT Applications Engineer | Meridian, ID | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa9f17f3387a3d9b67d8218) |
 | **BWXT** | Intern - IT .NET Developer (Summer 2027) Job Details / BWXT | Lynchburg, VA | Internship | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa8ceb683a6750b1adfa485) |
@@ -235,6 +242,8 @@
 | **Western Digital** | Channel Integration Engineer Co-op | Rochester, MN | Internship | 2026-09-11 6:04 PM | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
 | **Baidu USA** | Forward Deployed Engineer Intern | Mountain View, CA | Internship | 2026-09-11 6:04 PM | [Apply](https://job-boards.greenhouse.io/baidu/jobs/8197142) |
 | **MKS Inc.** | Associate IT Analyst | Andover, MA | Entry-level job | 2026-09-11 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6aa42a388275e3a21175f375) |
+| **OpenAI** | Forward Deployed Engineer (FDE) - Seattle | Seattle; United States | Entry-level job | 2026-09-11 4:56 PM | [Apply](https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9) |
+| ↳ | Forward Deployed Engineer (FDE) - SF | San Francisco; United States | Entry-level job | 2026-09-11 4:56 PM | [Apply](https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688) |
 | **Lawrence Livermore National Laboratory** | Energy Systems Analyst Graduate Intern - Fall 2026 | Livermore, CA | Internship | 2026-09-11 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a87a6e9680f314a29d3a0d5) |
 | **Caterpillar Inc.** | 2027 Summer Corporate Intern - Information Technology | Irving, TX | Internship | 2026-09-11 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a99d7ee8a8b765bc55f5d7e) |
 | **Mayo Clinic Healthcare London** | IT Intern | Rochester, MN | Internship | 2026-09-11 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6aa411f3f7baf881567cd121) |
@@ -267,7 +276,9 @@
 | **Entegris** | IT Digital Operations & Supply Chain Data Co-op | Round Rock, TX | Internship | 2026-09-09 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413) |
 | **COLSA** | ServiceNow Developer 1 | Louisiana | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa38d2c4238ea18d430c82a) |
 | **Auto-Owners Insurance** | IT Document Automation Developer Intern | Lansing, MI | Internship | 2026-09-09 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471) |
+| **Anthropic** | Business Systems Analyst, New Product Introduction | San Francisco, CA / New York City, NY / Seattle, WA | Entry-level job | 2026-09-08 7:38 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5416829008) |
 | **Keysight Technologies** | Solutions Engineer (Recent Graduate) | Santa Clara, CA | Entry-level job | 2026-09-08 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a920280360363009919583a) |
+| **OpenAI** | Forward Deployed Engineer - London (Spanish-speaking) | London, UK; United Kingdom | Entry-level job | 2026-09-08 5:16 PM | [Apply](https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706) |
 | **Retell** | Forward Deployed Engineer, Intern | San Francisco Bay Area | Internship | 2026-09-08 ~4:17 PM | [Apply](https://jobright.ai/jobs/info/6aa054e9dbc0e60e37e0cf50) |
 | **Keysight Technologies** | Solutions Engineer (Recent Graduate) | Arlington Heights, IL | Entry-level job | 2026-09-08 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6aa040bba2266b538d22f323) |
 | **Asphalt Green** | Associate Salesforce Developer | New York, NY | Entry-level job | 2026-09-08 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6aa03cdc500b01124c777a37) |
@@ -505,6 +516,7 @@
 | **Amazon** | ITS Support Engineer I | Nashville, TN | Entry-level job | 2026-08-19 ~5:03 AM | [Apply](https://jobright.ai/jobs/info/6a5e80b6f3674a0545d295d5) |
 | ↳ | IT Support Engineer I, OTS | Tucson, AZ | Entry-level job | 2026-08-19 ~5:03 AM | [Apply](https://jobright.ai/jobs/info/6a536fc99fbdab22fe13f596) |
 | ↳ | IT Support Engineer I, OpsTech IT | San Diego, CA | Entry-level job | 2026-08-19 ~5:03 AM | [Apply](https://jobright.ai/jobs/info/6a5f99d68c7fd835513b9d34) |
+| **Baseten** | Forward Deployed Engineer (Training) | San Francisco; United States | Entry-level job | 2026-08-19 12:56 AM | [Apply](https://jobs.ashbyhq.com/baseten/11ab2593-6648-4943-ab4a-284fe7e89720) |
 | **Pursuit Aerospace** | Intern IT | Whitesboro, NY | Internship | 2026-08-18 ~10:13 PM | [Apply](https://jobright.ai/jobs/info/6a84f4a358ded76ad8fea220) |
 | **Rivian** | Application Integration Engineer | Irvine, CA | Entry-level job | 2026-08-18 ~9:55 PM | [Apply](https://jobright.ai/jobs/info/6a84f11858ded76ad8fea178) |
 | **Amazon** | Mission Operations Support Engineer, Amazon LEO - Mission Operations | Redmond, WA | Entry-level job | 2026-08-18 ~9:55 PM | [Apply](https://jobright.ai/jobs/info/6a71660acb96192a36848bc5) |
@@ -568,7 +580,9 @@
 | **Pacific Coast Supply, LLC** | SAP Developer I Job Details / My Career Site | Rancho Cordova, CA | Entry-level job | 2026-08-12 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a7ca433dc3dff2d1c0c808f) |
 | **Pacific Coast Companies Inc** | SAP Developer I | Rancho Cordova, CA | Entry-level job | 2026-08-12 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a7ca6eb7c52154b59f5b742) |
 | **Pacific Coast Companies** | SAP Developer I | Rancho Cordova, CA | Entry-level job | 2026-08-12 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a7cd839a346cb6c8d5f05fc) |
+| **Anthropic** | Forward Deployed Engineer | New York City, NY; San Francisco, CA; Seattle, WA | Entry-level job | 2026-08-12 4:21 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) |
 | **Vertiv** | IT Systems Product Management Intern - Summer 2027 | Westerville, OH | Internship | 2026-08-12 4:18 PM | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239) |
+| **Anthropic** | IT Support Engineer | New York City, NY; San Francisco, CA; Seattle, WA | Entry-level job | 2026-08-12 3:57 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5386949008) |
 | **New Charter** | IT Support Engineer | Denver, CO | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7e122e0cd4a0703257da9c) |
 | **CAI** | Entry-Level Systems Analyst | Orlando, FL | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a70e5e8357dfc6ff2b3bce8) |
 | **Vericast** | IT Support Engineer I - Manufacturing Plant ONSITE | Salt Lake City, UT | Entry-level job | 2026-08-11 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a68bfec207d4f2e632e4824) |
@@ -634,9 +648,11 @@
 | **Acquired Data Solutions, Inc.** | Intern: Test Integration Engineer | Rockville, MD | Internship | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a7409407b3417772addea2e) |
 | **Securin** | IT Support Engineer | Albuquerque, NM | Entry-level job | 2026-08-04 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a43308d4461bf091787aab6) |
 | **HP** | Camera Solutions Engineer | Austin, Texas of America | Entry-level job | 2026-08-04 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a3adf9d1232144fb157081b) |
+| **Figure** | IT Operations Specialist (SP) | São Paulo, SP, Brasil | Entry-level job | 2026-08-04 7:18 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4702538006) |
 | **SSA Marine** | Portfolio Support Engineer | Seattle, WA | Entry-level job | 2026-08-04 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a72536f71acd469eeda77bf) |
 | ↳ | Portfolio Support Engineer-non IT | Seattle, WA | Entry-level job | 2026-08-04 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a72536f71acd469eeda77bf) |
 | **BEGA North America** | Solutions Engineer I | Carpinteria, CA | Entry-level job | 2026-08-04 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a724fca02d93145bf89401b) |
+| **Together AI** | Technical Support Engineer (GPU Clusters) - US Weekends | Remote | Entry-level job | 2026-08-04 6:24 PM | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5202015007) |
 | **Kognitos** | Forward Deployed Engineer — Associate (Contract-to-Hire) | Mountain View, CA | Entry-level job | 2026-08-04 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6a72468dee751e0c79347ee9) |
 | **CNO Financial Group** | Enterprise Architecture IT Intern - REMOTE | United States | Internship | 2026-08-04 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a70efb2422dce5cda1d0719) |
 | ↳ | Enterprise Architecture IT Intern - REMOTE | Carmel, IN | Internship | 2026-08-04 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a7230a445b6af1c30dbd232) |
@@ -698,6 +714,7 @@
 | **Akima** | Systems Analyst I (Active Secret Clearance) - 1st Shift position - Monday – Friday (7:00 AM – 3:00 PM) | Sterling, Virginia | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a6af7df32f9300c3a3dc044) |
 | **Colony Brands, Inc.** | IT Developer Internship | Wisconsin | Internship | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6c0d1eca1f9338465fdadf) |
 | **Amazon** | IT Support Engineer I, Ops Tech Solutions (OTS) | Fredericksburg, VA | Entry-level job | 2026-07-29 ~9:45 PM | [Apply](https://jobright.ai/jobs/info/6a67bb1fd0fb4c3df393e693) |
+| **Baseten** | IT Support / Operations Engineer | San Francisco; United States | Entry-level job | 2026-07-29 8:50 PM | [Apply](https://jobs.ashbyhq.com/baseten/c07eb44f-b5fa-4808-90b7-03b265d97836) |
 | **University Enterprises, Inc.** | Student Assistant - CA DMV Customer Services Division - Information Technology - Hybrid | Sacramento, CA | Entry-level job | 2026-07-29 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a6a69a98693c23e7fb7aa44) |
 | **California Energy Commission** | Student Assistant - CA DMV Customer Services Division - Information Technology - Hybrid | Sacramento, CA | Entry-level job | 2026-07-29 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a6a69a5c63ba56308f53230) |
 | **Edmund Optics** | Solutions Support Engineer | Cherry Hill, NJ | Entry-level job | 2026-07-29 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a56831621f64463ad355136) |
@@ -747,6 +764,7 @@
 | **The Wonderful Company** | Desktop Support Engineer I | Del Rey, California | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a65c9500c8e2b4f36dd437a) |
 | **DensityAI** | Associate IT Support Engineer | Mountain View, CA | Entry-level job | 2026-07-24 ~10:51 PM | [Apply](https://jobright.ai/jobs/info/6a370ec3a0f3e56e86d6c43d) |
 | **Alegeus** | Application Support Engineer | Maitland, FL | Entry-level job | 2026-07-24 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a63bfbe0c8e2b4f36dcfa68) |
+| **Anthropic** | IT Support Engineer, Executive Support | San Francisco, CA | Entry-level job | 2026-07-24 6:01 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5370555008) |
 | **New Charter** | Onsite IT Support Engineer | Denville, NJ | Entry-level job | 2026-07-24 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a6226d0846162391c934180) |
 | **City of Arlington** | Asset System Analyst | United States | Entry-level job | 2026-07-24 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a63ae1187cef057612c9ef1) |
 | **City of Austin** | Austin Aviation, IT Business Systems Analyst - Undergraduate Intern | United States | Internship | 2026-07-24 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a63ae23979290281c703731) |
@@ -761,6 +779,7 @@
 | **DataMap** | ERP Analyst I | Overland Park, KS | Entry-level job | 2026-07-23 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a6240baf805ef6ff4231a41) |
 | **ICF** | Associate ServiceNow Developer (Secret Clearance Required) | Reston, VA | Entry-level job | 2026-07-23 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a580cc872fe7a7b98dccba7) |
 | **Amtelco** | Technical Implementation Engineer | McFarland, WI | Entry-level job | 2026-07-23 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a6252fd846162391c935252) |
+| **Databricks** | Forward Deployed Engineer (FDE) - Public Sector | United States | Entry-level job | 2026-07-23 4:18 PM | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002) |
 | **New Charter** | Onsite IT Support Engineer | Denville, New Jersey | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a6226d0846162391c934180) |
 | **RTX** | Analyst: F135 Hardware Customer Support Engineer (Onsite) | East Hartford, CT | Entry-level job | 2026-07-23 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a62175a07e15f1ab0e4440d) |
 | **Google** | RTL Design and Integration Engineer | Sunnyvale, CA, USA | Entry-level job | 2026-07-23 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a29ad9cd3ec8317fe13fc7d) |
@@ -1006,12 +1025,12 @@
 | **BETSOL** | Associate IT Support Engineer (Early Career) - Broomfield | Broomfield, CO, USA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a330e1f910b734910713ac9) |
 | **Healthpeak Properties, Inc.** | Forward Deployed Software Engineer Internship | Irvine, CA | Internship | 2026-07-01 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a420c6a16b1493953284e3c) |
 | **Restaurant Technologies** | IT Intern | Mendota Heights, Minnesota | Internship | 2026-07-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a458b10c2d11a6a46669843) |
-| **Flagship Specialty Partners** | Forward Deployed Software Engineer | Charlotte, NC, US | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a456632971cd25b06f88bd9) |
 | **Washington University in St. Louis** | Network Systems Analyst - WashU IT | St. Louis, MO | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d3b51d0d05163cccc91) |
 | **Walgreens** | IT Support Engineer | 130 ENTERPRISE DR, PITTSBURGH, PA 15275 | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a43f2c70153061b8b3deb70) |
 | **Northrop Grumman Australia** | Computer Systems Analyst - Windows | Linthicum, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46cf160dd56c76cc2faffe) |
 | **New Jersey Courts** | Junior Applications Developer (Information Technology Analyst 1) | Trenton, NJ | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a31a87a35e80310003a8723) |
 | **Intel** | Intel Process Integration Engineer - (FE) | US, Arizona, Phoenix, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a284cc3fd37e62bb47a8328) |
+| **Flagship Specialty Partners** | Forward Deployed Software Engineer | Charlotte, NC, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a456632971cd25b06f88bd9) |
 | **Amazon** | IT Support Engineer I, Ops Tech Solutions (OTS) | Hebron, KY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69f15cceb27fee43e8cd8b05) |
 | ↳ | IT Support Engineer I, Ops Tech Solutions (OTS) | Stone Mountain, GA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0c6eb4963f7a67d95d7928) |
 | **Akima** | Systems Analyst I (Active Secret Clearance) - 1st Shift position - Monday – Friday (8:00 AM – 4:00 PM) | Sterling, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a1f0afa8049156781166234) |

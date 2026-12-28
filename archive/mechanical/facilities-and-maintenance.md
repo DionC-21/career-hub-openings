@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-816 postings from 90 to 180 days ago. Many of these have closed.
+815 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -817,7 +817,6 @@
 | **GE Vernova** | Graduate Field Service Engineer | Findlay, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ef92490a6e095553055d0f) |
 | **Dematic** | Controls Commissioning Engineer | Plano, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455257971cd25b06f8874a) |
 | **Canon EMEA** | Field Service Engineer I (semiconductor) | Boise, ID | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45092a9b6dfb6da322bf4a) |
-| ↳ | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d431f3019f3fa83132ee) |
 | **Beckman Coulter Life Sciences** | Field Service Engineer - Virginia | Richmond, Virginia of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4551613dbab558e29a0df4) |
 | ↳ | Field Service Engineer - Columbus, Ohio | Columbus, Ohio of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45515c3dbab558e29a0df3) |
 | **Beckman Coulter Diagnostics** | Field Service Engineer- Hematology- Tri-Cities, WA | Kennewick, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28bc2d7061b51a3a5f78da) |

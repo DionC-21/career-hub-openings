@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-94 postings from 90 to 180 days ago. Many of these have closed.
+97 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Cerebras** | ML Runtime and Kernel Engineer - Core ML | Sunnyvale, CA; Toronto, CAN; United States | Entry-level job | 2026-09-28 1:29 PM | [Apply](https://jobs.ashbyhq.com/cerebras/d6df4a44-a05f-4fac-b012-6d2e8bb981f6) |
 | **Elevated Web Design** | Systems Software Engineering Internship | United States | Internship | 2026-09-24 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6ab543e6c6fe0dec811a008e) |
 | **IBM** | Quantum Control Pulse-Level Compiler Intern 2027 | Cambridge, MA | Internship | 2026-09-22 ~1:09 PM | [Apply](https://jobright.ai/jobs/info/6ab28eeb78c69ff506c3ee97) |
 | **NVIDIA** | Compiler Engineer, Agentic Compilation Systems - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-09-21 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6ab1adfcd43eb922ca0c089d) |
@@ -24,6 +25,7 @@
 | **KLA** | Linux Systems Engineer for Image Computer Product Development | Milpitas, CA of America | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a4c6564c2d11a6a4667ac9e) |
 | **General Dynamics Mission Systems** | Payload Control System Software/Systems Engineering Intern - Summer 2027 | Middletown, RI; Manassas, VA | Internship | 2026-09-09 6:35 PM | [Apply](https://careers-gdms.icims.com/jobs/74848/job?mobile=true&needsRedirect=false) |
 | **State of Florida** | OPERATING SYSTEMS PROGRAMMER I - 71001794 | Tallahassee, FL | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa39448c5a856ac7e33a379) |
+| **OpenAI** | Control Systems Software Engineer, Robotics | San Francisco; United States | Entry-level job | 2026-09-08 6:02 PM | [Apply](https://jobs.ashbyhq.com/openai/60573bf4-13ad-4933-aba7-729f428e9f69) |
 | **Intel** | System Software Engineer | Hillsboro, OR | Entry-level job | 2026-09-08 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a677099d0fb4c3df393cd60) |
 | **ByteDance** | Student Researcher - Compiler (Seed Infra) - 2026 Start | San Jose, CA | Research | 2026-09-08 ~8:15 AM | [Apply](https://jobright.ai/jobs/info/6a85c0ace459fa3baa86394d) |
 | ↳ | Student Researcher - Compiler (Seed Infra) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-08 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6a7286d502d93145bf8950f2) |
@@ -69,6 +71,7 @@
 | ↳ | Systems Software Engineer, Accelerated Kubernetes Performance and Scale - New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-07-26 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a5ad08c3ac7627fe9005212) |
 | **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, California | Internship | 2026-07-23 ~10:47 PM | [Apply](https://jobright.ai/jobs/info/6a559cbc78d1443bd1e810b7) |
 | **Cerebras** | Kernel Engineer New Grad | Canada; United States | Entry-level job | 2026-07-23 6:16 PM | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true) |
+| ↳ | Kernel Engineer | Sunnyvale, CA; United States | Entry-level job | 2026-07-23 3:33 PM | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) |
 | **Tenstorrent** | Software Intern - AI Compilers | Santa Clara, CA | Internship | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a41b5f2b526a24fc3131c22) |
 | **NVIDIA AI** | Compiler Engineer, Infrastructure - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-21 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6a5fe87333ef5c58b4000e17) |
 | **NVIDIA** | Compiler Engineer, Infrastructure - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-21 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6a5ede04f3674a0545d2b341) |

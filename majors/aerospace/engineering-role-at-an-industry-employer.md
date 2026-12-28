@@ -8,9 +8,17 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Systems Engineering Intern | Salt Lake City, UT | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b140bac05340fd786c52403) |
+| ↳ | Systems Engineering Intern (SLC, UT) | Salt Lake City, UT | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa51165930bff471a29cedd) |
+| ↳ | Systems Engineer Intern | Lynchburg, VA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b140bc077e3753873e205a7) |
+| ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Salt Lake City, UT | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b140b73b9c61e97cf3d1d84) |
+| ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Rochester, NY | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6adffa19065c4e77efafd735) |
+| ↳ | Integration/Test Engineering Intern | Carlsbad, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461) |
 | **RTX** | Control & Diagnostics Systems (CDS) Engineer I - Onsite | Jupiter, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b162f7de00bdd2555935d0b) |
 | **General Atomics Aeronautical Systems** | Electrical Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2006c8b60c288f0739abb5) |
 | **Vast** | Space Food Systems Intern | Long Beach, CA | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b329fcb2b2cc6cccfe7d33b) |
+| **Leonardo DRS** | Product Engineer New Grad | Dallas, TX | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors) |
+| ↳ | Test Engineer 1 New Grad | Danbury, CT | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors) |
 | **SpaceX** | Electrical Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a73d7a76a034212ea029ba7) |
 | **RTX** | FPGA Electrical Engineer I - Onsite | Fort Wayne, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6adbc794c5c64fa3d9cb1257) |
 | **General Atomics** | Electrical Engineer | Poway, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b0d949e4ecd54c2a7ec8b34) |
@@ -216,7 +224,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Astranis Space Technologies** | Radiation Effects Engineer Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-25 ~5:04 AM | [Apply](https://jobright.ai/jobs/info/6abd9913d9621c5b2838d2be) |
 | **Northrop Grumman** | Associate Manufacturing Engineer | El Segundo, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2d6bef1ed0bb0535071608) |
 | ↳ | Manufacturing Engineer | Palmdale, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2d6bf501d02c0be7f12b88) |
-| **L3Harris Technologies** | Systems Engineering Intern | Salt Lake City, UT | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af61f0980054650a5e7c306) |
 | **General Atomics Aeronautical Systems** | Intern - Mechanical Engineer | Herndon, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1cac00be37db81c2bc8f95) |
 | ↳ | Intern - Systems Engineer | Herndon, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1ca57b49b4975ff6bdfa1e) |
 | ↳ | Intern - Mechanical Engineering | Acton, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1ca57c49b4975ff6bdfa1f) |
@@ -804,10 +811,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineer I - Signal Processing (Onsite) | Miami, FL | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b270d5a8adab3bec560f395) |
 | ↳ | Systems Engineer I - Signal Processing (Onsite) | San Jose, CA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b270d588c05d77f4126afab) |
 | ↳ | Systems Engineer I - Signal Processing (Onsite) | Houston, TX | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b280a4d8adab3bec56114a6) |
-| **L3Harris Technologies** | Systems Engineering Intern (SLC, UT) | Salt Lake City, UT | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6aa51165930bff471a29cedd) |
-| ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Salt Lake City, UT | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6adff9f60a4cc7090f985126) |
-| ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Rochester, NY | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b140be705340fd786c5247a) |
-| ↳ | Systems Engineering Intern (SLC, UT) Job Details / L3HHCM20 | Salt Lake City, UT | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b140bc377e3753873e205b3) |
+| **L3Harris Technologies** | Systems Engineering Intern (SLC, UT) Job Details / L3HHCM20 | Salt Lake City, UT | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b140bc377e3753873e205b3) |
 | ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Forest, Virginia | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b140bcade6c72603b51420e) |
 | ↳ | Systems Engineering Intern Job Details / L3HHCM20 | Lynchburg, VA | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b140b1fde6c72603b514071) |
 | ↳ | Associate, Quality Engineering (Clifton, NJ) | Clifton, NJ | Entry-level job | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6aff080ec1c02a9acd807ec9) |
@@ -1035,8 +1039,7 @@ The title of these roles does not name the field, so read the posting before you
 | **RAVE Aerospace** | Intern - Certification Engineering | Brea, CA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1715b6bacfefb9f725c254) |
 | **Anduril Industries** | Winter 2027 Test & Evaluation Engineer Co-op | Costa Mesa, CA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b049a9b2d88b678f1177afd) |
 | **Rocket Lab** | Systems Engineer I | Long Beach, CA | Entry-level job | 2026-12-07 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b171693b9f85466568f2f81) |
-| **L3Harris Technologies** | Integration/Test Engineering Intern | Carlsbad, CA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6aa3e1c4f3aa936e2cdae6aa) |
-| ↳ | Integration/Test Engineering Intern Job Details / L3HHCM20 | Carlsbad, CA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461) |
+| **L3Harris Technologies** | Integration/Test Engineering Intern Job Details / L3HHCM20 | Carlsbad, CA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461) |
 | **Northrop Grumman** | Calling all Cleared Systems Engineers! | Aurora, CO | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6abaf5ad1acb8fc6f09c2768) |
 | **General Dynamics** | Systems Engineer | Pittsfield, MA | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6b1703f10e5f00f17d06a4cd) |
 | **BAE Systems** | Quality Engineer I | Westminster, CO | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6b1705fc846376c5e53c76f7) |
@@ -1070,8 +1073,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Manufacturing Engineer Associate - E1 | Lexington, KY | Entry-level job | 2026-12-05 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b13670019a2251d9057d4a2) |
 | **Zipline** | Controls Engineer Intern (Spring 2027) | South San Francisco, CA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6a85dad974e02153f1458d2b) |
 | **Anduril Industries** | 2026 Early Career Test & Evaluation Engineer | Channel Islands, California | Entry-level job | 2026-12-05 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6af7b2e5d0eefb7d11b8f063) |
-| **L3Harris Technologies** | Systems Engineer Intern | Lynchburg, VA | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6af82a4b35427cce9bb2be62) |
-| ↳ | Systems Engineer Intern Job Details / L3HHCM20 | Lynchburg, VA | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b140bc077e3753873e205a7) |
+| **L3Harris Technologies** | Systems Engineer Intern Job Details / L3HHCM20 | Lynchburg, VA | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b140bc077e3753873e205a7) |
 | ↳ | Systems Engineer Intern | Mason, OH | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b131be47a4d7d5d6e91c700) |
 | ↳ | Systems Engineer Intern Job Details / L3HHCM20 | Mason, OH | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b140ace77e3753873e2040c) |
 | **Honeywell Aerospace** | Electronic Design Engineer I | Colorado Springs, CO | Entry-level job | 2026-12-05 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6af778348242286400645954) |
@@ -1506,5 +1508,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Pursuit Aerospace** | Engineering Intern (Winter) | Plainville, CT | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b009f733a9a0230ab02909d) |
 | **Butler Aerospace & Defense** | Drafting Engineer - Intern | Phoenix, AZ | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b00a806d1fe3bc162e3da16) |
 | **L3Harris Technologies** | Manufacturing Engineering Intern | Camden, AR | Internship | 2026-11-20 ~3:52 PM | [Apply](https://jobright.ai/jobs/info/6aff5c69b88323bd981be255) |
-| ↳ | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
-| **United Launch Alliance (ULA)** | Systems Test Engineer 1 | Decatur, AL | Entry-level job | 2026-11-20 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b007d90e0dc961959281660) |

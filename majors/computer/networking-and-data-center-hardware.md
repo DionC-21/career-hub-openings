@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-45 postings from the last 90 days, newest first. Updated 2026-12-28.
+47 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | **Semtech** | Signal Integrity Validation Intern | Stansted, Sevenoaks, UK | Internship | 2026-12-10 | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Signal-Integrity-Validation-Internship--University-Placement-Year-2027-_REQ3745) |
 | **Microsoft** | Memory Circuit Design Engineer | Raleigh, NC | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afd05cb2ac165125e4cea91) |
 | **Amazon** | Electrical Design Engineer, Data Center Design Engineering | Austin, TX | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aa39cb65c11cce360365276) |
+| **Anthropic** | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | Entry-level job | 2026-12-08 7:01 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
+| ↳ | Hardware Systems Engineer, Thermal | San Francisco, CA | Entry-level job | 2026-12-08 5:36 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505796008) |
 | **Rambus** | MTS Signal Integrity | San Jose, CA | Entry-level job | 2026-12-05 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6af79dafc7349029d7097b68) |
 | **Everpure** | Signal Integrity Engineer | Santa Clara, CA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6b0f710f7f9bce3d56c5a3ac) |
 | **Meta** | Signal Integrity Intern | Menlo Park, CA | Internship | 2026-11-29 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ad29fbe25289a0b3bf57f3d) |

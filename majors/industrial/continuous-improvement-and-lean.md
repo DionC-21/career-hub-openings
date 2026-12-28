@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-294 postings from the last 90 days, newest first. Updated 2026-12-28.
+296 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lincoln Industries** | Operational Excellence Intern | Lincoln, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a4ef241a73c892d4c521) |
+| **Bombardier** | Intern/Co-op (Continuous Improvement) | Red Oak, TX | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af7eab935427cce9bb2acb1) |
 | **Regions Bank** | Quality/Process Improvement Analyst I: Consumer Collections (Location: Birmingham, AL) | Hoover, AL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32982276ff64cd1eb50d32) |
 | **Eaton** | Co-op: Continuous Improvement | Sherman, TX | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6af79826e3d8d612bf4253a2) |
 | **Applied Technical Services, LLC** | Summer Internship - Continuous Process Improvement / Quality Assurance (58868) | Marietta, GA | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6b32225c241a73c892d47467) |
@@ -63,6 +65,7 @@
 | **GE Vernova** | Continuous Improvement Lean Engineer | Pensacola, FL | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b23021da6f00505d4e651a1) |
 | **Figure** | Developer Productivity Intern [Summer 2027] | San Jose, CA | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b231cf11088b4cc18e47511) |
 | **BAE Systems** | Continuous Improvement Engineering Intern III (Summer 2027) Merrimac, NH | Merrimack, NH | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6afe25a60324c008a17e4b48) |
+| **Figure** | Developer Productivity Intern [Summer 2027] | San Jose, CA | Internship | 2026-12-16 6:01 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
 | **Schneider Electric** | Summer 2027 Continuous Improvement Intern | Fairfield, OH | Internship | 2026-12-16 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6aea048b1ba298c77776dfbd) |
 | **Smith+Nephew** | Operational Excellence Engineering Intern | Memphis, TN | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b236dc4155d4348d2e29238) |
 | **ABB** | Lean Challenge Manufacturing Intern - Summer 2027 | Selmer, TN | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b231c13714c4b0694cf221e) |
@@ -110,7 +113,6 @@
 | **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
 | **Coastal Elite Pro** | Continuous Improvement Engineering Intern – Manufacturing | Westfield, MA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17541fd3076a5cf9a9bd29) |
 | **KLN Family Brands** | Continuous Improvement Internship | Delano, MN | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b1741d1de7588c096cb19dd) |
-| **Bombardier** | Intern/Co-op (Continuous Improvement) | Red Oak, TX | Internship | 2026-12-06 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6af7eab935427cce9bb2acb1) |
 | **Warker LLC** | Continuous Improvement Engineering Intern – Manufacturing | Westfield, MA | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b1370c0de6c72603b5123bc) |
 | **Callaway Golf** | Summer 2027 Internship - Continuous Improvement Engineer | Fort Worth, TX | Internship | 2026-12-04 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b0de6d82899ca384738b759) |
 | **Atlas Copco Group** | Process Improvement Intern - Rock Hill, SC | Rock Hill, SC | Internship | 2026-12-04 ~3:01 PM | [Apply](https://jobright.ai/jobs/info/6b12fdd8593d8542eff53015) |

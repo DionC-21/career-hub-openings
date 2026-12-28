@@ -6,13 +6,32 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wyetech, LLC** | SWE 0- Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b0dc4aa4ecd54c2a7ecaa16) |
+| **MetroStar** | Associate Software Engineer (6932) | Reston, VA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b7d0a1c613142a3bba8c) |
+| **Infosys** | Specialist Programmer | Raleigh, NC | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6ae8d815fb2cd420ace6954b) |
+| **Our National Conversation (ONC)** | Software Development Intern | Los Angeles, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32b23fa1c613142a3bb92a) |
+| **L3Harris Technologies** | Intern, Software Engineer (Salt Lake City, UT) | Salt Lake City, UT | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b140b4a05340fd786c522df) |
+| **Direct Supply** | Software Engineer Intern | Milwaukee, WI | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa48a46f7baf881567cf15f) |
+| **Complication** | Software Engineering Intern — Spring 2027 | United States | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32b412a1c613142a3bb9b3) |
+| **City of Marion, Iowa** | Engineering Tech Intern (2027) | Marion, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32ae95a1c613142a3bb811) |
+| **Murata Americas** | Test Engineering Software Development Intern | Nashua, NH | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
+| **IBM** | Hardware Developer Intern | Tucson, AZ | Internship | 2026-12-28 3:13 PM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |
+| **Fiery** | Software Engineer | Fremont, CA | Entry-level job | 2026-12-28 3:12 PM | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors) |
+| ↳ | Software Engineer - Color, RIP & Imaging | Fremont, CA | Entry-level job | 2026-12-28 3:12 PM | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors) |
+| **Microsoft** | Software Engineer | Redmond, WA | Entry-level job | 2026-12-28 2:55 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
+| **UK Civil Aviation Authority** | Graduate Software Engineer | Gatwick, UK | Entry-level job | 2026-12-28 2:48 PM | [Apply](https://careers.caa.co.uk/job/Gatwick-Graduate-Software-Engineering/1465200533/?ats=successfactors) |
+| **Miller Industries, LLC** | Software Development Intern | Fenton, MI | Internship | 2026-12-28 2:46 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f) |
+| **Maximus** | Software Engineer Intern - Digital Solutions | Princeton, NJ | Internship | 2026-12-28 2:44 PM | [Apply](https://maximus.avature.net/careers/Job-Description/45786) |
 | **Warp** | Software Engineer | Remote - New York | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6920669500c9ee50eaec2f2f) |
 | **Mission Technologies, a division of HII** | SharePoint Developer 1 | Fort Meade, Maryland | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b124831cb4e76ecee63ee53) |
 | **General Atomics Aeronautical Systems** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b202c43a3e8a71b2c7deeaf) |
 | **IBM** | Hardware Developer Intern 2027 -Tucson, AZ | Tucson, AZ | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3296cea1c613142a3bae6f) |
 | **Copart** | Software Engineering Intern | Dallas, TX | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6a6b61b65c54bc4752ce8944) |
+| **Leonardo DRS** | Software Engineer 1/2 - Radar Software | Germantown, MD | Entry-level job | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors) |
 | **MTSI** | Software Development Intern | St. Louis, MO | Internship | 2026-12-28 2:10 PM | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916568075) |
+| ↳ | Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-28 2:10 PM | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916401127) |
 | **Briggs & Stratton** | Software Engineer Intern | Wauwatosa, WI | Internship | 2026-12-28 2:09 PM | [Apply](https://careers.basco.com/job/Wauwatosa-Intern-Software-Engineer-WI-53222/1460742100/?ats=successfactors) |
+| **Vodafone** | Level 6 Software Engineer Apprentice | London, UK; Newbury, UK | Internship | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698591567) |
 | **Altamira Technologies Corporation, A Parsons Company** | Junior Algorithm Developer | Warrenton, VA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b328955a1c613142a3b87ca) |
 | **NorthPoint Development** | Software Development Intern | Kansas City, MO | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328b8c76ff64cd1eb4ef8a) |
 | **DV Trading LLC** | Software Developer Intern - Summer 2027 (DV Equities) | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa4296ec1928370a285ccfc) |
@@ -32,6 +51,10 @@
 | ↳ | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | San Jose, CA | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b241122155d4348d2e2bb54) |
 | **Affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, CA | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ac028e90e027c0f3b3a02a9) |
 | **ByteDance** | Test Software Engineer Graduate (Douyin Research and Development Middle Platform) - 2027 Start | San Jose, CA | Research | 2026-12-28 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6affeba789d8ca1e84953fef) |
+| **Trinzic** | Software Application Developer Intern | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) |
+| ↳ | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
+| ↳ | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
+| ↳ | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
 | **Wolverine Trading** | Entry-Level C++ Software Engineer | Chicago, IL | Entry-level job | 2026-12-27 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b31a88e241a73c892d46b21) |
 | ↳ | Software Engineer – N-Tiered Software Developer | Chicago, IL | Entry-level job | 2026-12-27 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b31a884a1c613142a3b57f1) |
 | ↳ | Entry Level C++ Software Engineer (Spring 2027 Graduates) | Chicago, IL | Entry-level job | 2026-12-27 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b31a88aa1c613142a3b57f9) |
@@ -96,6 +119,8 @@
 | ↳ | Software Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4227f1a1669054d39f8) |
 | ↳ | Software Engineer - E2 | Hurlburt Field, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1b06864bab701e690cac3c) |
 | ↳ | Software Engineer Associate- Early Career | Owego, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b241345155d4348d2e2beb4) |
+| **KBR, Inc.** | Software Application Developer Intern for GOES-R Series Satellites | United States | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127) |
+| **Epsilon Systems Solutions, Inc.** | Computer Science Intern (Dayton OH) | Dayton, OH | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a7e3a1c613142a3bb469) |
 | **Ciena** | WaveLogic Software Intern (Summer 2027) | Atlanta, GA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab53551634ec6aa7c0cd96e) |
 | **Boston Children's Hospital** | Software Development Intern - Summer 2027 College COACH | Boston, MA | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13) |
 | **Clera** | Founding Member of Technical Staff, Research Engineer (Pre-training) | San Francisco, CA | Research | 2026-12-26 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b3073c24eb7c84abddaad0e) |
@@ -286,7 +311,6 @@
 | **Relativity Space** | Software Engineer I | Long Beach, CA | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b11f8c8d9699dd7c0d90ff9) |
 | **John Deere** | Part-Time Student - Software Engineer, Embedded OS - Cary, NC | Cary, NC | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b128e25ceef8eadd2d753fe) |
 | **Semgrep** | Software Engineer Intern | San Francisco, CA | Internship | 2026-12-25 ~10:27 AM | [Apply](https://jobright.ai/jobs/info/6aa046a95b2d5633ef3bd9d7) |
-| **Ruan** | Application Development Intern | Des Moines, IA | Internship | 2026-12-25 10:15 AM | [Apply](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) |
 | **Brady** | Software Development Intern | Milwaukee, WI | Internship | 2026-12-25 10:10 AM | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) |
 | **Intuitive Machines** | Flight Software Intern | Houston, TX | Internship | 2026-12-25 10:04 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295) |
 | **Plexus** | Software Engineer Intern - Summer 2027 | Neenah, WI | Internship | 2026-12-25 9:45 AM | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782) |
@@ -310,7 +334,6 @@
 | **Institute of Nuclear Power Operations** | Programmer Analyst Co-op - Application Services, Fall 2026 | Atlanta, GA | Internship | 2026-12-25 5:15 AM | [Apply](https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, Software Engineer, Knox Security | Mountain View, CA | Internship | 2026-12-25 ~5:04 AM | [Apply](https://jobright.ai/jobs/info/6b1b2247c4310730532549d1) |
 | **Nokia** | Applied Software R&D Engineer | Richardson, TX | Entry-level job | 2026-12-25 ~4:41 AM | [Apply](https://jobright.ai/jobs/info/6af4e4971b2c5dcbbcd6514e) |
-| **L3Harris Technologies** | Intern, Software Engineer (Salt Lake City, UT) | Salt Lake City, UT | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b11ca57a7230599b17dc535) |
 | **General Atomics Aeronautical Systems** | Intern - Software Engineer | Herndon, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1cac052e69ff207dfbc7e3) |
 | **Airborne Maintenance and Engineering Services** | Software Engineer Intern | Wilmington, OH | Internship | 2026-12-24 9:30 PM | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | **General Atomics Aeronautical Systems** | Intern - Software/ Computer Engineering, Computer Science | San Diego, CA | Internship | 2026-12-24 ~8:14 PM | [Apply](https://jobright.ai/jobs/info/6b2da404236dc79e96def544) |
@@ -689,7 +712,6 @@
 | **MSCI Inc.** | Software Engineer - Analyst | New York, NY | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2950978adab3bec5614672) |
 | **IBM** | Entry Level Hardware Developer 2027 -Poughkeepsie, NY | Poughkeepsie, NY | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b29573d8adab3bec5614c59) |
 | ↳ | Associate Application Developer Salesforce - 2027 | Baton Rouge, Louisiana | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a9e236575edfa11b4710627) |
-| **Wyetech, LLC** | SWE 0- Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-21 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b044bdfc8533c23e3c348a1) |
 | **Appian** | Software Engineering Intern | McLean, VA | Internship | 2026-12-21 ~10:48 AM | [Apply](https://jobright.ai/jobs/info/6a626309846162391c935914) |
 | **Garner Health** | Associate Software Engineer | New York, NY | Entry-level job | 2026-12-21 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6a9b91af1388387060598581) |
 | **BAE Systems** | Software Engineering Intern I, Summer 2027 (Onsite) | Indiana | Internship | 2026-12-21 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6b2926d714df4cb6e63ced67) |
@@ -821,7 +843,6 @@
 | ↳ | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | Internship | 2026-12-18 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) |
 | ↳ | Software Development Engineer | Seattle, WA; Cupertino, CA | Entry-level job | 2026-12-18 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
 | ↳ | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | Entry-level job | 2026-12-18 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
-| **Jack Henry** | Software Engineer Early Career | Monett, MO; Springfield, MO | Entry-level job | 2026-12-18 6:41 PM | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b25acb46b78cb63837070ec) |
 | **TikTok USDS Joint Venture** | Test Development Engineer - Software Assurance | Washington, DC | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b25a5f98c05d77f41266c5d) |
 | ↳ | Test Development Engineer - Software Assurance | San Jose, CA | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b25a6128adab3bec560b121) |
@@ -1010,6 +1031,7 @@
 | **Airborne Maintenance and Engineering Services** | SOFTWARE ENGINEERING INTERN - AIRBORNE ILN | Wilmington, OH | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b23d9b679cb96bfd8bee8be) |
 | **Zscaler** | Software Development Engineer | Santa Clara, CA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b23d6ec426e3652083220d4) |
 | **Draper** | Software Flight Engr | Cambridge, MA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6aeb5775fbe13dfb53df2ba6) |
+| **Palantir** | Software Engineer - Connectivity Platform and Product | New York, NY | Entry-level job | 2026-12-17 9:31 AM | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) |
 | **Intel** | EDA Tools Software Engineer | Hillsboro, OR | Entry-level job | 2026-12-17 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ae2a31deb7e8f715a60f6bb) |
 | **Rivian** | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b214fb2232bf49fe2e7049b) |
 | **Seven Research** | Core Developer - Summer Intern | New York, NY | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6a4572614f64ba41dcb4d649) |
@@ -1058,6 +1080,7 @@
 | **Apple** | AIML Resident - Cellular Software AIML | Sunnyvale, CA | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b231119665b591caac3f9fe) |
 | **MARC** | Software Engineer | New York, NY | Entry-level job | 2026-12-16 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b230bcfa6f00505d4e655f3) |
 | **Horace Mann** | Software Engineer I | United States | Entry-level job | 2026-12-16 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b230f061088b4cc18e46b35) |
+| **Figure** | Developer Productivity Intern [Summer 2027] | San Jose, CA | Internship | 2026-12-16 6:01 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
 | **CGI** | Software Developer Intern – Summer Internship Program | Hartford, CT | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b22f8561088b4cc18e45f65) |
 | **Anduril Industries** | 2027 Software Engineer Intern - Connected Warfare | Washington, DC | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b2302d493b485be54343b8c) |
 | **Keysight Technologies** | R&D Software Engineer Intern | Santa Rosa, CA | Internship | 2026-12-16 5:41 PM | [Apply](https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us) |
@@ -1099,6 +1122,7 @@
 | **Rubrik** | Software Engineer - Data Protection | Palo Alto, CA | Entry-level job | 2026-12-16 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b05ea4045a65b5da366ca27) |
 | **Microsoft** | Software Engineer - CTJ - Poly | Reston, VA | Entry-level job | 2026-12-16 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b17a08ed3076a5cf9a9d434) |
 | **Blackwatch International Corporation** | Junior Software Developer (Crestron/C#) - Active TS/SCI | Huntsville, AL | Entry-level job | 2026-12-16 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b22b27a1088b4cc18e4246a) |
+| **OpenAI** | Software Engineer, Integrity Foundations - London | London, UK; United Kingdom | Entry-level job | 2026-12-16 12:30 PM | [Apply](https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945) |
 | **York Space Systems** | Ground Software Engineering Intern | Greenwood Village, CO | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b062a300e7eacd1ea646971) |
 | **Winklevoss Capital** | Software Engineering Intern (Winter 2027) | New York, NY | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b22a85ea6f00505d4e60d6a) |
 | **OcyonBio** | Manufacturing Science and Technology Internship | Aguadilla, PR | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b22a294d650a1260a425566) |
@@ -1210,6 +1234,7 @@
 | **General Atomics Aeronautical Systems** | Software Developer I | Charlottesville, VA | Entry-level job | 2026-12-15 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b2182d87f1a1669054d01cd) |
 | **TikTok USDS Joint Venture** | Software Engineer, Data Foundation – USDS | San Jose, CA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a6c562357120971bf3ab658) |
 | **L3Harris Technologies** | Associate Software Engineer New Grad | Salt Lake City, UT | Entry-level job | 2026-12-15 2:09 PM | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
+| **OpenAI** | Software Engineer, Youth Well-Being | San Francisco; United States | Entry-level job | 2026-12-15 1:45 PM | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
 | **Savannah River National Laboratory** | ASPIRE Software Developer Undergraduate Intern | Aiken, SC | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b2169d23e9ec7da83109ce3) |
 | **Motorola Solutions** | Software Development Intern - Summer 2027 Internship | Utah | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216af6f16ddea9fb4be4b2) |
 | **IBM** | SW Developer Intern / Enterprise Platform-as-a-Service 2027 | Austin, TX | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b2171053313803f2057d34c) |
@@ -1267,12 +1292,12 @@
 | **Dryft** | Member of Technical Staff Intern - US | San Francisco, CA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6ac517f48ff3fb9b3bc8782c) |
 | **CACI** | Application Developer Intern | King George, VA | Internship | 2026-12-15 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | **Air Space Intelligence** | Software Engineer Intern | Boston, MA | Internship | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
-| **Infosys** | Specialist Programmer | Raleigh, NC | Entry-level job | 2026-12-14 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6afb8185b2e06df257974e5f) |
 | **B4Corp** | 812358 Software Engineer $280,000.00 | Chantilly, VA | Entry-level job | 2026-12-14 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b20a26f22255db1d5b2c6a1) |
 | ↳ | 812358 Software Engineer $265,000.00 | Chantilly, VA | Entry-level job | 2026-12-14 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b20a26f22255db1d5b2c6a1) |
 | **Celestica** | Software Engineer Graduate Development Program - Software | Austin, TX | Entry-level job | 2026-12-14 9:54 PM | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | **AMETEK** | Software Engineer Intern | Leicester, UK | Internship | 2026-12-14 9:53 PM | [Apply](https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors) |
 | **BAE Systems** | Software Anst I | Hudson, New Hampshire | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b208b1d0f54700d3388fb16) |
+| **OpenAI** | Software Engineer, API SDK | San Francisco; United States | Entry-level job | 2026-12-14 8:44 PM | [Apply](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
 | **Procore Technologies** | Software Engineer | Austin, TX | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b207f08e336e7f922a2d577) |
 | **BAE Systems** | Software Analyst I | Hudson, New Hampshire | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082164ae9a950287bdbf5) |
 | **Adobe** | Software Development Engineer - 2027 University Graduate | Seattle, WA | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082fe5db7d5b78193cb07) |
@@ -1302,11 +1327,13 @@
 | **Charta Health** | Software Engineer | San Francisco, CA | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b20601e999440b862fdc191) |
 | **Toll Brothers** | 2027 Internship Program: Software Engineering Intern | Fort Washington, PA | Internship | 2026-12-14 ~5:25 PM | [Apply](https://jobright.ai/jobs/info/6b2050e34ae9a950287bcb5d) |
 | **CNH** | Software Engineer Intern | Oak Brook, IL | Internship | 2026-12-14 ~5:25 PM | [Apply](https://jobright.ai/jobs/info/6b152ab2b9ba3f5e9530079a) |
+| **OpenAI** | Software Engineer, Delivery / CD | San Francisco; New York City; Seattle; United States | Entry-level job | 2026-12-14 4:28 PM | [Apply](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) |
 | **Together AI** | Technical Writer Intern, Developer Experience (Summer 2027) | San Francisco, CA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b2046b85db7d5b78193b6ff) |
 | **Tesla** | Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027) | Palo Alto, CA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b1abd671cfd1407e7fddc2c) |
 | **Starkey México** | Software Engineering Intern | Eden Prairie, MN | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b203bbfe336e7f922a2bfb9) |
 | **Skydio** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, CA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b203f5ae336e7f922a2c0bd) |
 | **Capstone Investment Advisors** | Summer 2027 - Execution Tech Internship | New York, NY | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b204561b60c288f0739c10f) |
+| **OpenAI** | Software Engineer, Model Serving Platform (Performance) | San Francisco; United States | Entry-level job | 2026-12-14 3:44 PM | [Apply](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) |
 | **Apple** | Home Energy Software Engineer | Cupertino, CA | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b1a1f1f857c8513ea4d38c4) |
 | **Winnebago Industries** | Computer Science/Software Engineering Intern | Largo, FL | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2026f0e8907145b65b554f) |
 | **Warp Sciences** | Member of Technical Staff Intern, Post-Training | South San Francisco, CA | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20365cb60c288f0739bc43) |
@@ -1479,30 +1506,3 @@
 | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus | South San Francisco, CA | Internship | 2026-12-11 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b1c43e349b4975ff6bde04f) |
 | **University of Chicago** | Software Engineer | Chicago, IL | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c3d8149b4975ff6bddd9f) |
 | **SpaceX** | New Graduate Engineer, Software (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c8738f37a0e9d31bf7e74) |
-| **Nelson Tree Service, LLC** | Intern - Software Engineering | Des Moines, IA | Internship | 2026-12-11 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6ad22c53c4290cef14128b6c) |
-| **Noblis** | Air Force A10 Software Developers/Engineers, APACS (Multiple Levels) | Reston, VA | Entry-level job | 2026-12-11 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c71fc49b4975ff6bded19) |
-| **Alarm.com** | Software Engineer | Tysons, VA | Entry-level job | 2026-12-11 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c721390b92e4d0cd5776e) |
-| **SpaceX** | Software Engineer New Grad - Software | Hawthorne, CA | Entry-level job | 2026-12-11 6:28 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002) |
-| **Nokia** | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Internship | 2026-12-11 6:12 PM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
-| **APEX Analytix** | Application Developer Intern | Greensboro, NC | Internship | 2026-12-11 6:08 PM | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
-| **SLAC National Accelerator Laboratory** | Intern - Microelectronics Algorithms/Software Scaling for Multiple Applications | Menlo Park, CA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5d18be37db81c2bc7cf8) |
-| **Gemaire Distributors** | Software Engineering Intern | Deerfield Beach, FL | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c617e49b4975ff6bde917) |
-| **Bombardier** | Software Engineering Intern (Year-round) | Wichita, KS | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6aff61ec97dcc4fc8dcab8bb) |
-| **Leonardo DRS** | Software Engineer I/II - Radar Software | Germantown, MD | Entry-level job | 2026-12-11 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a1eacbb325ef72077c9) |
-| ↳ | Software Engineer I/II - Radar Software Job Details / Leonardo DRS, Inc. | Germantown, MD | Entry-level job | 2026-12-11 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6afd3052af5227454a93c503) |
-| **Dynamics Inc.** | In-House Junior C# Software Engineer | Cheswick, PA | Entry-level job | 2026-12-11 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c694349b4975ff6bdeb68) |
-| **CliquePrize - Local Giveaway Marketing for Small Businesses** | Swift iPhone Mobile (Non Paid Academic Credit Only) Developer Internship - USA Interns only | United States | Internship | 2026-12-11 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1c528cca2a1f46a5944258) |
-| **DMC Engineering** | Entry Level Software Engineer (WashU Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c542c959ce4f699bfadc3) |
-| ↳ | Entry Level Software Engineer (University of Dayton Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c542b90b92e4d0cd56dd1) |
-| ↳ | Entry Level Software Engineer (Mines Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5426ca2a1f46a59442ba) |
-| ↳ | Entry Level Software Engineer (Mizzou Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c541e959ce4f699bfadbc) |
-| ↳ | Entry Level Software Engineer (UIUC Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c541c90b92e4d0cd56dca) |
-| ↳ | Entry Level Software Engineer (Missouri S&T Spring 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c541b959ce4f699bfadba) |
-| ↳ | Entry Level Software Engineer (University of Cincinnati Spring 2027) | Chicago, Illinois | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c540d8765b02ed79b6c2f) |
-| ↳ | Entry Level Software Engineer (NC State Spring 2027) | Chicago, Illinois | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c540c49b4975ff6bde35f) |
-| **CGI** | Software Developer -- Entry Level | New Brunswick, NJ | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5f052e69ff207dfbb5fd) |
-| ↳ | Software Developer – Entry Level | New York, NY | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5efd75a7562d0085ca6b) |
-| **apexanalytix** | Application Developer Internship | Greensboro, NC | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b1c479f4818b9566e3195a7) |
-| **Varmoda** | Technology Intern | McLean, VA | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b1c4795f37a0e9d31bf6ce1) |
-| **The Home Depot** | 2027 Summer Internship - Software Engineering | Atlanta, GA | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b1c43d349b4975ff6bde03f) |
-| **CarMax** | Software Engineering Intern - Pay Platform | Richmond, Virginia | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b1c2b655ce7b69084d9c9c7) |

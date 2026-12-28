@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
 | **Verdantas** | Water Wastewater Engineering Staff I | Mentor, OH | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b206ab48c0267a494464513) |
 | **Black & Veatch** | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
 | ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
@@ -322,8 +323,7 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Stormwater GIS Technician Intern | Raleigh, NC | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b16c3319f42096f7bd8eb75) |
 | **HDR** | Water/Wastewater Designer/EIT | Baltimore, MD | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689d1762b44279961190f) |
 | ↳ | Water/Wastewater Designer/EIT | Roanoke, VA | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689baa0ce988b34cf59aa) |
-| **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
-| **HDR** | Water/Wastewater Designer/EIT | Fulton, MD | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f53b9ba3f5e95300889) |
+| ↳ | Water/Wastewater Designer/EIT | Fulton, MD | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f53b9ba3f5e95300889) |
 | ↳ | Water/Wastewater Designer/EIT | Washington, DC | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f528417a14ef18636fb) |
 | ↳ | Water/Wastewater Designer/EIT | Newport News, VA | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f4e8417a14ef18636f8) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) Job Details / Black & Veatch Family of Companies | Tampa, FL | Internship | 2026-12-05 ~2:12 PM | [Apply](https://jobright.ai/jobs/info/6afb704ec96cba79575bef0c) |

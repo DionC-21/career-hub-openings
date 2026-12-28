@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
+| **United Launch Alliance (ULA)** | Systems Test Engineer 1 | Decatur, AL | Entry-level job | 2026-11-20 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b007d90e0dc961959281660) |
 | **Safran Defense & Space, Inc.** | Mechanical Engineering Internship | Bedford, NH | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aac1e0a636cddf7396f2549) |
 | **RTX** | Electrical Engineering Co-op (Winter/Spring 2027) | Cedar Rapids, IA | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b00798ddfa58e4c244db772) |
 | **Lockheed Martin** | Systems Engineering- Post Grad Intern | Huntsville, AL | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff13e9b88323bd981bb296) |
@@ -463,6 +465,7 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics Mission Systems** | Systems Engineer Intern | McLeansville, NC | Internship | 2026-11-10 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6af3aa63f6053e296fc7f2f3) |
 | **General Dynamics** | Systems Engineer Intern | McLeansville, NC | Internship | 2026-11-10 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6af3aefe10c7aed77861d285) |
 | **Auria Space** | IR Plume Mod/Sim Systems Engineer | Colorado Springs, CO | Entry-level job | 2026-11-10 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aa95cef28e24cb38513a011) |
+| **L3Harris Technologies** | Associate Systems Engineer | Carlsbad, CA | Entry-level job | 2026-11-10 6:09 PM | [Apply](https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors) |
 | **General Dynamics Mission Systems** | ASIC/FPGA Engineer - Intern | Scottsdale, AZ | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6af36efc80020ca3a89759e9) |
 | **General Dynamics** | ASIC/FPGA Engineer - Intern | Scottsdale, AZ | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6af3749a7c81de7a524bfbbd) |
 | **L3Harris Technologies** | Associate, Integration/Test Engineer | Orange, VA | Entry-level job | 2026-11-10 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af2366562fb9f5fcd895cf4) |
@@ -3005,6 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Raytheon** | Mechanical Engineer I | Marlborough, MA | Entry-level job | 2026-08-23 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a8b1b8c4afae74a08350787) |
 | **Boeing** | Entry-Level Systems Engineer (Digital Comm & Networks Sys Engrg) | El Segundo, CA | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a6d0ca25c54bc4752cf0e53) |
 | **RTX** | ECAD Design Engineer I (Remote) | El Segundo, CA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8c98a0d34f700f87fd1877) |
-| ↳ | Acoustic Systems Engineer I (Onsite) | East Hartford, CT | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8caf1c1d96e6541c8c26c2) |
-| ↳ | Test & Validation Engineer I - Onsite | Forest, MS | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8ccfa2581f2d7bfdfe5e1b) |
-| ↳ | Mechanical Engineer I - Controls and Actuation Systems | Tucson, AZ | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8cffc6cde3717f9e9bfe79) |

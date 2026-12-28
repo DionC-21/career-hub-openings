@@ -2,12 +2,26 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-763 postings from the last 90 days, newest first. Updated 2026-12-28.
+776 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Internship | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
+| **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors) |
+| ↳ | R&D Associate - Robotics and Navigation | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors) |
+| **GROWMARK** | MiField Agronomy Intern | Vandalia, IL | Internship | 2026-12-28 3:01 PM | [Apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
+| **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | Internship | 2026-12-28 3:00 PM | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
+| **Boehringer Ingelheim** | Digital Pathology Intern | Ridgefield, CT | Internship | 2026-12-28 2:51 PM | [Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
+| **Amazon** | Economics Apprentice - Amazon Economics | Seattle, WA | Internship | 2026-12-28 2:47 PM | [Apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics) |
+| **Texas Health and Human Services** | Quality Assurance Specialist | Austin, TX | Entry-level job | 2026-12-28 2:42 PM | [Apply](https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors) |
+| ↳ | Reimbursement Analyst 1 | Austin, TX | Entry-level job | 2026-12-28 2:42 PM | [Apply](https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors) |
+| **Keurig Dr Pepper** | Quality Systems Co-op | Burlington, MA | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305713741829) |
+| ↳ | Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology | Burlington, MA | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305713746420) |
+| **National Grid** | Graduate Reporting Analyst | Warwick, UK | Entry-level job | 2026-12-28 2:27 PM | [Apply](https://jobs-ats.nationalgrid.com/job/Warwick-Graduate-Reporting-Analyst,-Strategic-Infrastructure,-Warwick-CV34-6DA/1449014500/?ats=successfactors) |
+| ↳ | Data & Digital Higher Apprentice - Customer Network Design | Warwick, UK | Internship | 2026-12-28 2:27 PM | [Apply](https://jobs-ats.nationalgrid.com/job/Warwick-Data-&-Digital-Higher-Apprentice,-Customer-Network-Design-,-Warwick-CV34-6DA/1448852200/?ats=successfactors) |
+| ↳ | Asset Health Engineers | Warwick, UK | Entry-level job | 2026-12-28 2:27 PM | [Apply](https://jobs-ats.nationalgrid.com/job/Warwick-Asset-Health-Engineers-CV34-6DA/1460658200/?ats=successfactors) |
 | **MTSI** | Modeling & Simulation Analysis Intern | St. Louis, MO | Internship | 2026-12-28 2:10 PM | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916569076) |
 | **e2f** | Audio Preference Evaluation Annotator - Swedish | Remote in USA | Entry-level job | 2026-12-28 10:57 AM | [Apply](https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply) |
 | **The Opportunity Network** | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Internship | 2026-12-28 10:18 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3) |
@@ -480,7 +494,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Field Data Specialist | Arlington County, Arlington, VA | Entry-level job | 2026-11-18 2:03 AM | [Apply](https://idplans1.bamboohr.com/careers/324/) |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Internship | 2026-11-18 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078) |
 | **Sallie Mae** | Data Lifecycle and Governance Intern | Newark, DE | Internship | 2026-11-18 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
-| **Nike** | Computational Materials Innovation Intern - Apparel - Innovation | Beaverton, OR | Internship | 2026-11-18 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) |
 | **KLA** | PROLITH Applications Intern | Austin, TX | Internship | 2026-11-18 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/PROLITH-Applications-Intern_2643111-1) |
 | **Bosch Home Comfort** | Robot Learning Research Intern | Pittsburgh, PA | Research | 2026-11-17 8:47 PM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162212029) |
 | **Sports Info Solutions** | College Basketball Scout | Stillwater, OK | Entry-level job | 2026-11-17 6:56 PM | [Apply](https://sportsinfosolutions1.applytojob.com/apply/Gsf3kwCVKy/20262027-College-Basketball-Scout-Oklahoma-StateOklahoma) |

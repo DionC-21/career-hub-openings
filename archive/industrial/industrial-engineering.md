@@ -241,6 +241,6 @@
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a4673444f64ba41dcb535cb) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4917325d7b097d2df3ac2d) |
 | **NX Automotive Logistics USA, Inc.** | Fall 2026 - Industrial Engineering Co-op | East Liberty, OH | Internship | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4581a84f64ba41dcb4d9fc) |
-| **NXP Semiconductors** | Global Industrial Engineer Intern - Fall 2026 | Austin, TX | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a45723a971cd25b06f88d94) |
+| **NXP Semiconductors** | Global Industrial Engineer Intern - Fall 2026 | Austin, TX | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45723a971cd25b06f88d94) |
 | **Applied Materials** | Industrial Engineer New College Grad - Undergrad (Santa Clara, Ca) | Santa Clara,CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45496dc2d11a6a46668acb) |
 | **Amazon** | Amazon Industrial Robotics - Applied Scientist II Intern / Co-op - 2026, Amazon Industrial Robotics | Westboro, WI | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69267766f0beb072326251fb) |

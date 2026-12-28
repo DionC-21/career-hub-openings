@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-347 postings from 90 to 180 days ago. Many of these have closed.
+351 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | **Boston Scientific** | Data Science Engineering Internship | Arden Hills, MN | Internship | 2026-09-23 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6ab162ab23005eee3545a14e) |
 | ↳ | Data Science Engineering Internship Job Details / Boston Scientific | Arden Hills, MN | Internship | 2026-09-23 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6ab27b7b326574570a0011c1) |
 | **HF Sinclair** | Engineering Analytics Intern Job Details / HF Sinclair | Dallas, TX | Internship | 2026-09-23 ~3:29 PM | [Apply](https://jobright.ai/jobs/info/6ab40887d2f5fbd604be10ac) |
+| **Modal** | Analytics Engineer | New York; Stockholm; San Francisco; United States | Entry-level job | 2026-09-23 2:49 PM | [Apply](https://jobs.ashbyhq.com/modal/a518f2cd-e0c7-4105-9004-d7971f7b1daf) |
 | **Zekelman Industries** | Business Intelligence Intern - Program Development | Austin, TX; Troy, MI | Internship | 2026-09-23 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) |
 | **Bristol Myers Squibb** | Associate Scientist, Biologics Process Analytics | New Brunswick, NJ | Entry-level job | 2026-09-22 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6ab2952678c69ff506c3f0a8) |
 | **Waymo** | Data Science Intern - PhD | SF; Mountain View, CA | Internship | 2026-09-22 6:39 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221956) |
@@ -162,6 +163,7 @@
 | **DriveTime** | Data Science Intern - Summer 2027 | Dallas, TX; Tempe, AZ | Internship | 2026-09-03 | [Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Science-Intern--Summer-2027-_R16301) |
 | **Allied HOA Partners** | Software Engineer/ Data Science Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-09-03 | [Apply](https://jobright.ai/jobs/info/6a9a4a4a6c308f08f89c5455) |
 | **Hadrian** | Data Science/Data Engineer Intern | LA; Torrance, CA | Internship | 2026-09-02 11:52 PM | [Apply](https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813/application?embed=true) |
+| **Baseten** | Data Scientist | San Francisco; United States | Entry-level job | 2026-09-02 7:03 PM | [Apply](https://jobs.ashbyhq.com/baseten/f160637f-b6bf-4f69-a8bd-862a3a3a8b0d) |
 | **El Paso Electric Company** | ENGINEER- LOAD RESEARCH & DATA ANALYTICS - ASSOC - STAFF | El Paso, TX | Research | 2026-09-02 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6a8cb7b8cde3717f9e9beeb0) |
 | **CrowdStrike** | Engineer I, Data Scientist - New Grad (Hybrid) | Sunnyvale, CA | Entry-level job | 2026-09-02 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a5e7403270e3033b045e028) |
 | **Universal Health Services** | Software Engineer Intern - Data Analytics | King of Prussia, PA | Internship | 2026-09-02 10:37 AM | [Apply](https://jobs.uhsinc.com/jobs/367247?icims=1) |
@@ -287,6 +289,8 @@
 | **Systems Planning and Analysis** | Data Scientist Fellow | Alexandria, VA | Research | 2026-08-01 5:09 AM | [Apply](https://spa.jibeapply.com/jobs/19553?icims=1) |
 | **HavocAI** | Software Engineer - Business Analytics | San Diego, CA | Entry-level job | 2026-08-01 | [Apply](https://jobright.ai/jobs/info/6a4c6564971cd25b06f9a716) |
 | **BMW Group** | Quality Analytics and Innovation Intern Spring 2027 | Woodruff, SC | Internship | 2026-07-31 ~5:52 AM | [Apply](https://jobright.ai/jobs/info/6a6c5fd057120971bf3ab83c) |
+| **OpenAI** | Data Scientist, SMB Ads Growth | San Francisco; United States | Entry-level job | 2026-07-30 2:24 PM | [Apply](https://jobs.ashbyhq.com/openai/f5dfd3aa-3bf6-49e2-b780-0da281a21533) |
+| ↳ | Data Scientist, Ads Demand | San Francisco; United States | Entry-level job | 2026-07-30 2:22 PM | [Apply](https://jobs.ashbyhq.com/openai/1eb32675-b1a0-4c0a-9b57-19ceab07e9e0) |
 | **University of Texas at Austin** | Video and Analytics Intern - Baseball | Austin, TX | Internship | 2026-07-30 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Video-and-Analytics-Intern--Baseball_R_00047706) |
 | **CVS Health** | Analytics & Behavior Change – Engineering Grad (Conversion) | New York, NY | Entry-level job | 2026-07-29 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a6a531248355b3f12bf05fb) |
 | **Omnicom Group** | Data Analyst | Salt Lake City, UT | Entry-level job | 2026-07-29 | [Apply](https://interpublic.wd5.myworkdayjobs.com/omc/job/Salt-Lake-City-Utah-United-States-of-America/Data-Analyst_6764-AM-1) |

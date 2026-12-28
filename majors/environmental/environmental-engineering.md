@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HF Sinclair** | Intern Environmental | Petrolia, Pennsylvania | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afef498b88323bd981ba7d8) |
 | **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
 | ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
@@ -328,7 +329,6 @@
 | **TRC Companies, Inc.** | Environmental Intern | Portland, ME | Internship | 2026-11-29 ~9:30 AM | [Apply](https://jobright.ai/jobs/info/6ab690d3634ec6aa7c0d31aa) |
 | **New York State Office of Mental Health** | Assistant Engineer (Environmental) / Engineer Trainee - NY HELPS | Albany, NY | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0d112f2899ca3847386ab4) |
 | ↳ | Assistant Engineer (Environmental) / Engineer Trainee - NY HELPS | Schenectady, NY | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0d111739539c788e6d8883) |
-| **HF Sinclair** | Intern Environmental | Petrolia, Pennsylvania | Internship | 2026-11-28 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6afeb3acc1c02a9acd806c36) |
 | **Burns & McDonnell** | Civil Engineering Intern - Environmental Services, Environmental Engineering (Akron) | Akron, OH | Internship | 2026-11-28 ~1:30 PM | [Apply](https://jobright.ai/jobs/info/6a99fa6e1388387060591cca) |
 | **HDR** | Environmental Intern | Dallas, TX | Internship | 2026-11-28 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ab5a7b64873fd3fd852b5fc) |
 | ↳ | Environmental Intern-WG | Austin, TX | Internship | 2026-11-28 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6acdd3ff7c7bc52e04f55ef3) |

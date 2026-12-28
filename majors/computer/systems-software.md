@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-103 postings from the last 90 days, newest first. Updated 2026-12-28.
+105 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
 | ↳ | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b112b4754b2ba99e32ce734) |
 | **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) | San Jose, CA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6af75ee9d0eefb7d11b8bbe6) |
@@ -43,7 +44,6 @@
 | **Amazon Web Services (AWS)** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-09 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b135b8419a2251d9057cf47) |
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-08 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1339117a4d7d5d6e91daf4) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start | San Jose, CA | Research | 2026-12-08 ~10:08 AM | [Apply](https://jobright.ai/jobs/info/6b17fafe75229156218a0587) |
-| **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
 | **Amazon** | Software Development Engineer - AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-04 6:10 PM | [Apply](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
 | **Rivian** | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Internship | 2026-12-04 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6abd3f51372c01f6cd71f252) |
 | **Raytheon** | Associate Software Engineer I – CDS / Engine System Software - Onsite | East Hartford, CT | Entry-level job | 2026-12-02 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b108454311724ec505fa453) |
@@ -60,6 +60,7 @@
 | **Hewlett Packard Enterprise** | Systems Software Engineer Intern | Bloomington, MN | Internship | 2026-11-24 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ac4568d4ac55253f5d721e0) |
 | **IBM** | IBM Z Engineering System Test Back-End Developer - Systems Assurance Kernel (SAK) Intern 2027 | Poughkeepsie, NY | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa43451f3aa936e2cdb0387) |
 | **Lucid Motors** | Intern, Simulation & Virtualization Engineer, Summer 2027 | Newark, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff8002865dbcc3f26fd4bc) |
+| **OpenAI** | Operating Systems Engineer / Consumer Devices | San Francisco; United States | Entry-level job | 2026-11-19 6:45 PM | [Apply](https://jobs.ashbyhq.com/openai/efed424b-e025-400f-8ac3-73e962b85751) |
 | **Sony Interactive Entertainment** | Software Engineering Intern (Compilers) - Undergraduate | San Mateo, CA | Internship | 2026-11-19 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6af6d7c3e3d8d612bf41eefd) |
 | **TMS International** | Manufacturing Systems Software Engineer | Hammond, IN | Entry-level job | 2026-11-17 6:03 PM | [Apply](https://tmsinternationalrawmaterialsandoptmization.applytojob.com/apply/a0i667jprM/Software-Engineer) |
 | **Sedaro** | Compiler Intern - Simulator | Arlington County, Arlington, VA | Internship | 2026-11-17 5:07 AM | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
@@ -93,6 +94,7 @@
 | **Apple** | Compiler Engineering Intern | London, UK | Internship | 2026-10-22 2:09 AM | [Apply](https://jobs.apple.com/en-us/details/200690664) |
 | **NVIDIA** | Systems Software Intern, Aerial PHY- Summer 2027 | Santa Clara, CA | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad85643e4b94611ab84cd3b) |
 | **Seagate Technology** | Engineer (Storage Virtualization and Data-Path) - Early Career | Longmont, CO | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad64b053dc655658d8e435b) |
+| **OpenAI** | Software Engineer, TPU Compilers | San Francisco; United States | Entry-level job | 2026-10-20 3:23 PM | [Apply](https://jobs.ashbyhq.com/openai/0a6f6736-8743-4528-b17c-4e1f4f8ea45c) |
 | **Texas Instruments** | Software Engineering Intern - Compiler | Sugar Land, TX | Internship | 2026-10-20 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6ad77ca452aa6152bb69bf48) |
 | **Daimler Truck North America** | Truck Operating Systems (TOS) Intern | Mount Holly, NC | Internship | 2026-10-16 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6ad2446c83ada13a9da04728) |
 | **Qualcomm** | Compiler Toolchain Engineer | Austin, TX | Entry-level job | 2026-10-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ad1047aa4f99fef8194113b) |

@@ -101,4 +101,4 @@
 | **Intel** | ATD Laser Development Engineer | US, Arizona, Phoenix of America | Entry-level job | 2026-07-07 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d466cd27b2c4dda9b6e48) |
 | **University of St. Thomas** | Minnesota Semiconductor AI Hub: Manufacturing AI Intern | St. Paul, MN, US | Internship | 2026-07-06 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6a4bf6b76189f64e437f08bb) |
 | **Nokia** | Photonic Test Engineer Co-op | 600-700 Mountain Avenue, Murray Hill, New Jersey, 07974-0636, US | Internship | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/6a11a5a769bd827926af42a4) |
-| **ByteDance** | Optical Engineer Intern (PICO) - 2026 Summer (PhD) | San Jose, CA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a4572cb0dd56c76cc2f372a) |
+| **ByteDance** | Optical Engineer Intern (PICO) - 2026 Summer (PhD) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4572cb0dd56c76cc2f372a) |

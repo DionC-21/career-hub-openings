@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Black & Veatch** | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
+| **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
+| ↳ | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
 | ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
 | **City of Eden Prairie** | Water Resources Intern (Summer 2027) | Eden Prairie, MN | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b327eb2241a73c892d47de3) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Northwest Region) Job Details / Black & Veatch Family of Companies | Tualatin, OR | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6afb705ac96cba79575bef20) |
@@ -310,7 +311,6 @@
 | **HDR** | Water/Wastewater Designer/EIT | Baltimore, MD | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689d1762b44279961190f) |
 | ↳ | Water/Wastewater Designer/EIT | Roanoke, VA | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689baa0ce988b34cf59aa) |
 | **State of Wisconsin** | LTE Natural Resources Research Technicians - Water Quality | Fitchburg, WI | Research | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b173515b9f85466568f44f2) |
-| **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
 | **HDR** | Water/Wastewater Designer/EIT | Fulton, MD | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f53b9ba3f5e95300889) |
 | ↳ | Water/Wastewater Designer/EIT | Washington, DC | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f528417a14ef18636fb) |
 | ↳ | Water/Wastewater Designer/EIT | Newport News, VA | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f4e8417a14ef18636f8) |

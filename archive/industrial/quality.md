@@ -2,10 +2,19 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,549 postings from 90 to 180 days ago. Many of these have closed.
+2,560 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Flex** | Quality Engineering Intern | Des Moines, IA | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6ae212eaeb7e8f715a609ca6) |
+| **Corning Incorporated** | Optical Metrology Engineering Intern - Summer 2027 Job Details / Corning | Fairport, NY | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb6745765815f7d745ffb5) |
+| ↳ | Quality Engineering Intern - Summer 2027 Job Details / Corning | Harrodsburg, KY | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb670f82f0ac0774439583) |
+| ↳ | Intern, Haptic Metrology & Stylus Tablet Development - Summer 2027 Job Details / Corning | Corning, NY | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb66e165311d97105b82dd) |
+| ↳ | Division Quality Engineer I Job Details / Corning | Corning, NY | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb6784f40efa43f4a17012) |
+| ↳ | Sterilization Assurance Quality Engineer Job Details / Corning | Durham, NC | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb6731a0b134121d99a4be) |
+| ↳ | Quality Engineer, Salt Lake City Job Details / Corning | Salt Lake City, UT | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb6718f40efa43f4a16f6a) |
+| **Boeing** | Associate Quality Engineer | Huntsville, AL | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aea6a0b440b469a1c0add59) |
+| **Family Service Association - Fall River** | Continuous Quality Improvement Intern | Fall River, MA | Internship | 2026-11-04 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6aeb383bf40efa43f4a152d9) |
 | **Nestlé** | Quality Assurance Management Development Associate Job Details / Nestle Operational Services Worldwide SA | Crete, Nebraska | Entry-level job | 2026-11-04 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ae266fe829a3bada1604b0d) |
 | **Panasonic Energy Corporation of North America** | Quality Engineering Intern | Sparks, NV | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea6b17440b469a1c0addaa) |
 | **Northrop Grumman** | 2026 Quality Manufacturing Engineer (Level 1 or 2) - Promontory UT | Promontory, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea4aa91ba298c777771892) |
@@ -241,6 +250,7 @@
 | **Tesla** | Field Reliability Engineer, Infotainment Hardware | Palo Alto, CA | Entry-level job | 2026-10-26 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6adfbbeec5c64fa3d9cbef66) |
 | **AECOM** | Quality Intern - Hiring Event with AECOM - Boston, MA | Rocky Hill, CT | Internship | 2026-10-26 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6aa843572ed333b4ea5ce4e3) |
 | **Post Holdings** | NA Quality Assurance (3rd shift) | Elizabeth, NJ | Entry-level job | 2026-10-26 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6adfa5c7c5c64fa3d9cbdffa) |
+| **Skild AI** | Robotics Quality Assurance Engineer | San Mateo, CA | Entry-level job | 2026-10-26 3:57 PM | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5463895008) |
 | **The Timken Company** | Quality Specialist | Keene, NH | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf83109a8c91d5c35860c0) |
 | ↳ | Quality Specialist- 2nd Shift | Keene, NH | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf83460a4cc7090f97fe52) |
 | **Tempus AI** | Quality Assurance Associate | Chicago, IL | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf60d8065c4e77efaf6edc) |
@@ -310,6 +320,7 @@
 | **Ford Motor Company** | Quality Engineer, Ford Energy | Glendale, KY | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada7ee203d2da75289160e4) |
 | **LUMIBIRD : the specialist in laser technologies** | Quality Manufacturing Intern | Bozeman, MT | Internship | 2026-10-22 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6ada59b44c3adc437cecbf12) |
 | **Logisnext Americas Inc.** | Quality Engineer (11289) | Marengo, IL | Entry-level job | 2026-10-22 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6aa171e32f936e4a53dabb82) |
+| **Figure** | Manufacturing Quality Engineer BotQ | San Jose, CA | Entry-level job | 2026-10-22 4:20 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4724194006) |
 | **Tech Verses** | Quality & Reliability Engineer Intern | Miami, FL | Internship | 2026-10-22 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6ada477d03d2da7528913931) |
 | **BAE Systems** | Junior Quality Engineer | Hill Air Force Base, UT | Entry-level job | 2026-10-22 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad8fd6b39284cd524282811) |
 | ↳ | Manufacturing Quality Engineer | Hudson, NH | Entry-level job | 2026-10-22 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6abe61c4064da25272e0060b) |
@@ -2520,31 +2531,30 @@
 | **Lennox** | Quality Engineer | Tifton, GA, US | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3f2e0dd261407de9805c94) |
 | **Westinghouse Electric Company** | Supplier Quality Engineer | Cranberry Township, US | Entry-level job | 2026-07-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6a435145e09ecb4959644079) |
 | **Reworld Waste** | Boiler Reliability Engineer | Mountain Home, NC | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a0b70f5963f7a67d95cfa58) |
-| **Crane Company** | Quality Intern | Cincinnati, OH | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a45724a4f64ba41dcb4d63a) |
 | **Viega LLC** | Supplier Quality Engineer | McPherson, KS | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a435271b0f2553559ecfd89) |
 | ↳ | Supplier Quality Engineer Job Details / Viega GmbH & Co. KG | McPherson KS, KS, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3fc6b9d528ac2915f95bb8) |
 | **TTEC** | Quality Assurance Specialist | Charlotte, NC | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a464e1e4f64ba41dcb51e67) |
 | **TRIGO Aerospace Defense & Rail** | Aerospace Quality Specialist | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a31931de7b7d514a3bd4346) |
 | **Seneca Resources Company, LLC** | Quality Control Analyst - 17220 | Vienna, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4bdf11971cd25b06f98b19) |
-| **Reworld Waste** | Boiler Reliability Engineer | USA, WI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c3) |
-| ↳ | Boiler Reliability Engineer | USA, LA, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c4) |
-| ↳ | Boiler Reliability Engineer | USA, OH, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c1) |
-| ↳ | Boiler Reliability Engineer | USA, FL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397c0411d7417a1ae1c6) |
+| **Reworld Waste** | Boiler Reliability Engineer | USA, MA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1ce) |
 | ↳ | Boiler Reliability Engineer | USA, CT, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1d2) |
-| ↳ | Boiler Reliability Engineer | USA, DC, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cd) |
-| ↳ | Boiler Reliability Engineer | USA, VA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cf) |
-| ↳ | Boiler Reliability Engineer | USA, MI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1bd) |
 | ↳ | Boiler Reliability Engineer | USA, PA, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39780411d7417a1ae1b8) |
-| ↳ | Boiler Reliability Engineer | USA, NJ, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c2) |
-| ↳ | Boiler Reliability Engineer | USA, MO, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bc) |
+| ↳ | Boiler Reliability Engineer | USA, DC, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cd) |
+| ↳ | Boiler Reliability Engineer | USA, MI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1bd) |
 | ↳ | Boiler Reliability Engineer | USA, SC, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397d0411d7417a1ae1c8) |
-| ↳ | Boiler Reliability Engineer | USA, RI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bb) |
-| ↳ | Boiler Reliability Engineer | USA, MA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1ce) |
-| ↳ | Boiler Reliability Engineer | USA, IN, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1ba) |
+| ↳ | Boiler Reliability Engineer | USA, FL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397c0411d7417a1ae1c6) |
+| ↳ | Boiler Reliability Engineer | USA, WI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c3) |
 | ↳ | Boiler Reliability Engineer | USA, MD, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1b9) |
-| ↳ | Boiler Reliability Engineer | USA, IL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1c0) |
 | ↳ | Boiler Reliability Engineer | USA, MS, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1be) |
 | ↳ | Boiler Reliability Engineer | USA, GA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cc) |
+| ↳ | Boiler Reliability Engineer | USA, LA, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c4) |
+| ↳ | Boiler Reliability Engineer | USA, MO, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bc) |
+| ↳ | Boiler Reliability Engineer | USA, VA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cf) |
+| ↳ | Boiler Reliability Engineer | USA, IN, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1ba) |
+| ↳ | Boiler Reliability Engineer | USA, OH, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c1) |
+| ↳ | Boiler Reliability Engineer | USA, IL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1c0) |
+| ↳ | Boiler Reliability Engineer | USA, NJ, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c2) |
+| ↳ | Boiler Reliability Engineer | USA, RI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bb) |
 | ↳ | Boiler Reliability Engineer | Forest Home, TN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b5ee8963f7a67d95cf1d9) |
 | ↳ | Boiler Reliability Engineer | Plantation Mobile Home Park, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b71220411d7417a1b0bcd) |
 | ↳ | Boiler Reliability Engineer | Home, KS | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b70fb538d03366dc85426) |
@@ -2554,4 +2564,5 @@
 | **M&T Bank** | Quality Assurance Analyst (Loss Mitigation Underwriting) - Hybrid | Getzville, NY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45433d971cd25b06f883af) |
 | **Ground Effects LLC** | Quality Assurance Coordinator - 2nd Shift | San Antonio, TX 78264, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45221c0dd56c76cc2f2649) |
 | **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2867ad7061b51a3a5f592f) |
+| **Crane Company** | Quality Intern | Cincinnati, OH | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45724a4f64ba41dcb4d63a) |
 | **Catalent** | Quality Control Analyst I - Microbiology | Chelsea, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a282f541dbd8437bebc95c3) |

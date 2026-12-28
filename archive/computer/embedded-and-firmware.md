@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-405 postings from 90 to 180 days ago. Many of these have closed.
+407 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@
 | ↳ | 2027 Embedded Software Engineer - Pathways Program - Baltimore MD | Baltimore, MD | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab0c260de327d3e210d89dc) |
 | **Tesla** | Internship, Power Electronics Firmware Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-09-21 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6ab1dbefd2a93d5a97ebd105) |
 | **Rosenbauer America** | RMN Embedded Software Engineer | Minnesota | Entry-level job | 2026-09-21 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6aa59538930bff471a29f378) |
+| **CoreWeave** | Technical Support Engineer (Bare Metal) | Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY | Entry-level job | 2026-09-21 4:20 PM | [Apply](https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006) |
 | **Raytheon** | Embedded Software Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-09-21 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6ab12971f9692ca98b047f89) |
 | **Zone 5 Technologies** | Embedded Software Engineer I/II | San Luis Obispo, CA | Entry-level job | 2026-09-21 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a576c00f7517b519ad5a4e8) |
 | **Northrop Grumman** | 2027 Embedded Software Engineer Intern - Camarillo CA | Camarillo, CA | Internship | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab076a12e757fcb5c8bdfae) |
@@ -98,6 +99,7 @@
 | **The Aerospace Corporation** | Small Satellite Embedded Software Engineer | El Segundo, CA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa92ed56d0edc2d91b08711) |
 | **Qualcomm** | #Embedded Software Engineer | San Diego, CA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6a0d9cc280bf0430c7624a1e) |
 | **Leidos** | Embedded Systems Electrical & Computer Engineer | Long Beach, MS | Entry-level job | 2026-09-12 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6aa5f63a654b2a9424cf657c) |
+| **Physical Intelligence** | Embedded Engineer | San Francisco; United States | Entry-level job | 2026-09-12 7:21 PM | [Apply](https://jobs.ashbyhq.com/physicalintelligence/50f00992-a6c4-480b-a000-2efba5283379) |
 | **Moog Inc.** | Intern, Embedded Design Engineering | Blacksburg, VA | Internship | 2026-09-11 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aa45cb4c1928370a285dae3) |
 | **CACI International Inc** | Embedded Software Engineering Co-Op - Fall 2027 | Danbury, CT | Internship | 2026-09-11 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6a96d268d13b4819f39dd1c8) |
 | **Schneider Electric** | Electrical & Embedded Systems Co-op | Andover, Massachusetts | Internship | 2026-09-11 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6aa45172422289703bd661f2) |

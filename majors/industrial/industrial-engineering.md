@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-465 postings from the last 90 days, newest first. Updated 2026-12-28.
+466 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Keurig Dr Pepper** | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305714520995) |
 | **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Fort Worth, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a339241a73c892d4c423) |
 | **Legrand** | Industrial Engineer Intern | Concord, NC | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b293a2814df4cb6e63cf234) |
 | **AriensCo** | Industrial Engineering Intern | Brillion, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b329640a1c613142a3bae07) |

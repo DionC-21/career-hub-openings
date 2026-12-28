@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-109 postings from the last 90 days, newest first. Updated 2026-12-28.
+110 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -84,6 +84,7 @@
 | **ABB** | Integrated Motor Drive Co-Op - Spring 2027 | Greenville, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ad6aadc52aa6152bb697abd) |
 | ↳ | Integrated Motor Drive SW Co-Op - Spring 2027 | Greenville, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ad6ab07e4b94611ab8411ae) |
 | **OpenAI** | Data Center Controls Engineer (BMS / EPMS) | San Francisco, CA | Entry-level job | 2026-11-01 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6ae7e440fb2cd420ace63e08) |
+| ↳ | Controls Engineer, BMS & EPMS | San Francisco; United States | Entry-level job | 2026-11-01 8:05 PM | [Apply](https://jobs.ashbyhq.com/openai/a46ffc60-39c6-4b1e-bd0f-9c33a8b06703) |
 | **Keysight Technologies** | R&D Power Electronics Electrical Engineering Intern | Loveland, CO | Internship | 2026-10-29 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6ae3c233eab1f96730976f4a) |
 | **Hawaiian Electric** | Summer Intern - Environmental - Power Supply Job Details / hawaiianel | Honolulu, HI | Internship | 2026-10-29 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ae37b3fd7424a2a828e0235) |
 | **Johnson Controls** | BMS Associate | Glendale, Kentucky | Entry-level job | 2026-10-29 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6ac68c8c8ff3fb9b3bc8db33) |

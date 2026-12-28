@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-440 postings from 90 to 180 days ago. Many of these have closed.
+443 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -195,6 +195,7 @@
 | **John Hancock** | Summer Intern 2027 - Data Engineering | Boston, MA | Internship | 2026-08-27 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6a90c0e48ffa38557e6ced7b) |
 | **Cubit Capital** | Data Engineer I | Long Beach, CA | Entry-level job | 2026-08-27 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a90a4168ffa38557e6ce292) |
 | **GRVTY** | Data Engineer | Chantilly, VA | Entry-level job | 2026-08-27 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a5461bed007ee02d95fe92a) |
+| **Anthropic** | Staff+ Research Engineer, RL Data Platform | San Francisco, CA / New York City, NY | Research | 2026-08-27 9:04 AM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5404725008) |
 | **Nyla Technology Solutions** | Data Engineer | Arlington, VA | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a94c584a27a2d3c9848fa72) |
 | **Beth Israel Lahey Health** | Data Engineer BILH Pharmacy Westwood, Ma, Hybrid / on-site | Westwood, MA | Entry-level job | 2026-08-26 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6a8f2a3ba10ee661e24d6de2) |
 | **The Hartford** | Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago) | Chicago, IL | Internship | 2026-08-26 ~8:02 PM | [Apply](https://jobright.ai/jobs/info/6a8f69ed2e254e06fb9ed485) |
@@ -398,6 +399,7 @@
 | ↳ | Data Engineer Intern (Ads Data) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-12 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a34c839649fdf16292f7219) |
 | **Clarity Innovations, Inc.** | Data Engineer | MacDill AFB, FL | Entry-level job | 2026-07-11 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6a3ea3f4d261407de9803c7a) |
 | **Babel Street** | Data Warehouse Software Engineer I | United States | Entry-level job | 2026-07-11 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
+| **Mistral AI** | Research Engineer, Data Infrastructure | Palo Alto; San Francisco; United States | Research | 2026-07-10 5:16 PM | [Apply](https://jobs.ashbyhq.com/mistral.ai/4c19b931-3a95-48b3-ac96-9e4c52f5a603) |
 | **Walker Consultants** | Data Platform Engineer | Chicago, IL (Downtown) | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a42eccf6faf7560609688a4) |
 | **University of Rochester Advancement** | Research Data Engineer I | Rochester, NY | Research | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51313bbf63b66c79979a01) |
 | **TekSynap** | Junior Database Administrator | Annapolis Junction, MD | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51c6cf02522b5b722eb569) |
@@ -420,6 +422,7 @@
 | **Louisiana Economic Development** | Associate Data Engineer – Client Innovation Center (Entry Level) | Baton Rouge, Louisiana | Entry-level job | 2026-07-07 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6a4d13e10209ea6fd6850c04) |
 | **Phenom** | Database Administrator - I | 300 Brookside Ave, Ambler, PA 19002, USA | Entry-level job | 2026-07-07 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/69fe7546f363bc4dc339ed9d) |
 | **Booz Allen Hamilton** | Data Engineer | Honolulu, HI of America | Entry-level job | 2026-07-07 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a4526353dbab558e29a0517) |
+| **Anthropic** | Engineering Manager, Research Data Platform | San Francisco, CA / New York City, NY | Research | 2026-07-06 10:44 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5297059008) |
 | **Novartis** | Scientific Data Engineer | Cambridge (USA) of America | Entry-level job | 2026-07-06 ~8:57 PM | [Apply](https://jobright.ai/jobs/info/6a4c302c6189f64e437f1779) |
 | **Comcast** | Comcast Global Audit Data Solutions - Data Architecture and Engineering Co-op | PA - Philadelphia, 1701 John F Kennedy Blvd of America | Internship | 2026-07-06 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a4be0344f64ba41dcb5d96d) |
 | **Capgemini** | Junior Data Engineer / ETL Migration Engineer | Bridgewater, NJ | Entry-level job | 2026-07-06 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a4bdaf95d7b097d2df3e7ae) |
@@ -440,9 +443,9 @@
 | **Lincoln Financial** | Specialist, Actuarial Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d15c6538d03366dc93e41) |
 | **Intel** | DTCO Data Engineer Intern | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a473e2b3dbab558e29aa189) |
 | **Optum** | Associate Data Engineer | Eden Prairie, MN | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aec73dbab558e29a1f59) |
-| **ByteDance** | Site Reliability Engineer Intern (Data Infrastructure) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a4564ce971cd25b06f88b94) |
 | **Trident** | Database Engineer – GSE (Ground Support Engineer) | Sterling, VA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4541830dd56c76cc2f2c89) |
-| **Babel Street** | Data Warehouse Software Engineer I | Somerville, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef819122f340d29cf55bc) |
-| ↳ | Data Warehouse Software Engineer I | Remote - United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
+| **ByteDance** | Site Reliability Engineer Intern (Data Infrastructure) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4564ce971cd25b06f88b94) |
+| **Babel Street** | Data Warehouse Software Engineer I | Remote - United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
 | ↳ | Data Warehouse Software Engineer I | Chagrin Falls, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef81a122f340d29cf55bd) |
 | ↳ | Data Warehouse Software Engineer I | Reston, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef821122f340d29cf55c1) |
+| ↳ | Data Warehouse Software Engineer I | Somerville, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef819122f340d29cf55bc) |

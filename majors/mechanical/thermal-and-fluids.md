@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-581 postings from the last 90 days, newest first. Updated 2026-12-28.
+584 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -171,6 +171,7 @@
 | **Hyundai America Technical Center, Inc. (HATCI)** | Thermal Systems Engineer I Job Details / Hyundai Motor Company | California City, CA | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6ab0b7253d96632d741b3be0) |
 | **American Residential Services** | Weekend Dispatcher / HVAC | Jacksonville, FL | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b188da8cba916cb1a6388b2) |
 | **Kimley-Horn** | Electrical Engineering Intern -MEP | St. Louis Park, MN | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b186c97125a56f8b6ca31aa) |
+| **Anthropic** | Hardware Systems Engineer, Thermal | San Francisco, CA | Entry-level job | 2026-12-08 5:36 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505796008) |
 | **American Residential Services** | Dispatcher HVAC Industry | Provo, UT | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b187005cba916cb1a63771e) |
 | **The Jamar Company** | Internship - HVAC Controls | Duluth, MN | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b1862216e492f1d10aa8e7d) |
 | **Arup** | Graduate Plumbing Engineer (Available 2027) | New Jersey | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf4637f9ead6668e9d477) |
@@ -324,6 +325,8 @@
 | **Lockheed Martin** | Thermal Engineer - E2 | Orlando, FL | Entry-level job | 2026-11-13 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ade5a119e3e874dbfba86d6) |
 | **Loft Orbital** | Summer 2027 Internship - Thermal & Manufacturing Engineering | Golden, CO | Internship | 2026-11-13 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6ae42014c3139b475b5b2849) |
 | **BeamSphere** | Thermal Engineer Intern | El Segundo, CA | Internship | 2026-11-12 ~7:29 PM | [Apply](https://jobright.ai/jobs/info/6af6433aa4a5218a07e850bd) |
+| **OpenAI** | Thermal Engineer | San Francisco; United States | Entry-level job | 2026-11-12 5:43 PM | [Apply](https://jobs.ashbyhq.com/openai/343d9176-1bd5-48cf-a771-dd4ecf726b77) |
+| **Figure** | Thermal Analysis Engineer | San Jose, CA | Entry-level job | 2026-11-12 12:52 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4729233006) |
 | **Teradyne** | Thermal Engineer (Teradyne, Agoura Hills, CA) | Agoura Hills, CA | Entry-level job | 2026-11-12 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad8ee95e4b94611ab8508b2) |
 | **Lennox** | HVAC Agency Engineer I | Carrollton, TX | Entry-level job | 2026-11-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af49f722278454e18c36dc6) |
 | **IBM** | Entry Level Systems Thermal Modeler 2027 -Poughkeepsie, NY | Poughkeepsie, NY | Entry-level job | 2026-11-11 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad8ce58b0725dc268dd606c) |

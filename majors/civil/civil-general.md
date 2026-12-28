@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal - Summer 2027 | Jefferson, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa838fe2ed333b4ea5cdfb9) |
+| ↳ | Civil Engineering Intern - Municipal - Summer 2027 | Spencer, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa837eda77a53f5a1577f6b) |
 | **WSP in the U.S.** | Early Career, Civil Engineer | Lakewood, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ad11004ae21edea94fd326c) |
 | ↳ | Early Career Civil Engineer | Buffalo, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afb5644317abe715a263596) |
 | **Tetra Tech** | Civil Engineer | Tampa, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a7b1253dbcd7bb02ad19) |
@@ -355,8 +357,6 @@
 | **Sunrise Engineering** | Civil Engineer-In-Training | Fillmore, UT | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24d724b001322a7f746a94) |
 | ↳ | Civil Engineer-In-Training | Vernal, UT | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24d6c76a1fca9078e478cf) |
 | **Nobis Group** | Civil Engineering Intern - Summer 2027 | Concord, NH | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b23f2ce79cb96bfd8beeef4) |
-| **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal - Summer 2027 | Jefferson, IA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6aa838fe2ed333b4ea5cdfb9) |
-| ↳ | Civil Engineering Intern - Municipal - Summer 2027 | Spencer, IA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6aa837eda77a53f5a1577f6b) |
 | **Coffman Engineers** | Civil Engineering Entry Level Engineer (0-1Years) | Los Angeles, CA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c9bfb75a7562d0085d9cb) |
 | **Bolton & Menk, Inc.** | Civil Engineering Technician | Baxter, MN | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ac0ba454ac55253f5d69678) |
 | **Kimley-Horn** | Civil Engineering Intern | Sarasota, FL | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b231ba81088b4cc18e47466) |

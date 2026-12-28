@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-307 postings from 90 to 180 days ago. Many of these have closed.
+310 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@
 | **Ditch Witch** | Warranty Operations Specialist - The Toro Company | Bloomington, MN | Entry-level job | 2026-08-30 | [Apply](https://jobright.ai/jobs/info/6a95b6e54c22023a07935509) |
 | **ADM** | Milling Operations Leadership Development Program - Various Locations | Decatur, IL | Entry-level job | 2026-08-29 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a930c85c12c90443efcb284) |
 | **Enviva** | Engineering and Operations Internship | Ahoskie, NC | Internship | 2026-08-28 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6a91e4a89864261ccd29f7a9) |
+| **OpenAI** | Trust & Safety Ads Operations Analyst, Programs | San Francisco; United States | Entry-level job | 2026-08-28 12:17 PM | [Apply](https://jobs.ashbyhq.com/openai/c9e9e3a5-fb93-4162-b876-6266016819c0) |
 | **Newrez** | Data & Analytics Operations Specialist | Fort Washington, PA | Entry-level job | 2026-08-28 | [Apply](https://newrez.wd1.myworkdayjobs.com/NRZ/job/PA-Fort-Washington/TRAIL-Rising-Leaders-Program---Data---Analytics_R10369) |
 | **Gallo Glass Company** | Gallo Glass Maintenance Operations Internship (July-December) | Modesto, CA | Internship | 2026-08-28 | [Apply](https://jobright.ai/jobs/info/6a836e999b859b227766ebac) |
 | **Civ Robotics** | Robotics Operations Intern — Part-Time | San Francisco, CA | Internship | 2026-08-27 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6a90b5958ffa38557e6ce85c) |
@@ -186,6 +187,7 @@
 | **The J.M. Smucker Co.** | Operations Engineering Intern, Spring 2027 - Scottsville, KY | Scottsville, KY | Internship | 2026-08-10 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a7a2707b17cba5690365aa5) |
 | **Mortenson** | Field/Operations Intern - Spring 2027 (Engineering, Electrical, Estimating, Operations, Safety) | Minneapolis, MN | Internship | 2026-08-10 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a7a3200b17cba5690365db2) |
 | **Siemens** | Power System Modeling, Control and Optimization — Internship | Princeton, NJ | Internship | 2026-08-10 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a7a099ba26ccc369f83c2fb) |
+| **Anthropic** | AV Operations Specialist | New York City, NY | Entry-level job | 2026-08-10 2:43 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5383710008) |
 | **SpaceX** | Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-08-10 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a3e4e2678237a036d5e3b7c) |
 | ↳ | Operations Engineer (Space Planning) | Hawthorne, CA | Entry-level job | 2026-08-09 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a5457e88576ec69c0152da9) |
 | ↳ | Operations Engineer (Space Planning) | Hawthorne, CA | Entry-level job | 2026-08-09 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/695df00562ca9111e7826cb5) |
@@ -224,6 +226,7 @@
 | **California ISO** | Associate Operations Engineer (Hybrid) | Folsom, CA | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a4ef6af0ea38951a6ff4f7b) |
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 | Pocasset, MA | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a35c8b129c90c607e4e3655) |
 | **Lockheed Martin** | Satellite Mission Operations Engineer | Littleton, Colorado | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6c2d13acb0a61f9dbc493e) |
+| **Baseten** | IT Support / Operations Engineer | San Francisco; United States | Entry-level job | 2026-07-29 8:50 PM | [Apply](https://jobs.ashbyhq.com/baseten/c07eb44f-b5fa-4808-90b7-03b265d97836) |
 | **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA | Entry-level job | 2026-07-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
 | **GridCARE** | Optimization Engineer, Grid Systems | Redwood City, CA | Entry-level job | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a52f68b8a74e077472f6b69) |
 | **GE Vernova** | Aeroelastic Simulation Engineer | Greenville, South Carolina | Entry-level job | 2026-07-29 | [Apply](https://jobright.ai/jobs/info/6a67c6e33b5e6b116a550987) |

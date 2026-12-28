@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-164 postings from 90 to 180 days ago. Many of these have closed.
+165 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | **Amazon** | Mechatronic Apprentice I, Amazon Fulfillment RME | Jeffersonville, IN | Internship | 2026-09-18 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a6258df846162391c93540b) |
 | **CBRE** | Mechatronic Apprentice | Charlotte, NC | Internship | 2026-09-17 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6a84590f58ded76ad8fe6996) |
 | **Dauch** | Mechatronics Intern | Ridgway, PA | Internship | 2026-09-17 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6aac09c53e3ce93970c7b446) |
+| **Physical Intelligence** | Mechatronics Intern | San Francisco; United States | Internship | 2026-09-16 10:56 PM | [Apply](https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a) |
 | **Amazon** | Mechatronic Apprentice I | Tracy, CA | Internship | 2026-09-16 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a8dda87cc0cf27068525a45) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - AI and Autonomous Systems Engineer | Laurel, MD | Internship | 2026-09-16 ~10:49 AM | [Apply](https://jobright.ai/jobs/info/6aaa17bb28e24cb38513e35e) |
 | **Amazon** | Mechatronic Apprentice I | Aurora, CO | Internship | 2026-09-14 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a57cce8a791c6211bf01121) |

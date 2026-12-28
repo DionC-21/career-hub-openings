@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,199 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,201 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b23a2b2cc6cccfe7dbaf) |
+| **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Wunderlich-Malec Engineering, Inc.** | Associate Controls Engineer | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afc8a793786d28f2145a07a) |
 | **Hydromenta Systems** | Automation Engineering Intern | Atlanta, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6b3265a4241a73c892d478c3) |
@@ -275,6 +277,7 @@
 | **Kafene** | Revenue Operations Automation Engineer | United States | Entry-level job | 2026-12-14 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b204b33999440b862fdb9b8) |
 | **Nestlé** | Electrical & Automation Engineer | Jonesboro, AR | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad63301950ef68d51837066) |
 | ↳ | Electrical & Automation Engineer Job Details / Nestle Operational Services Worldwide SA | Jonesboro, AR | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6afd696ac287c018be3aab80) |
+| **Decagon** | Internal Tools and Automation Engineer | San Francisco; New York City; Remote; United States | Entry-level job | 2026-12-14 3:13 PM | [Apply](https://jobs.ashbyhq.com/decagon/c319f356-1671-4655-b7c1-cbef66a3d9d0) |
 | **Dematic** | Controls Engineering Intern/Co-Op | Henrietta, NY | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b1b3776cff1146cbfb4aa8b) |
 | **Bosch Building Technologies North America** | Intern - BAS/PLC | Las Vegas, NV | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203180999440b862fdb186) |
 | **BWXT** | Engineer 1 -- Electronic & Instrumentation Engineering | Erwin, Tennessee | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20200022255db1d5b29ebe) |
@@ -1047,8 +1050,7 @@
 | **Cache Energy** | Embedded Hardware & Controls Engineering Intern | Champaign, IL | Internship | 2026-10-13 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6ace9ca1680c80c8753bdd95) |
 | **Stantec** | Instrumentation & Controls Engineer – EIT | Denver, CO | Entry-level job | 2026-10-13 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ace9e79680c80c8753bde3c) |
 | **Barr Engineering Co.** | Electrical Instrumentation & Controls CADD Designer – Entry Level (Hybrid) | Duluth, MN | Entry-level job | 2026-10-13 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a4fd2821544d7246c0d6a51) |
-| **SpaceX** | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-10-13 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a50f4cf02522b5b722e6202) |
-| ↳ | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-10-13 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a2d9b7fc260bb1b8ae19081) |
+| **SpaceX** | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-10-13 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a2d9b7fc260bb1b8ae19081) |
 | **MatX** | Codesign Automation Engineer | Mountain View, CA | Entry-level job | 2026-10-13 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6ab1a75fd2a93d5a97ebc19a) |
 | **Antares** | Controls Engineering Intern / Student Researcher - Winter 2026 | Torrance, CA | Research | 2026-10-13 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a960ffcc8763a3a87ffe2df) |
 | **Trinnex** | Automation Engineer 1 (2026 Start!) | Houston, TX | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad5cc86b0d1ea25e9f7a1b0) |

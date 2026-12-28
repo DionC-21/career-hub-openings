@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-291 postings from the last 90 days, newest first. Updated 2026-12-28.
+293 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Futurewei Technologies, Inc.** | Optics and Photonics Research Intern | Basking Ridge, NJ | Research | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32aeac241a73c892d4ca1a) |
 | **IonQ** | Integrated Photonics Test Engineer | College Park, MD | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b2011f90f54700d3388d171) |
 | **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 6:40 PM | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
@@ -98,6 +99,7 @@
 | **Rambus** | ATE Test Engineer Intern | San Jose, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18519ecba916cb1a63616a) |
 | **ASML** | Internship - Optical Engineer (Co-op) | Wilton Center, CT | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b181b2b75229156218a1151) |
 | **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) |
+| **OpenAI** | Manufacturing Optical Engineer | San Francisco; United States | Entry-level job | 2026-12-07 2:55 PM | [Apply](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) |
 | **Quantinuum** | Metasurface Resonant Photonic Design Intern - 988 | Broomfield, CO | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6aa4ecd2930bff471a29c224) |
 | **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6abe794e372c01f6cd723ba3) |

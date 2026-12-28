@@ -2,11 +2,14 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-846 postings from the last 90 days, newest first. Updated 2026-12-28.
+857 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **IBM** | Hardware Developer Intern 2027 -Tucson, AZ | Tucson, AZ | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3296cea1c613142a3bae6f) |
+| **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
+| **Murata Americas** | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
+| **IBM** | Hardware Developer Intern | Tucson, AZ | Internship | 2026-12-28 3:13 PM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |
+| ↳ | Hardware Developer Intern 2027 -Tucson, AZ | Tucson, AZ | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3296cea1c613142a3bae6f) |
 | **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Spectral AI** | Hardware Engineering Intern | Dallas, TX | Internship | 2026-12-28 10:38 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |
 | **Shield** | Engineer I, PCB - New Grad (R6065) | Seattle, Washington | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e0a68705504bebbb39) |
@@ -165,6 +168,7 @@
 | **Intuitive Machines** | Intern, Electrical Hardware Engineering - Digital | San Jose, CA | Internship | 2026-12-16 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b22e13693b485be543428ce) |
 | **Spectral AI** | Hardware Engineering Intern | Dallas, TX | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6b2332af665b591caac40ec0) |
 | **Intuitive Machines** | Intern, Electrical Hardware Engineering - Power & Analog | San Jose, CA | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22e13f714c4b0694ceff6d) |
+| **OpenAI** | Manufacturing & Quality Engineer, PCBA | San Francisco; United States | Entry-level job | 2026-12-16 8:01 PM | [Apply](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) |
 | **Amphenol TCS** | PCB Designer | Santa Clara, CA | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b230eb61088b4cc18e46ac9) |
 | **Amphenol FCi** | PCB Designer | Santa Clara, CA | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b230ec7d650a1260a42a311) |
 | **Amphenol** | PCB Designer | Santa Clara, CA | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b230d8f1088b4cc18e469e3) |
@@ -314,6 +318,7 @@
 | **Tesla** | Internship, Power Electronics Engineer, Drive Inverter (Summer 2027) | Palo Alto, CA | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b1362fdde6c72603b512042) |
 | **RTX** | Electrical Engineer I - Production Hardware | Tucson, AZ | Entry-level job | 2026-12-04 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1325c2593d8542eff54b75) |
 | **Soterya, Inc.** | Electrical Hardware Engineering (MS Degree Internship) | Boston, MA | Internship | 2026-12-04 ~7:16 PM | [Apply](https://jobright.ai/jobs/info/6b1341cf1d0a5ca530b42414) |
+| **Anthropic** | Offensive Hardware Security Engineer, Platform Security | New York City, NY; San Francisco, CA; Seattle, WA | Entry-level job | 2026-12-04 6:59 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) |
 | **IBM** | Hardware Intern 2027: Advanced Solder Processes | Yorktown Heights, NY | Internship | 2026-12-04 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/6b09dff862c6023db3022ec9) |
 | **Astranis Space Technologies** | RF Hardware Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-04 ~11:49 AM | [Apply](https://jobright.ai/jobs/info/6abd90354ac55253f5d5e336) |
 | **IBM** | 2026 Intern Conversion : Hardware Engineer | Yorktown Heights, NY | Internship | 2026-12-04 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6a994f52f6de551aa0aaf41f) |
@@ -541,6 +546,7 @@
 | **IBM** | Summer Research Intern 2027 - Integrated Circuit Design for Quantum Computing | Yorktown Heights, NY | Research | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6af34356f6053e296fc7a9b7) |
 | **BorgWarner** | Electronics Hardware Design Intern | Kokomo, IN | Internship | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6ac3e5d84ac55253f5d6fb2a) |
 | **Keysight Technologies** | Hardware Engineering Intern - Electrical Engineering | Santa Rosa, CA | Internship | 2026-11-10 1:11 PM | [Apply](https://jobs.keysight.com/jobs/56432?icims=1&lang=en-us) |
+| **Lambda** | Hardware Quality Engineer | San Jose Office (Zanker); San Jose Office (First St); United States | Entry-level job | 2026-11-10 11:47 AM | [Apply](https://jobs.ashbyhq.com/Lambda/9644bc3d-966a-4a5e-85ef-3afbe080a7a6) |
 | **Landis+Gyr** | Intern - Electronics Engineering Job Details / Landis+Gyr | Lafayette, IN | Internship | 2026-11-10 ~5:12 AM | [Apply](https://jobright.ai/jobs/info/6af2d96610c7aed778615f34) |
 | **Seagate Technology** | Hardware Engineering Design Summer Internship | Shakopee, MN | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6aec0c168d18f1312e926766) |
 | **Meta** | Strategic Sourcing Manager Intern — Reality Labs Hardware (2027) | Menlo Park, CA | Internship | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af243a90cb834dad93258a6) |
@@ -632,6 +638,7 @@
 | **Parallel** | Hardware Engineering Intern (Mechanical & Electrical) | Los Angeles, CA | Internship | 2026-10-26 ~8:05 PM | [Apply](https://jobright.ai/jobs/info/6adfc7665dc7953215a42e2b) |
 | **Tesla** | Field Reliability Engineer, Infotainment Hardware | Palo Alto, CA | Entry-level job | 2026-10-26 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6adfbbeec5c64fa3d9cbef66) |
 | **Teledyne** | Graduate Electronic Design Engineer | St Asaph, Saint Asaph, UK | Entry-level job | 2026-10-26 6:31 PM | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/UK---St-Asaph/Graduate-Electronic-Engineer_REQ36110) |
+| **Figure** | NPI Buyer/Planner, PCBAs | San Jose, CA | Entry-level job | 2026-10-26 5:04 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4724920006) |
 | **Westinghouse Electric Company** | Hardware Engineer | Warrendale, PA | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6adf4d290a4cc7090f97e078) |
 | **BehaviorAI** | Hardware Engineering Internship | New York, NY | Internship | 2026-10-26 ~12:52 PM | [Apply](https://jobright.ai/jobs/info/6adf6b170a4cc7090f97ef0f) |
 | **The Aerospace Corporation** | Photonic Integrated Circuit Engineer Intern | El Segundo, CA | Internship | 2026-10-26 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Photonic-Integrated-Circuits-Engineer_R016928) |
@@ -668,6 +675,7 @@
 | **Qualcomm** | Modem HW Design Engineer – AI Driven Next Gen Modem Hardware Development | San Diego, CA | Entry-level job | 2026-10-22 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6a55dd724ca3b003c20ff985) |
 | **Hewlett Packard Enterprise** | Electrical Hardware Engineer Intern | Chippewa Falls, WI | Internship | 2026-10-22 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineering-Intern_1213409) |
 | ↳ | Graduate Electrical Hardware Engineer 1 | Chippewa Falls, WI | Entry-level job | 2026-10-22 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Graduate-Electrical-Hdwr-Engineer-I_1213433) |
+| **OpenAI** | Electrical Engineer, PCBA Test Infrastructure, Robotics | San Francisco; United States | Entry-level job | 2026-10-21 10:05 PM | [Apply](https://jobs.ashbyhq.com/openai/83939922-2a95-4cc0-b8ff-e1b15ed5254b) |
 | **IMC Trading** | Hardware Machine Learning PhD Research Internship | New York, NY | Research | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ab444140e0ae54eeea4796c) |
 | **Quest Global** | Electrical Engineer – Hardware Sustaining & Test Engineering | New York, NY | Entry-level job | 2026-10-21 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ad9110d39284cd524283cf5) |
 | **The Aerospace Corporation** | 2027 Hardware Security Engineering Grad Intern | El Segundo, CA | Internship | 2026-10-21 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6ad8d4eb39284cd524280b5c) |
@@ -690,6 +698,7 @@
 | **Meter** | Hardware Engineering Intern | San Francisco, CA | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad653e667bec1d0d9c6d8eb) |
 | **True Anomaly** | Hardware and Environments Test Engineer (I-II) | Long Beach, CA | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a3ca84ad261407de97fe393) |
 | **Leidos** | Electrical Hardware Design Engineering Intern | Huntsville, AL | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad62d80950ef68d51836da6) |
+| **OpenAI** | Mechanical Engineer, PCBA Test Infrastructure, Robotics | San Francisco; United States | Entry-level job | 2026-10-19 12:41 PM | [Apply](https://jobs.ashbyhq.com/openai/88e65467-7e19-4164-a1de-1d49d3f2dd52) |
 | **Teradyne** | Hardware Verification Engineer, New College Graduate, | Agoura Hills, CA | Entry-level job | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6ad7e2cae4b94611ab849e7b) |
 | **Hewlett Packard Enterprise** | Hardware Engineering Design Intern | Roseville, CA | Internship | 2026-10-19 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Hardware-Engineering-Design-Intern_1214168) |
 | **Amazon** | Cloud Hardware Development Engineer, AWS - Early Career (2026) | Seattle, WA | Entry-level job | 2026-10-18 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a9b25a51388387060596cc2) |
@@ -830,6 +839,8 @@
 | **Current Lighting** | Hardware Engineer | Round Rock, TX | Entry-level job | 2026-10-02 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a96ed2af5337b2cf731eb61) |
 | **Apex** | Early Power Electronics Engineer | Los Angeles | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed3c64ac55253f5d63152) |
 | **Mission Technologies, a division of HII** | Hardware Engineer 1 - 23830 (FS Poly Required) Job Details / HII's Mission Technologies division | Fort Meade, MD | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a94d1fe360363009919a41a) |
+| **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-10-01 2:39 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4718506006) |
+| **OpenAI** | Data Engineer, Hardware & Consumer Devices | San Francisco; United States | Entry-level job | 2026-10-01 10:49 AM | [Apply](https://jobs.ashbyhq.com/openai/c25fd30e-056e-4a26-af80-7ea1074fc56e) |
 | **Capgemini** | Hardware Engineer | Milano, Texas | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6abe4752064da25272e0027e) |
 | **Northrop Grumman** | 2027 Hardware Electronics Engineer Intern – Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca2225c3c457517cc41ae) |
 | ↳ | 2027 Hardware Mechanical Engineer Intern - Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca217639bf40e93d36c09) |

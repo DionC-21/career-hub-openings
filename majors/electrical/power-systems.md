@@ -2,21 +2,21 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,192 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,194 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f) |
+| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a997bcaad752e2ad54ffc1e) |
+| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Maitland, FL | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02) |
+| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc) |
+| ↳ | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb) |
+| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c) |
 | **HDR** | Transmission Intern | Fargo, ND | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa38ce05c11cce360364bd0) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6af6111d8cc703bba47af8e1) |
-| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Maitland, FL | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02) |
-| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc) |
-| ↳ | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb) |
-| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2) |
 | **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-27 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3137e9a1c613142a3b512c) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f) |
 | **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6abd857d064da25272dfe289) |
 | ↳ | Energy Storage-Quality Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6abec4a80e027c0f3b39ac29) |
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b2bec46c59bb841665f9ea7) |
@@ -338,6 +338,7 @@
 | **MasTec Advanced Technologies** | Field Engineer - High Voltage | Rockford, IL | Entry-level job | 2026-12-07 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b16cc50a0ce988b34cf6ad0) |
 | **MasTec** | Field Engineer - High Voltage | Rockford, IL | Entry-level job | 2026-12-07 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b16ce07e00bdd2555938400) |
 | **Con Edison** | Associate - Central Engineering, Transmission Line Projects Eng | New York, NY | Entry-level job | 2026-12-07 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b16cf830e5f00f17d0679f6) |
+| **OpenAI** | Controls Engineer, Power Generation & Microgrid | US - Remote; United States | Entry-level job | 2026-12-07 10:02 AM | [Apply](https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef) |
 | **McClure Company** | Short Circuit, Coordination, and Arc Flash (SCCAF) Internship | St. Louis, MO | Internship | 2026-12-07 ~5:07 AM | [Apply](https://jobright.ai/jobs/info/6b166bdd1b008128d0cd10d5) |
 | **Schweitzer Engineering Laboratories (SEL)** | Power Systems Studies Engineer | Pullman, WA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b188667125a56f8b6ca4092) |
 | **SARA Group** | Research Engineer (Electrical / Power Systems) - 1742 | Colorado Springs, CO 80918 | Research | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1878baa54f2b9c74e67e53) |
@@ -655,6 +656,7 @@
 | ↳ | 2027 Summer: Distribution Engineering Intern-NH | Portsmouth, NH | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af642e48cc703bba47b1b0e) |
 | **American Electric Power** | Transmission Field Services P&C Field Engineer Assoc-Engineer | Abilene, TX | Entry-level job | 2026-11-12 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb605e82f0ac0774439033) |
 | **Arup** | High Voltage Electrical Engineering Intern (Summer 2027) | Houston, TX | Internship | 2026-11-12 ~7:29 PM | [Apply](https://jobright.ai/jobs/info/6ad118a73d3a5aa909b37cb9) |
+| **OpenAI** | Design Engineer, Electrical & Mechanical Power Generation | San Francisco; United States | Entry-level job | 2026-11-12 6:34 PM | [Apply](https://jobs.ashbyhq.com/openai/5a4a52a0-2eee-4cde-8b9f-320ebff572a4) |
 | **Atwell, LLC** | Physical Designer, Substations - Power & Energy | Lakewood, CO | Entry-level job | 2026-11-12 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0fd6605a39c3e2c70eddf) |
 | **Kiewit** | Field Engineer - Kiewit Power Delivery | Lenexa, KS | Entry-level job | 2026-11-12 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a9f1890f6ea002358297573) |
 | **ERCOT** | Grid Interconnections Engineer | Taylor, TX | Entry-level job | 2026-11-12 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6af5e062323c531f31e2d8a5) |

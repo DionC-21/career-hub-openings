@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-408 postings from 90 to 180 days ago. Many of these have closed.
+410 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -85,6 +85,7 @@
 | **Tenstorrent** | RISC-V CPU Microarchitecture / RTL | United States | Entry-level job | 2026-09-12 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/68f6bd2076a51a4307bddede) |
 | **IBM** | ELH Software Engineer / Agent Engineer - EDA - Austin 2027 | Austin, TX | Entry-level job | 2026-09-12 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6aa413108275e3a21175ec91) |
 | **Micron Technology** | Intern - HBM SoC RTL Design Engineer | Folsom, CA | Internship | 2026-09-12 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877abccde3717f9e9b251a) |
+| **OpenAI** | Research Engineer, AI for Chip Design | San Francisco; United States | Research | 2026-09-11 7:38 PM | [Apply](https://jobs.ashbyhq.com/openai/bd2b8228-bb0f-42e0-94bd-c853cdd56140) |
 | **SpaceX** | New Graduate Engineer, Silicon Engineering | Palo Alto, CA | Entry-level job | 2026-09-11 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a7f40eeb56bea5779c09b54) |
 | ↳ | New Graduate Engineer, Silicon Engineering | Irvine, CA | Entry-level job | 2026-09-11 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a7f40bfb56bea5779c09b3a) |
 | ↳ | New Graduate Engineer, Silicon Engineering | Redmond, WA | Entry-level job | 2026-09-11 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a7f40a5b56bea5779c09b1d) |
@@ -102,6 +103,7 @@
 | ↳ | ASIC Engineer, Project Leo | San Diego, California, USA | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/69890f658ca8121a3a6b6c00) |
 | **ITI Solutions, Inc.** | SOC DCO Analyst - Junior | Schriever, CO | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa3dfd4c1928370a285afd5) |
 | **HP IQ** | Digital Design Engineer | San Francisco, CA | Entry-level job | 2026-09-08 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a8dfb9325fc4e7ae3dbefe4) |
+| **OpenAI** | Software Engineer, AI for Chip Design | San Francisco; United States | Entry-level job | 2026-09-08 7:43 PM | [Apply](https://jobs.ashbyhq.com/openai/56d541d3-02b5-44d8-b40b-4df72cdd0405) |
 | **Eagle Seven** | Junior FPGA Engineer | Chicago, IL | Entry-level job | 2026-09-08 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aa06674a2266b538d230140) |
 | **IBM** | Software Engineer / Agent Engineer - EDA - Austin | Austin, TX | Entry-level job | 2026-09-08 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aa059c45b2d5633ef3be111) |
 | **Qube Research & Technologies** | FPGA Engineering Intern | London, UK | Internship | 2026-09-08 9:57 AM | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002) |

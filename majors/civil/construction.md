@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tremco CPG Inc.** | Construction Internship Program | Beachwood, OH | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32ab5b76ff64cd1eb5154b) |
+| **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 Job Details / Kiewit | Omaha, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af0397f9f8e479a8bcff9c6) |
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
 | **D.R. Horton** | Summer 2027 Construction Intern | Austin, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a9b0b0fd5ff1f3f1c39d58f) |
 | ↳ | Summer 2027 Construction Intern | Sewickley, PA | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a9b0b022cdc5958f53ea92e) |
@@ -44,7 +46,6 @@
 | **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 | Omaha, NE | Internship | 2026-12-27 ~11:08 PM | [Apply](https://jobright.ai/jobs/info/6aec5f85ab48a7079381b7d8) |
 | ↳ | Field/Office Engineer - Eastern District | New York, NY | Entry-level job | 2026-12-27 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6adccce60a4cc7090f9783bd) |
 | **Smith Seckman Reid, Inc.** | Construction Management Intern | Nashville, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1c05e500b01124c77ec1d) |
-| **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 Job Details / Kiewit | Omaha, NE | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6af0397f9f8e479a8bcff9c6) |
 | **The Beck Group** | Construction - Intern | Atlanta, GA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa519b6a77a53f5a156f95b) |
 | **Secretariat** | Intern, Construction Delay | Burlington, MA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6abd59e78ff3fb9b3bc702cb) |
 | **DPR Construction** | Construction Intern | Silicon Valley, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6a95ea904c22023a07936e56) |
@@ -129,7 +130,6 @@
 | **Ferrovial** | Webber- Intern I- Heavy Civil-Estimating | New Braunfels, TX | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b1080912359c0f0a54ec43b) |
 | **Ecosystem** | Junior Construction Project Engineer | Providence, RI | Entry-level job | 2026-12-24 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6b2cee3a01d02c0be7f11185) |
 | **Stanley Consultants** | Student Intern 2027 - Construction Services | Chicago, IL | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aa4db002ed333b4ea5c453b) |
-| **Tremco CPG Inc.** | Construction Internship Program | Beachwood, OH | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b2c6705a09435ffa5772914) |
 | **Fortune-Johnson LLC** | Construction Management Internship | Charlotte, NC | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b1b3fe68bc4b81ca05a0170) |
 | **Kiewit** | Field/Office Engineer Internship - Southern California District (Summer 2027) 1 | Costa Mesa, CA | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b2c2348a09435ffa5770cb4) |
 | **Casella Construction, Inc.** | Construction Summer Internship | Northfield, VT | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b2c2157a09435ffa5770c01) |

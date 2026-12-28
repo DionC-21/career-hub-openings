@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-395 postings from 90 to 180 days ago. Many of these have closed.
+398 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -108,6 +108,7 @@
 | **Intel** | HPC Dev Ops Engineer | Hillsboro, OR | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a84c71fe459fa3baa860b56) |
 | **State of Florida** | OPERATING SYSTEMS PROGRAMMER I - 71001794 | Tallahassee, FL | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa39448c5a856ac7e33a379) |
 | **MKS Inc.** | 2027 Spring Software / Firmware Engineering Undergraduate Co-op (R19803) | Rochester, NY | Internship | 2026-09-08 ~9:18 PM | [Apply](https://jobright.ai/jobs/info/6aa075993b5aa83237b09489) |
+| **OpenAI** | Control Systems Software Engineer, Robotics | San Francisco; United States | Entry-level job | 2026-09-08 6:02 PM | [Apply](https://jobs.ashbyhq.com/openai/60573bf4-13ad-4933-aba7-729f428e9f69) |
 | **Noble Machines** | Junior Robotics Software Engineer | Sunnyvale, CA | Entry-level job | 2026-09-08 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aa057faa2266b538d22fc7c) |
 | ↳ | Robotics Software Engineer | Sunnyvale, CA | Entry-level job | 2026-09-08 2:21 PM | [Apply](https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009) |
 | **Qualcomm** | GPU Compiler Performance | Santa Clara, CA | Entry-level job | 2026-09-08 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a4fcff34649561ec08af15f) |
@@ -296,6 +297,7 @@
 | **Sonos, Inc.** | Junior Embedded Software Development Engineer | Boston, MA of America | Entry-level job | 2026-07-23 ~11:46 PM | [Apply](https://jobright.ai/jobs/info/6a521fc7d007ee02d95f6313) |
 | **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, California | Internship | 2026-07-23 ~10:47 PM | [Apply](https://jobright.ai/jobs/info/6a559cbc78d1443bd1e810b7) |
 | **Cerebras** | Kernel Engineer New Grad | Canada; United States | Entry-level job | 2026-07-23 6:16 PM | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true) |
+| ↳ | Kernel Engineer | Sunnyvale, CA; United States | Entry-level job | 2026-07-23 3:33 PM | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) |
 | **WD** | Advanced HDD Technology Designs and Integration (Hardware/Firmware Engineer) | Irvine, CA | Entry-level job | 2026-07-23 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a4546b00dd56c76cc2f2ded) |
 | **Velo3D** | Software Engineer, Integration and Distributed Systems | Fremont, CA | Entry-level job | 2026-07-23 ~7:42 AM | [Apply](https://jobright.ai/jobs/info/6a51187e02522b5b722e75da) |
 | **Safe Fleet** | Firmware Engineer Intern | MO, St. Louis, US | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a59ecbe4da96a42cfd93193) |
@@ -331,6 +333,7 @@
 | **Caterpillar Inc.** | Embedded Software Engineer - Web | Mossville, IL | Entry-level job | 2026-07-14 ~7:22 PM | [Apply](https://jobright.ai/jobs/info/6a569d86f7517b519ad56e86) |
 | **NVIDIA** | System Software Engineer, Dynamo-Triton Inference Server - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-14 ~6:21 PM | [Apply](https://jobright.ai/jobs/info/6a55b02cef22935f2e3f5c52) |
 | **Leidos** | Embedded Software Developer | Leominster, UK | Entry-level job | 2026-07-14 ~6:21 PM | [Apply](https://jobright.ai/jobs/info/6a55e1452711035dc36d5454) |
+| **Cerebras** | CoDesign & NextGen Performance Engineer | Sunnyvale, CA; Toronto, CAN; United States | Entry-level job | 2026-07-14 4:38 PM | [Apply](https://jobs.ashbyhq.com/cerebras/6c6a842b-0061-4424-ad90-12a926acb30f) |
 | **Nokia** | Jr. Firmware Engineer | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Entry-level job | 2026-07-14 ~1:23 PM | [Apply](https://jobright.ai/jobs/info/6a3d2c94882f121f56a364a6) |
 | **Northrop Grumman Australia** | SDS Associate / Embedded Software Engineer - 19013* | United States-Utah-Roy of America | Entry-level job | 2026-07-14 | [Apply](https://jobright.ai/jobs/info/6a51170502522b5b722e74c9) |
 | **Brain Corp** | Product Performance Engineer I | San Diego, CA | Entry-level job | 2026-07-13 ~9:18 PM | [Apply](https://jobright.ai/jobs/info/6a5565d9f2c46727285f1f50) |

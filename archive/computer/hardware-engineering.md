@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-385 postings from 90 to 180 days ago. Many of these have closed.
+389 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | **Hubbell Incorporated** | 2027 Summer Intern: Engineering - PCB Design | Reading, PA | Internship | 2026-09-17 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6a8f311f309e5f224870ad19) |
 | **NVIDIA** | Research Intern - Hardware and Systems Architecture | Santa Clara, CA | Research | 2026-09-17 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893) |
 | **Battelle** | Integrated Circuit Design Engineering Co-Op (Spring-Summer 2027) | Columbus, OH | Internship | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6a9abcb61388387060594125) |
+| **OpenAI** | Mechanical Engineer, Hardware Systems | San Francisco; United States | Entry-level job | 2026-09-16 7:13 PM | [Apply](https://jobs.ashbyhq.com/openai/eda4a2d1-682f-418e-8055-222eaf7c9abd) |
 | **STC, an Arcfield Company** | Electrical Engineer- Submarine RF, Sensor & Hardware Systems | Middletown, RI | Entry-level job | 2026-09-16 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6aab01ed4be87a72913a2b22) |
 | **TSMC** | Summer/ Fall 2026 - Circuit Design Research Intern(7339) | San Jose, CA | Research | 2026-09-16 ~7:24 AM | [Apply](https://jobright.ai/jobs/info/6aa5923f2ed333b4ea5c75ae) |
 | **Northrop Grumman** | Associate / Electronics Engineer (Levels 1 & 2) | San Diego, CA | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6aa9f83deff87f571fc9cd2d) |
@@ -141,6 +142,7 @@
 | **Hewlett Packard Enterprise** | Hardware Engineer Intern | Spring, TX; Chippewa Falls, WI | Internship | 2026-09-02 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213408) |
 | **Avicena Tech** | Hardware Automation Software Engineering Intern | Sunnyvale, CA | Internship | 2026-09-01 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6a978c84e4e60e4b8da5e6b0) |
 | **Berkshire Grey** | Spring 2027 Hardware Quality Co-op | Bedford, MA | Internship | 2026-09-01 ~8:08 PM | [Apply](https://jobright.ai/jobs/info/6a973a33f5337b2cf7320d6e) |
+| **OpenAI** | PCB Layout Engineer, Robotics | San Francisco; United States | Entry-level job | 2026-09-01 7:27 PM | [Apply](https://jobs.ashbyhq.com/openai/7bee6731-7619-4fb4-a2f4-7f0003a0fd9e) |
 | **IBM** | Hardware Developer Intern 2027 -Poughkeepsie, NY | Poughkeepsie, AR | Internship | 2026-09-01 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6a973840f5337b2cf7320c1a) |
 | ↳ | Supply Chain Hardware Developer Intern 2027 | Rochester, MN | Internship | 2026-09-01 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6a97382ff5337b2cf7320c0f) |
 | **SANMINA-SCI TECHNOLOGY INDIA PRIVATE LIMITED** | PCB Planning Engineer | San Jose, CA | Entry-level job | 2026-09-01 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a96bf85e4e60e4b8da59d65) |
@@ -153,6 +155,7 @@
 | **Military Spouse Jobs** | Supplier Development Engineer (PCB/ PCBA) - Hawthorne CA | Hawthorne, CA | Entry-level job | 2026-08-29 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a9312308e5968545337b05e) |
 | **Tektronix** | Hardware Design Engineer | Beaverton, OR | Entry-level job | 2026-08-28 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6a751e0b972ac843c6999139) |
 | **CesiumAstro** | Spring 2027 - Electrical Engineering Internship, Hardware | Austin, TX | Internship | 2026-08-27 ~5:01 PM | [Apply](https://jobright.ai/jobs/info/6a908dabd96ad228f1261dc3) |
+| **OpenAI** | Hardware Engineer, Test | San Francisco; United States | Entry-level job | 2026-08-27 3:15 PM | [Apply](https://jobs.ashbyhq.com/openai/d33eec12-e0c3-48a0-bb54-35d1e7aa9ee1) |
 | **Hewlett Packard Enterprise** | Electrical/Hardware Design Engineer | Spring, TX | Entry-level job | 2026-08-27 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6a8fe8dc2e254e06fb9eea59) |
 | **RTX** | Power & Analog Hardware Electrical Engineer I (Onsite) | Huntsville, AL | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a9208d1c12c90443efc93ab) |
 | **GE Vernova** | Power Electronics Engineer – Variable Speed Drives & Controls | Findlay Township, Ohio | Entry-level job | 2026-08-27 | [Apply](https://jobright.ai/jobs/info/6a9186d63603630099192e03) |
@@ -187,6 +190,7 @@
 | **Amazon Web Services (AWS)** | Cloud Hardware Development Engineer, AWS Networking NPD Interconnects Team | Cupertino, CA | Entry-level job | 2026-08-20 ~11:21 PM | [Apply](https://jobright.ai/jobs/info/6a87a3984afae74a08349c3e) |
 | **AMD** | 2027 Masters Hardware Engineering intern/co-op | Santa Clara, CA | Internship | 2026-08-20 ~11:14 PM | [Apply](https://jobright.ai/jobs/info/6a87955125fc4e7ae3dadd83) |
 | **Northrop Grumman** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, CA | Entry-level job | 2026-08-20 ~8:45 PM | [Apply](https://jobright.ai/jobs/info/6a860def4afae74a08342f83) |
+| **OpenAI** | Product Manufacturing Engineer - PCBA | San Francisco; United States | Entry-level job | 2026-08-20 4:26 PM | [Apply](https://jobs.ashbyhq.com/openai/8a86b02b-6063-4124-863f-7e41e9849e22) |
 | **Monaco Enterprises, Inc.** | Electronic Engineer I | Spokane Valley, WA | Entry-level job | 2026-08-20 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a873f30cde3717f9e9b103d) |
 | **General Dynamics Mission Systems** | PCB Designer | Pittsfield, MA | Entry-level job | 2026-08-20 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6a87254fe8b6601d12901df2) |
 | **Amazon Web Services (AWS)** | Quantum Hardware Engineer, Amazon's Center for Quantum Computing, Device Team | Pasadena, CA | Entry-level job | 2026-08-20 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6a86eccbd34f700f87fc29c4) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-869 postings from the last 90 days, newest first. Updated 2026-12-28.
+872 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arup** | Commissioning Intern (Summer 2027) | Austin, TX | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afaf45d04af1c9f075c2ea5) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Garland, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a899241a73c892d4c6da) |
 | ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b14eb7c84abddb1cfe) |
 | ↳ | Field Service Engineer - Industrial Automation | Arlington, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b64eb7c84abddb1d07) |
@@ -96,6 +97,7 @@
 | ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
 | ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
 | ↳ | Field Service Engineer - Industrial Automation | Naperville, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f4f16ddea9fb4c31cb) |
+| **BD** | Field Service Engineer, Charlottesville, VA | Charlottesville, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32ad6e76ff64cd1eb51641) |
 | **Aeravox Dynamics** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 ~7:00 PM | [Apply](https://jobright.ai/jobs/info/6b3038d976ff64cd1eb4a26f) |
 | **Marmon Foodservice Technologies** | Maintenance Engineering Intern | Mount Pleasant, TX | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b12e9c6593d8542eff521fe) |
 | **Applied Materials** | Summer 2027 Field Service Engineer - New College Graduate Rotational Program - Bachelor's Degree (Multiple Locations) | Boise, ID | Internship | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b11db0a59467c9f3c097116) |
@@ -199,6 +201,7 @@
 | ↳ | Associate Field Service Engineer | Florida | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6a6c52ba57120971bf3ab489) |
 | **RSA Inc.** | Associate Field Service Engineer | Tampa, FL | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b246db84f423626a864f247) |
 | ↳ | Associate Field Service Engineer | West Palm Beach, FL | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b246db8155d4348d2e2ee38) |
+| **Anthropic** | OT Security Engineer, Physical Security and Building Systems | Remote-Friendly (Travel Required) | Entry-level job | 2026-12-17 7:04 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) |
 | **Solutech** | Associate Field Service Engineer | Tampa, FL | Entry-level job | 2026-12-17 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b245bc4e1324869ae9ff42b) |
 | ↳ | Associate Field Service Engineer | West Palm Beach, FL | Entry-level job | 2026-12-17 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b245bbb79cb96bfd8bf2848) |
 | **Sony Electronics** | Associate Field Service Engineer (Fixed Term – 12-month assignment) | Boston, MA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ab2a5201508734c1530ad88) |
@@ -340,7 +343,6 @@
 | **CooperCompanies** | Field Service Engineer I | Livingston, NJ | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afb6bcac5917ce34b5daa5c) |
 | **Danaher** | Field Service Engineer - Jacksonville, FL Territory | Jacksonville, FL | Entry-level job | 2026-12-08 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6adfa6240a4cc7090f98199f) |
 | **TRC Companies, Inc.** | Testing & Commissioning Intern | New York, NY | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6adfb0079a8c91d5c35881e4) |
-| **Arup** | Commissioning Intern (Summer 2027) | Austin, TX | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf45d04af1c9f075c2ea5) |
 | **Lam Research** | Field Service Engineer - Early Career Opportunity | Chandler, AZ | Entry-level job | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a5255d38ef95364ead8dec3) |
 | **North American Lighting, Inc.** | Equipment Engineer - I Job Details / North American Lighting | Salem, IL | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1c64ecca2a1f46a59449c2) |
 | ↳ | Equipment Engineer - I | Salem, IL 62881 | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a4db347779124769aeacc) |
@@ -689,6 +691,7 @@
 | **Quest International Inc.** | Field Service Engineer I | New York, NY | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae34f3c77c09cb3bd4a4c8e) |
 | **K2 Space** | Solar Equipment Engineer | Los Angeles, CA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae34dd0d7424a2a828de97b) |
 | **Skyworks Solutions, Inc.** | Facilities Engineering Intern | Greensboro, NC | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae11de4829a3bada15fab7f) |
+| **OpenAI** | Field Service Engineer | US - Remote; United States | Entry-level job | 2026-10-27 5:27 PM | [Apply](https://jobs.ashbyhq.com/openai/72aea491-406c-4a6f-abb4-66115f45d37c) |
 | **American Crane & Equipment Corporation** | Field Service Engineer | Douglassville, PA | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0e7cdde23f466ec8ba1fa) |
 | **Allergan Aesthetics, an AbbVie Company** | 2027 Global Facilities Engineering Intern (Undergraduate) | North Chicago, IL | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0cfc41f9d9308370a40dc) |
 | **AbbVie** | 2027 Global Facilities Engineering Intern (Undergraduate) | North Chicago, IL | Internship | 2026-10-27 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ae0c38f05a39c3e2c70c0a4) |

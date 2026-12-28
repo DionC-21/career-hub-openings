@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-934 postings from 90 to 180 days ago. Many of these have closed.
+941 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | **Redwire** | Full Stack Software Engineer (Full Stack Developer All levels) | Chantilly, VA | Entry-level job | 2026-09-17 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6a56a168efb06a45240d7365) |
 | **PerfectServe** | Mobile Developer I - US Remote | United States | Entry-level job | 2026-09-17 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac35dd3d96632d741a9d66) |
 | **NVIDIA** | Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-09-17 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a55634d377f983ce8a99db8) |
+| **Reddit** | Front End Software Engineer, Consumer Engineering | Remote - United States | Entry-level job | 2026-09-17 1:07 PM | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8147559) |
 | **Quest Diagnostics** | Full Stack Software Workflow Engineer (PHP) | Marlborough, MA | Entry-level job | 2026-09-17 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aac05d52e757fcb5c8b33d2) |
 | **Persistent Systems, LLC** | Full Stack Software Engineer | New York, NY | Entry-level job | 2026-09-17 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aac04333dbb1f8967ce846d) |
 | **Integrated Biosciences, Inc.** | Full-stack Software Engineer | Redwood City, CA | Entry-level job | 2026-09-17 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aac06ea3e3ce93970c7b343) |
@@ -145,6 +146,7 @@
 | ↳ | Software Engineer Intern, Backend (Summer 2027) | San Francisco, CA | Internship | 2026-09-11 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6aa44b72f7baf881567ce320) |
 | **Akoncagua AI** | Full Stack Engineer Intern | Lakeland, FL | Internship | 2026-09-11 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6aa41563422289703bd65043) |
 | **Plaid** | Software Engineer, Backend | Seattle, WA | Entry-level job | 2026-09-11 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a96fba4f5337b2cf731f09e) |
+| **Reddit** | Frontend Engineer, Ads | Remote - United States | Entry-level job | 2026-09-11 12:36 AM | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8194576) |
 | **VT Group (VTG)** | Associate Software (Full-Stack) Developer | Orlando, FL | Entry-level job | 2026-09-11 | [Apply](https://jobright.ai/jobs/info/6a921772a27a2d3c9848b4ac) |
 | **Turnberry Solutions** | Full Stack Developer | Rochester, MN | Entry-level job | 2026-09-11 | [Apply](https://jobright.ai/jobs/info/6aa52147a77a53f5a156fc13) |
 | **Publicis Sapient** | Android Mobile Developer - Chicago Hybrid | Chicago, IL | Entry-level job | 2026-09-11 | [Apply](https://jobright.ai/jobs/info/6aa54141930bff471a29dea3) |
@@ -172,6 +174,7 @@
 | **UST HealthProof** | Junior Full Stack Developer (Data CoE) | Overland Park, KS | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6aa175b13272060a8e3efdd2) |
 | **IBM** | Back-End Storage Developer | Poughkeepsie, New York | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1707f0ffb3d4fea6b4ba1) |
 | **Adacel** | Full Stack Developer | Orlando, FL | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6aa156aeef23570cae243787) |
+| **OpenAI** | Android Engineer, ChatGPT Library Team | Seattle; United States | Entry-level job | 2026-09-09 2:00 PM | [Apply](https://jobs.ashbyhq.com/openai/5a1a0c32-0b82-482a-8149-e6b096c3e732) |
 | **Vantor** | Full Stack Developer | McLean, VA | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa39b654233a2201a2b2618) |
 | **Baylor College of Medicine** | Software Engineering and Programming Specialist - ASP.NET/Full-Stack Developer | Houston, TX | Entry-level job | 2026-09-09 | [Apply](https://jobright.ai/jobs/info/6aa6072b2ed333b4ea5c96ec) |
 | **Kustomer** | Software Engineer, Full Stack (Early Career) | New York, NY | Entry-level job | 2026-09-08 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6aa06ac1dbc0e60e37e0d7a4) |
@@ -206,6 +209,7 @@
 | **VSolvit** | JUNIOR FULL STACK DEVELOPER | Norco, CA | Entry-level job | 2026-09-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a96fd71455eaf6a08c19bf0) |
 | **Livefront** | Java Engineer [Zeal] | United States | Entry-level job | 2026-09-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a875697cde3717f9e9b187d) |
 | **Berkshire Hathaway GUARD Insurance Companies** | Full Stack Developer | Wilkes Barre, PA | Entry-level job | 2026-09-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a3f125d4d047136e0938b21) |
+| **OpenAI** | Full Stack Software Engineer, Product Explorations | San Francisco; United States | Entry-level job | 2026-09-03 4:29 PM | [Apply](https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91) |
 | **PROJXON** | Full Stack Engineer (App Development Intern) | Las Vegas Metropolitan Area | Internship | 2026-09-03 ~4:11 PM | [Apply](https://jobright.ai/jobs/info/6a99c34d8a8b765bc55f547c) |
 | **BAGGU** | Associate Web Developer | California | Entry-level job | 2026-09-03 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a4e8a7a397d8d353c2895f8) |
 | **Todd** | Full Stack Software Developer Intern | United States | Internship | 2026-09-03 ~11:14 AM | [Apply](https://jobright.ai/jobs/info/6a9977c5040e5c3d075966ac) |
@@ -473,6 +477,7 @@
 | **Telos Corporation** | Full Stack Developer | Ashburn, VA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a7e08b60cd4a0703257d452) |
 | **Dexmate** | Frontend Engineer Intern | Santa Clara, CA | Internship | 2026-08-13 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6a02702fc4b08448a0b263ee) |
 | **Publicis Montréal** | Associate, iOS Developer - Hybrid 4 days Dallas | Irving, TX | Entry-level job | 2026-08-13 ~1:45 PM | [Apply](https://jobright.ai/jobs/info/6a7dee62e51a1e18a240b039) |
+| **OpenAI** | Full Stack Software Engineer - Codex for Finance | New York City; United States | Entry-level job | 2026-08-13 12:31 PM | [Apply](https://jobs.ashbyhq.com/openai/099dd6af-b017-4a60-85d5-4c79da3a9ead) |
 | **Inbulks** | Junior Front End Developer Intern | Long Island City, Queens, NY | Internship | 2026-08-13 2:13 AM | [Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753) |
 | **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Entry-level job | 2026-08-13 2:13 AM | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121) |
 | **Dunn Solutions Group** | Java Developer | Skokie, IL | Entry-level job | 2026-08-13 2:12 AM | [Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88312248) |
@@ -824,6 +829,7 @@
 | **TikTok** | Backend Software Engineer Intern(Foundation Platform) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-13 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a30d52743732c05812e3e04) |
 | **Chesapeake Bay Seed Capital Fund (CBSCF)** | Backend Developer Intern | Village of Dorseys Search, MD | Internship | 2026-07-13 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a552fa7ae07d60a8d00f950) |
 | **TikTok** | Software Engineer/Mobile Engineer Intern (Monetization Technology - Ads Core Demonstration) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-13 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a30cdd4eace377055eb7af4) |
+| **OpenAI** | Full Stack Engineer, Enterprise Expansions | San Francisco; United States | Entry-level job | 2026-07-13 3:27 PM | [Apply](https://jobs.ashbyhq.com/openai/d1c6cb87-a44d-4d04-92a8-dc40eccd090e) |
 | **EY** | Service Delivery Center-Java Developer: Financial Services---Analyst---Raleigh, Dallas, San Antonio | United States | Entry-level job | 2026-07-13 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6a55181b4119652ff3863476) |
 | **TikTok** | Backend Software Engineer Intern(Media Platform) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-13 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a30d54e43732c05812e3e09) |
 | **Revolutional** | Application Programmer / Java Developer | United States | Entry-level job | 2026-07-13 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6a5505a24119652ff3862be5) |
@@ -857,6 +863,7 @@
 | **Notability** | Engineer, Android | San Francisco, CA | Entry-level job | 2026-07-11 ~9:04 AM | [Apply](https://jobright.ai/jobs/info/6a521dbbe726ec56126a1a90) |
 | **BlinqLabs** | Java Web Development Intern | FH, Farmington Hills, MI | Internship | 2026-07-11 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a520110bf63b66c7997f296) |
 | **Hadrian** | Fullstack Software Engineer, New Grad | Los Angeles, CA | Entry-level job | 2026-07-10 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a3488151232144fb15607e0) |
+| **Mistral AI** | Software Engineer, Backend | New York; United States | Entry-level job | 2026-07-10 5:12 PM | [Apply](https://jobs.ashbyhq.com/mistral.ai/80f8c81d-394f-4892-8f06-97a880563cc7) |
 | **SharkNinja France** | FALL 2026: CODESHARK, D2C DIGITAL EXPERIENCE WEB DEVELOPMENT (AUGUST THROUGH DECEMBER 2026) | Needham, MA | Entry-level job | 2026-07-10 ~3:00 PM | [Apply](https://jobright.ai/jobs/info/6a5123af57513b72e0c6451a) |
 | **General Legal (YC26)** | Full Stack Software Engineer | United States | Entry-level job | 2026-07-10 ~3:00 PM | [Apply](https://jobright.ai/jobs/info/6a5120d702522b5b722e7b8a) |
 | **Todd** | Software Engineer Intern, Frontend (Summer 26) | Los Angeles, CA | Internship | 2026-07-10 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a511bff02522b5b722e7877) |

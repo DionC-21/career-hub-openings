@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-247 postings from the last 90 days, newest first. Updated 2026-12-28.
+248 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -124,6 +124,7 @@
 | ↳ | Internship, Compliance Test Engineer, Energy Engineering (Winter/Spring 2027) | Fremont, CA | Internship | 2026-11-20 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6b00f5daaf6fea8c089b5b68) |
 | **Members 1st Federal Credit Union** | Systems Reliability Engineer | Enola, PA | Entry-level job | 2026-11-20 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b005aed3a9a0230ab0268ba) |
 | **Medtronic** | Reliability Engineer I | Mounds View, MN | Entry-level job | 2026-11-19 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6aff558e72b9be3685290b14) |
+| **Cerebras** | Design for Reliability Engineer | Sunnyvale, CA; United States | Entry-level job | 2026-11-19 5:45 PM | [Apply](https://jobs.ashbyhq.com/cerebras/2928d88c-d048-4854-9e69-7572113b036c) |
 | **Relativity Space** | Quality & Reliability Engineer Intern | Cape Canaveral, FL | Internship | 2026-11-19 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6ac5332f4ac55253f5d7527e) |
 | **RTX** | Engineer I - Hot Section Durability (Onsite) | East Hartford, CT | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff980b6f4ca73dfeb45c65) |
 | **Rolls-Royce** | System Safety & Reliability Engineer | Indianapolis, IN | Entry-level job | 2026-11-18 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6af4c53a1b2c5dcbbcd64036) |

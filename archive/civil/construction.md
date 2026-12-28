@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,375 postings from 90 to 180 days ago. Many of these have closed.
+1,376 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -628,6 +628,7 @@
 | **ECC** | Intern – Construction Management / Civil Engineering | Jacksonville, NC | Internship | 2026-09-10 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6a99d4dcad752e2ad5502492) |
 | ↳ | Intern - Construction Management / Engineering | Tamuning, Guam | Internship | 2026-09-10 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6a9b09e52cdc5958f53ea8e1) |
 | **Skanska** | Field Engineer I (Heavy Civil Construction) | Queens, NY | Entry-level job | 2026-09-10 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a812a2be51a1e18a241d0f6) |
+| **Crusoe** | Associate Construction Engineer - Power Infrastructure | Denver, CO - US; US | Entry-level job | 2026-09-10 5:00 PM | [Apply](https://jobs.ashbyhq.com/Crusoe/91475b33-9f0e-4594-a425-cde5c5335cde) |
 | **The Beck Group** | Construction - Intern | Dallas, Texas | Internship | 2026-09-10 ~4:22 PM | [Apply](https://jobright.ai/jobs/info/6aa190980ffb3d4fea6b57aa) |
 | **Turner Construction Company** | 2027 Seattle Entry Level Engineering Assistant (Construction General Contractor) | Seattle, WA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3fba58275e3a21175e517) |
 | **Traylor Bros., Inc.** | Spring 2027 Engineer Intern/Co-op - Underground Construction & Tunneling | United States | Internship | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3d5e8c1928370a285ab99) |
@@ -1375,9 +1376,9 @@
 | **Wells** | JUNIOR PRECONSTRUCTION ENGINEER | Waukesha, WI | Entry-level job | 2026-07-02 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/69f108cf8d8d624381a99ef7) |
 | **Eureka Casino Resort** | Construction Engineer | Seabrook, NH 03874, USA | Entry-level job | 2026-07-02 ~8:58 AM | [Apply](https://jobright.ai/jobs/info/6a464394971cd25b06f8d082) |
 | **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Federal Way, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f140d88d8d624381a9b3ea) |
-| **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | Atlanta, GA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a456af248d2f00f2a86d821) |
 | **The Haskell Company** | Spring 2027 Virtual Design Construction Intern | Frisco, TX | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45d622971cd25b06f89d6e) |
 | **G&G Enterprises** | Construction Intern 2027 | United States | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453b39971cd25b06f8814c) |
 | **Buccini Pollin Group** | BPGS Construction Intern 2027 | Wilmington, DE, US | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a452570971cd25b06f87e1d) |
 | **BW Design Group** | Project Engineer - Construction | Philadelphia, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a349d74ce501060b5cf1f51) |
 | **ATCS** | Entry Level Construction Engineer | Camp Hill, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3edd0e4d047136e0937f38) |
+| **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | Atlanta, GA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a456af248d2f00f2a86d821) |

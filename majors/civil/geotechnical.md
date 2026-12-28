@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Melville, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adb3580aee75c4e7d2e7820) |
 | ↳ | Geotechnical Engineer | Arlington, VA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6af82f2442ae65e2c8f3b5cb) |
 | **Infrastructure Consulting & Engineering** | Geotechnical Engineer | Virginia Beach, VA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a8f3670a10ee661e24d7172) |
@@ -27,7 +28,6 @@
 | ↳ | Entry-Level Geotechnical Engineer | Chicago, IL | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a5d2928686b4755d1e1d156) |
 | ↳ | Entry-Level Geotechnical Engineer | Sacramento, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc2d2f936e4a53dadaff) |
 | ↳ | Entry-Level Geotechnical Engineer | Boston, MA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b298e4314df4cb6e63d20be) |
-| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
 | **Haley & Aldrich** | Staff Geotechnical Engineer 1 | Parsippany, NJ | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6af7522541166cab7564a2eb) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Salt Lake City, UT | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa8247a654b2a9424cfaf4f) |
 | ↳ | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Denver, CO | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa824692ed333b4ea5cd8cb) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-140 postings from the last 90 days, newest first. Updated 2026-12-28.
+141 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@
 | ↳ | Mechatronic Apprentice I | Goodyear, Arizona | Internship | 2026-11-06 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ae90a34777c336eb6d69028) |
 | **Knorr-Bremse Lisieux – Systèmes pour Véhicules Utilitaires** | Co-op, Mechatronics Engineering | Avon, OH | Internship | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6af5b68a79862a378dced184) |
 | **Schaeffler** | Co-op Mechatronics Engineering - Winter 2027 | Troy, MI | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6a8ff9428ffa38557e6cac59) |
+| **Skild AI** | Robotics Systems Engineer | San Mateo, CA | Entry-level job | 2026-11-04 6:51 PM | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5473817008) |
 | **Syncere** | Robotics Hardware Engineer Internship | Palo Alto, CA | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb88d1f40efa43f4a1861d) |
 | **Analog Devices** | Field Robotics Systems Engineer | Wilmington, MA | Entry-level job | 2026-11-04 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb70a482f0ac0774439bbf) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware Intern | Boston, MA | Internship | 2026-11-03 ~8:22 PM | [Apply](https://jobright.ai/jobs/info/6ac447c3064da25272e124b8) |

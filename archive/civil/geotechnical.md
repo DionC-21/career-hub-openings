@@ -190,8 +190,8 @@
 | **Call & Nicholas** | Fall 2026 Geotechnical Engineering Intern | Tucson, AZ | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a614b2eeaa37f43e7587fe0) |
 | **CESI Civil Geotechnical Surveying** | Geotechnical Engineer | Concord, NC | Entry-level job | 2026-07-22 ~12:46 PM | [Apply](https://jobright.ai/jobs/info/6a60d3a5193c4d692385fa10) |
 | **WSP in the U.S.** | Early Career Civil/Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-07-22 ~11:44 AM | [Apply](https://jobright.ai/jobs/info/6a567267f7517b519ad55c46) |
-| **Schnabel Engineering** | Entry-Level Geotechnical Engineer | Austin, Texas | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a0b262e538d03366dc82281) |
-| ↳ | Entry-Level Geotechnical Engineer | Houston, Texas | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a0b2633963f7a67d95cc8f8) |
+| **Schnabel Engineering** | Entry-Level Geotechnical Engineer | Houston, Texas | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a0b2633963f7a67d95cc8f8) |
+| ↳ | Entry-Level Geotechnical Engineer | Austin, Texas | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a0b262e538d03366dc82281) |
 | **MacKay** | Geotechnical Engineer | Fort Collins, CO | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a5969f84da96a42cfd9120e) |
 | **EVS, Inc.** | Geotechnical Field Technician | San Antonio, TX | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ad3c43ac7627fe9005522) |
 | **HDR** | Geotechnical Engineering Intern | United States-California-Irvine | Internship | 2026-07-19 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a3ea86dce7cce40b3421283) |

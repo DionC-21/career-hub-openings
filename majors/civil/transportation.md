@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Stantec** | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2aa5b290afa188b0bcd0d8) |
 | **STV** | Transportation Engineering Specialist | Franklin, TN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adbacf3c5c64fa3d9cb0a80) |
 | **Stanley Consultants** | Student Intern 2027 - Transportation Traffic | Chicago, IL | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6aa4cced82e82a31997bac38) |
 | ↳ | Student Intern 2027 - Transportation Traffic | DeBary, FL | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6ab1a41e191d8c340dbdc0ed) |
@@ -119,7 +120,6 @@
 | ↳ | Roadway Engineer - Entry Level | Fairfax, VA | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2abaa282ee6486b0b52bab) |
 | ↳ | Traffic Engineer - Entry-Level | Pittsburgh, PA | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2abd570f76006e96e0c24b) |
 | **AECOM** | Transportation Planner I/GIS Specialist | Franklin, TN | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2ab673fa9450e2fd07b383) |
-| **Stantec** | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aa5b290afa188b0bcd0d8) |
 | **Whitman, Requardt and Associates, LLP** | Highway Engineer - Entry Level | Jacksonville, FL | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2aab2f0ca95bbbff87c6e8) |
 | **AtkinsRéalis** | Transportation Planning Engineer | Austin, TX | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b201826999440b862fda81d) |
 | **Whitman, Requardt and Associates, LLP** | Transportation Engineer - Entry-Level | Pittsburgh, PA | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a8cee2c400b47be4a12fb) |

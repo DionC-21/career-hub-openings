@@ -163,8 +163,8 @@
 | **Kier + Wright** | Project Engineer I (Land Development) | Livermore, CA | Entry-level job | 2026-07-30 ~7:45 PM | [Apply](https://jobright.ai/jobs/info/6a513d7dae4052672fe9827c) |
 | **Dewberry** | Site/Civil Engineering Intern | Tallahassee, FL | Internship | 2026-07-30 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a68bb4ae53d5546ebf594ac) |
 | ↳ | Site/Civil Engineering Intern | Frederick, MD | Internship | 2026-07-30 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a6b592a57120971bf3a63ed) |
-| **Atwell, LLC** | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
-| ↳ | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
+| **Atwell, LLC** | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
+| ↳ | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
 | **GZA GeoEnvironmental, Inc.** | Entry Level Site-Civil Engineer | East Syracuse, New York | Entry-level job | 2026-07-29 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a57f1873330ca6f993c240a) |
 | **Kimley-Horn** | Civil Design Technician - Land Development | Saint Paul, MN | Entry-level job | 2026-07-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a68e59736d36c1ff2996e1d) |
 | **Trilon** | Civil Project Engineer - Land Development | Sanford, FL | Entry-level job | 2026-07-29 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a69f9dc8693c23e7fb78149) |

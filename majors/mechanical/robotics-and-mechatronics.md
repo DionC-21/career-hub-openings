@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-452 postings from the last 90 days, newest first. Updated 2026-12-28.
+456 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -272,6 +272,7 @@
 | **FieldAI** | Robotics Research, Humanoid Manipulation Intern (Spring 2027) / PhD | Boston, MA | Research | 2026-11-09 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6ab92fbdd7fde2c08ec8de46) |
 | **Tesla** | Robotics Mechanical Design Engineer, Plastics & Exteriors, Optimus | Palo Alto, CA | Entry-level job | 2026-11-06 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6aee72f8d20350c7a507d63b) |
 | **Teva Pharmaceuticals** | Automation & Robotics Intern (Summer 2027) | Davie, FL | Internship | 2026-11-06 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6aee4247d20350c7a507b65b) |
+| **OpenAI** | Robotics Test Engineer | San Francisco; United States | Entry-level job | 2026-11-06 5:33 PM | [Apply](https://jobs.ashbyhq.com/openai/0369bd4b-bfb1-4c36-90cb-4e3a24365150) |
 | **Volkswagen Group** | Mechatronics Engineering Fellowship (6-12 months) | Belmont, California | Research | 2026-11-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aee0b35e0c9de7b05f8976b) |
 | **Volkswagen Financial Services** | Mechatronics Engineering Fellowship (6-12 months) Job Details / Volkswagen AG | Belmont, CA | Research | 2026-11-06 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aed5b42465e3d2371385c8c) |
 | **Toyota Research Institute** | Robotics Intern - World Action Models for Robot Policy | Cambridge, MA | Internship | 2026-11-06 10:38 AM | [Apply](https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d/apply) |
@@ -286,6 +287,7 @@
 | **Lila Sciences** | Robotics Operations Engineer I, First Shift | Cambridge, MA | Entry-level job | 2026-11-05 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ab2dd0178c69ff506c40efe) |
 | **Schaeffler** | Co-op Mechatronics Engineering - Winter 2027 | Troy, MI | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6a8ff9428ffa38557e6cac59) |
 | **Toyota Research Institute** | Robotics Research Intern - Manipulation | Los Altos, CA | Research | 2026-11-04 9:43 PM | [Apply](https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd/apply) |
+| **Skild AI** | Robotics Systems Engineer | San Mateo, CA | Entry-level job | 2026-11-04 6:51 PM | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5473817008) |
 | **Syncere** | Robotics Hardware Engineer Internship | Palo Alto, CA | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb88d1f40efa43f4a1861d) |
 | **Analog Devices** | Field Robotics Systems Engineer | Wilmington, MA | Entry-level job | 2026-11-04 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb70a482f0ac0774439bbf) |
 | **Samsung Research America** | Robotics Lab Intern | Mountain View, CA | Internship | 2026-11-04 1:54 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002) |
@@ -339,6 +341,7 @@
 | **Toyota Research Institute** | Robotics Intern - World Foundation Models | Los Altos, CA | Internship | 2026-10-26 6:19 PM | [Apply](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply) |
 | ↳ | Robotics Intern - Post-Training and Continual Learning | Los Altos, CA | Internship | 2026-10-26 6:19 PM | [Apply](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43/apply) |
 | **Amazon** | Mechatronic Apprentice I, Amazon Fulfillment RME, SDF8 RME | Jeffersonville, IN | Internship | 2026-10-26 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6ad284c2c4290cef1412b5cc) |
+| **Skild AI** | Robotics Quality Assurance Engineer | San Mateo, CA | Entry-level job | 2026-10-26 3:57 PM | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5463895008) |
 | **Tech World Networking** | Vehicle Structures & Mechanisms Engineer Intern | California | Internship | 2026-10-26 ~2:02 PM | [Apply](https://jobright.ai/jobs/info/6adf73449a8c91d5c358566b) |
 | **Northrop Grumman** | 2027 Associate Electromechanical Engineer / Electromechanical Engineer - Rolling Meadows IL | Rolling Meadows, IL | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae14bad67c31ab3489a2231) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Huntley, IL | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae01fcbc5c64fa3d9cc2169) |
@@ -387,6 +390,7 @@
 | **AeroMatrix 12** | Vehicle Structure and Mechanisms Engineering Intern | San Francisco, CA | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad189542cb8316516bb1b5d) |
 | **yondu** | Mechatronics Intern (Spring/Summer) | Gardena, CA | Internship | 2026-10-14 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad01ef178d51ae69ce09cca) |
 | **Wisconsin Aluminum Foundry** | Mechatronics/Automation Engineering Intern | Manitowoc, WI | Internship | 2026-10-14 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ad0062d78d51ae69ce096d4) |
+| **Skild AI** | Robotics Engineer, Teleoperation | San Mateo, CA | Entry-level job | 2026-10-14 8:39 PM | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008) |
 | **Ascendria Consulting** | Vehicle Structures and Mechanisms Engineer Intern: Remote | Anaheim, CA | Internship | 2026-10-14 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6acff126c9f40bec907ff089) |
 | **Xaira Therapeutics** | Lab Automation - Robotics Engineer | South San Francisco, CA | Entry-level job | 2026-10-14 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6a84c2217b33d72276258111) |
 | **Amazon** | Amazon Robotics - Hardware Development Engineer Intern/Co-op - 2027 | Westborough, MA | Internship | 2026-10-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6acfc59378d51ae69ce07f94) |

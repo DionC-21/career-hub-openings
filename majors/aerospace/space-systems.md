@@ -2,15 +2,19 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-304 postings from the last 90 days, newest first. Updated 2026-12-28.
+308 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
+| **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
+| ↳ | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
+| ↳ | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
 | **Icarus** | Payload Integration Engineer | El Segundo, CA | Entry-level job | 2026-12-27 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af79ef93ba46d7b6c168b6d) |
 | **Lockheed Martin** | Satellite Mission Engr Asc - E1 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d5) |
 | ↳ | Satellite Mission Engr Asc - E1 | Grand Forks, ND | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac445ced9621c5b283a0bb4) |
+| **KBR, Inc.** | Software Application Developer Intern for GOES-R Series Satellites | United States | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127) |
 | **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
 | ↳ | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
 | **Boeing** | Satellite Systems Engineer (Associate) | CO | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b22da5d1088b4cc18e4483d) |

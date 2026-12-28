@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-30 postings from 90 to 180 days ago. Many of these have closed.
+31 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lambda** | Data Center Operations System Engineer (Kansas City) | Kansas City, MO - Data Center; United States | Entry-level job | 2026-09-21 2:07 PM | [Apply](https://jobs.ashbyhq.com/Lambda/8a668aed-3028-400a-900a-89b64b7ffa4e) |
 | **General Dynamics** | Entry Level Infrastructure Hardware Systems Engineer | Pittsfield, MA | Entry-level job | 2026-09-17 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6a57890ca791c6211befeb21) |
 | **Apple** | Hardware Systems Engineer - Board Design | Cupertino, CA | Entry-level job | 2026-09-14 9:04 PM | [Apply](https://jobs.apple.com/en-us/details/200683615) |
 | ↳ | Hardware Systems Engineer - Board Design | Cupertino, CA | Entry-level job | 2026-09-14 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6aa8758ca77a53f5a1579903) |

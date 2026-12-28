@@ -1197,8 +1197,8 @@
 | **ISG** | Designer - Civil | Bloomington, MN | Entry-level job | 2026-07-27 ~5:47 PM | [Apply](https://jobright.ai/jobs/info/6a551c32f2c46727285efd5f) |
 | **Haley & Aldrich** | Staff Civil Engineer or Geologist 1 | Washington, DC | Entry-level job | 2026-07-27 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a679e642bf1fb2b71926014) |
 | **LJB Inc.** | Civil Design Engineer | Richardson, TX 75080, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a449e9bb156014e414bcd3d) |
-| ↳ | Civil Design Engineer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd16ef17a815538a0226) |
 | ↳ | Civil Design Engineer | Miamisburg, OH 45342, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd19105260150b71e00a) |
+| ↳ | Civil Design Engineer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd16ef17a815538a0226) |
 | ↳ | Civil Engineering CAD Designer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a5a2660686b4755d1e13a3a) |
 | ↳ | Civil Engineering CAD Designer | Richardson, TX 75080, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a5a266bc8e3a473cb8aa27a) |
 | **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil) - NYS HELPS - (Region 9) | Binghamton, NY | Entry-level job | 2026-07-27 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a67729ad0fb4c3df393ce1c) |

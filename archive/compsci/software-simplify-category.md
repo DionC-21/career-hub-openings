@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-201 postings from 90 to 180 days ago. Many of these have closed.
+202 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -115,6 +115,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Johns Hopkins Applied Physics Laboratory** | Subsea Robotics Engineer | Laurel, MD | Entry-level job | 2026-08-28 4:47 PM | [Apply](https://careers.jhuapl.edu/jobs/59822?icims=1) |
 | **CNA** | Research Specialist - Geospatial/Stats | Houston, TX | Research | 2026-08-28 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7134) |
 | **Viavi Solutions** | Development Engineer - Rotational Program | Stevenage, UK | Entry-level job | 2026-08-28 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Stevenage-GBR/Rotational-Program-Development-Engineer_260004986-1) |
+| **Lendable** | Graduate Analyst | London, UK | Entry-level job | 2026-08-28 | [Apply](https://jobs.ashbyhq.com/zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20/application?embed=true) |
 | **Apple** | CAD Automation and Mixed-Signal Simulation Engineer | Sunnyvale, CA | Entry-level job | 2026-08-27 6:19 PM | [Apply](https://jobs.apple.com/en-us/details/200680375) |
 | **Clyde Companies** | Platform Services Intern | Orem, UT | Internship | 2026-08-27 6:14 PM | [Apply](https://careers.clydeinc.com/jobs/35829?icims=1) |
 | **Ambarella** | Algorithm Engineer Intern | United States | Internship | 2026-08-27 | [Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Algorithm-Engineer-Intern_JR100359) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-339 postings from 90 to 180 days ago. Many of these have closed.
+342 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -45,12 +45,14 @@
 | **Northrop Grumman** | 2026 Associate Electromechanical Engineer - San Diego CA | San Diego, CA | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6aac48453d96632d741aa33d) |
 | **CBRE** | Mechatronic Apprentice | Charlotte, NC | Internship | 2026-09-17 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6a84590f58ded76ad8fe6996) |
 | **Dauch** | Mechatronics Intern | Ridgway, PA | Internship | 2026-09-17 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6aac09c53e3ce93970c7b446) |
+| **Physical Intelligence** | Mechatronics Intern | San Francisco; United States | Internship | 2026-09-16 10:56 PM | [Apply](https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a) |
 | **Amazon** | Mechatronic Apprentice I | Tracy, CA | Internship | 2026-09-16 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a8dda87cc0cf27068525a45) |
 | **Contoro Robotics** | Robotics Engineer Intern - Test & Validation | Austin, TX | Internship | 2026-09-16 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6aaad5f7f6bd9d2d17c19d62) |
 | **Varda Space Industries** | Mechanisms Engineer - Payloads | El Segundo, California | Entry-level job | 2026-09-16 | [Apply](https://jobright.ai/jobs/info/6a06ee4038dbee7915cf7c8a) |
 | **Lunar Outpost** | Robotics Engineering Intern - Summer 2027 | Golden, CO | Internship | 2026-09-15 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6aa9b68a09ae03adcacde95b) |
 | ↳ | Robotics Engineer Intern | Golden, CO | Internship | 2026-09-15 6:22 PM | [Apply](https://lunaroutpost.bamboohr.com/careers/391/) |
 | **CACI International Inc** | Electromechanical Engineering Intern - Summer 2027 | Danbury, CT | Internship | 2026-09-15 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6aa831bc2ed333b4ea5cdd81) |
+| **OpenAI** | Manufacturing Engineer, Motors & Actuators | San Francisco; United States | Entry-level job | 2026-09-15 12:53 PM | [Apply](https://jobs.ashbyhq.com/openai/56aafd17-7db9-473a-b3b4-957b6d926cdf) |
 | **Parker Hannifin** | Pneumatic Actuator Engineering Co-op - Spring 2027 | Wadsworth, OH | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa16ee63272060a8e3efb3c) |
 | **Northrop Grumman** | 2026 Associate Electromechanical Engineer / Electromechanical Engineer (AHT) - Aurora CO | Aurora, CO | Entry-level job | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa84966a77a53f5a1578745) |
 | **Amazon** | Mechatronic Apprentice I | Aurora, CO | Internship | 2026-09-14 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a57cce8a791c6211bf01121) |
@@ -68,6 +70,7 @@
 | **Amazon** | Mechatronics Apprentice I | Dallas, TX | Internship | 2026-09-12 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6a889472e8b6601d12907817) |
 | **yondu** | Fall 2026 Mechatronics Intern | Gardena, CA | Internship | 2026-09-11 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6aa46718f3aa936e2cdb1214) |
 | **Amazon** | Mechatronic Apprentice I, MEM1 | Memphis, TN | Internship | 2026-09-10 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6a6279c607e15f1ab0e467b7) |
+| **OpenAI** | Mechanical Engineer, Dynamometer and Actuator Testing Infrastructure | San Francisco; United States | Entry-level job | 2026-09-10 2:35 PM | [Apply](https://jobs.ashbyhq.com/openai/2b87bb06-ba33-4cab-b950-0df12ca85dcf) |
 | **John Deere** | Part Time Student - Embedded Robotics Engineering - Ames, IA | Ames, IA | Entry-level job | 2026-09-08 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6aa09c183b5aa83237b0a2ee) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Charlton, MA | Internship | 2026-09-07 ~4:13 PM | [Apply](https://jobright.ai/jobs/info/6a8fcf110bd89e205d247c3c) |
 | **RJMedex** | Robotics Mechanical Design Engineer Intern to FULLTIME ONSITE BWTECH | Washington, DC | Internship | 2026-09-07 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6a9edd212c964816f65eeb93) |

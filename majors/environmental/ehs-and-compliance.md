@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,031 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,034 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -323,6 +323,7 @@
 | **BMW Group** | Environmental Management Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f25cde7588c096cadcb3) |
 | **Minnesota Direct Care and Treatment** | Stream Biological Monitoring Crew Leader - Environmental Specialist 1 | Brainerd, MN | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16fb78b9f85466568f1bd0) |
 | ↳ | Stream Biological Monitoring Crew Leader - Environmental Specialist 1 | Saint Paul, MN | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16fb34846376c5e53c6d63) |
+| **Crusoe** | Health, Safety, and Environmental (HSE) Specialist, Programs and Project Specialist | Brighton, CO - US; United States | Entry-level job | 2026-12-07 1:44 PM | [Apply](https://jobs.ashbyhq.com/Crusoe/3dba87e4-4243-4ee3-a308-1e8ad7af4ba5) |
 | **Sabre Industries, Inc.** | EHS Coordinator - SBST - Nights | Bossier City, LA | Entry-level job | 2026-12-07 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b16e63b0e5f00f17d068a77) |
 | **Jacobs** | Sustainability and Environmental Compliance Intern - Summer 27 | Chicago, IL | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17a17ed3076a5cf9a9d5e7) |
 | ↳ | Sustainability and Environmental Compliance Intern - Summer 27 | Salt Lake City, UT | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17a199b9f85466568f71db) |
@@ -485,6 +486,7 @@
 | ↳ | EHS Specialist | Lancaster, NY | Entry-level job | 2026-11-19 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a432530c662c35651adbb14) |
 | **Jacobs** | Health, Safety, and Environmental (HSE) Engineering Intern - Summer 2027 | Conshohocken, Pennsylvania | Internship | 2026-11-19 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6ac6c3434ac55253f5d7bf00) |
 | **Prysmian** | HSE Intern (Lexington, SC) | Lexington, SC | Internship | 2026-11-19 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6aff1f16aea17e3f50ead803) |
+| **CoreWeave** | EHS-by-Design Specialist | Livingston, NJ | Entry-level job | 2026-11-19 12:23 PM | [Apply](https://coreweave.com/careers/job?4730762006&board=coreweave&gh_jid=4730762006) |
 | **Walmart** | (USA) Environmental, Health, and Safety Associate - Realty | Whitestown, IN | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b007bdfe0dc961959281542) |
 | ↳ | (USA) Environmental, Health, and Safety Associate - Realty-4 | Whitestown, IN | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b007bc989d8ca1e849568b3) |
 | **Virginia Department of Health** | Environmental Health Specialist I / II | Buckingham, VA | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b00ed21a512f514bbde195e) |
@@ -638,6 +640,7 @@
 | **Corning Incorporated** | Environmental Health and Safety Engineer Job Details / Corning | Newton, North Carolina | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb67d3f40efa43f4a17084) |
 | ↳ | EHS Specialist Job Details / Corning | Keene, NH | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb67acf40efa43f4a17050) |
 | ↳ | TCP Temporary Environmental Health and Safety Associate Job Details / Corning | Newton, NC | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb673f765815f7d745ffa9) |
+| **Crusoe** | Health, Safety, and Environmental (HSE) Specialist, Power Operations | Abilene, TX - US; United States | Entry-level job | 2026-11-04 12:48 PM | [Apply](https://jobs.ashbyhq.com/Crusoe/6d1f8bc2-7ce2-4368-ac59-7b797418d20a) |
 | **Catalent** | 2027 Intern - EHS&S | Madison, WI | Internship | 2026-11-04 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6ace8a874391691a335ad563) |
 | **Amazon** | EHS Specialist | Jefferson, GA | Entry-level job | 2026-11-04 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6adf7b3f9a8c91d5c3585a9b) |
 | ↳ | EHS Specialist | Livermore, CA | Entry-level job | 2026-11-04 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6ad7adec54bbabbab0701093) |

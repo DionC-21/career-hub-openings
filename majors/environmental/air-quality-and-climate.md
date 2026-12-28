@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ramboll** | Intern, Air Quality | San Francisco, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a54b253dbcd7bb02ac19) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Raleigh) | Raleigh, NC | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab6253dbcd7bb0213ca) |
 | ↳ | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Kansas City) | Kansas City, MO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9776ff64cd1eb47922) |
 | ↳ | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Minneapolis) | Minneapolis, MN | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9d241a73c892d42d9a) |
@@ -27,7 +28,6 @@
 | **The Port Authority of New York & New Jersey** | Summer Intern, Climate Resilience & Sustainable Design | New York, NY | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1f88ca2a1f46a59431e3) |
 | **Austin EcoNetwork** | AIR QUALITY INTERN | Austin, TX | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1974c43107305325460d) |
 | **Hatch** | Junior Climate Change Analyst Job Details / Hatch | Brooklyn, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c9c51f37a0e9d31bf833e) |
-| **Ramboll** | Intern, Air Quality | San Francisco, CA | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b18033df28a70c909494c0a) |
 | **SLR Consulting** | Air Quality Scientist | Denver, CO | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afcb988e0cdcfc91142ef42) |
 | **RTX** | Application Resiliency & Governance Intern (Summer 2027) | Farmington, CT | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2d80b93830dd54935ee7) |
 | **GE Vernova** | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC; Cambridge, UK | Internship | 2026-12-09 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
