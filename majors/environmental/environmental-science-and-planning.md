@@ -38,6 +38,7 @@
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Austin) | Austin, TX | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4acb76ff64cd1eb479a1) |
 | ↳ | GIS Intern - Environmental Services, Stakeholder Management (Kansas City) | Kansas City, MO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4aaf253dbcd7bb0213b3) |
 | **LaBella Associates** | Entry Level Environmental Scientist/Geologist/Engineer | Ithaca, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad907da39284cd52428336d) |
+| **Jacobs** | Entry Level Environmental Geologist / Scientist | El Paso, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b12297acb4e76ecee63e713) |
 | **Arcadis** | Environmental Geologist/Scientist Intern | Cary, NC | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa1a72c3272060a8e3f14a8) |
 | ↳ | Environmental Scientist | Bluefield, VA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6abfc74a372c01f6cd728a3c) |
 | ↳ | Geologist/Environmental Scientist/Engineer | San Luis Obispo, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad83ff254bbabbab0705f08) |
@@ -251,7 +252,6 @@
 | **Arcadis** | Scientist 1 (Geologist, Environmental Scientist, or Environmental Engineer) | San Diego, CA | Entry-level job | 2026-12-02 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af387bf80020ca3a8976b07) |
 | **Brown and Caldwell** | Entry-Level Environmental Scientist | Atlanta, GA | Entry-level job | 2026-12-02 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b1035c64594df9bdec1ae01) |
 | **The Mannik & Smith Group, Inc.** | Environmental Scientist I | Waynesburg, PA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6ad771c652aa6152bb69b8f9) |
-| **Jacobs** | Entry Level Environmental Geologist / Scientist | El Paso, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b12297acb4e76ecee63e713) |
 | **AECOM** | Graduate Environmental Scientist | Arlington, VA | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b06142adbad4c4bd25041d6) |
 | **Char-Broil** | Conservation Intern | Omaha, GA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f770da4a88ed18814c908) |
 | **Tetra Tech** | Environmental Scientist | Billings, MT | Entry-level job | 2026-12-01 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aff7541c1c02a9acd80c16a) |

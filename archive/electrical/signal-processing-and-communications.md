@@ -115,4 +115,4 @@
 | **Penn State University** | Signal Processing Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a462067c2d11a6a4666bff2) |
 | ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |
 | **Microchip Technology Inc.** | Intern (Communication Systems) | CA - Irvine, US | Internship | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a46258d07627158752a0739) |
-| **The Aerospace Corporation** | 2026 Communications and Signal Processing Engineer | Chantilly, VA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4551384f64ba41dcb4cfb2) |
+| **The Aerospace Corporation** | 2026 Communications and Signal Processing Engineer | Chantilly, VA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4551384f64ba41dcb4cfb2) |

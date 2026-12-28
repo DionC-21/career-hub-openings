@@ -161,4 +161,4 @@
 | **Phoenix Tailings** | Chemical Development Engineer I | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f423b9c78b9e45189595f1) |
 | **Greif** | 2026 Fall Chemical Engineering Co-Op | Baltimore, OH | Internship | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b38529bf7365df089cf05) |
 | **The Chemours Company** | Chemical Engineer Fall Intern | US - DE - Newark, US | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2ae07ad3ec8317fe145968) |
-| **ATI** | Chemical Engineering Intern - Summer 2026 | Albany, OR | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a4506b18206850566059ef1) |
+| **ATI** | Chemical Engineering Intern - Summer 2026 | Albany, OR | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4506b18206850566059ef1) |

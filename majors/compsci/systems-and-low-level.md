@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-720 postings from the last 90 days, newest first. Updated 2026-12-28.
+722 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Leonardo DRS** | Embedded Software Engineer Intern | Goleta, CA | Internship | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
+| **TerraForm Power** | Intern, Performance Engineering | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b3284884eb7c84abddad9de) |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Internship | 2026-12-28 10:39 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) |
 | **Intuitive Machines** | Simulation Software Engineer | San Jose, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6ad64c903dc655658d8e4483) |
 | **BAE Systems** | Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa15bf92f936e4a53dab61d) |

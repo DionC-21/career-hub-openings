@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,354 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,355 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tempus AI** | ServiceNow Engineer I | Chicago, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adba15e0a4cc7090f973f0e) |
 | **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710) |
 | **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f) |
+| **CoxHealth** | General Intern - IT Software Engineer | Springfield, MO | Internship | 2026-12-28 | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
 | **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | **UMS - United Medical Systems** | IT System Support Engineer | Bloomington, MN | Entry-level job | 2026-12-27 ~7:32 PM | [Apply](https://jobright.ai/jobs/info/6b112f707b95ec2d6bf97bb9) |
 | **Stoke Space** | Manufacturing Systems Analyst - Boltline | Kent, Washington | Entry-level job | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1e0080c556152b409249c8) |
@@ -426,7 +428,6 @@
 | ↳ | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | Seattle, WA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1b8292b035ba903038760e) |
 | ↳ | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | New York, NY | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1bd8cb75a7562d0085aa8c) |
 | **Great West Casualty Company** | Intern / Systems Development (IT) | South Sioux City, NE | Internship | 2026-12-06 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6ac80edea444ac5d36f876ee) |
-| **Tempus AI** | ServiceNow Engineer I | Chicago, IL | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6adba15e0a4cc7090f973f0e) |
 | **ICE** | Summer Internship Program 2027 - Corporate Systems Analyst Intern | Atlanta, GA | Internship | 2026-12-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6adbc326c5c64fa3d9cb10a2) |
 | **Horizon Lane** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-06 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b158e948417a14ef1863d86) |
 | **Shaw Industries** | Information Technology Internship/Co-op Summer 2027 | United States | Internship | 2026-12-06 ~9:11 AM | [Apply](https://jobright.ai/jobs/info/6a8c9c031d96e6541c8c1e92) |

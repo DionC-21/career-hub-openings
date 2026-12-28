@@ -2,11 +2,16 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-229 postings from the last 90 days, newest first. Updated 2026-12-28.
+230 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Chandler, AZ | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6b326dc476ff64cd1eb4c6e5) |
+| **SpaceX** | Electrical Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a73d7a76a034212ea029ba7) |
+| **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Austin, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6ad7b1e53dc655658d8ef084) |
+| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Dallas, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6ae52a63c3139b475b5b9432) |
+| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Plano, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6ad7daaa950ef68d51844a37) |
+| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Lynnwood, WA | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b07305608b131a5c6578736) |
+| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Chandler, AZ | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6b326dc476ff64cd1eb4c6e5) |
 | ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6b326dbd76ff64cd1eb4c6e0) |
 | ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6b326dbd2b2cc6cccfe78a4a) |
 | **Egan Company** | Electrical Estimator Intern (Electrical Construction) - Summer 2027 | Champlin, MN | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b11bd183e3468f6f3dbaa86) |
@@ -125,8 +130,7 @@
 | **Sargent & Lundy** | Electrical Design Intern - Energy & Industrial | Tampa, FL | Internship | 2026-11-25 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6b07426208b131a5c657917e) |
 | ↳ | Electrical Design Intern - Energy & Industrial | Chicago, IL | Internship | 2026-11-25 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6b07421a08b131a5c6579156) |
 | ↳ | Electrical Design Intern - Energy & Industrial | San Juan, PR | Internship | 2026-11-25 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6b07420efbcb892eea5e1ccf) |
-| **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Lynnwood, WA | Internship | 2026-11-25 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6b07305608b131a5c6578736) |
-| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Seattle, WA | Internship | 2026-11-25 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6b07304e20135524ca72a8eb) |
+| **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Seattle, WA | Internship | 2026-11-25 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6b07304e20135524ca72a8eb) |
 | **Nabors Industries** | Intern - Electrical Designer (Canrig) | Houston, TX | Internship | 2026-11-24 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b05f563460ce5352ae3cf30) |
 | **WSP in the U.S.** | Associate Electrical Engineer - Buildings | 1001 Bishop Street, Honolulu, HI, 96813, US | Entry-level job | 2026-11-24 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a58d5f0c8e3a473cb8a3385) |
 | ↳ | Associate Electrical Engineer - Buildings | Dallas, TX | Entry-level job | 2026-11-24 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ada7e2fe4b94611ab85d4ce) |
@@ -199,11 +203,8 @@
 | **RTX** | Electrical Design Intern (Summer 2027) | Windsor Locks, CT | Internship | 2026-10-21 ~8:00 AM | [Apply](https://jobright.ai/jobs/info/6ad6b9f2e4b94611ab8416b6) |
 | **Guarantee Electrical Company** | Electrical Construction Intern- St. Louis | Saint Louis, MO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ac26f91d9621c5b2839a3bb) |
 | **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Houston, TX | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ad7daace4b94611ab8498f4) |
-| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Dallas, TX | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ad7daaa54bbabbab0703131) |
-| ↳ | Electrical Engineering Intern - Buildings (Summer 2027) | Plano, TX | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ad7daaa950ef68d51844a37) |
 | **Felix Construction Company** | Electrical Project Engineer Intern | Phoenix, AZ | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6a95db6fc8763a3a87ffc9b5) |
 | **Kimley-Horn** | Electrical Engineering Intern - MEP | Phoenix, AZ | Internship | 2026-10-20 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ad793cc950ef68d51841648) |
-| **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Austin, TX | Internship | 2026-10-20 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad7b1e53dc655658d8ef084) |
 | **Roeslein & Associates** | Electrical Designer/Drafter | Louisville, Colorado | Entry-level job | 2026-10-20 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad7868567bec1d0d9c76056) |
 | **P1 Construction, LLC** | Electrical Construction Project Intern | Lenexa, KS | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6aa0879d5b2d5633ef3bf301) |
 | ↳ | Electrical Construction Project Intern | Lawrence, KS | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6aa087995b2d5633ef3bf2f8) |

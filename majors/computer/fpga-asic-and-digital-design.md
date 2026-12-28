@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RTX** | FPGA Electrical Engineer I - Onsite | Fort Wayne, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6adbc794c5c64fa3d9cb1257) |
+| **Etched** | DFT Intern | San Jose, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6a4d243f0209ea6fd68510e7) |
 | **ByteDance** | ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer | San Jose, CA | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b178a8ed3076a5cf9a9cc84) |
 | ↳ | ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a9e0e4bab701e690c75e2) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 6:40 PM | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
@@ -220,8 +222,6 @@
 | **Astera Labs** | Digital Design Engineering Intern | San Jose, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ac745814ac55253f5d7d80f) |
 | ↳ | AMS Digital Design Engineer Intern | San Jose, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ace76f94f3229123da3c21c) |
 | ↳ | Design Verification Engineer Intern | San Jose, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ac745804ac55253f5d7d80d) |
-| **Etched** | DFT Intern | San Jose, CA | Internship | 2026-12-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6a4d243f0209ea6fd68510e7) |
-| **RTX** | FPGA Electrical Engineer I - Onsite | Fort Wayne, IN | Entry-level job | 2026-12-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6adbc794c5c64fa3d9cb1257) |
 | **Intel** | Microarchitecture and Design Engineer - AI SoC | Santa Clara, CA | Entry-level job | 2026-12-06 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6aee6471caf8e660b87df4a8) |
 | **Synopsys Inc** | Summer 2027: R&D Intern - Zebu Emulation | Marlborough, MA | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6b127c8cd9699dd7c0d93dd9) |
 | **Thales Defense & Security, Inc.** | Associate FPGA Engineer (TVI) Job Details / Thales Defense & Security, Inc. | Aurora, IL | Entry-level job | 2026-12-04 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6af905535c0a9086f36142cb) |

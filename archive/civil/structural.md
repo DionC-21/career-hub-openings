@@ -1219,8 +1219,8 @@
 | **Benesch** | Structural Engineering Co-op 2026 | Boston, MA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a1f56e1c5277c00c6485653) |
 | **Wilson & Company, Inc., Engineers and Architects** | Bridge Engineer in Training | Salt Lake City, UT | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a7f1971cd25b06f89783) |
 | **WestRock Company** | Structural Designer I | West Chester, OH | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a45786bc2d11a6a46669481) |
-| **Sheladia Associates, Inc.** | Junior Structural Engineer | Rockville, MD | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a28e971883c0d3be6544c35) |
-| **Burns & McDonnell** | Assistant Civil/Structural Engineer - Transmission & Distribution (Multiple Locations) | Conshohocken, PA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6986e6b78ca8121a3a696d5e) |
-| ↳ | Civil/Structural Engineering Intern (Fall 2026 Co-op) - Transmission & Distribution, Civil-Structural (Kansas City) | US-MO-Kansas City | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a32b0d4910b734910711232) |
+| **Sheladia Associates, Inc.** | Junior Structural Engineer | Rockville, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28e971883c0d3be6544c35) |
+| **Burns & McDonnell** | Civil/Structural Engineering Intern (Fall 2026 Co-op) - Transmission & Distribution, Civil-Structural (Kansas City) | US-MO-Kansas City | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a32b0d4910b734910711232) |
+| ↳ | Assistant Civil/Structural Engineer - Transmission & Distribution (Multiple Locations) | Conshohocken, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6986e6b78ca8121a3a696d5e) |
 | **Bowman Consulting** | Structural Engineer I | Lacey, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28b4ae1dbd8437bebccd52) |
 | ↳ | Structural Engineer I | Seattle, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28b515883c0d3be6543adb) |

@@ -410,7 +410,7 @@
 | **NVIDIA AI** | ASIC Physical Design and Timing Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a456dcb0dd56c76cc2f364a) |
 | ↳ | ASIC Floorplan Design Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564cf971cd25b06f88b95) |
 | **ByteDance** | Design Verification Engineer Graduate (Video Silicon IP) - 2026 Start (BS/MS) | San Jose, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4566ee48d2f00f2a86d783) |
-| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
-| **Texas Instruments** | Career Accelerator Program - Digital Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3876e129c90c607e4e79cd) |
-| **Nokia** | ASIC Verification Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a3d2ca68bfad862bc99bf53) |
-| **Qualcomm** | SoC Systems Performance Engineer | San Diego, California of America | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a448d250153061b8b3e09c7) |
+| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
+| **Texas Instruments** | Career Accelerator Program - Digital Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3876e129c90c607e4e79cd) |
+| **Qualcomm** | SoC Systems Performance Engineer | San Diego, California of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a448d250153061b8b3e09c7) |
+| **Nokia** | ASIC Verification Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3d2ca68bfad862bc99bf53) |

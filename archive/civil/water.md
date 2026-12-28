@@ -493,7 +493,7 @@
 | **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
 | **Apex Companies** | Landscape Technician (Stormwater) | West Des Moines, IA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/69efad90e624fe645d532aa1) |
 | **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
-| **HR Green, Inc.** | Staff Engineer - Water Resources | St. Paul, MN, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a287b4ffd37e62bb47a9783) |
-| **City of Ventura** | Engineer – Water/Wastewater | Ventura, CA, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a44ff238206850566059d94) |
-| **HDR** | Water/Wastewater Intern | United States-Nevada-Las Vegas | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a4426aa57ffc22029406779) |
 | **Whitman, Requardt and Associates, LLP** | Water/Wastewater Process Mechanical Engineer - Entry Level | Baltimore, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44ce9a2b5dfc7165f61bed) |
+| **HR Green, Inc.** | Staff Engineer - Water Resources | St. Paul, MN, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a287b4ffd37e62bb47a9783) |
+| **HDR** | Water/Wastewater Intern | United States-Nevada-Las Vegas | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4426aa57ffc22029406779) |
+| **City of Ventura** | Engineer – Water/Wastewater | Ventura, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44ff238206850566059d94) |

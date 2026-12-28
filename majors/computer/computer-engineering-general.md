@@ -6,8 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
-| **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
 | **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |
 | **General Atomics Aeronautical Systems** | Intern - Computer Engineer | Fredericksburg, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1cabff959ce4f699bfc4c4) |

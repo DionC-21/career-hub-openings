@@ -30,4 +30,4 @@
 | **Sandia National Laboratories** | Intern, R&D Graduate Year-Round - Polymers and Composites, Onsite | Albuquerque, NM | Internship | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a4547cfc2d11a6a46668a77) |
 | **ROCKWOOL Group** | Mono - Paint & Coating Intern | Chicago, IL | Internship | 2026-07-24 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6a63c84b87cef057612ca8fb) |
 | **BioDevek** | MSc Internship – Polymer Science (On-Site, MA) | Cambridge, MA | Internship | 2026-07-10 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6a512d4957513b72e0c64965) |
-| **Sandia National Laboratories** | Intern, R&D Graduate Year-Round - Polymers and Composites, Onsite | Albuquerque, NM | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a4547cfc2d11a6a46668a77) |
+| **Sandia National Laboratories** | Intern, R&D Graduate Year-Round - Polymers and Composites, Onsite | Albuquerque, NM | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4547cfc2d11a6a46668a77) |

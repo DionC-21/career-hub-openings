@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3) |
 | ↳ | Environmental Engineering Intern | Duncombe, IA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa70248930bff471a2a2cdd) |
@@ -185,8 +186,7 @@
 | **Geosyntec Consultants** | Intern – Environmental Engineer or Geologist | Charlotte, NC | Internship | 2026-11-25 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6ae0b2191f9d9308370a2ffc) |
 | **Langan Engineering & Environmental Services** | Staff Environmental Engineer, Scientist or Geologist | Syracuse, NY | Entry-level job | 2026-11-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ae9f28843826864b0fbb88a) |
 | **Jacobs** | Environmental Engineering Intern - Summer 2027 | Boston, MA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b063b270e7eacd1ea646ff2) |
-| **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2315dc7953215a35018) |
-| ↳ | Environmental Engineer I | Billings, MT | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2289e3e874dbfba24b2) |
+| **HydroGeoLogic, Inc.** | Environmental Engineer I | Billings, MT | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2289e3e874dbfba24b2) |
 | **TRC Companies, Inc.** | Environmental Engineer/Scientist/Geologist (entry level) | New York, NY | Entry-level job | 2026-11-24 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6acd3b4ea56e5406e57c04d2) |
 | **American Water** | Environmental Compliance Intern | Camden, NJ | Internship | 2026-11-24 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6b055ce363d280053ef825fb) |
 | **Jacobs** | Environmental Engineering Intern - Summer 2027 | Reston, VA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06789608cc74812e5e8f94) |

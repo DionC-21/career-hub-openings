@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-574 postings from the last 90 days, newest first. Updated 2026-12-28.
+575 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
+| **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
 | **Interfor** | Operations Intern | Swainsboro, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa4d76a654b2a9424cf1871) |
 | **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
 | ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
@@ -181,7 +183,6 @@
 | **Avis Budget Group** | Accelerate - IT Solutions and Operations Intern - Summer 2027 | Parsippany, NJ | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6ad66cb0950ef68d51839bcc) |
 | **Siemens** | Energy Market Modeling & Optimization for Smart Grids Internship | Princeton, NJ | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6afaa8811b2ad3687b071dba) |
 | **Relativity Space** | Launch Operations Engineer I - Launch Operations | Cape Canaveral, FL | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6a8779ee680f314a29d39109) |
-| **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-07 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
 | **Plains** | Intern, Operations Management System, Digital & AI Innovation | Houston, TX | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b00725546419e65476b406c) |
 | **Vast** | Operations Engineer | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a835f14379c304e892f6d1e) |
 | **ICE** | Summer Internship Program 2027 - Systems Operations Analyst Intern | Atlanta, GA | Internship | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6adbc3290a4cc7090f974963) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,190 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,192 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c) |
 | **HDR** | Transmission Intern | Fargo, ND | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa38ce05c11cce360364bd0) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
@@ -21,6 +22,7 @@
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b2bec46c59bb841665f9ea7) |
 | **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e3b2253dbcd7bb024583) |
 | ↳ | Distribution Designer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e4db2b2cc6cccfe76f0f) |
+| **HKS Civil** | Dry Utility Design Engineer | Denver, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a93da1c613142a3bb576) |
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650) |
 | ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
 | **Burns & McDonnell** | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Orlando) | Orlando, FL | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2fe866241a73c892d44d67) |

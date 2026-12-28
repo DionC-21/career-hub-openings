@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ingersoll Rand** | Power Tools and Lifting Engineering Intern | Hampton, NJ | Internship | 2026-12-28 2:05 PM | [Apply](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) |
 | **Teledyne** | College Intern - Technical | Woodridge, IL | Internship | 2026-12-28 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) |
 | **Oceaneering** | Electrical Engineer 1 | Houston, TX | Entry-level job | 2026-12-27 9:58 PM | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218) |
 | **Toyota Automated Logistics** | Software Developer | Noblesville, IN | Entry-level job | 2026-12-27 6:46 PM | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
@@ -450,7 +451,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Pivotal Aero** | Software Engineering Intern | Palo Alto, CA | Internship | 2026-11-09 6:23 PM | [Apply](https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4/apply) |
 | ↳ | Electrical Engineering Intern | Palo Alto, CA | Internship | 2026-11-09 6:23 PM | [Apply](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb/apply) |
 | **Space Kinetic** | Electrical Design Engineer | Albuquerque, NM | Entry-level job | 2026-11-09 9:20 AM | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) |
-| **TTM Technologies** | Electrical Design Engineer 1 | Farmingdale, NY | Entry-level job | 2026-11-09 | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517) |
 | **Skydio** | Systems Engineering Intern | San Mateo, CA | Internship | 2026-11-09 | [Apply](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application?embed=true) |
 | **Microchip Technology** | Device Engineer Intern | San Jose, CA | Internship | 2026-11-09 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26) |
 | **Enovation Controls** | Manufacturing Engineering Test Intern | Tulsa, OK | Internship | 2026-11-06 6:45 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) |

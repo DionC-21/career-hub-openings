@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
+| ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
+| **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
 | ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
 | **GHD** | Environmental Risk Assessor Intern | Syracuse, NY | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aa421d48275e3a21175f131) |
@@ -281,8 +284,6 @@
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Indiana Harbor, Indiana | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6aa500f442411952ff9a66cf) |
 | **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
 | **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
-| **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
-| ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Midlothian, VA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aea122b1ba298c77776f165) |
 | **Grain & Protein Technologies** | Intern, Environmental | Assumption, IL | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16d0249f42096f7bd8f117) |
 | **Nestlé** | 2027 Safety, Health & Environmental Intern | Marysville, OH | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb663982f0ac077443943f) |
@@ -343,8 +344,7 @@
 | **Terracon** | Environmental 2027 Summer Intern | Midvale, UT | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6aff50a5aea17e3f50eaf92b) |
 | **Kiewit** | Environmental Intern- KPC- Fall 2026 | Homer City, PA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b05fb5671c8f4e3660ea7ef) |
 | **Jacobs** | Environmental Engineering Intern - Summer 2027 | Boston, MA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b063b270e7eacd1ea646ff2) |
-| **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2315dc7953215a35018) |
-| ↳ | Environmental Engineer I | Billings, MT | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2289e3e874dbfba24b2) |
+| **HydroGeoLogic, Inc.** | Environmental Engineer I | Billings, MT | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2289e3e874dbfba24b2) |
 | **Environmental Science Associates** | Intern - Florida Environmental Internship (Winter and Summer 2027) | Tampa, FL | Internship | 2026-11-24 ~12:11 PM | [Apply](https://jobright.ai/jobs/info/6ae8c262fb2cd420ace68797) |
 | **Glanua** | Chemical/Environmental Intern | Sheffield, Texas | Internship | 2026-11-24 ~8:01 AM | [Apply](https://jobright.ai/jobs/info/6b056f340a025d0ca4ff3325) |
 | **Jacobs** | Environmental Engineering Intern - Summer 2027 | Reston, VA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06789608cc74812e5e8f94) |

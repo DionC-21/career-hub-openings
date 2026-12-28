@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,955 postings from 90 to 180 days ago. Many of these have closed.
+1,956 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zipline** | Quality & Manufacturing Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-11-02 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a70c4bfcb96192a36845691) |
 | **BWXT** | Manufacturing Engineer 1 - Night Shift Job Details / BWXT | Mount Vernon, IN | Entry-level job | 2026-11-02 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae88a2377c09cb3bd4bbc1d) |
 | ↳ | Mechanical Tooling Engineer 1 Job Details / BWXT | Mount Vernon, IN | Entry-level job | 2026-11-02 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae88a22061d6d7ff3d7ad25) |
 | **SLAS (Society for Laboratory Automation and Screening)** | Manufacturing Automation Engineer I | Scarborough, Maine | Entry-level job | 2026-11-02 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ae87b276c51033758f404a2) |
@@ -1952,12 +1953,12 @@
 | **Tesla** | Mechanical Engineer, Energy, Service Tooling Design | Hayward, CA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a45947748d2f00f2a86e07f) |
 | **Ford Motor Company** | Process Engineer (Assembly) | Sterling Heights, MI | Entry-level job | 2026-07-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6a4473d2105260150b721f35) |
 | **Plasser American Corporation** | CNC PROGRAMMER | Chesapeake, VA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564cb3dbab558e29a1240) |
-| **STERIS** | Manufacturing Engineer Co-op - Fall 2026 | Mentor, OH | Internship | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4554770dd56c76cc2f309e) |
-| **Johnson Controls** | Manufacturing Engineer, 2nd shift | York-Pennsylvania-United States of America | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69b0e48adfaeda6ff59ba9e8) |
-| ↳ | Manufacturing Engineer, 1st shift | York-Pennsylvania-United States of America | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69d862f49f97a42dc9c1be0b) |
-| **Precision Castparts** | Manufacturing Engineer Co-Op, Spring 2027 | Niskayuna, NY | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a455479971cd25b06f887a1) |
-| **Generac** | Intern- Manufacturing Test Engineering | Reno, NV | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a44dc719b6dfb6da322ba99) |
+| **STERIS** | Manufacturing Engineer Co-op - Fall 2026 | Mentor, OH | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4554770dd56c76cc2f309e) |
+| **Precision Castparts** | Manufacturing Engineer Co-Op, Spring 2027 | Niskayuna, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455479971cd25b06f887a1) |
 | **Penn State University** | Manufacturing Research Engineer | Penn State Erie, The Behrend College of America | Research | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4620033dbab558e29a4216) |
+| **Johnson Controls** | Manufacturing Engineer, 2nd shift | York-Pennsylvania-United States of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69b0e48adfaeda6ff59ba9e8) |
+| ↳ | Manufacturing Engineer, 1st shift | York-Pennsylvania-United States of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69d862f49f97a42dc9c1be0b) |
+| **Generac** | Intern- Manufacturing Test Engineering | Reno, NV | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44dc719b6dfb6da322ba99) |
 | **GE Vernova** | Manufacturing Engineer | Charleroi USA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3450bace501060b5cf0915) |
 | **DSN Software** | Manufacturing Engineer - Shop Floor Support | Decatur, Illinois | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4a37e84f64ba41dcb5afce) |
 | **Applied Engineering, Inc.** | Manufacturing Engineer | Merrimack, NH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3d8abb122f340d29cf1228) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Jump Trading** | Campus Data Engineer (Intern) | Chicago, IL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6a4ec9ca0ea38951a6ff47ce) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b17dee537079c74d5588e48) |
@@ -145,7 +146,6 @@
 | **Samsung Semiconductor** | Data Engineer Intern | Plano, TX | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b04d6f77bec27df08f94cd7) |
 | **Quest Analytics®,LLC** | Data Engineer Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171a23e9ec7da8310a60b) |
 | **Metropolitan Transportation Authority** | Open Data Engineer, Emerging Talent Intern (Summer) | New York, NY | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b21822e3313803f2057de86) |
-| **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Verkada** | Software Engineer - Data Platform | San Mateo, CA | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a7645caa26ccc369f8348f3) |
 | **Federal Home Loan Bank of Indianapolis (FHLBI)** | Data Platform Engineer Intern | Indianapolis, IN | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b04b92d2d88b678f11790db) |
 | **Naval Nuclear Laboratory (FMP)** | Associate Data Engineer | Niskayuna, NY | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b1a22b5857c8513ea4d3af8) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-1,012 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,013 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | **Tate & Lyle** | Process Engineer - McIntosh, AL, Register you Interest | McIntosh, AL | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6a5d2094c8e3a473cb8b38df) |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
 | ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
+| **Teledyne Technologies Incorporated** | Process Development Engineer | Mountain View, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b329cf1a1c613142a3bb02f) |
 | **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
 | **Marmon Foodservice Technologies** | Process Engineering Intern | Milford, NH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b132439593d8542eff54a18) |
 | ↳ | Process Engineering Intern | East Granby, CT | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b13243d27e95e21ac717650) |
@@ -84,6 +85,7 @@
 | **Endo** | Process Engineer | Hobart, New York | Entry-level job | 2026-12-22 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b0dd4014ecd54c2a7ecb2c8) |
 | **Rivian** | Process Engineer, Paint | Normal, IL | Entry-level job | 2026-12-22 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b2a517f1f2f54c02d5f4f95) |
 | **nLIGHT, Inc.** | Process Engineer | Camas, WA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b10f990afa188b0bd0611) |
+| **Jubilant HollisterStier CMO** | Process Engineer I | Spokane, WA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b32a2c34eb7c84abddb1a20) |
 | **Celltrion Branchburg** | Engineer - Process Support | Somerville, NJ | Entry-level job | 2026-12-21 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b29efa2095adb91852952ae) |
 | **General Atomics** | Intern - Materials and Process Engineer | Poway, CA | Internship | 2026-12-21 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6b04e15a2d88b678f117a605) |
 | **Tesla** | Internship, Process Engineering, Cell Engineering (Summer 2027) | Austin, TX | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29c71cb389ac6326ad03a4) |
@@ -496,7 +498,6 @@
 | **Rocketdyne** | Materials and Process Engineering Intern (Summer 2027) | Redmond, WA | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6afb44cf5305ed998d91bbdf) |
 | **Novelis** | Process Engineering Intern | Bay Minette, AL | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6afb508f5305ed998d91c5a3) |
 | **Ingredion Incorporated** | Process Engineering Intern | Belcamp, MD | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6aa5a4f582e82a31997be3a8) |
-| **Teledyne Technologies Incorporated** | Process Development Engineer | Mountain View, CA | Entry-level job | 2026-11-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a5428dd8ef95364ead949c4) |
 | **Novelis** | Process Engineer I (OES) | Spokane Valley, WA | Entry-level job | 2026-11-16 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afb37fa04af1c9f075c55b0) |
 | **Liberty Diversified International** | Process Engineer Co-op | Becker, MN | Internship | 2026-11-16 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ad5f6a7e4b94611ab839d8e) |
 | **Quadratic 3D, Inc.** | Associate Process Engineer | Charlestown, MA | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afbd4af40b855eb290c7ade) |

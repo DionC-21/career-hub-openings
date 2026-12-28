@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-182 postings from the last 90 days, newest first. Updated 2026-12-28.
+183 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics Aeronautical Systems** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b202c43a3e8a71b2c7deeaf) |
 | **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
 | **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
 | **General Atomics** | Intern - Aerospace/ Aeronautical Engineering | San Diego, CA | Internship | 2026-12-25 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b0a0ccfb80cc2b409d86961) |

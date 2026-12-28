@@ -6,8 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IonQ** | Integrated Photonics Test Engineer | College Park, MD | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b2011f90f54700d3388d171) |
+| **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 6:40 PM | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
-| **Marvell Technology** | Ph.D. Intern - Silicon Photonics & Optical Communications | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa3aa624238ea18d430d472) |
 | **KLA** | Optical Engineer Intern | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd1f37064da25272dfb6c8) |
 | **Lockheed Martin** | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
 | ↳ | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
@@ -76,7 +77,6 @@
 | **Micron Technology** | ATE Test Engineer Intern - DRAM | Boise, ID | Internship | 2026-12-15 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) |
 | **Analog Devices** | Design Evaluation Engineer - ATE Products | Wilmington, MA | Entry-level job | 2026-12-15 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362) |
 | **Dexcom** | Medical Device Engineer 1 | San Diego, CA | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b20686ae336e7f922a2ce95) |
-| **IonQ** | Integrated Photonics Test Engineer | College Park, MD | Entry-level job | 2026-12-14 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6b2011f90f54700d3388d171) |
 | **L3Harris Technologies** | Associate, Optical Engineer | Rochester, NY | Entry-level job | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1d9a212e69ff207dfbdcb9) |
 | **ASML** | Co-op - Optical Engineer (Internship) | Wilton, CT | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6ae409bbd45dc30fb7d2e894) |
 | **Brady Corporation** | Materials Science Engineering Intern (Microfluidics & MEMS) | Lexington, KY | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6af4ee9e1b2c5dcbbcd6596c) |

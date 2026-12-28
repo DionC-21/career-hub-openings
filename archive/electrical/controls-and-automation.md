@@ -652,8 +652,8 @@
 | **Daifuku** | Controls Engineer I | Erlanger, KY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42e5831cc9cc2b12fed417) |
 | **Lockheed Martin** | Guidance, Navigation & Controls Engineer - Early Career | Sunnyvale, CA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a4b24f64ba41dcb4e013) |
 | **AtkinsRéalis** | Nuclear Instrumentation & Controls Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4581d83dbab558e29a1821) |
-| **ASC Process Systems** | Automation and Controls Engineer | Valencia, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4552733dbab558e29a0e10) |
-| **Georgia-Pacific LLC** | Georgia-Pacific Fall 2026 Process Control Engineer Co-op/Internship - Big Island, VA | Big Island, VA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a2e2d36d3ec94183f4c0974) |
-| **City of Austin** | EMS/ADMS SCADA Analyst I | System Control Center (SCC), US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
-| ↳ | EMS/ADMS SCADA Analyst I | System Control Center (SCC) of America | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
 | **Solar Turbines** | Associate Controls Engineer - Entry Level 2026 | San Diego, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45cb8c0dd56c76cc2f4513) |
+| **Georgia-Pacific LLC** | Georgia-Pacific Fall 2026 Process Control Engineer Co-op/Internship - Big Island, VA | Big Island, VA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2e2d36d3ec94183f4c0974) |
+| **City of Austin** | EMS/ADMS SCADA Analyst I | System Control Center (SCC), US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
+| ↳ | EMS/ADMS SCADA Analyst I | System Control Center (SCC) of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
+| **ASC Process Systems** | Automation and Controls Engineer | Valencia, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4552733dbab558e29a0e10) |

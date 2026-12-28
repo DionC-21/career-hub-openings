@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,028 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,031 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | EHS Specialist | Salt Lake City, UT | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b328a02253dbcd7bb02843e) |
+| ↳ | EHS Specialist, ORD4 WHS | Monee, IL | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3289cf241a73c892d49c1d) |
+| **TerraForm Power** | Intern, Environmental Affairs | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b328478241a73c892d48519) |
+| **Hubbell Incorporated** | 2027 Summer Intern: EHS - Safety Systems | Cromwell, CT | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6af863be42ae65e2c8f3cebd) |
 | **DENSO in North America** | SHE Engineer 1 | Athens, TN | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6ada36163a69033df225688f) |
 | **Valeo** | HSE Intern (Summer 2026) | Reno, NV, US | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6a0f657583d714428981f9d6) |
 | **Amazon** | EHS Specialist | Hebron, KY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6adf5f315dc7953215a3e352) |
@@ -328,7 +332,6 @@
 | ↳ | Sustainability and Environmental Compliance Intern - Summer 27 | New Orleans, LA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17a161de7588c096cb3cb6) |
 | **Amazon** | EHS Specialist | Detroit, MI | Entry-level job | 2026-12-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6af361a1769e9374033c5aa6) |
 | **Cleveland-Cliffs** | Environmental, Health, & Safety Intern | Columbus, OH | Internship | 2026-12-06 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6abe94280e027c0f3b399a9f) |
-| **Hubbell Incorporated** | 2027 Summer Intern: EHS - Safety Systems | Cromwell, CT | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6af863be42ae65e2c8f3cebd) |
 | **fairlife** | Environmental Health & Safety Specialist | Goodyear, AZ | Entry-level job | 2026-12-06 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ac00ca0372c01f6cd72a4b8) |
 | **Generac** | EHS Intern | Whitewater, WI | Internship | 2026-12-06 ~9:11 AM | [Apply](https://jobright.ai/jobs/info/6af736978242286400642bdf) |
 | **Olin** | Environmental, Health, and Safety Engineer Intern - 2027 | Plaquemine, Louisiana | Internship | 2026-12-06 ~8:07 AM | [Apply](https://jobright.ai/jobs/info/6ab456a364816213f2d98ba1) |

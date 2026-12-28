@@ -311,5 +311,5 @@
 | **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
 | **Skild AI** | Simulation Engineer | San Mateo, CA | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/699a167581476f6176b2b47b) |
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
-| **The Aerospace Corporation** | 2026 Network Modeling and Simulation Engineer | El Segundo, CA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a455388c2d11a6a46668cd0) |
+| **The Aerospace Corporation** | 2026 Network Modeling and Simulation Engineer | El Segundo, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455388c2d11a6a46668cd0) |
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |

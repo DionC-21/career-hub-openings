@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **NVIDIA** | NVIDIA 2027 Internships: Computer Architecture | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a622c2b1d2eebe13576) |
+| **NVIDIA** | NVIDIA 2027 Internships: Deep Learning Computer Architecture | Santa Clara, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aff740fc1c02a9acd80c061) |
+| ↳ | NVIDIA 2027 Internships: Computer Architecture | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a622c2b1d2eebe13576) |
 | **IBM** | Microarchitecture / Software Intern 2027 - AI Accelerators Research | Yorktown Heights, NY | Research | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6aea6473897466e69e31ea4d) |
 | **ByteDance** | GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b1d794d8765b02ed79b968a) |
 | ↳ | GPU/AI Application Platform Engineer Intern (Server Platform) - 2027 Start (PhD) | San Jose, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6affeb9ae0dc96195927ed58) |
@@ -22,7 +23,6 @@
 | **Synopsys Inc** | Summer 2027: GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Internship | 2026-12-13 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6b1d07fc90b92e4d0cd58f31) |
 | **Qualcomm** | GPU Formal Engineer Intern - 6 months | Cambridge, UK | Internship | 2026-12-09 6:12 PM | [Apply](https://qualcomm.eightfold.ai/careers/job/446722595202) |
 | ↳ | GPU Research Engineer | San Diego, CA | Research | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b1763a8d3076a5cf9a9c19d) |
-| **NVIDIA** | NVIDIA 2027 Internships: Deep Learning Computer Architecture | Santa Clara, CA | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6aff740fc1c02a9acd80c061) |
 | **Intel** | GPU Compiler Engineering Intern | Hillsboro, OR | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6b164cc66bbb371406ba8afc) |
 | **Motorola Mobility (a Lenovo Company)** | GPU Cluster Engineer Intern | Morrisville, NC | Internship | 2026-11-28 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b0b35762baa9fb07ea4aec4) |
 | **Tesla** | Internship, Software Engineer, SI Hardware Architecture Simulation (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b023f81505c87ccb3a2ecea) |

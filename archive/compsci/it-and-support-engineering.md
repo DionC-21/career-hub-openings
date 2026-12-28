@@ -1007,11 +1007,11 @@
 | **Healthpeak Properties, Inc.** | Forward Deployed Software Engineer Internship | Irvine, CA | Internship | 2026-07-01 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a420c6a16b1493953284e3c) |
 | **Restaurant Technologies** | IT Intern | Mendota Heights, Minnesota | Internship | 2026-07-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a458b10c2d11a6a46669843) |
 | **Flagship Specialty Partners** | Forward Deployed Software Engineer | Charlotte, NC, US | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a456632971cd25b06f88bd9) |
-| **New Jersey Courts** | Junior Applications Developer (Information Technology Analyst 1) | Trenton, NJ | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a31a87a35e80310003a8723) |
-| **Amazon** | IT Support Engineer I, Ops Tech Solutions (OTS) | Hebron, KY | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69f15cceb27fee43e8cd8b05) |
-| ↳ | IT Support Engineer I, Ops Tech Solutions (OTS) | Stone Mountain, GA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a0c6eb4963f7a67d95d7928) |
-| **Washington University in St. Louis** | Network Systems Analyst - WashU IT | St. Louis, MO | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a450d3b51d0d05163cccc91) |
-| **Walgreens** | IT Support Engineer | 130 ENTERPRISE DR, PITTSBURGH, PA 15275 | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a43f2c70153061b8b3deb70) |
-| **Intel** | Intel Process Integration Engineer - (FE) | US, Arizona, Phoenix, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a284cc3fd37e62bb47a8328) |
-| **Akima** | Systems Analyst I (Active Secret Clearance) - 1st Shift position - Monday – Friday (8:00 AM – 4:00 PM) | Sterling, VA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a1f0afa8049156781166234) |
+| **Washington University in St. Louis** | Network Systems Analyst - WashU IT | St. Louis, MO | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d3b51d0d05163cccc91) |
+| **Walgreens** | IT Support Engineer | 130 ENTERPRISE DR, PITTSBURGH, PA 15275 | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a43f2c70153061b8b3deb70) |
 | **Northrop Grumman Australia** | Computer Systems Analyst - Windows | Linthicum, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46cf160dd56c76cc2faffe) |
+| **New Jersey Courts** | Junior Applications Developer (Information Technology Analyst 1) | Trenton, NJ | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a31a87a35e80310003a8723) |
+| **Intel** | Intel Process Integration Engineer - (FE) | US, Arizona, Phoenix, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a284cc3fd37e62bb47a8328) |
+| **Amazon** | IT Support Engineer I, Ops Tech Solutions (OTS) | Hebron, KY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69f15cceb27fee43e8cd8b05) |
+| ↳ | IT Support Engineer I, Ops Tech Solutions (OTS) | Stone Mountain, GA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0c6eb4963f7a67d95d7928) |
+| **Akima** | Systems Analyst I (Active Secret Clearance) - 1st Shift position - Monday – Friday (8:00 AM – 4:00 PM) | Sterling, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a1f0afa8049156781166234) |

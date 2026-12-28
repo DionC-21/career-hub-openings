@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,518 postings from 90 to 180 days ago. Many of these have closed.
+1,519 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Entry-Level Substation Drafter | Honolulu, HI | Entry-level job | 2026-10-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6ad2906625289a0b3bf57731) |
 | **MatrixSpace** | Product Engineer | Hoffman Estates, IL | Entry-level job | 2026-10-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6ad28ec05290d4375c453b27) |
 | **Boston Scientific** | R&D Engineering Intern | Maple Grove, MN | Internship | 2026-10-16 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6ad2376c5290d4375c451125) |
 | **Helm Group** | Design Engineer | Freeport, IL | Entry-level job | 2026-10-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ad273ba5290d4375c45327c) |
@@ -1517,10 +1518,10 @@
 | **Moog Inc.** | Associate Product Engineer | Buffalo, NY | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4572b248d2f00f2a86d987) |
 | **Twin City Fan & Blower** | Design Engineer-Field Services | Brookings, South Dakota | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a455daf0dd56c76cc2f32f5) |
 | **Family Health Centers of San Diego** | Architectural Drafter Intern | San Diego, CA | Internship | 2026-07-01 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a455f8c971cd25b06f88a65) |
-| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
-| **Vanderweil Engineers** | Revit Drafter | Boston, MA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3c1417982bb239f812e375) |
-| **Pyka** | Associate Mechanical Design Engineer (Pelican) | Alameda, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a45549048d2f00f2a86d327) |
-| **Framatome** | Early Career Mechanical Design Engineer | Richland, WA, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a4528f40dd56c76cc2f2812) |
+| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
+| **Vanderweil Engineers** | Revit Drafter | Boston, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c1417982bb239f812e375) |
 | **SpaceX** | Harnessing Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ebef3bdc35f7132c4b46c8) |
+| **Pyka** | Associate Mechanical Design Engineer (Pelican) | Alameda, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45549048d2f00f2a86d327) |
+| **Framatome** | Early Career Mechanical Design Engineer | Richland, WA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4528f40dd56c76cc2f2812) |
 | **Caterpillar Inc.** | Associate Design Engineer | Mossville, IL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3f39aace7cce40b342345a) |
 | **Benchmark** | Product Engineer I | Rochester, MN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a275bcf7d827633afffa3af) |

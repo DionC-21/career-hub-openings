@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-457 postings from the last 90 days, newest first. Updated 2026-12-28.
+458 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Stratolaunch** | Avionics Manufacturing Engineer | Mojave, CA | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a51d0f1ae4052672fe9b665) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Flight Test & Ops | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa39d32c5a856ac7e33a723) |
 | ↳ | May 2027 New Graduate Engineer, GNC & Modeling and Simulation | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa3a8754233a2201a2b2b35) |

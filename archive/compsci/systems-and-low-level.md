@@ -388,16 +388,16 @@
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-07-01 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6a45aa62971cd25b06f897b6) |
 | **RFA Engineering** | Entry Level Embedded Software Engineer | Fargo, North Dakota | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a457882c2d11a6a46669484) |
 | **Baxter International Inc.** | Embedded Software Engineer | Skaneateles, NY of America | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a45775948d2f00f2a86daa2) |
-| **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |
-| **WD** | Advanced HDD Technology Designs and Integration (Hardware/Firmware Engineer) | Irvine, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4546b4c2d11a6a46668a22) |
-| **Smith+Nephew** | Embedded Software Engineer I | Andover, MA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a0ba56222d0d34036c8e87b) |
-| ↳ | Embedded Software Engineer I | Andover, MA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a0b71840411d7417a1b0cc5) |
-| **ExcelGens, Inc.** | Firmware Engineer | Austin, TX | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4554aa3dbab558e29a0e6f) |
-| **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
-| **Qualcomm** | SoC Systems Performance Engineer | San Diego, California of America | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a448d250153061b8b3e09c7) |
-| **Nokia** | Jr. Embedded Software Developer | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a3ee15d78237a036d5e5c25) |
-| **KLA** | Software Engineer ( Embedded Software/Firmware Development / Embedded Image Processing ) | Ann Arbor, MI | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28d334fd37e62bb47ab5c6) |
+| **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
+| **WD** | Advanced HDD Technology Designs and Integration (Hardware/Firmware Engineer) | Irvine, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4546b4c2d11a6a46668a22) |
+| **Smith+Nephew** | Embedded Software Engineer I | Andover, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0ba56222d0d34036c8e87b) |
+| ↳ | Embedded Software Engineer I | Andover, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b71840411d7417a1b0cc5) |
+| **Qualcomm** | SoC Systems Performance Engineer | San Diego, California of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a448d250153061b8b3e09c7) |
 | **Penn State University** | Embedded Software Engineer | Penn State University Park of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4620763dbab558e29a4279) |
 | **Northrop Grumman Australia** | Associate Simulation Software Engineer / Simulation Software Engineer | United States-Florida-Melbourne of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46c6514f64ba41dcb54c72) |
-| **KLA** | Software Engineer ( Embedded Software/Firmware Development / Embedded Image Processing ) | Ann Arbor, MI, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28ba591dbd8437bebcceae) |
+| **Nokia** | Jr. Embedded Software Developer | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ee15d78237a036d5e5c25) |
+| **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |
+| **KLA** | Software Engineer ( Embedded Software/Firmware Development / Embedded Image Processing ) | Ann Arbor, MI | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28d334fd37e62bb47ab5c6) |
+| ↳ | Software Engineer ( Embedded Software/Firmware Development / Embedded Image Processing ) | Ann Arbor, MI, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28ba591dbd8437bebcceae) |
+| **ExcelGens, Inc.** | Firmware Engineer | Austin, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4554aa3dbab558e29a0e6f) |
 | **Baxter - Made in Italy** | Embedded Software Engineer | Skaneateles Falls, NY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45c473c2d11a6a4666a072) |

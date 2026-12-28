@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,016 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,015 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shriners Children's** | Supply Chain Tech | Spokane, WA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b21bd5c1622c669628fddb2) |
 | **GE Vernova** | GE Vernova Materials Management Internship - Summer 2027 | Greenville, South Carolina | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6af75f9ed0eefb7d11b8bc39) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
@@ -287,7 +288,6 @@
 | **KLA** | Spares Demand Planner | Ann Arbor, MI | Entry-level job | 2026-12-09 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6a5481758576ec69c01535ca) |
 | **ofi North America (Olam Food Ingredients)** | Temporary Supply Planning Clerk | Las Cruces, NM | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ae0e5ae67c31ab34899e519) |
 | **Tesla** | Internship, Engineering, Supply Chain (Summer 2027) | Fremont, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2fa8509662e9fafe0f14) |
-| **Shriners Children's** | Supply Chain Tech | Spokane, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b21bd5c1622c669628fddb2) |
 | **Orbital Engineering, Inc.** | Distribution Engineer - Greater Hammond / Chicago | Chicago, IL | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2ed718e1c1bd2ce4bfe5) |
 | **GE Vernova** | Supplier Sustainability & Supply Chain Decarbonization Analyst | Washington, DC | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1f1018e1c1bd2ce4b773) |
 | **DC Army National Guard** | 92A Automated Logistical Specialist - Supply Chain | Hartford, VT | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0436e958dcd034886a3b) |
@@ -464,7 +464,6 @@
 | **Philips** | Co-op - Procurement Engineering - Murrysville, PA - January-June 2027 | Murrysville, PA | Internship | 2026-11-20 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6b00cc572ad6cde5ef24f198) |
 | **IBM** | Entry Level Supply Chain Hardware Developer AZ | Tucson, AZ | Entry-level job | 2026-11-20 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b00d988f6ef85c61a50d29d) |
 | **Alchemy** | Data Analyst Supply Chain & Logistics | Bloomington, IN | Entry-level job | 2026-11-20 6:52 PM | [Apply](https://recruiting.ultipro.com/ALC1004TELCO/JobBoard/e3a8eb11-96c0-4968-9120-a910524a61db/OpportunityDetail?opportunityId=deead4e5-f3c3-48ec-bacd-6d920b1967b9) |
-| **Avista** | Fleet Operations Data Intern - Multiple Teams | Spokane, WA | Internship | 2026-11-20 6:14 PM | [Apply](https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=99b68bca-853c-4512-a758-80fa46bf30b5) |
 | **Valley Milk, LLC** | Maintenance Procurement Clerk | Turlock, CA | Entry-level job | 2026-11-20 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b00b1fb89d8ca1e84958a24) |
 | **Current Edge Solutions** | Distribution Engineer - ENTRY LEVEL - New Grads Encouraged to Apply | Savannah, GA | Entry-level job | 2026-11-20 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6afc85311e98d304ea7f17fa) |
 | **Haleon** | CMO Procurement Intern | Shanghai, VA | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6ae43b88c3139b475b5b2e2c) |

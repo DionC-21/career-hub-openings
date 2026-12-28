@@ -428,10 +428,10 @@
 | **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
 | **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |
 | **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
-| **Wells Enterprises** | QA Lab Tech-DICP | Dunkirk, NY | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a454f2ac2d11a6a46668c27) |
-| **The Campbell's Company** | Part Time QA Admin Asst. | USA - UT - Richmond, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a3bdfd0122f340d29ceb8a2) |
-| **Columbia Energy & Environmental Services, Inc.** | QA Specialist | Richland, Washington | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a4527333dbab558e29a054e) |
+| **Wells Enterprises** | QA Lab Tech-DICP | Dunkirk, NY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a454f2ac2d11a6a46668c27) |
+| **The Campbell's Company** | Part Time QA Admin Asst. | USA - UT - Richmond, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3bdfd0122f340d29ceb8a2) |
 | **ORC** | Right of Way QA/QC Specialist - Remote - (1822) | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a442ec565e80d3c99f2bf3d) |
 | **Frederick National Laboratory for Cancer Research** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45f867076271587529f376) |
+| **Columbia Energy & Environmental Services, Inc.** | QA Specialist | Richland, Washington | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4527333dbab558e29a054e) |
 | **Axcelis Technologies** | Software Quality Assurance (SQA) Engineer I | Beverly, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3dece9d261407de98023c2) |
 | **American Foods Group** | QA Sorter | Gibbon, NE, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2439b514de9460dc8464c5) |

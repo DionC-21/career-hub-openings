@@ -1448,15 +1448,15 @@
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil) NY HELPS Region 5 Chautauqua County | Mayville, NY | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a8b148d2f00f2a86e3c3) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-07-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6a28621840ac8e32932a11e9) |
 | **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil) NY HELPS Region 5 Chautauqua County | Mayville, NY, 14757 | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a456ad5971cd25b06f88c95) |
-| **The Mannik & Smith Group, Inc.** | Civil Engineer | Cleveland, OH | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/682dde788754749e6d4677c5) |
-| **Westinghouse Electric Company** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a0c3f18538d03366dc8b447) |
-| **NYC Department of Health and Mental Hygiene** | Civil Engineer Intern | Manhattan, New York, NY | Internship | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a450888824ecd73beef1de5) |
-| **City of New York** | Civil Engineer Intern | New York City, NY | Internship | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a4513bb9b6dfb6da322c0af) |
-| ↳ | Civil Engineer Intern - SIF | New York City, NY | Internship | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a44f7b6f1ab552f90d079c7) |
-| **Zipline** | Civil Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a289dd940ac8e32932a2b8c) |
-| **NYC Department of Health and Mental Hygiene** | Civil Engineer Intern - SIF | Staten Island, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4997b73dbab558e29ae591) |
+| **Zipline** | Civil Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a289dd940ac8e32932a2b8c) |
+| **Westinghouse Electric Company** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0c3f18538d03366dc8b447) |
+| **The Mannik & Smith Group, Inc.** | Civil Engineer | Cleveland, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/682dde788754749e6d4677c5) |
+| **NYC Department of Health and Mental Hygiene** | Civil Engineer Intern | Manhattan, New York, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450888824ecd73beef1de5) |
+| ↳ | Civil Engineer Intern - SIF | Staten Island, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4997b73dbab558e29ae591) |
 | **Langan Engineering & Environmental Services** | Civil Engineering Technician | Chicago, IL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ef8d8afbe0994a40eb6f41) |
 | **Kauai** | Civil Engineer I | Various of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a49152b971cd25b06f94ed5) |
 | **Eversource Energy** | Associate Engineer (Civil), Transmission Line Engineering (Hybrid Schedule) | Hartford, CT of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4873844f64ba41dcb58fac) |
 | **Core States Group** | Civil Engineering Designer | Bellevue, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a17ed43ba12bb0249bb5696) |
+| **City of New York** | Civil Engineer Intern | New York City, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4513bb9b6dfb6da322c0af) |
+| ↳ | Civil Engineer Intern - SIF | New York City, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44f7b6f1ab552f90d079c7) |
 | **City of Dallas** | Engineer Assistant I- Planning and Development- Fire Protection (Civil Service) | 320 EASTJEFFERSON of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a466b2a0dd56c76cc2f94e6) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
 | **Virgin Galactic** | Associate Engineer, Propulsion Operations | Truth or Consequences, NM | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b2414f7155d4348d2e2bfff) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Propulsion | San Luis Obispo, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6aa3b7be5c11cce360365da1) |
 | **Astranis Space Technologies** | Propulsion Manufacturing Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6aadcd030ebc8fb2313eb847) |
@@ -97,7 +98,6 @@
 | **The Aerospace Corporation** | 2027 Propulsion Engineer | El Segundo, CA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6a862682cc81eb647e9f1bd9) |
 | **Agile Space Industries** | Summer Intern 2027 / Propulsion Design Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b021cfc505c87ccb3a2e830) |
 | **Amca** | Junior Propulsion Component Engineer | El Segundo, CA | Entry-level job | 2026-11-21 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a58636d72fe7a7b98dce35d) |
-| **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b0099430f536e0ba7275691) |
 | **The Aerospace Corporation** | 2026 Propulsion Engineer | El Segundo, CA | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a862682cc81eb647e9f1bd9) |
 | **SpaceX** | Propulsion Engineer, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a51c51557513b72e0c678ba) |
 | **Northrop Grumman** | 2027 Propulsion Test Engineer Intern - Edwards AFB CA | Edwards Air Force Base, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afe3fcc0324c008a17e5cb4) |

@@ -389,5 +389,5 @@
 | **Pennsylvania State University** | Electronic Systems and Hardware Co-op | Warminster Township, PA | Internship | 2026-07-01 9:34 PM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1) |
 | **SpaceX** | Hardware Development Engineer- Microelectronics | Redmond, WA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a458e7e971cd25b06f892e9) |
 | **Legrand, North America** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564560dd56c76cc2f348e) |
-| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a28b00d7061b51a3a5f7595) |
-| **Focal Point, LLC** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |
+| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28b00d7061b51a3a5f7595) |
+| **Focal Point, LLC** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |

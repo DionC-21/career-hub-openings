@@ -793,7 +793,7 @@
 | ↳ | Substation Designer | Tucson, AZ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69eb40fe4b0fa35a70779e8b) |
 | **Pacific Gas and Electric Company** | Design Engineer, Transmission Line | Oakland, CA, US | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a4717c5c2d11a6a466717b6) |
 | **Arlington County Government** | Utility Engineering Cohort Intern | 4200 28th St S, Arlington, VA, 22206, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a451e89eb2c315422229f70) |
-| **Burns & McDonnell** | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Columbus, OH | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2879b8fd37e62bb47a96e2) |
-| ↳ | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Akron, OH | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a287af41dbd8437bebcb809) |
 | **Eversource Energy** | Associate Engineer (Civil), Transmission Line Engineering (Hybrid Schedule) | Hartford, CT of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4873844f64ba41dcb58fac) |
+| **Burns & McDonnell** | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Columbus, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2879b8fd37e62bb47a96e2) |
+| ↳ | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Akron, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a287af41dbd8437bebcb809) |
 | **Ampirical** | Transmission Engineer | 5471 Kearny Villa Rd suite 110, San Diego, 92123, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a43606de09ecb4959644599) |

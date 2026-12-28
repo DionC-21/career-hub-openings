@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,019 postings from 90 to 180 days ago. Many of these have closed.
+1,018 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1019,9 +1019,8 @@
 | ↳ | Junior Cyber Security Professional | Chantilly, VA | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a457996971cd25b06f88f1a) |
 | **JCS Solutions LLC** | Cybersecurity Engineer - Junior | Bethesda, MD | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a3c1da84d047136e092f969) |
 | **ByteDance** | Security Engineering Project Intern (Watermark) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-01 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a456305971cd25b06f88b39) |
-| **Amazon Web Services (AWS)** | Cloud Systems Engineer I, ADC System Security Engineering | Herndon, VA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a298913d3ec8317fe13e8c9) |
-| **ByteDance** | Security Software Engineer Project Intern (Network Security) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a4557194f64ba41dcb4d0fc) |
-| **American Heart Association** | Intern, BT Cybersecurity Operations-Dallas, TX | Dallas, TX | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a4555960dd56c76cc2f30ce) |
 | **The Swift Group, LLC** | Cryptologic Cyber Planner | Annapolis Junction, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69d5441a891d7b11cfd007eb) |
-| **Laserfiche** | Application Security Engineer | Long Beach, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44bf7ab156014e414bd05a) |
 | **GovCIO** | Identity and Access Management (IAM) Specialist (Remote) | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4b24074f64ba41dcb5bc73) |
+| **ByteDance** | Security Software Engineer Project Intern (Network Security) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4557194f64ba41dcb4d0fc) |
+| **American Heart Association** | Intern, BT Cybersecurity Operations-Dallas, TX | Dallas, TX | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4555960dd56c76cc2f30ce) |
+| **Amazon Web Services (AWS)** | Cloud Systems Engineer I, ADC System Security Engineering | Herndon, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a298913d3ec8317fe13e8c9) |

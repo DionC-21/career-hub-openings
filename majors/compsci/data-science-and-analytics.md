@@ -6,7 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **We Energies** | Intern - Energy Analytics | Milwaukee, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291ffa1c613142a3ba9ea) |
+| **Vodafone** | Level 6 Data Scientist Apprentice | Newbury, UK | Internship | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698590887) |
+| **KEYENCE CORPORATION** | Data Scientist | Itasca, IL | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6af861ddcb5a5d4a77fcbbf5) |
 | **CareSource** | Workforce Analytics Intern | Dayton, OH; United States | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
+| **AriensCo** | Data Scientist Intern | United States | Internship | 2026-12-28 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) |
 | **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | Internship | 2026-12-27 7:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
 | **RouteOne** | Business Intelligence Intern | Farmington Hills, MI | Internship | 2026-12-27 6:51 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
 | **Plymouth Rock Assurance** | Data Science Intern | Boston, MA | Internship | 2026-12-27 6:06 PM | [Apply](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) |
@@ -58,7 +62,6 @@
 | ↳ | Data Analyst | Lexington, MA | Entry-level job | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) |
 | **Babcock International Group** | Data Analytics Apprentice | Plymouth, UK | Internship | 2026-12-26 5:20 AM | [Apply](https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Data-Analytics-Apprenticeship-PL2-2BG/1457295433/?ats=successfactors) |
 | **ENGIE** | Performance Analytics Intern | Houston, TX | Internship | 2026-12-26 5:16 AM | [Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) |
-| ↳ | Data Analyst 1 | Iowa City, IA | Entry-level job | 2026-12-26 5:16 AM | [Apply](https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors) |
 | **Dallas Mavericks** | Business Analytics Intern | Dallas, TX | Internship | 2026-12-26 5:16 AM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
 | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | Internship | 2026-12-26 5:11 AM | [Apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 | Marysville, OH | Internship | 2026-12-25 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6b2f32f0a1c613142a3b2c8c) |
@@ -185,7 +188,6 @@
 | **General Dynamics** | Data Engineering and Analytics Intern | Scottsdale, AZ | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6b11241754b2ba99e32ce53c) |
 | **Central Arizona Project** | Data Science Intern - Water Resources | Phoenix, AZ | Internship | 2026-12-17 2:00 AM | [Apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
 | **University of Texas at Austin** | Student Data Analyst | Austin, TX | Entry-level job | 2026-12-17 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444) |
-| **Lozier** | Enterprise Analytics Intern | Omaha, NE | Internship | 2026-12-17 | [Apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
 | **Kontoor Brands** | Data Science Intern - Demand Planning | Greensboro, NC | Internship | 2026-12-17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
 | **HUB** | Business Intelligence Associate | Wilmington, MA | Entry-level job | 2026-12-17 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113) |
 | **Martin Sprocket & Gear** | Analytics Developer 1 | Arlington, TX | Entry-level job | 2026-12-16 6:41 PM | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
@@ -298,7 +300,6 @@
 | **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, NY | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2399f42096f7bd8ff15) |
 | **Springs Window Fashions** | Textile Engineering Analytics & Software Internship - summer 2027 | Middleton, WI | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6a99ab61551435518ebf0412) |
 | **Vertex Pharmaceuticals** | Statistical Programming Intern - Statistical Programming | Boston, MA | Internship | 2026-12-07 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
-| **Underwriters Laboratories** | Data Science Intern | Remote in USA | Internship | 2026-12-07 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 | **Bristol Myers Squibb** | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA; Princeton, NJ | Internship | 2026-12-07 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
 | **RTX** | Statistics & Data Analytics Intern | East Hartford, CT | Internship | 2026-12-06 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
 | ↳ | Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote | East Hartford, CT | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1639951b008128d0cd036c) |
@@ -637,7 +638,6 @@
 | ↳ | Quantitative Financial Analytics Intern | Atlanta, GA | Internship | 2026-10-23 4:09 PM | [Apply](https://ice.jibeapply.com/jobs/14055?icims=1) |
 | **Carrier** | Data Analytics Intern - Summer | Indianapolis, IN | Internship | 2026-10-23 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6ad6ae193dc655658d8e86e2) |
 | **ID.me** | Analytics Engineer Intern | Mountain View, CA | Internship | 2026-10-23 3:14 PM | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003) |
-| **KEYENCE CORPORATION** | Data Scientist | Itasca, IL | Entry-level job | 2026-10-23 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6ad8b963b0725dc268dd5653) |
 | **Keurig Dr Pepper Inc.** | Winter 2027 Co-op - Quality Data Analytics | Frisco, TX | Internship | 2026-10-23 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6ac8129751a1b3e4219f0316) |
 | **Amazon** | Data Engineer, Infra-Finance Business intelligence & Transformations | Seattle, WA | Entry-level job | 2026-10-23 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6adb871246a8cabdc1ff34ed) |
 | **AECOM** | Entry-Level Environmental Statistician | Novi, MI | Entry-level job | 2026-10-23 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6adb667c0a4cc7090f972aa0) |

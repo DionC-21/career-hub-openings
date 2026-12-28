@@ -535,5 +535,5 @@
 | **CELO** | Process Design Engineer | 32nd Street Southwest, Grand Rapids, US | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a29a7d3495d985b99424f31) |
 | **AtkinsRéalis** | Nuclear Process Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3ec5bfd261407de980468f) |
 | **Diodes Incorporated** | Process Engineering Intern | South Portland, ME, US | Internship | 2026-07-01 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a45820dc2d11a6a466696f8) |
-| **Panasonic Energy Corporation of North America** | Process Engineer | Columbus, GA 31907, USA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a453b4648d2f00f2a86ccf7) |
-| **CRB** | New Grad Process Engineer I (St.Louis) | Denver, CO, USA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a454a863dbab558e29a0cbc) |
+| **Panasonic Energy Corporation of North America** | Process Engineer | Columbus, GA 31907, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453b4648d2f00f2a86ccf7) |
+| **CRB** | New Grad Process Engineer I (St.Louis) | Denver, CO, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a454a863dbab558e29a0cbc) |

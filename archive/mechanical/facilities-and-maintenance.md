@@ -813,12 +813,12 @@
 | **TDI Packsys** | Associate Field Service Engineer | Vernon Hills, IL | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4577310dd56c76cc2f3836) |
 | **SanMar** | Maintenance Engineer | Sparks, NV | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a45726448d2f00f2a86d96a) |
 | **Kampgrounds of America, Inc.** | MAINTENANCE ENGINEER | 1 Padre Blvd, South Padre Island, TX 78597, USA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4569494f64ba41dcb4d4d8) |
-| **Dematic** | Controls Commissioning Engineer | Plano, TX | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a455257971cd25b06f8874a) |
-| **Beckman Coulter Life Sciences** | Field Service Engineer - Virginia | Richmond, Virginia of America | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4551613dbab558e29a0df4) |
-| ↳ | Field Service Engineer - Columbus, Ohio | Columbus, Ohio of America | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a45515c3dbab558e29a0df3) |
-| **Canon EMEA** | Field Service Engineer I (semiconductor) | Boise, ID | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a45092a9b6dfb6da322bf4a) |
-| **Beckman Coulter Diagnostics** | Field Service Engineer- Hematology- Tri-Cities, WA | Kennewick, WA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28bc2d7061b51a3a5f78da) |
-| ↳ | Field Service Engineer- Hematology- Tri-Cities, WA | Pasco, WA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a290b23fd37e62bb47ac90b) |
 | **New Waterloo** | Maintenance Engineer | Cleveland, OH 44114, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4de8970209ea6fd685362e) |
 | **GE Vernova** | Graduate Field Service Engineer | Findlay, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ef92490a6e095553055d0f) |
-| **Canon EMEA** | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d431f3019f3fa83132ee) |
+| **Dematic** | Controls Commissioning Engineer | Plano, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455257971cd25b06f8874a) |
+| **Canon EMEA** | Field Service Engineer I (semiconductor) | Boise, ID | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45092a9b6dfb6da322bf4a) |
+| ↳ | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d431f3019f3fa83132ee) |
+| **Beckman Coulter Life Sciences** | Field Service Engineer - Virginia | Richmond, Virginia of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4551613dbab558e29a0df4) |
+| ↳ | Field Service Engineer - Columbus, Ohio | Columbus, Ohio of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45515c3dbab558e29a0df3) |
+| **Beckman Coulter Diagnostics** | Field Service Engineer- Hematology- Tri-Cities, WA | Kennewick, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28bc2d7061b51a3a5f78da) |
+| ↳ | Field Service Engineer- Hematology- Tri-Cities, WA | Pasco, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a290b23fd37e62bb47ac90b) |

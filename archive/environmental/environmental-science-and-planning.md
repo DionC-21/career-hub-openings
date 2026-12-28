@@ -421,6 +421,6 @@
 | **Trileaf Corporation** | Environmental Project Scientist | Schaumburg, IL, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a3f52644d047136e093935c) |
 | **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist 1/2/3 | Baton Rouge, LA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a36d4f64ba41dcb4dff5) |
-| **Apex Companies** | Environmental Scientist 1 - Northern NJ | United States | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a28280f40ac8e329329f67a) |
-| **VHB** | Entry Level Environmental Scientist | Watertown, MA, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a3aa29f649fdf1629304ed8) |
+| **VHB** | Entry Level Environmental Scientist | Watertown, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3aa29f649fdf1629304ed8) |
 | **Earth Engineering Incorporated** | Geologist/ Scientist I | Emmaus, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c405e982bb239f812f08f) |
+| **Apex Companies** | Environmental Scientist 1 - Northern NJ | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28280f40ac8e329329f67a) |

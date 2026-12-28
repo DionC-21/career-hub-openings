@@ -1376,8 +1376,8 @@
 | **Eureka Casino Resort** | Construction Engineer | Seabrook, NH 03874, USA | Entry-level job | 2026-07-02 ~8:58 AM | [Apply](https://jobright.ai/jobs/info/6a464394971cd25b06f8d082) |
 | **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Federal Way, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f140d88d8d624381a9b3ea) |
 | **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | Atlanta, GA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a456af248d2f00f2a86d821) |
-| **G&G Enterprises** | Construction Intern 2027 | United States | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a453b39971cd25b06f8814c) |
-| **Buccini Pollin Group** | BPGS Construction Intern 2027 | Wilmington, DE, US | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a452570971cd25b06f87e1d) |
 | **The Haskell Company** | Spring 2027 Virtual Design Construction Intern | Frisco, TX | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45d622971cd25b06f89d6e) |
+| **G&G Enterprises** | Construction Intern 2027 | United States | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453b39971cd25b06f8814c) |
+| **Buccini Pollin Group** | BPGS Construction Intern 2027 | Wilmington, DE, US | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a452570971cd25b06f87e1d) |
 | **BW Design Group** | Project Engineer - Construction | Philadelphia, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a349d74ce501060b5cf1f51) |
 | **ATCS** | Entry Level Construction Engineer | Camp Hill, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3edd0e4d047136e0937f38) |

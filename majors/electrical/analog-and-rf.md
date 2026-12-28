@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **York Space Systems** | RF Engineer | Greenwood Village, CO | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) |
 | **Shield** | RF Engineer I - New Grad (R6108) | Seattle, Washington | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e648f3528e5a7310f3) |
 | **Mach Industries** | RF Engineer | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a99c2d0ad752e2ad5501ba8) |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
@@ -231,7 +232,6 @@
 | **RTX** | RF / Microwave Electrical Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b185788a54f2b9c74e667ba) |
 | **Neuralink** | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a50fd30ae4052672fe95cdf) |
 | **Karman Industries** | Electromagnetic Design Engineer | Gardena, CA | Entry-level job | 2026-12-06 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b15bcb6b9ba3f5e953019ee) |
-| **York Space Systems** | RF Engineer | Greenwood Village, CO | Entry-level job | 2026-12-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) |
 | **Amazon** | Network Development Eng I, ADC Networking | Seattle, WA | Entry-level job | 2026-12-06 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6ada6e074c3adc437ceccb61) |
 | **BAE Systems** | Eng I - RF | Westminster, CO | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b145137b9c61e97cf3d29ea) |
 | **Thales Defense & Security, Inc.** | DF/RF Engineering Intern (DRT) Job Details / Thales Defense & Security, Inc. | Germantown, MD | Internship | 2026-12-05 ~2:12 PM | [Apply](https://jobright.ai/jobs/info/6af8cd865c0a9086f3613871) |

@@ -98,5 +98,5 @@
 | **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
 | **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-07-01 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6a45aa62971cd25b06f897b6) |
-| **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |
-| **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
+| **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
+| **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |

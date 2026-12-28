@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IBM** | Hardware Developer Intern 2027 -Tucson, AZ | Tucson, AZ | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3296cea1c613142a3bae6f) |
+| **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Spectral AI** | Hardware Engineering Intern | Dallas, TX | Internship | 2026-12-28 10:38 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |
 | **Shield** | Engineer I, PCB - New Grad (R6065) | Seattle, Washington | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e0a68705504bebbb39) |
 | **Supermicro** | Hardware Design Engineer | San Jose, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6afcf856e0cdcfc91143196f) |
@@ -297,7 +299,6 @@
 | **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
 | **SPX Technologies** | Intern, Hardware / Systems Engineer | Fremont, CA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b119c5d2334ce8f253bf60b) |
 | **Analog Devices** | PCB Design Co-op | Chelmsford, MA; Elizabeth, NJ | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
-| **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **United Launch Alliance (ULA)** | Electronics Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1a859f33da2cbc90ec17c5) |
 | **MechSpire** | Electronic Engineer Intern | El Segundo, CA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b143611de6c72603b514753) |
 | **Celestica** | Student Intern, Software & Hardware Engineer | Austin, TX | Internship | 2026-12-05 ~11:08 AM | [Apply](https://jobright.ai/jobs/info/6af7eedfcb5a5d4a77fc96fc) |
@@ -607,7 +608,6 @@
 | **GM Performance Power Units** | Controls Electronics Intern (Summer 2027) | Concord, NC | Internship | 2026-10-31 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ad2b2775290d4375c4549ab) |
 | **Northrop Grumman** | 2027 Associate Electronics Engineer/Electronics Engineer | Melbourne, FL | Entry-level job | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6ae4dcd2c3139b475b5b6ac2) |
 | **Tesla** | Field Reliability Engineer, Autopilot Hardware | Palo Alto, CA | Entry-level job | 2026-10-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6ae53b6bc3139b475b5b9b3b) |
-| **IBM** | Hardware Developer Intern 2027 -Tucson, AZ | Tucson, AZ | Internship | 2026-10-30 ~10:03 PM | [Apply](https://jobright.ai/jobs/info/6ae507a277c09cb3bd4b1428) |
 | **Amazon** | Hardware Dev Engineer I, Prime Air Electric Propulsion Subsystem | Seattle, WA | Entry-level job | 2026-10-30 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6aaadc124be87a72913a1d22) |
 | ↳ | Mechanical Engineer, Satellite Hardware | Redmond, WA | Entry-level job | 2026-10-30 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6a8cf982d34f700f87fd34bc) |
 | **SpaceX** | Supplier Development Engineer, PCB (Starlink) | Redmond, WA | Entry-level job | 2026-10-29 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a48f649c2d11a6a46675246) |

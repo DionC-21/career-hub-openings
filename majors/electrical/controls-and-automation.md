@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,198 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,199 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Wunderlich-Malec Engineering, Inc.** | Associate Controls Engineer | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afc8a793786d28f2145a07a) |
 | **Hydromenta Systems** | Automation Engineering Intern | Atlanta, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6b3265a4241a73c892d478c3) |
 | **Burns & McDonnell** | Instrument & Controls Engineering Intern - Power (Phoenix) | Phoenix, AZ | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6b32661c76ff64cd1eb4c598) |

@@ -161,4 +161,4 @@
 | **MAHLE** | Operational Excellence (OPEX) Intern Job Details / MAHLE | Murfreesboro, TN, US, 37127 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa963dbab558e29af787) |
 | ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |
 | **Abbott** | Continuous Improvement Engineer, Distribution Center | United States - Indiana - Avon, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d88724d047136e093404f) |
-| **Golden 1 Credit Union** | Operations Continuous Improvement - Data Solutions Analyst (Hybrid schedule in Sacramento, CA) | 8945 Cal Center Dr, Sacramento, CA 95826, USA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/69f15f178d8d624381a9bd8d) |
+| **Golden 1 Credit Union** | Operations Continuous Improvement - Data Solutions Analyst (Hybrid schedule in Sacramento, CA) | 8945 Cal Center Dr, Sacramento, CA 95826, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69f15f178d8d624381a9bd8d) |

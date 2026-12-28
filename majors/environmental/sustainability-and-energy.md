@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-311 postings from the last 90 days, newest first. Updated 2026-12-28.
+313 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b2028d8e8907145b65b55bb) |
+| **Eaton** | Multi-Family &amp; Sustainability Analyst | Fairfax, VA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b20281f999440b862fdae0f) |
+| **Trex Company** | 2027 Summer Internship Program - Sustainability | Winchester, VA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa422a2f3aa936e2cdafef5) |
 | **Stantec** | Sustainability Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6b326dbf241a73c892d479dc) |
 | **Fortifi Food Processing Solutions** | Sustainability & Manufacturing Engineering Co-Op | Wakeman, OH | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aede97cc7498922fe0c5886) |
 | **Ball Corporation** | Intern, Sustainability Engineering | Westminster, CO | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6b320add253dbcd7bb0258d2) |
@@ -102,7 +105,6 @@
 | **The Haskell Company** | Summer 2027 Sustainability Intern | Jacksonville, FL | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dbf30e5f00f17d068097) |
 | **Cell Signaling Technology (CST)** | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b037848f8aac3fb5bbe47ee) |
 | **BMW Group** | Sustainability and Efficiency Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179154d3076a5cf9a9ce0f) |
-| **Trex Company** | 2027 Summer Internship Program - Sustainability | Winchester, VA | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6aa422a2f3aa936e2cdafef5) |
 | **Tesla** | Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b1362f694d171c12f0e1bba) |
 | **PAE** | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-04 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
 | **Veolia / North America** | Sustainability Analyst | Boston, MA | Entry-level job | 2026-12-04 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b134a1c1d0a5ca530b42b5a) |

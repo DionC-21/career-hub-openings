@@ -941,18 +941,18 @@
 | **Visionist, Inc.** | Junior Cloud Software Engineer with Security Clearance | Columbia, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47db56c2d11a6a46673215) |
 | **Peraton** | Enterprise Services Administrator/Cloud | Herndon, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1537d62b48c68387950dd) |
 | **DataBank** | Jr. Critical Infrastructure Engineer | Atlanta, GA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a343c087f3fdd180d4c973d) |
+| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | Seattle, WA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a455ab83dbab558e29a102e) |
 | **Frontier Airlines** | Intern - IT Cloud Engineer | Denver, Colorado | Internship | 2026-07-01 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4596ffc2d11a6a46669acb) |
 | **ByteDance** | Software Engineer Intern (Developer Infrastructure) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a4572bcc2d11a6a4666933a) |
-| **World Wide Technology** | Associate Infrastructure Engineer – Cloud | New Home, MO | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a45621c48d2f00f2a86d686) |
-| **ByteDance** | Software Engineer Graduate (Cloud Native Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a4561ae971cd25b06f88aec) |
-| **SpaceX** | Software Infrastructure Engineer (Starlink) | Palo Alto, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a410d4f9dd7f954cafe8859) |
-| **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2867ad7061b51a3a5f592f) |
-| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | Seattle, WA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a455ab83dbab558e29a102e) |
-| ↳ | Cloud Network Engineer Graduate (Physical Network Infra) - 2026 Start (BS/ MS) | Seattle, WA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a45599bc2d11a6a46668eaf) |
-| ↳ | Software Engineer Graduate (Cloud Native Infrastructure) - 2026 Start (BS/MS) | Seattle, WA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a45581f48d2f00f2a86d478) |
-| ↳ | Software Development Engineer Intern (Network Automation) - 2026 Summer (BS/MS) | Seattle, WA | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a45584a48d2f00f2a86d485) |
-| **Google** | Chip CAD DevOps Engineer, Google Cloud | Sunnyvale, CA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a2815be2d6c332ee52e36ca) |
-| ↳ | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA, USA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28076d1dbd8437bebc84ff) |
-| **DeepHealth** | Junior Network Engineer | Somerville, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a452c04971cd25b06f87f68) |
-| **Carilion Clinic** | Network Engineer I | Roanoke, VA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a4527ae971cd25b06f87ea2) |
+| ↳ | Software Engineer Graduate (Cloud Native Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a4561ae971cd25b06f88aec) |
+| **World Wide Technology** | Associate Infrastructure Engineer – Cloud | New Home, MO | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45621c48d2f00f2a86d686) |
+| **SpaceX** | Software Infrastructure Engineer (Starlink) | Palo Alto, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a410d4f9dd7f954cafe8859) |
 | **M.C. Dean, Inc.** | PCD/TOC Security Systems Application Specialist (System Administrator 1)- Fremont, CA | Fremont, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4605e1c2d11a6a4666b404) |
+| **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2867ad7061b51a3a5f592f) |
+| ↳ | Chip CAD DevOps Engineer, Google Cloud | Sunnyvale, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2815be2d6c332ee52e36ca) |
+| ↳ | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28076d1dbd8437bebc84ff) |
+| **DeepHealth** | Junior Network Engineer | Somerville, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a452c04971cd25b06f87f68) |
+| **Carilion Clinic** | Network Engineer I | Roanoke, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4527ae971cd25b06f87ea2) |
+| **ByteDance** | Cloud Network Engineer Graduate (Physical Network Infra) - 2026 Start (BS/ MS) | Seattle, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45599bc2d11a6a46668eaf) |
+| ↳ | Software Engineer Graduate (Cloud Native Infrastructure) - 2026 Start (BS/MS) | Seattle, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45581f48d2f00f2a86d478) |
+| ↳ | Software Development Engineer Intern (Network Automation) - 2026 Summer (BS/MS) | Seattle, WA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45584a48d2f00f2a86d485) |

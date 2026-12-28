@@ -326,5 +326,5 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
 | **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |
 | **Teleflex** | Engineering Intern, Research & Development Job Details / Teleflex | Pleasanton, CA, US | Research | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a4627654f64ba41dcb50d1c) |
-| **STERIS** | Manufacturing Engineer Co-op - Fall 2026 | Mentor, OH | Internship | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4554770dd56c76cc2f309e) |
-| **Cook Medical** | Engineering Intern | West Lafayette, IN, US | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a3139332ee3ac1b4beed51a) |
+| **STERIS** | Manufacturing Engineer Co-op - Fall 2026 | Mentor, OH | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4554770dd56c76cc2f309e) |
+| **Cook Medical** | Engineering Intern | West Lafayette, IN, US | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3139332ee3ac1b4beed51a) |

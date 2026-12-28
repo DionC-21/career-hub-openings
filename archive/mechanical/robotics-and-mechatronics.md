@@ -343,5 +343,5 @@
 | ↳ | New Grad- Robotics Reliability Engineer | USA Wilmington,  MA - HQ, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a0ca690963f7a67d95d9eb3) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |
 | **JLL** | Mechatronics and Robotics Apprentice | Kent, WA, US | Internship | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3b0dcadd879c60912b1cb3) |
-| **Amazon** | Amazon Industrial Robotics - Applied Scientist II Intern / Co-op - 2026, Amazon Industrial Robotics | Westboro, WI | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/69267766f0beb072326251fb) |
 | **Tata Consultancy Services** | Electromechanical Engineer | Blue Ash, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45c6bac2d11a6a4666a0e0) |
+| **Amazon** | Amazon Industrial Robotics - Applied Scientist II Intern / Co-op - 2026, Amazon Industrial Robotics | Westboro, WI | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69267766f0beb072326251fb) |

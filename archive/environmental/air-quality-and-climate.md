@@ -65,4 +65,4 @@
 | **UChicago Committee on Environment, Geography and Urbanization (CEGU)** | Buro Happold – Advisory Intern: Climate Action and Resilience | Vigo County, IN | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a58711072fe7a7b98dce674) |
 | **TPG** | Climate Impact, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-05 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a4a7fe5971cd25b06f965ad) |
 | **TRC Companies, Inc.** | Environmental Scientist - Emissions Testing | Windsor,Connecticut,USA | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a439522d820f8296e35c972) |
-| **TPG** | Climate Digest, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a453a3e48d2f00f2a86ccab) |
+| **TPG** | Climate Digest, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453a3e48d2f00f2a86ccab) |

@@ -148,6 +148,6 @@
 | **SpaceX** | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
 | ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
 | ↳ | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aa9a3dbab558e29a1e9e) |
-| **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a257057dedf78312c7b019c) |
-| **SpaceX** | Harnessing Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ebef3bdc35f7132c4b46c8) |
+| ↳ | Harnessing Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ebef3bdc35f7132c4b46c8) |
 | ↳ | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a442127b156014e414bb7f6) |
+| **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a257057dedf78312c7b019c) |

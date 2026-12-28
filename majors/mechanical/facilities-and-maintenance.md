@@ -2,10 +2,71 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-848 postings from the last 90 days, newest first. Updated 2026-12-28.
+869 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ProAutomated** | Field Service Engineer - Industrial Automation | Garland, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a899241a73c892d4c6da) |
+| ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b14eb7c84abddb1cfe) |
+| ↳ | Field Service Engineer - Industrial Automation | Arlington, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b64eb7c84abddb1d07) |
+| ↳ | Field Service Engineer - Industrial Automation | Houston, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89ba1c613142a3bb4f8) |
+| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89376ff64cd1eb51365) |
+| ↳ | Field Service Engineer - Industrial Automation | Ogden, UT | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89f76ff64cd1eb51385) |
+| ↳ | Field Service Engineer - Industrial Automation | Smyrna, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a62b2cc6cccfe7d765) |
+| ↳ | Field Service Engineer - Industrial Automation | Elgin, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a899a1c613142a3bb4f2) |
+| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8932b2cc6cccfe7d747) |
+| ↳ | Field Service Engineer - Industrial Automation | Lombard, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a895241a73c892d4c6d3) |
+| ↳ | Field Service Engineer - Industrial Automation | Pennsauken, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a376ff64cd1eb5138b) |
+| ↳ | Field Service Engineer - Industrial Automation | Gastonia, NC | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89f4eb7c84abddb1ce4) |
+| ↳ | Field Service Engineer - Industrial Automation | Minneapolis, MN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b04eb7c84abddb1cfc) |
+| ↳ | Field Service Engineer - Industrial Automation | Cherry Hill, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8872b2cc6cccfe7d73e) |
+| ↳ | Field Service Engineer - Industrial Automation | Oak Park, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a0a1c613142a3bb500) |
+| ↳ | Field Service Engineer - Industrial Automation | Indianapolis, IN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a893253dbcd7bb02ada0) |
+| ↳ | Field Service Engineer - Industrial Automation | Cicero, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a893241a73c892d4c6d1) |
+| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a6253dbcd7bb02adbe) |
+| ↳ | Field Service Engineer - Industrial Automation | Atlanta, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89b76ff64cd1eb51377) |
+| ↳ | Field Service Engineer - Industrial Automation | Lakeland, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a6253dbcd7bb02adbc) |
+| ↳ | Field Service Engineer - Industrial Automation | Alpharetta, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a04eb7c84abddb1ce7) |
+| ↳ | Field Service Engineer - Industrial Automation | Orlando, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a893253dbcd7bb02ada3) |
+| ↳ | Field Service Engineer - Industrial Automation | Aurora, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a88c241a73c892d4c6cb) |
+| ↳ | Field Service Engineer - Industrial Automation | Arlington Heights, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89b4eb7c84abddb1cde) |
+| ↳ | Field Service Engineer - Industrial Automation | Covington, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a44eb7c84abddb1cec) |
+| ↳ | Field Service Engineer - Industrial Automation | Chicago, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89e2b2cc6cccfe7d75a) |
+| ↳ | Field Service Engineer - Industrial Automation | Washington, DC | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b32b2cc6cccfe7d76e) |
+| ↳ | Field Service Engineer - Industrial Automation | Denver, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89376ff64cd1eb51366) |
+| ↳ | Field Service Engineer - Industrial Automation | Littleton, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89d76ff64cd1eb5137d) |
+| ↳ | Field Service Engineer - Industrial Automation | Boulder, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a22b2cc6cccfe7d75f) |
+| ↳ | Field Service Engineer - Industrial Automation | Decatur, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a22b2cc6cccfe7d760) |
+| ↳ | Field Service Engineer - Industrial Automation | Baltimore, MD | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b14eb7c84abddb1d01) |
+| ↳ | Field Service Engineer - Industrial Automation | Dearborn, MI | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a891a1c613142a3bb4ea) |
+| ↳ | Field Service Engineer - Industrial Automation | Ann Arbor, MI | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a892253dbcd7bb02ad9d) |
+| ↳ | Field Service Engineer - Industrial Automation | Hermitage, TN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a896241a73c892d4c6d4) |
+| ↳ | Field Service Engineer - Industrial Automation | Monroe, NC | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89276ff64cd1eb51363) |
+| ↳ | Field Service Engineer - Industrial Automation | Philadelphia, PA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89876ff64cd1eb5136d) |
+| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b6253dbcd7bb02ade0) |
+| ↳ | Field Service Engineer - Industrial Automation | Henderson, NV | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89fa1c613142a3bb4fc) |
+| ↳ | Field Service Engineer - Industrial Automation | Plano, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a889241a73c892d4c6c8) |
+| ↳ | Field Service Engineer - Industrial Automation | Bethesda, MD | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8bf4eb7c84abddb1d1f) |
+| ↳ | Field Service Engineer - Industrial Automation | Wilmington, DE | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8b34eb7c84abddb1d02) |
+| ↳ | Field Service Engineer - Industrial Automation | Pomona, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8aa241a73c892d4c701) |
+| ↳ | Field Service Engineer - Industrial Automation | Austin, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a476ff64cd1eb5138d) |
+| ↳ | Field Service Engineer - Industrial Automation | Orem, UT | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a44eb7c84abddb1ced) |
+| ↳ | Field Service Engineer - Industrial Automation | Sandy Springs, GA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a34eb7c84abddb1ceb) |
+| ↳ | Field Service Engineer - Industrial Automation | Longmont, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8a0241a73c892d4c6ee) |
+| ↳ | Field Service Engineer - Industrial Automation | Lowell, MA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89fa1c613142a3bb4fe) |
+| ↳ | Field Service Engineer - Industrial Automation | Thornton, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89e241a73c892d4c6ec) |
+| ↳ | Field Service Engineer - Industrial Automation | Rochester Hills, MI | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89e241a73c892d4c6eb) |
+| ↳ | Field Service Engineer - Industrial Automation | Long Beach, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89d4eb7c84abddb1ce2) |
+| ↳ | Field Service Engineer - Industrial Automation | Fullertown, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89c2b2cc6cccfe7d757) |
+| ↳ | Field Service Engineer - Industrial Automation | Troy, MI | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89b76ff64cd1eb51379) |
+| ↳ | Field Service Engineer - Industrial Automation | Auburn Hills, MI | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89ba1c613142a3bb4f7) |
+| ↳ | Field Service Engineer - Industrial Automation | Tempe, AZ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89a4eb7c84abddb1cdd) |
+| ↳ | Field Service Engineer - Industrial Automation | Joliet, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89876ff64cd1eb51370) |
+| ↳ | Field Service Engineer - Industrial Automation | Aurora, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a898241a73c892d4c6d9) |
+| ↳ | Field Service Engineer - Industrial Automation | Nashville, TN | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a89776ff64cd1eb5136c) |
+| ↳ | Field Service Engineer - Industrial Automation | Glassboro, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a892a1c613142a3bb4eb) |
+| ↳ | Field Service Engineer - Industrial Automation | Jersey City, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a8922b2cc6cccfe7d746) |
+| ↳ | Field Service Engineer - Industrial Automation | New Brunswick, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a892253dbcd7bb02ad9e) |
 | **GE Vernova** | Graduate Field Service Engineer Electrical-2 | Houston, TX | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6af75f9e41166cab7564ad3c) |
 | ↳ | Graduate Field Service Engineer Electrical-5 | United States | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6af76317c7349029d7095287) |
 | **Emerson** | Early Career Field Service Engineer, Power & Water Solutions | Cranberry Township, PA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa3d5ac8275e3a21175d5e2) |
@@ -16,6 +77,25 @@
 | **Hitachi Energy** | Field Service Engineer - AIS | Mount Pleasant, PA | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a84aaff58ded76ad8fe8ad1) |
 | **Solar Turbines** | 2027 - Entry Level Field Service Engineer | San Diego, CA | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a94e99b360363009919a558) |
 | **Thermo Fisher Scientific** | LCMS Field Service Engineer 1 | Massachusetts | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aeca135a9ea762a040907c8) |
+| **ProAutomated** | Field Service Engineer - Industrial Automation | Barrington, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d5091622c669628fec82) |
+| ↳ | Field Service Engineer - Industrial Automation | Tampa, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4ee7f1a1669054d3a4b) |
+| ↳ | Field Service Engineer - Industrial Automation | Katy, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d52d1622c669628feca7) |
+| ↳ | Field Service Engineer - Industrial Automation | Lakewood, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d509232bf49fe2e75fb7) |
+| ↳ | Field Service Engineer - Industrial Automation | Salt Lake City, UT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d500f16ddea9fb4c31d7) |
+| ↳ | Field Service Engineer - Industrial Automation | Harrisburg, North Carolina | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f67f1a1669054d3a51) |
+| ↳ | Field Service Engineer - Industrial Automation | New Palestine, IN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d51c3313803f205817c3) |
+| ↳ | Field Service Engineer - Industrial Automation | Kennesaw, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea83) |
+| ↳ | Field Service Engineer - Industrial Automation | Carrollton, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f63e9ec7da8310ea7c) |
+| ↳ | Field Service Engineer - Industrial Automation | Newark, NJ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f3232bf49fe2e75fa2) |
+| ↳ | Field Service Engineer - Industrial Automation | Saint Paul, MN | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4fb3e9ec7da8310ea86) |
+| ↳ | Field Service Engineer - Industrial Automation | Provo, UT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f7232bf49fe2e75fa9) |
+| ↳ | Field Service Engineer - Industrial Automation | Dallas, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d50e3e9ec7da8310eaa4) |
+| ↳ | Field Service Engineer - Industrial Automation | Woodstock, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d50e1622c669628fec8a) |
+| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d50d1622c669628fec89) |
+| ↳ | Field Service Engineer - Industrial Automation | Golden, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d501f16ddea9fb4c31da) |
+| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
+| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
+| ↳ | Field Service Engineer - Industrial Automation | Naperville, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f4f16ddea9fb4c31cb) |
 | **Aeravox Dynamics** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 ~7:00 PM | [Apply](https://jobright.ai/jobs/info/6b3038d976ff64cd1eb4a26f) |
 | **Marmon Foodservice Technologies** | Maintenance Engineering Intern | Mount Pleasant, TX | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b12e9c6593d8542eff521fe) |
 | **Applied Materials** | Summer 2027 Field Service Engineer - New College Graduate Rotational Program - Bachelor's Degree (Multiple Locations) | Boise, ID | Internship | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b11db0a59467c9f3c097116) |
@@ -125,48 +205,10 @@
 | **Constellation** | Plant Engineer | Odessa, TX | Entry-level job | 2026-12-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6aea43b5913589212b1f5265) |
 | ↳ | Plant Engineer | Mohave Valley, AZ | Entry-level job | 2026-12-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b0efed3b92357529f91fb73) |
 | **Nissan Motor Corporation** | Maintenance Engineer Intern - Summer 2027 - Smyrna, TN | Smyrna, TN | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6acd57afd113c967e3c7d685) |
-| **ProAutomated** | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec64) |
-| ↳ | Field Service Engineer - Industrial Automation | Barrington, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d5091622c669628fec82) |
-| ↳ | Field Service Engineer - Industrial Automation | Tampa, FL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4ee7f1a1669054d3a4b) |
-| ↳ | Field Service Engineer - Industrial Automation | Houston, TX | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec61) |
-| ↳ | Field Service Engineer - Industrial Automation | Clearwater, FL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f21622c669628fec5d) |
-| ↳ | Field Service Engineer - Industrial Automation | Ogden, UT | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f33e9ec7da8310ea78) |
-| ↳ | Field Service Engineer - Industrial Automation | Elgin, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d5097f1a1669054d3a70) |
-| ↳ | Field Service Engineer - Industrial Automation | Elk Grove Village, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f11622c669628fec5c) |
-| ↳ | Field Service Engineer - Industrial Automation | Katy, TX | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d52d1622c669628feca7) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakewood, CO | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d509232bf49fe2e75fb7) |
-| ↳ | Field Service Engineer - Industrial Automation | Hollywood, FL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f71622c669628fec65) |
-| ↳ | Field Service Engineer - Industrial Automation | Lombard, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4ef232bf49fe2e75f9f) |
+| **ProAutomated** | Field Service Engineer - Industrial Automation | Elk Grove Village, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f11622c669628fec5c) |
 | ↳ | Field Service Engineer - Industrial Automation | Los Angeles, CA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f73313803f205817a4) |
-| ↳ | Field Service Engineer - Industrial Automation | Salt Lake City, UT | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d500f16ddea9fb4c31d7) |
-| ↳ | Field Service Engineer - Industrial Automation | Harrisburg, North Carolina | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f67f1a1669054d3a51) |
-| ↳ | Field Service Engineer - Industrial Automation | New Palestine, IN | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d51c3313803f205817c3) |
-| ↳ | Field Service Engineer - Industrial Automation | Cherry Hill, NJ | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d5077f1a1669054d3a6c) |
-| ↳ | Field Service Engineer - Industrial Automation | Indianapolis, IN | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4fcf16ddea9fb4c31d2) |
-| ↳ | Field Service Engineer - Industrial Automation | Cicero, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f3f16ddea9fb4c31c9) |
-| ↳ | Field Service Engineer - Industrial Automation | Lawrenceville, GA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea82) |
 | ↳ | Field Service Engineer - Industrial Automation | Miami, FL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4e37f1a1669054d3a43) |
-| ↳ | Field Service Engineer - Industrial Automation | Kennesaw, GA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea83) |
-| ↳ | Field Service Engineer - Industrial Automation | Boulder, CO | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d50d1622c669628fec87) |
-| ↳ | Field Service Engineer - Industrial Automation | Decatur, GA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d504f16ddea9fb4c31de) |
-| ↳ | Field Service Engineer - Industrial Automation | Carrollton, GA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f63e9ec7da8310ea7c) |
 | ↳ | Field Service Engineer - Industrial Automation | Oak Park, MI | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4ea7f1a1669054d3a48) |
-| ↳ | Field Service Engineer - Industrial Automation | Ann Arbor, MI | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4e23313803f20581788) |
-| ↳ | Field Service Engineer - Industrial Automation | Hermitage, TN | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d5027f1a1669054d3a60) |
-| ↳ | Field Service Engineer - Industrial Automation | Newark, NJ | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f3232bf49fe2e75fa2) |
-| ↳ | Field Service Engineer - Industrial Automation | Saint Paul, MN | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4fb3e9ec7da8310ea86) |
-| ↳ | Field Service Engineer - Industrial Automation | Monroe, NC | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4fb1622c669628fec6f) |
-| ↳ | Field Service Engineer - Industrial Automation | Provo, UT | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f7232bf49fe2e75fa9) |
-| ↳ | Field Service Engineer - Industrial Automation | Dallas, TX | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d50e3e9ec7da8310eaa4) |
-| ↳ | Field Service Engineer - Industrial Automation | Woodstock, GA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d50e1622c669628fec8a) |
-| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d50d1622c669628fec89) |
-| ↳ | Field Service Engineer - Industrial Automation | Golden, CO | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d501f16ddea9fb4c31da) |
-| ↳ | Field Service Engineer - Industrial Automation | Plainfield, IN | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d5013e9ec7da8310ea94) |
-| ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
-| ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
-| ↳ | Field Service Engineer - Industrial Automation | Naperville, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f4f16ddea9fb4c31cb) |
-| ↳ | Field Service Engineer - Industrial Automation | Henderson, NV | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f31622c669628fec5f) |
-| ↳ | Field Service Engineer - Industrial Automation | Plano, TX | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f23313803f20581799) |
 | **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
 | **Danaher** | Field Service Engineer - Cooperstown, NY/remote | Syracuse, NY | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b07403220135524ca72b324) |
 | **Westinghouse Electric Company** | Associate Field Service Engineer Job Details / Westinghouse Electric Company, LLC | Madison, Pennsylvania | Entry-level job | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6af547ac3a9a26aee70a3c16) |
@@ -198,7 +240,6 @@
 | **Agilent Technologies** | Field Service Engineer | Wood Dale, IL | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b10652c0e58d1ef57a425ad) |
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX | Internship | 2026-12-15 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b1f7968cc9b43b09beb2664) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Evanston, IL | Entry-level job | 2026-12-15 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b21d506f16ddea9fb4c31e2) |
-| ↳ | Field Service Engineer - Industrial Automation | Alpharetta, GA | Entry-level job | 2026-12-15 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b21d5087f1a1669054d3a6f) |
 | **Seagate Technology** | Semiconductor Equipment Engineering Summer Intern | Bloomington, MN | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b21caba7f1a1669054d357e) |
 | **Samsung Semiconductor** | Diffusion Equipment Engineer - All Shifts | Taylor, TX | Entry-level job | 2026-12-15 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a51f68f02522b5b722ed7c3) |
 | **StructaLink Group** | Facilities Engineering Internship | Andover, MA | Internship | 2026-12-15 ~11:24 AM | [Apply](https://jobright.ai/jobs/info/6b2151f97f1a1669054ce13f) |
@@ -334,46 +375,29 @@
 | **Helix Electric** | Commissioning Engineer | Manassas, VA | Entry-level job | 2026-12-03 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ae3d606c3139b475b5b0993) |
 | **Analog Devices** | Associate Equipment Engineer | US, OR, Beaverton of America | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a554e17268af95237beac03) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Las Vegas, NV | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104e22311724ec505f7efa) |
-| ↳ | Field Service Engineer - Industrial Automation | Garland, TX | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dbd2359c0f0a54ea310) |
 | ↳ | Field Service Engineer - Industrial Automation | Boston, MA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dcb4594df9bdec1c47e) |
 | ↳ | Field Service Engineer - Industrial Automation | Fayetteville, GA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10353a0e58d1ef57a3fc19) |
 | ↳ | Field Service Engineer - Industrial Automation | Douglassville, Georgia | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10353c2359c0f0a54e8bff) |
-| ↳ | Field Service Engineer - Industrial Automation | Arlington, TX | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dd49889c880105188c1) |
 | ↳ | Field Service Engineer - Industrial Automation | Fort Worth, TX | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104de24594df9bdec1c493) |
 | ↳ | Field Service Engineer - Industrial Automation | Detroit, MI | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dde9889c880105188cc) |
 | ↳ | Field Service Engineer - Industrial Automation | Brandon, FL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035494594df9bdec1adcb) |
 | ↳ | Field Service Engineer - Industrial Automation | Paradise, NV | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dc52359c0f0a54ea31a) |
 | ↳ | Field Service Engineer - Industrial Automation | Summerlin South, NV | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104de8311724ec505f7eb4) |
 | ↳ | Field Service Engineer - Industrial Automation | Pineville, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dc80e58d1ef57a41313) |
-| ↳ | Field Service Engineer - Industrial Automation | Gastonia, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104e0c0e58d1ef57a4134f) |
-| ↳ | Field Service Engineer - Industrial Automation | Minneapolis, MN | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dc82359c0f0a54ea31e) |
-| ↳ | Field Service Engineer - Industrial Automation | Oak Park, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b103534311724ec505f6808) |
 | ↳ | Field Service Engineer - Industrial Automation | Geneva, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10355f4594df9bdec1addf) |
 | ↳ | Field Service Engineer - Industrial Automation | Schaumburg, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035604594df9bdec1ade0) |
 | ↳ | Field Service Engineer - Industrial Automation | Des Plaines, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10354d311724ec505f681d) |
-| ↳ | Field Service Engineer - Industrial Automation | Lakeland, FL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035426aaa284d4e1ff35c) |
-| ↳ | Field Service Engineer - Industrial Automation | Orlando, FL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035436aaa284d4e1ff35d) |
 | ↳ | Field Service Engineer - Industrial Automation | Forest Park, Georgia | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035420e58d1ef57a3fc1d) |
-| ↳ | Field Service Engineer - Industrial Automation | Aurora, CO | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b103584311724ec505f6835) |
-| ↳ | Field Service Engineer - Industrial Automation | Arlington Heights, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10356f9889c8801051719b) |
-| ↳ | Field Service Engineer - Industrial Automation | Covington, GA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035664594df9bdec1ade3) |
-| ↳ | Field Service Engineer - Industrial Automation | Chicago, IL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035649889c88010517193) |
 | ↳ | Field Service Engineer - Industrial Automation | Parker, CO | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10355c9889c8801051718f) |
-| ↳ | Field Service Engineer - Industrial Automation | Washington, DC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10354d6aaa284d4e1ff367) |
 | ↳ | Field Service Engineer - Industrial Automation | Tucker, GA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035476aaa284d4e1ff363) |
 | ↳ | Field Service Engineer - Industrial Automation | Marietta, GA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b103544311724ec505f6813) |
-| ↳ | Field Service Engineer - Industrial Automation | Denver, CO | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1035432359c0f0a54e8c04) |
-| ↳ | Field Service Engineer - Industrial Automation | Littleton, CO | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10353e6aaa284d4e1ff355) |
 | ↳ | Field Service Engineer - Industrial Automation | North Washington, CO | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b10353d2359c0f0a54e8c00) |
 | ↳ | Field Service Engineer - Industrial Automation | Zionsville, IN | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1047000e58d1ef57a409b0) |
 | ↳ | Field Service Engineer - Industrial Automation | Greenwood, IN | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1046d92359c0f0a54e9926) |
-| ↳ | Field Service Engineer - Industrial Automation | Baltimore, MD | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b1046c36aaa284d4e200010) |
-| ↳ | Field Service Engineer - Industrial Automation | Dearborn, MI | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dfd0e58d1ef57a4133d) |
 | ↳ | Field Service Engineer - Industrial Automation | Matthews, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dec0e58d1ef57a41330) |
 | ↳ | Field Service Engineer - Industrial Automation | Huntersville, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104de90e58d1ef57a4132d) |
 | ↳ | Field Service Engineer - Industrial Automation | Whitney, NV | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dd40e58d1ef57a41323) |
 | ↳ | Field Service Engineer - Industrial Automation | Belmont, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dd36aaa284d4e200a08) |
-| ↳ | Field Service Engineer - Industrial Automation | Philadelphia, PA | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dc44594df9bdec1c478) |
 | ↳ | Field Service Engineer - Industrial Automation | Charlotte, NC | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b104dc19889c880105188af) |
 | **Arrowhead Pharmaceuticals** | Equipment Engineering Co-Op | Verona, WI | Internship | 2026-12-03 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6abc30143217d1d13329dc24) |
 | **Westinghouse Electric Company** | Field Service Engineer Job Details / Westinghouse Electric Company, LLC | Madison, Pennsylvania | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b13608f1d0a5ca530b4376f) |
@@ -433,12 +457,10 @@
 | ↳ | Mechanical Commissioning Engineer- Northeast & Midwest Region | Pennsylvania | Entry-level job | 2026-11-25 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b073cc4b624dcc57de78c56) |
 | ↳ | Mechanical Commissioning Engineer- Southeast & South-Central Region | Jackson, MS | Entry-level job | 2026-11-25 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b073cc1b624dcc57de78c55) |
 | ↳ | Electrical Commissioning Engineer-Western Region | Phoenix, AZ | Entry-level job | 2026-11-25 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b073cae08b131a5c6578f92) |
-| **ProAutomated** | Field Service Engineer - Industrial Automation | Pennsauken, NJ | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b072f97fbcb892eea5e1132) |
-| ↳ | Field Service Engineer - Industrial Automation | Irving, TX | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b07347e20135524ca72ac27) |
+| **ProAutomated** | Field Service Engineer - Industrial Automation | Irving, TX | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b07347e20135524ca72ac27) |
 | ↳ | Field Service Engineer - Industrial Automation | Homewood, IL | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b072feffbcb892eea5e116b) |
 | ↳ | Field Service Engineer - Industrial Automation | Avon, IN | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b072fc320135524ca72a89f) |
 | ↳ | Field Service Engineer - Industrial Automation | Kissimmee, FL | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b072bd36c5083822fdc75e2) |
-| ↳ | Field Service Engineer - Industrial Automation | Atlanta, GA | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b072b79fbcb892eea5e0e30) |
 | **M.C. Dean, Inc.** | Electrical Commissioning Engineer-Western Region | Phoenix, AZ | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b07347f08b131a5c65789fc) |
 | ↳ | Electrical Commissioning Engineer-Southeast & South-Central Region | Jackson, MS | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b07343db624dcc57de78607) |
 | ↳ | Mechanical Commissioning Engineer- Western Region | Phoenix, AZ | Entry-level job | 2026-11-25 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b0733f108b131a5c65789aa) |
@@ -508,7 +530,6 @@
 | **MSHS Pacific Power Group** | Field Service Engineer (Level 1), Control Systems | Mandeville, LA | Entry-level job | 2026-11-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6afc7dd440b855eb290cb2cc) |
 | **NXP Semiconductors** | Photo/Metro Equipment Engineering Intern - Summer 2027 | Austin, TX | Internship | 2026-11-17 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6afc6a7807bef169f5001027) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Orland Park, IL | Entry-level job | 2026-11-17 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6afb922dbe8589f0b74bf52e) |
-| ↳ | Field Service Engineer - Industrial Automation | Smyrna, GA | Entry-level job | 2026-11-17 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6afb923ec96cba79575c0688) |
 | ↳ | Field Service Engineer - Industrial Automation | Fort Lauderdale, FL | Entry-level job | 2026-11-17 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6afb923a06c0aac84dd97264) |
 | ↳ | Field Service Engineer - Industrial Automation | Mableton, GA | Entry-level job | 2026-11-17 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6afb9238c2bd7db01b883020) |
 | **Thermo Fisher Scientific** | Field Service Engineer (Electron Microscopy)(REMOTE) | Remote, Kansas, USA, US | Entry-level job | 2026-11-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/69feb0e51161630dd3b0126d) |

@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-865 postings from the last 90 days, newest first. Updated 2026-12-28.
+866 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Verdantas** | Water Wastewater Engineering Staff I | Mentor, OH | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b206ab48c0267a494464513) |
+| **Black & Veatch** | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
+| ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
+| **City of Eden Prairie** | Water Resources Intern (Summer 2027) | Eden Prairie, MN | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b327eb2241a73c892d47de3) |
+| **Black & Veatch** | Civil Engineer Intern - Water (Northwest Region) Job Details / Black & Veatch Family of Companies | Tualatin, OR | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6afb705ac96cba79575bef20) |
 | **Haley Ward, Inc.** | Water/Wastewater Engineer | Saco, ME | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1ffa930f54700d3388cb84) |
 | ↳ | Water/Wastewater Engineer | Portland, ME | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326f7aa1c613142a3b66ed) |
 | ↳ | Water/Wastewater Engineer | Bangor, ME | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326f9176ff64cd1eb4c743) |
@@ -108,7 +113,6 @@
 | ↳ | Water/Wastewater Engineer - Entry Level | Newport News, VA | Entry-level job | 2026-12-22 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ad3e890afa188b0bce95c) |
 | **McMillen** | Civil Engineering Intern – Water Resources | Boise, ID | Internship | 2026-12-22 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b2ab5ac0f76006e96e0be3e) |
 | **Whitman, Requardt and Associates, LLP** | Civil Engineer - Water/Wastewater - Entry-Level | Baltimore, MD | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2abaa62c400b47be4a27df) |
-| **Verdantas** | Water Wastewater Engineering Staff I | Mentor, OH | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b206ab48c0267a494464513) |
 | **Trihydro Corporation** | Civil/Water Resources Engineer | Laramie, WY | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9ef0f76006e96e0c076) |
 | **Franz Witte Landscape Contracting** | Civil Engineering Intern – Water Resources | Boise, ID | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aa5b590afa188b0bcd0dc) |
 | **STV** | Water Wastewater Engineering Specialist | Austin, TX | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b0da64739539c788e6da9a6) |
@@ -318,10 +322,7 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Stormwater GIS Technician Intern | Raleigh, NC | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b16c3319f42096f7bd8eb75) |
 | **HDR** | Water/Wastewater Designer/EIT | Baltimore, MD | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689d1762b44279961190f) |
 | ↳ | Water/Wastewater Designer/EIT | Roanoke, VA | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689baa0ce988b34cf59aa) |
-| **Black & Veatch** | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
-| ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
-| ↳ | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
-| ↳ | Civil Engineer Intern - Water (Northwest Region) Job Details / Black & Veatch Family of Companies | Tualatin, OR | Internship | 2026-12-06 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6afb705ac96cba79575bef20) |
+| **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
 | **HDR** | Water/Wastewater Designer/EIT | Fulton, MD | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f53b9ba3f5e95300889) |
 | ↳ | Water/Wastewater Designer/EIT | Washington, DC | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f528417a14ef18636fb) |
 | ↳ | Water/Wastewater Designer/EIT | Newport News, VA | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f4e8417a14ef18636f8) |

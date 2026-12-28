@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2026-12-28.
+157 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
+| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **GE Vernova** | GE Vernova Nuclear LOCA & Containment Engineer | Wilmington, NC | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aeb697d65311d97105b850d) |
 | **Day & Zimmermann** | Piping Designer | Greenville, SC | Entry-level job | 2026-12-26 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abf4fe2d9621c5b2839354d) |
 | **Jacobs** | Piping Design Intern - Summer 2027 | Tempe, AZ | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6b135c388871bada0e282222) |
@@ -70,7 +72,6 @@
 | **Dominion Energy** | Nuclear Intern - Civil and Mechanical Engineering - Millstone | Waterford, CT | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6afe0df00cde47528ec11573) |
 | **Zachry Group** | Nuclear Engineer I I&C - Internship | Charlotte, NC | Internship | 2026-11-23 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6a598bca856af468ab004557) |
 | **Bechtel Corporation** | HLW Piping Field Engineer | Richland, WA | Entry-level job | 2026-11-20 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b0103e7df73191d2e6b03e1) |
-| **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b0099430f536e0ba7275691) |
 | **Linde** | Plant Layout & Piping Engineer | Tonawanda, NY | Entry-level job | 2026-11-20 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b00c524d1fe3bc162e3ec0f) |
 | **Jacobs** | Piping Engineering Intern - Summer 2027 | Conshohocken, Pennsylvania | Internship | 2026-11-19 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6ac6c3420e027c0f3b3b437d) |
 | **Solar Turbines** | 2027 Gas Compressor Intern | San Diego, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6a8e047c47679c68bf5e6396) |

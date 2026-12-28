@@ -441,8 +441,8 @@
 | **Intel** | DTCO Data Engineer Intern | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a473e2b3dbab558e29aa189) |
 | **Optum** | Associate Data Engineer | Eden Prairie, MN | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aec73dbab558e29a1f59) |
 | **ByteDance** | Site Reliability Engineer Intern (Data Infrastructure) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a4564ce971cd25b06f88b94) |
-| **Trident** | Database Engineer – GSE (Ground Support Engineer) | Sterling, VA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4541830dd56c76cc2f2c89) |
-| **Babel Street** | Data Warehouse Software Engineer I | Somerville, MA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3ef819122f340d29cf55bc) |
-| ↳ | Data Warehouse Software Engineer I | Remote - United States | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
-| ↳ | Data Warehouse Software Engineer I | Chagrin Falls, OH | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3ef81a122f340d29cf55bd) |
-| ↳ | Data Warehouse Software Engineer I | Reston, VA | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a3ef821122f340d29cf55c1) |
+| **Trident** | Database Engineer – GSE (Ground Support Engineer) | Sterling, VA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4541830dd56c76cc2f2c89) |
+| **Babel Street** | Data Warehouse Software Engineer I | Somerville, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef819122f340d29cf55bc) |
+| ↳ | Data Warehouse Software Engineer I | Remote - United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
+| ↳ | Data Warehouse Software Engineer I | Chagrin Falls, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef81a122f340d29cf55bd) |
+| ↳ | Data Warehouse Software Engineer I | Reston, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef821122f340d29cf55c1) |

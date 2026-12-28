@@ -726,11 +726,11 @@
 | **Mott MacDonald** | Graduate Rail and Transit Engineer - 2026 Job Details / Mott MacDonald | Los Angeles, CA, US | Entry-level job | 2026-07-01 ~11:06 PM | [Apply](https://jobright.ai/jobs/info/6a330ab17f3fdd180d4c544a) |
 | **Ohio Department of Transportation** | Paid College Internship - District 8 Construction, Design, Traffic Studies, Traffic Operations, Structures, Environmental, & Survey (Fall 2026) | Lebanon, OH | Internship | 2026-07-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a458c620dd56c76cc2f3c06) |
 | **Ohio BWC (official)** | Paid College Internship - District 8 Construction, Design, Traffic Studies, Traffic Operations, Structures, Environmental, & Survey (Fall 2026) | District 8 HQ, 505 South State Route 741, Lebanon, OH 45036 | Internship | 2026-07-01 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a45653b4f64ba41dcb4d42c) |
-| **GFT** | Entry Level Traffic Designer / Engineer | Baltimore, Maryland | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d89) |
-| ↳ | Entry Level Traffic Designer / Engineer | Baltimore, MD, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d8a) |
-| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, Maryland | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8c) |
-| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, MD, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8b) |
 | **STV** | Civil/Roadway Engineering Specialist | San Antonio, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0cb0b70411d7417a1bb49e) |
 | ↳ | Civil/Roadway Engineering Specialist | Austin, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69d4fd05cdb525785fbcdaba) |
 | **North Carolina Department of Agriculture and Consumer Services** | Transportation Engineer Trainee 1 - Kanawha County | Operations Division,  1900 Kanawha Blvd, East, Bldg 5, Charleston, WV | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45e9844f64ba41dcb4ec52) |
 | **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY, 12603 | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4cdc7bd27b2c4dda9b576c) |
+| **GFT** | Entry Level Traffic Designer / Engineer | Baltimore, Maryland | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d89) |
+| ↳ | Entry Level Traffic Designer / Engineer | Baltimore, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d8a) |
+| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, Maryland | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8c) |
+| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8b) |

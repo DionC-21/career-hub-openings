@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Marvin** | Spring 2027 Manufacturing Engineer Intern | Kansas City, KS | Internship | 2026-11-23 ~3:29 PM | [Apply](https://jobright.ai/jobs/info/6ada8b213a69033df225a50e) |
+| **Applied Physical Sciences Corp (APS)** | Intern – Process Engineer (REQ 364) | Groton, CT | Internship | 2026-11-23 ~3:29 PM | [Apply](https://jobright.ai/jobs/info/6b047fa221f0a1e0c849b86b) |
 | **Woodward, Inc.** | Engineer Manufacturing I | Rockford, IL | Entry-level job | 2026-11-23 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b046ccf566251ad7b861aa8) |
 | **MasTec Utility Services** | Outside Plant Engineer | Columbus, OH | Entry-level job | 2026-11-23 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b0487b4c8533c23e3c36bed) |
 | **GlobalFoundries** | Manufacturing Operations Engineer Intern (Summer 2027) | Malta, NY | Internship | 2026-11-23 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6b047160526905eb2bcf718d) |
@@ -3004,5 +3006,3 @@
 | **FreeForm** | Production Engineer | Hawthorne, CA | Entry-level job | 2026-08-06 ~10:56 PM | [Apply](https://jobright.ai/jobs/info/6a7521fc972ac843c69991e1) |
 | **Magpul Industries Corp.** | Manufacturing Engineering Tech I | Cheyenne, WY | Entry-level job | 2026-08-06 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a750f36bb6ca93ae560d99e) |
 | **Innoflight** | Manufacturing Test Engineer I | San Diego, CA | Entry-level job | 2026-08-06 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a67f4323b5e6b116a5515b4) |
-| **Solar Turbines** | NPI Entry Level Rotational Engineer | San Diego, CA | Entry-level job | 2026-08-06 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a75082937da8525e8cdc009) |
-| **Akima** | Production Control Clerk (Yakima Training Center) | Yakima, WA | Entry-level job | 2026-08-06 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6a74e4187b3417772ade2346) |

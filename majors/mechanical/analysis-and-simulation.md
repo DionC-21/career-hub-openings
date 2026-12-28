@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
+| ↳ | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Bloom Energy** | Structural Analysis (FEA) Intern, Modeling | San Jose, CA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280ab0) |
 | **STMicroelectronics** | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Internship | 2026-12-26 11:16 AM | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) |
@@ -71,7 +73,6 @@
 | **PACCAR** | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184f276e492f1d10aa8130) |
 | **Lockheed Martin** | Stress Analysis Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f485846376c5e53c681d) |
 | **Applied Engineering, Inc.** | Mechanical Design Engineer - NVH (Noise, Vibration, Harshness) | Fargo, ND | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b04bff9b4933fb9f4361024) |
-| **Vast** | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Kimley-Horn** | Structural Analyst | Eden Prairie, MN | Entry-level job | 2026-12-05 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b0620c93e56157448ed3ac4) |
 | **Applied Materials** | 2027 Spring Structural Dynamics Analyst Co-op - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-04 ~3:01 PM | [Apply](https://jobright.ai/jobs/info/6ac4106f0e027c0f3b3a9192) |
 | **Zachary Piper Solutions** | Structural Analysis Engineer | Dallastown, PA | Entry-level job | 2026-12-04 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b12f4b61d0a5ca530b3f252) |
@@ -153,7 +154,6 @@
 | **Aurora** | Simulation Engineering Intern | Mountain View, CA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfe177c5c64fa3d9cc0940) |
 | **Inversion** | Simulation Engineer I, Arc Vehicle | Playa Vista, California | Entry-level job | 2026-10-25 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a88c8c1d34f700f87fca84e) |
 | **BWXT** | Design Stress Engineer Intern Job Details / BWXT | Barberton, OH | Internship | 2026-10-23 ~10:54 PM | [Apply](https://jobright.ai/jobs/info/6adc037bc5c64fa3d9cb2619) |
-| **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-10-23 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
 | **Under Armour** | Professional, FEA Engineering - Footwear Innovation Job Details / Under Armour | Portland, OR | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adc380f46a8cabdc1ff691f) |
 | **Northrop Grumman** | 2027 Stress Analysis and Tooling Design Engineer Intern - Commerce CA | Commerce, CA | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ad925cf39284cd524284b90) |
 | ↳ | 2026 Associate Structural Analysis Engineer / Structural Analysis Engineer - San Diego C | San Diego, CA | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ad95f29b0725dc268ddc36a) |

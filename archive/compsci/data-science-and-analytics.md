@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-349 postings from 90 to 180 days ago. Many of these have closed.
+347 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | **Itron, Inc.** | Intern - Data Science, Distributed Intelligence | Liberty Lake, WA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abae3dbbe5f1e9325117f99) |
 | **Oscar Health** | Analytics Engineer I | New York, NY | Entry-level job | 2026-09-26 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6a99364150bfe8474621f188) |
 | **Red Ventures** | Data Science Intern - Launch Program | Charlotte, NC | Internship | 2026-09-25 6:30 PM | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8233284) |
-| **Caesars Entertainment** | Data Analyst 1 Rotational Program - Corporate | Las Vegas, NV | Entry-level job | 2026-09-25 6:13 PM | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/90004) |
 | **Atlassian** | Data Scientist Intern | Seattle, WA | Internship | 2026-09-25 6:06 PM | [Apply](https://campus-americas.icims.com/jobs/26271/data-scientist-intern%2c-2027-summer-u.s./job) |
 | **ColumbiaCare Services, Inc.** | Quality & Compliance Data Analyst - 5836 | Portland, OR | Entry-level job | 2026-09-25 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6ab6b2f8d85922de20ce6456) |
 | **Career Certified** | Business Intelligence Analyst - Real Estate | Remote in USA | Entry-level job | 2026-09-25 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210) |
@@ -231,7 +230,6 @@
 | **John Deere** | Part-Time Student - Technical Data and Analytics - Champaign, IL | Champaign, IL | Entry-level job | 2026-08-19 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a7df3b0b56bea5779c02928) |
 | **Rivian** | Durability Analytics Engineer | Irvine, CA | Entry-level job | 2026-08-18 ~6:51 PM | [Apply](https://jobright.ai/jobs/info/6a84c4072f4f0014cae22c81) |
 | **NewYork-Presbyterian Hospital** | Analytics Developer, Enterprise Analytics (Data Shared Services) | New York, NY | Entry-level job | 2026-08-18 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a70a03071acd469eed9e82d) |
-| **We Energies** | Intern - Energy Analytics | Milwaukee, WI | Internship | 2026-08-18 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6a83727f9b859b227766ee60) |
 | **SteelEye** | Financial Implementation Data Analyst | London, UK | Entry-level job | 2026-08-17 9:15 PM | [Apply](https://jobs.smartrecruiters.com/SteelEye/743999878774421) |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Entry-level job | 2026-08-17 9:14 PM | [Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932) |
 | **Arthur J. Gallagher & Co.** | Data Analytics Intern | Rolling Meadows, IL | Internship | 2026-08-17 6:26 PM | [Apply](https://jobs.ajg.com/jobs/57701?icims=1) |

@@ -638,12 +638,12 @@
 | **Leupold + Stevens, Inc.** | Inventory Control Specialist 1 | Beaverton, OR | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45552ac2d11a6a46668d17) |
 | **CITGO** | Maintenance and Supply Chain Intern | CITGO Corporate Headquarters, Houston, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45450f3dbab558e29a0af0) |
 | **Leupold + Stevens, Inc.** | Inventory Control Specialist 1 | Beaverton, Oregon | Entry-level job | 2026-07-01 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a456251c2d11a6a46669073) |
-| **Hydraulic Controls, Inc.** | Purchasing/Inventory Agent - Systems Division | Stockton, CA, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a45405c971cd25b06f882b8) |
-| **American Electric Power** | Project Procurement (Transmission) | Columbus, OH, US | Entry-level job | 2026-07-01 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4547353dbab558e29a0baf) |
-| **Woodstream Corporation** | Global Sourcing Intern | Lancaster, PA, US | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a45417d3dbab558e29a09d7) |
-| **The Marvin Group** | INTERN (SUPPLY CHAIN) Job Details / Marvin Group | Inglewood, CA, US, 90302 | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a4547074f64ba41dcb4cd9a) |
-| **Metropolitan Transportation Authority** | Predictive Maintenance and Material Planning, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a29b81f0c4972328e7e55de) |
-| **H-E-B** | HSS08 (Aldine Westfield/FM 1960) - Inventory Specialist - Part time | Houston,Texas,United States | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a452eff0dd56c76cc2f2900) |
-| **The Marvin Group** | INTERN (SUPPLY CHAIN) | Inglewood, CA, US, 90302 | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d651f3019f3fa831331f) |
+| **Woodstream Corporation** | Global Sourcing Intern | Lancaster, PA, US | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45417d3dbab558e29a09d7) |
+| **The Marvin Group** | INTERN (SUPPLY CHAIN) Job Details / Marvin Group | Inglewood, CA, US, 90302 | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4547074f64ba41dcb4cd9a) |
+| ↳ | INTERN (SUPPLY CHAIN) | Inglewood, CA, US, 90302 | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d651f3019f3fa831331f) |
 | **Shriners Children's** | Supply Chain Tech | Sacramento, CA of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4b770f4eb370649b27a301) |
 | **RTX** | Production Supply Planner | Tucson, Arizona of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44bb2e0153061b8b3e0e8a) |
+| **Metropolitan Transportation Authority** | Predictive Maintenance and Material Planning, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a29b81f0c4972328e7e55de) |
+| **Hydraulic Controls, Inc.** | Purchasing/Inventory Agent - Systems Division | Stockton, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45405c971cd25b06f882b8) |
+| **H-E-B** | HSS08 (Aldine Westfield/FM 1960) - Inventory Specialist - Part time | Houston,Texas,United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a452eff0dd56c76cc2f2900) |
+| **American Electric Power** | Project Procurement (Transmission) | Columbus, OH, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4547353dbab558e29a0baf) |

@@ -197,5 +197,5 @@
 | **Nestlé Health Science** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a46a1af3dbab558e29a7ff3) |
 | **Nestlé** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ, US, 08807 | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a4698274f64ba41dcb54142) |
 | **Tesla** | Internship, Power Electronics Firmware Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-01 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a45c6614f64ba41dcb4e354) |
-| **UC Irvine** | Specialists in Clean Energy Institute at The Henry Samueli School of Engineering | Irvine, CA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a44d7958206850566059a1e) |
+| **UC Irvine** | Specialists in Clean Energy Institute at The Henry Samueli School of Engineering | Irvine, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44d7958206850566059a1e) |
 | **Tesla** | Internship, Compliance Test Engineer, Energy Engineering (Fall 2026) | Fremont, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45fdfe3dbab558e29a3527) |

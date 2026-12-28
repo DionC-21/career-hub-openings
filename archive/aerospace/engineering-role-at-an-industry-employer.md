@@ -8,7 +8,11 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Lockheed Martin** | Test Engineer Intern | Littleton, CO | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff91621126e09fee09168b) |
+| **Safran Defense & Space, Inc.** | Mechanical Engineering Internship | Bedford, NH | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aac1e0a636cddf7396f2549) |
+| **RTX** | Electrical Engineering Co-op (Winter/Spring 2027) | Cedar Rapids, IA | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b00798ddfa58e4c244db772) |
+| **Lockheed Martin** | Systems Engineering- Post Grad Intern | Huntsville, AL | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff13e9b88323bd981bb296) |
+| ↳ | Electrical Test Engineer- Intern | Florida | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff5237c1c02a9acd80ae78) |
+| ↳ | Test Engineer Intern | Littleton, CO | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff91621126e09fee09168b) |
 | **Rocket Lab** | Radar RF Design Engineer I | Long Beach, CA | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b0085443a9a0230ab027f99) |
 | **Lockheed Martin** | Signal Processing Engineer Early Career | Manassas, VA | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6aff52071c42ea8f6b9ff6b4) |
 | **Auria Space** | Jr-Mid Systems Engineer - Sentinel | Colorado Springs, CO | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6aedea795c81f621d310f5d3) |
@@ -3004,7 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Acoustic Systems Engineer I (Onsite) | East Hartford, CT | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8caf1c1d96e6541c8c26c2) |
 | ↳ | Test & Validation Engineer I - Onsite | Forest, MS | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8ccfa2581f2d7bfdfe5e1b) |
 | ↳ | Mechanical Engineer I - Controls and Actuation Systems | Tucson, AZ | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8cffc6cde3717f9e9bfe79) |
-| **Lockheed Martin** | Pulsed Power Design Engineer | Grand Prairie, TX | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8bc8f3e8b6601d1290c942) |
-| **General Dynamics** | Junior Systems Engineer (cleared) | Dedham, MA | Entry-level job | 2026-08-22 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a70bf9a357dfc6ff2b3abeb) |
-| **Northrop Grumman** | Sentinel - Associate Mechanical Engineer/Mechanical Engineer - 18472 | Roy, UT | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/6a42e7be6faf756060968735) |
-| **Raytheon** | Raytheon 2026 EO Optical Systems Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-08-21 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a6c6952acb0a61f9dbc5a16) |

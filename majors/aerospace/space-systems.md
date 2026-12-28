@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
 | **Icarus** | Payload Integration Engineer | El Segundo, CA | Entry-level job | 2026-12-27 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af79ef93ba46d7b6c168b6d) |
 | **Lockheed Martin** | Satellite Mission Engr Asc - E1 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d5) |
@@ -266,7 +267,6 @@
 | **Vexra Engineering** | Launch Engineer Intern | Long Beach, CA | Internship | 2026-10-20 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad7b32f54bbabbab070142f) |
 | **CACI International Inc** | NASA Spacecraft Data Services Web Software Developer | Houston, TX | Entry-level job | 2026-10-20 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad68d5367bec1d0d9c704c1) |
 | **Rocket Lab** | Ground Systems Engineering Intern Summer 2027 | Bay St. Louis, MS | Internship | 2026-10-19 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6ad6ad283dc655658d8e86a7) |
-| **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad6578067bec1d0d9c6dbde) |
 | **K2 Space Corporation** | Vehicle & Mission Operations Engineer | Los Angeles, CA | Entry-level job | 2026-10-19 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6a3edb8f882f121f56a3ba48) |
 | **Orvanta** | Launch Engineer Intern | California | Internship | 2026-10-17 ~11:05 AM | [Apply](https://jobright.ai/jobs/info/6ad370c8810010ec72f5bcd8) |
 | **Dynareon** | Launch Engineer Intern | Long Beach, CA | Internship | 2026-10-16 ~4:58 AM | [Apply](https://jobright.ai/jobs/info/6ad1cccd8ef357c15886aa62) |

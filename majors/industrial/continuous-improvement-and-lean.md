@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-293 postings from the last 90 days, newest first. Updated 2026-12-28.
+294 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Regions Bank** | Quality/Process Improvement Analyst I: Consumer Collections (Location: Birmingham, AL) | Hoover, AL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32982276ff64cd1eb50d32) |
 | **Eaton** | Co-op: Continuous Improvement | Sherman, TX | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6af79826e3d8d612bf4253a2) |
 | **Applied Technical Services, LLC** | Summer Internship - Continuous Process Improvement / Quality Assurance (58868) | Marietta, GA | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6b32225c241a73c892d47467) |
 | **Menasha Corporation** | Continuous Improvement Intern | Lakeville, MN | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b1b08b61cfd1407e7fdfde5) |

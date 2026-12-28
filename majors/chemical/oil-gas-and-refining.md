@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-36 postings from the last 90 days, newest first. Updated 2026-12-28.
+37 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nicor Gas** | Engineer, Reservoir Engineering | Naperville, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32aa2b76ff64cd1eb5146f) |
 | **Southern Company** | Engineer, Reservoir Engineering | Naperville, IL | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b3261254eb7c84abddaccef) |
 | **Ergon Inc.** | Process Engineer Co-Op- Ergon Refinery | Vicksburg, MS | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aa89140a77a53f5a157a0c6) |
 | **Marathon Petroleum Corporation** | Refining Chemical Engineering Intern/Co-op Summer 2027 | Findlay, OH | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b05f08edbad4c4bd2502c44) |

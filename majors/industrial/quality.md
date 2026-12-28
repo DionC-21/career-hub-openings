@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State of Arkansas** | QUALITY ASSURANCE SPECIALIST | Little Rock, AR | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3291aca1c613142a3ba915) |
+| **Creation Technologies** | Quality Engineer | Newark, NY | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b1aeffe33da2cbc90ec41a3) |
+| **Seneca Fruit** | Quality Control Intern - 2027 | Montgomery, MN | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b327bdca1c613142a3b69f5) |
 | **Gift of Life Marrow Registry** | Quality Assurance Coordinator | Boca Raton, FL | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b3267be76ff64cd1eb4c5fe) |
 | **Fortifi Food Processing Solutions** | Quality Engineering and Regulatory Affairs Intern | Wakeman, OH | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aedfea4c7498922fe0c652b) |
 | **Air Apps** | Quality Assurance Analyst | San Francisco, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a9195633603630099193208) |
@@ -75,7 +78,6 @@
 | **Vadilal Industries USA Inc.** | Quality Control Analyst | Bristol, PA | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ab6f46d81e327c4bf201f8c) |
 | **Pentair** | Quality Engineer | Chardon, OH | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aecf7f5ab48a7079382029e) |
 | **O'Reilly Auto Parts** | DC Materials Handler - Quality Assurance | Naperville, IL | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a71a3e4e2b7476e7b20ed7c) |
-| **Creation Technologies** | Quality Engineer | Newark, NY | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b1aeffe33da2cbc90ec41a3) |
 | **American Honda Motor Company, Inc.** | Supplier Quality Engineer | East Liberty, OH | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6afc713929e5a8844e6585ff) |
 | ↳ | Supplier Quality Engineer | Lincoln, AL | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b2436ac155d4348d2e2d1e4) |
 | ↳ | Supplier Quality Engineer | Raymond, OH | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ada4bdae4b94611ab85b0cc) |
@@ -1504,5 +1506,3 @@
 | ↳ | Quality Engineer, Salt Lake City Job Details / Corning | Salt Lake City, UT | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb6718f40efa43f4a16f6a) |
 | **Boeing** | Associate Quality Engineer | Huntsville, AL | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aea6a0b440b469a1c0add59) |
 | **Family Service Association - Fall River** | Continuous Quality Improvement Intern | Fall River, MA | Internship | 2026-11-04 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6aeb383bf40efa43f4a152d9) |
-| **Nestlé** | Quality Assurance Management Development Associate Job Details / Nestle Operational Services Worldwide SA | Crete, Nebraska | Entry-level job | 2026-11-04 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ae266fe829a3bada1604b0d) |
-| **Panasonic Energy Corporation of North America** | Quality Engineering Intern | Sparks, NV | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea6b17440b469a1c0addaa) |

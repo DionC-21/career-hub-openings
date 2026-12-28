@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, CA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280aaf) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine) | Bangor, ME | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |
 | **Shield** | Power Electronics - Electrical Engineer I | Seattle, Washington | Entry-level job | 2026-12-26 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) |
@@ -42,7 +43,6 @@
 | ↳ | UIUC Research Park Intern - Power Electronics | Champaign, IL | Research | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6afc873f63fb67454cf79500) |
 | **Tesla** | Internship, Mechanical Design Engineer, Drive Inverter (Summer 2027) | Palo Alto, CA | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6b175e8f752291562189da9d) |
 | **GE Vernova** | Power Conversion and Storage Engineering Intern - Summer 2027-1 | Findlay, PA | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f3b9b9f85466568f14e0) |
-| **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Infineon Technologies** | Internship - DC/DC Power Supply Application | El Segundo, CA | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6b1333658871bada0e2808a3) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – SPRING/SUMMER 2027 (Bangor, Maine)-6 | Bangor, ME | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |
 | **Rivian** | Engineering Intern - Mechanical Power Electronics (Spring 2027 Co-Op) | Normal, IL | Internship | 2026-12-05 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6abd3f4e4ac55253f5d5c15f) |

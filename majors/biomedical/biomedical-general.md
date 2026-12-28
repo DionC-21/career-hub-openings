@@ -6,15 +6,15 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3272b92b2cc6cccfe78b30) |
-| **Brainlab** | Biomedical Engineer (Clinical Specialist) | New Haven, CT | Entry-level job | 2026-12-25 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c8de5c556152b409229e7) |
-| ↳ | Biomedical Engineer (Clinical Specialist) | Camden, NJ | Entry-level job | 2026-12-23 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b2c00a6b9c5ea21ace0a4af) |
+| **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3272b92b2cc6cccfe78b30) |
+| **Brainlab** | Biomedical Engineer (Clinical Specialist) | Houston, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2994bb14df4cb6e63d25ce) |
+| ↳ | Biomedical Engineer (Clinical Specialist) | Port Jefferson, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aeb882e765815f7d746155a) |
+| ↳ | Biomedical Engineer (Clinical Specialist) | Camden, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2c0099c59bb841665faa76) |
+| ↳ | Biomedical Engineer (Clinical Specialist) | New Haven, CT | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1c8de5c556152b409229e7) |
 | **U.S. Department of Veterans Affairs** | Biomedical Engineer | Salisbury, North Carolina | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c98747906d2159fe4ba8e) |
 | **Trimedx** | Biomedical Engineering Intern | Biddeford, ME | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0df001c5b0bc4826240176) |
 | ↳ | Biomedical Engineering Intern | Los Angeles, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2cae15b9c5ea21ace0e74b) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | Lewiston, ID | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a8607604afae74a08342d70) |
-| ↳ | Biomedical Engineer (Clinical Specialist) | Houston, TX | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2994bb14df4cb6e63d25ce) |
-| ↳ | Biomedical Engineer (Clinical Specialist) | Port Jefferson, NY | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb882e765815f7d746155a) |
 | **Medpace** | Biomedical Engineering New Grads - Imaging Project Coordinator | Denver, CO | Entry-level job | 2026-12-22 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6a7a7ed067a1ad0bc53d39a9) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | San Diego, CA | Entry-level job | 2026-12-22 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a568c40f7517b519ad56714) |
 | ↳ | Biomedical Engineer (Regional Clinical Specialist) | Chicago, IL | Entry-level job | 2026-12-20 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b27c9796b78cb638370c273) |

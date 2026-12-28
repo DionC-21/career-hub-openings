@@ -365,4 +365,4 @@
 | **SpaceX** | Hardware Development Engineer- Microelectronics | Redmond, WA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a458e7e971cd25b06f892e9) |
 | **Stoke Space** | Avionics Electrical Development Test Engineer | Kent, WA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/69143cf29c388539cbdeb225) |
 | **Legrand, North America** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564560dd56c76cc2f348e) |
-| **Focal Point, LLC** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |
+| **Focal Point, LLC** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |

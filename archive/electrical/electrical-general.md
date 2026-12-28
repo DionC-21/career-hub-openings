@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
+| **Astrodyne TDI** | Jr. Electrical Engineer | Hackettstown, NJ | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6af343937c81de7a524bda8e) |
+| **Ralliant** | Electrical Design Engineer Intern (Summer 2027) | Beaverton, OR | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7c1672b9be36852926ab) |
+| **APTIM** | Junior Electrical Engineer | Knoxville, TN | Entry-level job | 2026-11-19 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6aff73666f4ca73dfeb44385) |
+| **Ralliant** | Electrical Design Engineer Intern | Beaverton, OR | Internship | 2026-11-19 6:05 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | **Itron, Inc.** | Electrical Engineer (May/June 2027) | Liberty Lake, WA | Entry-level job | 2026-11-19 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6af87a05cb5a5d4a77fcc587) |
 | **IMEG** | Electrical Engineering Intern / Independence, OH | Cleveland, OH | Internship | 2026-11-19 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6aff21071c42ea8f6b9fd5fb) |
 | **Austal USA** | Electrical Engineering Intern | Mobile, AL | Internship | 2026-11-19 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6ae2098c05a39c3e2c715c71) |
@@ -315,7 +320,6 @@
 | **Raytheon** | Receiver, Exciter & Processing Architecture Electrical Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-11-12 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ab43cb764816213f2d980bc) |
 | **Zipline** | Electrical Engineer Intern (Spring 2027) | South San Francisco, CA | Internship | 2026-11-12 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a85dadb74e02153f1458d2d) |
 | **Ardurra** | Electrical Engineering Intern | Durham, NC | Internship | 2026-11-12 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6af5ce29a4a5218a07e80418) |
-| **Tetra Tech** | Electrical Engineer (Hybrid) | Tampa, FL | Entry-level job | 2026-11-12 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6af5ca36f10ae27369e139e7) |
 | **Koch Engineered Solutions** | ELECTRICAL PLANT ENGINEER | Rosemount, MN | Entry-level job | 2026-11-12 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6af5c452f10ae27369e136f3) |
 | **EwingCole** | Electrical Engineering Intern - Summer 2027 | Philadelphia, PA | Internship | 2026-11-12 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6abd606c4ac55253f5d5d131) |
 | **Rivian** | Early Career - Electrical Engineer, Special Projects | Irvine, CA | Entry-level job | 2026-11-12 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6a7310406a034212ea025a41) |
@@ -430,7 +434,6 @@
 | **Space Kinetic** | Electrical Design Engineer | Albuquerque, NM | Entry-level job | 2026-11-09 9:20 AM | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) |
 | **Olin** | Winchester Electrical Engineer 6-Month Co-Op - 2027 | East Alton, IL | Internship | 2026-11-09 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a9af5d62cdc5958f53e99ec) |
 | **AeroNex Systems** | Electrical Engineering Intern, Full Time | El Segundo, CA | Internship | 2026-11-09 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6af1951fe30b2aa57a83e2ab) |
-| **TTM Technologies** | Electrical Design Engineer 1 | Farmingdale, NY | Entry-level job | 2026-11-09 | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517) |
 | **RTX** | Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027) | Manchester, IA | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af2a13c6d2bd34f89adbb2c) |
 | ↳ | Electronic Warfare Electrical Engineer Intern (Summer 2027)(Onsite) | Goleta, CA | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af2315b8cbcfef4a59da242) |
 | ↳ | Electrical (FPGA) Engineer 1 (Onsite) | Melbourne, FL | Entry-level job | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af25be31116f6f0a0768bc6) |
@@ -3003,6 +3006,3 @@
 | **Intertek** | Engineer - Electrical Safety | 3933 US Route 11, CORTLAND, NY, 13045, US | Entry-level job | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a553b452084cd792b477150) |
 | **Adeedo Drains, Plumbing, Heating & Air** | Apprentice, Electrical | Inglewood, CA | Internship | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/6a7baa59ecfd29770753a791) |
 | **Radiant** | Mechanical Engineer, Electrical Systems | El Segundo, CA | Entry-level job | 2026-08-10 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6994ef5a81476f6176acc82b) |
-| **General Dynamics Mission Systems** | Junior Electrical Engineer | Manassas, VA | Entry-level job | 2026-08-10 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a7a872ba26ccc369f83eaf2) |
-| **Millennium Space Systems** | Manufacturing Engineer - EGSE (Electrical Ground Support Equipment) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-08-10 ~9:44 PM | [Apply](https://jobright.ai/jobs/info/6a7a672ba26ccc369f83e2d3) |
-| **Adeedo Drains, Plumbing, Heating & Air** | Apprentice, Electrical | San Fernando, CA | Internship | 2026-08-10 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a7a5e2db17cba5690366e7a) |

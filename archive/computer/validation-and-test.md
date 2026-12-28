@@ -76,5 +76,5 @@
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
 | **Credo** | Hardware Validation Engineer | San Jose Office,United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2204f1902d19201c7bbb7f) |
-| **Google** | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA, USA | Entry-level job | 2026-07-01 ~2:56 PM | [Apply](https://jobright.ai/jobs/info/6a28076d1dbd8437bebc84ff) |
-| **Figure** | Hardware Reliability Intern [Fall 2026] | San Jose, CA | Internship | 2026-07-01 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a3b037cdbedbf5680c725cf) |
+| **Google** | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28076d1dbd8437bebc84ff) |
+| **Figure** | Hardware Reliability Intern [Fall 2026] | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3b037cdbedbf5680c725cf) |

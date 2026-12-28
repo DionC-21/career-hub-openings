@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fortune Brands Innovations** | Information Security Governance Analyst | United States | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6afb52fb7f9ead6668ea0f07) |
+| **Austal USA** | Cybersecurity Intern | Mobile, AL | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6af7494d82422864006439c8) |
 | **Transaction Network Services (TNS)** | Application Security Analyst I | Virginia | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aa37ba06b9ea4538f928b8f) |
 | **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2c42830340229a322f943) |
 | ↳ | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2c454326574570a002f6b) |
@@ -271,7 +273,6 @@
 | **Presbyterian Healthcare Services** | Associate IT Security Analyst | Albuquerque, NM | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b207094e8907145b65b6ef6) |
 | **Auburn University** | Undergradute Cybersecurity Student Researcher | Auburn, AL | Research | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b710333da2cbc90ec7c3c) |
 | **CAPITAL Services** | Information Security Administrator Intern | Sioux Falls, SD | Internship | 2026-12-14 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b205773e8907145b65b66ea) |
-| **Fortune Brands Innovations** | Information Security Governance Analyst | United States | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6afb52fb7f9ead6668ea0f07) |
 | **BAE Systems** | Cyber Security Software Developer Internship | Falls Church, VA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6b203f504ae9a950287bc5bd) |
 | ↳ | Junior Cybersecurity Analyst | Clearfield, UT | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b2041b95db7d5b78193b58e) |
 | **Palantir Technologies** | Information Security Engineer, Internship | New York, NY | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6a900e320bd89e205d24861b) |
@@ -472,7 +473,6 @@
 | ↳ | Information Security Analyst Intern | San Diego, CA | Internship | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b119536ffcc4a68edc4f4b6) |
 | **Aon** | 2027 IT / Cybersecurity Engineer Intern - Chicago, IL | Chicago, IL | Internship | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6ad8f94fb0725dc268dd7b7f) |
 | **Antigen Security** | SOC Analyst I (Remote) | Flint, MI | Entry-level job | 2026-12-03 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b119c2da7230599b17d965f) |
-| **Austal USA** | Cybersecurity Intern | Mobile, AL | Internship | 2026-12-03 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6af7494d82422864006439c8) |
 | **DP World** | Information Security Intern | Charlotte, NC | Internship | 2026-12-03 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ad909bbe4b94611ab85255a) |
 | **Northrop Grumman** | 2027 Cyber Systems Engineer Intern-Tampa FL | Tampa, FL | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1052c00e58d1ef57a415a3) |
 | ↳ | Associate Industrial Security Analyst - 19764 | Roy, UT | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ada5437950ef68d518563ad) |

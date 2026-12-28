@@ -6,13 +6,13 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Goldman Sachs** | The Core Engineering, New York, Associate, Quantitative Engineering | New York, NY | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32a0994eb7c84abddb192f) |
 | **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
 | **Brevan Howard** | 2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York | New York, NY | Internship | 2026-12-26 ~9:15 PM | [Apply](https://jobright.ai/jobs/info/6af63e938cc703bba47b13da) |
 | **Five Rings** | Summer Intern 2027 - Quantitative Trader | New York, NY | Internship | 2026-12-26 ~7:00 PM | [Apply](https://jobright.ai/jobs/info/6a5677f2e9b77f668bd6385f) |
 | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara, CA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b0f85695f38f8f66eaa1998) |
 | **IBM** | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) |
 | ↳ | Quantum Error Correction Theory Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) |
-| ↳ | Quantum Control Distributed Runtime Intern | Cambridge, MA; Yorktown Heights, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) |
 | ↳ | Quantum Algorithm Engineer | Boston, MA; Research Triangle Park, Durham, NC; San Jose, CA; Chicago, IL; Yorktown Heights, NY | Entry-level job | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=143389) |
 | ↳ | Quantum Performance and Demonstrations Intern | Cambridge, MA; San Jose, CA; Yorktown Heights, NY | Internship | 2026-12-25 10:40 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798) |
 | **Nokia** | Quantum Information Research Intern | Murray Hill, NJ | Research | 2026-12-25 ~6:09 AM | [Apply](https://jobright.ai/jobs/info/6b1a8b024bab701e690c701d) |

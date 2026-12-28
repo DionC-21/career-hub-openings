@@ -6,14 +6,15 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Entry-level job | 2026-12-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86) |
+| **General Dynamics Information Technology** | Network/System Administrator (Net/Sys Admin) I | Colorado Springs, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b327c3b2b2cc6cccfe78dcf) |
+| **Palantir Technologies** | Software Engineer, Internship - Infrastructure | New York, NY | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a5312428576ec69c014e7de) |
+| ↳ | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Entry-level job | 2026-12-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86) |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ac2ba08372c01f6cd7300ed) |
 | ↳ | Software Engineer Graduate (Traffic Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b112b5154b2ba99e32ce741) |
 | **CBTS** | Network Operations Specialist (Michigan Local Only) | Jackson, MI | Entry-level job | 2026-12-27 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b317056253dbcd7bb024d93) |
 | **SWBC** | DevOps Intern | San Antonio, TX | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa08dc3500b01124c779c02) |
 | **Palantir Technologies** | Software Engineer, New Grad - Infrastructure | Palo Alto, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a4cb2ef35e45603c4bb1b4c) |
 | ↳ | Software Engineer, New Grad - Infrastructure | New York, NY | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a5529bd2084cd792b4768ea) |
-| ↳ | Software Engineer, Internship - Infrastructure | New York, NY | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6a5312428576ec69c014e7de) |
 | ↳ | Software Engineer, Internship - Infrastructure | Palo Alto, CA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6a4b615b6189f64e437eec95) |
 | **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6ae4f148c3139b475b5b773c) |
 | **ByteDance** | Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start | San Jose, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6ac29de78ff3fb9b3bc8006a) |
@@ -30,7 +31,6 @@
 | **General Dynamics Information Technology** | Systems Administrator Tier I_TS/SCI Poly | Las Cruces, NM | Entry-level job | 2026-12-27 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6a52eb1fd007ee02d95f9991) |
 | **Lockheed Martin** | Early/Mid-Career Systems Administrator - International Programs | King of Prussia, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a8f5b233ac3a34f92d80e30) |
 | ↳ | Classified IT Systems Administrator | King of Prussia, PA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1199731ea92104b5f827fe) |
-| **General Dynamics Information Technology** | Network/System Administrator (Net/Sys Admin) I | Colorado Springs, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b327c3b2b2cc6cccfe78dcf) |
 | **SWIVEL** | DevOps Intern | San Antonio, TX | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa0bcaaea127c3794698cc9) |
 | **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | New York, NY | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a4298466c326942b4e835ad) |
 | ↳ | Software Engineer, New Grad - Production Infrastructure | Washington, D.C. | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7) |

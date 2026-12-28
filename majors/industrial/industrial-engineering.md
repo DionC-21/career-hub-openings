@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-461 postings from the last 90 days, newest first. Updated 2026-12-28.
+465 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Fort Worth, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a339241a73c892d4c423) |
+| **Legrand** | Industrial Engineer Intern | Concord, NC | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b293a2814df4cb6e63cf234) |
+| **AriensCo** | Industrial Engineering Intern | Brillion, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b329640a1c613142a3bae07) |
+| **Contemporary Amperex Technology Kentucky LLC** | Industrial Engineer Intern-Glendale, KY | Glendale, KY | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b3287d54eb7c84abddae8e5) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Bayonne NJ | Bayonne, NJ | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6b2d5cbb1ed0bb053507122e) |
 | **Connors Group** | Industrial Engineer, Junior Consultant | United States | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
 | **Menasha Corporation** | Industrial Engineering Intern | Neenah, WI | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b1b08bb8bc4b81ca059e78f) |
@@ -18,6 +22,7 @@
 | ↳ | Industrial Engineer - E2 | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ace816e4391691a335ad167) |
 | ↳ | Industrial Engineer - E2 | Bridgeport, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6acff36f78d51ae69ce09103) |
 | ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
+| **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Grapevine, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a726a1c613142a3bb3ec) |
 | **Greenheck Group** | Industrial Engineer I | Bushnell, FL | Entry-level job | 2026-12-26 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b13307e593d8542eff552a1) |
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Nashua, NH | Nashua, NH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6afe2970f3e7976cc610ca0e) |
 | **Burlington Stores, Inc.** | Industrial Engineer | Redlands, CA 92374 | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa3962c959a10d7230d2906) |
@@ -54,7 +59,6 @@
 | **NASA Jet Propulsion Laboratory** | Operations Systems Engineer I - Uplink Operations for Surface Missions Group | Pasadena, CA | Entry-level job | 2026-12-21 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b29a91b8c05d77f4127346c) |
 | **Spencer's** | Industrial Engineer Summer Internship | Charlotte, NC | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b22755bd650a1260a424908) |
 | **Gresham Smith** | Industrial Student Intern - Architecture | Chicago, IL | Internship | 2026-12-21 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6b2950b06b78cb63837105dc) |
-| **Legrand** | Industrial Engineer Intern | Concord, NC | Internship | 2026-12-21 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6b293a2814df4cb6e63cf234) |
 | **Charcuterie Artisans** | Industrial Engineer Co-Op | Mapleville, RI | Internship | 2026-12-20 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6aabf2292e757fcb5c8b2d8b) |
 | **MechNova** | Graduate Industrial Engineer | Jonestown, Pennsylvania | Entry-level job | 2026-12-20 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b284c3f8c05d77f4126d852) |
 | **AeroMatrix 12** | Graduate Industrial Engineer | Jonestown, Pennsylvania | Entry-level job | 2026-12-20 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b284a6b095adb918528d8c4) |
