@@ -9,6 +9,9 @@ import json
 import pathlib
 import re
 import shutil
+from zoneinfo import ZoneInfo
+
+ET = ZoneInfo("America/New_York")
 
 HERE = pathlib.Path(__file__).parent
 OPEN_DAYS = 90
@@ -40,15 +43,23 @@ def title_case(text):
     return text[:1].upper() + text[1:]
 
 
+def posted_text(r):
+    """'2026-12-28' when only the day is known, '2026-12-28 8:33 AM' with a time, '~' before a time read from the list's hourly update."""
+    if not r.get("at"):
+        return r["posted"]
+    t = dt.datetime.fromisoformat(r["at"].replace("Z", "+00:00")).astimezone(ET)
+    return f"{t:%Y-%m-%d} {'~' if r.get('at_approx') else ''}{t.hour % 12 or 12}:{t:%M %p}"
+
+
 def table(rows):
-    out = ["| Company | Role | Location | Type | Posted | Link |", "| --- | --- | --- | --- | --- | --- |"]
+    out = ["| Company | Role | Location | Type | Posted (Eastern) | Link |", "| --- | --- | --- | --- | --- | --- |"]
     last = None
     for r in rows:
         company = cell(r["company"])
         shown = "↳" if company == last else f"**{company}**"
         last = company
         where = cell(r.get("location")).replace(", United States", "")
-        out.append(f"| {shown} | {cell(r['title'])} | {where} | {KINDS.get(r.get('kind'), 'Internship')} | {r['posted']} | [Apply]({r['url']}) |")
+        out.append(f"| {shown} | {cell(r['title'])} | {where} | {KINDS.get(r.get('kind'), 'Internship')} | {posted_text(r)} | [Apply]({r['url']}) |")
     return "\n".join(out)
 
 
@@ -85,7 +96,7 @@ def main():
             groups.setdefault(str(r.get("subfield") or "general").lower(), []).append(r)
         index, total_open, total_week, total_old = [], 0, 0, 0
         for sub in sorted(groups, key=lambda s: -len(groups[s])):
-            items = sorted(groups[sub], key=lambda r: (r["posted"], r["company"]), reverse=True)
+            items = sorted(groups[sub], key=lambda r: (r["posted"], r.get("at", ""), r["company"]), reverse=True)
             fresh = [r for r in items if r["posted"] >= open_since]
             live, old = fresh[:PAGE_ROWS], (fresh[PAGE_ROWS:] + [r for r in items if r["posted"] < open_since])[:PAGE_ROWS * 2]
             if live:
@@ -131,6 +142,8 @@ def main():
         lines += [f"- [{title_case(sub)}](majors/{major}/{slug(sub)}.md) ({k:,})" for sub, k, _, _ in index if k]
         lines.append("")
     lines += ["## How this list works", "",
+              "- Posting times are Eastern. `~` marks the hour a posting reached the list, which can be later than the company's own time. Other times are the ones the source reports. "
+              "No time means only the day is known.",
               f"- A posting stays on its page for {OPEN_DAYS} days after it was posted, then moves to the archive.",
               f"- The archive keeps it until it is {ARCHIVE_DAYS} days old, then it is removed.",
               "- A posting can sit under more than one major. A manufacturing engineer role shows under mechanical and industrial.",

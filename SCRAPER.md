@@ -40,3 +40,12 @@ half of those are chemical roles.
 - biomedical, aerospace: a general engineering title (mechanical, test, quality...)
   at a med-device or aerospace employer. The title does not name the field.
 - computer, compsci: kept only because Simplify filed it under Hardware or Software.
+
+## Posting times
+
+Rows carry `at` (UTC, to the minute) when a time is known. `at_approx` means the list shows only the day, so the time is
+when the row first appeared in the list's hourly update, and only if that was on the same Eastern day.
+Simplify stamps many rows with midnight UTC; those keep only the day.
+
+In the hub files the same values are `h` (the time, UTC) and `ha` (1 when it is the hour it reached the list).
+`p` is still the day, in Eastern time when the time is known, so a page that reads only `p` keeps working.

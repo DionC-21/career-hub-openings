@@ -21,6 +21,7 @@ Sources
 """
 import argparse, csv, datetime as dt, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 UA = "civil-scraper/1.0 (student project)"
 HERE = Path(__file__).resolve().parent
@@ -142,6 +143,9 @@ def entry_level(title, major="civil"):
 
 
 # ------------------------------------------------------------------ fetch ---
+ET = ZoneInfo("America/New_York")
+
+
 def http(url, data=None, headers=None, tries=3, timeout=30):
     h = {"User-Agent": UA, "Accept": "application/json"}
     h.update(headers or {})
@@ -168,6 +172,36 @@ def day(ts):
     return dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%d")
 
 
+# Posting times. "at" is the moment a posting came out, in UTC to the minute; it is left out when only the day is known.
+# "posted" is then the Eastern day of that moment. "at_approx" marks a time read from the list's
+# hourly update. Without it, "at" is the time the source itself reports (Simplify's stamp, or the company's own job board).
+def when(moment):
+    """posted / at for a source that gives a real time: a timestamp in seconds or an ISO string."""
+    if not moment:
+        return {"posted": ""}
+    if isinstance(moment, (int, float)):
+        t = dt.datetime.fromtimestamp(moment, dt.timezone.utc)
+    else:
+        try:
+            t = dt.datetime.fromisoformat(str(moment).replace("Z", "+00:00"))
+        except ValueError:
+            return {"posted": str(moment)[:10]}
+        if t.tzinfo is None:                     # a day, or a time with no zone: keep the day only
+            return {"posted": str(moment)[:10]}
+        t = t.astimezone(dt.timezone.utc)
+    if (t.hour, t.minute, t.second) == (0, 0, 0):   # exactly midnight UTC means "only the day is known"
+        return {"posted": t.strftime("%Y-%m-%d")}
+    return {"posted": t.astimezone(ET).strftime("%Y-%m-%d"), "at": t.strftime("%Y-%m-%dT%H:%MZ")}
+
+
+def seen_at(commit_time, posted):
+    """at for a list that shows only the day: when the row first appeared, if that was on the same Eastern day."""
+    t = dt.datetime.fromisoformat(commit_time)
+    if t.astimezone(ET).date().isoformat() != posted:
+        return {}
+    return {"at": t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "at_approx": True}
+
+
 # -------------------------------------------------------- GitHub sources ---
 SIMPLIFY = {
     "simplify-intern":  "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
@@ -183,7 +217,7 @@ def src_simplify(stats):
         stats[name] = len(data)
         for x in data:
             yield row(name, x.get("company_name"), x.get("title"), "; ".join(x.get("locations") or []),
-                      x.get("url"), day(x["date_posted"]), active=bool(x.get("active")), category=x.get("category") or "",
+                      x.get("url"), **when(x["date_posted"]), active=bool(x.get("active")), category=x.get("category") or "",
                       hint="internship" if "intern" in name else "job")
 
 
@@ -210,13 +244,13 @@ def src_jobright(stats, since):
             subprocess.run(["git", "-C", str(repo), "pull", "-q", f"--shallow-since={since}"], check=False)
         # streamed: the full history diff is hundreds of MB
         proc = subprocess.Popen(["git", "-C", str(repo), "log", "--reverse", "-p", "--unified=5000",   # the whole list, so every "↳" row has its company above it
-                                 "--format=@@C %cs", "--", "README.md"],
+                                 "--format=@@C %cI", "--", "README.md"],
                                 stdout=subprocess.PIPE, text=True, errors="replace")
-        commit_day, company, n, seen = None, "", 0, set()
+        commit_day, commit_time, company, n, seen, first = None, None, "", 0, set(), {}
         for line in proc.stdout:
             line = line.rstrip("\n")
             if line.startswith("@@C "):
-                commit_day = line[4:]; n += 1; continue
+                commit_time = line[4:]; commit_day = commit_time[:10]; n += 1; continue
             if not line or line[0] not in "+ ":      # skip removed lines and headers
                 continue
             if line[0] == " ":                       # an unchanged row: only its company is needed
@@ -234,7 +268,9 @@ def src_jobright(stats, since):
             d = dt.datetime.strptime(f"{m.group(6)} {commit_day[:4]}", "%b %d %Y").date()
             if d > dt.date.fromisoformat(commit_day) + dt.timedelta(days=2):   # Dec row seen in a Jan commit
                 d = d.replace(year=d.year - 1)
-            yield row(name, company, m.group(2), m.group(4), url_, d.isoformat(),
+            # The oldest commit in the clone adds rows that were already there, so its time says nothing.
+            time_ = first.setdefault((url_, d), {} if n == 1 else seen_at(commit_time, d.isoformat()))
+            yield row(name, company, m.group(2), m.group(4), url_, d.isoformat(), **time_,
                       active=None, hint="internship" if "intern" in name else "job")
         proc.wait()
         stats[name] = len(seen); stats[name + " commits"] = n
@@ -245,12 +281,12 @@ def src_greenhouse(co):
     d = json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{co['id']}/jobs"))
     for j in d["jobs"]:
         yield row("greenhouse", co["name"], j["title"], (j.get("location") or {}).get("name"),
-                  j["absolute_url"], (j.get("first_published") or j.get("updated_at") or "")[:10], active=True)
+                  j["absolute_url"], **(when(j["first_published"]) if j.get("first_published") else {"posted": (j.get("updated_at") or "")[:10]}), active=True)
 
 def src_lever(co):
     for j in json.loads(http(f"https://api.lever.co/v0/postings/{co['id']}?mode=json")):
         yield row("lever", co["name"], j["text"], (j.get("categories") or {}).get("location"),
-                  j["hostedUrl"], day(j["createdAt"] / 1000), active=True)
+                  j["hostedUrl"], **when(j["createdAt"] / 1000), active=True)
 
 def src_ashby(co):
     for j in json.loads(http(f"https://api.ashbyhq.com/posting-api/job-board/{co['id']}")).get("jobs", []):
@@ -260,7 +296,7 @@ def src_ashby(co):
         places = [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations") or []]
         country = ((j.get("address") or {}).get("postalAddress") or {}).get("addressCountry") or ""
         yield row("ashby", co["name"], j["title"], "; ".join(p for p in places + [country] if p),
-                  j["jobUrl"], (j.get("publishedAt") or "")[:10], active=True)
+                  j["jobUrl"], **when(j.get("publishedAt")), active=True)
 
 def src_smartrecruiters(co):
     off = 0
@@ -269,7 +305,7 @@ def src_smartrecruiters(co):
         for j in d["content"]:
             loc = j.get("location") or {}
             yield row("smartrecruiters", co["name"], j["name"], f"{loc.get('city','')}, {loc.get('region','')}",
-                      f"https://jobs.smartrecruiters.com/{co['id']}/{j['id']}", (j.get("releasedDate") or "")[:10], active=True)
+                      f"https://jobs.smartrecruiters.com/{co['id']}/{j['id']}", **when(j.get("releasedDate")), active=True)
         off += 100
         if off >= d.get("totalFound", 0):
             break
@@ -385,10 +421,19 @@ def run(since, live=False, today=None, include_senior=False, all_countries=False
                         o["active"] = r["active"]
                     if r["posted"] > o["posted"]:        # listed again later: still open, so keep the newer date
                         o["posted"] = r["posted"]; o["url"] = r["url"]
+                        for key in ("at", "at_approx"):              # the time belongs to that date
+                            o.pop(key, None)
+                            if key in r:
+                                o[key] = r[key]
+                    elif r["posted"] == o["posted"] and "at" in r and ("at" not in o or (o.get("at_approx") and not r.get("at_approx"))):
+                        o["at"] = r["at"]                            # same day, and this source knows the time better
+                        o.pop("at_approx", None)
+                        if r.get("at_approx"):
+                            o["at_approx"] = True
                     continue
                 seen[major][k] = r; kept[major].append(r)
     for m in majors:
-        kept[m].sort(key=lambda r: (r["posted"], r["company"]), reverse=True)
+        kept[m].sort(key=lambda r: (r["posted"], r.get("at", ""), r["company"]), reverse=True)
     return kept, rejected, raw, stats
 
 def main():
@@ -406,7 +451,7 @@ def main():
     kept, rejected, raw, stats = run(dt.date.fromisoformat(a.since), a.live, include_senior=a.include_senior,
                                      all_countries=a.all_countries, majors=majors, keep_rejected=len(majors) == 1)
     out = HERE / a.out; out.mkdir(exist_ok=True)
-    cols = ["posted", "kind", "subfield", "confidence", "company", "title", "location", "url", "source", "active", "also_in", "closes", "date_approx"]
+    cols = ["posted", "at", "at_approx", "kind", "subfield", "confidence", "company", "title", "location", "url", "source", "active", "also_in", "closes", "date_approx"]
     print(f"scanned {raw:,} postings in {time.time()-t0:.1f}s since {a.since}")
     for k, v in stats.items():
         print(f"  {k}: {v}")
