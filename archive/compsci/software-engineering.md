@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **World View** | Software Engineer I (Entry Level) | Tucson, AZ | Entry-level job | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c706a959ce4f699bfb704) |
+| **Amazon** | Software Development Engineer, FinTech/Customer Service Tech | Newark, NJ | Entry-level job | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1b807119e56191ceb5e0) |
+| **STERIS** | Software Engineering Intern - Summer 2027 | Plymouth, MN | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6ae394add7424a2a828e1161) |
+| **Honeywell Technologies** | Software Engineer & Computer Science - Summer 2027 Intern | United States | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6a8e183125fc4e7ae3dbfac6) |
+| **RTX** | Receiver, Exciter, & Processing Architecture Software Engineer I - Onsite | Marlborough, MA | Entry-level job | 2026-12-12 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aaaf70c8e1bf0f764af78ad) |
 | **Tektronix** | Software Design Engineer Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6b00e67ea512f514bbde150a) |
 | **Imagine** | Summer 2027 Software Development Intern | Shakopee, MN | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aabffbc3e3ce93970c7b137) |
 | **Enterprise Mobility** | Intern - Software Engineer, Summer 2027 | St. Louis, MO | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6abd66684ac55253f5d5d3a7) |
@@ -244,7 +249,6 @@
 | **ByteDance** | Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start (PhD) | Seattle, WA | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b112b417b95ec2d6bf979db) |
 | **Anduril Industries** | Software Engineer - Maritime | Costa Mesa, CA | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6aa991de10b1cd4f416067c9) |
 | **Mytra** | Software Engineer Intern | United States | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6afdc37e758942b6422b3ae3) |
-| **Mead & Hunt** | Technology Intern | Madison, WI | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6afdf7270324c008a17e3184) |
 | **Courier Health** | Software Engineering Intern (Summer 2027) | New York, NY | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6ac51cc00e027c0f3b3acdc3) |
 | **Universal Health Services** | Software Engineer Intern | King of Prussia, PA | Internship | 2026-12-10 9:57 AM | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | **Nuro** | Software Engineer, Autonomy Visualization | Mountain View, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6a3f83b8651404064c02ad77) |
@@ -3002,7 +3006,3 @@
 | **Fortinet** | Early Careers: Software Development Engineer | Sunnyvale, CA | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf9be39a8c91d5c3587329) |
 | **Ciena** | Software Engineer (Security) - New Grad | Atlanta, GA | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf850c9e3e874dbfbad1c0) |
 | **Boeing** | Associate Flight Test Data Processing Software Engineer | Berkeley, MO | Entry-level job | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6adf93fa065c4e77efaf916d) |
-| **PTC** | Software Engineer Intern (Summer 2027) | Boston, MA | Internship | 2026-10-26 ~3:16 PM | [Apply](https://jobright.ai/jobs/info/6adf5d2b0a4cc7090f97e6ca) |
-| **Burns Engineering** | Software Engineer Intern | Pittsburgh, PA | Internship | 2026-10-26 2:51 PM | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) |
-| **ScoutBetter** | Software Engineer(Motorola Solutions) | Schaumburg, IL | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6adf86ad9a8c91d5c3586482) |
-| **RELX** | Tech Accelerate Graduate Program - Software Engineer (Boca Raton - June) | Boca Raton, FL | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a95ac594c22023a07934fdf) |

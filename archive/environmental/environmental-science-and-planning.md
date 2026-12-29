@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-419 postings from 90 to 180 days ago. Many of these have closed.
+418 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -98,7 +98,6 @@
 | **American Forest Management, Inc.** | 2027 Forestry Summer Intern - Folkston, GA | Folkston, GA | Internship | 2026-09-18 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6aad87092e757fcb5c8b8f2c) |
 | **TTI Environmental, Inc.** | Environmental Associate 1 | Bloomfield, NJ | Entry-level job | 2026-09-18 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6aad739d6956574eac8b5c16) |
 | **WSP in the U.S.** | Associate Geologist | Redmond, WA | Entry-level job | 2026-09-18 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a4ce0ddc643fd23fed3b0c0) |
-| **California Correctional Health Care Services** | Environmental Scientist | Sacramento County | Entry-level job | 2026-09-18 | [Apply](https://jobright.ai/jobs/info/6ab142b232552369083e0ee9) |
 | **Stantec** | Coastal Engineering Intern/Co-op - Environmental Services (Spring 2027) | Raleigh, NC | Internship | 2026-09-17 ~7:44 PM | [Apply](https://jobright.ai/jobs/info/6aac65203d96632d741aad3d) |
 | **OESC (Oneida ESC Group)** | INTERNSHIP - Geologist, Chemist or Scientist | Santa Barbara, CA | Internship | 2026-09-17 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aaaf0cd4be87a72913a2485) |
 | **North Dakota Department of Environmental Quality** | Environmental Scientist for Groundwater Protection | Bismarck, ND | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6ab0a9aede327d3e210d838b) |

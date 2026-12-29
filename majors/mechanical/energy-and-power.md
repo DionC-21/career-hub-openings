@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2026-12-29.
+157 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1f98a2fac6e2201b9be) |
 | **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
 | **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |

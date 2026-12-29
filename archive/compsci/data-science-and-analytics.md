@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-361 postings from 90 to 180 days ago. Many of these have closed.
+360 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -364,6 +364,5 @@
 | **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
 | **Allied HOA Partners** | Data Science/ Software Engineer Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-07-02 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a46d300c2d11a6a46670aa9) |
-| **Metropolitan Transportation Authority** | Reliability Analytics, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f1b06e8feca91f14921d3b) |
-| **Applied Optimization** | Applied Mathematics & Statistics Intern | Fairborn, OH | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a468f3e8204a812e98c8e25) |
+| **Metropolitan Transportation Authority** | Reliability Analytics, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1b06e8feca91f14921d3b) |
 | **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |

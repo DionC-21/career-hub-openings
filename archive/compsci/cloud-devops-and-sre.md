@@ -952,10 +952,10 @@
 | **Altice USA** | Associate Engineer, SRE IP Job Details / Optimum | Bethpage, NY, US, 11714 | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cdd48204a812e98ca004) |
 | **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
 | **Innovative Defense Technologies (IDT)** | DevSecOps Engineer - JobID-0030 | Arlington, VA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a0ccf6922d0d34036c98951) |
-| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a7bb4f64ba41dcb54444) |
-| **LCPtracker, Inc.** | DevOps Engineer | NEW BRAUNFELS TX 2967 - New Braunfels, TX 78132 | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a46953a8204a812e98c9086) |
 | **Visionist, Inc.** | Junior Cloud Software Engineer with Security Clearance | Columbia, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47db56c2d11a6a46673215) |
 | **Peraton** | Enterprise Services Administrator/Cloud | Herndon, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1537d62b48c68387950dd) |
 | **Penn State University** | DevSecOps Research Computing Software Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fc1971cd25b06f8b9ff) |
 | ↳ | DevSecOps Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fed971cd25b06f8ba26) |
+| **LCPtracker, Inc.** | DevOps Engineer | NEW BRAUNFELS TX 2967 - New Braunfels, TX 78132 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46953a8204a812e98c9086) |
 | **Google** | Optical Transport Network Engineer, Google Global Infrastructure | Sunnyvale, CA, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a463df73dbab558e29a5752) |
+| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a7bb4f64ba41dcb54444) |

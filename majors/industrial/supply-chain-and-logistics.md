@@ -2,10 +2,32 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,027 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,044 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2b029124bfbce9bb780) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Charlotte, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e29dcf95b79b8de63d5e) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Cary, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2588c97ce6de2976d2f) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Fort Worth, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2567705faf5cbe8b9c3) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Lake Mary, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23d29124bfbce9bb738) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e239cf95b79b8de63d39) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Tampa, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23729124bfbce9bb733) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2208a2fac6e2201b9eb) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Warrenville, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e21dcf95b79b8de63d30) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2147705faf5cbe8b9a4) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20f266ae79a6dd8112e) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Hamilton, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20b8a2fac6e2201b9d2) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Columbus, OH | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20b8a2fac6e2201b9d3) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Wyomissing, PA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1e2cf95b79b8de63d07) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Atlanta, GA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1dc8c97ce6de2976cd7) |
+| **SpaceX** | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b171c77cdbb1ec8fa4abb21) |
+| **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Elkridge, MD | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e25b266ae79a6dd81153) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b10e11c54b2ba99e32cd819) |
+| ↳ | Distribution Engineer 1 (Entry Level) - Grid | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af78913d0eefb7d11b8d82e) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Reading, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af789e6824228640064655d) |
+| ↳ | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Pittsburgh, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e227266ae79a6dd81144) |
 | **CoreWeave** | Procurement Coordinator | Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA | Entry-level job | 2026-12-29 11:22 AM | [Apply](https://coreweave.com/careers/job?4739044006&board=coreweave&gh_jid=4739044006) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
 | ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
@@ -312,8 +334,7 @@
 | ↳ | Supply Chain Data Intern — Spring or Summer Internship | Sioux Falls, SD | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6b04d7a57bec27df08f94d34) |
 | **Dell Technologies** | Global Operations Procurement Supply Chain Co-op Intern | Franklin, MA | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6b16fdf8de7588c096cae983) |
 | **Valeo** | Purchasing Intern (Year Round) | San Mateo, CA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b185ea62577beec1bc167df) |
-| **SpaceX** | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171c77cdbb1ec8fa4abb21) |
-| ↳ | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171c76bacfefb9f725c7fd) |
+| **SpaceX** | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171c76bacfefb9f725c7fd) |
 | **Chapter Renovation** | Procurement Intern | New York City, NY | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b17148ccdbb1ec8fa4ab46e) |
 | **Austin Sensing Company** | Supply Chain Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b171692de7588c096caf93f) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Reading, PA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6aa419718275e3a21175ee5d) |
@@ -340,9 +361,6 @@
 | **L3Harris Technologies** | Production Planning Intern Job Details / L3HHCM20 | Rochester, New York | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b140bebb9c61e97cf3d1ead) |
 | **Southwest Airlines** | Associate Network Planning Analyst | Dallas, TX | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b172028bacfefb9f725ca4c) |
 | **Southwest Airline Career Page** | Associate Network Planning Analyst | Dallas, TX | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b17232f0e5f00f17d06b93f) |
-| **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-05 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |
-| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Reading, PA | Entry-level job | 2026-12-05 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af789e6824228640064655d) |
-| ↳ | Distribution Engineer 1 (Entry Level) - Grid | Chicago, IL | Entry-level job | 2026-12-05 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af78913d0eefb7d11b8d82e) |
 | **Eaton** | Project Procurement Engineer - Cranberry, PA | Cranberry Township, Pennsylvania | Entry-level job | 2026-12-05 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b1459477a738ffbabad5b9b) |
 | **Allan Myers Inc.** | Logistics Engineer Internship 2027 | Malvern, PA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6a95dfb43843db0159907d37) |
 | **Amazon Web Services (AWS)** | Data Center Logistics Tech | Woodford, VA | Entry-level job | 2026-12-05 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1439f3de6c72603b5147da) |
@@ -381,7 +399,6 @@
 | ↳ | QA 2 – Quality & Logistics – Charlotte, NC | Charlotte, NC | Entry-level job | 2026-12-02 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b10c90ea82eed946e875e40) |
 | ↳ | QA 2 – Quality & Logistics – North Charleston, SC | North Charleston, SC | Entry-level job | 2026-12-02 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b10c6a03cc7346fb0b29f36) |
 | **UPS** | Analyst, Distribution Operations | East Hartford, CT | Entry-level job | 2026-12-02 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b10b5667b95ec2d6bf95813) |
-| **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af789c38242286400646530) |
 | **SpaceX** | Operations Engineer (Starship Supply Chain) | Hawthorne, CA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6acd2d843c831dc4086c101e) |
 | ↳ | Operations Engineer, Supply Chain (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aff3bc172b9be368528fc00) |
 | ↳ | Inventory Specialist | Vandenberg, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b036646f4f339a8f62b437a) |

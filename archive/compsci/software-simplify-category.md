@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-201 postings from 90 to 180 days ago. Many of these have closed.
+200 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -110,7 +110,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Genuine Parts Company** | Enterprise Intelligence Intern | Birmingham, AL | Internship | 2026-09-01 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Enterprise-Intelligence-Intern_R26_0000029138) |
 | **Dimensional Fund Advisors** | Researcher - Fixed Income | Austin, TX | Research | 2026-09-01 | [Apply](https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Researcher--Fixed-Income-_2026-9044) |
 | **Clearwater Analytics** | Data Management & Reporting Intern | Boise, ID | Internship | 2026-09-01 | [Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Data-Management---Reporting-Intern_R12057) |
-| **Booz Allen** | Systems Engineer Intern - Summer Games | San Diego, CA | Internship | 2026-09-01 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366) |
 | **Amazon** | Robotics System Development Engineer | Austin, TX | Entry-level job | 2026-08-31 9:04 PM | [Apply](https://amazon.jobs/en/jobs/10523031/robotics-system-development-engineer) |
 | **Federal Home Loan Bank of Des Moines** | Model Risk Co-op | Des Moines, IA | Internship | 2026-08-31 | [Apply](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/Model-Risk-Co-Op_REQ00696) |
 | **Crest Industries** | Manufacturing Intelligence Solutions Specialist 1 | Ruston, LA | Entry-level job | 2026-08-28 8:34 PM | [Apply](https://jobs.lever.co/crestoperations/cac6fc84-2231-4bfb-bc28-6d450ff08c6a/apply) |

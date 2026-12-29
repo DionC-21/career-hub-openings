@@ -949,6 +949,6 @@
 | ↳ | Backend Software Developer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cf8dc2d11a6a466709ae) |
 | **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
 | **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
-| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 ~2:57 PM | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
 | **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |
+| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
 | **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |

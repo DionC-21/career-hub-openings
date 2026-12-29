@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-794 postings from the last 90 days, newest first. Updated 2026-12-29.
+795 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Woven by Toyota** | Software Engineer, Embedded (Internship) | Ann Arbor, MI | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b33d717cf95b79b8de6399f) |
+| **Hidden Level** | Embedded Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b2d23bd7dc005e5d7574690) |
 | **Woven** | Software Engineer Intern - Embedded | Palo Alto, CA; Ann Arbor, MI | Internship | 2026-12-29 10:53 AM | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
 | **Oratomic** | Embedded Hardware & Software Engineer | Pasadena, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6ac6d8ec0e027c0f3b3b4ab3) |
@@ -75,7 +77,6 @@
 | **Overview Energy** | Embedded Systems Intern | Ashburn, VA | Internship | 2026-12-23 ~2:17 PM | [Apply](https://jobright.ai/jobs/info/6b2c0a81c59bb841665fad9b) |
 | **MatX** | Firmware Engineer - Platform & Board Management | Mountain View, CA | Entry-level job | 2026-12-23 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee) |
 | **Overview Energy** | Embedded Systems Intern | Ashburn, VA | Internship | 2026-12-23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
-| **Hidden Level** | Embedded Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2d23bd7dc005e5d7574690) |
 | **SK hynix memory solutions America Inc.** | SSD Firmware Development Engineer Intern | San Jose, CA | Internship | 2026-12-22 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6a95af4e3843db0159906825) |
 | **Amentum** | RTOS / VXWorks developer | Dahlgren, VA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af34b877c81de7a524be1b5) |
 | **Element Biosciences** | Embedded System Intern | San Diego, California | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b2ae5b982ee6486b0b54457) |

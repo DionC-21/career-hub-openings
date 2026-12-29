@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-103 postings from the last 90 days, newest first. Updated 2026-12-29.
+104 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Meta** | Software Engineer, Systems ML - Frameworks / Compilers / Kernels | Menlo Park, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f66d8a2fac6e2201c2c3) |
 | **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
 | ↳ | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b112b4754b2ba99e32ce734) |

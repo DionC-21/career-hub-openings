@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-754 postings from the last 90 days, newest first. Updated 2026-12-29.
+752 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SAP** | SAP iXp- Analytics Engineering iXp Intern | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b2c160a7906d2159fe48a2a) |
 | **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b16e2399f42096f7bd8ff15) |
 | **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
 | **Cologix** | Business Intelligence & Data Analytics Intern | Ashburn, VA; Columbus, OH; Denver, CO | Internship | 2026-12-28 8:38 PM | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
@@ -117,7 +118,6 @@
 | **Stellar Management** | Real Estate Data Analyst & Automation Engineer | New York City, NY | Entry-level job | 2026-12-23 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c4195c59bb841665fcaca) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Roadside Tolling and Data Analytics | New York, NY | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b2c0db0b9c5ea21ace0aa4a) |
 | **Sanofi** | 2027 Summer Co op Process and CMC Data Science Waltham MA | Waltham, MA | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b2b1fa82c400b47be4a57cc) |
-| **SAP** | SAP iXp- Analytics Engineering iXp Intern | Houston, TX | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b2c160a7906d2159fe48a2a) |
 | **CTP** | Analytics Intern | United States | Internship | 2026-12-23 2:11 PM | [Apply](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern) |
 | **Honda** | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA; Marysville, OH; Alabama | Internship | 2026-12-23 10:00 AM | [Apply](https://careers.honda.com/us/en/job/13758) |
 | **WSP in the U.S.** | Environmental Data Analytics Specialist | Redmond, WA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6af23d858cbcfef4a59da9eb) |
@@ -429,7 +429,6 @@
 | **Constellation Energy** | Powerfolio Data Analyst Intern | Houston, TX | Internship | 2026-11-20 4:07 PM | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | **Future Mode** | Product Quality Analytics Intern | East Aurora, NY | Internship | 2026-11-20 ~3:52 PM | [Apply](https://jobright.ai/jobs/info/6b0097c63a9a0230ab028bb7) |
 | **Further** | Analytics Developer New Grad | Cleveland, OH | Entry-level job | 2026-11-20 12:07 PM | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
-| **Resultant** | Data & Analytics Consultant Intern | Indianapolis, IN | Internship | 2026-11-20 12:02 PM | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
 | **Deloitte** | Data Scientist - Data Engineer I | Huntsville, AL | Entry-level job | 2026-11-20 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6aff73f3865dbcc3f26fc640) |
 | **OpenAI** | Data Scientist, Integrity | San Francisco; United States | Entry-level job | 2026-11-20 9:14 AM | [Apply](https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789) |
 | **ByteDance** | Data Lake Infrastructure & Data Analytics Research Engineer Intern (AML-Ark-US) - 2027 Summer | Seattle, WA | Research | 2026-11-20 ~5:24 AM | [Apply](https://jobright.ai/jobs/info/6b0007b7d1fe3bc162e39baf) |
@@ -492,7 +491,6 @@
 | **Carnival Corporation** | Intern, Marine and Port Operation Waste & Sustainability Analytics | Seattle, WA | Internship | 2026-11-13 ~8:30 PM | [Apply](https://jobright.ai/jobs/info/6af79fa0824228640064741d) |
 | **NetApp** | Data Analyst Intern | Morrisville, NC | Internship | 2026-11-13 6:02 PM | [Apply](https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors) |
 | **Ayar Labs** | Intern, Optical Packaging - Optical Validation & Statistical Analysis | San Jose, CA | Internship | 2026-11-13 ~4:03 PM | [Apply](https://jobright.ai/jobs/info/6af75d24c7349029d7094f1d) |
-| **Frasers Group** | Data Analyst Trainee - Elevation Programme | Shirebrook, Mansfield, UK | Entry-level job | 2026-11-13 10:43 AM | [Apply](https://jobs.smartrecruiters.com/FrasersGroup/744000161518641) |
 | **Tulane University** | Data Analyst 1 | New Orleans, LA | Entry-level job | 2026-11-13 10:08 AM | [Apply](https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2296) |
 | **Leidos** | Junior Software Engineer / Data Scientist Intern | Tucson, AZ | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6af64672323c531f31e31cec) |
 | **Martin Marietta** | Data Scientist Intern | Raleigh, NC | Internship | 2026-11-13 | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1) |

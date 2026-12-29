@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-190 postings from 90 to 180 days ago. Many of these have closed.
+189 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -195,4 +195,3 @@
 | **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
 | **General Motors** | 2026 Fall Intern - Research & Development: Materials Science / Metallurgical Engineering | Warren, MI | Research | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c26c4d3ec94183f4bb73b) |
 | **SKF Group** | Metallurgist | Muskegon, MI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f303018feca91f1492938c) |
-| **Blue Origin** | Spring 2027 Materials & Processes Internship - Undergraduate | Denver, CO | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a302d2cde2824469c0a8a) |

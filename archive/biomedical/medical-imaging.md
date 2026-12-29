@@ -20,5 +20,5 @@
 | **SLAC National Accelerator Laboratory** | Intern - Transmission X-ray Microscopy, SSRL | Menlo Park, CA | Internship | 2026-07-06 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a4c46e95d7b097d2df4005a) |
 | **Siemens Healthineers** | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote of America | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |
 | ↳ | Medical Imaging Field Engineer- Eastern, KY | Paducah, Kentucky of America | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a42d8616a9c2774b3fa790b) |
-| ↳ | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote, US | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |
+| ↳ | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |
 | ↳ | Medical Imaging Field Engineer 1 - St. Louis, MO | St. Louis, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4671268204a812e98c85bb) |

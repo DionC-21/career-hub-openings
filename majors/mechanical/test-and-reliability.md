@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
+| ↳ | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **Avynera Studios** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33becf8a2fac6e2201af3e) |
 | **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32db394eb7c84abddb2e49) |
 | **Applied Engineering, Inc.** | Mechanical Test Engineer | Fargo, ND | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b32821176ff64cd1eb4cb4f) |
@@ -57,7 +59,6 @@
 | **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, NV | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6b2328cd93b485be54344fdc) |
 | ↳ | Reliability Engineering Intern | Reno, NV | Internship | 2026-12-16 7:07 PM | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
 | **Ayar Labs** | Intern, Packaging Reliability Engineering | San Jose, CA | Internship | 2026-12-16 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b22c2f4d650a1260a426b3f) |
-| **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
 | **Relativity Space** | New Grad 2027 - Mission Reliability Engineer I | Long Beach, CA | Entry-level job | 2026-12-16 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b060408460ce5352ae3d803) |
 | **Delek US** | Reliability Engineering Intern | El Dorado, AR | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6ae112156679108488c40bbd) |
 | **SpaceX** | Build Reliability Engineer (Starship Structures) | Hawthorne, CA | Entry-level job | 2026-12-15 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b21aba03313803f2057ff23) |
@@ -113,7 +114,6 @@
 | ↳ | Electrical On-orbit Reliability Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a8de56f47679c68bf5e56e0) |
 | ↳ | PCB Reliability Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a542c3d8576ec69c01523f3) |
 | ↳ | Hardware Reliability Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af656b9a4a5218a07e8574c) |
-| ↳ | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **Tesla** | Internship, Mechanical Test Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f731e7f9bce3d56c5a578) |
 | **Wieland Group** | Reliability Engineer | East Alton, IL | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f3922e67c242f7793fd4a) |
 | **Northrop Grumman** | 2027 Associate Test Engineer/Test Engineer - Sunnyvale CA | Sunnyvale, CA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0e11d1621caf01dbda0ec6) |

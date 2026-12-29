@@ -495,8 +495,8 @@
 | **Mission Technologies, a division of HII** | Water Treatment Technician (Laboratory Technician 1) - 28684 | Greater Jackson, MI Area | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0fa19a83d7144289821d44) |
 | **Jacobs** | Entry Level CAD Technician - Water/Wastewater | Milwaukee, WI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69efe838fbe0994a40eb96ac) |
 | **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |
-| **Jacobs** | Entry Level CAD Technician - Water/Wastewater | Madison, WI | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69effc5016b2612c2a12d083) |
-| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
-| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
+| **Jacobs** | Entry Level CAD Technician - Water/Wastewater | Madison, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69effc5016b2612c2a12d083) |
+| ↳ | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
 | **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
+| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
 | **Apex Companies** | Landscape Technician (Stormwater) | West Des Moines, IA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69efad90e624fe645d532aa1) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-572 postings from the last 90 days, newest first. Updated 2026-12-29.
+573 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Terracon** | Intern - Geotech Dept. | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e8917705faf5cbe8bd0d) |
+| **Novo Nordisk** | Geotechnical Internship- 2027 Job Details / Mott MacDonald | Tempe, AZ | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e2a49f42096f7bd8ff66) |
 | **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Geotechnical Summer 2027 | Waltham, MA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6aa49703c1928370a285e993) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Denver, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a4e3d220ea38951a6ff2745) |
@@ -368,8 +370,7 @@
 | **WSP** | Associate Consultant, Geotechnical Engineering | San Francisco, CA | Entry-level job | 2026-11-19 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6aff650997dcc4fc8dcabb27) |
 | **GEI Consultants, Inc.** | Geotechnical Intern | Exton, PA | Internship | 2026-11-19 ~4:22 PM | [Apply](https://jobright.ai/jobs/info/6aff4fda97dcc4fc8dcaad85) |
 | **HDR** | Geotechnical Intern | Austin, TX | Internship | 2026-11-19 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6ac6a1378ff3fb9b3bc8e492) |
-| **Terracon** | Intern - Geotech Dept. | Houston, TX | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ac3d14c8ff3fb9b3bc82562) |
-| ↳ | Materials Testing Intern | Savannah, GA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6adb95aec5c64fa3d9cb02f0) |
+| **Terracon** | Materials Testing Intern | Savannah, GA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6adb95aec5c64fa3d9cb02f0) |
 | ↳ | Materials Testing Intern | Columbia, SC | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aeb7f67765815f7d746107d) |
 | **RK&K** | College Intern - Geotechnical | Fairfax, VA | Internship | 2026-11-18 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6afe13b4f3e7976cc610bb7a) |
 | **MacKay** | Geotechnical Engineer in Training (EIT) | Woodinville, WA | Entry-level job | 2026-11-18 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6aa184c62f936e4a53dac0b5) |

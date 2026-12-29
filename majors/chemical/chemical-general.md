@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-218 postings from the last 90 days, newest first. Updated 2026-12-29.
+219 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Chemical Engineering Intern - Project Services (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23a29124bfbce9bb736) |
 | **Tesla** | Internship, Chemical Engineer, Cell Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d450a1c613142a3bc49a) |
 | **The Chemours Company** | Chemical Engineer | New Johnsonville, TN | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a6a7ac816c69119640fe97d) |
 | **Packaging Corporation of America** | Chemical Engineer - International Falls | International Falls, MN | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6ad0444a1db1f75ea469f965) |
@@ -22,6 +23,7 @@
 | **10x Genomics** | Chemical Formulation Intern | Pleasanton, CA | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a995d62673928271b9565) |
 | **Nexiora Holdings** | Chemical Engineering Intern | Ohio | Internship | 2026-12-23 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6b2bce7ec59bb841665f955d) |
 | **BAE Systems** | Chemical Engineering Co-Op Student - Year Round | Kingsport, TN | Internship | 2026-12-23 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6b2bd416c59bb841665f9671) |
+| **Westinghouse Electric Company** | Engineer (EARLY CAREER) (Mechanical, Nuclear, Chemical, or Civil) | Cranberry Township, PA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b06322745a65b5da366f16e) |
 | **Tesla** | Analytical Laboratory Engineer, Solar Materials & Chemicals | Lathrop, CA | Entry-level job | 2026-12-22 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ae349fa9450e2fd07cc1f) |
 | **Pennsylvania State University** | Chemical Engineering Research Assistant | University Park, State College, PA | Research | 2026-12-22 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Chemical-Engineering-Research-Assistant_REQ_0000085248-1) |
 | **RIE Coatings, LLC.** | Process & Chemical Engineer | Albuquerque, NM | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b29abc68c05d77f41273a6c) |
@@ -47,7 +49,6 @@
 | **Vertex Pharmaceuticals** | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA | Internship | 2026-12-16 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b22e98ed650a1260a428d35) |
 | **IMEG** | Chemical Engineering Intern / Ann Arbor, MI | Ann Arbor, MI | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b2318d4a6f00505d4e65ff6) |
 | **RIE Coatings, LLC.** | Process & Chemical Engineer | Eden Valley, MN | Entry-level job | 2026-12-16 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b22f7dc714c4b0694cf0bbf) |
-| **Westinghouse Electric Company** | Engineer (EARLY CAREER) (Mechanical, Nuclear, Chemical, or Civil) | Cranberry Township, PA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b0622f3460ce5352ae3e968) |
 | **Imerys** | Chemical/Industrial Intern | Sylacauga, AL | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b21470d3e9ec7da83108c32) |
 | **Weaver** | Energy Compliance Services - Associate Chemical Engineer | San Diego, CA | Entry-level job | 2026-12-15 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b00788a89d8ca1e849565da) |
 | **The Chemours Company** | Chemical Engineering Spring- Summer Co-op | Deepwater, NJ | Internship | 2026-12-15 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6b04b6e358147eafa2995631) |

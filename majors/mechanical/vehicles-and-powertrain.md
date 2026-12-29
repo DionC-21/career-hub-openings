@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
 | **Hatch** | Rail Vehicle Engineering Intern Job Details / Hatch | Brooklyn, NY | Internship | 2026-12-24 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b15238e741fcdbeaa4729eb) |
 | **Varda Space Industries** | Vehicle Integration & Test Internship - Spring 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6a760cd37b3417772ade666d) |
 | ↳ | Vehicle Integration & Test Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
@@ -51,7 +52,6 @@
 | **Hyundai Motor Company** | Engine Calibration Engineering Intern (Internship - Summer 2027) | Superior Charter Township, MI | Internship | 2026-12-04 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6b12ef401d0a5ca530b3ee40) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Engine Calibration Engineering Intern (Internship - Summer 2027) | Superior, MI | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b11cd112334ce8f253c283b) |
 | ↳ | Chassis Engineering Design Intern (Internship - Summer 2027) | Ann Arbor, MI | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b0e1962f91499900ee5c3b0) |
-| **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
 | **Tesla** | Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027) | Palo Alto, CA | Internship | 2026-12-02 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b10bfc5277b2b5c22f495c1) |
 | **Joby Aviation** | Powertrain Mechanical Engineer (Propulsion/Motors) | San Carlos, CA | Entry-level job | 2026-12-02 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b10d5bb21c4a2a667e9499c) |
 | **Northrop Grumman** | Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs | Colorado Springs, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f17747e6652edfa94ec01) |

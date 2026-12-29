@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-366 postings from 90 to 180 days ago. Many of these have closed.
+365 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -368,7 +368,6 @@
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
 | **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |
-| **Brasfield & Gorrie, LLC** | MEP Co-op / Intern Positions - Fall 2026 | Greater Jacksonville, NC Area | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a29c09fd3ec8317fe1402a1) |
 | **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
 | **Carbon Valley Heating and Air** | HVAC Dispatcher | New Castle, Delaware | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a5b763dbab558e29aeeeb) |
-| **Amentum** | Intern - Thermal Analysis Fall Intern | US-AL-Huntsville, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4622823dbab558e29a4578) |
+| **Brasfield & Gorrie, LLC** | MEP Co-op / Intern Positions - Fall 2026 | Greater Jacksonville, NC Area | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c09fd3ec8317fe1402a1) |

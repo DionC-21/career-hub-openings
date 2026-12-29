@@ -125,4 +125,4 @@
 | **Northrop Grumman** | 2026 Associate Engineer Aeronautical/Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a509cf8f08ee8320766a1af) |
 | **Gulfstream Aerospace** | Completions Trainee Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a37375629c90c607e4e624e) |
 | ↳ | Aftermarket Expediter Assoc Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d25d7b097d2df3a39e) |
-| **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |
+| **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |

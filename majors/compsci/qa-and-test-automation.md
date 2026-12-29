@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pacific Cheese Co.** | QA Associate - 1st Shift | Reno, NV | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33fbc48a2fac6e2201c53a) |
 | **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
 | **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
 | **StructaLink Group** | Firmware & Software Test Intern | Mequon, WI | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a1cecf95b79b8de62e1a) |
@@ -172,7 +173,6 @@
 | **Hook** | QA Intern | New York, NY | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b0f3a7ee67c242f7793fde3) |
 | **ZEISS Group** | Software Engineer, Test Automation | Dublin, CA | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f3956adb1c9c7ace6b532) |
 | **MiniMed** | Software Development Engineer in Test I | Northridge, CA | Entry-level job | 2026-12-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b0f1bbf7e6652edfa94ee28) |
-| **Pacific Cheese Co.** | QA Associate - 1st Shift | Reno, NV | Entry-level job | 2026-12-01 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b0f147bee8438c63c018637) |
 | **SOFIE** | QA Specialist I | Totowa, NJ | Entry-level job | 2026-12-01 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0d8bb84ecd54c2a7ec8862) |
 | **New Belgium Brewing** | QA Sensory Intern | Fort Collins, CO | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f80dd30338aab090abbda) |
 | **Maximus** | Admin 1 - QA (Hybrid-Remote/ Tallahassee) | United States | Entry-level job | 2026-11-30 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b0df5a3f91499900ee5b287) |

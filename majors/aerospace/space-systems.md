@@ -6,12 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33eb248a2fac6e2201bea7) |
 | **Firefly Aerospace** | Internship - Launch Site - Summer 2027 | Vandenberg, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b172390bacfefb9f725ccc8) |
 | ↳ | Internship - Launch Site Development - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c3b0e5f00f17d06b52d) |
 | ↳ | Internship - Mission Operations (Spacecraft) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c5c846376c5e53c8704) |
 | ↳ | Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c58de7588c096cafde8) |
 | **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |
-| ↳ | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
 | **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
 | ↳ | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
 | ↳ | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |

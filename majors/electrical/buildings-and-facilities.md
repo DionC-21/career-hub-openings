@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
+| **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Warrenville, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6aa726ac42411952ff9acb80) |
+| ↳ | Electrical Designer 1 - Nuclear Power | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abda77c064da25272dfeb93) |
+| ↳ | Electrical Designer 1 - Nuclear Power | Reston, VA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ab679a4b3db59402d100879) |
+| ↳ | Electrical Designer 1 - Nuclear Power | Knoxville, TN | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6aa15f953272060a8e3ef7e8) |
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Tempe, AZ | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b29722e095adb9185291898) |
 | **SpaceX** | Electrical Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a73d7a76a034212ea029ba7) |
 | **Stantec** | Electrical Engineering Intern - Buildings (Summer 2027) | Austin, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6ad7b1e53dc655658d8ef084) |
@@ -19,7 +24,6 @@
 | **CEC** | Electrical Project Engineer Intern (35252) | Irving, TX | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6ad92528e4b94611ab8538c8) |
 | **DPR Construction** | Electrical Design Intern | Baltimore, MD | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6aa08f41a2266b538d231180) |
 | **CEC** | Electrical Project Engineer Intern (35251) | Irving, TX | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6ad92523950ef68d5184e8ed) |
-| **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-25 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
 | **Jacobs** | Entry Level Lighting Engineer/Electrical Engineer | Madison, WI | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6adfc99a9e3e874dbfbb0418) |
 | **CEC** | Electrical Project Engineer - Summer 2027 (34661) | Irving, TX | Internship | 2026-12-25 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aff7d5172b9be36852928f4) |
 | **The Whiting-Turner Contracting Company** | Mechanical, Electrical & Plumbing (MEP) Entry-Level Engineer | Los Angeles, CA | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ad7b28552aa6152bb69e59a) |
@@ -62,7 +66,6 @@
 | ↳ | Electrical Engineering Analyst - MEP | Escondido, CA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1a3a9d4d6c2f815f48b51c) |
 | **David Evans and Associates, Inc.** | Engineer-in-Training, Electrical Designer | Denver, CO | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6aea6df1fc85f3a394333a72) |
 | ↳ | Electrical Designer | Bellevue, WA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b1abf9533da2cbc90ec28c4) |
-| **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Knoxville, TN | Entry-level job | 2026-12-16 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6aa15f953272060a8e3ef7e8) |
 | **Consulting Engineering Services (CES)** | Entry Level Electrical Engineer in MEP | Concord, NH | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22cb48665b591caac3c706) |
 | **Trileaf Corporation** | Electrical Designer | Missouri | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b22c06193b485be543407b4) |
 | **Consulting Engineering Services (CES)** | Entry Level Electrical Engineer in MEP | Louisville, Colorado | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b22c0f0714c4b0694cedf68) |
@@ -75,9 +78,6 @@
 | **MG2 Design** | Electrical Engineer - Buildings | Albany, NY | Entry-level job | 2026-12-15 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b2135b83313803f2057b3f9) |
 | **Kiewit** | Electrical Designer - Kiewit Industrial & Water Engineering | Lone Tree, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6af822d14ddfc50167b95e4b) |
 | **MYR Group** | Electrical Construction Project Engineer | Santa Fe Springs, CA | Entry-level job | 2026-12-14 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6a52e3e1e726ec56126a4efd) |
-| **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Warrenville, IL | Entry-level job | 2026-12-13 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa726ac42411952ff9acb80) |
-| ↳ | Electrical Designer 1 - Nuclear Power | Chicago, IL | Entry-level job | 2026-12-13 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6abda77c064da25272dfeb93) |
-| ↳ | Electrical Designer 1 - Nuclear Power | Reston, VA | Entry-level job | 2026-12-13 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ab679a4b3db59402d100879) |
 | **Michael Baker International** | Airfield Electrical Designer | Linthicum, MD | Entry-level job | 2026-12-13 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a74cb84972ac843c699730d) |
 | **P2S** | Lighting Design Engineer Internship - Summer 2027 | Long Beach, CA | Internship | 2026-12-13 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6ad03aeb2cc4e9d17e90c856) |
 | **CEC** | Electrical Project Engineer Intern - Spring 2027 (34556) | Irving, TX | Internship | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6a90bfba2e254e06fb9f2c8a) |

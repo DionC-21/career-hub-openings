@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mead & Hunt** | Construction Civil Engineering Intern | De Pere, WI | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a915cc9a1988648667645a2) |
+| ↳ | Civil Engineering Intern - Airport Construction | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6ad5dbe4cfd70948fba49137) |
+| ↳ | Civil Engineering Intern - Airport Construction | Grand Junction, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b05b74f0a025d0ca4ff49e1) |
+| **MWH** | Construction Intern - Summer 2027 | Corona, CA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e9198a2fac6e2201bdd2) |
+| **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027) | King of Prussia, PA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6a8d98c2581f2d7bfdfe7d19) |
 | **CoreWeave** | Data Center Construction Project Engineer | Livingston, NJ | Entry-level job | 2026-12-29 11:21 AM | [Apply](https://coreweave.com/careers/job?4739050006&board=coreweave&gh_jid=4739050006) |
 | **Granite Construction** | Construction Engineer Intern | Memphis, TN | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b1749f9de7588c096cb1d22) |
 | **HDR** | Construction Services Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877cb9680f314a29d391da) |
@@ -60,11 +65,11 @@
 | **Secretariat** | Intern, Construction Delay | Burlington, MA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6abd59e78ff3fb9b3bc702cb) |
 | **DPR Construction** | Construction Intern | Silicon Valley, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6a95ea904c22023a07936e56) |
 | **Value Engineering S.R.L.** | Construction Engineer | Lansing, MI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31f0684eb7c84abddac461) |
+| **Skanska** | Field Engineer I (Heavy Civil Construction) | Seattle, WA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6af8816834e2d29dcb755751) |
 | **Clark Builders** | Summer 2027 Construction Intern - Chicago | Chicago, IL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e32fa1c613142a3b5ba2) |
 | **InsurTech NY** | Construction Project Intern (On-Site, Camas WA) | Camas, WA | Internship | 2026-12-26 ~9:15 PM | [Apply](https://jobright.ai/jobs/info/6b305a81253dbcd7bb023e0c) |
 | **Smith Seckman Reid, Inc.** | Construction Management Intern | Memphis, TN | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa1c0b10ffb3d4fea6b6db8) |
 | **Skanska** | Field Engineer I (Heavy Civil Construction) | Queens, New York | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a812a2be51a1e18a241d0f6) |
-| ↳ | Field Engineer I (Heavy Civil Construction) | Seattle, WA | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa5d9d1654b2a9424cf575b) |
 | ↳ | Field Engineer I (Heavy Civil Construction) | Bothell, Washington | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ad5dd3ee4b94611ab837c64) |
 | **QTS Data Centers** | Summer 2027 Internship: Construction Development Project Engineer Intern | York, SC | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a8ef7b7a10ee661e24d5aba) |
 | ↳ | Summer 2027 Internship: Construction Project Engineer | Atlanta, GA | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6b12ff7227e95e21ac715da0) |
@@ -405,8 +410,6 @@
 | **SRM** | Project Engineer - Multifamily Construction | Seattle, WA | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aa0c7e05b2d5633ef3c0779) |
 | **Mortenson** | MEP Project Engineer - Data Center Construction | Omaha, NE | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a50b6152e2ceb72963b537c) |
 | **LaBella Associates** | Intern - Construction Services | Rochester, NY | Internship | 2026-12-16 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b229ee5d650a1260a4252b7) |
-| **Mead & Hunt** | Civil Engineering Intern - Airport Construction | Chicago, IL | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6ad5dbe4cfd70948fba49137) |
-| ↳ | Civil Engineering Intern - Airport Construction | Grand Junction, CO | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6b05b74f0a025d0ca4ff49e1) |
 | **North Carolina Department of Agriculture and Consumer Services** | Engineer Intern Applicant-Engineer Intern 2 (Construction) | Port Allen, LA | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1ad3f98a4d453428afd5cc) |
 | **The LiRo Group** | Entry Level Construction Engineer | Mineola, NY | Entry-level job | 2026-12-16 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6ab1909d191d8c340dbdb743) |
 | **Serco** | HM&E Systems Engineer - Naval Ship Construction | Pascagoula, MS | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b236fd54f423626a86494ec) |
@@ -671,7 +674,6 @@
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027) | Charleston, SC | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6a8c8e6cd34f700f87fd140c) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6a8d98a925fc4e7ae3dbc779) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Columbus, OH | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6a8d94cecc0cf27068523d88) |
-| ↳ | Construction Superintendent Intern (Summer 2027) | King of Prussia, PA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6a8d98c2581f2d7bfdfe7d19) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Atlanta, GA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a8c58bf2f736c304f2a51ec) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Greenville, SC | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a8c7b4725fc4e7ae3db8a88) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Pittsburgh, PA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a8d98bba5639a4810326544) |
@@ -1195,7 +1197,6 @@
 | **The Church of Jesus Christ of Latter-day Saints** | Construction Project Engineer Intern | Salt Lake City, UT | Internship | 2026-11-08 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6a9b131ffe45b8490f606bc2) |
 | **SOCOTEC** | Proposal Writer (Architectural/ Engineering/ Construction Industry) | Charlestown, MA | Entry-level job | 2026-11-08 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ab68ba6d85922de20ce53b6) |
 | **Terracon** | Construction Materials Engineering Intern | Woodway, TX | Internship | 2026-11-08 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6aeb4000a0b134121d998bf7) |
-| **Mead & Hunt** | Construction Civil Engineering Intern | De Pere, WI | Internship | 2026-11-08 ~8:30 AM | [Apply](https://jobright.ai/jobs/info/6a915cc9a1988648667645a2) |
 | **Kiewit** | Field/Office Engineer Internship - Northern California District (Summer 2027) Job Details / Kiewit | Fairfield, CA | Internship | 2026-11-08 ~6:16 AM | [Apply](https://jobright.ai/jobs/info/6af03a05676e3f91d326eba2) |
 | ↳ | Field / Office Engineer Intern - South Central District (Summer 2027) Job Details / Kiewit | Westlake, TX | Internship | 2026-11-08 ~6:16 AM | [Apply](https://jobright.ai/jobs/info/6af03a0c8022f8ddd31a0c7a) |
 | ↳ | Field/Office Engineer Co-Op - Eastern District Job Details / Kiewit | Baltimore, MD | Internship | 2026-11-08 ~5:36 AM | [Apply](https://jobright.ai/jobs/info/6af039a00fe787d00ed1d85f) |
@@ -1505,4 +1506,3 @@
 | **Wight & Company** | Construction Project Engineer | Darien, IL | Entry-level job | 2026-10-21 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6acf7c862cc4e9d17e908b18) |
 | **North Carolina Department of Agriculture and Consumer Services** | Construction and Materials Engineering Intern | Ames, IA | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad8f6c639284cd5242820b7) |
 | **Article Student Living** | Construction & Development Intern | Chicago, IL | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad9302f950ef68d5184f055) |
-| **MG2 Design** | Rail Construction Engineer | Buffalo, NY | Entry-level job | 2026-10-21 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ad934fae4b94611ab8542da) |

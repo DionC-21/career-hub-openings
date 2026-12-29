@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Firefly Aerospace** | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
+| **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
+| ↳ | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
 | **Stratolaunch** | Propulsion Engineer | Mojave, CA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b178fdcde7588c096cb3537) |
 | **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
 | **Virgin Galactic** | Associate Engineer, Propulsion Operations | Truth or Consequences, NM | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b2414f7155d4348d2e2bfff) |
@@ -74,7 +75,6 @@
 | ↳ | Intern, Propulsion Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a102e04b7a4c0cd6a256c) |
 | **Firefly Aerospace** | Internship - Propulsion Engineering - Spring 2027 | Briggs, TX | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a23e8acbb325ef7207d72) |
 | **Northrop Grumman** | 2027 Associate Propulsion Engineer - Elkton MD | Elkton, MD | Entry-level job | 2026-12-08 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b16f81fcdbb1ec8fa4aa058) |
-| **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
 | **Virgin Galactic** | Associate Engineer, Propulsion Operations Job Details / VRGNHCM20 | Truth or Consequences, New Mexico | Entry-level job | 2026-12-06 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b13cf21de6c72603b5133a1) |
 | **GE Vernova** | GE Vernova Product Definition Engineer - Gas Turbine Systems | Greenville, South Carolina | Entry-level job | 2026-12-05 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ab32f831e4847ddae91889b) |
 | **North Carolina's Electric Cooperatives** | Combustion Turbine Plant Engineering Intern | Hamlet, North Carolina | Internship | 2026-12-04 ~6:14 PM | [Apply](https://jobright.ai/jobs/info/6b1331748871bada0e28078d) |

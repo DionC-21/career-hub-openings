@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-640 postings from 90 to 180 days ago. Many of these have closed.
+638 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -341,7 +341,6 @@
 | **L3Harris Technologies** | Associate, Production Planning | Rochester, NY | Entry-level job | 2026-08-18 ~11:02 AM | [Apply](https://jobright.ai/jobs/info/6a83e6ea71574661bc51f31c) |
 | **Replimune** | Commercial Supply Chain Prod Pkg Associate I | Framingham, MA | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a4bd411c2d11a6a46678d81) |
 | **Eversource Energy** | Associate Engineer, Distribution Engineering | Hadley, MA | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a8600e74afae74a08342b35) |
-| **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Elkridge, MD | Entry-level job | 2026-08-17 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a8375933eeac101cfaa003f) |
 | **Tesla** | Internship, Industrial Engineer, Supply Chain (Winter/Spring 2027) | Fremont, CA | Internship | 2026-08-17 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a8354a02dbaf907b0767f83) |
 | **Super Micro Computer Spain, S.L.** | Buyer/Planner - Components | San Jose, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a842be5d34f700f87fb76ef) |
 | **SpaceX** | Supply Chain Engineer, PCB/PCBA (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-16 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a4982ea4f64ba41dcb5a585) |
@@ -620,28 +619,27 @@
 | **JBS USA** | BEEF IMPORTS DEMAND PLANNER ANALYST | Greeley, CO | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a29c96dc07d4b6ae1c42ddc) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Burlington, NJ | Burlington, NJ | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f800b9f654b3359ce6552) |
 | ↳ | Traffic/Transportation Intern -Fort Washington, PA | Fort Washington, PA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a1a62259111f771d1a0c38c) |
-| **Leidos** | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
-| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
-| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
-| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
+| **Leidos** | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
+| ↳ | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
+| ↳ | Distribution Engineer | 9702 Cumberland RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853af) |
 | ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
-| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
-| ↳ | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
 | ↳ | Distribution Engineer | 3292 Coventry RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b922554b0e12c05853c0) |
-| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
-| ↳ | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
+| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
 | ↳ | Distribution Engineer | Hope Valley, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b931554b0e12c05853cb) |
 | ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
-| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
-| ↳ | Distribution Engineer | 9702 Cumberland RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853af) |
-| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
+| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
 | ↳ | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
+| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
+| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
+| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
+| ↳ | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
+| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
+| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Lake Mary, FL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e5e7909ecfd704b3e88c1) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
 | **Medical University of South Carolina** | Intern (Supply Chain) | Charleston, South Carolina, US | Internship | 2026-07-02 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a46b35b8204a812e98c996e) |
 | **Tata Consultancy Services** | Business Analytics AI and Supply Chain Analyst | Spring, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466fc98204a812e98c853a) |
 | **Seattle Children's** | Research Materials Management Coordinator | Seattle, Washington of America | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f11043825a315d7ca35e3b) |
-| **Oracle** | ONA AI Agent Intern (Logistics Focus) - OVIP | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a39e49e6484fb75f2b34065) |
 | **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
 | **Leupold + Stevens, Inc.** | Inventory Control Specialist 1 | Beaverton, OR | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45552ac2d11a6a46668d17) |
 | **Daifuku** | 1st Shift Inventory Control Coordinator | Hobart, IN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468a88971cd25b06f8f100) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,221 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,224 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **One10** | Junior DevOps Engineer | Minneapolis, MN | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f81f29124bfbce9bc037) |
+| **COLORADO PROFESSIONAL RESOURCES, LLC** | System Administrator- Junior (DoD Security Clearance) | Colorado Springs, CO | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f76229124bfbce9bbfd3) |
+| **Bectran, Inc.** | DevOps Engineer | Greater Chicago Area | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1090258ada6a6f3d8d8dcc) |
 | **IBM** | Application Developer-Cloud FullStack | Brookhaven, GA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b12f0ba8871bada0e27db37) |
 | ↳ | Infrastructure Specialist-Cloud Application Operations | Brookhaven, GA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b1817f6a9b2dca430aef293) |
 | **TAIRC** | DevOps / Infrastructure Engineer | Indiana | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b3380d2cf95b79b8de62a2f) |
@@ -23,6 +26,7 @@
 | ↳ | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Entry-level job | 2026-12-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86) |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ac2ba08372c01f6cd7300ed) |
 | ↳ | Software Engineer Graduate (Traffic Infrastructure) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-28 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b112b5154b2ba99e32ce741) |
+| **N.C. Department of Information Technology** | Cloud System Engineer – EHRA – Early Career | Wake County, NC of America | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33f1d9cf95b79b8de643d6) |
 | **CBTS** | Network Operations Specialist (Michigan Local Only) | Jackson, MI | Entry-level job | 2026-12-27 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b317056253dbcd7bb024d93) |
 | **SWBC** | DevOps Intern | San Antonio, TX | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa08dc3500b01124c779c02) |
 | **Palantir Technologies** | Software Engineer, New Grad - Infrastructure | Palo Alto, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a4cb2ef35e45603c4bb1b4c) |
@@ -502,7 +506,6 @@
 | **Confie** | System Administrator I | Phoenix, AZ | Entry-level job | 2026-12-02 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6ac938dbfcdafb60c6a4b760) |
 | **Lanner Electronics Inc.** | Production Engineer 1 | Union City, California | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a6d818eca1f933846603cde) |
 | **Kaas Wilson Architects** | Junior Systems Administrator | Bloomington, MN | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b108aed8ada6a6f3d8d8b48) |
-| **Bectran, Inc.** | DevOps Engineer | Greater Chicago Area | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b1090258ada6a6f3d8d8dcc) |
 | **Microsoft** | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, WA | Internship | 2026-12-02 ~6:11 PM | [Apply](https://jobright.ai/jobs/info/6b0f0ab9bfbd3c7230fb5a68) |
 | **SpaceX** | Software Engineer, DevOps (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a45e2ce076271587529e392) |
 | ↳ | Infrastructure Engineer | Redmond, WA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a4ffe7e1544d7246c0d73f9) |

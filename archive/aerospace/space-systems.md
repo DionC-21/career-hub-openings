@@ -148,7 +148,7 @@
 | **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
 | **SpaceX** | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
 | ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
-| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| **SpaceX** | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
+| ↳ | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
 | ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
+| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
+| ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |

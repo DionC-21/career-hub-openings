@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-118 postings from 90 to 180 days ago. Many of these have closed.
+117 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@
 | **Entergy** | Student, Intern Nuclear Engineering Summer 2027 Job Details / Entergy | St. Francisville, LA | Internship | 2026-09-25 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6aab058140807b73bd39369d) |
 | ↳ | Student, Intern Nuclear Engineering Summer 2027 | St. Francisville, LA | Internship | 2026-09-25 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6aab3c8476707040fb084c95) |
 | **US Navy** | Navy Nuclear Engineer | Los Angeles County, CA | Entry-level job | 2026-09-24 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab58cf44873fd3fd852a665) |
-| **Sargent & Lundy** | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-09-24 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a988411dd171c7285792a43) |
 | **Bechtel Corporation** | 2027 University Hire (U.S.) - Plant Design & Piping Engineer | United States | Entry-level job | 2026-09-24 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6ab5529a4873fd3fd8528df3) |
 | ↳ | 2027 University Hire (U.S.) - Nuclear Engineer | United States | Entry-level job | 2026-09-24 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6ab5521dc6fe0dec811a067c) |
 | ↳ | 2027 Student Internship (U.S.) - Plant Design & Piping Engineer | United States | Internship | 2026-09-24 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ab535c1c6fe0dec8119fc6d) |

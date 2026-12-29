@@ -6,6 +6,13 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RTX** | Manufacturing Engineering Intern (Spring 2027) | El Paso, TX | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b062fff45a65b5da366f006) |
+| ↳ | Manufacturing Engineering Intern (Summer 2027) | Camden, AR | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b0630310e7eacd1ea646c28) |
+| **Precision Castpart** | Manufacturing Process Engineer | State Line, MA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06198a0e7eacd1ea64612b) |
+| **Manus** | Manufacturing Engineering Intern | Augusta, GA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b067ed9a30b503f2b34d810) |
+| **Callaway Golf** | Summer 2027 Internship - Process Engineering | Chicopee, MA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06384d460ce5352ae3f235) |
+| **AxoraQ** | Manufacturing Engineering Intern | LaFayette, GA | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b068429b525890abb165eef) |
+| **Tesla** | Internship, Electrical Engineer, Cell Manufacturing (Winter/Spring 2027) | San Diego, CA | Internship | 2026-11-23 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b04e6922d88b678f117a7cf) |
 | **Pivotal** | Internship, Manufacturing Engineering (Summer 2027) | Palo Alto, CA | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6af25bd01aaffa49f7384201) |
 | **ITW** | Manufacturing Engineer Intern - Summer 2027 | Fairmont, MN | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04c67d13646880439e56bc) |
 | **Crane Company** | Manufacturing Engineering Intern- Summer 2027 | Fort Walton Beach, FL | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04bec57fd2e33bde096e3f) |
@@ -2999,10 +3006,3 @@
 | **RTX** | Manufacturing Engineer I | Farmington, NM | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a7a1e3267a1ad0bc53d1abe) |
 | **Northrop Grumman** | Engineer Energetics Manufacturing Level 1 or 2 | Promontory, UT | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a79d694ab1385611f8fbd32) |
 | **Tharp Consulting** | Process Engineer - Full Time | Greensboro, NC | Entry-level job | 2026-08-08 ~10:50 PM | [Apply](https://jobright.ai/jobs/info/6a77da28b17cba5690360d71) |
-| **Morrison Products, Inc.** | Manufacturing Engineering Intern | Cleveland, OH | Internship | 2026-08-08 ~10:46 PM | [Apply](https://jobright.ai/jobs/info/6a5009fd1544d7246c0d7875) |
-| **Northrop Grumman** | 2027 Operations Manufacturing Engineering Intern | Palmdale, CA | Internship | 2026-08-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6a765ffe67a1ad0bc53ca296) |
-| **Lenovo** | Manufacturing Engineer Intern (Fall 2026) | Whitsett, NC | Internship | 2026-08-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6a5adeb53ac7627fe9005c4b) |
-| **Cyient** | Process Engineer-Level 1 | Jupiter, FL | Entry-level job | 2026-08-08 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a3d5c8c122f340d29cf0330) |
-| **SpaceX** | Manufacturing Engineer, Components Test | Redmond, WA | Entry-level job | 2026-08-08 ~1:51 PM | [Apply](https://jobright.ai/jobs/info/69e6e053f8fa2f3ec32a3dea) |
-| **Northrop Grumman** | Sentinel - (Associate) Material Process Engineer (level 1 or 2) -18941 | Manhattan Beach, CA | Entry-level job | 2026-08-08 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a750b43972ac843c6998adc) |
-| **MP Materials** | Process Engineer-Finishing | Mountain Pass, CA, US | Entry-level job | 2026-08-08 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/69cd92b1366bb95ba55008bd) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BD** | Field Service Engineer, Charlottesville, VA | Charlottesville, VA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b32ad6e76ff64cd1eb51641) |
 | **ProAutomated** | Field Service Engineer - Industrial Automation | Garland, TX | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b32a899241a73c892d4c6da) |
 | ↳ | Field Service Engineer - Industrial Automation | Elmhurst, IL | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b32a8b14eb7c84abddb1cfe) |
 | ↳ | Field Service Engineer - Industrial Automation | Arlington, TX | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b32a8b64eb7c84abddb1d07) |
@@ -103,7 +104,6 @@
 | ↳ | Field Service Engineer - Industrial Automation | Phoenix, AZ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f93e9ec7da8310ea81) |
 | ↳ | Field Service Engineer - Industrial Automation | Morrison, Colorado | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f63313803f205817a1) |
 | ↳ | Field Service Engineer - Industrial Automation | Naperville, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d4f4f16ddea9fb4c31cb) |
-| **BD** | Field Service Engineer, Charlottesville, VA | Charlottesville, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32ad6e76ff64cd1eb51641) |
 | **Aeravox Dynamics** | Facilities Engineering Intern | Andover, MA | Internship | 2026-12-26 ~7:00 PM | [Apply](https://jobright.ai/jobs/info/6b3038d976ff64cd1eb4a26f) |
 | **Marmon Foodservice Technologies** | Maintenance Engineering Intern | Mount Pleasant, TX | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b12e9c6593d8542eff521fe) |
 | **Applied Materials** | Summer 2027 Field Service Engineer - New College Graduate Rotational Program - Bachelor's Degree (Multiple Locations) | Boise, ID | Internship | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b11db0a59467c9f3c097116) |

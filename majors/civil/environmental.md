@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
+| **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
@@ -136,12 +138,10 @@
 | **General Motors** | 2027 Summer Intern - Environmental Engineer | Warren, MI | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18808a6e492f1d10aaa172) |
 | **CDM Smith** | Environmental Engineering Co-Op (January - May 2027) | Raleigh, NC | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b132a278871bada0e2803fe) |
 | **EA Engineering, Science, and Technology, Inc., PBC** | Early Career Environmental Engineer | Albuquerque, NM | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6adf569e5dc7953215a3dfd3) |
-| **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Indiana Harbor, Indiana | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6aa500f442411952ff9a66cf) |
 | **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ec575229156218a12cf) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Midlothian, VA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aea122b1ba298c77776f165) |
 | **Calista Brice LLC** | Environmental Engineer Intern | Salt Lake City, UT | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1733efde7588c096cb0d41) |
-| **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Wallis Engineering** | Entry Level Civil/Environmental Engineer | Vancouver, WA | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16f3f1b9f85466568f1544) |
 | **Kiewit** | Environmental Engineer Intern - Kiewit Infrastructure Engineers (Summer 2027) | Lone Tree, CO | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16d5e59f42096f7bd8f439) |
 | **Loureiro Engineering Associates, Inc.** | Entry-Level Environmental Engineer / Scientist / Geologist | Plainville, CT | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6af1e06c0cb834dad9320d1b) |

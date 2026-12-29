@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-314 postings from the last 90 days, newest first. Updated 2026-12-29.
+315 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Gellert Global Group** | Sustainability Intern | Madison, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e6bacf95b79b8de63f7d) |
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
 | **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |

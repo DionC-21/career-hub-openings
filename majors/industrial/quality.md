@@ -6,6 +6,16 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Microchip Technology Inc.** | Engineer I- Equipment (Photo/Metrology) | Colorado Springs, CO | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f8448c97ce6de2977691) |
+| **Pompeian** | Quality Intern | Baltimore, Maryland | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e3d7cf95b79b8de63dff) |
+| **Gellert Global Group** | Food Safety & Quality Assurance Intern | Madison, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e6bd29124bfbce9bb96b) |
+| **ASML** | Internship - Supplier Quality Engineer | Wilton, CT | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6afb2d78484fef921e048591) |
+| **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
+| **Kimball Electronics** | Quality Systems Intern | Indianapolis, Indiana | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6af24bf162fb9f5fcd896b0b) |
+| ↳ | Quality Engineer Intern | Indianapolis, Indiana | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6af2452862fb9f5fcd896539) |
+| **Amperesand** | Quality Engineering Internship Spring 2027 | Reno, NV | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b205d34a3e8a71b2c7e0076) |
+| **SpaceX** | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
+| **IBM** | Quality Engineer-Mainframe | Pennsylvania | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b183ea4125a56f8b6ca1101) |
 | **CEVA SANTE ANIMALE** | Global Quality & Acceleration Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f5860e5f00f17d069873) |
 | ↳ | Quality Assurance Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f590bacfefb9f725ab81) |
 | **BAE Systems** | Quality Engineering Intern III (Summer 2027) Endicott, NY | Endicott, NY | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc60be1e98d304ea7f05f2) |
@@ -249,7 +259,6 @@
 | **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - Quality Data Analytics | Frisco, TX | Internship | 2026-12-22 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac97225c3a8af9c54a0aca6) |
 | **CACI International Inc** | Quality Assurance Analyst | Alexandria, VA | Entry-level job | 2026-12-22 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b11a8952334ce8f253c0edc) |
 | **MannKind Corporation** | Quality Management Systems Intern | Danbury, CT | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6b2a01d3b389ac6326ad1263) |
-| **Kimball Electronics** | Quality Systems Intern | Indianapolis, Indiana | Internship | 2026-12-22 ~7:18 AM | [Apply](https://jobright.ai/jobs/info/6af24bf162fb9f5fcd896b0b) |
 | **Denali Therapeutics** | Intern, Quality Control (Microbiology) | Salt Lake City, UT | Internship | 2026-12-22 ~7:18 AM | [Apply](https://jobright.ai/jobs/info/6b0e2ddcfdad843b97fdbf7d) |
 | **Verano** | Quality Assurance Specialist | Portsmouth, VA 23701 | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c340ea09435ffa5771470) |
 | **PNC** | Production Quality Analyst - Centralized Funding | Denver, CO | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2af0420f76006e96e0e02c) |
@@ -277,7 +286,6 @@
 | **Tulkoff Foods** | Quality Control Internship OH | Cincinnati, OH | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6b29741db389ac6326acd506) |
 | **OPmobility** | Supplier Quality Intern Job Details / OP Mobility | Austin, TX | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6ae1bb17829a3bada15fe72c) |
 | ↳ | Supplier Quality Intern | Manor, TX | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6b015e84f6ef85c61a50f19a) |
-| **Microchip Technology Inc.** | Engineer I- Equipment (Photo/Metrology) | Colorado Springs, CO | Entry-level job | 2026-12-21 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b295f02095adb9185290e2e) |
 | **BAE Systems** | Supplier Quality Engineer I | Westminster, CO | Entry-level job | 2026-12-21 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b16f281cdbb1ec8fa4a99e0) |
 | **MacLean-Fogg** | Quality Intern - Summer 2027 | Sterling, IL | Internship | 2026-12-21 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6abb07a23db4ca81fc7c5968) |
 | ↳ | Quality Intern - Summer 2027 | Buffalo, NY | Internship | 2026-12-21 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6abb079ebe5f1e9325118736) |
@@ -447,7 +455,6 @@
 | **STERIS** | Quality Engineer | Montgomery, AL | Entry-level job | 2026-12-16 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b062fd90e7eacd1ea646bdb) |
 | **United Felts** | Quality Internship | Martinsville, VA | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b22a7b6665b591caac3aeb7) |
 | **GE Vernova** | GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027 | Charleroi, PA | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6b05a1bc63d280053ef83771) |
-| **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
 | **BAE Systems** | Quality Engineer I | Nashua, NH | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b102be66aaa284d4e1ff03b) |
 | **ThinKom Solutions, Inc.** | Systems Verification & Validation Engineer | Hawthorne, CA | Entry-level job | 2026-12-16 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6ad906f0b0725dc268dd8a23) |
 | **AAK** | Quality Intern | Edison, NJ | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6aa3af5b626f9945308b267e) |
@@ -509,7 +516,6 @@
 | **Clarios** | OE Quality Intern - Florence, SC (Summer 2027) | Florence, SC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b204ea522255db1d5b2aded) |
 | **ABB** | Quality Intern | Hackettstown, NJ | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b205c14e336e7f922a2cb46) |
 | **Martin-Baker America, Inc.** | Quality - Internship | Johnstown, PA | Internship | 2026-12-14 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2054855db7d5b78193bbf4) |
-| **Amperesand** | Quality Engineering Internship Spring 2027 | Reno, NV | Internship | 2026-12-14 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b205d34a3e8a71b2c7e0076) |
 | **Vantage Elevator Solutions** | Associate Quality Engineer | Bronx, NY | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b2055eb999440b862fdbdb1) |
 | **Carolina Beverage Group, LLC** | Quality Assurance Coordinator | Cold Spring, MN | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b2058b0b60c288f0739c8ad) |
 | **Performance Food Group** | Quality Assurance Coord | Augusta, ME | Entry-level job | 2026-12-14 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b2048cfb60c288f0739c23c) |
@@ -569,7 +575,6 @@
 | **Northrop Grumman** | Associate Quality Engineer | Clearfield, UT | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6afc801629e5a8844e658bfd) |
 | ↳ | Associate Quality Engineer | Palmdale, CA | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b1ca3d549b4975ff6bdf9d8) |
 | **Mortenson** | Quality Engineer - BLUvera Manufacturing | Fort Worth, TX | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6aac5f503e3ce93970c7d395) |
-| **Kimball Electronics** | Quality Engineer Intern | Indianapolis, Indiana | Internship | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6af2452862fb9f5fcd896539) |
 | **American Honda Motor Company, Inc.** | Manufacturing Quality Engineer | Anna, OH | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b21946b3313803f2057ee88) |
 | **Airtech Vacuum** | Customer Quality Analyst | Rutherford, NJ | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6ac7188a8ff3fb9b3bc900eb) |
 | **EssilorLuxottica** | Associate Engineer- Quality | Foothill Ranch, CA | Entry-level job | 2026-12-11 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1cc052959ce4f699bfc8e9) |
@@ -720,7 +725,6 @@
 | **Allergan Aesthetics, an AbbVie Company** | 2027 Medical Device & Combination Product Quality Intern | North Chicago, IL | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b185550125a56f8b6ca224f) |
 | **Supernus, Inc.** | Quality Assurance, Operations Associate I | Rockville, MD | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b0ed4e0ee8438c63c015e3a) |
 | **RTX** | Quality Engineer I (Onsite) | Goleta, CA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af343474ac248020e8cf344) |
-| **ASML** | Internship - Supplier Quality Engineer | Wilton, CT | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6afb2d78484fef921e048591) |
 | **Torani (R. Torre & Co.)** | Reliability Engineer | San Leandro, CA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1837302577beec1bc148da) |
 | **GSK** | Spring Co-op/Quality Control Systems | Marietta, PA | Internship | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1836c96e492f1d10aa6db1) |
 | **Vishay Intertechnology, Inc.** | Quality Engineering Intern | Yankton, SD | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6afb316a317abe715a2619ac) |
@@ -923,7 +927,6 @@
 | ↳ | Quality Engineering Intern | Chaska, MN | Internship | 2026-12-02 ~10:23 AM | [Apply](https://jobright.ai/jobs/info/6af6284e323c531f31e3082b) |
 | **Continental** | Customer Quality Specialist I | Winchester, VA | Entry-level job | 2026-12-02 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b10073f2359c0f0a54e7e18) |
 | **Zurn Elkay Water Solutions** | Manufacturing Quality Intern | Freeport, IL | Internship | 2026-12-02 ~7:29 AM | [Apply](https://jobright.ai/jobs/info/6af3bac080020ca3a8978afe) |
-| **SpaceX** | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **Medtronic** | Quality Engineer I - CST - Memphis, TN (Onsite) | Memphis, TN | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b10a03221c4a2a667e92e9e) |
 | **Johnson & Johnson** | Manufacturing Quality Engineer I | Danvers, MA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11faac085aa0770a931830) |
 | **Centene Corporation** | Quality Assurance (QA) Undergraduate Summer Intern | Missouri | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f3cd331395938f8c3f60b) |
@@ -1503,6 +1506,3 @@
 | ↳ | Material Quality Engineering Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5fd7f654b2a9424cf6a86) |
 | **The Toro Company** | Quality Engineer Intern - Ditch Witch | Perry, OK | Internship | 2026-11-05 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6ab17b8ef9692ca98b049ec5) |
 | **Tesla** | Cabin Validation Engineer, Supplier Industrialization | Fremont, CA | Entry-level job | 2026-11-05 ~4:49 AM | [Apply](https://jobright.ai/jobs/info/6aec3e838d18f1312e9272e2) |
-| **Wells Fargo** | Workflow & Quality Assurance Associate | Charlotte, NC | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aed1b42a2661405dc2c9274) |
-| **Volunteers of America Los Angeles** | Quality Assurance Reviewer | Los Angeles, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6af0ffcb7bf8e8b9eaf842e2) |
-| **Raytheon** | Metrology Database Support Engineer | Tucson, AZ | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee7bd95c81f621d3116dc4) |

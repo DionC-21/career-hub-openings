@@ -8,6 +8,13 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Associate, Integration & Test Engineering | Wilmington, MA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afdb6d0f170d82b3966d5a2) |
+| **Moog Inc.** | Intern, Electrical Engineering | Buffalo, NY | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e64a7705faf5cbe8bbd1) |
+| **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
+| ↳ | Mechanical Engineer, Flight Termination System (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a3b029ddbedbf5680c72575) |
+| ↳ | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
+| ↳ | Mechanical Design Engineer (Starship Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aff50e91c42ea8f6b9ff5de) |
+| ↳ | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **BAE Systems** | Quality Engineering Intern III (Summer 2027) Endicott, NY | Endicott, NY | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc60be1e98d304ea7f05f2) |
 | ↳ | Program Quality Engineering Intern III (Summer 2027), San Diego, CA | San Diego, CA | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc55cc29e5a8844e657ac1) |
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
@@ -399,7 +406,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | 2027 Early Career Electrical Engineer | Atlanta, GA | Entry-level job | 2026-12-23 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a51dfcb57513b72e0c69471) |
 | **Howmet Aerospace** | Interns - Process Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI | Internship | 2026-12-23 ~9:50 AM | [Apply](https://jobright.ai/jobs/info/6abbbd1ba9a644f965687c60) |
 | **GE Aerospace** | Design Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | Internship | 2026-12-23 ~9:50 AM | [Apply](https://jobright.ai/jobs/info/6af3dbc3ebe39ae3299d9083) |
-| **L3Harris Technologies** | Associate, Integration & Test Engineering | Wilmington, MA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b140b3794d171c12f0e3c77) |
 | **RTX** | 2027 Summer-Fall Co-op - Systems Engineering (Onsite) | Cedar Rapids, IA | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6ab9de5539fd8792cb741186) |
 | ↳ | Electrical Engineer 1 - (RCP Hardware) (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af25b7262fb9f5fcd89727f) |
 | **United Launch Alliance (ULA)** | Manufacturing Engineer 1 | Pueblo, CO | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b05be7e0a025d0ca4ff4f07) |
@@ -707,7 +713,6 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics** | Mechanical Engineer - Intern | Scottsdale, AZ | Internship | 2026-12-16 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6b22bcc493b485be543400da) |
 | **Boeing** | Database Engineer - Entry Level | Annapolis Junction, MD | Entry-level job | 2026-12-16 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ae8f98afb2cd420ace6ae0f) |
 | **Howmet Aerospace** | Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI | Internship | 2026-12-16 ~12:20 PM | [Apply](https://jobright.ai/jobs/info/6ace34c64f3229123da3aaf1) |
-| **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
 | **BAE Systems** | Quality Engineer I | Nashua, NH | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b102be66aaa284d4e1ff03b) |
 | **Honeywell Aerospace** | Semiconductor Engineering Intern - Summer 2027 | United States | Internship | 2026-12-16 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6a921afd8e59685453379072) |
 | ↳ | Semiconductor Engineering Intern - Summer 2027 (U.S. Person Required) | United States | Internship | 2026-12-16 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6afda96d806cd61967ea4b6e) |
@@ -772,7 +777,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Mechanical Engineering Intern - Summer 2027 (U.S. Person Required) | United States | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6afda96c806cd61967ea4b6c) |
 | ↳ | Electrical Engineering - Summer 2027 Intern (U.S. Person Required) | United States | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6afda96bcc8c7a4631ddf2ad) |
 | ↳ | Puerto Rico - Electrical Engineering - Summer 2027 Intern (U.S. Citizen Required) | Moca, PR | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6a95facd4c22023a07937402) |
-| **Moog Inc.** | Intern, Electrical Engineering | Buffalo, NY | Internship | 2026-12-15 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6b208e140f54700d3388fc71) |
 | **Cirrus Logic** | Graduate Product Test Engineer | Edinburgh, UK | Entry-level job | 2026-12-15 6:11 AM | [Apply](https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply) |
 | **United Launch Alliance (ULA)** | Mechanical Engineer 1 | Centennial, CO | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6afc8b377df9c4ceafebaf7b) |
 | **The Aerospace Corporation** | Sensor Modeling and Simulation Engineer Intern | Chantilly, VA | Internship | 2026-12-15 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
@@ -1172,12 +1176,9 @@ The title of these roles does not name the field, so read the posting before you
 | **Boeing** | Entry-Level Electrical Engineer | Huntsville, AL | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b106a080e58d1ef57a42a16) |
 | **Anduril Industries** | Winter 2027 Business Operations Engineer Co-op | Ashville, OH | Internship | 2026-12-03 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6ad92c2554bbabbab070d72c) |
 | **Zipline** | Supplier Industrialization Engineering Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-12-03 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6a84816cd34f700f87fb9027) |
-| **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
-| ↳ | Mechanical Engineer, Flight Termination System (Starship) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a3b029ddbedbf5680c72575) |
-| ↳ | Build Reliability Engineer (Falcon/Dragon) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a8dff9c581f2d7bfdfea711) |
+| **SpaceX** | Build Reliability Engineer (Falcon/Dragon) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a8dff9c581f2d7bfdfea711) |
 | ↳ | Hardware Reliability Engineer (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6abd2a3d372c01f6cd71e993) |
 | ↳ | Electrical Engineer, Hardware Reliability (Build Reliability) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ad7b168e4b94611ab847b7b) |
-| ↳ | Mechanical Design Engineer (Starship Components) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aff50e91c42ea8f6b9ff5de) |
 | **Raytheon** | 2027 Summer/Fall Co-Op - Systems Engineer - AVI MIL FMS/DAS (Onsite) | Cedar Rapids, IA | Internship | 2026-12-03 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ab3239a8254c44790e5945c) |
 | ↳ | Systems Engineering Co-op (Summer/Fall 2027) - Onsite | Cedar Rapids, IA | Internship | 2026-12-03 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ab2eb111e4847ddae91709f) |
 | **RTX** | 2027 Systems Engineer Intern (Onsite) - Mission Sensor Manager | Cedar Rapids, IA | Internship | 2026-12-03 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6abc8f5c73339662c772450e) |
@@ -1289,7 +1290,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Leonardo DRS** | Manufacturing Engineering Intern / Summer 2027 | Menomonee Falls, WI | Internship | 2026-12-02 ~5:10 AM | [Apply](https://jobright.ai/jobs/info/6b0fd5652359c0f0a54e758f) |
 | **United Launch Alliance (ULA)** | Human Spaceflight Integration Systems Engineer 1 | Centennial, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11d73c085aa0770a92fd4d) |
 | ↳ | Human Spaceflight Integration Systems Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b13ce85de6c72603b51337b) |
-| **SpaceX** | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **Shield AI** | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Internship | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
 | **Northrop Grumman** | 2027 Environmental Health and Safety Engineer Intern - Charlottesville VA | Charlottesville, VA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11025ea82eed946e876b85) |
 | ↳ | 2027 Network Engineer Intern | Falls Church, VA | Internship | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f8b67a82a4233599bc231) |

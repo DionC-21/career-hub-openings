@@ -70,8 +70,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Hugging Face |  | [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Free | Computer science, Computer | Final project scored on a benchmark |
 | Hugging Face |  | [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/unit0/introduction) | Free | Computer science, Computer | Pass 80% of the assignments for the certificate |
 | Hugging Face |  | [Model Context Protocol Course](https://huggingface.co/learn/mcp-course/unit0/introduction) | Free | Computer science, Computer | Connecting models to tools |
-| IBM | 340 | [IBM Z Xplore Concepts badge](https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts) | Free | Computer science, Computer | Mainframe skills |
-| IBM | 340 | [SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | Free | Computer science, Computer, Industrial | IBM digital credentials; pick the course in the catalog |
+| IBM | 341 | [IBM Z Xplore Concepts badge](https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts) | Free | Computer science, Computer | Mainframe skills |
+| IBM | 341 | [SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | Free | Computer science, Computer, Industrial | IBM digital credentials; pick the course in the catalog |
 | Illumina | 4 | [Illumina training](https://www.illumina.com/services/training.html) | Free self-paced courses | Biomedical | DNA sequencing |
 | Infineon |  | [Infineon Academy](https://training.infineon.com/) | Free account | Electrical, Computer | More than 2,000 courses on power, sensors and microcontrollers |
 | Johnson & Johnson | 25 | [Robotics and Controls job simulation](https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc) | Free, 3-4 hours | Biomedical, Mechanical, Electrical, Computer | Robotics and control tasks from J&J |
@@ -90,7 +90,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | MathWorks | 0 | [Simulink Onramp](https://matlabacademy.mathworks.com/details/simulink-onramp/simulink) | Free | Aerospace, Mechanical, Electrical, Computer, Biomedical | Certificate on completion, no exam |
 | MathWorks | 0 | [Wireless Communications Onramp](https://matlabacademy.mathworks.com/details/wireless-communications-onramp/wireless) | Free | Electrical, Computer | Digital communication links |
 | Microchip |  | [Microchip University](https://techtrain.microchip.com/mu) | Free | Electrical, Computer | Embedded control, motor control and power supply classes |
-| Microsoft | 164 | [Applied Skills credentials](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Free | Computer science, Computer | Lab-based assessments |
+| Microsoft | 165 | [Applied Skills credentials](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Free | Computer science, Computer | Lab-based assessments |
 | MongoDB | 2 | [Associate Developer certification for students](https://www.mongodb.com/students) | Free for students | Computer science, Computer | Through the GitHub Student Developer Pack, after a learning path |
 | Neo4j |  | [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/) | Free exam | Computer science | Graph databases |
 | New Relic | 1 | [New Relic Verified Foundation](https://learn.newrelic.com/page/new-relic-verified-foundation-nvf) | Free exam | Computer science | Monitoring and observability |

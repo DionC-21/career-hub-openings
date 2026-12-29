@@ -726,7 +726,7 @@
 | **Arcadis** | Transportation Planning Intern | Irvine, CA | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a42c2a21cc9cc2b12fecbee) |
 | **Langan Engineering & Environmental Services** | Traffic Engineering Intern / Co-op - Fall 2026 | Pittsburgh, PA | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/699e3658ce78e77b4fe349ca) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
-| **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
+| **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d545c1366bb95ba5543a56) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Hudson, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d55431e63cea7a8b660617) |
 | **Michael Baker International** | Civil Intern, Surface Transportation | Columbia, SC | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/68bb420b8043103d4f2273ca) |

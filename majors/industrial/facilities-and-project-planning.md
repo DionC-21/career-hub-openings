@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-82 postings from the last 90 days, newest first. Updated 2026-12-29.
+84 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Project Controls Intern - Professional Services (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e22e7705faf5cbe8b9b6) |
+| ↳ | Project Controls Intern - Professional Services (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20c29124bfbce9bb70e) |
 | **SpaceX** | Material Flow Engineer | Hawthorne, CA | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6aa8a7d9f5332f8b86243cf7) |
 | **Burns & McDonnell** | Project Controls Intern - Construction (Wallingford) | Wallingford, CT | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b2fc722253dbcd7bb022f8c) |
 | **PerkinElmer** | Project Controls & Scheduling Engineers & Leads - Project Farma | Raleigh, NC | Entry-level job | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6abc3f813217d1d13329e04f) |

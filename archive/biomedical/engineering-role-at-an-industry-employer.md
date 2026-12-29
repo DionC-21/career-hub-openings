@@ -327,5 +327,5 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
 | **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
 | **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
+| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
 | **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |

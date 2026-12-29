@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-578 postings from the last 90 days, newest first. Updated 2026-12-29.
+580 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LaBella Associates** | Junior Plumbing Engineer | Elmira, NY | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954d) |
+| **Sargent & Lundy** | HVAC Engineer 1 (Entry-Level) - Project Services | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e139cf95b79b8de63c9e) |
+| **Consulting Engineering Services (CES)** | Mechanical Engineer in MEP | Norwood, MA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33dcba8c97ce6de2976ad2) |
 | **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1696099f42096f7bd8dfc7) |
 | **Alliance Group Services, LLC** | HVAC Designer | Rochester, NY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b33aeac7705faf5cbe8ad56) |
 | **Arup** | Plumbing Engineering Intern (Summer 2027) | Newark, NJ | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44c317abe715a25f9ae) |
@@ -190,7 +193,6 @@
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Boise, ID | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6aa43dd1422289703bd65ca1) |
 | **Anduril Industries** | Thermal Engineer, Hypersonic Air Vehicles | Costa Mesa, CA | Entry-level job | 2026-12-07 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a8a08ac25fc4e7ae3db42f8) |
 | **LaBella Associates** | Junior Plumbing Engineer | Ithaca, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954c) |
-| ↳ | Junior Plumbing Engineer | Elmira, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954d) |
 | **Tesla** | Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027) | Palo Alto, CA | Internship | 2026-12-06 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b1609729f42096f7bd8c403) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6afd1a40d96a0d1196c72f7f) |
 | **Vertiv** | Mechanical/Thermal Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6a85ed2a2f4f0014cae26fec) |

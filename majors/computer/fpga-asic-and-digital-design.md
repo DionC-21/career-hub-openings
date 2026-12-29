@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-668 postings from the last 90 days, newest first. Updated 2026-12-29.
+669 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | DFT Engineer (Silicon Engineering) | Palo Alto, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33ebd4266ae79a6dd81558) |
 | **Murata Americas** | Analog Mixed-Signal ASIC Automation/Characterization Intern | Austin, TX | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors) |
 | **Infineon Technologies** | Graduate Digital Design Engineer | San Jose, CA | Entry-level job | 2026-12-28 2:47 PM | [Apply](https://infineon.eightfold.ai/careers/job/563808972366947) |
 | **RTX** | FPGA Electrical Engineer I - Onsite | Fort Wayne, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6adbc794c5c64fa3d9cb1257) |

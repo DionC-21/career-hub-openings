@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-396 postings from 90 to 180 days ago. Many of these have closed.
+395 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -169,7 +169,6 @@
 | ↳ | Software Engineer (Embedded Systems) | Danville, IL | Entry-level job | 2026-09-01 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a631e11426d415f66361b64) |
 | **Vermeer** | Embedded Software Engineer Intern | Pella, IA | Internship | 2026-09-01 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) |
 | ↳ | Embedded Software Engineer 1 - Engineering Development Program | Pella, IA | Entry-level job | 2026-09-01 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Plant-7--West-Segment-Office/Engineer-I---Embedded-Software-Engineer--Engineering-Development-Program-2027-_REQ-22180) |
-| **CACI** | Embedded Software Engineer Co-op | Danbury, CT | Internship | 2026-09-01 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368) |
 | **Boeing** | Software Engineer–Embedded 1 | Manassas, VA | Entry-level job | 2026-09-01 | [Apply](https://jobright.ai/jobs/info/6a999dda90a313642c6517bf) |
 | **Zoox** | Embedded Software Engineer - Drive Systems | Foster City, CA | Entry-level job | 2026-08-31 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a95eabb3843db01599084aa) |
 | **SJE Inc.** | Hardware Firmware Engineer | Detroit Lakes, MN | Entry-level job | 2026-08-31 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a95f1aef28891320e85f36f) |

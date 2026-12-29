@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
 | **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
 | **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
 | **SpaceX** | Materials Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3300e72b2cc6cccfe7f370) |
@@ -70,7 +71,6 @@
 | **StructaLink Group** | Material Engineering Intern Role | Sidney, OH | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b2483e4e1324869aea00739) |
 | **Precision Castparts** | Metallurgy Intern | South Gate, CA | Internship | 2026-12-17 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6b24709b155d4348d2e2efae) |
 | **Moog Inc.** | Intern, Development & Additive Manufacturing - FastWorks | Buffalo, NY | Internship | 2026-12-17 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b245bc379cb96bfd8bf284e) |
-| **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
 | **Baker Hughes** | Engineer, Metallurgical and Materials | Boulder, CO | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b24318079cb96bfd8bf1301) |
 | **MANTECH** | Corrosion Analyst | Portsmouth, VA | Entry-level job | 2026-12-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20a732e8907145b65b7b4c) |
 | **Carpenter Technology Corporation** | Metallurgy Intern | Reading, PA | Internship | 2026-12-17 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6b0488bfa72582cade08e873) |

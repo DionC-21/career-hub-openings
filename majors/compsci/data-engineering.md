@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Amazon** | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, TN | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b334ecdc9f6180057495c47) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b33aa9b8c97ce6de2975f40) |
 | **Google** | Data Engineer, Users and Products Engineering | Boulder, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338bc4cf95b79b8de62b63) |
@@ -152,7 +153,6 @@
 | **Verkada** | Software Engineer - Data Platform | San Mateo, CA | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a7645caa26ccc369f8348f3) |
 | **Federal Home Loan Bank of Indianapolis (FHLBI)** | Data Platform Engineer Intern | Indianapolis, IN | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b04b92d2d88b678f11790db) |
 | **Naval Nuclear Laboratory (FMP)** | Associate Data Engineer | Niskayuna, NY | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b1a22b5857c8513ea4d3af8) |
-| **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **CoW DAO** | Software/Data Engineer | Remote in Portugal; Remote in Germany; Remote in UK; Remote in Italy | Entry-level job | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true) |
 | **OpenAI** | Data Engineer, Capacity Analysis & Tooling | San Francisco; United States | Entry-level job | 2026-12-14 9:09 PM | [Apply](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) |
 | **Pekin Insurance** | Data Engineer 1 | Pekin, IL | Entry-level job | 2026-12-14 6:54 PM | [Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a) |

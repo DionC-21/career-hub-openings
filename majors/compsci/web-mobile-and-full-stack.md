@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-980 postings from the last 90 days, newest first. Updated 2026-12-29.
+981 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Current** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a5fde616e0c3c7c7d3d9a52) |
+| **SpaceX** | Full Stack Engineer, Employee Experience | Palo Alto, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a93cbf73603630099199105) |
+| ↳ | Full Stack Software Engineer, Internal Platforms | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303) |
+| **Kuikco** | English Android Rater - United States (Remote) | United States | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e893cf95b79b8de64042) |
+| **Hidden Level** | Full Stack Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b13d8b877e3753873e1fcdd) |
 | **BNY** | Associate, Full-Stack Engineer | New York, NY | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b33c0e1266ae79a6dd807db) |
 | **iCapital** | Python Engineer and Developer - Associate | Stamford, CT | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a88c600d34f700f87fca7d2) |
 | **Venmo** | Software Engineer - Android | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727) |
@@ -100,7 +105,6 @@
 | **Intuit** | SWE 1 Mobile Developer (Native iOS) | Mountain View, CA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b0f3115f9455b0083abfa49) |
 | **Torentify** | Front-End Developer - WFH | Myrtle Point, OR | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2cec9f7dc005e5d7573dd7) |
 | **T-Rex Solutions, LLC** | Junior Java Developer | Washington, DC | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2d978dc470f06583e49661) |
-| **Hidden Level** | Full Stack Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2d23ce236dc79e96dedcbc) |
 | **Kivo Health** | Full-stack Engineer | Seattle, Washington | Entry-level job | 2026-12-22 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b2afe08fa9450e2fd07dc4a) |
 | **Polaris Wireless** | Full-Stack Software Engineering Internship | Santa Clara, CA | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2af8212c400b47be4a4a45) |
 | **Netrolynx AI** | Backend Developer - Intern | United States | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2afa1d2c400b47be4a4b79) |
@@ -223,7 +227,6 @@
 | ↳ | Full Stack Software Engineer (All Levels) | Annapolis Junction, MD | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2333f6d650a1260a42ba73) |
 | **Brooklyn Public Library** | Web Applications Intern - Web Applications | Brooklyn, NY | Internship | 2026-12-15 | [Apply](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438) |
 | **Robinhood** | Android Engineer, Crypto Core Trading | Menlo Park, CA | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b207f4ccc9b43b09beb5d95) |
-| **Current** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6a5fde616e0c3c7c7d3d9a52) |
 | **Foot Locker** | Technology, IOS Mobile Engineering - Intern | New York, NY | Internship | 2026-12-14 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b20562acc9b43b09beb5012) |
 | **Versar Global Solutions** | Software Developer (Full Stack) | Washington, DC | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b2047f3a3e8a71b2c7df806) |
 | **WG Business Enterprises, LLC** | Back-End WordPress Development Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2033a5e336e7f922a2bc7f) |
@@ -341,11 +344,9 @@
 | **TikTok** | Backend Software Engineer Graduate (TikTok - Privacy and Security - Product) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-03 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6a750bd537da8525e8cdc15f) |
 | **Empowerly** | Full Stack Software Engineer | United States | Entry-level job | 2026-12-03 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b10a5c721c4a2a667e932aa) |
 | **SpaceX** | Full Stack Software Engineer, Manufacturing Systems | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a7d1c637c52154b59f5dfeb) |
-| ↳ | Full Stack Engineer, Employee Experience | Palo Alto, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a93cbf73603630099199105) |
 | ↳ | Full Stack Software Engineer, Developer Systems | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a93c868c12c90443efccb0e) |
 | ↳ | Full Stack Engineer, Flight Software | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a970608d13b4819f39de986) |
 | ↳ | Full Stack Software Engineer | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a9b9322fe45b8490f608970) |
-| ↳ | Full Stack Software Engineer, Internal Platforms | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303) |
 | **TikTok** | Frontend Software Engineer Intern (Ads Measurement Signal and Privacy) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6a701a40f5953013637f727c) |
 | **TRG** | Full Stack Application Developer Intern (Winter/Spring) | Dallas, TX | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6b112f2921c4a2a667e95d4d) |
 | **ByteDance** | Frontend Software Engineer, Content E-commerce (Multiple Positions) | Seattle, WA | Entry-level job | 2026-12-03 ~4:38 AM | [Apply](https://jobright.ai/jobs/info/6b112b72a82eed946e877374) |

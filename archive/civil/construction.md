@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,376 postings from 90 to 180 days ago. Many of these have closed.
+1,377 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MG2 Design** | Rail Construction Engineer | Buffalo, NY | Entry-level job | 2026-10-21 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ad934fae4b94611ab8542da) |
 | **WW Clyde** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91b1b54bbabbab070ca3a) |
 | **TMG Construction Corporation** | Construction Intern | Leesburg, VA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad90700950ef68d5184cf04) |
 | **Sunpro Corporation** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91a9db0725dc268dd9c37) |
@@ -353,8 +354,8 @@
 | **Jacobs** | Entry Level Construction Project Engineer | St. Louis, MO 63102 | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc3c6d92b2612ef0f8dc46) |
 | **AECOM Hunt** | Construction Intern – AECOM Hunt | Chicago, IL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb2031ee0b348be729dc8c) |
 | **Gilbane Building** | Field Engineer I- Commercial Construction | Glen Oaks, New York | Entry-level job | 2026-09-27 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6ab9c5fc3a2ec87116e28c72) |
-| **Mortenson** | Quality Engineer I - Data Center Construction | TBD, Pampa, TX, 79065, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2a2706d3ec8317fe1420da) |
-| ↳ | Quality Engineer I - Data Center Construction | Pampa, TX, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a3baddf982bb239f812d09c) |
+| **Mortenson** | Quality Engineer I - Data Center Construction | Pampa, TX, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a3baddf982bb239f812d09c) |
+| ↳ | Quality Engineer I - Data Center Construction | TBD, Pampa, TX, 79065, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2a2706d3ec8317fe1420da) |
 | ↳ | Quality Engineer I - Data Center Construction | Pampa, Texas | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a635f915c7e2d715ebabb65) |
 | **HNTB** | Construction Management Intern- Summer 2027 | Salt Lake City, UT | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab97d1cd7fde2c08ec8e170) |
 | **Gilbane Building** | Field Engineer I- Commercial Construction | New York, NY | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9e42039fd8792cb7416ab) |
@@ -1203,8 +1204,8 @@
 | **BlueLine Property Management Company** | Construction Field Engineer | Missoula, MT | Entry-level job | 2026-07-23 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a620c59f3a0803d5a4341f2) |
 | **Flatiron Construction** | Preconstruction Intern | San Diego, CA | Internship | 2026-07-23 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a61f3c5d51f6101c8fbe391) |
 | **Kittle Property Group** | Construction Intern (Fall 2026 Semester) | San Antonio, TX | Internship | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a62ca19426d415f66360742) |
-| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Anchorage, AK | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a0dd12083d7144289812b91) |
-| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Honolulu, HI | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/69f1419fb27fee43e8cd828d) |
+| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Honolulu, HI | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/69f1419fb27fee43e8cd828d) |
+| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Anchorage, AK | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a0dd12083d7144289812b91) |
 | **JH Kelly, LLC** | Field Engineer - Mechanical Construction | Boise, ID | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a686b6bc1787161d14447e7) |
 | **Walbridge** | Construction Intern - Summer 2027 | Rhode Island | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a61392111edf44d7915f8bc) |
 | ↳ | Construction Intern - Summer 2027 | Vermont | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a6139207196365a6f0098dc) |

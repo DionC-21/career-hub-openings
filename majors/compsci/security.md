@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Snorkel AI** | Research Internship — Open Benchmarks Red Team | San Francisco, CA | Research | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b0e242e3b4fc075c775cfb1) |
+| **Sargent & Lundy** | Cyber Security Intern (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2078a2fac6e2201b9c8) |
+| ↳ | Instrumentation & Controls Cyber Security Engineer 1 - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e1ea8a2fac6e2201b9b6) |
 | **Zotec Partners** | Information Security Intern - Summer 2027 | Carmel, IN | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33c1d58c97ce6de29763b4) |
 | **Proterra** | Cybersecurity Intern | Greer, SC | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b16c7261b008128d0cd267f) |
 | **Performance Contracting, Inc. (PCI)** | IT Security Intern | Lenexa, KS | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6afb9351c96cba79575c0740) |
@@ -139,7 +142,6 @@
 | **Zotec Partners** | Information Security Intern | Carmel, IN | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b1829fd75229156218a196b) |
 | **Savannah River National Laboratory** | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aaeae2c400b47be4a22d9) |
 | **MDW Associates, LLC** | Junior IT Security Project Analyst | Quantico, VA | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2aa7c690afa188b0bcd2c3) |
-| **Snorkel AI** | Research Internship — Open Benchmarks Red Team | San Francisco, CA | Research | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b0e242e3b4fc075c775cfb1) |
 | **Signet Jewelers** | Information Security Intern | Akron, OH | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b2558ed095adb9185284153) |
 | **Flexcar** | Operator, Flexcar Global Security Operations Center | Marietta, GA | Entry-level job | 2026-12-22 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a888e0ca95bbbff87b4f4) |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Internship | 2026-12-22 ~7:18 AM | [Apply](https://jobright.ai/jobs/info/6b0e7f5a7e6652edfa94aa0c) |
@@ -1504,5 +1506,3 @@
 | **Grant Thornton Isle of Man** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5e508ff3fb9b3bc703b8) |
 | **Grant Thornton Ireland** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd62984ac55253f5d5d217) |
 | **Grant Thornton (US)** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd57a84ac55253f5d5ce39) |
-| **CACI International Inc** | Junior Cyber Software Engineer | Aberdeen, MD | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a3dd2a93d5a97eb9a80) |
-| **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |

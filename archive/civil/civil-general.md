@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,440 postings from 90 to 180 days ago. Many of these have closed.
+1,442 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Virgina Dept Of Transporation** | 99066 - EDGE Civil Engineering | Salem, VA | Entry-level job | 2026-11-02 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad8bf38950ef68d51849d88) |
+| **United Grid Solutions** | Engineer I - Civil | Greenwood Village, CO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6aeaa97ffc85f3a3943352bb) |
+| **HBK Engineering, LLC** | Associate Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-11-01 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aca85bb002e496d4beec2eb) |
 | **Texas Water Utilities** | Civil Engineering Designer | Covina, CA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae930e4fb2cd420ace6cce1) |
 | **Kimley-Horn** | Civil Engineering Analyst - Subsurface Utilities Engineering | Greenwood Village, CO | Entry-level job | 2026-10-31 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ac96b29c3a8af9c54a0aae9) |
 | **Jacobs** | Entry Level Civil Engineer - FED/DFW | Dallas, TX | Entry-level job | 2026-10-31 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ac90956c3a8af9c54a08bcd) |
@@ -1438,11 +1441,10 @@
 | **HBK Engineering, LLC** | Graduate Engineer - Civil | Oak Brook, IL | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a2adc552cde2824469c36b0) |
 | **Infrastructure Engineering Inc.** | Civil Engineer I | Houston, TX | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46ceb4971cd25b06f9043f) |
 | **City of Hoover** | Junior Civil Engineer | Hoover, AL, US | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a456388971cd25b06f88b4c) |
-| **Mott MacDonald** | Graduate Civil Engineer - 2026 | Seattle, WA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2a2dd8495d985b99427962) |
-| **Kimley-Horn** | Civil Engineering Analyst | Santa Clarita, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2aaf9bc07d4b6ae1c46be4) |
-| **HBK Engineering, LLC** | Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2af45dd3ec8317fe14617c) |
-| **Jacobs** | Entry-level Traffic/ Civil Engineer | Reston, VA | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4697314f64ba41dcb540f0) |
-| **Simpson Gumpertz & Heger (SGH)** | Internship, Civil Engineering Fall 2026 | Waltham, MA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69b86e5b3b74eb1e2c863bf9) |
+| **Mott MacDonald** | Graduate Civil Engineer - 2026 | Seattle, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a2dd8495d985b99427962) |
+| **Kimley-Horn** | Civil Engineering Analyst | Santa Clarita, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2aaf9bc07d4b6ae1c46be4) |
+| **Jacobs** | Entry-level Traffic/ Civil Engineer | Reston, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4697314f64ba41dcb540f0) |
+| **HBK Engineering, LLC** | Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2af45dd3ec8317fe14617c) |
 | **Core States Group** | Civil Engineering Designer | Roseville, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d5c2dbe63cea7a8b6644a2) |
 | **City of Dallas** | Engineer Assistant I- Planning and Development- Fire Protection (Civil Service) | 320 EASTJEFFERSON, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466b2a0dd56c76cc2f94e6) |
 | **Burns & McDonnell** | Assistant Civil Engineer - Transmission (Wallingford or Portland, ME) | Wallingford, Connecticut | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b24971cd25b06f8d744) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **Lockheed Martin** | Manufacturing / Process Engineer (Missile Assembly) - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac7f5570e573df8adc75483) |
 | ↳ | Manufacturing Process Engineer Weekend Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d2d53313803f205816b9) |
@@ -75,7 +76,6 @@
 | **Lockheed Martin** | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
 | ↳ | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 ~5:10 PM | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
 | ↳ | sUAS/Drone Software Engineer Asc - Early Career | San Luis Obispo, CA | Entry-level job | 2026-11-13 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ae4b853c3139b475b5b51f8) |
-| ↳ | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-11-13 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | **Shrewsberry & Associates** | Intern - Aviation Engineering | Denver, CO | Internship | 2026-11-10 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6af3854710c7aed77861b5d2) |
 | **Skywest Airlines of USA** | Aircraft Heavy Maintenance Parts Coordinator - JAX | Jacksonville, FL | Entry-level job | 2026-11-10 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6af39f73f6053e296fc7ebf5) |
 | **Center for Strategic and International Studies (CSIS)** | Spring Intern, Missile Defense Project | Washington, D.C. | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ae0eea467c31ab34899ea79) |

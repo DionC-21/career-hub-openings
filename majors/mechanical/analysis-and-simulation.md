@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-175 postings from the last 90 days, newest first. Updated 2026-12-29.
+176 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Piping Stress Engineering Intern - Nuclear (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20a8a2fac6e2201b9ce) |
+| ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chattanooga, TN | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345e54bbabbab06f55b5) |
+| ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345a3dc655658d8e335a) |
+| ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear | Wilmington, DE | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6adf502b065c4e77efaf6765) |
 | **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
@@ -60,9 +64,6 @@
 | **United Launch Alliance (ULA)** | Structural Dynamics Engineer 1 | Centennial, CO | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6b0c56a14f5bb7ef3fe18538) |
 | **Janicki** | Stress Analyst | Sedro-Woolley, WA | Entry-level job | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c98ad75a7562d0085d93d) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Oakland, CA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c597749b4975ff6bde57f) |
-| **Sargent & Lundy** | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chattanooga, TN | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6ad6345e54bbabbab06f55b5) |
-| ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chicago, IL | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6ad6345a3dc655658d8e335a) |
-| ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear | Wilmington, DE | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6adf502b065c4e77efaf6765) |
 | **Kimley-Horn** | Structural Analyst | Seattle, WA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6af21f960cb834dad9323ec2) |
 | **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Noise Control Engineering, LLC** | Entry Level Marine Sound & Vibration/Acoustical Engineer | Billerica, MA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b171717cdbb1ec8fa4ab6a2) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-771 postings from the last 90 days, newest first. Updated 2026-12-29.
+772 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Avionics Test Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7dfd0419ce4e6e9d9308d7) |
+| ↳ | Avionics Test Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aac36e695c707f49dff032b) |
+| **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
+| **Relativity Space** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33d5947705faf5cbe8b57c) |
 | **ASML** | Internship - Electronics Development | Wilton, CT | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b12fe9c1d0a5ca530b3f8b3) |
 | **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
 | **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
@@ -262,7 +266,6 @@
 | ↳ | Hardware Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1710b0de7588c096caf44b) |
 | **Austin Sensing Company** | Printed Circuit Board (PCB) Engineering Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1712e10e5f00f17d06ad1c) |
 | **Lockheed Martin** | Hardware Engineering Intern | Uniondale, NY | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f46fbacfefb9f725a9a7) |
-| **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
 | **Analog Devices** | PCB Design Co-op | Chelmsford, MA; Elizabeth, NJ | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | **Vast** | Electrical Engineer - Crew Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a95af51cabc9f6703e192b9) |
 | ↳ | Electrical Design Engineer, Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a3f12f878237a036d5e66ef) |
@@ -286,8 +289,6 @@
 | **Plexus** | Hardware Engineer Intern | Bathgate, UK | Internship | 2026-12-04 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837) |
 | **ASML** | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Internship | 2026-12-04 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |
 | **OpenAI** | Hardware Design Engineer, AI for Chip Design | San Francisco; United States | Entry-level job | 2026-12-03 8:46 PM | [Apply](https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443) |
-| **SpaceX** | Avionics Test Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a7dfd0419ce4e6e9d9308d7) |
-| ↳ | Avionics Test Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aac36e695c707f49dff032b) |
 | **Lockheed Martin** | Circuit Design Engineer Asc- Early Career | Littleton, CO | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b11091a277b2b5c22f4a9ce) |
 | ↳ | Hardware Engineer Asc - Early Career | Hanover, MD | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b10575c2359c0f0a54ea7be) |
 | **SpaceX** | Avionics Manufacturing Engineer (PCBA) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a9b4aae1388387060597aab) |

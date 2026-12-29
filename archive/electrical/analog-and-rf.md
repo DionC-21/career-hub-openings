@@ -361,4 +361,4 @@
 | **NVIDIA** | Signal and Power Integrity Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d8) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c47a0d3ec94183f4bc1da) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |
+| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |

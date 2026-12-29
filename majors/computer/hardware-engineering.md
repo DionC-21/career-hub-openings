@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-851 postings from the last 90 days, newest first. Updated 2026-12-29.
+854 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics** | PC Board Designer | Poway, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b217cf6f16ddea9fb4bf62d) |
+| **SiMa.ai** | Engineer, Hardware Design (AI2573) | San Jose, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33dad129124bfbce9bb46d) |
+| **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
 | **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
 | **SPX Technologies** | Intern, Hardware / Systems Engineer | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b119c5d2334ce8f253bf60b) |
 | **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
@@ -20,6 +23,7 @@
 | **Supermicro** | Hardware Design Engineer | San Jose, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6afcf856e0cdcfc91143196f) |
 | **Astranis Space Technologies** | Electrical Engineer- SDR Hardware | San Francisco, CA | Entry-level job | 2026-12-28 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6ae527d177c09cb3bd4b235e) |
 | **Yazaki North America** | Intern, Electric Engineer, Electronic Hardware | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0de085c5b0bc482623f841) |
+| **SIMA** | Engineer, Hardware Design (AI2573) | San Jose, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33fc1f8c97ce6de297786f) |
 | **BAE Systems** | Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid) | Nashua, NH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Verification | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a3d2c2b1d2eebe1354f) |
 | **Microsoft** | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | Research | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b314a4fa1c613142a3b5212) |
@@ -306,7 +310,6 @@
 | ↳ | Hardware Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1710b0de7588c096caf44b) |
 | **Austin Sensing Company** | Printed Circuit Board (PCB) Engineering Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1712e10e5f00f17d06ad1c) |
 | **Lockheed Martin** | Hardware Engineering Intern | Uniondale, NY | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f46fbacfefb9f725a9a7) |
-| **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
 | **Analog Devices** | PCB Design Co-op | Chelmsford, MA; Elizabeth, NJ | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | **United Launch Alliance (ULA)** | Electronics Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1a859f33da2cbc90ec17c5) |
 | **MechSpire** | Electronic Engineer Intern | El Segundo, CA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b143611de6c72603b514753) |

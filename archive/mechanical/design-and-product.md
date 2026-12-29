@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,512 postings from 90 to 180 days ago. Many of these have closed.
+1,513 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Mechanical Design Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-10-18 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ad4885fc4290cef14131562) |
+| **InstaLILY AI** | Design Engineer | New York, NY | Entry-level job | 2026-10-18 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a2fb3c1093df201d07ae412) |
 | **Wabash** | Design Engineer Intern - Summer 2027 | New Lisbon, WI | Internship | 2026-10-18 ~8:25 AM | [Apply](https://jobright.ai/jobs/info/6aa8475a2ed333b4ea5ce687) |
 | **Diodes Incorporated** | Design Engineer (New College Graduate), 5195 | Milpitas, CA | Entry-level job | 2026-10-17 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ad41f1825289a0b3bf5c5b9) |
 | **Lockheed Martin** | Mechanical Design Engineer - Level 2 | Grand Prairie, TX | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ad262e783ada13a9da0586b) |
@@ -1513,7 +1515,6 @@
 | **Quaise Energy** | Jr. Mechanical CAD Designer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466f9b8204a812e98c8530) |
 | **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
 | **Moog Inc.** | Associate Product Engineer | Buffalo, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4626473dbab558e29a4a32) |
-| **Marketeq Talent** | AI Product Engineer — Internship | Miami, FL | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46849c0dd56c76cc2f9b3c) |
 | **LG Electronics North America** | Product Development Engineer I | Alpharetta, GA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29ad370c4972328e7e50fc) |
 | **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c1f3d3ec8317fe1402f4) |
 | **ENTRUST Solutions Group** | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |

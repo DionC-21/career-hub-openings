@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-1,005 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,007 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Samsung Semiconductor** | Photo Process Engineer | Taylor, TX | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a88b0dccde3717f9e9b6936) |
+| **Sargent & Lundy** | Process Engineering Intern - Energy & Industrial (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e253266ae79a6dd81150) |
+| ↳ | Process Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e2218a2fac6e2201b9ef) |
+| ↳ | Process Engineer 1 (Entry-Level) - Energy & Industrial | Englewood, CO | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e21bcf95b79b8de63d2f) |
 | **Michael Baker International** | Water/Wastewater Process Design Associate | Moon Township, PA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a6fd458160eda5948e8ccb3) |
 | **Regeneron** | Process Development Associate | Tarrytown, New York | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1b82b333da2cbc90ec82ca) |
 | ↳ | Process Development Associate | Tarrytown, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a7c81cff1146cbfb462c6) |
@@ -131,7 +135,6 @@
 | **Zeno Power** | Process Engineer | Sunol, CA | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b25b2b08adab3bec560b61a) |
 | **Harris Group** | Associate Process Engineer | Thousand Oaks, CA | Entry-level job | 2026-12-18 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b259d04b389ac6326ac254b) |
 | **Corning Incorporated** | MW Process Engineering Intern - Summer 2027 | Glendale, AZ | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b258585095adb9185285bea) |
-| **Samsung Semiconductor** | Photo Process Engineer | Taylor, TX | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a889f494afae74a0834cace) |
 | **DENSO in North America** | Process Engineer 1 | Statesville, NC | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6acff8be12303667b98a1548) |
 | **Koch** | KG Summer 2027 Process Engineer Intern | Wichita, KS | Internship | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6ae9771e2b0b1eb5805b31b7) |
 | **Illumina** | Process Engineer 1 - Laser Systems | San Diego, CA | Entry-level job | 2026-12-18 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b094e0893edc9a38db99f13) |
@@ -324,7 +327,6 @@
 | **Haag, a Salas O'Brien Company** | Process Engineering Intern - Fall 2026 / Spring 2027 | Dublin, OH | Internship | 2026-12-05 ~2:12 PM | [Apply](https://jobright.ai/jobs/info/6a4e7c7d1544d7246c0d2f96) |
 | **SSOE Group** | Process Engineer | Hillsboro, OR | Entry-level job | 2026-12-05 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a6a5a19c63ba56308f52b53) |
 | **Bloom Energy** | Process Development Engineering Intern | San Jose, CA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6af7a53941166cab7564da3a) |
-| **Sargent & Lundy** | Process Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027) | Englewood, CO | Internship | 2026-12-04 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6aa079f1dbc0e60e37e0df9c) |
 | **Captiveaire - Region 114 Western PA** | Plant Process Engineer | Groveland, FL | Entry-level job | 2026-12-04 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b131c2564a918e3999f8504) |
 | **RRD** | Process Engineer (Entry-Level) | Houston, TX | Entry-level job | 2026-12-04 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b130daf1d0a5ca530b40308) |
 | **Kenvue** | Process/Project Engineering Co-Op Jan | Fort Washington, Pennsylvania | Internship | 2026-12-04 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adb76019e3e874dbfb9ffe8) |

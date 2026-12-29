@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,047 postings from 90 to 180 days ago. Many of these have closed.
+1,048 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CACI International Inc** | Junior Cyber Software Engineer | Aberdeen, MD | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a3dd2a93d5a97eb9a80) |
+| **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |
 | **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section East / Livonia CCU | Livonia, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd397c372c01f6cd71eff6) |
 | **Hollstadt Consulting** | Junior Cybersecurity Analyst | Minneapolis, MN | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd2e38372c01f6cd71eaa6) |
 | **Agency Cybersecurity** | Junior Cybersecurity Analyst - NYC | New York, NY | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd348bd9621c5b2838a794) |
@@ -566,8 +568,7 @@
 | **New York Cancer & Blood Specialists** | Jr. Cyber Security Analyst | Port Jefferson Station, NY | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a86150674e02153f145a543) |
 | **Orrick, Herrington & Sutcliffe LLP** | IT Security Engineer, Governance Risk & Compliance, Data Protection and Privacy Support | Greater Seattle Area | Entry-level job | 2026-08-18 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a84bbb058ded76ad8fe91f4) |
 | ↳ | IT Security Engineer, Governance Risk & Compliance, Data Protection and Privacy Support | Austin, TX | Entry-level job | 2026-08-18 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a84bb83e12474455273c314) |
-| **Sargent & Lundy** | Cyber Security Intern (Summer 2027) | Chicago, IL | Internship | 2026-08-18 ~4:26 PM | [Apply](https://jobright.ai/jobs/info/6a84a045d34f700f87fb9bf1) |
-| **Orrick, Herrington & Sutcliffe LLP** | IT Security Engineer, Governance Risk & Compliance, Data Protection and Privacy Support | Greater Sacramento | Entry-level job | 2026-08-18 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a10f51a69bd827926af16a2) |
+| ↳ | IT Security Engineer, Governance Risk & Compliance, Data Protection and Privacy Support | Greater Sacramento | Entry-level job | 2026-08-18 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a10f51a69bd827926af16a2) |
 | **TikTok** | Security Software Engineer Project Intern (Product Security) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-08-18 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6a30cdd743732c05812e3be3) |
 | **Union Home Mortgage Corp.** | IT Security Intern | Strongsville, OH | Internship | 2026-08-18 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6a848d3858ded76ad8fe7f1f) |
 | **Annie Mac Home Mortgages** | IT Security Intern | Strongsville, OH | Internship | 2026-08-18 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6a848c392f4f0014cae214e2) |
@@ -1046,10 +1047,10 @@
 | **Machinify** | Security Analyst (GRC) | Remote - US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a4048cd16b14939532832f2) |
 | **Inseego Corp** | Junior Security Engineer | Remote (United States) | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a46ae9fc2d11a6a4667012f) |
 | **LMCU** | Identity and Access Management Intern | Grand Rapids, MI, US | Internship | 2026-07-02 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a4625a1971cd25b06f8c13c) |
-| **General Dynamics** | Entry Level Cybersecurity Systems Engineer | Port Orchard, WA, US | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a9f94f64ba41dcb5455f) |
-| **ByteDance** | Software Engineer Project Intern (Security Engineering) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a46a7a84f64ba41dcb5443b) |
 | **Tevora** | Cybersecurity Internship Fall 2026 - Threat | Irvine, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a34a3e629c90c607e4e0057) |
 | **Penn State University** | Cyber Information Assurance Analyst | Reston, VA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4620743dbab558e29a4277) |
 | **North Carolina Department of Agriculture and Consumer Services** | Departmental Analyst 9-P11 (Utility Security Analyst) | Lansing, MI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a6aa54f64ba41dcb5b1c4) |
 | **LMCU** | Identity and Access Management Intern | Grand Rapids, MI | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d7e28882f121f56a37c05) |
+| **General Dynamics** | Entry Level Cybersecurity Systems Engineer | Port Orchard, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a9f94f64ba41dcb5455f) |
+| **ByteDance** | Software Engineer Project Intern (Security Engineering) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a7a84f64ba41dcb5443b) |
 | **360 SOC, Inc.** | SOC Analyst Internship | United States | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466ae1c2d11a6a4666ee8a) |

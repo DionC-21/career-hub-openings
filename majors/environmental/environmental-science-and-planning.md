@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-560 postings from the last 90 days, newest first. Updated 2026-12-29.
+562 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State of Tennessee** | ENVIRONMENTAL SCIENTIST 1- 12292026-83885 | Knoxville, TN | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e884cf95b79b8de64036) |
+| **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
+| **California Correctional Health Care Services** | Environmental Scientist | Sacramento County | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e330266ae79a6dd811ba) |
 | **Arcadis** | Environmental Geologist | Atlanta, GA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b33c2917705faf5cbe8b0cd) |
 | **N.C. Department of Information Technology** | Assessment and Management of Coastal Fisheries Resources on the Outer Banks Intern | Dare County, NC | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b16d4e00e5f00f17d067cd2) |
 | ↳ | Marine Fisheries Recreational Finfish Intern | Carteret County, North Carolina | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b16d4cd9f42096f7bd8f3cd) |
@@ -204,7 +207,6 @@
 | ↳ | Entry Level Geologist | Novi, MI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b8a9d49662caa721b2293) |
 | ↳ | Entry Level Geologist | Grand Rapids, MI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b8a99a4269d0b6f88382a) |
 | **HydroGeoLogic, Inc.** | Environmental Scientist I | Helena, MT | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afc645c40b855eb290ca6ce) |
-| **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
 | **Arcadis** | Geologist | Highlands Ranch, CO | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aec90793967d67f6359d8a7) |
 | **GHD** | Environmental Professional Intern | Baton Rouge, LA | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6afcc369d86c15318a38e014) |
 | ↳ | Environmental Professional Intern | Houston, TX | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6afdc63af170d82b3966dd1e) |

@@ -2,10 +2,34 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,187 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,207 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2b029124bfbce9bb780) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Charlotte, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e29dcf95b79b8de63d5e) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Cary, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2588c97ce6de2976d2f) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Fort Worth, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2567705faf5cbe8b9c3) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Lake Mary, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23d29124bfbce9bb738) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e239cf95b79b8de63d39) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Tampa, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23729124bfbce9bb733) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2208a2fac6e2201b9eb) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Warrenville, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e21dcf95b79b8de63d30) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2147705faf5cbe8b9a4) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20f266ae79a6dd8112e) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Hamilton, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20b8a2fac6e2201b9d2) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Columbus, OH | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20b8a2fac6e2201b9d3) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Wyomissing, PA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1e2cf95b79b8de63d07) |
+| ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Atlanta, GA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1dc8c97ce6de2976cd7) |
+| **Pike Engineering** | Power Engineering Technologist I | Columbus, OH | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33edc38c97ce6de29772c8) |
+| **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Elkridge, MD | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e25b266ae79a6dd81153) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b10e11c54b2ba99e32cd819) |
+| ↳ | Distribution Engineer 1 (Entry Level) - Grid | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af78913d0eefb7d11b8d82e) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |
+| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Reading, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af789e6824228640064655d) |
+| ↳ | Substation Engineer 1 (Entry Level) - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e2578c97ce6de2976d2e) |
+| ↳ | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Pittsburgh, PA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e227266ae79a6dd81144) |
+| ↳ | Substation Engineer 1 (Entry Level) - Grid (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e18f7705faf5cbe8b952) |
 | **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **Burns & McDonnell** | Electrical Engineering Intern - Transmission & Distribution, Substation (Vancouver) | Vancouver, WA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b33b5808c97ce6de297612a) |
 | **HDR** | Power Delivery Engineering Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877cb425fc4e7ae3dad815) |
@@ -368,9 +392,6 @@
 | ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6b134d7a19a2251d9057c9e0) |
 | **Growvix** | Grid Integration and Analysis Intern | Houston, TX | Internship | 2026-12-06 ~9:11 AM | [Apply](https://jobright.ai/jobs/info/6b15577b7a738ffbabad7472) |
 | **Schweitzer Engineering Laboratories (SEL)** | Project Engineer I - Transmission Line Design | King of Prussia, PA | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1719d10e5f00f17d06b30c) |
-| **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-05 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |
-| ↳ | Distribution Engineer 1 (Entry-Level) - Grid | Reading, PA | Entry-level job | 2026-12-05 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af789e6824228640064655d) |
-| ↳ | Distribution Engineer 1 (Entry Level) - Grid | Chicago, IL | Entry-level job | 2026-12-05 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af78913d0eefb7d11b8d82e) |
 | **Veltrana Group** | Grid Integration and Analysis Intern | Houston, TX | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b14115e05340fd786c524f6) |
 | **Ulteig** | Substation Graduate Engineer | Fargo, ND | Entry-level job | 2026-12-05 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abd98594ac55253f5d5e5f2) |
 | **GE Vernova** | GE Vernova- Grid Engineering Internship - Summer 2027 | Bellevue, Washington | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6aee50b05c81f621d3115159) |
@@ -409,7 +430,6 @@
 | ↳ | Field Engineer - Kiewit Power Delivery Job Details / Kiewit | Lenexa, KS | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6ad107c1256e49282e651ecf) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Fort Worth, TX | Internship | 2026-12-02 ~8:22 PM | [Apply](https://jobright.ai/jobs/info/6aa42cc7422289703bd65721) |
 | **We Energies** | Power Generation Engineer - RICE | Kronenwetter, WI | Entry-level job | 2026-12-02 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b10835a0e58d1ef57a437fb) |
-| **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af789c38242286400646530) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Spring/Summer 2027 | Hailey, ID | Internship | 2026-12-02 ~6:11 PM | [Apply](https://jobright.ai/jobs/info/6b106b554594df9bdec1dc0a) |
 | **Sargent & Lundy** | Substation Engineer Intern – Grid (Summer 2027) | San Juan, PR | Internship | 2026-12-02 ~6:11 PM | [Apply](https://jobright.ai/jobs/info/6b107e999889c8801051a92c) |
 | **Kiewit** | Field Engineer Intern - Kiewit Power Delivery | Freeport, TX | Internship | 2026-12-02 ~6:11 PM | [Apply](https://jobright.ai/jobs/info/6abc289792b2612ef0f8d699) |

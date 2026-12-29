@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,396 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,395 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CrossCountry Consulting** | Jr. Forward Deployed Software Engineer - (VA) | McLean, VA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4) |
 | **VivSoft** | Junior Salesforce Developer | United States | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b33d3637705faf5cbe8b50a) |
 | **Vexra Engineering** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33c5968a2fac6e2201b18c) |
 | **Cintas** | IT Intern - SAP OTC Job Details / Cintas | Mason, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b05529042f2a3d16e7bfd35) |
@@ -367,7 +368,6 @@
 | **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
 | **SEKISUI KYDEX** | IT Systems Analyst Intern SUMMER | Bloomsburg, PA | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1ada49662caa721affab) |
 | **Entegris** | IT Digital Ops & Supply Chain Data Co-Op | Round Rock, TX | Internship | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b259d1cfd1407e7fe0d85) |
-| **Southwest Power Pool** | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Internship | 2026-12-10 6:17 PM | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
 | **SEKISUI KYDEX** | IT Programmer Analyst Intern SUMMER | Bloomsburg, PA | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b0fcacff1146cbfb4974f) |
 | **PACCAR** | Summer Internship - Operations Support Engineering | Renton, WA | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6af7df52cb5a5d4a77fc8cbc) |
 | **Legend Biotech** | SAP Validation Intern | Bridgewater, NJ | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b10dce958dcd034887195) |
@@ -423,7 +423,6 @@
 | **Analog Devices** | System Integration Engineer Intern | Durham, NC | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a8927324afae74a0834e3c4) |
 | **Tata Consultancy Services** | Forward Deployed Engineer | Edison, NJ | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b183febcba916cb1a63531f) |
 | **Amentum** | Junior System Analyst | Cocoa Beach, FL | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b1841162577beec1bc1508f) |
-| **CrossCountry Consulting** | Jr. Forward Deployed Software Engineer - (VA) | McLean, VA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4) |
 | **We Energies** | IT Applications Analyst - Developer Job Details / Career finder | Milwaukee, WI | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b1082ef0e58d1ef57a43776) |
 | **Cintas** | IT Intern - SCM | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6afba7b0be8589f0b74c007a) |
 | ↳ | IT Intern - SAP FICO | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6afba7a2c2bd7db01b883b0b) |

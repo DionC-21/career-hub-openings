@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-578 postings from the last 90 days, newest first. Updated 2026-12-29.
+579 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
 | **Interfor** | Operations Intern | Swainsboro, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa4d76a654b2a9424cf1871) |
 | **Yazaki North America** | Intern, Operations EAG | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e1870f91499900ee5c339) |
+| **ERCOT** | Market Operations Engineer | Taylor, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33fc7c8a2fac6e2201c57a) |
 | **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
 | ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
 | ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |

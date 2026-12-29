@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f5c07705faf5cbe8c1ff) |
+| **Sigma Defense Systems LLC** | 1454 - RF Electrical Engineer | Huntsville, AL | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a737328e55c73319eb175cb) |
 | **Sierra Space** | RF Engineer I | Louisville, Colorado | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b17496f37079c74d5586074) |
 | **BAE Systems** | FAST Labs RF Scientist (Research Engineer) I or II | Merrimack, NH | Research | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b173c58b9f85466568f4c6f) |
 | **Astranis Space Technologies** | RF Design Engineer | San Francisco, CA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6afb79db06c0aac84dd96152) |
@@ -65,7 +67,6 @@
 | **STR** | RF Hardware Engineer | Woburn, MA | Entry-level job | 2026-12-23 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c44783e6a59afa76ccd2a) |
 | **Emerson Electric** | Analog & Embedded Hardware Design Engineer | Shakopee, MN | Entry-level job | 2026-12-23 6:34 PM | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119) |
 | **Emerson** | Analog & Embedded Hardware Design Engineer | Shakopee, MN | Entry-level job | 2026-12-23 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c3fa4b9c5ea21ace0c4a0) |
-| **Sigma Defense Systems LLC** | 1454 - RF Electrical Engineer | Huntsville, AL | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a737328e55c73319eb175cb) |
 | **Rocket Lab** | RF Trainee | Long Beach, CA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b2bcbf63e6a59afa76c95b5) |
 | **Leidos** | Entry Level Radar Signal Processing Engineer | Huntsville, AL | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b2996096b78cb6383712e79) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 31264 | Fort Meade, MD | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b05c308d43f730eab595e25) |
@@ -428,8 +429,7 @@
 | ↳ | RF Validation Associate (Winter 2027) | San Francisco, CA | Entry-level job | 2026-11-07 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ab70e2e3a2ec87116e250ff) |
 | **AnTrust** | Microwave Design Engineer | Columbia, MD | Entry-level job | 2026-11-06 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6aee584acaf8e660b87dec1e) |
 | **Ayar Labs** | Intern, Link Modeling/Architecture - Mixed Signal Modeling and Analysis | San Jose, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee065bcaf8e660b87d9ba3) |
-| **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-11-05 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6a51caaf57513b72e0c67f25) |
-| ↳ | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-11-05 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6a062f98320bff2205ea99ca) |
+| **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-11-05 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6a062f98320bff2205ea99ca) |
 | **AMETEK** | Intern - Analog & Mixed Signal Design Engineer | Pasadena, CA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aecaac7465e3d23713805bd) |
 | **AMD** | Summer 2027 Masters High-Speed SerDes and Optical Interconnect Engineering Intern | Santa Clara, CA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aecaa6bab48a7079381d225) |
 | **Astranis Space Technologies** | Antenna Intern (Summer 2027) | San Francisco, CA | Internship | 2026-11-05 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6ab352475f2dfb58030a69d5) |

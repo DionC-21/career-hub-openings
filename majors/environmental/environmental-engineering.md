@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-597 postings from the last 90 days, newest first. Updated 2026-12-29.
+598 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
+| **New York State Office of Mental Health** | Environmental Stewardship Intern (SUNY Climate Corps/Park & Recreation Aide 4-6) | Niagara Falls, NY | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e7288a2fac6e2201bca2) |
+| **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
 | **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
@@ -285,7 +288,6 @@
 | **Arcadis** | Environmental Risk Assessment Intern | Knoxville, TN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b187e9e2577beec1bc17a8b) |
 | **CDM Smith** | Environmental Engineering Co-Op (January - May 2027) | Raleigh, NC | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b132a278871bada0e2803fe) |
 | **EA Engineering, Science, and Technology, Inc., PBC** | Early Career Environmental Engineer | Albuquerque, NM | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6adf569e5dc7953215a3dfd3) |
-| **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Indiana Harbor, Indiana | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6aa500f442411952ff9a66cf) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Midlothian, VA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aea122b1ba298c77776f165) |
 | **Grain & Protein Technologies** | Intern, Environmental | Assumption, IL | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16d0249f42096f7bd8f117) |
@@ -293,7 +295,6 @@
 | **EOG Resources** | Environmental Intern | Midland, TX | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1733ac846376c5e53c9616) |
 | **Calista Brice LLC** | Environmental Engineer Intern | Salt Lake City, UT | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1733efde7588c096cb0d41) |
 | **LJA** | Intern - Environmental | Houston, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1716c0bacfefb9f725c33d) |
-| **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Wallis Engineering** | Entry Level Civil/Environmental Engineer | Vancouver, WA | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16f3f1b9f85466568f1544) |
 | **Kiewit** | Environmental Engineer Intern - Kiewit Infrastructure Engineers (Summer 2027) | Lone Tree, CO | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16d5e59f42096f7bd8f439) |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer | Chicago, IL | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6a4e3d43397d8d353c288366) |

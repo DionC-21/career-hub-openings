@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-791 postings from the last 90 days, newest first. Updated 2026-12-29.
+789 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -59,7 +59,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Boston Public Health Commission** | Health System Navigator Intern - School Based Health Centers | Boston, MA | Internship | 2026-12-27 6:31 PM | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
 | ↳ | I³ Fellow | Boston, MA | Research | 2026-12-27 6:31 PM | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243592306) |
 | **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | Internship | 2026-12-27 6:22 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
-| **OceanFirst Bank** | Department Intern - Data and Engineering | Red Bank, NJ | Internship | 2026-12-27 6:16 PM | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
 | **Geronimo Power** | Meteorology Performance Analysis Intern | Bloomington, MN | Internship | 2026-12-27 6:14 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Internship | 2026-12-27 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
 | **Stats Perform** | Soccer In-Ground Correspondent | Stranraer, UK | Entry-level job | 2026-12-26 7:10 PM | [Apply](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5074/application?c=statsperformacademy) |
@@ -269,7 +268,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Civitech** | Researcher | Austin, TX; Remote in USA | Research | 2026-12-15 1:46 PM | [Apply](https://job-boards.greenhouse.io/civitech/jobs/4531059009) |
 | **Major League Baseball** | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Internship | 2026-12-15 11:28 AM | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | **Tampa Bay Water** | Demand Management Co-op | Clearwater, FL | Internship | 2026-12-15 12:00 AM | [Apply](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) |
-| **Trinzic** | Planetary Sampling Automation Development Intern | Mountain View, CA | Internship | 2026-12-15 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1) |
 | **The Aerospace Corporation** | Sensor Modeling and Simulation Engineer Intern | Chantilly, VA | Internship | 2026-12-15 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
 | **Pennsylvania State University** | Undergraduate Research Assistant Intern | University Park, State College, PA | Research | 2026-12-15 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) |
 | **ORAU** | Applied Super Intelligence Intern - SI | Oak Ridge, TN | Internship | 2026-12-15 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |

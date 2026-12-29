@@ -426,6 +426,6 @@
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488ee54f64ba41dcb59223) |
 | **Cisco** | Systems Quality Assurance Test Automation Engineer I (Full Time) - United States ENG/I&SG ETR | Maynard, Massachusetts, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46b6a40dd56c76cc2fa9ba) |
 | **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
-| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
-| **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |
-| **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
+| **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
+| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
+| **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |

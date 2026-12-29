@@ -6,12 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vantage MedTech** | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b216547f16ddea9fb4be109) |
 | **Nonin Medical, Inc.** | Design Assurance Engineer | Plymouth, MN | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a8ec80ca95bbbff87b7f1) |
 | **SetPoint Medical** | Quality, Design Assurance Internship/Co-Op | Valencia, CA | Internship | 2026-12-19 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6b26d6f68adab3bec560eb2e) |
 | **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern | Sunnyvale, CA | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b2441a879cb96bfd8bf19d1) |
 | **Vantage MedTech** | Medical Device Electrical Engineer Intern | Olathe, KS | Internship | 2026-12-15 2:12 PM | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | ↳ | Medical Device Systems/Mechanical Engineering Intern (Summer 2027) - NJ | Lyndhurst, NJ | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b21682b3e9ec7da83109bd5) |
-| ↳ | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216547f16ddea9fb4be109) |
 | **Penumbra, Inc.** | Design Quality Engineer I | Alameda, CA | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b209a1a22255db1d5b2c5e1) |
 | **Dexcom** | Medical Device Engineer 1 | San Diego, CA | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b20686ae336e7f922a2ce95) |
 | **Jabil** | Manufacturing Engineering Intern - Medical Device Manufacturing | Monument, CO | Internship | 2026-12-13 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6af62816323c531f31e307fb) |

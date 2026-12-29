@@ -6,6 +6,22 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Anduril Industries** | Winter 2027 Mechanical Engineer Co-op | Ashville, OH | Internship | 2026-11-20 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6aa991a609ae03adcacddcec) |
+| **Lockheed Martin** | Electro Mechanical Engineer Asc - Early Career | Englewood, CO | Entry-level job | 2026-11-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6af5723f9144106c56a25890) |
+| ↳ | Mechanical Engineer Associate - Early Career | Kings Bay, GA | Entry-level job | 2026-11-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aff51fcc1c02a9acd80ae4b) |
+| **UL Solutions** | Mechanical Engineer - Oil & Gas | Northbrook, IL | Entry-level job | 2026-11-20 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae3a104d45dc30fb7d2b388) |
+| **Ahlstrom** | Mechanical Co-Op or Intern | Kaukauna, WI | Internship | 2026-11-20 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6af57e1f9144106c56a25b39) |
+| **Hypertherm Associates** | Mechanical Engineering Intern | New Brighton, MN | Internship | 2026-11-20 ~10:26 AM | [Apply](https://jobright.ai/jobs/info/6aee623c5c81f621d311611a) |
+| **Gilbert Mechanical Contractors, LLC** | Mechanical Project Engineer | Edina, MN | Entry-level job | 2026-11-20 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6aaa13593387a3d9b67d8f3b) |
+| **Torus** | Mechanical Engineer Intern (Summer 2027) | Salt Lake City, UT | Internship | 2026-11-20 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6aaab8a976707040fb081b3e) |
+| **Signify** | Mechanical Engineering Intern, Cooper Lighting Solutions - Spring 2027 | Aurora, Colorado | Internship | 2026-11-20 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6ac6b2114ac55253f5d7b988) |
+| **Rehlko** | Mechanical Engineer Intern 2027 (Wisconsin) | Sheboygan, WI | Internship | 2026-11-20 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6aab02634be87a72913a2b74) |
+| **Ascendria Consulting** | Mechanical Engineer Intern (ASC0050) | El Segundo, CA | Internship | 2026-11-20 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b001e7646419e65476b27e9) |
+| **Trane Technologies** | Mechanical Engineering Co-op | Grand Rapids, MI | Internship | 2026-11-20 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ac676f9064da25272e1a839) |
+| **Tencent** | Mechanical Engineering Intern | Bellevue, WA | Internship | 2026-11-20 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6affe93789d8ca1e84953f96) |
+| **Trane Technologies** | Mechanical Engineering Co-op | La Crosse, WI | Internship | 2026-11-20 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6aed06103a3fa7f03ea8b547) |
+| **Kiewit** | Mechanical Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-11-20 ~5:24 AM | [Apply](https://jobright.ai/jobs/info/6b00087a46419e65476b22f8) |
+| **Stolle Machinery Company LLC** | Mechanical Engineer I | Centennial, CO | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b04a5287fd2e33bde09600b) |
 | **Hewlett Packard Enterprise** | HPC Mechanical Engineer Intern | Chippewa Falls, WI | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5f1897dcc4fc8dcab658) |
 | **TalentSphere Global** | Mechanical Engineering Intern | El Segundo, CA | Internship | 2026-11-19 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6affc00db47661ae4a62eeff) |
 | **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
@@ -171,7 +187,6 @@
 | **Mechvanta Engineering** | Mechanical Engineering Intern | Andover, MA | Internship | 2026-11-16 ~11:30 AM | [Apply](https://jobright.ai/jobs/info/6afb0c7c7f9ead6668e9dbe1) |
 | **AeroNex Systems** | Mechanical Engineer Intern | El Segundo, CA | Internship | 2026-11-16 ~11:30 AM | [Apply](https://jobright.ai/jobs/info/6afb15b27f9ead6668e9e102) |
 | **Hewlett Packard Enterprise** | Mechanical Hardware Engineer I Graduate | Sunnyvale, CA | Entry-level job | 2026-11-16 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ab1e3e2f9692ca98b04c1e1) |
-| **Mead & Hunt** | Mechanical Engineering Intern | St. Louis, MO | Internship | 2026-11-16 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6ad5dbdce4b94611ab837a75) |
 | **Arup** | Mechanical Engineering Intern (Summer 2027) | Chicago, IL | Internship | 2026-11-16 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afaf4537f9ead6668e9d445) |
 | **Hewlett Packard Enterprise** | Mechanical/Hardware Engineer | Chippewa Falls, WI | Entry-level job | 2026-11-16 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6adad2ba93c3e3e280bd1ae3) |
 | **The Toro Company** | Mechanical Engineering Intern - Ditch Witch | Perry, Oklahoma | Internship | 2026-11-16 ~6:03 AM | [Apply](https://jobright.ai/jobs/info/6aa3a3cb4238ea18d430d1c0) |
@@ -270,7 +285,6 @@
 | **WhiteOptics LLC** | Specialist Mechanical Engineering BUILD Program (January) Job Details / Acuity Inc. | Decatur, GA | Entry-level job | 2026-11-13 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aef58d40fe787d00ed1a938) |
 | **Merrick & Company** | Mechanical Engineering Intern | Tulsa, OK | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6af6e753d0eefb7d11b87fe5) |
 | **Mead & Hunt** | Mechanical Engineering Intern | West Allis, WI | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6aa1d7b90ffb3d4fea6b768c) |
-| ↳ | Mechanical Engineering Intern | Fenton, Missouri | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6aa498461d92e2d05d1156c9) |
 | ↳ | Mechanical Engineering Intern | Milwaukee, WI | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6ad5dbec361c015bf0cfc5c2) |
 | **WHOOP** | Mechanical Engineer I | Boston, MA | Entry-level job | 2026-11-13 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6a6904c5ceb2691dfb206d0f) |
 | **Northrop Grumman** | 2027 Associate Mechanical Engineer/Mechanical Engineer - Ocean Springs MS | Ocean Springs, Mississippi | Entry-level job | 2026-11-13 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6af4bf4c1b2c5dcbbcd63d89) |
@@ -296,7 +310,6 @@
 | **Blue Ventis** | Capabilities and Innovation Intern Mechanical | Milwaukee, WI | Internship | 2026-11-12 ~5:18 PM | [Apply](https://jobright.ai/jobs/info/6af61a69a4a5218a07e8328c) |
 | **L3Harris Technologies** | Associate, Mechanical Engineering | Clifton, NJ | Entry-level job | 2026-11-12 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6af20c530cb834dad9322536) |
 | **Impulse Space** | Avionics Mechanical Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-11-12 ~4:11 PM | [Apply](https://jobright.ai/jobs/info/6ae37c34d45dc30fb7d29e90) |
-| **Sargent & Lundy** | Mechanical Engineer 1 (Entry Level) - Energy & Industrial (January 2027) | Clayton, MO | Entry-level job | 2026-11-12 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abc15d8a9a644f96568a0a3) |
 | **Observable Space** | Mechanical Engineer - New Graduate 2027 | Los Angeles, CA | Entry-level job | 2026-11-12 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af6107480054650a5e7bb0f) |
 | **Constellation PowerLabs** | Engineer, Mechanical | Byron, Illinois | Entry-level job | 2026-11-12 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af60715f10ae27369e15e9c) |
 | **Kiewit** | Equipment/Mechanical Engineer Intern - Kiewit Mining Group 2027 | Dillon, MT | Internship | 2026-11-12 ~3:01 PM | [Apply](https://jobright.ai/jobs/info/6af60241a4a5218a07e8245c) |
@@ -354,7 +367,6 @@
 | **ZOLL Medical Corporation** | Mechanical Engineering Intern | Chelmsford, MA | Internship | 2026-11-11 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6af39eb5f6053e296fc7eb3e) |
 | **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | Columbia, MD | Internship | 2026-11-11 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6aa1dd8e500b01124c77f6b7) |
 | **Huntsman Corporation** | Mechanical Engineering Intern | The Woodlands, TX | Internship | 2026-11-11 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a4bf96a971cd25b06f991ba) |
-| **Hidden Level** | Mechanical Engineer | Syracuse, NY | Entry-level job | 2026-11-11 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6a99767490a313642c650734) |
 | **Eaton** | Mechanical Engineer - Oxygen Systems | Davenport, IA | Entry-level job | 2026-11-11 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6af3a5b9f6053e296fc7f0ad) |
 | **Jacobs** | Mechanical Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-11-11 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6af4406055dfd18e245c39fd) |
 | ↳ | Mechanical Engineering Intern - Semiconductor - Summer 2027 | Moon Township, PA | Internship | 2026-11-11 ~6:19 AM | [Apply](https://jobright.ai/jobs/info/6af434cf55dfd18e245c37de) |
@@ -373,8 +385,6 @@
 | **Clean Harbors** | Mechanical Engineering Intern Industrial Services / Summer 2027 | Canal Fulton, OH | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6af3798b769e9374033c6a06) |
 | **Cameron LNG** | Mechanical Engineering Intern | Hackberry, Louisiana | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6af36e244ac248020e8d10b2) |
 | **Marotta Controls** | Mechanical Engineer I (Electronics Packaging) | Parsippany, NJ | Entry-level job | 2026-11-10 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6ac695728ff3fb9b3bc8dfe2) |
-| **Sargent & Lundy** | Mechanical Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chattanooga, TN | Entry-level job | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad63457e4b94611ab83be14) |
-| ↳ | Mechanical Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chicago, IL | Entry-level job | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad634443dc655658d8e3350) |
 | **AECOM** | Mechanical Engineer I | Atlanta, GA | Entry-level job | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6af36a7e80020ca3a897581a) |
 | **Worley** | Mechanical Engineering Intern | Charleston, WV | Internship | 2026-11-10 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6af3682d769e9374033c5d7a) |
 | **The Hillman Group** | Intern- Mechanical Engineering | East York, PA | Internship | 2026-11-10 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6af33e80769e9374033c4232) |
@@ -2221,7 +2231,6 @@
 | **Northrop Grumman** | 2027 Fall Mechanical Engineering Co-op - Chandler AZ | Chandler, AZ | Internship | 2026-09-12 | [Apply](https://jobright.ai/jobs/info/6aa447991d92e2d05d1142ea) |
 | **Blue Origin** | Summer 2027 Marine Mechanical & Test Engineering Internship - Undergraduate | Seattle, WA | Internship | 2026-09-11 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6aa48e66f7baf881567cf264) |
 | ↳ | Summer 2027 Marine Mechanical & Test Engineering Internship - Undergraduate | Greater Seattle Area | Internship | 2026-09-11 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6aa4726f8275e3a211760645) |
-| **Sargent & Lundy** | Mechanical Engineer 1 (Entry Level) - Energy & Industrial (Summer 2027) | Chicago, IL | Internship | 2026-09-11 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6aa49034422289703bd670d7) |
 | **Buro Happold** | Graduate Mechanical Engineer - New York - Summer 2027 | New York, NY | Internship | 2026-09-11 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6aa49bae1d92e2d05d115787) |
 | ↳ | Mechanical Intern - Chicago - Summer 2027 | Chicago, IL | Internship | 2026-09-11 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aa497998275e3a211760f64) |
 | ↳ | Mechanical Intern - Pittsburgh - Summer 2027 | Pittsburgh, PA | Internship | 2026-09-11 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aa496c4c1928370a285e97f) |
@@ -2997,12 +3006,3 @@
 | **Lennox** | Mechanical Engineer I | Tifton, GA | Entry-level job | 2026-07-31 ~5:51 AM | [Apply](https://jobright.ai/jobs/info/6a53d08b8ef95364ead9372b) |
 | **Koch** | 186337 Mechanical Engineer Co-op | Rosemount, MN | Internship | 2026-07-31 ~4:46 AM | [Apply](https://jobright.ai/jobs/info/6a562bc1e9b77f668bd61a46) |
 | **Driverge Vehicle Innovations** | Mechanical Assembly Fabricator | Chico, CA | Entry-level job | 2026-07-31 | [Apply](https://jobright.ai/jobs/info/6a71935b02d93145bf88fe4c) |
-| **U.S. Energy** | Mechanical Engineering Intern - U.S. Energy | Appleton, WI | Internship | 2026-07-30 ~9:45 PM | [Apply](https://jobright.ai/jobs/info/6a6be5ddc00ae03109f8684f) |
-| **Syska Hennessy Group** | Mechanical Engineer I | Tampa, FL | Entry-level job | 2026-07-30 ~7:45 PM | [Apply](https://jobright.ai/jobs/info/6a15f4e3128680351d966289) |
-| **RTX** | Mechanical Engineer I (Site Development & Integration) | Marlborough, MA | Entry-level job | 2026-07-30 ~7:45 PM | [Apply](https://jobright.ai/jobs/info/6a6bc23cc00ae03109f85d66) |
-| **Fabri** | Mechanical Engineering Intern Fall 2026 | Billerica, MA | Internship | 2026-07-30 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a6bcfbf32f9300c3a3e0f00) |
-| **Encorus Group** | Associate Mechanical Engineer | Springville, New York | Entry-level job | 2026-07-30 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6a6bb0a3ca1f9338465fbd92) |
-| **U.S. AutoForce** | Mechanical Engineering Intern - U.S. Energy | Appleton, WI | Internship | 2026-07-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a6ba4a9acb0a61f9dbc20b9) |
-| **Arora Engineers** | Mechanical Engineering Intern | Chadds Ford, PA | Internship | 2026-07-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a590b26856af468ab00178f) |
-| **KION Group** | Mechanical Engineering Co-Op | Henrietta, NY | Internship | 2026-07-30 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a6b71c0acb0a61f9dbc0d5d) |
-| **Wilder Systems Robots** | Mechanical Engineer I | AUSTIN, TX | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a6b226c5c54bc4752ce708d) |

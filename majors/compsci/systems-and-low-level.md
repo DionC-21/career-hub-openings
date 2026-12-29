@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hidden Level** | Embedded Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b2d23bd7dc005e5d7574690) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
 | **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332) |
 | ↳ | Intern, Embedded Software Engineer Job Details / our team | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b175293b9f85466568f58f3) |
@@ -71,7 +72,6 @@
 | **Communication Technology Services (CTS)** | Systems Performance Engineer I- Entry Level SoCal | Corona, CA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b0ef29fbfbd3c7230fb4b9b) |
 | **MatX** | Firmware Engineer - Platform & Board Management | Mountain View, CA | Entry-level job | 2026-12-23 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee) |
 | **Simons Foundation** | HPC Benchmarking Intern | New York, NY | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6b0f42e3e67c242f77940152) |
-| **Hidden Level** | Embedded Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2d23bd7dc005e5d7574690) |
 | **SK hynix memory solutions America Inc.** | SSD Firmware Development Engineer Intern | San Jose, CA | Internship | 2026-12-22 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6a95af4e3843db0159906825) |
 | **Westinghouse Electric Company** | Supplier Performance Engineer I | Cranberry Township, PA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af4b753cbd2ee75d155c876) |
 | **Tesla** | Internship, Embedded Software Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-12-22 ~5:04 PM | [Apply](https://jobright.ai/jobs/info/6b299c376b78cb63837131ab) |

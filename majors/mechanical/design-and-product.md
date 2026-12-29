@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GlobalFoundries** | Design Engineer Intern, CPU IP Engineering (Summer 2027) | Santa Clara, CA | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33d5ba8a2fac6e2201b586) |
+| **SpaceX** | Mechanical Design Engineer (Starship Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aff50e91c42ea8f6b9ff5de) |
+| **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | Santa Clara, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e14a266ae79a6dd810ad) |
+| **Sargent & Lundy** | Structural Drafter 1 -- Energy & Industrial | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b11dd77cb4e76ecee63bc43) |
+| ↳ | Electrical Drafter 2 - Energy & Industrial Group | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ac6692fd9621c5b283a8a0c) |
 | **Ford Motor Company** | Product Development Engineer | Sunrise, FL | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6affa067865dbcc3f26fe1fe) |
 | **Stanley Black & Decker, Inc.** | Packaging Engineering Intern - Summer 2027 | Towson, MD | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ad8d09eb0725dc268dd61f6) |
 | ↳ | Industrial Design Engineering Intern - Summer 2027 | Towson, MD | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6aeb878082f0ac077443aad8) |
@@ -289,7 +294,6 @@
 | **Astranis Space Technologies** | CAD Engineer Associate (Spring 2027) | San Francisco, CA | Entry-level job | 2026-12-17 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8f6bf22e254e06fb9ed546) |
 | ↳ | CAD Engineer Associate (Winter 2027) | San Francisco, CA | Entry-level job | 2026-12-17 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8f6be4d96ad228f125db69) |
 | **IDEAL Industries** | Design Engineering Intern | Sycamore, IL | Internship | 2026-12-17 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b2446c3426e3652083255b1) |
-| **Sargent & Lundy** | Electrical Drafter 2 - Energy & Industrial Group | Chicago, IL | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ac6692fd9621c5b283a8a0c) |
 | **Infineon Technologies** | Graduate - Sustaining Product Engineer | Leominster, MA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1936fc85f3a394330475) |
 | **Anthropic** | Chip Packaging Engineer | San Francisco, CA / New York City, NY | Entry-level job | 2026-12-17 2:39 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5513899008) |
 | **Kimley-Horn** | CAD Intern - Dakota County Technical College | Saint Paul, MN | Internship | 2026-12-17 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b240322d32cd76f641e4f80) |
@@ -492,7 +496,6 @@
 | **Micron Technology** | Intern - DRAM Product Engineer | Boise, ID | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b07811cfd1407e7fdfd55) |
 | **Green Bay Packaging** | Structural Design Engineer Intern Fall 2027 | Kalamazoo, MI | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b06d04bab701e690cac70) |
 | **Re:Build** | Wire Harness Design Engineer Co-Op (Spring-Summer 2027) | Rochester, NY | Internship | 2026-12-10 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b1166c4310730532541dc) |
-| **Sargent & Lundy** | Structural Drafter 1 -- Energy & Industrial | Chicago, IL | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b11dd77cb4e76ecee63bc43) |
 | **ENFRA** | IS Mechanical Designer I | Charlotte, NC | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ae375ebd7424a2a828dfdf1) |
 | **Wilson Sporting Goods Co.** | Louisville Slugger R&D Engineering Intern | Roseville, CA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6afe05240cde47528ec10f8d) |
 | **Analog Devices** | Product Engineer (Product Development) Intern | Wilmington, MA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6aaa170110b1cd4f41609cbe) |
@@ -664,7 +667,6 @@
 | **LAPP Americas** | Jr. Product Engineer | Florham Park, NJ | Entry-level job | 2026-12-03 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b11a33ca7230599b17da188) |
 | **Teleflex** | R&D Engineering Co-Op | Chelmsford, MA | Internship | 2026-12-03 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ad7d236e4b94611ab849249) |
 | **Lightmatter** | Packaging Mechanical Design Internship - Summer 2027 | Mountain View, CA | Internship | 2026-12-03 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6af4f1a73a9a26aee70a206f) |
-| **SpaceX** | Mechanical Design Engineer (Starship Components) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aff50e91c42ea8f6b9ff5de) |
 | **ITT Inc.** | Design Engineering Intern (Summer 2027) | Valencia, CA | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6abd857d0e027c0f3b396366) |
 | **Stryker** | Summer 2027 Internship R&D engineer - Columbia City, IN | Columbia City, IN | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b11ee2fd9699dd7c0d90516) |
 | **Solar Turbines** | Associate Mechanical Design Engineer | San Diego, CA | Entry-level job | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b1249aeceef8eadd2d73d8d) |
@@ -1504,5 +1506,3 @@
 | **The Malwin Company** | CAD Engineering Internship | Enfield, CT | Internship | 2026-10-18 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6ac1c5154ac55253f5d6adbd) |
 | **Lockheed Martin** | Mechanical Design Engineering Intern | Grand Prairie, TX | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad15cbbe2d41540d4a70652) |
 | ↳ | Mechanical Design Engineering Intern | Orlando, FL | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad48861810010ec72f5e531) |
-| ↳ | Mechanical Design Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-10-18 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ad4885fc4290cef14131562) |
-| **InstaLILY AI** | Design Engineer | New York, NY | Entry-level job | 2026-10-18 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a2fb3c1093df201d07ae412) |
