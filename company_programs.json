@@ -3330,6 +3330,23 @@
    "note": "For student papers on groundwater",
    "checked_how": "read",
    "checked": "2026-12-28"
+  },
+  {
+   "company": "HackUTD (UT Dallas)",
+   "type": "hackathon",
+   "name": "HackUTD 2027",
+   "url": "https://hackutd.co",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "24 hours, in person, open to students from any school. 2027 dates not posted yet; the 2026 one was November 7-8 with a priority deadline of October 3",
+   "location": "Richardson, TX",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
   }
  ]
 }
