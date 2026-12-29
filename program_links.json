@@ -1,10 +1,70 @@
 {
  "checked": "2026-12-29",
  "links": {
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI capabilities and limitations · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-builders": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Fluency for builders · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-scientists": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Fluency for Scientists (beta) · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-students": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Fluency for students · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Fluency: Framework and foundations · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/ai-native-sdlc-playbook": {
+   "result": "ok",
+   "status": 200,
+   "title": "The AI-native SDLC playbook · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/build-an-mcp-server": {
+   "result": "ok",
+   "status": 200,
+   "title": "Build an MCP server · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/building-effective-human-agent-teams": {
+   "result": "ok",
+   "status": 200,
+   "title": "Building effective human-agent teams (beta) · Claude Academy",
+   "final": ""
+  },
   "https://academy.claude.com/courses/building-with-the-claude-api": {
    "result": "ok",
    "status": 200,
    "title": "Building with the Claude API · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/claude-101": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude 101 · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/claude-code-101": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude Code 101 · Claude Academy",
    "final": ""
   },
   "https://academy.claude.com/courses/claude-code-in-action": {
@@ -13,10 +73,70 @@
    "title": "Claude Code in action · Claude Academy",
    "final": ""
   },
+  "https://academy.claude.com/courses/claude-platform-101": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude Platform 101 · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/claude-with-amazon-bedrock": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude with Amazon Bedrock · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude on Google Cloud · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/give-claude-the-right-context": {
+   "result": "ok",
+   "status": 200,
+   "title": "Give Claude the right context · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/introduction-to-agent-skills": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to agent skills · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/introduction-to-claude-cowork": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Claude Cowork · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/introduction-to-evals": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to evals · Claude Academy",
+   "final": ""
+  },
   "https://academy.claude.com/courses/introduction-to-model-context-protocol": {
    "result": "ok",
    "status": 200,
    "title": "Introduction to Model Context Protocol · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/introduction-to-subagents": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to subagents · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/model-context-protocol-advanced-topics": {
+   "result": "ok",
+   "status": 200,
+   "title": "Model Context Protocol: Advanced topics · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/tool-use-with-the-messages-api": {
+   "result": "ok",
+   "status": 200,
+   "title": "Tool use with the Messages API · Claude Academy",
    "final": ""
   },
   "https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/": {
@@ -37,10 +157,100 @@
    "title": "OpenAI Academy",
    "final": ""
   },
+  "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/ai-for-college-students-gxgmr": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/ai-foundations-dnq5w": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/ai-leadership-kaf7k": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/build-with-retrieval-augmented-generation-2v6xg": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/design-and-build-agentic-systems-k5uke": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/extend-codex-workflows-4e61p": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/get-started-with-codex-jkhsq": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/optimize-ai-application-performance-1k50h": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/scale-codex-across-teams-and-systems-jr83a": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.openai.com/public/courses/scope-ai-solutions-kjplw": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
   "https://academy.postman.com/": {
    "result": "ok",
    "status": 200,
    "title": "Postman Academy",
+   "final": ""
+  },
+  "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Development-from-Model-to-App": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Upskilling Certificate: Hands-On Development from Model to App",
+   "final": ""
+  },
+  "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Technical-Foundations": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Upskilling Certificate: Technical Foundations",
    "final": ""
   },
   "https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/": {
@@ -64,7 +274,7 @@
   "https://amgenscholars.com/": {
    "result": "ok",
    "status": 200,
-   "title": "One moment, please...",
+   "title": "Amgen Scholars – An Undergraduate Summer Research Program in Science and Biotechnology",
    "final": ""
   },
   "https://avtcseries.org/about-avtc/": {
@@ -94,7 +304,7 @@
   "https://blueskies.nianet.org": {
    "result": "ok",
    "status": 200,
-   "title": "",
+   "title": "NASA's Gateways to Blue Skies Competition",
    "final": ""
   },
   "https://boston.devicetalks.com": {
@@ -206,8 +416,10 @@
    "final": ""
   },
   "https://events.cadence.com/CadenceLIVESV27": {
-   "result": "blocked",
-   "status": 403
+   "result": "ok",
+   "status": 200,
+   "title": "CadenceLIVE Silicon Valley - CadenceLIVE Silicon Valley 2027",
+   "final": "https://events.cadence.com/event/CadenceLIVESV27"
   },
   "https://gameoff.github.com": {
    "result": "ok",
@@ -480,7 +692,7 @@
   "https://rascal.nianet.org": {
    "result": "ok",
    "status": 200,
-   "title": "",
+   "title": "RASC-AL",
    "final": ""
   },
   "https://riscv.org/": {
@@ -570,8 +782,10 @@
    "final": ""
   },
   "https://vtol.org": {
-   "result": "blocked",
-   "status": "timed out"
+   "result": "ok",
+   "status": 200,
+   "title": "VFS - Welcome!",
+   "final": ""
   },
   "https://www.3dexperienceworld.com/": {
    "result": "ok",
@@ -781,6 +995,12 @@
    "title": "Home — Data + AI Summit 2027 | Databricks",
    "final": ""
   },
+  "https://www.databricks.com/learn/training/certification": {
+   "result": "ok",
+   "status": 200,
+   "title": "",
+   "final": ""
+  },
   "https://www.databricks.com/resources/learn/training/databricks-fundamentals": {
    "result": "ok",
    "status": 200,
@@ -805,11 +1025,11 @@
    "title": "Dell Technologies World 2027 | May 24-27 | Dell USA",
    "final": ""
   },
-  "https://www.deshaw.com/careers/fellowships": {
+  "https://www.deshaw.com/careers": {
    "result": "ok",
    "status": 200,
    "title": "How To Join – The D. E. Shaw Group",
-   "final": "https://www.deshaw.com/careers"
+   "final": ""
   },
   "https://www.designcon.com/": {
    "result": "ok",
@@ -827,6 +1047,12 @@
    "result": "ok",
    "status": 200,
    "title": "Pricing & travel | Dynatrace Perform",
+   "final": ""
+  },
+  "https://www.edx.org/school/armeducation": {
+   "result": "ok",
+   "status": 200,
+   "title": "Arm Education",
    "final": ""
   },
   "https://www.emerson.com/en/corporate/events/emerson-exchange": {
@@ -879,7 +1105,7 @@
   },
   "https://www.grundfos.com/solutions/learn/ecademy": {
    "result": "blocked",
-   "status": 403
+   "status": "The read operation timed out"
   },
   "https://www.hackerrank.com/skills-verification/problem_solving_basic": {
    "result": "ok",
@@ -1067,6 +1293,84 @@
    "title": "University Recruiting and Early-Talent Programs | NVIDIA Career",
    "final": ""
   },
+  "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Associate Accelerated Data Science Certification | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Professional Accelerated Data Science Certification | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Agentic AI LLMs Certification for Professionals | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Infrastructure and Operations (AIIO) Certification for Professionals | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA AI Infrastructure Certification Exam | NCP-AII",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA AI Networking Certification Exam | NCP-AIN",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA AI Operations Certification Exam | NCP-AIO",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA-Certified Professional AI Rack and Interconnect Certification Exam",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA-Certified Associate Generative AI LLMs Certification Exam",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Generative AI LLMs Certification for Professionals | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA-Certified Associate Generative AI Multimodal Certification Exam",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenUSD Development Professional Certification Exam | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/training/find-training/?Free+Courses=Free": {
+   "result": "ok",
+   "status": 200,
+   "title": "Find Training | NVIDIA",
+   "final": ""
+  },
   "https://www.nvidia.com/gtc/": {
    "result": "ok",
    "status": 200,
@@ -1142,8 +1446,10 @@
    "status": 403
   },
   "https://www.shellecomarathon.com/programme.html": {
-   "result": "blocked",
-   "status": 403
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Programme | Shell Eco-marathon",
+   "final": ""
   },
   "https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy": {
    "result": "ok",
@@ -1169,6 +1475,12 @@
    "title": "User2User North America | Siemens",
    "final": ""
   },
+  "https://www.siemens.com/en-us/products/designcenter/cad-software/academic/student-software/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Siemens Designcenter Student Software Download | Siemens",
+   "final": ""
+  },
   "https://www.siemens.com/en-us/training/eda/badging-certification/": {
    "result": "ok",
    "status": 200,
@@ -1185,6 +1497,12 @@
    "result": "ok",
    "status": 200,
    "title": "Introduction to Large Language Models | Google Skills",
+   "final": ""
+  },
+  "https://www.skills.google/paths": {
+   "result": "ok",
+   "status": 200,
+   "title": "Choose Your Learning Path | Google Skills",
    "final": ""
   },
   "https://www.snowflake.com/en/summit/": {
@@ -1206,10 +1524,8 @@
    "final": ""
   },
   "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html": {
-   "result": "ok",
-   "status": 200,
-   "title": "STM32 Online Training - STMicroelectronics",
-   "final": ""
+   "result": "blocked",
+   "status": "The read operation timed out"
   },
   "https://www.synopsys.com/community/snug/snug-silicon-valley.html": {
    "result": "ok",

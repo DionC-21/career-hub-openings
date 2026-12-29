@@ -4167,7 +4167,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4188,7 +4188,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4209,7 +4209,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4230,7 +4230,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4251,7 +4251,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4272,7 +4272,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4292,7 +4292,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4312,7 +4312,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4333,7 +4333,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4354,7 +4354,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4375,7 +4375,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4396,7 +4396,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4417,7 +4417,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4438,7 +4438,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4459,7 +4459,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4480,7 +4480,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4501,7 +4501,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4522,7 +4522,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4543,7 +4543,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "Anthropic",
@@ -4564,7 +4564,7 @@
    "certificate": "Completion certificate",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4585,7 +4585,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4606,7 +4606,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4627,7 +4627,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4648,7 +4648,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4669,7 +4669,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4690,7 +4690,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4711,7 +4711,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4732,7 +4732,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4753,7 +4753,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4774,7 +4774,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4795,7 +4795,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4816,7 +4816,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "OpenAI",
@@ -4837,7 +4837,7 @@
    "certificate": "Badge; OpenAI says these are not certifications",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4859,7 +4859,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4881,7 +4881,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4903,7 +4903,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4925,7 +4925,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4947,7 +4947,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4969,7 +4969,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -4991,7 +4991,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5013,7 +5013,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5035,7 +5035,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5057,7 +5057,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5079,7 +5079,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5101,7 +5101,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "NVIDIA",
@@ -5124,7 +5124,7 @@
    "certificate": "Certificate on select courses",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Databricks",
@@ -5145,7 +5145,7 @@
    "certificate": "Badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Databricks",
@@ -5166,7 +5166,7 @@
    "certificate": "Badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Databricks",
@@ -5186,7 +5186,7 @@
    "certificate": "Badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Databricks",
@@ -5206,7 +5206,7 @@
    "certificate": "Badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Databricks",
@@ -5226,7 +5226,7 @@
    "certificate": "Certification exam",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Qualcomm",
@@ -5248,7 +5248,7 @@
    "certificate": "Certificate and badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Qualcomm",
@@ -5269,7 +5269,7 @@
    "certificate": "Certificate and badge",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Siemens",
@@ -5290,13 +5290,13 @@
    "certificate": "Course badges; certification exams cost extra",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Siemens",
    "type": "certificate",
    "name": "NX CAD certification for students",
-   "url": "https://plm.sw.siemens.com/en-US/nx/student-software",
+   "url": "https://www.siemens.com/en-us/products/designcenter/cad-software/academic/student-software/",
    "cost": "Ask your school about vouchers",
    "free": false,
    "majors": [
@@ -5311,7 +5311,7 @@
    "certificate": "Course badges; certification exams cost extra",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Arm",
@@ -5331,7 +5331,7 @@
    "certificate": "Paid certificate optional",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Google",
@@ -5351,7 +5351,7 @@
    "certificate": "Skill badges; certification exams cost extra",
    "catalog": true,
    "checked": "2026-12-29",
-   "checked_how": "listed"
+   "checked_how": "opened"
   }
  ]
 }
