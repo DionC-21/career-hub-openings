@@ -8,6 +8,7 @@ import json
 import pathlib
 import shutil
 
+import years
 from events import NAMES, cell, short
 
 HERE = pathlib.Path(__file__).parent
@@ -19,7 +20,7 @@ def open_programs(programs, today):
 
 
 def main():
-    today = dt.date.today().isoformat()
+    today = years.today().isoformat()
     seed = json.loads((HERE / "research_seed.json").read_text())
     rows = open_programs(seed["programs"], today)
     root, data = HERE / "research", HERE / "data" / "research"
@@ -27,7 +28,7 @@ def main():
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
     index = ["# Summer research for undergraduates", "", "[Openings by major](../README.md)", "",
-             f"{len(rows)} summer 2027 programs still open. Each one was read on the program's own page on {short(seed['checked'])}. "
+             f"{len(rows)} summer programs still open. Each one was read on the program's own page on {short(seed['checked'])}. "
              "Many NSF-funded programs take only US citizens and permanent residents, so check before you apply.", "",
              "| Major | Programs | Next deadline |", "| --- | --- | --- |"]
     counts = {}

@@ -200,6 +200,36 @@
    ],
    "sections": "Curriculum",
    "topic": "Bioinformatics curriculum"
+  },
+  {
+   "repo": "devarjun/Free-Certifications-2026",
+   "majors": [
+    "compsci"
+   ],
+   "kind": "certificate",
+   "columns": {
+    "name": 0,
+    "provider": 1
+   },
+   "skip_sections": "marketing|miscellaneous|no longer free|table of contents",
+   "route": {
+    "Project Management": [
+     "industrial",
+     "civil",
+     "mechanical",
+     "chemical",
+     "electrical",
+     "aerospace",
+     "biomedical",
+     "environmental",
+     "computer",
+     "compsci"
+    ],
+    "Cloud|Programming|Cybersecurity|Data Science": [
+     "compsci",
+     "computer"
+    ]
+   }
   }
  ]
 }

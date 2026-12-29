@@ -1,28 +1,42 @@
-name: Daily openings
+name: Refresh openings
+# Runs on GitHub's own machines. It needs no Claude session, no key and no computer of ours.
 on:
   schedule:
-    - cron: "17 9 * * *"   # 9:17 UTC, before the hub's own 10:00 UTC run
+    - cron: "23 11 * * *"   # UTC. In winter: 6:23 AM, 10:23 AM, 1:23 PM, 5:23 PM and 9:23 PM Eastern.
+    - cron: "23 15 * * *"   # GitHub can start these late when it is busy, which is one reason there are five.
+    - cron: "23 18 * * *"
+    - cron: "23 22 * * *"
+    - cron: "23 2 * * *"
   workflow_dispatch:
+  pull_request:             # a change to the code is tried out in full, without saving anything
+    paths: ["*.py", "*.sh", "*.json", ".github/workflows/daily.yml"]
 permissions:
   contents: write
+concurrency:
+  group: refresh-${{ github.ref }}
+env:
+  TZ: America/New_York
+  GIT_TERMINAL_PROMPT: "0"
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: cache
           key: source-lists-${{ github.run_id }}
           restore-keys: source-lists-
+      - name: Run the checks
+        run: for t in test_*.py; do echo "$t"; python3 "$t" || exit 1; done
       - name: Collect the last 180 days for every major
         # --live also reads the company boards in sources.json. If that fails, run again without them.
         run: |
-          SINCE="$(date -u -d '180 days ago' +%F)"
+          SINCE="$(date -d '180 days ago' +%F)"
           python3 scraper.py --major all --live --since "$SINCE" || python3 scraper.py --major all --since "$SINCE"
       - name: Build the files the hub reads
         run: python3 build_feed.py && python3 build_pages.py && python3 build_search.py && python3 company_pages.py
@@ -32,20 +46,27 @@ jobs:
       - name: Collect certificates and courses
         continue-on-error: true   # a broken course list must not stop the openings
         run: python3 learning.py
-      - name: Collect hackathons and conferences
-        continue-on-error: true   # a broken event list must not stop the openings
+      - name: Collect hackathons, conferences, webinars and competitions
+        continue-on-error: true
         run: python3 events.py
       - name: Write the summer research pages
         continue-on-error: true
         run: python3 research.py
-      - name: Take out dead course and event links
-        continue-on-error: true   # a slow site must not stop the openings
-        run: python3 check_links.py
-      - name: Commit the new files
+      - name: Take out dead links
+        continue-on-error: true   # opens every link once a day; the other runs reuse the saved result
         run: |
-          git config user.name "career-hub-bot"
-          git config user.email "career-hub-bot@users.noreply.github.com"
-          git add data majors archive learning events research README.md MISSING.md dead_links.json
-          git diff --cached --quiet || git commit -m "Daily openings $(date -u +%F)"
-          # another refresh may have pushed while this one was collecting: keep this run's files and try again
-          for i in 1 2 3; do git push && exit 0; git pull --rebase -X theirs; done; exit 1
+          LAST="$(python3 -c "import json; print(json.load(open('dead_links.json'))['checked'])")"
+          if [ "$LAST" = "$(date +%F)" ]; then python3 check_links.py --apply-only; else timeout 40m python3 check_links.py; fi
+      - name: List the hand-checked entries that need a person
+        continue-on-error: true
+        run: python3 review.py
+      - name: Check the files before saving
+        run: python3 guard.py
+      - name: Save the new files
+        env:
+          DRY_RUN: ${{ github.ref == 'refs/heads/main' && '0' || '1' }}
+        run: |
+          ./publish.sh "Openings refresh $(date '+%F %-I:%M %p') Eastern" \
+            data majors learning events research README.md MISSING.md REVIEW.md dead_links.json \
+            archive/aerospace archive/biomedical archive/chemical archive/civil archive/compsci archive/computer \
+            archive/electrical archive/environmental archive/industrial archive/mechanical

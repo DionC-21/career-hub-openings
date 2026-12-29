@@ -1,0 +1,47 @@
+name: Archive the past year
+# January 1: saves January to November. January 16: saves the full year. On other days it finds nothing to do and stops.
+# A run that fails is tried again the next day.
+on:
+  schedule:
+    - cron: "41 7 * 1,2 *"
+  workflow_dispatch:
+    inputs:
+      pretend_today:
+        description: "Test only: act as if today were this date (YYYY-MM-DD). Nothing is saved."
+        required: false
+  pull_request:             # a change to the archive code is tried on a pretend January 16, without saving
+    paths: [archive_year.py, years.py, .github/workflows/archive-year.yml]
+permissions:
+  contents: write
+concurrency:
+  group: archive-year-${{ github.ref }}
+env:
+  TZ: America/New_York
+  GIT_TERMINAL_PROMPT: "0"
+  HUB_TODAY: ${{ inputs.pretend_today || (github.event_name == 'pull_request' && '2027-01-16' || '') }}
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Is a past year waiting to be archived?
+        id: need
+        run: python3 archive_year.py --check
+      - name: Collect the whole year
+        if: steps.need.outputs.year != ''
+        run: python3 scraper.py --major all --since "${{ steps.need.outputs.year }}-01-01" --out year_out
+      - name: Write the archive
+        if: steps.need.outputs.year != ''
+        run: python3 archive_year.py --out year_out
+      - name: Show its size
+        if: steps.need.outputs.year != ''
+        run: du -sh archive/20*; cat archive/20*/summary.json; find archive/20* -size +1M | head
+      - name: Save it
+        if: steps.need.outputs.year != ''
+        env:
+          DRY_RUN: ${{ (inputs.pretend_today || github.ref != 'refs/heads/main') && '1' || '0' }}
+        run: ./publish.sh "Archive ${{ steps.need.outputs.year }}" "archive/${{ steps.need.outputs.year }}"

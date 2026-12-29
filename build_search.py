@@ -5,12 +5,12 @@ data/co/<x>.json    : the newest postings for each company, in one file per firs
 The hub searches the first file, then reads only the letter files it needs.
 Row keys: t title, l location, u link, p posted, h and ha time (see build_feed.py), k kind, m hub majors, x career paths.
 """
-import datetime as dt
 import json
 import pathlib
 import shutil
 
 import company_pages
+import years
 from build_feed import AI, HUB, PAGE, ai_company, hubs_for, kind_for, mislabeled, page_row, paths_for, time_keys
 
 HERE = pathlib.Path(__file__).parent
@@ -25,8 +25,8 @@ def shard(name):
 
 
 def main():
-    today = dt.date.today()
-    since = (today - dt.timedelta(days=OPEN_DAYS)).isoformat()
+    today = years.today()
+    since = years.since(today, OPEN_DAYS)
     by_co = {}
     for src in HUB:
         f = HERE / "out" / f"{src}_listings.json"
@@ -36,6 +36,8 @@ def main():
         rows = rows.get("listings", rows) if isinstance(rows, dict) else rows
         for r in rows:
             if r.get("active") is False or not str(r.get("url", "")).startswith("https://") or (r.get("posted") or "") < since:
+                continue
+            if years.season_over(r["title"], today):
                 continue
             name = str(r.get("company") or "").strip()[:80]
             if not name:

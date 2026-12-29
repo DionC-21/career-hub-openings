@@ -30,6 +30,7 @@ import sys
 from urllib.parse import urlparse
 
 import programs
+import years
 
 HERE = pathlib.Path(__file__).parent
 CACHE = HERE / "cache" / "learning"
@@ -164,7 +165,9 @@ def parse(text, src):
         if not link:
             continue
         name, url, rest = clean(link[0]), link[1].rstrip(".,"), link[2]
-        if GENERIC.match(name):
+        if GENERIC.match(name) and "name" in cols and "|" in raw:      # a table with the title in its own column
+            name = clean(raw.strip().strip("|").split("|")[cols["name"]])
+        elif GENERIC.match(name):
             if not pending:
                 continue
             name, pending = pending, ""                               # title sat on the line above the link
@@ -352,7 +355,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="reuse cache/learning, do not touch the network")
     a = ap.parse_args()
-    today = dt.date.today().isoformat()
+    today = years.today().isoformat()
     rows, stats = collect(a.offline)
     got = [n for n in stats.values() if isinstance(n, int)]
     if not got or sum(got) == 0:

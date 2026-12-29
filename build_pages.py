@@ -2,6 +2,7 @@
 
 Open postings (posted in the last OPEN_DAYS days) go under majors/. Older ones, up to
 ARCHIVE_DAYS days, go under archive/. Anything older than that is dropped.
+A past year leaves both in January and goes to archive/<year>/ (see years.py and archive_year.py).
 A page holds at most PAGE_ROWS postings so GitHub can still show it.
 """
 import datetime as dt
@@ -10,6 +11,8 @@ import pathlib
 import re
 import shutil
 from zoneinfo import ZoneInfo
+
+import years
 
 ET = ZoneInfo("America/New_York")
 
@@ -67,7 +70,7 @@ def page(folder, major, sub, rows, today, archived):
     name = NAMES[major]
     head = f"# {name}: {title_case(sub)}" + (" (archive)" if archived else "")
     if archived:
-        lead = f"{len(rows):,} postings from {OPEN_DAYS} to {ARCHIVE_DAYS} days ago. Many of these have closed."
+        lead = f"{len(rows):,} older postings, up to {ARCHIVE_DAYS} days old, or for a season that has started. Many of these have closed."
     else:
         lead = f"{len(rows):,} postings from the last {OPEN_DAYS} days, newest first. Updated {today.isoformat()}."
     back = "[All majors](../../README.md) · [" + name + "](README.md)"
@@ -78,12 +81,12 @@ def page(folder, major, sub, rows, today, archived):
 
 
 def main():
-    today = dt.date.today()
-    open_since = (today - dt.timedelta(days=OPEN_DAYS)).isoformat()
-    old_since = (today - dt.timedelta(days=ARCHIVE_DAYS)).isoformat()
+    today = years.today()
+    open_since, old_since = years.since(today, OPEN_DAYS), years.since(today, ARCHIVE_DAYS)
     week = (today - dt.timedelta(days=7)).isoformat()
-    for name in ("majors", "archive"):
-        shutil.rmtree(HERE / name, ignore_errors=True)
+    shutil.rmtree(HERE / "majors", ignore_errors=True)
+    for major in NAMES:                                  # archive/<year>/ stays
+        shutil.rmtree(HERE / "archive" / major, ignore_errors=True)
     summary = []
     for major in sorted(NAMES, key=lambda m: NAMES[m]):
         f = HERE / "out" / f"{major}_listings.json"
@@ -97,8 +100,9 @@ def main():
         index, total_open, total_week, total_old = [], 0, 0, 0
         for sub in sorted(groups, key=lambda s: -len(groups[s])):
             items = sorted(groups[sub], key=lambda r: (r["posted"], r.get("at", ""), r["company"]), reverse=True)
-            fresh = [r for r in items if r["posted"] >= open_since]
-            live, old = fresh[:PAGE_ROWS], (fresh[PAGE_ROWS:] + [r for r in items if r["posted"] < open_since])[:PAGE_ROWS * 2]
+            is_open = lambda r: r["posted"] >= open_since and not years.season_over(r["title"], today)
+            fresh = [r for r in items if is_open(r)]
+            live, old = fresh[:PAGE_ROWS], (fresh[PAGE_ROWS:] + [r for r in items if not is_open(r)])[:PAGE_ROWS * 2]
             if live:
                 folder = HERE / "majors" / major
                 folder.mkdir(parents=True, exist_ok=True)
@@ -117,8 +121,8 @@ def main():
             link = f"[{title_case(sub)}]({slug(sub)}.md)" if n else title_case(sub)
             arch = f"[{old:,}](../../archive/{major}/{slug(sub)}.md)" if old else ""
             lines.append(f"| {link} | {n:,} | {new:,} | {arch} |")
-        if (HERE / "majors" / major).exists():
-            (HERE / "majors" / major / "README.md").write_text("\n".join(lines) + "\n")
+        (HERE / "majors" / major).mkdir(parents=True, exist_ok=True)
+        (HERE / "majors" / major / "README.md").write_text("\n".join(lines) + "\n")
         if (HERE / "archive" / major).exists():
             (HERE / "archive" / major / "README.md").write_text(f"# {NAMES[major]} (archive)\n\n[Back to the open postings](../../majors/{major}/README.md)\n")
         summary.append((major, total_open, total_week, total_old, index))
@@ -128,6 +132,9 @@ def main():
              "| Major | Open postings | New this week | Archived |", "| --- | --- | --- | --- |"]
     for major, n, new, old, _ in summary:
         lines.append(f"| [{NAMES[major]}](majors/{major}/README.md) | {n:,} | {new:,} | {old:,} |")
+    past = sorted((p.parent for p in (HERE / "archive").glob("20*/summary.json")), reverse=True)
+    if past:
+        lines += ["", "Past years: " + " · ".join(f"[{p.name}](archive/{p.name}/README.md)" for p in past)]
     lines += ["", "## Certificates and courses", "",
               "[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, "
               "free ones first, and course lists grouped by topic.",
@@ -146,9 +153,10 @@ def main():
               "No time means only the day is known.",
               f"- A posting stays on its page for {OPEN_DAYS} days after it was posted, then moves to the archive.",
               f"- The archive keeps it until it is {ARCHIVE_DAYS} days old, then it is removed.",
+              f"- On January 1 the past year moves to its own archive. December's openings stay up through January {years.GRACE_DAYS}, then they move too.",
               "- A posting can sit under more than one major. A manufacturing engineer role shows under mechanical and industrial.",
               "- United States postings only.",
-              "- The Theta Tau Phi Delta career hub reads the files in `data/`, which hold the newest 30 days for each major.", "",
+              "- The Theta Tau Phi Delta career hub reads the files in `data/`, which hold the newest 30 days for each major, never past the January rule.", "",
               "## Sources", "",
               "Public GitHub lists kept by SimplifyJobs and jobright-ai, plus the job boards in `sources.json`. "
               "LinkedIn, Indeed and Handshake are not used. [Employers with no posting here](MISSING.md).", "",
@@ -167,7 +175,12 @@ def main():
               "| `company_pages.json`, `company_pages.py` | Employers the public lists miss, each with a careers page the hub can open. |",
               "| `sources.json` | Job boards of companies the public lists miss (Oura, Reddit, Discord, Wisk). Read with `--live`. |",
               "| `watchlist.json`, `check_watchlist.py` | Well-known employers by field, and the check that writes `MISSING.md`. |",
-              "| `.github/workflows/daily.yml` | Runs all of them every day. Start it by hand from the Actions tab. |", ""]
+              "| `years.py` | The January rule. Every builder asks it which openings may be on show. |",
+              "| `archive_year.py` | Writes `archive/<year>/`, the permanent archive of a past year. |",
+              "| `guard.py`, `publish.sh` | Stop a broken refresh from emptying the hub, and push the new files. |",
+              "| `review.py` | Writes `REVIEW.md`: hand-checked entries that ended or need another look. |",
+              "| `.github/workflows/daily.yml` | Runs the refresh five times a day. Start it by hand from the Actions tab. |",
+              "| `.github/workflows/archive-year.yml` | Archives the past year each January. |", ""]
     (HERE / "README.md").write_text("\n".join(lines))
     print(json.dumps({m: {"open": n, "week": w, "archived": o} for m, n, w, o, _ in summary}))
 

@@ -11,6 +11,8 @@ import json
 import pathlib
 import re
 
+import years
+
 HERE = pathlib.Path(__file__).parent
 
 
@@ -34,7 +36,7 @@ def main():
                 pages[n.lower()] = c["careers"]
     boards = {c["name"].lower() for c in json.loads((HERE / "sources.json").read_text())["companies"]}
     lines = ["# Employers with no posting here", "",
-             f"Checked {dt.date.today().isoformat()} against {len(listed):,} companies with an open posting.",
+             f"Checked {years.today().isoformat()} against {len(listed):,} companies with an open posting.",
              "A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, "
              "or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; "
              "they stay here until that board has a role that fits. A linked name opens the employer's own careers page.", ""]

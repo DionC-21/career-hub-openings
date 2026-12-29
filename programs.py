@@ -12,10 +12,11 @@ hackathon     data/events/hackathons.json for compsci and computer; the conferen
 
 Python 3.9+, standard library only.
 """
-import datetime as dt
 import json
 import pathlib
 import re
+
+import years
 
 HERE = pathlib.Path(__file__).parent
 NAMES = {"aerospace": "Aerospace", "biomedical": "Biomedical", "chemical": "Chemical", "civil": "Civil",
@@ -35,7 +36,7 @@ def read(name):
 
 def load(today=None):
     """Every row that is still on and whose link is not dead."""
-    today = today or dt.date.today().isoformat()
+    today = today or years.today().isoformat()
     dead = {u for u, v in read("program_links.json").get("links", {}).items() if v["result"] == "dead"}
     dead |= set(read("dead_links.json").get("links", {}))
     rows = []

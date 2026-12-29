@@ -1,7 +1,7 @@
 """Turns the scraper's out/<major>_listings.json into the small files the career hub reads.
 
 One file per hub major in data/ (ComputerScience.json for Computer Science): only postings the scraper is sure about, from the
-last 30 days, newest first, trimmed to MAX_ROWS so the hub stays fast.
+last 30 days (this year only, see years.py), newest first, trimmed to MAX_ROWS so the hub stays fast.
 Row keys: n note, d days to keep it (AI companies), t title, c company, l location, u link, p posted (YYYY-MM-DD),
           h time it came out (UTC, only when known), ha 1 when h is the hour it reached the list,
 k kind (Internship, Co-op, New grad, Research), s subfield, x career paths.
@@ -10,6 +10,9 @@ import datetime as dt
 import json
 import pathlib
 import re
+
+import years
+from years import season_over
 
 HERE = pathlib.Path(__file__).parent
 MAX_ROWS = 1200
@@ -178,15 +181,6 @@ def mislabeled(company, hub, title):
     return company is not None and (hub not in company["majors"] or bool(AI_SKIP.search(title)))
 
 
-def season_over(title, today):
-    """True for "Fall 2026" once that season started more than a month ago."""
-    m = re.search(r"\b(winter|spring|summer|fall)\s+(20\d\d)\b", title, re.I)
-    if not m:
-        return False
-    month = {"winter": 1, "spring": 1, "summer": 6, "fall": 9}[m.group(1).lower()]
-    return dt.date(int(m.group(2)), month, 1) + dt.timedelta(days=31) < today
-
-
 def page_row(company, today):
     return {"t": f"{company['name']} careers", "c": company["name"], "l": "", "u": company["careers"], "p": today,
             "k": PAGE, "s": "AI company", "x": ["AI and machine learning"], "n": company["note"]}
@@ -208,23 +202,25 @@ def kind_for(row):
 
 
 def main():
-    today = dt.date.today()
-    since = (today - dt.timedelta(days=30)).isoformat()
-    ai_since = (today - dt.timedelta(days=AI_DAYS)).isoformat()
-    merged = {}
+    today = years.today()
+    since = years.since(today, 30)
+    ai_since = years.since(today, AI_DAYS)
+    merged = {hub: {} for hub in [*HUB.values(), CS]}      # every major gets a file, even with nothing open, so no old one stays behind
+    scanned = {}
     for src in HUB:
         f = HERE / "out" / f"{src}_listings.json"
         if not f.exists():
             continue
         rows = json.loads(f.read_text())
         rows = rows.get("listings", rows) if isinstance(rows, dict) else rows
+        scanned[src] = len(rows)
         for r in rows:
             if r.get("confidence") != "high" or r.get("active") is False or not str(r.get("url", "")).startswith("https://"):
                 continue
             ai = ai_company(r["company"])
             if (r.get("posted") or "") < (ai_since if ai else since):
                 continue
-            if ai and season_over(r["title"], today):
+            if season_over(r["title"], today):
                 continue
             kind = kind_for(r)
             sub = str(r.get("subfield", "")).lower()
@@ -261,7 +257,7 @@ def main():
         counts[hub] = {"kept": len(kept), "found": len(rows)}
         (out / f"{hub.replace(' ', '')}.json").write_text(json.dumps({"updated": today.isoformat(), "found": len(rows), "rows": kept},
                                                     ensure_ascii=False, separators=(",", ":")))
-    (out / "index.json").write_text(json.dumps({"updated": today.isoformat(), "majors": counts}, indent=1))
+    (out / "index.json").write_text(json.dumps({"updated": today.isoformat(), "since": since, "majors": counts, "scanned": scanned}, indent=1))
     print(json.dumps(counts))
 
 
