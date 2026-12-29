@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,220 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,221 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **IBM** | Infrastructure Specialist-Cloud Application Operations | Brookhaven, GA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b1817f6a9b2dca430aef293) |
+| **IBM** | Application Developer-Cloud FullStack | Brookhaven, GA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b12f0ba8871bada0e27db37) |
+| ↳ | Infrastructure Specialist-Cloud Application Operations | Brookhaven, GA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b1817f6a9b2dca430aef293) |
 | **TAIRC** | DevOps / Infrastructure Engineer | Indiana | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b3380d2cf95b79b8de62a2f) |
 | **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b176e8037079c74d5587124) |
 | **Oracle** | Software Engineer, Core Infrastructure | Nashville, TN | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b1cbbb275a7562d0085de93) |

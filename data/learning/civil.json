@@ -1,1 +1,339 @@
-{"updated":"2026-12-29","certificates_checked":"2026-12-26","major":"Civil engineering","certificates":[{"name":"FEMA Independent Study certificates","area":"Emergency management and safety","cost":"Free","free":true,"best_paid":false,"notes":"Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work","url":"https://training.fema.gov/ndemu/start/","cost_source":"","checked":"2026-12-27"},{"name":"Ansys Innovation Course badges","area":"Simulation: structures, fluids, electronics","cost":"Free courses with a course completion badge; other certifications can cost money","free":true,"best_paid":false,"notes":"Badges are issued through Credly. Check the price shown on each one before you start","url":"https://innovationspace.ansys.com/certifications/","cost_source":"","checked":"2026-12-27"},{"name":"FAA Recreational UAS Safety Test (TRUST)","area":"Drones","cost":"Free","free":true,"best_paid":false,"notes":"Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175","url":"https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates","cost_source":"","checked":"2026-12-27"},{"name":"Procore certifications","area":"Construction management","cost":"Free","free":true,"best_paid":false,"notes":"A student certification plus role-based ones; links straight to LinkedIn","url":"https://www.procore.com/en-ae/certification","cost_source":"https://learn.procore.com/product-certification-student"},{"name":"SOLIDWORKS Simulation Associate (CSWA-S)","area":"Structural analysis","cost":"Free through a provider school","free":true,"best_paid":false,"notes":"Recommended for structural and civil undergraduates","url":"https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/","cost_source":""},{"name":"GitHub Foundations","area":"Any major that writes code","cost":"Free for students verified through GitHub Education","free":true,"best_paid":false,"notes":"Version control and collaboration basics","url":"https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/","cost_source":""},{"name":"Siemens Mobility: Project Manager job simulation","area":"Siemens Mobility","cost":"Free, 1-2 hours","free":true,"best_paid":false,"notes":"Rail project management","url":"https://www.theforage.com/simulations/siemens-mobility/project-management-qydx","cost_source":"","checked":"2026-12-28"},{"name":"CBRE: Project Management job simulation","area":"CBRE","cost":"Free, 1-2 hours","free":true,"best_paid":false,"notes":"Building project management","url":"https://www.theforage.com/simulations/cbre/project-management-x2vz","cost_source":"","checked":"2026-12-28"},{"name":"MathWorks: MATLAB Onramp","area":"MathWorks","cost":"Free, about 2 hours","free":true,"best_paid":false,"notes":"Certificate on completion, no exam","url":"https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted","cost_source":"","checked":"2026-12-28"},{"name":"Getting Started with Ansys Mechanical","area":"Ansys","cost":"Free digital badge","free":true,"best_paid":false,"notes":"Structural finite element analysis","url":"https://innovation.ansys.com/public/learning/courses/getting-started-with-ansys-mechanical","cost_source":"","checked":"2026-12-28"},{"name":"Structural Simulation Using Ansys Discovery","area":"Ansys","cost":"Free digital badge","free":true,"best_paid":false,"notes":"Fast design checks","url":"https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery","cost_source":"","checked":"2026-12-28"},{"name":"Autodesk: Learn Revit in 90 Minutes","area":"Autodesk","cost":"Free","free":true,"best_paid":false,"notes":"Certificate after passing the course test","url":"https://www.autodesk.com/learn/ondemand/course/learn-revit-in-90-minutes","cost_source":"","checked":"2026-12-28"},{"name":"Autodesk: Introduction to BIM for Structural Design and Engineering","area":"Autodesk","cost":"Free","free":true,"best_paid":false,"notes":"Certificate after passing the course test","url":"https://www.autodesk.com/learn/ondemand/course/introduction-to-bim-for-structural-design-and-engineering","cost_source":"","checked":"2026-12-28"},{"name":"Bentley Systems: STAAD.Pro Recognized Future Professional badge","area":"Bentley Systems","cost":"Free","free":true,"best_paid":false,"notes":"Needs 80% on the assessment","url":"https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro","cost_source":"","checked":"2026-12-28"},{"name":"Bentley Education software courses","area":"Bentley Systems","cost":"Free for students","free":true,"best_paid":false,"notes":"MicroStation, OpenRoads and STAAD, with certificates","url":"https://education.bentley.com/","cost_source":"","checked":"2026-12-28"},{"name":"Oracle: Primavera Cloud Schedule Management badge","area":"Oracle","cost":"Free","free":true,"best_paid":false,"notes":"Construction scheduling; needs 80% on the assessment","url":"https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337","cost_source":"","checked":"2026-12-28"},{"name":"Grundfos Ecademy","area":"Grundfos","cost":"Free","free":true,"best_paid":false,"notes":"Pumps and water systems; certificates per learning track","url":"https://www.grundfos.com/solutions/learn/ecademy","cost_source":"","checked":"2026-12-28"},{"name":"Simpson Strong-Tie: Free training for engineers","area":"Simpson Strong-Tie","cost":"Free","free":true,"best_paid":false,"notes":"Connections, anchors and wood framing; continuing education hours","url":"https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/","cost_source":"","checked":"2026-12-28"},{"name":"PMI: Project management basics (KICKOFF)","area":"PMI","cost":"Free, 45 minutes","free":true,"best_paid":false,"notes":"Earns a badge you can share","url":"https://www.pmi.org/kickoff","cost_source":"","checked":"2026-12-28"},{"name":"Autodesk certification prep courses","area":"Civil 3D, Revit","cost":"Courses free; exams paid","free":false,"best_paid":false,"notes":"Prepare for the Autodesk exams below","url":"https://www.autodesk.com/certification/support","cost_source":""},{"name":"OSHA 10-Hour Construction","area":"Site safety","cost":"About $59–$89","free":false,"best_paid":false,"notes":"Official Department of Labor card; useful for civil, mechanical, chemical and industrial","url":"https://www.osha.gov/training/outreach","cost_source":""},{"name":"LEED Green Associate","area":"Sustainable buildings","cost":"$100 for verified students ($250 standard)","free":false,"best_paid":false,"notes":"A harder exam version replaced the old one in spring 2026","url":"https://umbrex.com/resources/professional-credentials-directory/leed-ga/","cost_source":"https://advisingblog.ece.uw.edu/2026/03/31/leed-final-training-workshops-4-26/"},{"name":"Autodesk Certified Professional: Civil 3D for Infrastructure Design","area":"Civil design software","cost":"$200 voucher","free":false,"best_paid":false,"notes":"Autodesk suggests roughly 400–1,200 hours of software use first","url":"https://thinkedu.com/products/autodesk-certified-professional-exam-acp-voucher-copy","cost_source":""},{"name":"40-Hour HAZWOPER","area":"Hazardous waste sites and remediation","cost":"Varies by provider; one community college lists $475","free":false,"best_paid":false,"notes":"Asked for by many environmental consulting jobs; needs an 8-hour refresher each year","url":"https://www.hccs.edu/programs--courses/explore-all-programs/hazwoper-40-hr-training/","cost_source":""},{"name":"Envision Sustainability Professional (ENV SP)","area":"Sustainable infrastructure","cost":"Student price not confirmed; an older university list shows $100 training with a free exam","free":false,"best_paid":false,"notes":"Run by the Institute for Sustainable Infrastructure; check its site for the current student price","url":"https://sustainableinfrastructure.org/wp-content/uploads/2021/04/Final_Student-ENV-SP.pdf","cost_source":"https://WWW.USF.EDU/pcgs/documents/sustainability-certifications-3.pdf"},{"name":"CAPM (Certified Associate in Project Management)","area":"Project management","cost":"$225 for PMI members, $300 otherwise; student membership is $32","free":false,"best_paid":false,"notes":"Entry step before the PMP, which needs work experience","url":"https://www.nasdaq.com/articles/capm-certification-cost-and-requirements","cost_source":"https://pmstudycircle.com/pmi-membership-fee/"},{"name":"ASQ Six Sigma Yellow Belt","area":"Quality and process improvement","cost":"$434 exam; ASQ members save $100","free":false,"best_paid":false,"notes":"Green Belt is the version employers ask for most","url":"https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ","cost_source":""},{"name":"FE Civil, then the PE Civil","area":"Licensure","cost":"$225 for the FE; $400 for the PE later","free":false,"best_paid":true,"notes":"Civil is the major where the PE license matters most","url":"https://ncees.org/engineering/fe/","cost_source":""}],"courses":[{"name":"Coursera: Structural Engineering","url":"https://www.coursera.org/learn/structural-engineering","provider":"Coursera","topic":"General civil engineering","kind":"course","cost":"Free to audit","level":"","hours":"","source":"awelist/awesome-civil-engineering"},{"name":"MIT OpenCourseWare: Civil Engineering","url":"https://ocw.mit.edu/courses/civil-and-environmental-engineering/","provider":"MIT OpenCourseWare","topic":"General civil engineering","kind":"course","cost":"Free","level":"","hours":"","source":"awelist/awesome-civil-engineering"},{"name":"NPTEL Civil Engineering Courses","url":"https://nptel.ac.in/course.html","provider":"NPTEL","topic":"General civil engineering","kind":"course","cost":"Free","level":"","hours":"","source":"awelist/awesome-civil-engineering"},{"name":"Agile Project Management","url":"https://www.life-global.org/course/380-agile-project-management","provider":"HP / Life Global","topic":"Project Management","kind":"certificate","cost":"Free","level":"Beginner","hours":"0.5","source":"PanXProject/awesome-certificates"},{"name":"KICKOFF","url":"https://www.pmi.org/kickoff","provider":"Project Management Institute","topic":"Project Management","kind":"certificate","cost":"Free","level":"Beginner","hours":"0.75","source":"PanXProject/awesome-certificates"},{"name":"Project Management Essentials","url":"https://www.msicertified.com/project-management/project-management-essentials-certified/","provider":"Management and Strategy Institute","topic":"Project Management","kind":"certificate","cost":"Free","level":"Beginner","hours":"0.75","source":"PanXProject/awesome-certificates"},{"name":"Project Management Essentials","url":"https://www.disasterready.org/free-certificate-project-management","provider":"Disaster Ready","topic":"Project Management","kind":"certificate","cost":"Free","level":"Beginner","hours":"5","source":"PanXProject/awesome-certificates"}]}
+{
+ "updated": "2026-12-29",
+ "certificates_checked": "2026-12-26",
+ "major": "Civil engineering",
+ "certificates": [
+  {
+   "name": "FEMA Independent Study certificates",
+   "area": "Emergency management and safety",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced courses open to everyone, each with a completion certificate. Useful for infrastructure, plant safety and public agency work",
+   "url": "https://training.fema.gov/ndemu/start/",
+   "cost_source": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Ansys Innovation Course badges",
+   "area": "Simulation: structures, fluids, electronics",
+   "cost": "Free courses with a course completion badge; other certifications can cost money",
+   "free": true,
+   "best_paid": false,
+   "notes": "Badges are issued through Credly. Check the price shown on each one before you start",
+   "url": "https://innovationspace.ansys.com/certifications/",
+   "cost_source": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "FAA Recreational UAS Safety Test (TRUST)",
+   "area": "Drones",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Required before you fly a drone for fun. Paid drone work needs the FAA Part 107 certificate instead, which has a test fee of about $175",
+   "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
+   "cost_source": "",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Procore certifications",
+   "area": "Construction management",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "A student certification plus role-based ones; links straight to LinkedIn",
+   "url": "https://www.procore.com/en-ae/certification",
+   "cost_source": "https://learn.procore.com/product-certification-student"
+  },
+  {
+   "name": "SOLIDWORKS Simulation Associate (CSWA-S)",
+   "area": "Structural analysis",
+   "cost": "Free through a provider school",
+   "free": true,
+   "best_paid": false,
+   "notes": "Recommended for structural and civil undergraduates",
+   "url": "https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/",
+   "cost_source": ""
+  },
+  {
+   "name": "GitHub Foundations",
+   "area": "Any major that writes code",
+   "cost": "Free for students verified through GitHub Education",
+   "free": true,
+   "best_paid": false,
+   "notes": "Version control and collaboration basics",
+   "url": "https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/",
+   "cost_source": ""
+  },
+  {
+   "name": "Siemens Mobility: Project Manager job simulation",
+   "area": "Siemens Mobility",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "best_paid": false,
+   "notes": "Rail project management",
+   "url": "https://www.theforage.com/simulations/siemens-mobility/project-management-qydx",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "CBRE: Project Management job simulation",
+   "area": "CBRE",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "best_paid": false,
+   "notes": "Building project management",
+   "url": "https://www.theforage.com/simulations/cbre/project-management-x2vz",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "MathWorks: MATLAB Onramp",
+   "area": "MathWorks",
+   "cost": "Free, about 2 hours",
+   "free": true,
+   "best_paid": false,
+   "notes": "Certificate on completion, no exam",
+   "url": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Getting Started with Ansys Mechanical",
+   "area": "Ansys",
+   "cost": "Free digital badge",
+   "free": true,
+   "best_paid": false,
+   "notes": "Structural finite element analysis",
+   "url": "https://innovation.ansys.com/public/learning/courses/getting-started-with-ansys-mechanical",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Structural Simulation Using Ansys Discovery",
+   "area": "Ansys",
+   "cost": "Free digital badge",
+   "free": true,
+   "best_paid": false,
+   "notes": "Fast design checks",
+   "url": "https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Autodesk: Learn Revit in 90 Minutes",
+   "area": "Autodesk",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Certificate after passing the course test",
+   "url": "https://www.autodesk.com/learn/ondemand/course/learn-revit-in-90-minutes",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Autodesk: Introduction to BIM for Structural Design and Engineering",
+   "area": "Autodesk",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Certificate after passing the course test",
+   "url": "https://www.autodesk.com/learn/ondemand/course/introduction-to-bim-for-structural-design-and-engineering",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Bentley Systems: STAAD.Pro Recognized Future Professional badge",
+   "area": "Bentley Systems",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Needs 80% on the assessment",
+   "url": "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Bentley Education software courses",
+   "area": "Bentley Systems",
+   "cost": "Free for students",
+   "free": true,
+   "best_paid": false,
+   "notes": "MicroStation, OpenRoads and STAAD, with certificates",
+   "url": "https://education.bentley.com/",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Oracle: Primavera Cloud Schedule Management badge",
+   "area": "Oracle",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Construction scheduling; needs 80% on the assessment",
+   "url": "https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Grundfos Ecademy",
+   "area": "Grundfos",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Pumps and water systems; certificates per learning track",
+   "url": "https://www.grundfos.com/solutions/learn/ecademy",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Simpson Strong-Tie: Free training for engineers",
+   "area": "Simpson Strong-Tie",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Connections, anchors and wood framing; continuing education hours",
+   "url": "https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "PMI: Project management basics (KICKOFF)",
+   "area": "PMI",
+   "cost": "Free, 45 minutes",
+   "free": true,
+   "best_paid": false,
+   "notes": "Earns a badge you can share",
+   "url": "https://www.pmi.org/kickoff",
+   "cost_source": "",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Autodesk certification prep courses",
+   "area": "Civil 3D, Revit",
+   "cost": "Courses free; exams paid",
+   "free": false,
+   "best_paid": false,
+   "notes": "Prepare for the Autodesk exams below",
+   "url": "https://www.autodesk.com/certification/support",
+   "cost_source": ""
+  },
+  {
+   "name": "OSHA 10-Hour Construction",
+   "area": "Site safety",
+   "cost": "About $59–$89",
+   "free": false,
+   "best_paid": false,
+   "notes": "Official Department of Labor card; useful for civil, mechanical, chemical and industrial",
+   "url": "https://www.osha.gov/training/outreach",
+   "cost_source": ""
+  },
+  {
+   "name": "LEED Green Associate",
+   "area": "Sustainable buildings",
+   "cost": "$100 for verified students ($250 standard)",
+   "free": false,
+   "best_paid": false,
+   "notes": "A harder exam version replaced the old one in spring 2026",
+   "url": "https://umbrex.com/resources/professional-credentials-directory/leed-ga/",
+   "cost_source": "https://advisingblog.ece.uw.edu/2026/03/31/leed-final-training-workshops-4-26/"
+  },
+  {
+   "name": "40-Hour HAZWOPER",
+   "area": "Hazardous waste sites and remediation",
+   "cost": "Varies by provider; one community college lists $475",
+   "free": false,
+   "best_paid": false,
+   "notes": "Asked for by many environmental consulting jobs; needs an 8-hour refresher each year",
+   "url": "https://www.hccs.edu/programs--courses/explore-all-programs/hazwoper-40-hr-training/",
+   "cost_source": ""
+  },
+  {
+   "name": "Envision Sustainability Professional (ENV SP)",
+   "area": "Sustainable infrastructure",
+   "cost": "Student price not confirmed; an older university list shows $100 training with a free exam",
+   "free": false,
+   "best_paid": false,
+   "notes": "Run by the Institute for Sustainable Infrastructure; check its site for the current student price",
+   "url": "https://sustainableinfrastructure.org/wp-content/uploads/2021/04/Final_Student-ENV-SP.pdf",
+   "cost_source": "https://WWW.USF.EDU/pcgs/documents/sustainability-certifications-3.pdf"
+  },
+  {
+   "name": "CAPM (Certified Associate in Project Management)",
+   "area": "Project management",
+   "cost": "$225 for PMI members, $300 otherwise; student membership is $32",
+   "free": false,
+   "best_paid": false,
+   "notes": "Entry step before the PMP, which needs work experience",
+   "url": "https://www.nasdaq.com/articles/capm-certification-cost-and-requirements",
+   "cost_source": "https://pmstudycircle.com/pmi-membership-fee/"
+  },
+  {
+   "name": "ASQ Six Sigma Yellow Belt",
+   "area": "Quality and process improvement",
+   "cost": "$434 exam; ASQ members save $100",
+   "free": false,
+   "best_paid": false,
+   "notes": "Green Belt is the version employers ask for most",
+   "url": "https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ",
+   "cost_source": ""
+  },
+  {
+   "name": "FE Civil, then the PE Civil",
+   "area": "Licensure",
+   "cost": "$225 for the FE; $400 for the PE later",
+   "free": false,
+   "best_paid": true,
+   "notes": "Civil is the major where the PE license matters most",
+   "url": "https://ncees.org/engineering/fe/",
+   "cost_source": ""
+  }
+ ],
+ "courses": [
+  {
+   "name": "MIT OpenCourseWare: Civil Engineering",
+   "url": "https://ocw.mit.edu/courses/civil-and-environmental-engineering/",
+   "provider": "MIT OpenCourseWare",
+   "topic": "General civil engineering",
+   "kind": "course",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "awelist/awesome-civil-engineering"
+  },
+  {
+   "name": "Agile Project Management",
+   "url": "https://www.life-global.org/course/380-agile-project-management",
+   "provider": "HP / Life Global",
+   "topic": "Project Management",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "Beginner",
+   "hours": "0.5",
+   "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "KICKOFF",
+   "url": "https://www.pmi.org/kickoff",
+   "provider": "Project Management Institute",
+   "topic": "Project Management",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "Beginner",
+   "hours": "0.75",
+   "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "Project Management Essentials",
+   "url": "https://www.disasterready.org/free-certificate-project-management",
+   "provider": "Disaster Ready",
+   "topic": "Project Management",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "Beginner",
+   "hours": "5",
+   "source": "PanXProject/awesome-certificates"
+  }
+ ]
+}

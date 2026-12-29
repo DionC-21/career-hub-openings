@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tektronix** | Software Design Engineer Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6b00e67ea512f514bbde150a) |
+| **Imagine** | Summer 2027 Software Development Intern | Shakopee, MN | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aabffbc3e3ce93970c7b137) |
+| **Enterprise Mobility** | Intern - Software Engineer, Summer 2027 | St. Louis, MO | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6abd66684ac55253f5d5d3a7) |
 | **Aspen Technology** | Software Development Intern - Digital Grid Management - Summer 2027 | Medina, MN | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aaaeb05f6bd9d2d17c1a5b7) |
 | **Microsoft** | Software Engineer - CTJ - TS/SCI | Reston, VA | Entry-level job | 2026-12-12 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b1d770c4818b9566e31bfec) |
 | **Alarm.com** | Software Engineer | Needham, MA | Entry-level job | 2026-12-12 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae38cddc3139b475b5ae199) |
@@ -438,7 +441,6 @@
 | **FanDuel** | Software Engineer | Atlanta, GA | Entry-level job | 2026-12-08 1:51 PM | [Apply](https://boards.greenhouse.io/embed/job_app?token=8430228) |
 | **GRVTY** | Junior Software Engineer | Sterling, VA; Denver, CO | Entry-level job | 2026-12-08 1:41 PM | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) |
 | **Raytheon** | Software Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b18336d2577beec1bc143e5) |
-| **Microsoft** | Software Engineer- CTJ - POLY | Annapolis Junction, MD | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b15dcab6bbb371406ba740c) |
 | **Kentucky Farm Bureau Insurance** | Application Programmer Analyst Intern | Louisville, KY | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6b1831b6d3076a5cf9aa0503) |
 | **Lockheed Martin** | Software Engineer - E2 | Herndon, VA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6ac83471fcdafb60c6a48113) |
 | **Comcast** | Software Engineer 1 | New York, NY | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b1750d0b9f85466568f56b8) |
@@ -3004,5 +3006,3 @@
 | **Burns Engineering** | Software Engineer Intern | Pittsburgh, PA | Internship | 2026-10-26 2:51 PM | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) |
 | **ScoutBetter** | Software Engineer(Motorola Solutions) | Schaumburg, IL | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6adf86ad9a8c91d5c3586482) |
 | **RELX** | Tech Accelerate Graduate Program - Software Engineer (Boca Raton - June) | Boca Raton, FL | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a95ac594c22023a07934fdf) |
-| ↳ | Tech Accelerate Graduate Program - Software Engineer (Alpharetta - January) | Alpharetta, GA | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a95ac5e4c22023a07934fe8) |
-| ↳ | Tech Accelerate Graduate Program - Software Engineer (Alpharetta - June) | Alpharetta, GA | Entry-level job | 2026-10-26 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a95ac58cabc9f6703e190c3) |

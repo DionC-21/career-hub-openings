@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-368 postings from 90 to 180 days ago. Many of these have closed.
+366 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -371,6 +371,4 @@
 | **Brasfield & Gorrie, LLC** | MEP Co-op / Intern Positions - Fall 2026 | Greater Jacksonville, NC Area | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a29c09fd3ec8317fe1402a1) |
 | **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
 | **Carbon Valley Heating and Air** | HVAC Dispatcher | New Castle, Delaware | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a5b763dbab558e29aeeeb) |
-| **Blue Origin** | Spring 2027 Fluid Systems Engineering Internship - Graduate | Denver, CO, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dc1d3ec8317fe13f502) |
-| ↳ | Spring 2027 Fluid Systems Engineering Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dc0d3ec8317fe13f4fd) |
 | **Amentum** | Intern - Thermal Analysis Fall Intern | US-AL-Huntsville, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4622823dbab558e29a4578) |

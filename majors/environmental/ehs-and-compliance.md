@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CEVA SANTE ANIMALE** | Environmental Health & Safety Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f59eb9f85466568f17c0) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Summer 2027) | Findlay, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6aa77c6a930bff471a2a3520) |
 | **Triumvirate Environmental** | Environmental Specialist | Astoria, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aee8918caf8e660b87e0438) |
 | ↳ | Environmental Specialist | Newington, CT | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b20335f4ae9a950287bc194) |
@@ -323,7 +324,6 @@
 | **Infineon Technologies** | Internship – Environmental Health and Safety | Leominster, MA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b17140ecdbb1ec8fa4ab3e7) |
 | **Lennox** | EHS & Security Technology Analyst - Co-Op | Richardson, TX | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b16fc7a846376c5e53c6ebf) |
 | **CRH** | Intern - Environmental, Health, & Safety | Farmington Hills, MI | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b16ff180e5f00f17d06a14f) |
-| **CEVA SANTE ANIMALE** | Environmental Health & Safety Intern | Lenexa, KS | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f59eb9f85466568f17c0) |
 | **BMW Group** | Environmental Management Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f25cde7588c096cadcb3) |
 | **Minnesota Direct Care and Treatment** | Stream Biological Monitoring Crew Leader - Environmental Specialist 1 | Brainerd, MN | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16fb78b9f85466568f1bd0) |
 | ↳ | Stream Biological Monitoring Crew Leader - Environmental Specialist 1 | Saint Paul, MN | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16fb34846376c5e53c6d63) |

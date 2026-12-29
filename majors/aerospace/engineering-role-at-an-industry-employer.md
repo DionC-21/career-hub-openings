@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Quality Engineering Intern III (Summer 2027) Endicott, NY | Endicott, NY | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc60be1e98d304ea7f05f2) |
+| ↳ | Program Quality Engineering Intern III (Summer 2027), San Diego, CA | San Diego, CA | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc55cc29e5a8844e657ac1) |
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
 | **Northrop Grumman** | Calling all Cleared Systems Engineers! | Aurora, CO | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6abaf5ad1acb8fc6f09c2768) |
 | **Firefly Aerospace** | Internship - Mechanical Engineering - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c45cdbb1ec8fa4abafa) |
@@ -1506,5 +1508,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Summer Intern 2027 / Manufacturing Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b022069b2c65d24f91ed36d) |
 | ↳ | Summer Intern 2027 / Quality Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b02206aa950ebd73b60c1bc) |
 | **Mission Technologies, a division of HII** | Systems Engineer - 30471 | Pocasset, MA | Entry-level job | 2026-11-21 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af82d344ddfc50167b962ca) |
-| **BAE Systems, Inc.** | Program Quality Engineer I | Nashua, NH | Entry-level job | 2026-11-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ac817ccfe8f33a85d4fef3e) |
-| **Lockheed Martin** | Electrical Engineering Intern | Grand Prairie, TX | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afe954b21364a3788bcf030) |

@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | [Civil (general)](civil-general.md) | 1,500 | 226 | [1,440](../../archive/civil/civil-general.md) |
 | [Construction](construction.md) | 1,500 | 200 | [1,376](../../archive/civil/construction.md) |
-| [Structural](structural.md) | 1,500 | 198 | [1,210](../../archive/civil/structural.md) |
+| [Structural](structural.md) | 1,500 | 198 | [1,208](../../archive/civil/structural.md) |
 | [Transportation](transportation.md) | 1,242 | 140 | [728](../../archive/civil/transportation.md) |
 | [Water](water.md) | 859 | 127 | [494](../../archive/civil/water.md) |
 | [Geotechnical](geotechnical.md) | 572 | 81 | [246](../../archive/civil/geotechnical.md) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-441 postings from 90 to 180 days ago. Many of these have closed.
+440 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -441,7 +441,6 @@
 | **Technology Resource Experts, LLC** | Database Engineer - L0 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4b4b394f64ba41dcb5c0a8) |
 | **AssetMark** | Associate Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46c2b9971cd25b06f90098) |
 | **Moda Health** | Data Engineer I, II | Oregon | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a46b5300dd56c76cc2fa953) |
-| **TikTok** | Data Engineer Intern (Ads Data) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a30d20b524fd5657fe124a1) |
 | **TSMC** | Data Engineer (7747) Job Details / TSMC | San Jose, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4628104f64ba41dcb50dc4) |
 | **Phenom** | Associate Data Engineer | 300 Brookside Ave building 18 suite 200, Ambler, PA 19002, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29abb0d3ec8317fe13fbda) |
 | **Lincoln Financial** | Specialist, Actuarial Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d15c6538d03366dc93e41) |

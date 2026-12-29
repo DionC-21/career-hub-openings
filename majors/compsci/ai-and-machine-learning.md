@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Baseten** | Base Labs Research Scientist | San Francisco; United States | Research | 2026-12-29 12:10 PM | [Apply](https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8) |
 | **KeHE Distributors** | Associate Administrator, AI Platforms | Naperville, IL | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b16e0720e5f00f17d0684de) |
 | **ByteDance** | Research Scientist Graduate (Seed Model - Vision) - 2027 Start | San Jose, CA | Research | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b2135881622c669628f870d) |
 | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
@@ -1505,4 +1506,3 @@
 | **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Mountain View, CA | Research | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b18f262673928271bc187) |
 | **Medical Associates Clinic** | IT AI Development Summer Intern | Dubuque, IA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1ff05ce7b69084d9c45f) |
 | **Honeywell Technologies** | Artificial Intelligence/Machine Learning - Summer 2027 Intern | United States | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a8dd22347679c68bf5e4f34) |
-| **ByteDance** | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer | San Jose, CA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c0ba175a7562d0085b1d6) |

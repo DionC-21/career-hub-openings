@@ -921,8 +921,8 @@
 | **Simvay** | Junior Systems Administrator | Westlake, OH | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c65615d7b097d2df40462) |
 | **GE Vernova** | Generator Production Engineer-1 | Schenectady of America | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4d4731d27b2c4dda9b6ea9) |
 | **F5** | Cloud Support Engineer (SRE Development) | Denver, CO | Entry-level job | 2026-07-05 ~3:52 PM | [Apply](https://jobright.ai/jobs/info/69c76c7c1b5ad0288738cbbf) |
-| **Meta** | Production Engineer (University Grad) | Burlingame, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a29fbd5495d985b99426b2a) |
-| ↳ | Production Engineer (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a2a2729d3ec8317fe14225e) |
+| **Meta** | Production Engineer (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a2a2729d3ec8317fe14225e) |
+| ↳ | Production Engineer (University Grad) | Burlingame, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a29fbd5495d985b99426b2a) |
 | **RTX** | DevSecOps & Software Assurance Engineer I | US-IA-CEDAR RAPIDS-193 ~ 1120 Collins Rd NE ~ BLDG193 of America | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4da1a43122a76a8fd5628c) |
 | **Loretto** | Junior IT/Systems Administrator | Syracuse, NY, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a38bfb129c90c607e4e7ffd) |
 | **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA, USA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a28783d1dbd8437bebcb6db) |

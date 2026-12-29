@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,048 postings from 90 to 180 days ago. Many of these have closed.
+1,047 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1050,7 +1050,6 @@
 | **ByteDance** | Software Engineer Project Intern (Security Engineering) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a46a7a84f64ba41dcb5443b) |
 | **Tevora** | Cybersecurity Internship Fall 2026 - Threat | Irvine, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a34a3e629c90c607e4e0057) |
 | **Penn State University** | Cyber Information Assurance Analyst | Reston, VA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4620743dbab558e29a4277) |
-| **Oracle** | GDI Information Security Analyst Intern - OVIP | Reston, VA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e9e2e47fea1610bcab56e) |
 | **North Carolina Department of Agriculture and Consumer Services** | Departmental Analyst 9-P11 (Utility Security Analyst) | Lansing, MI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a6aa54f64ba41dcb5b1c4) |
 | **LMCU** | Identity and Access Management Intern | Grand Rapids, MI | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d7e28882f121f56a37c05) |
 | **360 SOC, Inc.** | SOC Analyst Internship | United States | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466ae1c2d11a6a4666ee8a) |

@@ -394,6 +394,6 @@
 | **Persistent Systems, LLC** | Intern - Hardware Engineer (Fall 2026) | New York, NY, US | Internship | 2026-07-02 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a395e86214ae004c7a1e0f9) |
 | **Advanced Energy** | PCB Design Engineer I | Eden Prairie, MN, US | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46d04a3dbab558e29a8bff) |
 | **X Development** | PhD Residency Intern - Physical ML & Hardware-in-the-Loop - Future of Compute | Mountain View, CA | Internship | 2026-07-02 6:30 PM | [Apply](https://x.company/careers/8616839002?gh_jid=8616839002) |
-| **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
+| **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
 | **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
 | **Amazon** | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |

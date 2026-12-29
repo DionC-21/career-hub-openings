@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CEVA SANTE ANIMALE** | Global Quality & Acceleration Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f5860e5f00f17d069873) |
+| ↳ | Quality Assurance Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f590bacfefb9f725ab81) |
+| **BAE Systems** | Quality Engineering Intern III (Summer 2027) Endicott, NY | Endicott, NY | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc60be1e98d304ea7f05f2) |
+| ↳ | Program Quality Engineering Intern III (Summer 2027), San Diego, CA | San Diego, CA | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afc55cc29e5a8844e657ac1) |
 | **DSV - Global Transport and Logistics** | Quality Assurance Assistant, Coordinator- 2nd Shift 3:30 pm- 12:30 AM | Northlake | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6afb6f83b2e06df25797439c) |
 | **iCapital** | Quality Assurance - Summer 2027 Intern | New York, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b1723830e5f00f17d06b9f1) |
 | **Firefly Aerospace** | Internship - Quality Assurance - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4b846376c5e53c86f3) |
@@ -764,8 +768,6 @@
 | **BAE Systems** | Quality Engineer I | Westminster, CO | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6b1705fc846376c5e53c76f7) |
 | **Tesla** | Internship, Reliability Engineer, Cell Engineering (Summer 2027) | Sparks, NV | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f29a0e5f00f17d0693b6) |
 | **N.C. Department of Information Technology** | Groundwater Quality Data & Visualization Intern | Raleigh, NC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16d4ce9f42096f7bd8f3d0) |
-| **CEVA SANTE ANIMALE** | Global Quality & Acceleration Intern | Lenexa, KS | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f5860e5f00f17d069873) |
-| ↳ | Quality Assurance Intern | Lenexa, KS | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f590bacfefb9f725ab81) |
 | **BMW Group** | Process Quality Intern(Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f285de7588c096cadcf4) |
 | ↳ | Battery Manufacturing Quality Intern Summer 2027 | Woodruff, SC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f263bacfefb9f725a6c8) |
 | **Alexion Pharmaceuticals, Inc.** | Associate Quality Control Analyst | Frederick, MD | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16efb5e00bdd2555939aca) |
@@ -1504,5 +1506,3 @@
 | **Wells Fargo** | Workflow & Quality Assurance Associate | Charlotte, NC | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aed1b42a2661405dc2c9274) |
 | **Volunteers of America Los Angeles** | Quality Assurance Reviewer | Los Angeles, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6af0ffcb7bf8e8b9eaf842e2) |
 | **Raytheon** | Metrology Database Support Engineer | Tucson, AZ | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee7bd95c81f621d3116dc4) |
-| ↳ | Quality Engineer (onsite) | Forest, MS | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee7bc6caf8e660b87e00ba) |
-| **Metalenz** | Optical Metrology Intern | Boston, MA | Internship | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application?embed=true) |

@@ -1510,11 +1510,11 @@
 | **Dayton-Phoenix Group, Inc.** | Product Engineering Co-op/Intern - 1st Shift | Dayton Phoenix Group, 1619 Kuntz Rd, Dayton, Ohio of America | Internship | 2026-07-02 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6a45645048d2f00f2a86d6fe) |
 | **Flexaseal Engineered Seals and Systems, LLC** | Mechanical Design Engineer | Houston, TX | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a46e140c2d11a6a46670e17) |
 | **Andgar Food Processing Equipment** | Design Engineer | Ferndale, WA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46bb7d971cd25b06f8ff6c) |
-| **Marketeq Talent** | AI Product Engineer — Internship | Miami, FL | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a46849c0dd56c76cc2f9b3c) |
 | **Quaise Energy** | Jr. Mechanical CAD Designer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466f9b8204a812e98c8530) |
 | **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
 | **Moog Inc.** | Associate Product Engineer | Buffalo, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4626473dbab558e29a4a32) |
+| **Marketeq Talent** | AI Product Engineer — Internship | Miami, FL | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46849c0dd56c76cc2f9b3c) |
 | **LG Electronics North America** | Product Development Engineer I | Alpharetta, GA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29ad370c4972328e7e50fc) |
 | **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c1f3d3ec8317fe1402f4) |
-| **ENTRUST Solutions Group** | Design Engineer I - New Grads Welcome! (May 2026) | Linthicum Heights, Maryland | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4677fe0dd56c76cc2f9801) |
-| ↳ | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |
+| **ENTRUST Solutions Group** | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |
+| ↳ | Design Engineer I - New Grads Welcome! (May 2026) | Linthicum Heights, Maryland | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4677fe0dd56c76cc2f9801) |

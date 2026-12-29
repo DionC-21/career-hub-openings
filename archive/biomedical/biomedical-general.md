@@ -110,6 +110,6 @@
 | **Prime Healthcare** | BioMed Engineer I | Montclair,California,United States | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4f76f01544d7246c0d5711) |
 | **Prime** | BioMed Engineer I | Montclair, CA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4e06729469c0662034a28b) |
 | **Montclair Hospital Medical Center** | BioMed Engineer I | Montclair, CA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a4dc3a84c6c9f7a619f8971) |
-| **Nuvance Health** | Biomedical Engineer I | Norwalk, Connecticut | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4686c3c2d11a6a4666f5b3) |
 | **TRIMEDX** | Biomedical Engineering Intern | Stamford, CT, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4665e9c2d11a6a4666edfe) |
+| **Nuvance Health** | Biomedical Engineer I | Norwalk, Connecticut | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4686c3c2d11a6a4666f5b3) |
 | **Northwell Health** | Biomedical Engineer I | Norwalk, CT | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47447c8204a812e98cb73c) |

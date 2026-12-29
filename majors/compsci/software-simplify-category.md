@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-790 postings from the last 90 days, newest first. Updated 2026-12-29.
+791 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Washington Nationals** | Junior Analyst - Game Strategy | Washington, DC | Entry-level job | 2026-12-29 11:02 AM | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) |
 | **Progress Rail** | Intern 3 - Student Support | Southlake, TX | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
 | **Infosys** | Technology Consultant 1 - Multiple Teams | San Jose, CA | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2254963) |
 | ↳ | Healthcare Tech Consultant | Tempe, AZ | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574) |

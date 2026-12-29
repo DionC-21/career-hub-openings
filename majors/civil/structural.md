@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Thornton Tomasetti** | Structural Engineer | San Diego, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adf71fe0a4cc7090f97f27f) |
+| **Thornton Tomasetti** | Structural Engineer Intern | Miami, FL | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6afb1d915305ed998d919f1e) |
+| ↳ | Structural Engineer | San Diego, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adf71fe0a4cc7090f97f27f) |
 | **WSP in the U.S.** | Structural Engineering Intern- Summer 2027 | Raleigh, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6af23db662fb9f5fcd8960bd) |
 | ↳ | Early Career Bridge Inspection Engineer | Troy, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6afb5652484fef921e04a5f9) |
 | ↳ | Associate Structural Engineer (Buildings) | San Francisco, CA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6afb56397d1820d918c29171) |
@@ -144,7 +145,6 @@
 | **KPFF Consulting Engineers** | 2027 Structural Engineer Summer Internship - Seniors and MS Students | Irvine, CA | Internship | 2026-12-24 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6b2d26737dc005e5d7574820) |
 | **Thornton Tomasetti** | Structural Engineer | San Francisco, CA | Entry-level job | 2026-12-24 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6ab2f10c78c69ff506c4157a) |
 | **Jacobs** | Entry Level Structural Engineer - Ports & Maritime | Bellevue, WA | Entry-level job | 2026-12-24 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b2d3d3101d02c0be7f11f2b) |
-| **Thornton Tomasetti** | Structural Engineer Intern | Miami, FL | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6abc0f043217d1d13329cde8) |
 | **Boom Supersonic** | Turbomachinery Structural Analysis Engineer | Centennial, CO | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a8fb45c8ffa38557e6c9f51) |
 | **AG&E** | Structural Graduate Engineer | Las Vegas, NV | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b10695f2359c0f0a54eb960) |
 | ↳ | Structural Graduate Engineer | Denver, CO | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b106974311724ec505f9491) |

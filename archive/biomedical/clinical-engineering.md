@@ -22,4 +22,4 @@
 | ↳ | Biomedical Engineer I, Biomed/Clinical Engineering | New York, NY | Entry-level job | 2026-07-15 ~8:23 AM | [Apply](https://jobright.ai/jobs/info/6a5715d021f64463ad357dd8) |
 | **AdventHealth** | Clinical Engineer | Calhoun, GA | Entry-level job | 2026-07-07 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a4d20bbc643fd23fed3bc42) |
 | ↳ | Clinical Engineer | Calhoun, GA | Entry-level job | 2026-07-03 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a483df34f64ba41dcb58b99) |
-| **AdventHealth Colorado** | Clinical Engineer | ADVENTHEALTH GORDON, US | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4689928204a812e98c8c5c) |
+| **AdventHealth Colorado** | Clinical Engineer | ADVENTHEALTH GORDON, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4689928204a812e98c8c5c) |

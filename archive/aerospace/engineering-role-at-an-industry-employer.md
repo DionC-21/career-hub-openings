@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems, Inc.** | Program Quality Engineer I | Nashua, NH | Entry-level job | 2026-11-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ac817ccfe8f33a85d4fef3e) |
+| **Lockheed Martin** | Electrical Engineering Intern | Grand Prairie, TX | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afe954b21364a3788bcf030) |
 | **Safran Defense & Space, Inc.** | Manufacturing Engineering Internship Job Details / Safran DSI | Bedford, NH | Internship | 2026-11-21 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6acdf655ee9da536dc21b6f0) |
 | **Raytheon** | Analog & Power Electrical Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-11-21 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6ada7a12e4b94611ab85d216) |
 | **L3Harris Technologies** | Structural Engineer Internship | Canoga Park, CA | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b007cbb89d8ca1e84956963) |
@@ -3006,5 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Materials Engineer | Sunnyvale, CA | Entry-level job | 2026-08-24 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a8c93e5cde3717f9e9be06b) |
 | **BAE Systems** | Systems Integration & Test Engineer I – Test Engineer and Scripting - Space Vehicles | Boulder, CO | Entry-level job | 2026-08-24 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a8c995e2f736c304f2a6bf8) |
 | ↳ | Systems Engineer - Integration and Test | Hudson, New Hampshire | Internship | 2026-08-24 ~3:05 PM | [Apply](https://jobright.ai/jobs/info/6a8c7ed61d96e6541c8c139e) |
-| **Gulfstream Aerospace** | Spring 2027 - IEF - Electrical Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bc96a4afae74a083516e9) |
-| ↳ | Spring 2027 - IEF - Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bce804afae74a08351872) |

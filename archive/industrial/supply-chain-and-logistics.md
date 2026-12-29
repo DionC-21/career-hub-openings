@@ -639,10 +639,10 @@
 | **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Lake Mary, FL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e5e7909ecfd704b3e88c1) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
 | **Medical University of South Carolina** | Intern (Supply Chain) | Charleston, South Carolina, US | Internship | 2026-07-02 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a46b35b8204a812e98c996e) |
-| **Daifuku** | 1st Shift Inventory Control Coordinator | Hobart, IN, US | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a468a88971cd25b06f8f100) |
-| **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
 | **Tata Consultancy Services** | Business Analytics AI and Supply Chain Analyst | Spring, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466fc98204a812e98c853a) |
 | **Seattle Children's** | Research Materials Management Coordinator | Seattle, Washington of America | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f11043825a315d7ca35e3b) |
 | **Oracle** | ONA AI Agent Intern (Logistics Focus) - OVIP | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a39e49e6484fb75f2b34065) |
+| **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
 | **Leupold + Stevens, Inc.** | Inventory Control Specialist 1 | Beaverton, OR | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45552ac2d11a6a46668d17) |
+| **Daifuku** | 1st Shift Inventory Control Coordinator | Hobart, IN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468a88971cd25b06f8f100) |
 | **CITGO** | Maintenance and Supply Chain Intern | CITGO Corporate Headquarters, Houston, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45450f3dbab558e29a0af0) |

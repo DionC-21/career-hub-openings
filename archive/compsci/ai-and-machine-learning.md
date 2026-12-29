@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer | San Jose, CA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c0ba175a7562d0085b1d6) |
 | **Synopsys Inc** | Summer 2027: Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1b115ecff1146cbfb49827) |
 | **Meta** | Research Scientist Intern, Ranking & Recommendations (PhD) | Bellevue, WA | Research | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae1040705a39c3e2c70f221) |
 | ↳ | Research Scientist Intern, FAIR - Video Generation Self-Improvement (PhD) | Menlo Park, CA | Research | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae10406829a3bada15f9a01) |
@@ -3005,4 +3006,3 @@
 | **AppLovin** | ML Infrastructure Engineer | Palo Alto, CA | Entry-level job | 2026-10-05 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/69965e25e0bddb6acac4cfd3) |
 | **Thales** | AI Engineer Apprentice | Glasgow, UK | Internship | 2026-10-05 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Glasgow/XMLNAME-2027-AI-Engineer-Apprentice---AI-and-Data-Science-Graduate-Level-Apprenticeship_R0337760) |
 | ↳ | Machine Learning Apprentice - Level 6 AI Engineer | Templecombe, UK | Internship | 2026-10-05 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Templecombe/XMLNAME-2027-Machine-Learning-Apprentice---Level-6-AI-Engineer_R0337867-1) |
-| ↳ | AI Engineer Apprentice - Machine Learning | Crawley, UK | Internship | 2026-10-05 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Crawley/XMLNAME-2027-AI-Engineer-Apprentice---Level-6-Machine-Learning_R0337755) |

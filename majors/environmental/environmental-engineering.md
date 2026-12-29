@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
 | **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
 | ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
@@ -286,7 +287,6 @@
 | **EA Engineering, Science, and Technology, Inc., PBC** | Early Career Environmental Engineer | Albuquerque, NM | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6adf569e5dc7953215a3dfd3) |
 | **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Indiana Harbor, Indiana | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6aa500f442411952ff9a66cf) |
-| **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Midlothian, VA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aea122b1ba298c77776f165) |
 | **Grain & Protein Technologies** | Intern, Environmental | Assumption, IL | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16d0249f42096f7bd8f117) |
 | **Nestlé** | 2027 Safety, Health & Environmental Intern | Marysville, OH | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb663982f0ac077443943f) |

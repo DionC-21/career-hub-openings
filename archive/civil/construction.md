@@ -1373,12 +1373,12 @@
 | ↳ | Construction Materials Technician Intern | Taylorsville, UT, US | Internship | 2026-07-03 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a0f8ff480bf0430c7635182) |
 | **Austin Commercial** | Construction Engineering Internship (Texas/Arizona/Florida/California) - Austin Commercial | Phoenix, Arizona | Internship | 2026-07-02 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a46e9adc2d11a6a466710eb) |
 | **Gannett Fleming** | Staff Engineer, Construction Services | Laredo, TX, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a42c7731cc9cc2b12fecca6) |
-| **Wells** | JUNIOR PRECONSTRUCTION ENGINEER | Waukesha, WI | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/69f108cf8d8d624381a99ef7) |
-| **Keeley Construction Group** | Summer 2027 Construction Estimating Internship | Fargo, North Dakota | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a468c67c2d11a6a4666f6f9) |
-| ↳ | Summer 2027 Construction Management Internship | Charlotte, North Carolina | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a468c63c2d11a6a4666f6f6) |
-| ↳ | Summer 2027 Construction Management Internship | St. Louis, Missouri | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a468c62c2d11a6a4666f6f4) |
-| ↳ | Summer 2027 Construction Management Internship | New Braunfels, Texas | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a468c5e3dbab558e29a7881) |
-| ↳ | Summer 2027 Traveling Construction Management Internship | Canton, Ohio | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a468c5c8204a812e98c8d35) |
+| **Wells** | JUNIOR PRECONSTRUCTION ENGINEER | Waukesha, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f10ded8feca91f1491e1fd) |
 | **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Federal Way, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f140d88d8d624381a9b3ea) |
-| **Keeley Construction Group** | Summer 2027 Traveling Construction Management Internship | Canton, OH | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a467956c2d11a6a4666f294) |
+| **Keeley Construction Group** | Summer 2027 Construction Estimating Internship | Fargo, North Dakota | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c67c2d11a6a4666f6f9) |
+| ↳ | Summer 2027 Construction Management Internship | Charlotte, North Carolina | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c63c2d11a6a4666f6f6) |
+| ↳ | Summer 2027 Construction Management Internship | St. Louis, Missouri | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c62c2d11a6a4666f6f4) |
+| ↳ | Summer 2027 Construction Management Internship | New Braunfels, Texas | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c5e3dbab558e29a7881) |
+| ↳ | Summer 2027 Traveling Construction Management Internship | Canton, Ohio | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c5c8204a812e98c8d35) |
+| ↳ | Summer 2027 Traveling Construction Management Internship | Canton, OH | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a467956c2d11a6a4666f294) |
 | **Eureka Casino Resort** | Construction Engineer | Seabrook, NH 03874, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a464394971cd25b06f8d082) |

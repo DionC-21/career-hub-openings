@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CEVA SANTE ANIMALE** | Global Industrial Development Intern | Lenexa, KS | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6b16f59fb9f85466568f17c1) |
 | **ID Logistics US** | Intern, Industrial Engineering | West Jefferson, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6ae3aa5ad45dc30fb7d2b7e6) |
 | **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **John Deere** | Part Time Student- Industrial Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b1532ff762b44279960e443) |
@@ -155,7 +156,6 @@
 | **DHL** | Industrial Engineer | Dallas, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a163b7404ccda68b5d780) |
 | **Nokia** | Optics Mfg Industrial Engineering Intern | Allentown, PA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b1748a7b9f85466568f5264) |
 | **Lhoist** | Industrial Solutions Developer Intern | Calera, AL | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173624de7588c096cb0f96) |
-| **CEVA SANTE ANIMALE** | Global Industrial Development Intern | Lenexa, KS | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f59fb9f85466568f17c1) |
 | **The Haskell Company** | Summer 2027 Industrial Water Design Intern | Salt Lake City, UT | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dbeb9f42096f7bd8f7fd) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
 | **Highway Transport Logistics, Inc.** | Industrial Engineer/Analyst Intern | United States | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b16a109a0ce988b34cf5d7e) |

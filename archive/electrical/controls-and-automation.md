@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-650 postings from 90 to 180 days ago. Many of these have closed.
+647 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -652,7 +652,4 @@
 | **GE Vernova** | Engineer – I&C Systems Design | Wilmington NC USA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a298e33495d985b99424230) |
 | **Daikin Applied Americas** | Controls System Integrator I | Elmhurst, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e5e8083d7144289818925) |
 | **Daifuku** | Controls Engineer I | Erlanger, KY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42e5831cc9cc2b12fed417) |
-| **Blue Origin** | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Denver, CO, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dbd495d985b99424b7b) |
-| ↳ | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dbb495d985b99424b79) |
-| ↳ | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Greater Seattle Area, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dbe495d985b99424b7d) |
-| ↳ | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |
+| **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |

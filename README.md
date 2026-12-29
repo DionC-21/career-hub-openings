@@ -4,16 +4,16 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,924 | 648 | 3,792 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,924 | 650 | 3,786 |
 | [Biomedical engineering](majors/biomedical/README.md) | 692 | 52 | 531 |
 | [Chemical engineering](majors/chemical/README.md) | 1,939 | 190 | 1,161 |
-| [Civil engineering](majors/civil/README.md) | 8,006 | 1,050 | 6,059 |
+| [Civil engineering](majors/civil/README.md) | 8,006 | 1,050 | 6,057 |
 | [Computer engineering](majors/computer/README.md) | 3,496 | 482 | 1,839 |
-| [Computer science](majors/compsci/README.md) | 11,616 | 2,401 | 11,947 |
-| [Electrical engineering](majors/electrical/README.md) | 6,125 | 864 | 5,553 |
-| [Environmental engineering](majors/environmental/README.md) | 3,551 | 433 | 2,160 |
-| [Industrial engineering](majors/industrial/README.md) | 5,467 | 909 | 6,959 |
-| [Mechanical engineering](majors/mechanical/README.md) | 7,522 | 1,164 | 8,558 |
+| [Computer science](majors/compsci/README.md) | 11,618 | 2,408 | 11,945 |
+| [Electrical engineering](majors/electrical/README.md) | 6,125 | 864 | 5,550 |
+| [Environmental engineering](majors/environmental/README.md) | 3,551 | 435 | 2,159 |
+| [Industrial engineering](majors/industrial/README.md) | 5,467 | 914 | 6,960 |
+| [Mechanical engineering](majors/mechanical/README.md) | 7,522 | 1,164 | 8,553 |
 
 ## Certificates and courses
 
@@ -99,12 +99,12 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
 - [Security](majors/compsci/security.md) (1,500)
 - [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,396)
-- [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,220)
+- [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,221)
 - [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (980)
 - [Data science and analytics](majors/compsci/data-science-and-analytics.md) (754)
 - [Systems and low-level](majors/compsci/systems-and-low-level.md) (729)
 - [Data engineering](majors/compsci/data-engineering.md) (578)
-- [Software (Simplify category)](majors/compsci/software-simplify-category.md) (790)
+- [Software (Simplify category)](majors/compsci/software-simplify-category.md) (791)
 - [QA and test automation](majors/compsci/qa-and-test-automation.md) (424)
 - [Quant and trading](majors/compsci/quant-and-trading.md) (155)
 - [Games and graphics](majors/compsci/games-and-graphics.md) (90)
