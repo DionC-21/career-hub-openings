@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-12 postings from 90 to 180 days ago. Many of these have closed.
+13 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nutrien** | Co-op Student, Process Safety Engineer | Aurora, NC | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc13573217d1d13329ceef) |
 | **Fervo Energy** | Process Safety Internship | Houston, TX | Internship | 2026-09-26 ~1:11 PM | [Apply](https://jobright.ai/jobs/info/6a9b2ed890a313642c658f7f) |
 | **CITGO** | LC HSE Intern - Process Safety Job Details / CITGO Petroleum Corporation | Lake Charles, Louisiana | Internship | 2026-09-20 ~11:31 PM | [Apply](https://jobright.ai/jobs/info/6ab08131dd960b41564193a3) |
 | ↳ | LM PSM Intern Job Details / CITGO Petroleum Corporation | Lemont, IL | Internship | 2026-09-20 ~11:31 PM | [Apply](https://jobright.ai/jobs/info/6ab0812cde327d3e210d80e5) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-679 postings from the last 90 days, newest first. Updated 2026-12-28.
+668 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -674,14 +674,3 @@
 | **Qualcomm** | Digital ASIC Design Engineer | San Diego, CA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a8367491081a745e970ef66) |
 | **Positron AI** | ASIC Physical Design Engineer | United States | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf1d9064da25272dfadd3) |
 | ↳ | ASIC Design Engineer | United States | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf1d60e027c0f3b392ea2) |
-| **Keysight Technologies** | EDA AI/ML Software Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c82d6acfd3dd29fd0ed) |
-| ↳ | EDA AI/ML Layout Engineering Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c7ca9a644f96568b3ed) |
-| **Apple** | Design Verification Engineer | Sunnyvale, CA | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc5821187b1378d873da7e) |
-| **Tesla** | AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI | Palo Alto, CA; Austin, TX | Internship | 2026-09-29 6:29 PM | [Apply](https://www.tesla.com/careers/search/job/285088) |
-| ↳ | AI Hardware RTL Design Engineer Intern - AI Hardware | Palo Alto, CA; Austin, TX | Internship | 2026-09-29 6:29 PM | [Apply](https://www.tesla.com/careers/search/job/285089) |
-| **Qualcomm** | Processor ASIC RTL Design Engineer - ASICS Engineering | San Diego, CA | Entry-level job | 2026-09-29 2:18 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721303445) |
-| **RTX** | FPGA Engineering Co-op (Spring/Summer 2027) | Cedar Rapids, IA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc3fc892b2612ef0f8dda3) |
-| ↳ | FPGA/ASIC Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc40247119e56191cec4d8) |
-| **NVIDIA** | PhD Research Intern - AI Accelerator Design and VLSI | Santa Clara, CA | Research | 2026-09-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1) |
-| ↳ | Applied Machine Learning Engineer - AI for VLSI Design | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576) |
-| **Collins Aerospace** | FPGA Engineer I (Onsite) | Fort Wayne, IN | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abe00890e027c0f3b397a5d) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,033 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,025 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ac200b34ac55253f5d6b08d) |
+| ↳ | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
 | **Dameron Hospital Association** | SUPPLY CHAIN DISTRIBUTION TECH (FT) | Stockton, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3303d2a1c613142a3bd0cd) |
 | **James Hardie** | Production Planner | Chicago, IL | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32f8dba1c613142a3bce4d) |
 | **American Honda Motor Company, Inc.** | Procurement Sourcing Specialist | Raymond, OH | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b071e68b624dcc57de779a3) |
@@ -18,7 +20,6 @@
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
 | ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
-| **HDR** | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
 | **ASSA ABLOY Group** | Rotational Development Program, Engineering, Operations, and Supply Chain | New Haven, CT | Entry-level job | 2026-12-27 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6af7ee90c7349029d7099a42) |
 | **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1bccd0ffb3d4fea6b6be5) |
 | ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1c057500b01124c77ec18) |
@@ -26,7 +27,6 @@
 | **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-27 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3137e9a1c613142a3b512c) |
 | **Brooks Automation** | Buyer/Planner | Chelmsford, MA | Entry-level job | 2026-12-27 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1b3baa62673928271bd095) |
 | **Corevanta Labs** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6b30fdd24eb7c84abddab4f0) |
-| **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6a85c38f2f4f0014cae25e49) |
 | **Accuray** | Sourcing Data Management Intern | Madison, WI | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6abe886f4ac55253f5d612aa) |
 | **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e3b2253dbcd7bb024583) |
 | **Winthrop Crossing** | Integrated Supply Chain & Manufacturing Internship | Ladysmith, Wisconsin | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31d55fa1c613142a3b5b01) |
@@ -1031,11 +1031,3 @@
 | **Lenovo** | Global Supply Chain Rotational Program - Engineering | Whitsett, NC | Entry-level job | 2026-09-30 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6abd065a372c01f6cd71de9b) |
 | **Trane Technologies** | Material Planner | La Crosse, WI | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6ab6c0ed634ec6aa7c0d4696) |
 | **Northrop Grumman** | 2026 Associate Component Test Lab Production Planner & Scheduler or CTL Production Planner & Scheduler Dulles VA | Dulles, VA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abc68b7752643de1e5d8142) |
-| **ICF** | 2027 Summer Intern, Transportation Planner (Arlington, VA) | Arlington, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abbf7b3d6acfd3dd29fb1ab) |
-| **USA Legwear** | Global Sourcing Assistant | New York, NY | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2a39d6acfd3dd29fc8e5) |
-| **Egan Company** | Procurement Intern - Summer 2027 | Champlin, MN | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1e93b23c6fb2b81a5404) |
-| **HCA Healthcare** | Materials Specialist Supply Chain PRN | San Jose, CA | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbec79b23c6fb2b81a3da4) |
-| **AKRF** | Traffic and Transportation Intern | New York, NY | Internship | 2026-09-29 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6abbd7d1d6acfd3dd29fa21a) |
-| **Brown University Health** | Supply Chain Systems Analyst | Providence, RI | Entry-level job | 2026-09-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6abb2955ee0b348be729dee0) |
-| **Amca** | Sourcing Intern (Summer 2027) | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc667b2668e0eab35c215d) |
-| ↳ | Supply Chain Engineering Internship (Summer 2027) | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc6668bf15c0ae50138b61) |

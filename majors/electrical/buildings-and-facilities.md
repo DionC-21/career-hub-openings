@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-231 postings from the last 90 days, newest first. Updated 2026-12-28.
+229 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -235,5 +235,3 @@
 | ↳ | 2027 Summer Intern: Data Center Engineer - Electrical | New York, NY | Internship | 2026-10-05 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6abb048dd2914e9273eee572) |
 | **Eaton** | Electrical Designer | Greenwood, SC | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a84a04fe12474455273b716) |
 | **MERIT ELECTRICAL GROUP, INC.** | Electrical Project Engineer Internship - Summer 2027 | Oakmont, Pennsylvania | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeb7b5064da25272e02423) |
-| **Ford Pro** | Exterior Lighting Engineer | Dearborn, MI | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe97fa9a644f965688d17) |
-| **WSP** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-09-29 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abbd0b6b23c6fb2b81a3223) |

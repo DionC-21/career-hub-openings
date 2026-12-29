@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2026-12-28 against 9,242 companies with an open posting.
+Checked 2026-12-29 against 9,184 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
@@ -9,7 +9,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Robotics and autonomy
 
-7 of 34 missing: Agility Robotics, Sanctuary AI, Desktop Metal, Markforged, Universal Robots, FANUC, Amazon Robotics.
+8 of 34 missing: Agility Robotics, Sanctuary AI, Locus Robotics, Desktop Metal, Markforged, Universal Robots, FANUC, Amazon Robotics.
 
 ## Semiconductors and computer hardware
 
@@ -21,7 +21,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Automotive and energy
 
-6 of 51 missing: NextEra, Enphase, [QuantumScape](https://careers.quantumscape.com/), TAE, [Florida Power & Light](https://www.nexteraenergy.com/careers/join-our-team/recent-grads.html), Fluence.
+7 of 51 missing: NextEra, Enphase, [QuantumScape](https://careers.quantumscape.com/), TAE, Fervo, [Florida Power & Light](https://www.nexteraenergy.com/careers/join-our-team/recent-grads.html), Fluence.
 
 ## Civil, construction and environmental
 
@@ -41,7 +41,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Software and tech
 
-15 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Confluent, Shopify, Okta, Palo Alto Networks, Hugging Face, Zoom, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
+16 of 108 missing: [xAI](https://job-boards.greenhouse.io/xai), Canva, Confluent, Shopify, Okta, Palo Alto Networks, Hugging Face, Zoom, Dropbox, Epic Systems, HubSpot, Yelp, Nextdoor, Ansys, [MathWorks](https://www.mathworks.com/company/jobs/opportunities/25610-multiple-openings-engineering-development-group-internship), Bentley Systems.
 
 ## AI labs and companies
 

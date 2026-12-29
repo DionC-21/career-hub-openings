@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-296 postings from 90 to 180 days ago. Many of these have closed.
+302 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Civil & Environmental Consultants, Inc.** | Environmental Intern - Summer 2027 | Mayfield Heights, OH | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6ab1e9cb191d8c340dbdd325) |
+| **SLAC National Accelerator Laboratory** | Intern - Environmental Geochemistry Research | Menlo Park, CA | Research | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc2297a9a644f96568a70d) |
+| **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
+| **Stanford University** | Intern - Environmental Geochemistry Research | Menlo Park, CA | Research | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abc00c93217d1d13329c865) |
+| **Dakota Gasification Company** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
+| **Amrize** | Environmental Engineer Intern (Summer 2027) | Midlothian, Texas | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abba1b65716c5ea52d0851f) |
 | **Arizona Public Service - APS** | 2027 Summer Internship - Environmental | Phoenix, AZ | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6abae877be5f1e9325118110) |
 | **GlobalFoundries** | Environmental Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad1e3ee0b348be729baa6) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Atlanta, GA | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6aa5e068930bff471a2a0114) |
@@ -300,5 +306,5 @@
 | **CDM Smith** | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
 | **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |
+| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |
 | **Raytheon** | Environmental Test Engineer I | Tucson, AZ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462de04f64ba41dcb512fd) |
-| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |

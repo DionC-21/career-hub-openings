@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-564 postings from the last 90 days, newest first. Updated 2026-12-28.
+559 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -565,8 +565,3 @@
 | ↳ | Environmental Scientist | Lenexa, KS | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a7cbe8f77d5f033c4b90602) |
 | **Trileaf Corporation** | Environmental Project Scientist | Orlando, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3a8b372c01f6cd71f07c) |
 | ↳ | Environmental Project Scientist | Maitland, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3685372c01f6cd71eedd) |
-| **LSA** | Assistant Environmental Planner | Irvine, CA | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc71c62668e0eab35c2434) |
-| **State of Tennessee** | ECOLOGY TECHNICAL SPECIALIST - 09222026-81096 | Knoxville, TN | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6ab24485f9692ca98b04cffb) |
-| **Tighe & Bond** | Entry Level Environmental Scientist- Wetlands - Summer 2027 | Portsmouth, NH | Internship | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbec73a9a644f965688ea1) |
-| **Austin Brockenbrough & Associates, LLC** | Environmental Science Intern | Wilkesboro, NC | Internship | 2026-09-29 ~8:21 AM | [Apply](https://jobright.ai/jobs/info/6abb3f423db4ca81fc7c7453) |
-| **State of Tennessee** | TENNESSE DEPARTMENT OF ENVIRONMENT AND CONSERVATION (TDEC) ENVIRONMENTAL SCIENTIST 1 - 09232026-81240 | Nashville, TN | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6ab3959416511e254891c4ac) |

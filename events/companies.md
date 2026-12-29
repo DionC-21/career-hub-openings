@@ -26,7 +26,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Dassault Systemes |  | [SIMULIA Americas User Conference 2027](https://myevents.3ds.com/simulia-americas-users-conference-2027) | 2027-05-03 to 2027-05-05 | Detroit, MI | Paid | Mechanical, Aerospace | Simulation |
 | Databricks | 15 | [Data + AI Summit 2027](https://www.databricks.com/dataaisummit) | 2027-06-21 to 2027-06-24 | San Francisco, CA and online | Check the site | Computer science, Industrial | Data engineering and AI |
 | Datadog | 1 | [DASH 2027](https://dash.datadoghq.com/) | 2027-06-15 to 2027-06-16 | New York, NY | Paid | Computer science | Reliability and monitoring |
-| Dell | 23 | [Dell Technologies World 2027](https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview) | 2027-05-24 to 2027-05-27 | Las Vegas, NV | Paid | Computer science, Computer | Computing infrastructure |
+| Dell | 21 | [Dell Technologies World 2027](https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview) | 2027-05-24 to 2027-05-27 | Las Vegas, NV | Paid | Computer science, Computer | Computing infrastructure |
 | Dynatrace |  | [Dynatrace Perform 2027](https://www.dynatrace.com/perform/pricing-travel/) | 2027-02-16 to 2027-02-18 | Las Vegas, NV | Paid | Computer science | Observability |
 | Electronics industry |  | [APEX EXPO 2027](https://www.apexexpo.org/) | 2027-04-03 to 2027-04-08 | Anaheim, CA | Check the site | Electrical, Mechanical, Industrial | Electronics manufacturing |
 | Electronics industry |  | [DesignCon 2027](https://www.designcon.com/) | 2027-02-02 to 2027-02-04 | Santa Clara, CA | Check the site | Electrical, Computer | Chip, board and system design |
@@ -35,15 +35,15 @@ Openings is how many postings from that company are in this repository now. A bl
 | Esri | 23 | [Esri Education Summit 2027](https://www.esri.com/en-us/about/events/education-summit/overview) | 2027-07-10 to 2027-07-11 | San Diego, CA | Check the site | Civil, Environmental, Computer science | GIS in education |
 | Esri | 23 | [Esri User Conference 2027](https://www.esri.com/en-us/about/events/uc/overview) | 2027-07-12 to 2027-07-16 | San Diego, CA | Paid; ask about student rates | Civil, Environmental, Computer science | The largest GIS conference |
 | Esri | 23 | [Geodesign Summit 2027](https://www.esri.com/en-us/about/events/geodesign-summit/overview) | 2027-04-13 to 2027-04-15 | Redlands, CA | Paid | Civil, Environmental | Planning with GIS |
-| Google | 27 | [Google Cloud Next 2027](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open) | 2027-04-13 to 2027-04-15 | Las Vegas, NV | Paid | Computer science, Computer | Cloud and AI |
+| Google | 29 | [Google Cloud Next 2027](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open) | 2027-04-13 to 2027-04-15 | Las Vegas, NV | Paid | Computer science, Computer | Cloud and AI |
 | Grafana Labs |  | [GrafanaCON 2027](https://grafana.com/events/grafanacon/) | 2027-04-27 to 2027-04-29 | New York, NY | Paid | Computer science | Monitoring |
-| Hewlett Packard Enterprise | 159 | [HPE Discover 2027](https://www.hpe.com/us/en/discover.html) | 2027-06-21 to 2027-06-24 | Las Vegas, NV | Paid | Computer science, Computer | Servers, storage and networking |
+| Hewlett Packard Enterprise | 156 | [HPE Discover 2027](https://www.hpe.com/us/en/discover.html) | 2027-06-21 to 2027-06-24 | Las Vegas, NV | Paid | Computer science, Computer | Servers, storage and networking |
 | KiCad |  | [KiCon North America 2027](https://kicon.kicad.org/na2027/) | 2027-06-09 to 2027-06-11 | San Jose, CA | Paid | Electrical, Computer | Open source circuit board design |
 | MathWorks | 0 | [MathWorks Automotive Conference 2027](https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html) | 2027-05-04 | Plymouth, MI | Check the site | Mechanical, Electrical, Computer | Vehicle software and controls |
 | Microsoft | 164 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
 | Microsoft | 164 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
-| NVIDIA | 192 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
-| Oracle | 30 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
+| NVIDIA | 188 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
+| Oracle | 28 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
 | Procore |  | [Groundbreak 2027](https://www.procore.com/groundbreak) | 2027-09-15 to 2027-09-16 | Anaheim, CA | Paid | Civil, Industrial | Construction technology |
 | Red Hat | 4 | [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | 2027-05-24 to 2027-05-27 | Boston, MA | Paid | Computer science, Computer | Open source and Linux |
 | RISC-V International |  | [RISC-V Summit North America 2027](https://riscv.org/) | 2027-02-16 to 2027-02-18 | San Francisco, CA | Check the site | Electrical, Computer | Open processor architecture |
@@ -82,14 +82,14 @@ Openings is how many postings from that company are in this repository now. A bl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI labs |  | [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) |  |  | Free for most | Computer science, Computer | Usually announced a few weeks ahead |
 | AIAA with industry sponsors |  | [Design/Build/Fly 2027](https://www.aiaa.org/dbf) | 2027-04-15 to 2027-04-18 | Tucson, AZ | Team fee may apply | Aerospace, Mechanical, Electrical | Radio-controlled aircraft |
-| Amazon | 580 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
+| Amazon | 574 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
 | AMD | 28 | [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | 2027-03-15 to 2027-06-15 | Online | Free | Electrical, Computer, Computer science | FPGA and GPU projects; project due June 15, 2027. Apply by 2027-03-15 |
-| Apple | 89 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
+| Apple | 88 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
 | AWS, Google Cloud, Microsoft and others |  | [Company hackathons on Devpost](https://devpost.com/hackathons) |  |  | Free | Computer science, Computer | Rolling; filter by online |
 | Bell and the Vertical Flight Society |  | [Student Design Competition](https://vtol.org) | 2027-05-31 | Online | Free | Aerospace, Mechanical | Aircraft design by teams of up to ten. Apply by 2027-05-31 |
 | Capital One | 3 | [Tech Summit](https://www.capitalonecareers.com) |  |  | Free | Computer science, Computer | Virtual; ran in late July 2026 |
 | Chevron and AIChE |  | [Chem-E-Car and student competitions](https://www.aiche.org/community/awards/student-awards-competitions) |  |  | Check the site | Chemical | Regional rounds lead to the national final |
-| Citadel | 8 | [Citadel Women's Datathon 2027](https://www.citadel.com/careers/programs-and-events/datathons/) | 2027-02-05 to 2027-02-07 | Miami, FL | Free | Computer science, Computer, Industrial | Other datathons are announced on the same page. Apply by 2027-01-11 |
+| Citadel | 6 | [Citadel Women's Datathon 2027](https://www.citadel.com/careers/programs-and-events/datathons/) | 2027-02-05 to 2027-02-07 | Miami, FL | Free | Computer science, Computer, Industrial | Other datathons are announced on the same page. Apply by 2027-01-11 |
 | Citadel Securities | 3 | [Citadel Securities Terminal](https://www.citadelsecurities.com/careers/programs-and-events/terminal/) |  |  | Free | Computer science, Computer | Online algorithm game for teams; the round posted now is for India |
 | Citadel Securities | 3 | [The Trading Invitational](https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/) |  |  | Free | Computer science, Computer, Industrial | Trading competition; 2027 dates not posted. The site hides its page from checks, so confirm the details there |
 | Deloitte | 63 | [National Undergraduate Case Competition](https://soreno.ai/articles/deloitte-consulting-national-undergraduate-case-competition) |  |  | Free | Industrial, Computer science, Civil | Applications usually close in late January or early February; this link is a guide |
@@ -98,8 +98,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | General Motors, Stellantis and MathWorks |  | [EcoCAR Innovation Challenge](https://avtcseries.org/about-avtc/) |  |  | Free; through 20 selected universities | Mechanical, Electrical, Computer, Computer science | Runs 2026 to 2030 |
 | Geosyntec |  | [Groundwater student paper competition](https://geosyntec.com/category/basic-pages/) |  |  | Free | Environmental, Civil | For student papers on groundwater |
 | GitHub | 1 | [Game Off](https://gameoff.github.com) |  |  | Free | Computer science, Computer | Every November |
-| Google | 27 | [Google Summer of Code](https://summerofcode.withgoogle.com) |  |  | Free; pays a stipend | Computer science, Computer | Open source projects; applications usually open in March or April |
-| Google (Kaggle) | 27 | [Kaggle competitions](https://www.kaggle.com/competitions) |  |  | Free | Computer science, Computer, Industrial | Rolling; many are run by companies. The site hides its page from checks, so confirm the details there |
+| Google | 29 | [Google Summer of Code](https://summerofcode.withgoogle.com) |  |  | Free; pays a stipend | Computer science, Computer | Open source projects; applications usually open in March or April |
+| Google (Kaggle) | 29 | [Kaggle competitions](https://www.kaggle.com/competitions) |  |  | Free | Computer science, Computer, Industrial | Rolling; many are run by companies. The site hides its page from checks, so confirm the details there |
 | IMC Trading | 7 | [IMC Prosperity](https://prosperity.imc.com) |  |  | Free | Computer science, Computer, Industrial | Online trading game each spring; 2027 dates not confirmed |
 | Infineon, Nordic, Arduino and others |  | [Hardware contests on Hackster](https://www.hackster.io/contests) |  |  | Free to enter | Electrical, Computer, Computer science | Nordic's contest runs to April 26, 2027 and Arduino's to June 28 |
 | Jane Street | 11 | [Electronic Trading Challenge and programs](https://www.janestreet.com/join-jane-street/programs-and-events/) |  |  | Free | Computer science, Computer | In person, by city |

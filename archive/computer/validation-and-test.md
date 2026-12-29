@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-69 postings from 90 to 180 days ago. Many of these have closed.
+73 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IBM** | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, AR | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc29b292b2612ef0f8d715) |
+| **Wipro** | System Validation Engineer | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abccbca0e027c0f3b3929f7) |
+| **Ognibene Hidrostática Ltda** | System Testing Engineer | WV | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abce70a064da25272dfacca) |
 | **Ayar Labs** | Engineer, Hardware Test Software | San Jose, CA | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6a2c0349fc06447490547c7a) |
 | **Koch Engineered Solutions** | Optical System Test Engineer Intern | Fremont, CA | Internship | 2026-09-25 ~9:22 PM | [Apply](https://jobright.ai/jobs/info/6ab6fb06ba1c25652c610f25) |
 | **Apple** | Hardware Reliability Engineer - Mac System Reliability | Cupertino, CA | Entry-level job | 2026-09-23 ~9:43 PM | [Apply](https://jobright.ai/jobs/info/6ab46f1f64816213f2d9918c) |
@@ -74,4 +77,5 @@
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Seattle, WA | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a2905fe883c0d3be6545636) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westborough, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f4ebf83d714428981e7f9) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |
+| ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
 | **Credo** | Hardware Validation Engineer | San Jose Office,United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2204f1902d19201c7bbb7f) |

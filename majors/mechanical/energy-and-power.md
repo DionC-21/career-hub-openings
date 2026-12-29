@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-157 postings from the last 90 days, newest first. Updated 2026-12-28.
+156 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -162,4 +162,3 @@
 | **PPL Electric Utilities** | Nuclear Engineering Intern | Lexington, KY | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeaf14d9621c5b28390ae1) |
 | **PPL** | Nuclear Engineering Intern | Lexington, KY | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea4b3d9621c5b28390747) |
 | **Westinghouse Electric Company** | Nuclear Reactor Engineer (early career) | Etna, PA | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abd77e44ac55253f5d5d939) |
-| **TalentSphere Global** | Nuclear engineer intern | Los Angeles, CA | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbc0f67119e56191ce90d1) |

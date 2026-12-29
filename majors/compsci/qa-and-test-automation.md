@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-422 postings from the last 90 days, newest first. Updated 2026-12-28.
+422 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563) |
+| **Lagunitas Brewing Company** | QA Analyst | Petaluma, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333c7376ff64cd1eb53a16) |
 | **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
 | **Grocery Outlet** | RFC QA Clerk (Auditor) | Middletown, PA | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6aadade23d96632d741af500) |
 | ↳ | RFC QA Clerk (Auditor) | Mountville, PA | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ac596a14ac55253f5d77582) |
@@ -427,4 +428,3 @@
 | **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd4855372c01f6cd71f98f) |
 | **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
 | **BRIDOR** | Quality Assurance / Quality Control (QA/QC) Extern | Vineland, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf14d0e027c0f3b3977d8) |
-| **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abc043592b2612ef0f8c66c) |

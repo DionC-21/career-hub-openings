@@ -2,7 +2,7 @@
 
 [Openings by major](../README.md)
 
-Certificates were checked by hand on 2026-12-26. Course lists were collected on 2026-12-28.
+Certificates were checked by hand on 2026-12-26. Course lists were collected on 2026-12-29.
 
 | Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |
 | --- | --- | --- | --- | --- |

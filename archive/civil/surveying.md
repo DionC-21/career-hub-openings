@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-61 postings from 90 to 180 days ago. Many of these have closed.
+62 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Schneider Geomatics** | Geomatics Intern | West Lafayette, IN | Internship | 2026-09-29 ~8:21 AM | [Apply](https://jobright.ai/jobs/info/6a5cac6c686b4755d1e1c3f1) |
 | **DGL Consulting Engineers, LLC** | Student Co-Op - Land Survey - Spring 2027 | Ohio | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ab5910e9d4843569fe4ace9) |
 | ↳ | Student Co-Op - Land Survey - Summer 2027 | Ohio | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ab59108d85922de20ce2203) |
 | **Colliers Engineering & Design** | Land Survey/Geomatics Intern | Buffalo, NY | Internship | 2026-09-24 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6ab54ba6c6fe0dec811a03cd) |

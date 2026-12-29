@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-659 postings from the last 90 days, newest first. Updated 2026-12-28.
+656 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@
 | **York Space Systems** | RF Engineer | Greenwood Village, CO | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) |
 | **Shield** | RF Engineer I - New Grad (R6108) | Seattle, Washington | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e648f3528e5a7310f3) |
 | **Mach Industries** | RF Engineer | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a99c2d0ad752e2ad5501ba8) |
+| **Communication Technology Services (CTS)** | RF Designer (Entry Level)- AZ | Phoenix, AZ | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae143d505a39c3e2c7115cf) |
+| **BAE Systems** | Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid) | Nashua, NH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
 | ↳ | Analog Design Engineer Intern | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afe056a8cffea7c97c8f61d) |
 | ↳ | Analog Design Engineer Intern | Chandler, AZ | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c217b3e6a59afa76cbfa5) |
@@ -63,7 +65,6 @@
 | **Sigma Defense Systems LLC** | 1454 - RF Electrical Engineer | Huntsville, AL | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a737328e55c73319eb175cb) |
 | **Rocket Lab** | RF Trainee | Long Beach, CA | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b2bcbf63e6a59afa76c95b5) |
 | **Leidos** | Entry Level Radar Signal Processing Engineer | Huntsville, AL | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b2996096b78cb6383712e79) |
-| **Communication Technology Services (CTS)** | RF Designer (Entry Level)- AZ | Phoenix, AZ | Entry-level job | 2026-12-23 ~4:36 AM | [Apply](https://jobright.ai/jobs/info/6ae15a286679108488c42e4a) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 31264 | Fort Meade, MD | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b05c308d43f730eab595e25) |
 | **Analog Devices** | Analog Design Engineer Intern | Chandler, AZ | Internship | 2026-12-23 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |
 | **BAE Systems** | RF/Microwave Design Engineering Intern, Summer 2027 | Westminster, CO | Internship | 2026-12-22 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6b06061745a65b5da366d99d) |
@@ -661,7 +662,3 @@
 | **Skyworks Solutions, Inc.** | Analog/mixed-signal Design Intern | Nashua, NH | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6629372c01f6cd7204a0) |
 | **Keysight Technologies** | RF IC Designer Intern | Santa Rosa, CA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5696372c01f6cd71fef6) |
 | **Raytheon** | RF Electrical Engineer Intern (Summer 2027)(Onsite) | El Segundo, CA | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6ab32418326574570a004ffc) |
-| **Skyworks Solutions, Inc.** | RF Circuit Design Winter/Spring Co-Op (Jan-June '27) | Andover, MA | Internship | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2ba8a9a644f96568ac6b) |
-| **MACOM** | RF Product Modeling Intern | Morrisville, NC | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1ab77119e56191ceb53e) |
-| ↳ | RF Power Product Engineering Intern | Mesa, AZ | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe2977119e56191ce9a29) |
-| **SpaceX** | Antenna Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/69f51057a3d34b4f76f536d8) |

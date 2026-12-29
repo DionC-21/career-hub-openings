@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-585 postings from the last 90 days, newest first. Updated 2026-12-28.
+579 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
 | **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
 | **Interfor** | Operations Intern | Swainsboro, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa4d76a654b2a9424cf1871) |
+| **Yazaki North America** | Intern, Operations EAG | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e1870f91499900ee5c339) |
 | **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
 | ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
 | ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |
@@ -584,10 +585,3 @@
 | **Midcontinent Independent System Operator (MISO)** | 2027 Spring Co-op - Operations Planning Engineer | Eagan, MN | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa01c3aa2266b538d22e3a1) |
 | **AeroNex Systems** | Launch Fluids & Operations Engineer Intern | Los Angeles, CA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcbd1d8ff3fb9b3bc6d85a) |
 | **Southwest Airlines** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdd3428ff3fb9b3bc72303) |
-| **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
-| ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
-| **TTX Company** | Maintenance Operations Intern - Jacksonville, FL | Jacksonville, FL | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc373692b2612ef0f8dae6) |
-| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Houston, TX | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc249592b2612ef0f8d3f4) |
-| **BioSpace** | Undergrad Intern - Operations Holly Springs, NC (Summer 2027) | Holly Springs, NC | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc03e6d6acfd3dd29fb7d3) |
-| **STP Nuclear Operating Company** | Intern - Operations | Wadsworth, TX | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ab221dd32552369083e5316) |
-| **The Mosaic Company** | Operations Engineering Co-op/Intern – Spring 2027 | Riverview, FL | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a7a0c0d9ee17f276dbf0f5a) |

@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-155 postings from 90 to 180 days ago. Many of these have closed.
+162 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tetra Pak** | Manufacturing Process Improvement Intern | Vancouver, WA | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbefd0d6acfd3dd29fad90) |
+| **BorgWarner** | Continuous Improvement Intern | Arden, NC | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbeb79d6acfd3dd29fabb0) |
+| **Barnes** | Continuous Improvement Intern | Warren, MI | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbc9e492b2612ef0f8ac99) |
+| **Merck** | 2026 Future Talent Program - Continuous Improvement - Intern | Rahway, NJ | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af2a7ba386c5d674e44) |
+| **Heraeus** | Continuous Improvement Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6abb7c747e39348a2648ebf1) |
+| **Textron Aviation** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a97438f246d697dcee048e6) |
+| **Kaman Corporation** | Continuous Improvement Assoc | Middletown, CT | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd6a978ff3fb9b3bc707f1) |
 | **SPX Technologies** | Continuous Improvement Intern Job Details / our team | Monroe City, MO | Internship | 2026-09-28 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6abb0a9a1acb8fc6f09c2a6d) |
 | **Kroger** | Summer 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-09-28 ~2:06 PM | [Apply](https://jobright.ai/jobs/info/6aba93bfee0b348be729a34e) |
 | **Mercedes-Benz Group AG** | Internship in System (MPS) & Continuous Improvement (International Student) | Vance, AL | Internship | 2026-09-28 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6aba7989ee0b348be7299b11) |

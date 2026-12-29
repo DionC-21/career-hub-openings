@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ascendria Consulting** | Mechanical Engineering Intern / Full-Time | El Segundo, CA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff898fb47661ae4a62dcc1) |
 | **PAR Systems** | Early Career System Integration (SIE) Mechanical Engineer | Shoreview, MN | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6a98c1c02a9acd80bd63) |
 | **PAE** | Entry-Level Mechanical Engineer | New York, NY | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7d58b47661ae4a62d6da) |
 | **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
@@ -1272,7 +1273,6 @@
 | **Hewlett Packard Enterprise** | Mechanical Hardware Engineer I - 0T1031 | Sunnyvale, CA | Entry-level job | 2026-10-15 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ad157f4256e49282e654b18) |
 | **BAE Systems** | Supplier Quality Engineer I - Mechanical Commodity | Westminster, CO | Entry-level job | 2026-10-15 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6ad14937e2d41540d4a6fb3d) |
 | **Constellation** | Summer 2027 Plant Performance Mechanical Engineering Intern - Aberdeen, MD | Aberdeen, MD | Internship | 2026-10-15 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ad141813d3a5aa909b39201) |
-| **Intralox** | Mechanical Support Engineer | Baltimore, MD | Entry-level job | 2026-10-15 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ad13646ae21edea94fd4790) |
 | **IREN** | Mechanical Engineer | Houston, TX | Entry-level job | 2026-10-15 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ad13eebae21edea94fd4bfd) |
 | **ATI** | Summer 2027 Intern - Mechanical Engineer | 2070 Pennsylvania Ave, Monaca, PA 15061 | Internship | 2026-10-15 ~6:19 PM | [Apply](https://jobright.ai/jobs/info/6ad12efc3d3a5aa909b3883c) |
 | **Employment & Training Centers, Inc.** | Mechanical Engineer | Humble, TX | Entry-level job | 2026-10-15 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ad131b518608b6f36f82305) |

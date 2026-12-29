@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-72 postings from the last 90 days, newest first. Updated 2026-12-28.
+71 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
+| **Yazaki North America** | Intern, Electrical or Computer Engineer, Ford Business Unit | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182b3b4fc075c775caf2) |
+| ↳ | Intern, Electrical or Computer Engineer, Test System Development | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182ac5b0bc48262413c9) |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |
@@ -31,8 +33,6 @@
 | **Parsons Corporation** | Computer Engineering - Intern (Spring 2027) | United States | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b134ea78871bada0e281cbb) |
 | **North Carolina's Electric Cooperatives** | Electrical/Computer Engineer Intern - Halifax EMC | North Carolina | Internship | 2026-12-04 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6b13114a27e95e21ac7169da) |
 | **GE Aerospace** | Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Summer 2027 | Dayton, OH | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b0efe3fb92357529f91fb53) |
-| **Yazaki North America** | Intern, Electrical or Computer Engineer, Ford Business Unit | Canton, MI | Internship | 2026-11-30 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b0dcf5e39539c788e6dc2b2) |
-| ↳ | Intern, Electrical or Computer Engineer, Test System Development | Canton, MI | Internship | 2026-11-30 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b0dcf3139539c788e6dc280) |
 | **Alcon** | 2027 Electrical & Computer Engineering Intern | Fort Worth, TX | Internship | 2026-11-29 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a99d357551435518ebf164e) |
 | **Illinois Tool Works** | Software or Computer Engineer Intern | Fairmont, MN | Internship | 2026-11-23 6:44 PM | [Apply](https://careers.itw.com/global/en/job/JR11356) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Optical, Electrical, or Computer Engineer - Imaging Systems | Laurel, MD | Internship | 2026-11-23 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6b04ad387bec27df08f93533) |
@@ -77,4 +77,3 @@
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
 | ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
 | **Pentair** | Engineering Leadership Development Program - Computer Science / Computer Engineering | Golden Valley, MN | Entry-level job | 2026-09-30 ~6:40 AM | [Apply](https://jobright.ai/jobs/info/6aa07a625b2d5633ef3bef14) |
-| **Georgia Tech Research Institute** | Electrical and Computer Engineering Intern - Spring 2027 - ICL | Atlanta, GA | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbce7dd6acfd3dd29f9fc2) |

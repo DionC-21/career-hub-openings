@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2026-12-28.
+155 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -161,4 +161,3 @@
 | **URUS Group** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea04b064da25272e01cc0) |
 | **Booz Allen Hamilton** | University - Summer 2027 - Quantum Research Intern | Washington, DC | Research | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab452380e0ae54eeea47f3e) |
 | **Old Mission** | Quantitative Trader - 2027 Micro-Internship Program (January Start) | Chicago, IL | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6e42372c01f6cd7235f0) |
-| **Quantinuum** | Quantum Compiler Intern - 992 | Broomfield, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa4231a8275e3a21175f187) |

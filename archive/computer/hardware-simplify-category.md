@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-181 postings from 90 to 180 days ago. Many of these have closed.
+185 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Société Générale de Surveillance** | Project Engineer Intern | Suwanee, GA | Internship | 2026-09-29 6:09 PM | [Apply](https://jobs.smartrecruiters.com/SGS/744000152533359) |
+| **RTX** | Display Systems Engineering Co-op | Cedar Rapids, IA | Internship | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917) |
+| **Intel** | Foundry Advanced Device Development Engineer | Hillsboro, OR | Entry-level job | 2026-09-29 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Advanced--Device-Development-Engineer_JR0287391) |
+| **GlobalFoundries** | Device Compact Modeling Engineer | Malta, NY | Entry-level job | 2026-09-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318) |
 | **SpaceX** | Software Engineer New Grad - Software - Starfall | Hawthorne, CA | Entry-level job | 2026-09-28 9:26 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8854394002) |
 | **Garmin** | Software Engineering Intern | Boulder, CO | Internship | 2026-09-28 9:09 PM | [Apply](https://careers.garmin.com/jobs/20255?icims=1) |
 | **L3Harris Technologies** | Software Engineer Intern | Clinton, MD; Clifton, NJ | Internship | 2026-09-28 6:08 PM | [Apply](https://jobs.l3harris.com/job/Clifton-Software-Engineering-Intern-NJ-07014/1413358200/?ats=successfactors) |

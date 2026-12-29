@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-90 postings from the last 90 days, newest first. Updated 2026-12-28.
+90 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO | Colorado Springs, CO | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b33850c29124bfbce9ba4c6) |
 | **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6abd039f4ac55253f5d5acea) |
 | **Riot Games** | Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027 | Los Angeles, CA | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6af4c888cd7be4db20d886dc) |
 | **OPEX** | Unreal Engine C++ Developer - Warehouse Automation | Moorestown, NJ | Entry-level job | 2026-12-25 2:06 PM | [Apply](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) |
@@ -60,7 +61,6 @@
 | ↳ | University - 2027 Summer Games Systems Engineer Intern - Honolulu, HI | Honolulu, HI | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6af825b54ddfc50167b9602b) |
 | ↳ | University - 2027 Summer Games Systems Engineer Intern - Charleston, SC | Charleston, SC | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6a96d98c246d697dcee01796) |
 | ↳ | University - 2027 Summer Games Systems Engineer Intern - Huntsville, AL | Huntsville, AL | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6aa399285c11cce3603650d4) |
-| ↳ | University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO | Colorado Springs, CO | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6a9b4db82cdc5958f53ebf7a) |
 | ↳ | University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD | Annapolis Junction, MD | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6a96fb8bd13b4819f39de18c) |
 | ↳ | University - 2027 Summer Games Software Developer Intern - Huntsville, AL | Huntsville, AL | Internship | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6a9b4dbe9c24314c35f98dc2) |
 | **Epic Games** | Tools Programmer Intern | Cary, NC | Internship | 2026-11-13 ~5:51 AM | [Apply](https://jobright.ai/jobs/info/6a864beae459fa3baa866fec) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-458 postings from the last 90 days, newest first. Updated 2026-12-28.
+456 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -462,5 +462,3 @@
 | **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
 | ↳ | GNC Software Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca52668e0eab35c1cff) |
 | ↳ | Flight Software Engineer Intern | San Jose, CA | Internship | 2026-09-30 6:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |
-| **Draper** | GN&C Modeling, Simulation and Analysis Intern (Summer 2027) | Cambridge, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6abbb515a9a644f9656879f0) |
-| **CRABI Robotics** | Field GNC Intern/Co op (Winter 2026 - 27) | Medford, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6abbaa34de8f79e124276d3d) |

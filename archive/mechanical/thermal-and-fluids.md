@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-357 postings from 90 to 180 days ago. Many of these have closed.
+368 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MAHLE** | HVAC Engineering Intern - Validation Test Support | Lockport, NY | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc5185fbb3359bcc7d15aa) |
+| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Houston, TX | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc249592b2612ef0f8d3f4) |
+| **MAHLE** | HVAC Design & Product Engineering Intern | Farmington Hills, MI | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abbfe177119e56191cea9db) |
+| **DVL Group, Inc.** | HVAC Service Coordinator | Centennial, CO | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe78aa9a644f965688b58) |
+| **Brazeway** | Heat Transfer Product Development Intern | Adrian, MI | Internship | 2026-09-29 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6abbd2d7d6acfd3dd29fa106) |
+| **Haag, a Salas O'Brien Company** | Entry Level Plumbing and Fire Protection Designer | Philadelphia, PA | Entry-level job | 2026-09-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6abbcbb5d6acfd3dd29f9ea4) |
+| **Sonnenalp Hotel of Vail** | HVAC Maintenance Engineer | Vail, CO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a54f3de2084cd792b475329) |
 | **Parker Hannifin** | Electrical Engineer I - Fluid Systems Division | Irvine, CA | Entry-level job | 2026-09-28 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6abab237d2914e9273eecbeb) |
 | **RTX** | Co-op: Columbus Forge Disks (CFD) Digital Technology (January 2027 Start) | Macon, GA | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6abaae3cee0b348be729ae01) |
 | ↳ | Co-op: Columbus Forge Disk (CFD) Systems Controls Engineer (January 2027 Start) | Macon, GA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abac48fbe5f1e93251173f0) |
@@ -361,5 +368,9 @@
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
 | **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |
+| **Brasfield & Gorrie, LLC** | MEP Co-op / Intern Positions - Fall 2026 | Greater Jacksonville, NC Area | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a29c09fd3ec8317fe1402a1) |
 | **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
 | **Carbon Valley Heating and Air** | HVAC Dispatcher | New Castle, Delaware | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a5b763dbab558e29aeeeb) |
+| **Blue Origin** | Spring 2027 Fluid Systems Engineering Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dc0d3ec8317fe13f4fd) |
+| ↳ | Spring 2027 Fluid Systems Engineering Internship - Graduate | Denver, CO, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dc1d3ec8317fe13f502) |
+| **Amentum** | Intern - Thermal Analysis Fall Intern | US-AL-Huntsville, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4622823dbab558e29a4578) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-352 postings from 90 to 180 days ago. Many of these have closed.
+356 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Skyworks Solutions, Inc.** | RF Circuit Design Winter/Spring Co-Op (Jan-June '27) | Andover, MA | Internship | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2ba8a9a644f96568ac6b) |
+| **MACOM** | RF Product Modeling Intern | Morrisville, NC | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1ab77119e56191ceb53e) |
+| ↳ | RF Power Product Engineering Intern | Mesa, AZ | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe2977119e56191ce9a29) |
+| **SpaceX** | Antenna Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/69f51057a3d34b4f76f536d8) |
 | **MACOM** | RF Electrical Engineering Intern - Diode Applications - copy | Lowell, MA | Internship | 2026-09-28 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6aba760aee0b348be7299a0a) |
 | ↳ | RF Electrical Engineering Intern - Diode Applications | Lowwell, MA | Internship | 2026-09-28 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6aba74e9ad8589219ef7d596) |
 | **NVIDIA** | Signal and Power Integrity Engineer - New College Grad 2026 | US, TX, Austin | Entry-level job | 2026-09-28 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/69c085c579e36d3a847cd12a) |
@@ -357,4 +361,4 @@
 | **NVIDIA** | Signal and Power Integrity Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d8) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c47a0d3ec94183f4bc1da) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |
+| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |

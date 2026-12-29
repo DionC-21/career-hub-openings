@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-292 postings from the last 90 days, newest first. Updated 2026-12-28.
+289 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) |
 | **BAE Systems** | Optical Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b0e091e2899ca384738c947) |
 | **nLIGHT, Inc.** | Optical Engineer- Defense | Camas, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff7376b47661ae4a62ca11) |
 | **Futurewei Technologies, Inc.** | Optics and Photonics Research Intern | Basking Ridge, NJ | Research | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32aeac241a73c892d4ca1a) |
@@ -100,7 +101,6 @@
 | **Pacific Fusion** | Winter/Spring 2027 Optical Engineering Fellow | San Leandro, CA | Research | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6afcbf7ad86c15318a38dd03) |
 | **Rambus** | ATE Test Engineer Intern | San Jose, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18519ecba916cb1a63616a) |
 | **ASML** | Internship - Optical Engineer (Co-op) | Wilton Center, CT | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b181b2b75229156218a1151) |
-| **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) |
 | **OpenAI** | Manufacturing Optical Engineer | San Francisco; United States | Entry-level job | 2026-12-07 2:55 PM | [Apply](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) |
 | **Quantinuum** | Metasurface Resonant Photonic Design Intern - 988 | Broomfield, CO | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6aa4ecd2930bff471a29c224) |
 | **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
@@ -295,6 +295,3 @@
 | **Northrop Grumman** | 2027 Intern Optical Engineer - Redondo Beach CA | Redondo Beach, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abef8a0064da25272e03e11) |
 | **AMD** | Spring/Summer 2027 Masters Photonics Design Engineering Co-Op | San Jose, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac046ec372c01f6cd72b73a) |
 | **Raytheon** | Semiconductor Foundry Engineer I - Onsite | Andover, MA | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6ab323ec326574570a004ff7) |
-| **MIT Lincoln Laboratory** | Optical Engineering Intern - Optical Specialist (Summer 2027) - Group 78 | Lexington, MA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc28d4d6acfd3dd29fc845) |
-| **Spectrum** | 2027 Summer Intern: Mobile Device Engineer | Greenwood Village, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1dd33217d1d13329d3a3) |
-| **Koch Engineered Solutions** | Application Engineer - Optoelectronics | Carlsbad, CA | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abc04bad6acfd3dd29fb8b7) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mach Industries** | Security Engineer | Huntington Beach, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afa00309501ee962015f943) |
 | **Bending Spoons** | Security engineer, US | Atlanta, GA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6ae29a261f9d9308370b34ab) |
 | **AMH** | IT Security Intern | Las Vegas, NV | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32f218253dbcd7bb02c660) |
 | **City of Baltimore** | Security Operations Analyst - Baltimore City Information Technology | Baltimore, MD | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32eccc76ff64cd1eb52b2e) |
@@ -21,6 +22,7 @@
 | **Transaction Network Services (TNS)** | Application Security Analyst I | Virginia | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aa37ba06b9ea4538f928b8f) |
 | **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2c42830340229a322f943) |
 | ↳ | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Research | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2c454326574570a002f6b) |
+| **Hyundai AutoEver America** | Security Engineer I | West Point, GA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b3361992b2cc6cccfe801b2) |
 | **HUMAN** | Cyber Security Analyst (CST) | Chicago, IL | Entry-level job | 2026-12-27 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6af78fcdc7349029d709712b) |
 | **ByteDance** | Network Security Software Engineer Intern (Security Engineering) - 2027 Fall | San Jose, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6b11d423d9699dd7c0d8f22a) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 ~4:53 AM | [Apply](https://jobright.ai/jobs/info/6b30cd17a1c613142a3b4ac0) |
@@ -304,7 +306,6 @@
 | **Siemens EDA (Siemens Digital Industries Software)** | Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS) | Huntsville, AL | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20dcc1e336e7f922a2e6ba) |
 | **Presbyterian Healthcare Services** | Associate IT Security Analyst (Must reside in Albuquerque, NM) | Albuquerque, NM | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b216de63313803f2057cf1c) |
 | **California Correctional Health Care Services** | Security Analyst | Sacramento, CA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b22c05793b485be5434077f) |
-| **Mach Industries** | Security Engineer | Huntington Beach, CA | Entry-level job | 2026-12-13 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6afa00309501ee962015f943) |
 | **The Clearing House** | Intern – Infrastructure, Windows & Unix Security Vulnerability Management | Winston-Salem, NC | Internship | 2026-12-13 ~4:57 PM | [Apply](https://jobright.ai/jobs/info/6b1c544849b4975ff6bde373) |
 | **Health Care Service Corporation** | Early Careers - Cybersecurity Operations Intern | Chicago, IL | Internship | 2026-12-13 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ae3dac2d7424a2a828e3722) |
 | **Eaton** | Cybersecurity Engineer | Moon Township, PA | Entry-level job | 2026-12-13 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b00b7613a9a0230ab02a082) |
@@ -1505,4 +1506,3 @@
 | **CACI International Inc** | Junior Cyber Software Engineer | Aberdeen, MD | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a3dd2a93d5a97eb9a80) |
 | **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |
 | **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section East / Livonia CCU | Livonia, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd397c372c01f6cd71eff6) |
-| **Hollstadt Consulting** | Junior Cybersecurity Analyst | Minneapolis, MN | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd2e38372c01f6cd71eaa6) |

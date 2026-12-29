@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-279 postings from 90 to 180 days ago. Many of these have closed.
+283 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
+| **Dakota Gasification Company** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
+| **Merck** | 2027 Future Talent Program - Environmental Compliance Millsboro, DE - Intern | Millsboro, DE | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b5cf6ea002358298046) |
+| **Amrize** | Environmental Engineer Intern (Summer 2027) | Midlothian, Texas | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abba1b65716c5ea52d0851f) |
 | **GlobalFoundries** | Environmental Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad1e3ee0b348be729baa6) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Atlanta, GA | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6aa5e068930bff471a2a0114) |
 | **Tysam Tech, LLC** | Environmental Engineer I | Charlotte Amalie, Saint Thomas Virgin Islands | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a8dc536a5639a48103276ea) |
@@ -284,4 +288,4 @@
 | ↳ | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Dakota Department of Environmental Quality** | Environmental Engineer for Solid Waste | Bismarck, ND | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4bb54e971cd25b06f97f61) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
-| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |
+| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-146 postings from the last 90 days, newest first. Updated 2026-12-28.
+143 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -149,6 +149,3 @@
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |
 | **Base Power Company** | Hardware Reliability & Test Engineering Intern | Austin, TX | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd98b6d9621c5b2838d28c) |
 | **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
-| **IBM** | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, AR | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc29b292b2612ef0f8d715) |
-| **Wipro** | System Validation Engineer | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abccbca0e027c0f3b3929f7) |
-| **Ognibene Hidrostática Ltda** | System Testing Engineer | WV | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abce70a064da25272dfacca) |

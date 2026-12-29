@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ITW** | Manufacturing Engineer Intern - Summer 2027 | Fairmont, MN | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04c67d13646880439e56bc) |
+| **Crane Company** | Manufacturing Engineering Intern- Summer 2027 | Fort Walton Beach, FL | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04bec57fd2e33bde096e3f) |
+| **Audubon Companies** | Process Engineering Intern | Houston, TX | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6ae91a126c51033758f46410) |
 | **Zimmer Biomet** | 2027 Spring & Summer Co-Op, Manufacturing Engineering | Fair Lawn, NJ | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b0491f658147eafa2993c25) |
 | **Post Holdings** | Process Engineering Intern | Gaylord, MN | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b04c23eb4933fb9f436136d) |
 | **Mercedes-Benz U.S. International, Inc.** | Internship in Assembly Operations (International Student) | Vance, AL | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b04c1592d88b678f1179794) |
@@ -3003,6 +3006,3 @@
 | **SpaceX** | Manufacturing Engineer, Components Test | Redmond, WA | Entry-level job | 2026-08-08 ~1:51 PM | [Apply](https://jobright.ai/jobs/info/69e6e053f8fa2f3ec32a3dea) |
 | **Northrop Grumman** | Sentinel - (Associate) Material Process Engineer (level 1 or 2) -18941 | Manhattan Beach, CA | Entry-level job | 2026-08-08 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a750b43972ac843c6998adc) |
 | **MP Materials** | Process Engineer-Finishing | Mountain Pass, CA, US | Entry-level job | 2026-08-08 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/69cd92b1366bb95ba55008bd) |
-| **Leonardo DRS** | Summer 2026 Manufacturing Engineering Intern | Fort Walton Beach, FL | Internship | 2026-08-08 ~12:48 PM | [Apply](https://jobright.ai/jobs/info/6a21b83e902d19201c7b94c4) |
-| **Samsung Semiconductor** | Photo Process Engineer | Taylor, TX | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/69fb2e5986d5cd46527d3b48) |
-| **Moog Inc.** | Manufacturing Engineer | Murphy, NC | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a06577ff3d6cc51d6392b10) |

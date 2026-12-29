@@ -2,10 +2,20 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-518 postings from 90 to 180 days ago. Many of these have closed.
+528 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **JMT** | Water/Wastewater Design Engineer | Denver Metropolitan Area | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc637973339662c7723c1a) |
+| **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
+| **Franz Witte Landscape Contracting** | Engineering Intern - Civil Water Resources | Kirkland, WA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc2e2ca9a644f96568ad34) |
+| **Hillsborough County** | Engineer Intern - One Water Program | Tampa, FL | Internship | 2026-09-29 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6abc17e03217d1d13329cfee) |
+| **Garver** | Water Engineering Intern | Tulsa, OK | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a6b801bca1f9338465fac12) |
+| ↳ | Water Engineering Intern | Oklahoma City, Oklahoma | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a6b806f32f9300c3a3df40d) |
+| **Muller Engineering Company** | Design Engineer - Stormwater for Transportation | Lakewood, CO | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6aa1d8b50ffb3d4fea6b76d0) |
+| **Douglas County** | Environmental Health Specialist I (Water Team) | Englewood, CO | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe27b7119e56191ce9a1a) |
+| **McMillen** | Engineering Intern - Civil Water Resources | Kirkland, WA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc828a73339662c772438a) |
+| **AECOM** | Entry Level Civil/Wastewater Engineers - Hiring Event with AECOM - New York | Bloomfield, NJ | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6aaa030c6d0edc2d91b0d156) |
 | **Garney** | Field Engineer - Water/Wastewater Job Details / Garney Construction | Charleston, SC | Entry-level job | 2026-09-28 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6abb0bcfd2914e9273eee6ec) |
 | **North Carolina Department of Agriculture and Consumer Services** | Engineer 1/2 - Wastewater Design | Spokane, WA | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6abaf8bed2914e9273eee3fb) |
 | **Olsson** | Engineering Internship - Water Resources | Dallas, TX | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a95ebafc8763a3a87ffd371) |
@@ -520,7 +530,7 @@
 | **Bowman Consulting** | Environmental & Water Intern | Davis,California,United States | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a303cf8093df201d07b049e) |
 | **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
-| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
+| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |
+| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
+| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
 | **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
-| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
-| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |

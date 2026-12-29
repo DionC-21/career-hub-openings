@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-466 postings from the last 90 days, newest first. Updated 2026-12-28.
+465 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,9 @@
 | **Legrand** | Industrial Engineer Intern | Concord, NC | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b293a2814df4cb6e63cf234) |
 | **AriensCo** | Industrial Engineering Intern | Brillion, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b329640a1c613142a3bae07) |
 | **Contemporary Amperex Technology Kentucky LLC** | Industrial Engineer Intern-Glendale, KY | Glendale, KY | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b3287d54eb7c84abddae8e5) |
+| **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Grapevine, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b32a726a1c613142a3bb3ec) |
+| ↳ | Industrial Engineer, Labor Management | Grapevine, Texas | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333bda4eb7c84abddb42f9) |
+| **BAE Systems** | Industrial Engineering Intern - Systems Focus, Summer 2027 | Westminster, CO | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e706c38a2005578276c2b) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Bayonne NJ | Bayonne, NJ | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6b2d5cbb1ed0bb053507122e) |
 | **Connors Group** | Industrial Engineer, Junior Consultant | United States | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ae403a5d45dc30fb7d2e5b4) |
 | **Menasha Corporation** | Industrial Engineering Intern | Neenah, WI | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b1b08bb8bc4b81ca059e78f) |
@@ -24,7 +27,6 @@
 | ↳ | Industrial Engineer - E2 | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ace816e4391691a335ad167) |
 | ↳ | Industrial Engineer - E2 | Bridgeport, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6acff36f78d51ae69ce09103) |
 | ↳ | Industrial Engineer | Stratford, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b5e52aa6152bb692b5f) |
-| **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Grapevine, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a726a1c613142a3bb3ec) |
 | **Greenheck Group** | Industrial Engineer I | Bushnell, FL | Entry-level job | 2026-12-26 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b13307e593d8542eff552a1) |
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Nashua, NH | Nashua, NH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6afe2970f3e7976cc610ca0e) |
 | **Burlington Stores, Inc.** | Industrial Engineer | Redlands, CA 92374 | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa3962c959a10d7230d2906) |
@@ -379,7 +381,6 @@
 | **Brose Group** | Industrial Engineering Intern - Production | New Boston, MI | Internship | 2026-10-20 ~9:13 PM | [Apply](https://jobright.ai/jobs/info/6ad7d7d6950ef68d5184485b) |
 | **CONTINUUM** | Industrial Engineer – Consulting (Entry Level) | United States | Entry-level job | 2026-10-20 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6ad7686d52aa6152bb69b492) |
 | ↳ | Industrial Engineer – Consulting (Entry Level) / Remote (U.S.) / Weekly Client-Site Travel / $80,000-$90,000 Base | United States | Entry-level job | 2026-10-20 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6ad7686d52aa6152bb69b492) |
-| **BAE Systems** | Industrial Engineering Intern - Systems Focus, Summer 2027 | Westminster, CO | Internship | 2026-10-20 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6ad7025052aa6152bb6995ce) |
 | **Raytheon** | Industrial Engineering Co-Op (Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-10-20 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6ad13dc7a4f99fef81942fbf) |
 | **Ferrero** | Mechanical/Industrial Internship | North Canton, OH | Internship | 2026-10-19 ~10:48 PM | [Apply](https://jobright.ai/jobs/info/6a8650ec74e02153f145b8c0) |
 | **Lindt & Sprüngli USA** | Industrial Performance Intern | Stratham, NH | Internship | 2026-10-19 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ad6840c3dc655658d8e6fe4) |
@@ -470,5 +471,3 @@
 | **Textron Specialized Vehicles** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97ebf872b96b1c436f1afb) |
 | **Textron** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb2ad356304a026886d4) |
 | **Southwire Company** | Industrial Engineer Intern Job Details / Southwire Company LLC | Starkville, MS | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abccf31064da25272dfa946) |
-| **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
-| **Textron Aviation** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a974380d13b4819f39e0409) |

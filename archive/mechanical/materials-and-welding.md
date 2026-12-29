@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-186 postings from 90 to 180 days ago. Many of these have closed.
+192 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State of South Dakota** | Intern - Materials and Surfacing Engineering (Summer) | Pierre, SD | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc26e63217d1d13329d867) |
+| **GE Vernova** | Materials Engineer - Nondestructive Evaluation (NDE) | Greenville, SC | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc1c043217d1d13329d2ee) |
+| **FAMU National Alumni Association** | 2026-2027 Facilities Engineering Material Engineering Intern | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f2d5c3c457517cc417d) |
 | **Western Midstream** | Corrosion Prevention - Intern | The Woodlands, TX | Internship | 2026-09-28 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6abad499d2914e9273eed908) |
 | **RTX** | Materials Engineering Lab Co-Op (Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6aba8aa0be5f1e9325115f2a) |
 | **Framatome North America** | Early Careers Materials Engineer I (Richland) | Richland, WA | Entry-level job | 2026-09-28 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6aba9779d2914e9273eec18e) |
@@ -192,3 +195,6 @@
 | **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
 | **General Motors** | 2026 Fall Intern - Research & Development: Materials Science / Metallurgical Engineering | Warren, MI | Research | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c26c4d3ec94183f4bb73b) |
 | **SKF Group** | Metallurgist | Muskegon, MI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f303018feca91f1492938c) |
+| **Blue Origin** | Spring 2027 Materials & Processes Internship - Undergraduate | Denver, CO | Internship | 2026-07-02 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6a2a302d2cde2824469c0a8a) |
+| ↳ | Spring 2027 Materials & Processes Internship - Undergraduate | Huntsville, AL | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a2b76495d985b99427787) |
+| ↳ | Spring 2027 Materials & Processes Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299dbcc07d4b6ae1c41b9b) |

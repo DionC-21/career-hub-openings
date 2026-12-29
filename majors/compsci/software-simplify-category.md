@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-799 postings from the last 90 days, newest first. Updated 2026-12-28.
+793 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -28,7 +28,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Mobius Logic** | Computational Research & Autonomous Systems Intern | Remote in USA | Research | 2026-12-28 6:03 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Internship | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
 | **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors) |
-| ↳ | R&D Associate - Robotics and Navigation | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors) |
 | **GROWMARK** | MiField Agronomy Intern | Vandalia, IL | Internship | 2026-12-28 3:01 PM | [Apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
 | **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | Internship | 2026-12-28 3:00 PM | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
 | **Boehringer Ingelheim** | Digital Pathology Intern | Ridgefield, CT | Internship | 2026-12-28 2:51 PM | [Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
@@ -275,6 +274,7 @@ The title of these roles does not name the field, so read the posting before you
 | **ORAU** | Applied Super Intelligence Intern - SI | Oak Ridge, TN | Internship | 2026-12-15 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 | **General Dynamics Information Technology** | Technical Intern | Falls Church, VA | Internship | 2026-12-15 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3) |
 | **Avis Budget Group** | Ecommerce Intern | Parsippany-Troy Hills, NJ | Internship | 2026-12-15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| **American Bankers Association** | Economic Research Associate | Washington, DC | Research | 2026-12-15 | [Apply](https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642) |
 | **ASML** | Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence | Austin, TX | Internship | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) |
 | **WSP** | GIS Intern | Lakewood, CO | Internship | 2026-12-14 9:42 PM | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
 | ↳ | Safety Intern | Denver, CO | Internship | 2026-12-14 9:42 PM | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
@@ -798,12 +798,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | Internship | 2026-10-02 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) |
 | **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
 | **Liberty Global** | Technology Graduate | Leeds, UK | Entry-level job | 2026-10-01 | [Apply](https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Careers/job/Leeds/Technology-Graduate_REQ_00038717-2) |
-| **Liberty Blume** | Technology Graduate | Leeds, UK | Entry-level job | 2026-10-01 | [Apply](https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Blume/job/Leeds/Technology-Graduate_REQ_00038717) |
 | **Microsoft** | Research Intern - Quantum Algorithms | Redmond, WA | Research | 2026-09-30 9:09 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557021663) |
 | **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL; NYC | Entry-level job | 2026-09-30 4:36 PM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
 | **NVIDIA** | PhD Research Intern - Programming Systems | Santa Clara, CA | Research | 2026-09-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |
-| **Amazon** | Applied Science Intern - Information & Knowledge Management | Seattle, WA | Internship | 2026-09-29 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting) |
-| **Anthropic** | Claude Corps | United States | Entry-level job | 2026-09-29 6:28 PM | [Apply](https://job-boards.greenhouse.io/claudecorps/jobs/4402649009) |
-| **SOCOTEC UK & Ireland** | Survey Data Processor and Analyst | Burton upon Trent, Burton-on-Trent, UK | Entry-level job | 2026-09-29 6:07 PM | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000152460059) |
-| **Star Mountain Capital** | Analyst – Business Operations & Intelligence | Tampa, FL | Entry-level job | 2026-09-29 11:39 AM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4424160009) |
-| **Moderna** | Biometrics Intern | Cambridge, MA | Internship | 2026-09-29 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865) |

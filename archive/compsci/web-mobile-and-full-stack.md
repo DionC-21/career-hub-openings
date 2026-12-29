@@ -2,10 +2,21 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-932 postings from 90 to 180 days ago. Many of these have closed.
+947 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Safeway** | Front End Checker | Silverdale, WA | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc13a4a9a644f96568a025) |
+| **Todd** | Fullstack Software Developer Intern (Fall '26) | United States | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc46377119e56191cec601) |
+| ↳ | Frontend Software Developer Intern (Fall '26) | United States | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc32d5d6acfd3dd29fcb61) |
+| **Panasonic Avionics Corporation** | Software Engineer (Full Stack) | Irvine, CA | Entry-level job | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6abc3a9fb23c6fb2b81a5ebf) |
+| **Todd** | Frontend Software Developer Intern (Winter '26) | United States | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1df53217d1d13329d3ad) |
+| **LinkedIn** | Software Engineer - Android | Mountain View, CA | Entry-level job | 2026-09-29 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ab4236dd2f5fbd604be1cc0) |
+| **Todd** | Frontend Software Engineer Intern (Spring '27) | United States | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbf32792b2612ef0f8bcb6) |
+| **TikTok** | Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer | Seattle, Washington | Internship | 2026-09-29 ~8:21 AM | [Apply](https://jobright.ai/jobs/info/6a714fcf02d93145bf88ef3c) |
+| ↳ | Backend Software Engineer Graduate (TikTok-PGC-Creator Strategy) - 2027 Start | San Jose, CA | Entry-level job | 2026-09-29 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6a7d10c7dc3dff2d1c0ca935) |
+| **Todd** | Frontend Software Engineer Intern (Winter ‘26) | United States | Internship | 2026-09-29 ~5:53 AM | [Apply](https://jobright.ai/jobs/info/6abb6452d2914e9273ef183f) |
+| **Raydar** | Backend Software Engineer | San Francisco, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abce5934ac55253f5d5a9c3) |
 | **Vendra (YC S24)** | Full Stack Engineer | San Francisco, CA | Entry-level job | 2026-09-28 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6ab3567d5d482753f3e68ac0) |
 | **RealList** | Full-Stack Developer | United States | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6abaec361acb8fc6f09c24e0) |
 | **The National Board for Certified Counselors** | Web Developer Intern | Greensboro, NC | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a8ad258d34f700f87fcd392) |
@@ -934,7 +945,11 @@
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
-| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
-| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
-| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
+| **Todd** | Backend Software Engineer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a46ea3e3dbab558e29a93e0) |
+| ↳ | Backend Software Developer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cf8dc2d11a6a466709ae) |
+| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
+| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
+| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 ~2:57 PM | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
+| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
+| **Navy Federal Credit Union** | Intern - Year Round (Frontend Application Engineer) | 5510 Heritage Oaks Dr, Pensacola, FL, 32526, US | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4675e40dd56c76cc2f9726) |
+| **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |

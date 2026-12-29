@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-44 postings from the last 90 days, newest first. Updated 2026-12-28.
+43 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -49,4 +49,3 @@
 | **Zipline** | Aerodynamics Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6a88b98f680f314a29d3d886) |
 | **Tesla** | Internship, Aerodynamics Engineering, New Programs Engineering (Winter/Spring 2027) | Hawthorne, CA | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee0f80e027c0f3b39b97d) |
 | **RTX** | Aerothermal Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef31c064da25272e03d3b) |
-| **CFD Research Corporation** | (University of Alabama) INTERN - Hypersonic Research Engineer – M&S Summer 2027 | Huntsville, AL | Research | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe5c0b23c6fb2b81a37a5) |

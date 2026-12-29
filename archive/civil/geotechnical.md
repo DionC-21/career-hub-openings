@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-243 postings from 90 to 180 days ago. Many of these have closed.
+246 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Barr Engineering Co.** | Geotechnical Engineer – Entry Level (Hybrid) | Bismarck, ND | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a675b11872eb74f9ead8b39) |
+| **Terracon** | Construction Materials Testing/Engineering Intern - Summer 2027 | Lincoln, Nebraska | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aaa078109ae03adcace0d19) |
+| **AngloGold Ashanti** | Geotechnical Engineering Intern | Las Vegas, NV | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9e7450dacf777321a91daa) |
 | **Mott MacDonald** | Graduate Geotechnical Engineer- 2027 Job Details / Mott MacDonald | San Jose, CA | Entry-level job | 2026-09-28 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a9eb4dbf6ea002358296618) |
 | **French & Parrello Associates** | Staff Engineer - Geotechnical | Hackettstown, NJ | Entry-level job | 2026-09-25 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab3f3c3ef911c35dffa2450) |
 | **Burns & McDonnell** | Geotechnical Engineering Intern - Management & Support, Geotech (Minneapolis) | Minneapolis, MN | Internship | 2026-09-25 ~11:22 AM | [Apply](https://jobright.ai/jobs/info/6ab679a8b3db59402d10087e) |
@@ -248,4 +251,4 @@
 | **Langan Engineering & Environmental Services** | Geotechnical and Modeling Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a2ae9350ad4053b108c96e2) |
 | **WSP in the U.S.** | Associate Civil/Geotechnical Engineer (Mine Waste) | St Louis, MO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/699cd997e0bddb6acacbe24e) |
 | **Langan Engineering & Environmental Services** | Geotechnical and Modeling Engineer - Entry Level | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2ad1362cde2824469c3350) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |

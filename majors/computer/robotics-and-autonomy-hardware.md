@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-140 postings from the last 90 days, newest first. Updated 2026-12-28.
+139 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
 | ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
@@ -79,7 +80,6 @@
 | **NASA Jet Propulsion Laboratory** | Mechatronics Engineer I | Pasadena, California | Entry-level job | 2026-11-12 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6af63620f10ae27369e17b67) |
 | **Meta** | Research Scientist Intern, Robotics Hardware (PhD) | Redmond, WA | Research | 2026-11-11 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6ad65bf23dc655658d8e5281) |
 | **Georgia Tech Research Institute** | Autonomy Software Engineering and Systems Engineering Graduate Intern - Spring 2027 - ASL/ATTD | Atlanta, GA | Internship | 2026-11-11 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6ad77c0a3dc655658d8ec9f5) |
-| **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Amazon** | Mechatronic Apprentice I | Hazle Township, PA | Internship | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac982326355f8776ff1942a) |
 | **CERATIZIT** | Co-op/Intern - Electrical/Mechatronics | Towanda, PA | Internship | 2026-11-09 ~4:18 PM | [Apply](https://jobright.ai/jobs/info/6af2073862fb9f5fcd892ed0) |
 | **Volkswagen Group** | Mechatronics Engineering Fellowship (6-12 months) | Belmont, California | Research | 2026-11-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aee0b35e0c9de7b05f8976b) |
@@ -145,4 +145,3 @@
 | **TikTok** | Research Scientist Intern (Compute Platform - Database Acceleration) - 2026 Start (PhD) | San Jose, CA | Research | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a2f9f0c093df201d07ae2d3) |
 | **Ditch Witch** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb20f8ff3fb9b3bc78744) |
 | **Amazon** | Mechatronics Apprentice I, FTW1 - RME - Var | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7c34ac55253f5d5f4ad) |
-| **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a8397f8b5a0ac0e84a26f12) |

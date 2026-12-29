@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,405 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,391 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **California State University, Bakersfield** | CFMS Process & Systems Analyst | Bakersfield, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b339b937705faf5cbe8ab1b) |
+| **McLane Company, Inc.** | IT&D Intern I (Summer 2027) | Temple, Texas | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1a1fc347779124769adb48) |
 | **Savannah River Nuclear Solutions** | Summer Intern - IT Enterprise Operations | Aiken, SC | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b3303fa241a73c892d4e406) |
 | **United States Steel** | IT / Software Intern | Fairfield, AL | Internship | 2026-12-28 8:45 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
 | **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a959728c8763a3a87ffacc4) |
@@ -15,7 +17,9 @@
 | **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710) |
 | **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f) |
+| **State Compensation Insurance Fund** | Associate Systems Analyst | Solano County, California | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33649e2b2cc6cccfe8027c) |
 | **CoxHealth** | General Intern - IT Software Engineer | Springfield, MO | Internship | 2026-12-28 | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
+| **Commure** | Forward Deployed Engineer | Mountain View, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33527cc9f6180057495cca) |
 | **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | **UMS - United Medical Systems** | IT System Support Engineer | Bloomington, MN | Entry-level job | 2026-12-27 ~7:32 PM | [Apply](https://jobright.ai/jobs/info/6b112f707b95ec2d6bf97bb9) |
 | **Stoke Space** | Manufacturing Systems Analyst - Boltline | Kent, Washington | Entry-level job | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1e0080c556152b409249c8) |
@@ -28,6 +32,7 @@
 | **TruStage** | Information Technology - Application Development Internship (hybrid) | Madison, WI | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa18b2d0ffb3d4fea6b549f) |
 | **Everest** | 2027 Information Technology Rotational Development Program | Warren, NJ | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b13f78a05340fd786c5200a) |
 | **Icarus** | Payload Integration Engineer | El Segundo, CA | Entry-level job | 2026-12-27 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af79ef93ba46d7b6c168b6d) |
+| **Intralox** | Mechanical Support Engineer | Baltimore, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b3395af29124bfbce9ba78a) |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Internship | 2026-12-26 6:59 PM | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
 | **Partly** | Solutions Engineer Intern, US | Austin, TX | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6abdd7d9064da25272dff39e) |
 | **IBM** | SAP Application Operations Intern 2027 | Baton Rouge, Louisiana | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a9e2d3875edfa11b4710700) |
@@ -121,11 +126,9 @@
 | **Synopsys Inc** | IT Reliability, Site Associate | Canonsburg, PA | Entry-level job | 2026-12-21 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6aed5a55a3da3840d4abadda) |
 | **Weekday AI** | Associate Forward Deployed Engineer | Remote in USA | Entry-level job | 2026-12-21 3:31 AM | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
 | **City of Mountain View** | Information Technology Intern - GIS | Mountain View, CA | Internship | 2026-12-21 3:00 AM | [Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
-| **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Entry-level job | 2026-12-21 12:00 AM | [Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0) |
 | **Ilitch Companies** | Intern, Developer IT | Detroit, MI | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ac916fa9450e2fd07be1a) |
 | **Applied Materials** | 2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!) | Austin, TX | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6afe73698cffea7c97c92892) |
 | **MACOM** | Diode Integration Engineer | Lowell, MA | Entry-level job | 2026-12-20 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6aa473cef7baf881567cecab) |
-| **California State University, Bakersfield** | CFMS Process & Systems Analyst | Bakersfield, CA | Entry-level job | 2026-12-20 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b28528014df4cb6e63cd0a9) |
 | **Kimray, Inc** | IT Innovation Intern | Oklahoma City, OK | Internship | 2026-12-20 ~5:05 PM | [Apply](https://jobright.ai/jobs/info/6b284089b389ac6326ac9421) |
 | **GGP** | IT Intern (Summer Internship 6/7/2027 - 8/13/2027) | Chicago, IL | Internship | 2026-12-20 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6ad13b993d3a5aa909b38e65) |
 | **IBM** | Associates Application Developer 2027 - ServiceNow | Baton Rouge, Louisiana | Entry-level job | 2026-12-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb5e97f40efa43f4a16862) |
@@ -216,7 +219,6 @@
 | **Stoke Space** | Manufacturing Systems Analyst - Boltline | Cape Canaveral, FL | Entry-level job | 2026-12-17 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6b239fcad32cd76f641e3768) |
 | **Regal Rexnord** | Information Technology Co-op | Lincoln, MO | Internship | 2026-12-17 | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) |
 | ↳ | Information Technology Co-Op | Lincoln, Missouri | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b248959d32cd76f641e9610) |
-| **Commure** | Forward Deployed Engineer | Mountain View, CA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b203bf0b85f755e2216db23) |
 | **TogetherWork** | Application Support Engineer I | Austin, TX | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b23103ad650a1260a42a3ed) |
 | **Prologis** | IT Customer Experience Technologies Intern | Denver, CO | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6acd35c83c831dc4086c1204) |
 | **Harmony Biosciences** | Summer Intern - ERP Transformation | Plymouth Meeting, PA | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b22f344a6f00505d4e647bd) |
@@ -1165,7 +1167,6 @@
 | ↳ | Systems Support Engineer I - Fri-Mon (7:30 PM – 6:00 AM) | Chantilly, VA | Entry-level job | 2026-10-15 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6ad14de818608b6f36f83221) |
 | **Western State Bank** | IT Intern | West Fargo, ND | Internship | 2026-10-15 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ad107fa3d3a5aa909b3737f) |
 | **The Phoenix Group®** | Information Technology Support Engineer | New York, NY | Entry-level job | 2026-10-15 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ad1446ae2d41540d4a6f8f7) |
-| **Intralox** | Mechanical Support Engineer | Baltimore, MD | Entry-level job | 2026-10-15 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ad13646ae21edea94fd4790) |
 | **Nimble Robotics** | Forward Deployed Robotics Engineer | Cypress, TX | Entry-level job | 2026-10-15 6:04 PM | [Apply](https://nimble.ai/careers?gh_jid=4453394009) |
 | **IPA™** | Implementation Engineer I | Newark, New Jersey | Entry-level job | 2026-10-15 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ad13215256e49282e65358a) |
 | **Kognitos** | Forward Deployed Engineer Intern (Mountain View) | Mountain View, CA | Internship | 2026-10-15 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6ad1290ce2d41540d4a6eb8a) |
@@ -1396,18 +1397,3 @@
 | **Crunchtime** | Associate Solutions Engineer New | Atlanta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe95c5d9621c5b2839036a) |
 | **COCC** | Integrations - Systems Analyst # 619 | Southington, CT | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abeab7bd9621c5b283909c9) |
 | **Albuquerque International Sunport** | IT Electronic Specialist | Albuquerque, NM | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac0900cd9621c5b28398021) |
-| **Zachary Piper Solutions** | Junior Endpoint Systems Analyst | Honolulu, HI | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc6cdbfbb3359bcc7d1e1a) |
-| **WITRON Group** | Solutions Engineer | Arlington Heights, IL | Entry-level job | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6a7d9c2fad9ff00c26ba8430) |
-| **Fuel Cycle** | IT Systems Engineer - Tier 1 | Los Angeles, California | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab54e7bb3db59402d0fbe33) |
-| **Locus Robotics** | Onsite Support Engineer, Robotics | North East, Maryland | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aa9652710b1cd4f41605caa) |
-| **Fervo Energy** | Software Engineering Internship (IT) | Houston, TX | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6a9fed08500b01124c7761d8) |
-| **Western EcoSystems Technology, Inc. (WEST)** | Enterprise Resource Planning (ERP) System Specialist | Cheyenne, WY | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbffd03217d1d13329c7eb) |
-| **Basin Electric Power Cooperative** | STUDENT INTERN - IT HARDWARE (HDQ) | Bismarck, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b5c352f093fc756ebe2) |
-| **Western EcoSystems Technology, Inc. (WEST)** | Enterprise Resource Planning (ERP) System Specialist | Wyoming | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbeb7b3217d1d13329bd7d) |
-| **University of Iowa** | Data Center Systems Analyst | Iowa City, IA | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbea637119e56191cea024) |
-| **University of Iowa Research** | Data Center Systems Analyst | Iowa City, IA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe4ceb23c6fb2b81a3729) |
-| **IBM** | ServiceNow - Intern Application Developer 2027 | New York, NY | Internship | 2026-09-29 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ab7020cba1c25652c611062) |
-| **Basin Electric Power Cooperative** | STUDENT INTERN - IT NETWORKING (HDQ) | Bismarck, ND | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6a9f9bc5f6ea00235829898e) |
-| **Brown University Health** | Supply Chain Systems Analyst | Providence, RI | Entry-level job | 2026-09-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6abb2955ee0b348be729dee0) |
-| **New Charter** | IT Support Engineer | Boulder, Colorado | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd99564ac55253f5d5e630) |
-| **BGIS / Critical Solutions Group** | Endpoint Systems Analyst - Junior (w/ active Secret) | Pearl Harbor, HI | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd3d0b8ff3fb9b3bc6f3be) |

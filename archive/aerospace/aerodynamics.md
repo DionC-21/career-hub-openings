@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-21 postings from 90 to 180 days ago. Many of these have closed.
+22 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CFD Research Corporation** | (University of Alabama) INTERN - Hypersonic Research Engineer – M&S Summer 2027 | Huntsville, AL | Research | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe5c0b23c6fb2b81a37a5) |
 | **Tesla** | Internship, Thermal Engineering, Aerodynamics (Winter/Spring 2027) | Fremont, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab49921d2f5fbd604be3e74) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Flight Sciences / Thermofluid Analysis Collegiate Intern | Savannah, GA | Internship | 2026-09-13 ~11:49 PM | [Apply](https://jobright.ai/jobs/info/6aa39003959a10d7230d268a) |
 | ↳ | Summer 2027 - IEF - Flight Sciences / Mass Properties College Intern | Savannah, GA | Internship | 2026-09-13 ~5:43 AM | [Apply](https://jobright.ai/jobs/info/6aa5cc18930bff471a29fd1f) |

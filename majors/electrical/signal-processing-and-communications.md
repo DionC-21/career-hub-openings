@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-188 postings from the last 90 days, newest first. Updated 2026-12-28.
+185 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |
 | **Babcock International Group** | Electronic and Communication Engineering Apprentice | Bristol, UK | Internship | 2026-12-26 5:20 AM | [Apply](https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors) |
@@ -102,7 +103,6 @@
 | **Berkshire Hathaway Energy** | Intern - Telecom Engineering | Des Moines, IA | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b070b96b624dcc57de76dba) |
 | **Lockheed Martin** | Digital Signal Processing Spring Internship | Cherry Hill, NJ | Internship | 2026-11-25 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b05c422707ad7f35053a7f1) |
 | **BHE Compression Services** | Intern - Telecom Engineering | Urbandale, IA | Internship | 2026-11-25 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b07056ab624dcc57de76a7d) |
-| **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
 | **BAE Systems** | Communication Systems Electrical Engineer (Entry Level) | Saint Inigoes, MD | Entry-level job | 2026-11-24 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b05af3f707ad7f350539919) |
 | **NVIDIA** | Deep Learning Framework Communications Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b073ac62c2b1d2eebe135c3) |
 | **Applied Physical Sciences Corp (APS)** | Intern – Signal Processing Engineer (REQ 366) | Pawcatuck, CT | Internship | 2026-11-23 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b048adbb4933fb9f435ec84) |
@@ -191,6 +191,3 @@
 | **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
 | ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
-| **MIT Lincoln Laboratory** | Strategic & Long-Range Communications Intern (Summer 2027) - Group 61 | Lexington, MA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc28dab23c6fb2b81a5998) |
-| **Merck** | 2027 Future Talent Program – Development of a Multiplex Antibody-Dependent Cellular Phagocytosis – Intern | Lower Gwynedd Township, PA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b94352f093fc756e2ba) |
-| ↳ | 2027 Future Talent Program – Cellular Pharmacology – Intern | Boston, MA | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af9dacf777321a94b71) |

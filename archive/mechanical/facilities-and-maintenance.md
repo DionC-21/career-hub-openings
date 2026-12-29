@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-798 postings from 90 to 180 days ago. Many of these have closed.
+802 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Baker Hughes** | Jr. Field Service Engineer | Sharonville, OH | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc2e8f3217d1d13329dbb6) |
+| **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
+| **Beckman Coulter Life Sciences** | Field Service Engineer I - Kansas City, MO | Kansas City, MO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd5faf372c01f6cd7201bf) |
 | **E.M.A. Hospitality** | Maintenance engineer | Highland Park, IL | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6aba05af39fd8792cb7419e5) |
 | **Schweitzer Engineering Laboratories (SEL)** | Commissioning Engineer | Washington | Entry-level job | 2026-09-28 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a526f7f8576ec69c014be51) |
 | **Xcel Energy** | Plant Engineering Intern - MN | Becker, MN | Internship | 2026-09-28 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6a9e543ddacf777321a9181f) |
@@ -789,18 +792,19 @@
 | ↳ | Field Service Engineer - Semiconductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/6a2bb8bc1de59e0682a89fdd) |
 | **Beckman Coulter Diagnostics** | Associate Field Service Engineer (Territory: New England States) | Marlborough, MA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2aa7271de59e0682a85547) |
 | ↳ | Field Service Engineer - Wichita, KS | Wichita, KS | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b5f2f2cde2824469c65f5) |
-| **Thermo Fisher Scientific** | Field Service Engineer I - Remote, Orange County CA | Remote, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cd8a0dd56c76cc2faf89) |
-| ↳ | Field Service Engineer (Electron Microscopy)(REMOTE) | Remote, Kansas of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a43b27f8208843cea1f25b9) |
+| **Thermo Fisher Scientific** | Field Service Engineer (Electron Microscopy)(REMOTE) | Remote, Kansas of America | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a43b27f8208843cea1f25b9) |
+| ↳ | Field Service Engineer I - Remote, Orange County CA | Remote, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cd8a0dd56c76cc2faf89) |
+| **Beckman Coulter Diagnostics** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, PA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46ba7ec2d11a6a46670467) |
+| **Beckman Coulter Life Sciences** | Field Service Engineer - High Point, NC | Winston-Salem, North Carolina | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a4699df0dd56c76cc2fa292) |
+| **Quest Global** | Controls Commissioning Engineer | Richmond, Virginia | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a46950cc2d11a6a4666f9fc) |
+| **Beckman Coulter Life Sciences** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, Pennsylvania of America | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a467db1c2d11a6a4666f3c6) |
+| **Danaher Corporation** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, Pennsylvania | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a46746e3dbab558e29a7212) |
+| **Block Imaging** | Field Service Engineer Apprentice | Philadelphia, PA | Internship | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a4655844f64ba41dcb520db) |
 | **TSMC** | Equipment Engineer-Diffusion Job Details / TSMC | Camas, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462853971cd25b06f8c374) |
 | **Sony Electronics** | Associate Field Service Engineer (Fixed Term – 12-month assignment) | Remote - Massachusetts, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461d66c2d11a6a4666bca4) |
-| **Quest Global** | Controls Commissioning Engineer | Richmond, Virginia | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950cc2d11a6a4666f9fc) |
-| **Danaher Corporation** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, Pennsylvania | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46746e3dbab558e29a7212) |
-| ↳ | Field Service Engineer - Columbus, Ohio | Columbus, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4631f607627158752a105c) |
+| **Danaher Corporation** | Field Service Engineer - Columbus, Ohio | Columbus, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4631f607627158752a105c) |
 | ↳ | Field Service Engineer - Austin, TX | Austin, Texas | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4631e94f64ba41dcb5152e) |
 | ↳ | Field Service Engineer - Allentown, PA | Allentown, Pennsylvania | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4631dc07627158752a104c) |
 | ↳ | Field Service Engineer - Virginia | Richmond, Virginia | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4631d807627158752a1048) |
 | ↳ | Field Service Engineer - High Point, NC | Winston-Salem, North Carolina | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a487416f9cbb100d1ab292b) |
-| **Block Imaging** | Field Service Engineer Apprentice | Philadelphia, PA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4655844f64ba41dcb520db) |
-| **Beckman Coulter Life Sciences** | Field Service Engineer - High Point, NC | Winston-Salem, North Carolina | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4699df0dd56c76cc2fa292) |
-| ↳ | Assoicate Field Service Engineer - Harrisburg | Harrisburg, Pennsylvania of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a467db1c2d11a6a4666f3c6) |
-| **Beckman Coulter Diagnostics** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, PA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ba7ec2d11a6a46670467) |
+| **Cushman & Wakefield** | Maintenance Engineer Intern | 800 Boylston St, Boston, MA, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4630e007627158752a0fb2) |

@@ -2,10 +2,22 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-346 postings from 90 to 180 days ago. Many of these have closed.
+361 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vertex Pharmaceuticals** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc391c3217d1d13329de5a) |
+| **ibotta** | Business Intelligence Intern | Denver, CO | Internship | 2026-09-29 6:23 PM | [Apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true) |
+| **KEEN** | Jr. Analytics Engineer | Portland, OR | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbfefe7119e56191ceaa91) |
+| **CFD Research Corporation** | (University of Alabama) Intern - Aerospace Data Sciences (Summer 2027) | Huntsville, AL | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe1a57119e56191ce99d7) |
+| **Ford Motor Company** | Quality Analytics Engineer | Dearborn, MI | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abad20cbe5f1e93251178be) |
+| **Merck** | 2027 Future Talent Program - Nonclinical Drug Safety Data Scientist - Intern | Boston, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b952c964816f65efe87) |
+| ↳ | 2027 Future Talent Program – Optical Imaging Data Science – Intern | Boston, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6aa1aa58500b01124c77e4ea) |
+| ↳ | 2027 Future Talent Program - Discovery Bio-Analytics - Intern | West Point, Pennsylvania | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b8068f82b403673cdfd) |
+| **Verizon** | Verizon Network and Technology: Business Intelligence Summer 2027 Internship | Irving, TX | Internship | 2026-09-29 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6abb745a9186b455fcc604e4) |
+| **Risepoint** | Analytics Engineering Co-op | Remote in USA | Internship | 2026-09-29 | [Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355) |
+| ↳ | Analytics Solutions Co-op | Remote in USA | Internship | 2026-09-29 | [Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354) |
+| **Q2** | Data Science Intern | Cary, NC | Internship | 2026-09-29 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12799) |
 | **Ford Pro** | Quality Analytics Engineer | Dearborn, MI | Entry-level job | 2026-09-28 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6abae1093db4ca81fc7c5135) |
 | **Medpace** | Junior Business Intelligence Engineer Intern | Cincinnati, OH | Internship | 2026-09-28 6:17 PM | [Apply](https://careers.medpace.com/jobs/13026?icims=1) |
 | **UL Solutions** | Data Science Intern | Northbrook, IL; Chicago, IL | Internship | 2026-09-28 6:06 PM | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629) |
@@ -351,4 +363,7 @@
 | **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
 | **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
+| **Allied HOA Partners** | Data Science/ Software Engineer Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-07-02 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a46d300c2d11a6a46670aa9) |
+| **Metropolitan Transportation Authority** | Reliability Analytics, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f1b06e8feca91f14921d3b) |
+| **Applied Optimization** | Applied Mathematics & Statistics Intern | Fairborn, OH | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a468f3e8204a812e98c8e25) |
 | **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |

@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-105 postings from the last 90 days, newest first. Updated 2026-12-28.
+104 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa46db4f7baf881567ceb06) |
+| **Trilon** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb678e484fef921e04b59d) |
 | **Oak Ridge Institute for Science and Education** | EPA: Research Opportunity on the Aquatic Toxicity, Uptake, and Partitioning of Per-and Polyfluoroalkyl Substances (PFAS) | Duluth, MN | Research | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3306ee4eb7c84abddb3ad2) |
-| **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa49d05c1928370a285eb07) |
 | **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6af7d012c7349029d7098b61) |
 | **Burns & McDonnell** | Geologist Intern - Environmental Services, Remediation (Minneapolis) | Minneapolis, MN | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2fe8644eb7c84abddaa122) |
 | **HDR** | Solid Waste Engineering Designer | Honolulu, HI | Entry-level job | 2026-12-20 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aede96abd2f33eea72d4f0d) |
@@ -15,7 +16,6 @@
 | **Jacobs** | Entry Level Hydrogeologist | Jacksonville, FL | Entry-level job | 2026-12-17 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6ab1b1f4191d8c340dbdc675) |
 | **SLR Consulting** | Early Career Hydrogeologist | Denver, CO | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b21668b7f1a1669054cea43) |
 | **Tetra Tech** | Entry Level Environmental Scientist (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (Jan or Feb. Start) – Upstate New York | Buffalo, NY | Entry-level job | 2026-12-15 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b1179daa7230599b17d82a5) |
-| **Trilon** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6afb678e484fef921e04b59d) |
 | **Jacobs** | Environmental Remediation Intern - Summer 2027 | Reston, VA | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b2016644ae9a950287bb6f7) |
 | **Stantec** | Junior Engineer, Remediation Systems O&M | Sacramento, CA | Entry-level job | 2026-12-14 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b2029b2b60c288f0739b7df) |
 | **Jacobs** | Radiation Health Physicist - Environmental Remediation | San Diego, CA | Entry-level job | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5e0449b4975ff6bde7dc) |
@@ -110,4 +110,3 @@
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a6da286ca1f933846604706) |
 | **Rio Tinto** | Intern - Hydrogeologist | Salt Lake City, UT | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6abe287f0e027c0f3b397e69) |
 | **Tetra Tech** | Entry Level Environmental Scientist (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (Late Fall Start) – Goshen, NY or Woodbridge, NJ | Goshen, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2c63b8254c44790e57467) |
-| **Waste Connections** | Landfill Operations / Engineering Intern Summer 2027 | MidSouth Region | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abb9bbda647d611012c3b78) |

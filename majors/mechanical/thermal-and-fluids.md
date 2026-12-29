@@ -2,12 +2,21 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-584 postings from the last 90 days, newest first. Updated 2026-12-28.
+577 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arup** | Plumbing Engineering Intern (Summer 2027) | Newark, NJ | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44c317abe715a25f9ae) |
+| ↳ | Plumbing Engineering Intern (Summer 2027) | New York, NY | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf443484fef921e0469b7) |
+| ↳ | Plumbing Engineering Intern (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf45e317abe715a25f9e4) |
+| ↳ | Plumbing Engineering Intern (Summer 2027) | Boston, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf45b04af1c9f075c2ea1) |
+| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
+| **Arup** | Graduate Plumbing Engineer (Available 2027) | New Jersey | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4637f9ead6668e9d477) |
+| ↳ | Graduate Plumbing Engineer (Available 2027) | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf434484fef921e046993) |
+| ↳ | Graduate Plumbing Engineer (Available 2027) | Boston, MA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4667d1820d918c2569a) |
+| ↳ | Graduate Plumbing Engineer (Available 2027) | Chicago, IL | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf458484fef921e0469e2) |
+| **Blue Origin** | Thermal Engineer | Greater Seattle Area | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b1726facdbb1ec8fa4ac22f) |
 | **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aba82e6be5f1e9325115cdb) |
-| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **WSP in the U.S.** | Early Career Plumbing Engineer | Dallas, TX | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a884635680f314a29d3b25d) |
 | **Mortenson** | MEP Project Engineer I | Rayville, LA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/69a0eb1481476f6176bb46a2) |
 | **Anduril Industries** | Thermal Design Engineer | Costa Mesa, CA | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a88a57d4afae74a0834cc76) |
@@ -175,17 +184,8 @@
 | **Anthropic** | Hardware Systems Engineer, Thermal | San Francisco, CA | Entry-level job | 2026-12-08 5:36 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505796008) |
 | **American Residential Services** | Dispatcher HVAC Industry | Provo, UT | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b187005cba916cb1a63771e) |
 | **The Jamar Company** | Internship - HVAC Controls | Duluth, MN | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b1862216e492f1d10aa8e7d) |
-| **Arup** | Graduate Plumbing Engineer (Available 2027) | New Jersey | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf4637f9ead6668e9d477) |
-| ↳ | Graduate Plumbing Engineer (Available 2027) | New York, NY | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b17e4d7b018f2dbc2169a32) |
-| ↳ | Graduate Plumbing Engineer (Available 2027) | Boston, MA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf4667d1820d918c2569a) |
-| ↳ | Graduate Plumbing Engineer (Available 2027) | Chicago, IL | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf458484fef921e0469e2) |
-| ↳ | Plumbing / Public Health Engineering Intern (Summer 2027) | Houston, TX | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6b17dc7db9f85466568f7ea0) |
-| ↳ | Plumbing Engineering Intern (Summer 2027) | Newark, NJ | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf44c317abe715a25f9ae) |
-| ↳ | Plumbing Engineering Intern (Summer 2027) | New York, NY | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf443484fef921e0469b7) |
-| ↳ | Plumbing Engineering Intern (Summer 2027) | Chicago, IL | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf45e317abe715a25f9e4) |
-| ↳ | Plumbing Engineering Intern (Summer 2027) | Boston, MA | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf45b04af1c9f075c2ea1) |
+| **Arup** | Plumbing / Public Health Engineering Intern (Summer 2027) | Houston, TX | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6b17dc7db9f85466568f7ea0) |
 | **ASML** | Internship - Thermal design | San Jose, CA | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6b17071d846376c5e53c7793) |
-| **Blue Origin** | Thermal Engineer | Greater Seattle Area | Entry-level job | 2026-12-07 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1726facdbb1ec8fa4ac22f) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Boise, ID | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6aa43dd1422289703bd65ca1) |
 | **Anduril Industries** | Thermal Engineer, Hypersonic Air Vehicles | Costa Mesa, CA | Entry-level job | 2026-12-07 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a8a08ac25fc4e7ae3db42f8) |
 | **LaBella Associates** | Junior Plumbing Engineer | Ithaca, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954c) |
@@ -583,10 +583,3 @@
 | **Jarbo Collection** | Project Engineer - HVAC and Plumbing Construction, Kansas City | Kansas City, MO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7a1d9621c5b2838e17f) |
 | **Horizon Services, LLC.** | Permit Specialist (Residential HVAC & Plumbing) | Bradenton, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abf33a64ac55253f5d647a9) |
 | **FAMU National Alumni Association** | Intern , R&D Graduate Year-Round - Solar Thermal Test & Demonstration, Onsite | Albuquerque, NM | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf4a3d9621c5b2838e0d3) |
-| **MAHLE** | HVAC Engineering Intern - Validation Test Support | Lockport, NY | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc5185fbb3359bcc7d15aa) |
-| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Houston, TX | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc249592b2612ef0f8d3f4) |
-| **MAHLE** | HVAC Design & Product Engineering Intern | Farmington Hills, MI | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abbfe177119e56191cea9db) |
-| **DVL Group, Inc.** | HVAC Service Coordinator | Centennial, CO | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe78aa9a644f965688b58) |
-| **Brazeway** | Heat Transfer Product Development Intern | Adrian, MI | Internship | 2026-09-29 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6abbd2d7d6acfd3dd29fa106) |
-| **Haag, a Salas O'Brien Company** | Entry Level Plumbing and Fire Protection Designer | Philadelphia, PA | Entry-level job | 2026-09-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6abbcbb5d6acfd3dd29f9ea4) |
-| **Sonnenalp Hotel of Vail** | HVAC Maintenance Engineer | Vail, CO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a54f3de2084cd792b475329) |

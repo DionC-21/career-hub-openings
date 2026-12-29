@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-108 postings from 90 to 180 days ago. Many of these have closed.
+112 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MIT Lincoln Laboratory** | Strategic & Long-Range Communications Intern (Summer 2027) - Group 61 | Lexington, MA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc28dab23c6fb2b81a5998) |
+| **Merck** | 2027 Future Talent Program – Development of a Multiplex Antibody-Dependent Cellular Phagocytosis – Intern | Lower Gwynedd Township, PA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b94352f093fc756e2ba) |
+| ↳ | 2027 Future Talent Program – Cellular Pharmacology – Intern | Boston, MA | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af9dacf777321a94b71) |
 | **E-Space** | DSP SW Engineer | Santa Clara, CA | Entry-level job | 2026-09-24 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab58955b3db59402d0fd53e) |
 | **Booz Allen Hamilton** | AI RAN Telecommunications Engineer Intern | McLean, VA | Internship | 2026-09-24 ~7:45 AM | [Apply](https://jobright.ai/jobs/info/6ab4ed7be9a8f953ef8312e7) |
 | **AMD** | Summer 2027 Masters Digital Signal Processing Engineer Intern | San Jose, CA | Internship | 2026-09-23 ~11:07 PM | [Apply](https://jobright.ai/jobs/info/6ab46d51ef911c35dffa5305) |
@@ -111,6 +114,7 @@
 | ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
 | **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |
 | **Zachary Piper Solutions** | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a509cc95165966a11619720) |
-| ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
+| ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
 | **Penn State University** | Signal Processing Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462067c2d11a6a4666bff2) |
 | ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |
+| **Microchip Technology Inc.** | Intern (Communication Systems) | CA - Irvine, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46258d07627158752a0739) |

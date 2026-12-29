@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,036 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,017 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sabre Industries, Inc.** | EHS Coordinator - Kenn | Fort Worth, TX | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b332253604b1fc11f230b36) |
 | **Amazon** | EHS Specialist | Lexington, KY | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32fa302b2cc6cccfe7f204) |
 | **Silver King Beverage Co** | Document Control / Environmental Health & Safety (EHS) Intern | Salt Lake City, UT | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32d4a02b2cc6cccfe7e7c1) |
 | **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |
@@ -47,6 +48,8 @@
 | ↳ | EHS Specialist | Houston, TX | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b2c0e7ec59bb841665fb0d3) |
 | ↳ | EHS Specialist | Pflugerville, TX | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b2c2a4f7906d2159fe4960a) |
 | ↳ | EHS Specialist | Matteson, IL | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b31a8ab76ff64cd1eb4b83b) |
+| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
+| **Hanford Tank Waste Operations & Closure (H2C)** | Environmental Specialist | Richland, WA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b219bc91622c669628fc776) |
 | **Koch Engineered Solutions** | Phillips Medisize Environmental Health & Safety Intern Summer 2027 | Eau Claire, WI | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a96030f3843db0159908ebc) |
 | **Diversified Energy Company** | 2027 Summer Intern- Environmental, Health, and Safety | Houston, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ad2db1cf04335fc70ed7e2d) |
 | **Interfor** | Environmental, Health & Safety Intern | Port Angeles, WA | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6aa51e0382e82a31997bc464) |
@@ -69,7 +72,6 @@
 | **The Hershey Company** | Future Opportunity Intern Environmental Health & Safety 2027 (Lancaster, PA) | Lancaster, PA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6af8607d42ae65e2c8f3ca02) |
 | **Parker Hannifin** | Intern EHS | Simi Valley, CA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa1de79500b01124c77f6f9) |
 | **Hubbell Incorporated** | 2027 Summer Intern: EHS - Occupational Ergonomics | Oklahoma City, OK | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6af863db86a9b19681af9b06) |
-| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
 | **PT Indorama Petrochemical** | EHS Analyst Intern 2027 | Hilton Head Island, SC | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b309030241a73c892d45b24) |
 | **DSV - Global Transport and Logistics** | Coordinator, HSE (A1 6a- 4:30p M-TH) | Dallas, Texas | Entry-level job | 2026-12-25 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b11a0151ea92104b5f82d3b) |
 | **Arconic** | Intern - Environmental Health and Safety | Springdale, AR | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b11f4ae16fb26a9adf2e53f) |
@@ -94,6 +96,7 @@
 | **Carboline** | EH&S Intern - Summer 2027 | Lake Charles, LA | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6aa0864ea2266b538d230e96) |
 | **TRC Companies, Inc.** | Environmental Scientist/Industrial Hygiene Inspector | Windsor, CT | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a835035379c304e892f664d) |
 | **CF Industries** | EHS Auditor | Northbrook, IL | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aac59de2e757fcb5c8b52b0) |
+| **Cargill** | Environmental Health & Safety Associate 2027 | Friona, TX | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b108ac0fb61782b6f9d089f) |
 | **NYS Department of Environmental Conservation** | Environmental Permitting Intern (SUNY – University of Buffalo students ONLY) | Buffalo, NY | Internship | 2026-12-23 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6b2c75a2a09435ffa5772e17) |
 | **2SAFE Consulting, Inc.** | EHS Specialist – Bilingual (EN/ES) | Nassau County, NY | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b12fda664a918e3999f71d3) |
 | **New York State Office of Mental Health** | Environmental Permitting Intern (SUNY – University of Buffalo students ONLY) | Albany, NY | Internship | 2026-12-23 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b2c3693c59bb841665fc7ea) |
@@ -203,7 +206,6 @@
 | **ASML** | Internship-ASML EHS Projects & Communications | San Diego, CA | Internship | 2026-12-15 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b20a7a75db7d5b78193d351) |
 | **State of Arkansas** | ENVIRONMENTAL HEALTH INSPECTOR I | Little Rock, AR | Entry-level job | 2026-12-15 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b112b3321c4a2a667e95bdd) |
 | **Neogen Corporation** | EHS Internship - EHS Risk Mgt. & Compliance Support for Lexington Operations | Mount Sterling, KY | Internship | 2026-12-15 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b2197281622c669628fc4d7) |
-| **Hanford Tank Waste Operations & Closure (H2C)** | Environmental Specialist | Richland, WA | Entry-level job | 2026-12-15 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b219bc91622c669628fc776) |
 | **North Carolina Department of Agriculture and Consumer Services** | Intern (Environmental Health) - Bloomington | Bloomington, MN | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a4782dc2339512e32a8) |
 | **Triumvirate Environmental** | Environmental Specialist | Boston, MA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b0456514c822a415e66fd74) |
 | **Galaxy** | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, TX | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6afb4c5a484fef921e049ddf) |
@@ -387,7 +389,6 @@
 | **Abbott** | EHS Specialist | Abbott Park, IL | Entry-level job | 2026-12-02 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b10c02c54b2ba99e32cceb2) |
 | **NBCUniversal** | EHS Specialist | Universal City, CA | Entry-level job | 2026-12-02 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6adfdba5c5c64fa3d9cc05d4) |
 | **Sabre Industries, Inc.** | EHS/Safety Coordinator (Nights) | Hicksville, OH | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b1087294594df9bdec1edc2) |
-| **Cargill** | Environmental Health & Safety Associate 2027 | Friona, TX | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b108ac0fb61782b6f9d089f) |
 | **University of Arizona** | Environmental Health & Safety Advisor | Tucson, AZ | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b107ae06aaa284d4e202763) |
 | **Guardian Industries** | Guardian Summer 2027 EHS Intern | Corsicana, TX | Internship | 2026-12-02 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b105c740e58d1ef57a41ebb) |
 | **Royal Caribbean Group** | Intern, Maritime Safety + Environmental Compliance (Summer 2027) Job Details / Royal Caribbean Cruises Ltd | Miami, FL | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6aff642a72b9be36852914e4) |
@@ -1022,23 +1023,3 @@
 | **Forensic Analytical Consulting Services, Inc.** | Environmental Health Specialist | Bakersfield, CA 93309 | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa487e51d92e2d05d11519e) |
 | ↳ | Environmental Health Specialist | Citrus Heights, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aada38c3dbb1f8967ceebce) |
 | **CITGO** | LC HSE Intern - Environmental | Lake Charles, Louisiana | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa18f68500b01124c77d5b5) |
-| **Textron Specialized Vehicles** | 2027 EHS Environmental & Sustainability Intern | Augusta, Georgia | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6a974206246d697dcee04858) |
-| ↳ | 2027 EHS Safety Intern | Augusta, Georgia | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6a974214d13b4819f39e039c) |
-| **Textron** | 2027 EHS Safety Intern | Augusta, Georgia | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6a9741deb22f636c81416ff9) |
-| ↳ | 2027 EHS Environmental & Sustainability Intern | Augusta, Georgia | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6a9741e3246d697dcee04844) |
-| **Westinghouse Electric Company** | 2027 Summer Intern - Safety/Industrial Hygiene | Cranberry Township, PA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc27227119e56191cebc38) |
-| **Johnson & Johnson Innovative Medicine** | EHS Analyst Co-Op | San Lorenzo, PR | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc33fba9a644f96568ae8f) |
-| **North Carolina Department of Agriculture and Consumer Services** | Environmental Health Officer | Black Hawk County, IA | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2e6ed6acfd3dd29fca56) |
-| ↳ | Environmental Health Specialist - Yard Waste | Ramsey County, Minnesota | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe81c92b2612ef0f8b814) |
-| **Owens Corning** | Environmental, Health & Safety Internship (2027) Job Details / Owens Corning | Irving, TX | Internship | 2026-09-29 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6abb4293ee0b348be729e390) |
-| **Merck** | 2027 Future Talent Program - Environmental Compliance Millsboro, DE - Intern | Millsboro, DE | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b5cf6ea002358298046) |
-| **Amazon** | EHS Specialist | Goodyear, AZ | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6aa96f4328e24cb38513a6ad) |
-| ↳ | EHS Specialist | Stockton, CA | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a860d9474e02153f145a0af) |
-| ↳ | EHS Specialist | Perrysburg, OH | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a8f8023a19886486675dc35) |
-| ↳ | EHS Specialist | Woodside, New York | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a97309ef5337b2cf73207a3) |
-| ↳ | EHS Specialist | Chesapeake, VA | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6aa9bbd828e24cb38513bc50) |
-| ↳ | EHS Specialist | Madison, Tennessee | Entry-level job | 2026-09-29 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a9980b1551435518ebeeb3e) |
-| **Merck** | 2027 Future Talent Program - Environmental Health and Safety Process and Site Support - Intern | Elkhorn, NE | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b062c964816f65efe5f) |
-| ↳ | 2027 Future Talent Program - Environmental, Health, and Safety (EHS) Intern | Elkhorn, NE | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aa9943b6d0edc2d91b0a547) |
-| **Textron Aviation** | 2027 EHS Safety Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a97437bd13b4819f39e0403) |
-| ↳ | 2027 EHS Environmental & Sustainability Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a974376e4e60e4b8da5d441) |

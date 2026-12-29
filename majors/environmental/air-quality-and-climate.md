@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-81 postings from the last 90 days, newest first. Updated 2026-12-28.
+81 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arup** | Resilience Engineer Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44004af1c9f075c2e3e) |
 | **Ramboll** | Intern, Air Quality | San Francisco, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a54b253dbcd7bb02ac19) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Raleigh) | Raleigh, NC | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab6253dbcd7bb0213ca) |
 | ↳ | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Kansas City) | Kansas City, MO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9776ff64cd1eb47922) |
@@ -34,7 +35,6 @@
 | ↳ | Supplier Sustainability & Supply Chain Decarbonization Analyst | Washington, DC | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1f1018e1c1bd2ce4b773) |
 | **TRC Companies, Inc.** | Environmental – Air Quality Intern | Houston, TX | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184736cba916cb1a635657) |
 | **Kimley-Horn** | Environmental Planning Intern - Air Quality & Noise | Los Angeles, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184bd22577beec1bc1578c) |
-| **Arup** | Resilience Engineer Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf44004af1c9f075c2e3e) |
 | **Cboe Global Markets** | Operational Resilience & Technical Content Intern | Kansas City, MO | Internship | 2026-12-06 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aee103fe0c9de7b05f89a88) |
 | **Hatch** | Junior Climate Change Analyst | Brooklyn, NY | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af82bd042ae65e2c8f3b49a) |
 | **Rail Safety and Standards Board** | Emissions Analyst | London, UK | Entry-level job | 2026-12-03 | [Apply](https://careers-rssb.icims.com/jobs/1855/job?mobile=true&needsRedirect=false) |

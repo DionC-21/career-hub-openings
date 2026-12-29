@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-129 postings from 90 to 180 days ago. Many of these have closed.
+131 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ford Pro** | Exterior Lighting Engineer | Dearborn, MI | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe97fa9a644f965688d17) |
+| **WSP** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-09-29 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abbd0b6b23c6fb2b81a3223) |
 | **Galloway & Company, LLC** | Electrical Design Intern | Greenwood Village, CO | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6aa871f1a77a53f5a15797fc) |
 | **Olsson** | Electrical Engineering Internship - Facilities (Healthcare) | Omaha, NE | Internship | 2026-09-28 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6aba9bf8ad8589219ef7e393) |
 | **Salas O'Brien** | Electrical Designer Co-op - Spring 2027 | Atlanta, GA | Internship | 2026-09-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aba66377220f52e62ae626a) |

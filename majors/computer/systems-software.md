@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-104 postings from the last 90 days, newest first. Updated 2026-12-28.
+103 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -109,4 +109,3 @@
 | **Rivian** | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Internship | 2026-09-30 9:14 PM | [Apply](https://careers.rivian.com/jobs/33829?icims=1) |
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a86a1af4afae74a0834528b) |
 | **CHEManager International** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf1c38ff3fb9b3bc72733) |
-| **Quantinuum** | Quantum Compiler Intern - 992 | Broomfield, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa4231a8275e3a21175f187) |

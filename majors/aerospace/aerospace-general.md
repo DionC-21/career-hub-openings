@@ -2,12 +2,14 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-183 postings from the last 90 days, newest first. Updated 2026-12-28.
+184 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
 | **General Atomics Aeronautical Systems** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b202c43a3e8a71b2c7deeaf) |
 | **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
+| **Northrop Grumman** | 2027 Associate Engineer Aeronautical / Engineer Aeronautical | Palmdale, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b33492576ff64cd1eb53bd7) |
 | **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |
 | **General Atomics** | Intern - Aerospace/ Aeronautical Engineering | San Diego, CA | Internship | 2026-12-25 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b0a0ccfb80cc2b409d86961) |
 | **Consolidated Precision Products Corp** | Aerospace Non-Destructive Testing (UT & FPI) (Chittenango, NY) | Chittenango, NY | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2f62034eb7c84abdda96b3) |
@@ -94,7 +96,6 @@
 | ↳ | aerospace engineering intern | Littleton, CO | Internship | 2026-11-12 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6af5f06680054650a5e7a514) |
 | **SpaceX** | Aerospace Software Engineer New Grad - Aerospace Software | Hawthorne, CA | Entry-level job | 2026-11-12 12:56 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8939697002) |
 | **Higher Solutions** | Research Internship for Aerospace & Technology | Florida | Research | 2026-11-12 ~12:49 PM | [Apply](https://jobright.ai/jobs/info/6af5dbc8a4a5218a07e80aae) |
-| **Northrop Grumman** | 2027 Associate Engineer Aeronautical / Engineer Aeronautical | Palmdale, CA | Entry-level job | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6af14ee528441a8d74a89923) |
 | **Decision Technologies, Inc.** | Copy of Junior Mechanical Engineer (Aerospace) | Arlington, VA | Entry-level job | 2026-11-09 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6af203630cb834dad932213a) |
 | **Molex** | Molex Procurement Internship 2027 - Aerospace & Defense Solutions (Georgetown, TX) | Georgetown, TX | Internship | 2026-11-07 ~12:02 PM | [Apply](https://jobright.ai/jobs/info/6ad2cd95c4290cef1412cd64) |
 | **Koch Engineered Solutions** | Molex Procurement Internship 2027 - Aerospace & Defense Solutions (Georgetown, TX) | Georgetown, TX | Internship | 2026-11-07 ~12:02 PM | [Apply](https://jobright.ai/jobs/info/6ad4872a83ada13a9da0c325) |

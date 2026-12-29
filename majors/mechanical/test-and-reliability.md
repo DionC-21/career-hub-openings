@@ -2,13 +2,18 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-249 postings from the last 90 days, newest first. Updated 2026-12-28.
+247 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32db394eb7c84abddb2e49) |
 | **Applied Engineering, Inc.** | Mechanical Test Engineer | Fargo, ND | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b32821176ff64cd1eb4cb4f) |
 | **RTX** | Avionics Test Engineering -Systems Engineer Intern (Onsite) | Cedar Rapids, Iowa | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ac1a7cd0e027c0f3b3a2fb8) |
+| **CalPortland** | Reliability Engineer Intern | Rillito, AZ | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b3303c64eb7c84abddb39bc) |
+| **Applied Engineering** | Mechanical Test Engineer | Harwood, North Dakota | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33402f4eb7c84abddb439c) |
+| ↳ | Mechanical Test Engineer | West Fargo, ND | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333fb9a9f16d41e717178a) |
+| ↳ | Mechanical Test Engineer | Horace, ND | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333fc44eb7c84abddb4376) |
+| ↳ | Mechanical Test Engineer | Moorhead, MN | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33401aa9f16d41e71717a4) |
 | **Shield** | Structures / Mechanical Test Co-op - January 2027 Co-op | Dallas, TX | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6afa63d41465de0d45f86183) |
 | **Lockheed Martin** | Reliability Engineer - E2 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b036be8f8aac3fb5bbe4512) |
 | **Koch** | Reliability Engineer Intern | Enid, OK | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6a86040c74e02153f1459df0) |
@@ -222,10 +227,7 @@
 | **MechSpire** | Reliability Engineering Intern | New York, NY | Internship | 2026-10-11 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6acba5c6e7a1d9333210cd67) |
 | **Hydromenta Systems** | Quality And Reliability Engineer Intern | Florida | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac9d4fcf7905ed3daff0c16) |
 | **MKS Inc.** | 2027 Spring Reliability Engineering Undergraduate Intern/Co-op (R20092) | Andover, MA | Internship | 2026-10-08 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ac7d9360e573df8adc74aeb) |
-| **Applied Engineering** | Mechanical Test Engineer | Harwood, North Dakota | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8a029af788e6ad3b58015) |
-| ↳ | Mechanical Test Engineer | West Fargo, ND | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8a01d6355f8776ff1591c) |
-| ↳ | Mechanical Test Engineer | Fargo, ND | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8a017af788e6ad3b5800f) |
-| ↳ | Mechanical Test Engineer | Horace, ND | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8a00daf788e6ad3b58005) |
+| **Applied Engineering** | Mechanical Test Engineer | Fargo, ND | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8a017af788e6ad3b5800f) |
 | **The Lubrizol Corporation** | Mechanical Test Engineering Co-Op Fall 2027 Job Details / Lubrizol Corporation | Wickliffe, OH | Internship | 2026-10-07 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ac64495064da25272e1979b) |
 | ↳ | Mechanical Test Engineering Co-Op Spring 2027 Job Details / Lubrizol Corporation | Wickliffe, OH | Internship | 2026-10-07 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ac644900e027c0f3b3b1815) |
 | **GlobalFoundries** | Silicon Photonics Reliability Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-10-06 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abac9e7ee0b348be729b73d) |
@@ -251,7 +253,3 @@
 | **Winchester Ammunition** | Maintenance & Reliability Engineer | Manitowoc, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa1ae4b0ffb3d4fea6b67bb) |
 | **MKS Inc.** | 2027 Spring Reliability Engineering Co-op (R20162) | Rochester, NY | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aa19d072f936e4a53dacf6c) |
 | **Leonardo DRS** | 2027 Summer - Safety & Reliability Engineering Intern - Melbourne FL | Melbourne, FL | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb0057be5f1e932511862d) |
-| **MACOM** | Product Reliability Engineering Intern | Lowell, MA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc36efa9a644f96568af3e) |
-| **VertoTech** | Reliability Engineering Intern | Massachusetts | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc242292b2612ef0f8d3ba) |
-| **StructaLink Group** | Reliability Engineering Intern | New York, NY | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9ccffe3d1e10c0200ee6) |
-| **Kuraray America, Inc.** | Mechanical Reliability Engineer Intern, Summer 2027 | La Porte, TX | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc1aa292b2612ef0f8cdf4) |

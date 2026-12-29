@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-646 postings from the last 90 days, newest first. Updated 2026-12-28.
+643 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -319,6 +319,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Crane Co.** | Software Engineer Intern | Saddle Brook, NJ | Internship | 2026-12-07 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | **Boston Dynamics** | Platform Electrical Engineer Co-op | Waltham, MA | Internship | 2026-12-07 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | **Analog Devices** | Test Engineering Intern | San Jose, CA; United States | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |
+| **Autonomous Solutions** | Electrical Engineer 1 | Mendon, UT | Entry-level job | 2026-12-04 11:15 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4550558) |
 | **Advanced Energy** | Test Engineer 1 | Milpitas, CA | Entry-level job | 2026-12-04 9:43 PM | [Apply](https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors) |
 | **Skyworks** | Test Engineer Intern | United States | Internship | 2026-12-04 9:12 PM | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 | **Texas Instruments** | Career Accelerator Program - Product Engineer | Lehi, UT | Entry-level job | 2026-12-04 6:48 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019810) |
@@ -650,7 +651,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Anduril** | Electrical Engineer - Weapon Systems | Costa Mesa, CA | Entry-level job | 2026-09-30 6:20 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5253515007) |
 | **Muon Space** | Flight Software Engineer Intern | San Jose, CA | Internship | 2026-09-30 6:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |
 | **KLA** | Product Development Engineer Intern | Milpitas, CA; Ann Arbor, MI | Internship | 2026-09-30 | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Product-Development-Engineer-Intern_2641521-1) |
-| **Société Générale de Surveillance** | Project Engineer Intern | Suwanee, GA | Internship | 2026-09-29 6:09 PM | [Apply](https://jobs.smartrecruiters.com/SGS/744000152533359) |
-| **RTX** | Display Systems Engineering Co-op | Cedar Rapids, IA | Internship | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917) |
-| **Intel** | Foundry Advanced Device Development Engineer | Hillsboro, OR | Entry-level job | 2026-09-29 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Advanced--Device-Development-Engineer_JR0287391) |
-| **GlobalFoundries** | Device Compact Modeling Engineer | Malta, NY | Entry-level job | 2026-09-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-394 postings from the last 90 days, newest first. Updated 2026-12-28.
+391 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
 | **SpaceX** | Materials Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3300e72b2cc6cccfe7f370) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
 | **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
@@ -128,7 +129,6 @@
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | ↳ | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6ab6a78e9d4843569fe4ea44) |
 | **Orvanta** | Materials Engineer Intern | El Segundo, CA | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b17e89ff28a70c90949437a) |
-| **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
 | **Powders On Demand** | Materials And Process Engineer | Webster, MA | Entry-level job | 2026-12-07 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b17708bde7588c096cb2dee) |
 | **Intuitive Machines** | Intern, Composites Manufacturing Engineering | Mountain View, CA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173ee0b9f85466568f4df9) |
 | **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
@@ -397,6 +397,3 @@
 | **Lawrence Livermore National Laboratory** | Materials Science Division Undergraduate Intern - Winter/Spring 2027 | Livermore, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbc77d9621c5b2838d8d3) |
 | **RHI Magnesita** | Materials Science & Engineering Intern - Summer 2027 | York, PA | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd79dfd9621c5b2838c728) |
 | **Coeur Mining, Inc.** | Co-Op Student - Metallurgy | Juneau, AK | Internship | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd2b64064da25272dfbbcc) |
-| **State of South Dakota** | Intern - Materials and Surfacing Engineering (Summer) | Pierre, SD | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc26e63217d1d13329d867) |
-| **GE Vernova** | Materials Engineer - Nondestructive Evaluation (NDE) | Greenville, SC | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc1c043217d1d13329d2ee) |
-| **FAMU National Alumni Association** | 2026-2027 Facilities Engineering Material Engineering Intern | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f2d5c3c457517cc417d) |

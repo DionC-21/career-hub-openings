@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-128 postings from 90 to 180 days ago. Many of these have closed.
+129 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Quantinuum** | Quantum Compiler Intern - 992 | Broomfield, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa4231a8275e3a21175f187) |
 | **IBM** | Quantum Information Software Intern 2027 | San Jose, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abadb751acb8fc6f09c1f56) |
 | **Wolverine Trading** | Quantitative Developer - Options Market Making | Chicago, IL | Entry-level job | 2026-09-28 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6aa843fd2ed333b4ea5ce55f) |
 | **Five Rings** | Summer Intern 2027 - Quantitative Researcher (PhD) | New York, NY | Research | 2026-09-28 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6a567bb6efb06a45240d60f2) |

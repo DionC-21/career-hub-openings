@@ -194,5 +194,5 @@
 | ↳ | San Antonio Energy Engineer I | San Antonio, TX - East Ramsey, US | Entry-level job | 2026-07-06 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a21de41338c012305121554) |
 | ↳ | Energy Engineer I | Maryland | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a51146678e364789ca588db) |
 | **Tesla** | Internship, Modeling & Architecture Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-03 ~5:36 AM | [Apply](https://jobright.ai/jobs/info/6a47632e0dd56c76cc2fc9ba) |
-| **Nestlé Health Science** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a1af3dbab558e29a7ff3) |
-| **Nestlé** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ, US, 08807 | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4698274f64ba41dcb54142) |
+| **Nestlé Health Science** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a46a1af3dbab558e29a7ff3) |
+| **Nestlé** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ, US, 08807 | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a4698274f64ba41dcb54142) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-57 postings from 90 to 180 days ago. Many of these have closed.
+58 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Georgia Tech Research Institute** | Electrical and Computer Engineering Intern - Spring 2027 - ICL | Atlanta, GA | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbce7dd6acfd3dd29f9fc2) |
 | **General Dynamics Mission Systems** | EE /Computer Engineer internship | Manassas, VA | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6abacdbc7220f52e62ae84cf) |
 | **Barrios** | Data and Computer Engineering/Computer Science Intern | Houston, TX | Internship | 2026-09-25 10:02 AM | [Apply](https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer (Electrical and/or Computer Engineer) Transmission & Distribution - Network, Integration, & Automation (Morristown) | Morristown, NJ | Entry-level job | 2026-09-22 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6ab2a37a30340229a322e990) |

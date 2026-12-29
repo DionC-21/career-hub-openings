@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-115 postings from the last 90 days, newest first. Updated 2026-12-28.
+115 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
 | **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time) | Fremont, CA | Internship | 2026-12-24 ~5:58 AM | [Apply](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60) |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6b299e3e8c05d77f41273053) |
+| **Kenworth Truck Co.** | Liaison Engineer | Renton, WA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6ae10cdd6679108488c407b5) |
 | **Garmin** | Aircraft Systems Intern | New Century, KS | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2ca886a09435ffa5773a95) |
 | **West Star Aviation Inc.** | Aircraft Records Analyst - 1815 | East Alton, IL | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2b15da90afa188b0bd0868) |
 | **Airbus** | Long-Term Internship - A320 Liaison Engineering | Mobile, AL | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b29bdbb14df4cb6e63d3e2c) |
@@ -120,4 +121,3 @@
 | **Southwest Airline Career Page** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f37) |
 | **Swarm Aero** | Aircraft Engineering Intern (Summer 2027) | Oxnard, CA | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa0adb9a2266b538d231d9b) |
 | **Southwest Airlines** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdcf440e027c0f3b397374) |
-| **Enstrom Helicopter Corporation** | MRB ENGINEER - JOB # 1132 | Menominee, MI | Entry-level job | 2026-09-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a971f11b22f636c81415ff1) |

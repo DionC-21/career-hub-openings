@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-308 postings from the last 90 days, newest first. Updated 2026-12-28.
+304 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -310,7 +310,3 @@
 | **AstroForge** | R&D Engineering Resident — Mining & Payloads | Seal Beach, CA | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a976958f5337b2cf7321dc0) |
 | **GITAI** | Mechanical Engineering Intern / Co-op, Satellite Bus | Los Angeles, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa263dbb1f8967ceb444) |
 | **BAE Systems** | Spacecraft Systems Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6437d9621c5b2838bf7e) |
-| **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
-| ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
-| **Boeing** | Entry Level Spacecraft Integration and Test Engineer - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abac7927220f52e62ae827b) |
-| ↳ | Mission Analysis Engineer (Entry level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd50b3372c01f6cd71fcf0) |

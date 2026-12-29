@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-317 postings from 90 to 180 days ago. Many of these have closed.
+322 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Johnson & Johnson Innovative Medicine** | Systems Automation Co-op | Raritan, NJ | Internship | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6abc311dd6acfd3dd29fcb09) |
+| **Illumina** | Mfg/Ops Quality Engineer 1 | San Diego, CA | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abbf1a9d6acfd3dd29fae50) |
+| **Philips** | Supplier Quality Engineer | Colorado Springs, CO | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a5e605427bf767ea68f64a3) |
+| **Cook Medical** | COOK Medical Summer 2027 R&D Engineering Co-op | Bloomington, IN | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc67772668e0eab35c219f) |
 | **Forj Medical** | Design Verification Engineer I | Saint Paul, MN | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6abad7987220f52e62ae8959) |
 | **Philips** | Intern – Embedded Systems Test Automation Engineer – Bothell, WA – Summer 2027 | Bothell, WA | Internship | 2026-09-28 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6ab9d3d43a2ec87116e28da8) |
 | **Johnson & Johnson** | Systems Automation Co-op | Raritan, NJ | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1b8eb23c6fb2b81a526f) |
@@ -321,7 +325,8 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
-| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |
+| **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
+| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
+| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
+| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |
+| **Teleflex** | Engineering Intern, Research & Development Job Details / Teleflex | Pleasanton, CA, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4627654f64ba41dcb50d1c) |

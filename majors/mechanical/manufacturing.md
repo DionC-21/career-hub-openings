@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Getinge** | Manufacturing Engineer I (Merrimack, NH) | Merrimack, NH | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b17041cde7588c096caee43) |
+| **Niagara Bottling** | Manufacturing Internship - Plainfield | Plainfield, IN | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6aa6054582e82a31997c014f) |
 | **Hazelett Corporation** | MANUFACTURING ENGINEERING INTERN | Colchester, VT | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32e58d2b2cc6cccfe7ed5b) |
 | **Structavia Consulting Engineers** | Manufacturing Engineering Intern | Decatur, AL | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32f138253dbcd7bb02c5dc) |
 | **AriensCo** | Manufacturing Operations Intern | Brillion, WI | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cd584eb7c84abddb2959) |
@@ -80,6 +82,7 @@
 | ↳ | Manufacturing Engineer - Third Shift | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afe5615758942b6422b9431) |
 | ↳ | Manufacturing Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b20214222255db1d5b29f32) |
 | ↳ | Tool Design Manufacturing Engineer - Early Career | Arlington, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b205525999440b862fdbd3d) |
+| **Agilent Technologies** | Manufacturing Engineer | Folsom, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b331efc253dbcd7bb02cfa5) |
 | **PACCAR** | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db) |
 | **Regal Rexnord** | Manufacturing Engineer I | Radford, VA | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b30062c253dbcd7bb02396a) |
 | **Lewoint** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6b2feec42b2cc6cccfe75ebf) |
@@ -731,7 +734,6 @@
 | **Parker Hannifin** | Manufacturing Engineer Internship | Glendale, AZ | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b173473b9f85466568f442b) |
 | **Entegris** | Manufacturing Engineer Intern - Summer 2027 | Aurora, IL | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afb51bf04af1c9f075c6875) |
 | ↳ | Manufacturing Engineering Intern - Summer 2027 | Aurora, IL | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6af5ed77a4a5218a07e816b7) |
-| **Niagara Bottling** | Manufacturing Internship - Plainfield | Plainfield, IN | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6aa6054582e82a31997c014f) |
 | **Crest Vale** | Manufacturing Digital Systems Intern | Boston, MA | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6b17c6b6d3076a5cf9a9dd5c) |
 | **Woodward, Inc.** | Manufacturing Engineer I or II | Zeeland, MI | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1aff265eb9f35750a98e1b) |
 | **Wipro** | Production Engineer, AI Storage for HPC Clusters L1 | United States | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a2da382dc2339512e3cec) |
@@ -746,7 +748,6 @@
 | ↳ | 2027 Summer Manufacturing Engineer Undergraduate Intern/Co-op (R20219) | Richmond, CA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d4737079c74d5585a69) |
 | **BMW Group** | Manufacturing Systems & Strategic Volume Planning Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b17404537079c74d5585c56) |
 | **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Rochester, NY | Internship | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
-| **Getinge** | Manufacturing Engineer I (Merrimack, NH) | Merrimack, NH | Entry-level job | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b17041cde7588c096caee43) |
 | **Firefly Aerospace** | Internship - Manufacturing (Tooling Design) - Summer 2027 | Briggs, TX | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b171c50cdbb1ec8fa4abb08) |
 | **SpaceX** | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171c77cdbb1ec8fa4abb21) |
 | ↳ | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171c76bacfefb9f725c7fd) |
@@ -1505,4 +1506,3 @@
 | **Moog Inc.** | Associate Manufacturing Engineer | Arvada, CO | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aea7df3897466e69e31f592) |
 | **Dsc International** | Manufacturing Quality Engineer - Korean Language Required | Indianapolis, IN | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ada23c53a69033df2255e44) |
 | **Abbott** | Manufacturing Process Engineer | Temecula, CA | Entry-level job | 2026-11-02 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6ad9260b39284cd524284beb) |
-| **ITW** | Intern - New Product Implementation (NPI) (Summer 2027) (for student graduating in 2028) | Lake Forest, IL | Internship | 2026-11-02 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6ae8e0f303f4a1104b257579) |

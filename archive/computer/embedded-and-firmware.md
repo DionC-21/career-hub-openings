@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-393 postings from 90 to 180 days ago. Many of these have closed.
+396 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Viasat** | Embedded Software Engineer | Duluth, GA | Entry-level job | 2026-09-29 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6a9e3b0749f4604c7894decc) |
+| **Panasonic Avionics Corporation** | MTS I, Software Engineer (Embedded Systems & Linux) | Irvine, CA | Entry-level job | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6abc3a9fb23c6fb2b81a5ebf) |
+| **MAHLE** | Embedded Software Engineer Intern | Lockport, NY | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abbeb9ed6acfd3dd29fabc3) |
+| **Hewlett Packard Enterprise** | Manageability Firmware Engineer | Chippewa Falls, WI | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abb26983db4ca81fc7c6f77) |
 | **Ammortal** | Embedded Linux Applications Engineer | Mars Hill, NC | Entry-level job | 2026-09-28 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abb0779be5f1e9325118730) |
 | ↳ | Embedded Linux Applications Engineer | Mars Hill, North Carolina | Entry-level job | 2026-09-28 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abb02313db4ca81fc7c5897) |
 | ↳ | Embedded Linux Applications Engineer | Asheville, NC | Entry-level job | 2026-09-28 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abb022bd2914e9273eee51d) |
@@ -73,7 +77,6 @@
 | **Zipline** | Embedded Engineering Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-09-17 ~12:48 PM | [Apply](https://jobright.ai/jobs/info/6a8f7afe8ffa38557e6c9722) |
 | **General Dynamics** | Junior Embedded Software Engineer | Dedham, MA | Entry-level job | 2026-09-17 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6aabef413e3ce93970c7ac12) |
 | **Draper** | Embedded Quality & Fielded Systems Intern | Cambridge, MA | Internship | 2026-09-17 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a73a1fd1ce9647cdbca9672) |
-| **BAE Systems** | Engineering Leadership Development Program - Embedded Software | Sterling Heights, MI | Entry-level job | 2026-09-17 | [Apply](https://jobright.ai/jobs/info/6ab21699d43eb922ca0c1e9e) |
 | **Mitsubishi Electric Research Laboratories** | Internship - Embedded Systems and Control | Cambridge, MA | Internship | 2026-09-16 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6aaaedb78e1bf0f764af7599) |
 | **Anduril Industries** | Firmware Engineer, Space (Emerging Talent) | Costa Mesa, CA | Entry-level job | 2026-09-16 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6aaaeb9376707040fb083155) |
 | **D3 Embedded** | Embedded Systems Design Co-op | West Henrietta, NY | Internship | 2026-09-16 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6aaad392f6bd9d2d17c19cd0) |
@@ -392,10 +395,10 @@
 | ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
 | **FieldAI** | Embedded Systems Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/689ac3b183d13d1f5b69c166) |
 | **Neuralink** | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
+| **Nokia** | Firmware Engineer | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Entry-level job | 2026-07-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6a0d5d8d22d0d34036c9d755) |
 | **Torc Robotics** | Software Engineer I - Device Drivers | Ann Arbor, MI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47342fc2d11a6a46671afc) |
 | **Schweitzer Engineering Laboratories (SEL)** | Firmware Engineer - Linux/C++ | Idaho - Boise, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461f663dbab558e29a41af) |
 | **Penn State University** | Embedded Software Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4620763dbab558e29a4279) |
-| **Nokia** | Firmware Engineer | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d5d8d22d0d34036c9d755) |
 | **Blue Origin** | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Los Angeles, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a297e950c4972328e7e3bca) |
 | ↳ | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Greater Seattle Area of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a35bd6cce501060b5cf55d6) |
 | **Baxter International Inc.** | Embedded Software Engineer | Skaneateles, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45775948d2f00f2a86daa2) |

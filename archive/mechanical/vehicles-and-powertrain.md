@@ -68,5 +68,5 @@
 | **Ford Pro** | Vehicle Dynamics Test Engineer (Motorsports) | 7295 Westwinds Blvd NW, Concord, NC 28027 | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4e531e1544d7246c0d24bc) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain Performance Test Engineer Job Details / Hyundai Motor Company | Chino, CA, US, 91710 | Entry-level job | 2026-07-05 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a4625834f64ba41dcb50ba6) |
 | **Harbinger** | Intern, Powertrain Manufacturing | Garden Grove, CA | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2cbb55f1751b183c819b99) |
-| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
+| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Test and Development Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46250707627158752a06c9) |

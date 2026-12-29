@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-377 postings from the last 90 days, newest first. Updated 2026-12-28.
+374 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
+| **ERM** | Consulting Associate, Environmental Engineer | Walnut Creek, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ada24483a69033df2255e8e) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3) |
 | ↳ | Environmental Engineering Intern | Duncombe, IA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa70248930bff471a2a2cdd) |
 | **APTIM** | Environmental Engineer | San Diego, CA | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6ac7ba70fe8f33a85d4fccb1) |
@@ -93,7 +94,6 @@
 | **Barr Engineering Co.** | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Duluth, MN | Entry-level job | 2026-12-14 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a91dd5aa27a2d3c9848a714) |
 | ↳ | Chemical Engineer/Environmental Engineer – Entry Level – Permitting and Compliance Focus (Hybrid) | Salt Lake City, UT | Entry-level job | 2026-12-14 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a91dd5dc12c90443efc8956) |
 | **Sable Permian Resources, LLC** | Environmental Engineering Intern | Midland, TX | Internship | 2026-12-14 ~5:04 AM | [Apply](https://jobright.ai/jobs/info/6b1fa4508c0267a49446153d) |
-| **ERM** | Consulting Associate, Environmental Engineer | Walnut Creek, CA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6ada252fe4b94611ab8596a6) |
 | **Mead & Hunt** | Civil/Environmental Engineering Summer Intern | Daytona Beach, FL | Internship | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6ad5dbdf950ef68d51832c94) |
 | **SCS Engineers** | Civil or Environmental Engineering Intern | Houston, TX | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afe1ee70324c008a17e472f) |
 | ↳ | Civil or Environmental Engineering Intern | Fort Worth, TX | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afe1f1b0cde47528ec11eb5) |
@@ -380,6 +380,3 @@
 | **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
 | **Fishbeck** | Environmental Engineering/Geology Intern - Summer 2027 | Kalamazoo, MI | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd22ed8ff3fb9b3bc6e7dc) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Blacksburg, VA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a709a10e2b7476e7b209a70) |
-| **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
-| **Dakota Gasification Company** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
-| **Amrize** | Environmental Engineer Intern (Summer 2027) | Midlothian, Texas | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abba1b65716c5ea52d0851f) |

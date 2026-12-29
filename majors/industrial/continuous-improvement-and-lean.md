@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-296 postings from the last 90 days, newest first. Updated 2026-12-28.
+289 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -295,10 +295,3 @@
 | **TTX Company** | Continuous Improvement Intern | Jacksonville, FL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd5e538ff3fb9b3bc703b9) |
 | **Catalent** | Continuous Improvement, Specialist | Harmans, MD | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa00d0fa2266b538d22dec8) |
 | **Textron** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb31c8ed473c5c761916) |
-| **Tetra Pak** | Manufacturing Process Improvement Intern | Vancouver, WA | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbefd0d6acfd3dd29fad90) |
-| **BorgWarner** | Continuous Improvement Intern | Arden, NC | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbeb79d6acfd3dd29fabb0) |
-| **Barnes** | Continuous Improvement Intern | Warren, MI | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbc9e492b2612ef0f8ac99) |
-| **Merck** | 2026 Future Talent Program - Continuous Improvement - Intern | Rahway, NJ | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af2a7ba386c5d674e44) |
-| **Heraeus** | Continuous Improvement Engineer Co-Op | White Bear Lake, MN | Internship | 2026-09-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6abb7c747e39348a2648ebf1) |
-| **Textron Aviation** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a97438f246d697dcee048e6) |
-| **Kaman Corporation** | Continuous Improvement Assoc | Middletown, CT | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd6a978ff3fb9b3bc707f1) |

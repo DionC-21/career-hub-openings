@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-155 postings from 90 to 180 days ago. Many of these have closed.
+157 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Merck** | 2027 Future Talent Program - Chemical Biology - Intern | Cambridge, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af568f82b403673cdd8) |
+| **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
 | **Mechvanta Engineering** | Chemical Engineer | Virginia | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6abad7ff7220f52e62ae897b) |
 | **Crane Currency** | Chemical Engineering Co-Op | Nashua, NH | Internship | 2026-09-28 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6abab562d2914e9273eecd5e) |
 | **Linde** | Intern - Chemical Engineer | Tonawanda, NY | Internship | 2026-09-28 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6aba74d0d2914e9273eeb5b8) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-142 postings from 90 to 180 days ago. Many of these have closed.
+146 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
+| ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
+| **Boeing** | Entry Level Spacecraft Integration and Test Engineer - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abac7927220f52e62ae827b) |
+| ↳ | Mission Analysis Engineer (Entry level) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd50b3372c01f6cd71fcf0) |
 | **The Aerospace Corporation** | IC 2027 Launch Vehicle Mechanisms Engineer | El Segundo, CA | Entry-level job | 2026-09-28 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6ababeff1acb8fc6f09c14af) |
 | **Aegis Aerospace Inc.** | Mission Integration Engineer | Webster, TX | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad4bbbe5f1e9325117a51) |
 | **Northrop Grumman** | RF Payload Mechanical Engineer - Level 1/2 - Dulles | Dulles, VA | Entry-level job | 2026-09-25 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6ab293f830340229a322e27f) |
@@ -144,7 +148,7 @@
 | **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
 | **SpaceX** | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
 | ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
-| ↳ | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
-| ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
-| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
+| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
+| ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
+| **SpaceX** | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
+| ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |

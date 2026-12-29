@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-771 postings from the last 90 days, newest first. Updated 2026-12-28.
+755 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -137,7 +137,6 @@
 | **Phoenix Contact** | Business Intelligence Intern | Harrisburg, PA | Internship | 2026-12-22 11:55 AM | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - Quality Data Analytics | Frisco, TX | Internship | 2026-12-22 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac97225c3a8af9c54a0aca6) |
 | **Crowe** | Data Analytics Developer Intern | Chicago, IL | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6a7f63d1927c79391ad08821) |
-| **UBS** | GM Distribution - Quantitative Analyst/Engineer | London, UK | Entry-level job | 2026-12-22 6:07 AM | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352648) |
 | **Takeda** | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Internship | 2026-12-22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | **Chobani** | Data Analytics Associate Job Details / Chobani | New York, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ca39fa09435ffa577390f) |
 | **OpenAI** | Data Scientist, Identity | San Francisco; United States | Entry-level job | 2026-12-21 11:52 PM | [Apply](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) |
@@ -147,7 +146,6 @@
 | **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 1 | Marysville, OH | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b29993d095adb9185292dec) |
 | **Verisk** | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | Entry-level job | 2026-12-21 7:09 PM | [Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) |
 | **Yunex Traffic** | Data Analytics Engineer Apprentice | Dorset, UK | Internship | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors) |
-| **Entergy** | Student Intern - Data Scientist/Engineering | New Orleans, LA | Internship | 2026-12-21 6:11 PM | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
 | **The Wonderful Company** | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA; LA | Internship | 2026-12-21 2:30 PM | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
 | **PURIS** | Business Intelligence Developer | Minneapolis, MN | Entry-level job | 2026-12-21 2:17 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | **Blackrock Neurotech** | BCI Internship - Data Science Team | Salt Lake City, UT | Internship | 2026-12-21 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6b29524eb389ac6326acbfdf) |
@@ -178,7 +176,6 @@
 | ↳ | HR Data Analytics Intern | Milpitas, CA | Internship | 2026-12-18 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | ↳ | E-commerce Data Analytics Intern | Milpitas, CA | Internship | 2026-12-18 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
 | **Sunoco** | Data Analytics Intern | Dallas, TX | Internship | 2026-12-18 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
-| **Santander** | Data & Analytics Intern | Boston, MA | Internship | 2026-12-18 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | **Rosendin** | Pursuits Data Analyst | Pflugerville, TX; Sterling, VA; Anaheim, CA | Entry-level job | 2026-12-18 | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621) |
 | **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Internship | 2026-12-18 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | **EPRI** | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | Internship | 2026-12-18 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
@@ -273,7 +270,6 @@
 | **Rivian** | Data Analytics Intern | Champaign, IL | Internship | 2026-12-10 1:22 PM | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
 | **Sanofi** | 2027 Summer Co-op Operational Excellence Digital Analytics, Framingham, MA | Framingham, MA | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6b1a34ebacbb325ef7208536) |
 | **Zoox** | Program Tooling & Analytics Developer | Foster City, CA | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ac54ba98ff3fb9b3bc88f10) |
-| **Landmark Credit Union** | Data Analytics Intern | Brookfield, WI | Internship | 2026-12-10 1:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) |
 | **Ensign-Bickford Industries** | Data and Analytics Intern | Simsbury, CT | Internship | 2026-12-10 | [Apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) |
 | **Booyah** | Junior Data Analyst | Denver, CO | Entry-level job | 2026-12-10 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836) |
 | **Ascension** | Data Science Intern | Saint Louis, MO | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b4f6f8a4d453428b01716) |
@@ -765,15 +761,3 @@
 | **Atlassian** | Data Scientist Graduate | Seattle, WA | Entry-level job | 2026-09-30 6:06 PM | [Apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
 | **Valdosta State University** | Programmer Analyst I - IT Applications & Analytics ADMI | Valdosta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7557064da25272e00caa) |
 | **Motive** | Data Analytics Software Engineer | Santa Clarita, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7a25064da25272e00e6c) |
-| **Vertex Pharmaceuticals** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc391c3217d1d13329de5a) |
-| **ibotta** | Business Intelligence Intern | Denver, CO | Internship | 2026-09-29 6:23 PM | [Apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true) |
-| **KEEN** | Jr. Analytics Engineer | Portland, OR | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbfefe7119e56191ceaa91) |
-| **CFD Research Corporation** | (University of Alabama) Intern - Aerospace Data Sciences (Summer 2027) | Huntsville, AL | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe1a57119e56191ce99d7) |
-| **Ford Motor Company** | Quality Analytics Engineer | Dearborn, MI | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abad20cbe5f1e93251178be) |
-| **Merck** | 2027 Future Talent Program - Nonclinical Drug Safety Data Scientist - Intern | Boston, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b952c964816f65efe87) |
-| ↳ | 2027 Future Talent Program – Optical Imaging Data Science – Intern | Boston, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6aa1aa58500b01124c77e4ea) |
-| ↳ | 2027 Future Talent Program - Discovery Bio-Analytics - Intern | West Point, Pennsylvania | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b8068f82b403673cdfd) |
-| **Verizon** | Verizon Network and Technology: Business Intelligence Summer 2027 Internship | Irving, TX | Internship | 2026-09-29 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6abb745a9186b455fcc604e4) |
-| **Risepoint** | Analytics Engineering Co-op | Remote in USA | Internship | 2026-09-29 | [Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355) |
-| ↳ | Analytics Solutions Co-op | Remote in USA | Internship | 2026-09-29 | [Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354) |
-| **Q2** | Data Science Intern | Cary, NC | Internship | 2026-09-29 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12799) |

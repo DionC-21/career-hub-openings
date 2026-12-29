@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-9 postings from the last 90 days, newest first. Updated 2026-12-28.
+8 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -14,4 +14,3 @@
 | ↳ | Clinical Engineer | Englewood, CO | Entry-level job | 2026-11-17 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6af216871116f6f0a0764ee4) |
 | **Trimedx** | Clinical Engineering Intern | Chicago, IL | Internship | 2026-11-16 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6afb9b9d06c0aac84dd9768d) |
 | **Huntington Health** | Clinical Engineer 846001 | Pasadena, CA | Entry-level job | 2026-11-13 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ada5d793a69033df2258384) |
-| **Intermountain Health** | Clinical Engineer Central Processing | Salt Lake City, UT | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abbf44cb23c6fb2b81a409f) |

@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-307 postings from 90 to 180 days ago. Many of these have closed.
+315 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
+| ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
+| **TTX Company** | Maintenance Operations Intern - Jacksonville, FL | Jacksonville, FL | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc373692b2612ef0f8dae6) |
+| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Houston, TX | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc249592b2612ef0f8d3f4) |
+| **BioSpace** | Undergrad Intern - Operations Holly Springs, NC (Summer 2027) | Holly Springs, NC | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc03e6d6acfd3dd29fb7d3) |
+| **STP Nuclear Operating Company** | Intern - Operations | Wadsworth, TX | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ab221dd32552369083e5316) |
+| **The Mosaic Company** | Operations Engineering Co-op/Intern – Spring 2027 | Riverview, FL | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a7a0c0d9ee17f276dbf0f5a) |
 | **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
 | **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
 | **Blue Origin** | Test Operations Engineer I - TeraWave | Greater Seattle Area | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6abadaf6d2914e9273eedb59) |
@@ -311,5 +318,6 @@
 | **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
 | **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
-| **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
+| **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
+| **Skild AI** | Simulation Engineer | San Mateo, CA | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/699a167581476f6176b2b47b) |
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |

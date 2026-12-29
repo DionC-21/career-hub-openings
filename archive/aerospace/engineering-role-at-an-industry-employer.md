@@ -8,6 +8,15 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Structural Engineer Internship | Canoga Park, CA | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b007cbb89d8ca1e84956963) |
+| ↳ | Intern, Mechanical Engineer | Amityville, NY | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b00598446419e65476b34e0) |
+| **Impulse Space** | Development Test Engineer | Redondo Beach, CA | Entry-level job | 2026-11-21 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6aa58015930bff471a29eec9) |
+| **RTX** | Digital Design Engineer I - onsite | Tucson, AZ | Entry-level job | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6af5ee98323c531f31e2e1e9) |
+| **ADC Aerospace** | Manufacturing Engineer Intern | Buena Park, CA | Internship | 2026-11-20 ~11:25 PM | [Apply](https://jobright.ai/jobs/info/6b0105b30ae14188d58c311a) |
+| **Vast** | Sensor Development Test Engineer | Long Beach, CA | Entry-level job | 2026-11-20 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b00fe160ae14188d58c2c2a) |
+| **Dynamic Aviation** | Mechanical Engineer | Bridgewater, VA | Entry-level job | 2026-11-20 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b0102420ae14188d58c2f84) |
+| **Northrop Grumman** | 2027 Electrical Engineering Intern- Huntsville AL | Huntsville, AL | Internship | 2026-11-20 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6aff590eb88323bd981be0ce) |
+| **Woodward, Inc.** | Mechanical Engineer | Loves Park, IL | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b00c6b989d8ca1e84959710) |
 | **Blue Origin** | ASIC Engineer - Early Career | Greater Seattle Area | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6af876a186a9b19681afa0c9) |
 | **Northrop Grumman** | 2027 AI/ML Engineering Intern - Morrisville NC | Morrisville, NC | Internship | 2026-11-20 ~9:18 PM | [Apply](https://jobright.ai/jobs/info/6aff6a91c1c02a9acd80bd53) |
 | ↳ | 2027 Associate Manufacturing Engineer - Mesa AZ | Mesa, AZ | Entry-level job | 2026-11-20 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aff93a0dd029d798066d955) |
@@ -178,7 +187,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Manufacturing Engineer - E2 | Lufkin, TX | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a995d488a8b765bc55f2aa2) |
 | ↳ | Network Systems Engineer - Early Career | Moorestown, NJ | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afb64a1317abe715a2642d1) |
 | ↳ | Systems Integration/Test Engineer Asc - E1 | Longmont, CO | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afba2b5c5917ce34b5dce8c) |
-| ↳ | Component Engineer Associate - Early Career Level 1- Orlando, FL | Orlando, FL | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afc2ba929e5a8844e656ee4) |
 | ↳ | Electrical Engineer Associate - Early Career Level 1- Orlando, FL | Orlando, FL | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afc2bb17df9c4ceafeb8ab7) |
 | ↳ | Lab Assistant Engineer-Early Career | Uniondale, NY | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afb64927f9ead6668ea1d94) |
 | ↳ | Systems Engineer Associate - Early Career | King of Prussia, PA | Entry-level job | 2026-11-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af3aadd80020ca3a89784e1) |
@@ -358,7 +366,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Mechanical Engineer I (Onsite) | Huntsville, AL | Entry-level job | 2026-11-13 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ada77c9e4b94611ab85d091) |
 | ↳ | Mechanical Engineer I (Onsite) | Louisville, KY | Entry-level job | 2026-11-13 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6adacaaab9ed271a523353fc) |
 | **Lockheed Martin** | System Integration and Test Associate Engineer | Orlando, FL | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af5f049a4a5218a07e818c8) |
-| ↳ | Associate Systems Integration Engineer | Grand Prairie, TX | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af5effbf10ae27369e14ee9) |
 | ↳ | Mechanical Engineer (Analysis) - Early Career | Owego, NY | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af6699180054650a5e7ec34) |
 | ↳ | Systems Integration/Test Engineer Asc - E1 | Sunnyvale, CA | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af5efe9a4a5218a07e81875) |
 | ↳ | Systems Engineer Asc - Early Career | Grand Prairie, TX | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af62efd323c531f31e30c6b) |
@@ -492,7 +499,6 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics** | Quality Engineer - Entry Level | Pittsfield, MA | Entry-level job | 2026-11-10 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6af339d7f6053e296fc7a481) |
 | **Anduril Industries** | 2027 Electrical Engineer Intern | Atlanta, Georgia | Internship | 2026-11-10 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6a2afa639bf7365df089b7e7) |
 | **Relativity Space** | Manufacturing Engineer I, Stage Machining | Long Beach, CA | Entry-level job | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6ad671d967bec1d0d9c6ef1b) |
-| **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | Palmdale, CA | Entry-level job | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6af14ee4457d636c09130d53) |
 | **RTX** | Customer Quality Engineering Co-Op (Summer/Fall 2027) | Burnsville, MN | Internship | 2026-11-10 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6ad6470054bbabbab06f61a9) |
 | **Rolls-Royce** | LibertyWorks Electrical Systems Design Engineer | Indianapolis, IN | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af4afaf9144106c56a2093a) |
 | **Raytheon** | Mechanical Engineer I (Onsite) | Huntsville, AL | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6ad0253312303667b98a2101) |
@@ -1181,7 +1187,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Associate, Integration/Test Engineer | Forest, Virginia | Entry-level job | 2026-10-20 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6a96ef99455eaf6a08c1965f) |
 | ↳ | Systems Engineering Spring Co-Op | Clifton, NJ | Internship | 2026-10-20 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6ad676d467bec1d0d9c6f1e3) |
 | **General Dynamics Mission Systems** | Intern Engineer (Electrical or Firmware) | Annapolis Junction, MD | Internship | 2026-10-20 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6ad74ccd52aa6152bb69aa93) |
-| **BAE Systems** | Industrial Engineering Intern - Systems Focus, Summer 2027 | Westminster, CO | Internship | 2026-10-20 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6ad7025052aa6152bb6995ce) |
 | **Raytheon** | Manufacturing Electrical Engineering Co-Op ( Spring/Summer 2027) | Cedar Rapids, IA | Internship | 2026-10-20 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6acd1183002e496d4bef05bf) |
 | ↳ | Industrial Engineering Co-Op (Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-10-20 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6ad13dc7a4f99fef81942fbf) |
 | ↳ | Systems Engineering Intern - CNS-Onsite | Melbourne, FL | Internship | 2026-10-20 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6acd117ce7a1d9333210fd34) |
@@ -1735,7 +1740,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Radar Systems Engineer I- Onsite | Tewksbury, MA | Entry-level job | 2026-10-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab94b2962bb1fbd451e04bf) |
 | **General Dynamics Information Technology** | Systems Engineer Associate - TS/SCI with Polygraph | Chantilly, VA | Entry-level job | 2026-10-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ac3be38372c01f6cd731d73) |
 | **General Dynamics** | Electrical Engineer – Entry Level | McLeansville, NC | Entry-level job | 2026-10-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6ac39f85372c01f6cd7314a9) |
-| **BAE Systems** | Systems Engineer | Nashua, NH | Entry-level job | 2026-10-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6aaffd22d3af3856cd992412) |
 | **Astranis Space Technologies** | Mechanical Engineer | San Francisco, CA | Entry-level job | 2026-10-05 ~5:41 AM | [Apply](https://jobright.ai/jobs/info/6a552096f2c46727285eff59) |
 | **Raytheon** | FPGA/ Digital Design Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4d5358ff3fb9b3bc867b4) |
 | **RTX** | Electrical Engineer 1 - Hardware Engineering | Tucson, AZ | Entry-level job | 2026-10-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465) |
@@ -3004,7 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Gulfstream Aerospace** | Spring 2027 - IEF - Electrical Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bc96a4afae74a083516e9) |
 | ↳ | Spring 2027 - IEF - Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bce804afae74a08351872) |
 | **RTX** | Raytheon Full Time 2026 - Digital Electronics Electrical Engineer I | Tewksbury, MA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8dc600a5639a481032778c) |
-| ↳ | Raytheon Firmware Electrical Engineer I (Onsite) | Goleta, CA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8deea125fc4e7ae3dbeaea) |
-| ↳ | Electrical Engineer 1 (Onsite) | Melbourne, FL | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8e3654a5639a4810329eb4) |
-| ↳ | Radar Systems Test Engineer | El Segundo, CA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8dc5eaa5639a4810327778) |
-| ↳ | Associate Manufacturing Engineer (Onsite) | Winslow, FL | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8dd76ad34f700f87fd658e) |

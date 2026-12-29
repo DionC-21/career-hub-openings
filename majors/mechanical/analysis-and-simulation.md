@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-177 postings from the last 90 days, newest first. Updated 2026-12-28.
+175 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -181,5 +181,3 @@
 | **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
 | **Boeing** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Structural Analysis, Design, & Systems Engineering | Wichita, KS | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa13333ef23570cae242f96) |
 | **Enstrom Helicopter Corporation** | STRUCTURAL ANALYST - JOB #1143 | Menominee, MI | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6a983873def18223c854e139) |
-| **Quest Global** | Engineer - Finite Element Analysis (FEA) | Windsor, CT | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbcf92a9a644f965688251) |
-| **Bechtel Plant Machinery, Inc. (BPMI)** | Structural Analysis Engineer Intern (Summer 2027) | Monroeville, PA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abcc1f90e027c0f3b392969) |

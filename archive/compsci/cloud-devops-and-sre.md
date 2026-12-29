@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-946 postings from 90 to 180 days ago. Many of these have closed.
+953 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BDO USA** | Associate Systems Engineer (Hybrid Cloud) | Grand Rapids, MI | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2e11a9a644f96568ad24) |
+| **CBTS** | Platform Engineer I (FX Technology) | Cincinnati, OH | Entry-level job | 2026-09-29 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6ab3cdde7bd0813713314075) |
+| **Fervo Energy** | Cloud Engineering Internship | Houston, TX | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9fed3e5bf5fa48b83b7c26) |
+| **World Wide Technology** | Cloud Developer | Anytown, Missouri | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6aa96dc110b1cd4f4160601d) |
+| **Hollstadt Consulting** | Platform Engineer - DataOps | Arden Hills, MN | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe07a7119e56191ce998d) |
+| **Valiant Solutions** | IT Systems Administrator | United States | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc8392bf15c0ae50139010) |
+| **RTX** | Engineer I: Associate Production Engineer | Oklahoma City, OK | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd3bbed9621c5b2838ac76) |
 | **Zachary Piper Solutions** | Network Engineer | Colorado Springs, CO | Entry-level job | 2026-09-28 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6aa991fd3387a3d9b67d5965) |
 | **CETech** | Junior Systems Administrator | Rochester, NY | Entry-level job | 2026-09-28 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6abb0d873db4ca81fc7c5ac7) |
 | **Nuro** | Software Engineer, Performance Tooling and Infrastructure New Grad | Mountain View, CA | Entry-level job | 2026-09-28 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abb018b3db4ca81fc7c587c) |
@@ -937,18 +944,18 @@
 | **Neuralink** | IT Systems Administrator Intern | Fremont, California | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a07b5be939a5f01db952f58) |
 | ↳ | IT Systems Administrator Intern | South San Francisco, California | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a12cd93619335383fb3b5cf) |
 | **Toyota Material Handling** | Production Engineer | Columbus, IN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2f7491afabbe533fb875ce) |
+| **RTL Networks** | Network Engineer | Sunnyvale, CA | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a4706380dd56c76cc2fbcce) |
+| **CVS Health** | Cloud Engineer | NY - New York, US | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a36c5a9f6b55d12c7923476) |
+| ↳ | Cloud Engineer | TX - Irving, US | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a36c5a8f6b55d12c7923472) |
+| ↳ | Cloud Engineer | RI - Woonsocket, US | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a39b052f6b55d12c7929b8c) |
+| **Chromalloy** | Associate Production Engineer | 3401 Queen Palm Dr, Tampa, FL 33619, USA | Entry-level job | 2026-07-02 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6a46f6e44f64ba41dcb5596d) |
+| **Altice USA** | Associate Engineer, SRE IP Job Details / Optimum | Bethpage, NY, US, 11714 | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cdd48204a812e98ca004) |
+| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
+| **Innovative Defense Technologies (IDT)** | DevSecOps Engineer - JobID-0030 | Arlington, VA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a0ccf6922d0d34036c98951) |
+| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a46a7bb4f64ba41dcb54444) |
+| **LCPtracker, Inc.** | DevOps Engineer | NEW BRAUNFELS TX 2967 - New Braunfels, TX 78132 | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a46953a8204a812e98c9086) |
 | **Visionist, Inc.** | Junior Cloud Software Engineer with Security Clearance | Columbia, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47db56c2d11a6a46673215) |
-| **RTL Networks** | Network Engineer | Sunnyvale, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4706380dd56c76cc2fbcce) |
 | **Peraton** | Enterprise Services Administrator/Cloud | Herndon, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1537d62b48c68387950dd) |
-| **Penn State University** | DevSecOps Research Computing Software Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fc1971cd25b06f8b9ff) |
-| ↳ | DevSecOps Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fed971cd25b06f8ba26) |
-| **LCPtracker, Inc.** | DevOps Engineer | NEW BRAUNFELS TX 2967 - New Braunfels, TX 78132 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46953a8204a812e98c9086) |
-| **Innovative Defense Technologies (IDT)** | DevSecOps Engineer - JobID-0030 | Arlington, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0ccf6922d0d34036c98951) |
+| **Penn State University** | DevSecOps Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fed971cd25b06f8ba26) |
+| ↳ | DevSecOps Research Computing Software Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fc1971cd25b06f8b9ff) |
 | **Google** | Optical Transport Network Engineer, Google Global Infrastructure | Sunnyvale, CA, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a463df73dbab558e29a5752) |
-| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
-| **Chromalloy** | Associate Production Engineer | 3401 Queen Palm Dr, Tampa, FL 33619, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46f6e44f64ba41dcb5596d) |
-| **CVS Health** | Cloud Engineer | RI - Woonsocket, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a39b052f6b55d12c7929b8c) |
-| ↳ | Cloud Engineer | TX - Irving, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a36c5a8f6b55d12c7923472) |
-| ↳ | Cloud Engineer | NY - New York, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a36c5a9f6b55d12c7923476) |
-| **ByteDance** | Software Engineer Graduate (Inference Infrastructure) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a7bb4f64ba41dcb54444) |
-| **Altice USA** | Associate Engineer, SRE IP Job Details / Optimum | Bethpage, NY, US, 11714 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cdd48204a812e98ca004) |

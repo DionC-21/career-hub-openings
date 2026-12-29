@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,197 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,187 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | Power Delivery Engineering Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877cb425fc4e7ae3dad815) |
+| **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Houston, TX | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b33861d29124bfbce9ba4ed) |
+| **California ISO** | Transmission Assets Engineer (Local Hybrid) | Folsom, CA | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b176dac752291562189df70) |
 | **Stantec** | Power Delivery Engineering Intern | Salt Lake City, UT | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32a960a1c613142a3bb581) |
 | **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **City of Loveland** | Electric Distribution Project Engineer I | Loveland, CO | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32ea3676ff64cd1eb52aaa) |
@@ -20,6 +23,7 @@
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c) |
 | **HDR** | Transmission Intern | Fargo, ND | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa38ce05c11cce360364bd0) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
+| **Yazaki North America** | Intern, Mechanical Engineer, High Voltage Component | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e184b0b5cbee9a01ecd9e) |
 | **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-27 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3137e9a1c613142a3b512c) |
 | **Mortenson** | Energy Storage-Electrical Commissioning Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6abd857d064da25272dfe289) |
 | ↳ | Energy Storage-Quality Engineer I and II | Minneapolis, MN | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6abec4a80e027c0f3b39ac29) |
@@ -42,7 +46,6 @@
 | ↳ | Transmission Engineer I | Augusta, ME | Entry-level job | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b2f95a4253dbcd7bb022c12) |
 | **LaBella Associates** | Entry Level Distribution Engineer | Rochester, NY | Entry-level job | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b13278f27e95e21ac717957) |
 | **HDR** | Substation Civil Structural EIT/Designer | Helena, MT | Entry-level job | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6ad94131950ef68d5184fbfa) |
-| ↳ | Power Delivery Engineering Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6a877cb425fc4e7ae3dad815) |
 | **NiSource** | Protection & Control Engineer - Job Family | Gary, IN | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b22628b714c4b0694cebac4) |
 | **1898 & Co.** | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Conshohocken, PA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa1cbcd0ffb3d4fea6b7329) |
 | **Pacific Gas and Electric Company** | Electric Distribution Engineer, Associate | San Luis Obispo, CA | Entry-level job | 2026-12-25 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b2f19354eb7c84abdda91b6) |
@@ -94,8 +97,7 @@
 | **HDR** | Substation EIT/Designer | Billings, MT | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af34bc27c81de7a524be208) |
 | **ICF** | Substation Protection & Controls Drafter - REMOTE | Reston, VA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c751d3e6a59afa76ce184) |
 | **GE Vernova** | Grid Solutions Graduate Engineer-2 | Saratoga Springs, NY | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2ae62382ee6486b0b5446a) |
-| **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Houston, TX | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6afaf46004af1c9f075c2eb8) |
-| ↳ | Graduate High Voltage Electrical Engineer (Available 2027) | Dallas, TX | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6afaf42e7f9ead6668e9d3dd) |
+| **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Dallas, TX | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6afaf42e7f9ead6668e9d3dd) |
 | **WSP in the U.S.** | Early Career Mechanical Engineer (Transmission Line) | Indian Land, SC | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b24f65614df4cb6e63c1fc3) |
 | **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | New York, NY | Entry-level job | 2026-12-22 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b2adab090afa188b0bced24) |
 | **Qualus** | Engineer I - Protection & Control (Engineering Boot Camp July 2027) | United States | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ac540d7064da25272e15b26) |
@@ -105,7 +107,6 @@
 | **TRC Companies, Inc.** | Distribution Designer I | Nashville, TN | Entry-level job | 2026-12-22 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b0d95cfc5b0bc482623c84f) |
 | **New York Power Authority** | Assistant /Associate / Protection & Control - - (Relay Protection Engineer) | White Plains, NY | Entry-level job | 2026-12-22 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b2170a11622c669628fa62c) |
 | **Leidos** | Substation Physical Designer | Atlanta, GA | Entry-level job | 2026-12-22 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b295463095adb918529059f) |
-| **UBS** | GM Distribution - Quantitative Analyst/Engineer | London, UK | Entry-level job | 2026-12-22 6:07 AM | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352648) |
 | **Hitachi Energy** | Power System Research Intern | Raleigh, NC | Research | 2026-12-21 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6b297668095adb9185291b33) |
 | **Alphabet Inc.** | 2027 PhD Resident, Power Systems Optimization & Control | Mountain View, CA | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2985f4095adb9185292315) |
 | ↳ | 2027 AI PhD Resident, Grid Planning & Expansion | Mountain View, CA | Internship | 2026-12-21 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b297ce4095adb9185291eaf) |
@@ -328,7 +329,6 @@
 | **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1aa9f41cfd1407e7fdd656) |
 | **Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b18873ccba916cb1a638326) |
-| **California ISO** | Transmission Assets Engineer (Local Hybrid) | Folsom, CA | Entry-level job | 2026-12-07 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b176dac752291562189df70) |
 | **The Davey Tree Expert Company** | UAM Utility Designer 1 / Make Ready Engineering, Villa Rica, GA | Villa Rica, GA | Entry-level job | 2026-12-07 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b175284752291562189d58d) |
 | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173eedb9f85466568f4e00) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Reading, PA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6aa419718275e3a21175ee5d) |
@@ -452,8 +452,7 @@
 | **TRC Companies, Inc.** | Distribution Designer I | West Allis, WI | Entry-level job | 2026-11-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a81ba20927c79391ad18e91) |
 | ↳ | Distribution Designer I | The Plains, Ohio | Entry-level job | 2026-11-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6afde8edf170d82b3966f664) |
 | **National Grid** | Graduate Development Program, Associate Data Analyst, Substation Engineering | Northborough, MA | Entry-level job | 2026-11-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6af16aff457d636c0913123c) |
-| **Yazaki North America** | Intern, Mechanical Engineer, High Voltage Component | Canton, MI | Internship | 2026-11-30 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b0dcf4c2899ca384738a5bc) |
-| **National Grid** | Graduate Development Program, Associate Engineer, Transmission & Distribution Line Standards | Northborough, MA | Entry-level job | 2026-11-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af85f6e35427cce9bb2d28a) |
+| ↳ | Graduate Development Program, Associate Engineer, Transmission & Distribution Line Standards | Northborough, MA | Entry-level job | 2026-11-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af85f6e35427cce9bb2d28a) |
 | ↳ | Graduate Development Program, Associate Engineer, Transmission Planning Modeling | Waltham, Massachusetts | Entry-level job | 2026-11-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af18b3728dd2893a99e1c6f) |
 | ↳ | Graduate Development Program, Associate Engineer, Transmission Planning | Waltham, Massachusetts | Entry-level job | 2026-11-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af18b36e30b2aa57a83e103) |
 | ↳ | Graduate Development Program, Associate Engineer, Transmission Planning Modeling Job Details / natgridProd | Waltham, MA | Entry-level job | 2026-11-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af4d8fccd7be4db20d890b8) |
@@ -1194,12 +1193,3 @@
 | **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Wallingford, Conshohocken, Morristown or Newton) | Wallingford, CT | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa09103dbc0e60e37e0e78a) |
 | ↳ | Assistant Substation Engineer, Electrical - Transmission & Distribution (San Diego) | San Diego, CA | Entry-level job | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6aa03d56a2266b538d22f0d1) |
 | **Southwire Company** | High Voltage Engineer Intern Job Details / Southwire Company LLC | Carrollton, GA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abccf418ff3fb9b3bc6d991) |
-| **AESC** | Energy Storage Solution Engineer - Intern | Murfreesboro, TN | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc06ebd6acfd3dd29fba42) |
-| **Sargent & Lundy** | Substation Engineer 1 - Grid | Chattanooga, TN | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a69179a05bae84301b5a7ae) |
-| ↳ | Substation Engineer 1 (Entry Level) - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aade73f3d96632d741b013c) |
-| ↳ | Substation Engineer 1 (Entry Level) - Grid (Summer 2027) | Chicago, IL | Internship | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aa428988275e3a21175f31e) |
-| ↳ | Substation Engineer 1 (Entry Level) - Grid (Summer 2027) | Indianapolis, IN | Internship | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a99f08f040e5c3d07599c83) |
-| **Linxon** | Substation Design Engineer Intern, Energy and Infrastructure Projects (Raleigh, NC) | Raleigh, NC | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6abbb294a647d611012c50e6) |
-| **NV5** | Electric Distribution Designer | San Diego, CA, US | Entry-level job | 2026-09-29 ~6:40 AM | [Apply](https://jobright.ai/jobs/info/6a3b1b0adbedbf5680c72cd4) |
-| **NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy** | Associate Civil Engineer, Transmission Line Engineering (Hybrid Schedule) | Hartford, CT | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abca3fafe3d1e10c0200f76) |
-| **Eversource Energy** | Associate Civil Engineer, Transmission Line Engineering (Hybrid Schedule) | Hartford, CT | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc4105b23c6fb2b81a60b5) |

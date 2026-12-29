@@ -2,10 +2,21 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-400 postings from 90 to 180 days ago. Many of these have closed.
+414 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Keysight Technologies** | EDA AI/ML Software Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c82d6acfd3dd29fd0ed) |
+| ↳ | EDA AI/ML Layout Engineering Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c7ca9a644f96568b3ed) |
+| **Apple** | Design Verification Engineer | Sunnyvale, CA | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc5821187b1378d873da7e) |
+| **Tesla** | AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI | Palo Alto, CA; Austin, TX | Internship | 2026-09-29 6:29 PM | [Apply](https://www.tesla.com/careers/search/job/285088) |
+| ↳ | AI Hardware RTL Design Engineer Intern - AI Hardware | Palo Alto, CA; Austin, TX | Internship | 2026-09-29 6:29 PM | [Apply](https://www.tesla.com/careers/search/job/285089) |
+| **Qualcomm** | Processor ASIC RTL Design Engineer - ASICS Engineering | San Diego, CA | Entry-level job | 2026-09-29 2:18 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721303445) |
+| **RTX** | FPGA Engineering Co-op (Spring/Summer 2027) | Cedar Rapids, IA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc3fc892b2612ef0f8dda3) |
+| ↳ | FPGA/ASIC Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc40247119e56191cec4d8) |
+| **NVIDIA** | PhD Research Intern - AI Accelerator Design and VLSI | Santa Clara, CA | Research | 2026-09-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1) |
+| ↳ | Applied Machine Learning Engineer - AI for VLSI Design | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576) |
+| **Collins Aerospace** | FPGA Engineer I (Onsite) | Fort Wayne, IN | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abe00890e027c0f3b397a5d) |
 | **Renesas Electronics** | Design Verification Intern | Duluth, Georgia | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6abaf52fd2914e9273eee377) |
 | **Hidden Level** | Digital Hardware Engineer | Syracuse, NY | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6abaeaf7d2914e9273eee05e) |
 | **onsemi** | Spring 2027 - IC Design Engineer Intern | Allen, TX | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6abab71dad8589219ef7ed77) |
@@ -404,5 +415,8 @@
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |
 | ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |
 | ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
-| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
-| **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |
+| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
+| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
+| **Siemens Digital Industries Software** | Strategic Student Program: Functional Verification (FV) Applications Engineering (Fall 2026; GSCS) | Boston, MA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a46700a3dbab558e29a7118) |
+| **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |
+| **Intel** | SOC AI Power and Performance Validation Undergrad Intern | Folsom, California | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462a5e07627158752a0aa5) |

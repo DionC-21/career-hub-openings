@@ -2,15 +2,15 @@
 
 [All majors](../../README.md)
 
-2,926 open postings in 8 career types. Updated 2026-12-28.
+2,920 open postings in 8 career types. Updated 2026-12-29.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 1,500 | 464 | [3,000](../../archive/aerospace/engineering-role-at-an-industry-employer.md) |
-| [Guidance, navigation and control](guidance-navigation-and-control.md) | 458 | 70 | [244](../../archive/aerospace/guidance-navigation-and-control.md) |
-| [Space systems](space-systems.md) | 308 | 59 | [142](../../archive/aerospace/space-systems.md) |
-| [Aerospace (general)](aerospace-general.md) | 183 | 14 | [120](../../archive/aerospace/aerospace-general.md) |
-| [Propulsion](propulsion.md) | 184 | 40 | [108](../../archive/aerospace/propulsion.md) |
-| [Aircraft and rotorcraft](aircraft-and-rotorcraft.md) | 115 | 17 | [82](../../archive/aerospace/aircraft-and-rotorcraft.md) |
-| [Structures and loads](structures-and-loads.md) | 134 | 12 | [58](../../archive/aerospace/structures-and-loads.md) |
-| [Aerodynamics](aerodynamics.md) | 44 | 3 | [21](../../archive/aerospace/aerodynamics.md) |
+| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 1,500 | 435 | [3,000](../../archive/aerospace/engineering-role-at-an-industry-employer.md) |
+| [Guidance, navigation and control](guidance-navigation-and-control.md) | 456 | 64 | [255](../../archive/aerospace/guidance-navigation-and-control.md) |
+| [Space systems](space-systems.md) | 304 | 49 | [146](../../archive/aerospace/space-systems.md) |
+| [Aerospace (general)](aerospace-general.md) | 184 | 16 | [121](../../archive/aerospace/aerospace-general.md) |
+| [Propulsion](propulsion.md) | 184 | 38 | [108](../../archive/aerospace/propulsion.md) |
+| [Aircraft and rotorcraft](aircraft-and-rotorcraft.md) | 115 | 14 | [83](../../archive/aerospace/aircraft-and-rotorcraft.md) |
+| [Structures and loads](structures-and-loads.md) | 134 | 10 | [59](../../archive/aerospace/structures-and-loads.md) |
+| [Aerodynamics](aerodynamics.md) | 43 | 3 | [22](../../archive/aerospace/aerodynamics.md) |

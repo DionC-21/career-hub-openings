@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-82 postings from 90 to 180 days ago. Many of these have closed.
+83 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Enstrom Helicopter Corporation** | MRB ENGINEER - JOB # 1132 | Menominee, MI | Entry-level job | 2026-09-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a971f11b22f636c81415ff1) |
 | **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
 | **Garver** | Aviation Site Civil Engineering Intern | Frisco, TX | Internship | 2026-09-27 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a7f62fe927c79391ad08756) |
 | **Textron** | 2027 Co-Op - Systems Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-09-25 ~4:47 AM | [Apply](https://jobright.ai/jobs/info/6ab62079634ec6aa7c0d226d) |

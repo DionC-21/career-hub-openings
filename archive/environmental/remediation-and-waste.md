@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-60 postings from 90 to 180 days ago. Many of these have closed.
+61 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Waste Connections** | Landfill Operations / Engineering Intern Summer 2027 | MidSouth Region | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abb9bbda647d611012c3b78) |
 | **Jacobs** | Entry Level Environmental Remediation Professional (Kansas City) | Kansas City, MO | Entry-level job | 2026-09-26 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6ab7c0fd81e327c4bf203934) |
 | **AECOM** | Intern – Remediation - Hiring Event with AECOM - Boston, MA | Boston, MA | Internship | 2026-09-22 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6aac336395c707f49dff01ac) |
 | ↳ | Intern – Remediation - Hiring Event with AECOM - Boston, MA | Rocky Hill, CT | Internship | 2026-09-22 ~2:22 PM | [Apply](https://jobright.ai/jobs/info/6ab2a6948254c44790e564b8) |

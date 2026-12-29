@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-580 postings from the last 90 days, newest first. Updated 2026-12-28.
+578 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Google** | Data Engineer, Users and Products Engineering | Boulder, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338bc4cf95b79b8de62b63) |
 | **Toccata Data Solutions** | Junior Database Developer | Boca Raton, FL | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e3ed241a73c892d4dc2f) |
 | **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Jump Trading** | Campus Data Engineer (Intern) | Chicago, IL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6a4ec9ca0ea38951a6ff47ce) |
+| **Amazon** | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, TN | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b334ecdc9f6180057495c47) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b17dee537079c74d5588e48) |
 | **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b215a203313803f2057c2a8) |
@@ -143,6 +145,7 @@
 | **Genmab** | Data Engineer and Analyst Intern (Databricks) | Princeton, NJ | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b216d061622c669628fa134) |
 | **Providence Health & Services** | Data Engineer I IS - Remote | Napa, CA | Entry-level job | 2026-12-15 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b2194ad232bf49fe2e737cb) |
 | **Pekin Insurance** | Data Engineer I | Pekin, IL | Entry-level job | 2026-12-15 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b218bd63e9ec7da8310bbe8) |
+| **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-15 3:01 PM | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W) |
 | **Samsung Semiconductor** | Data Engineer Intern | Plano, TX | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b04d6f77bec27df08f94cd7) |
 | **Quest Analytics®,LLC** | Data Engineer Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171a23e9ec7da8310a60b) |
 | **Metropolitan Transportation Authority** | Open Data Engineer, Emerging Talent Intern (Summer) | New York, NY | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b21822e3313803f2057de86) |
@@ -581,8 +584,3 @@
 | **Summit Utilities** | Data Engineer I | Denver, CO | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd5111064da25272dfcf1b) |
 | **MFS Investment Management** | Spring 2027 Investment Data Engineer Co-op (January - June) | Boston, MA | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd175f0e027c0f3b393573) |
 | **OneImaging** | Associate Data Engineer (Miami Only) | Miami, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abb2283be5f1e9325119c00) |
-| **The Aerospace Corporation** | IC 2027 Data Engineer | El Segundo, CA | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abaf66b1acb8fc6f09c2783) |
-| **Women In Science** | Data Engineer (Specialist) | Baltimore, MD | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc56ab73339662c77238bc) |
-| **Cognizant** | Data Engineer | Plano, TX | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abab899be5f1e9325116fed) |
-| **Marathon TS** | Junior Graph Data Engineer | Arlington, VA | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbff8bb23c6fb2b81a47a0) |
-| **Mastercard** | Data Engineer I, Launch Program 2027 – Arlington, VA, US | Arlington, VA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd74ed372c01f6cd72093e) |

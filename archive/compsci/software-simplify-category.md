@@ -2,12 +2,17 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-198 postings from 90 to 180 days ago. Many of these have closed.
+202 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Applied Science Intern - Information & Knowledge Management | Seattle, WA | Internship | 2026-09-29 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting) |
+| **Anthropic** | Claude Corps | United States | Entry-level job | 2026-09-29 6:28 PM | [Apply](https://job-boards.greenhouse.io/claudecorps/jobs/4402649009) |
+| **SOCOTEC UK & Ireland** | Survey Data Processor and Analyst | Burton upon Trent, Burton-on-Trent, UK | Entry-level job | 2026-09-29 6:07 PM | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000152460059) |
+| **Star Mountain Capital** | Analyst – Business Operations & Intelligence | Tampa, FL | Entry-level job | 2026-09-29 11:39 AM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4424160009) |
+| **Moderna** | Biometrics Intern | Cambridge, MA | Internship | 2026-09-29 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865) |
 | **Field AI** | Robotics Research – Humanoid Manipulation Intern | Boston, MA | Research | 2026-09-27 6:10 PM | [Apply](https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba/apply) |
 | **Microsoft** | Research Intern - Data Systems | Redmond, WA | Research | 2026-09-25 9:07 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557008574) |
 | **Charles Schwab** | Model Risk Governance & Validation Intern | Southlake, TX | Internship | 2026-09-25 6:09 PM | [Apply](https://career-schwab.icims.com/jobs/126262/job?mobile=true&needsRedirect=false) |
@@ -111,7 +116,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Crest Industries** | Manufacturing Intelligence Solutions Specialist 1 | Ruston, LA | Entry-level job | 2026-08-28 8:34 PM | [Apply](https://jobs.lever.co/crestoperations/cac6fc84-2231-4bfb-bc28-6d450ff08c6a/apply) |
 | **Vertiv** | Service Technology Research Intern - Summer 2027 | Westerville, OH | Research | 2026-08-28 5:27 PM | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20270351) |
 | **Johns Hopkins Applied Physics Laboratory** | Subsea Robotics Engineer | Laurel, MD | Entry-level job | 2026-08-28 4:47 PM | [Apply](https://careers.jhuapl.edu/jobs/59822?icims=1) |
-| **CNA** | Research Specialist - Geospatial/Stats | Houston, TX | Research | 2026-08-28 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7134) |
 | **Viavi Solutions** | Development Engineer - Rotational Program | Stevenage, UK | Entry-level job | 2026-08-28 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Stevenage-GBR/Rotational-Program-Development-Engineer_260004986-1) |
 | **Lendable** | Graduate Analyst | London, UK | Entry-level job | 2026-08-28 | [Apply](https://jobs.ashbyhq.com/zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20/application?embed=true) |
 | **Apple** | CAD Automation and Mixed-Signal Simulation Engineer | Sunnyvale, CA | Entry-level job | 2026-08-27 6:19 PM | [Apply](https://jobs.apple.com/en-us/details/200680375) |

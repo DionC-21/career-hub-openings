@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-99 postings from 90 to 180 days ago. Many of these have closed.
+103 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MACOM** | Product Reliability Engineering Intern | Lowell, MA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc36efa9a644f96568af3e) |
+| **VertoTech** | Reliability Engineering Intern | Massachusetts | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc242292b2612ef0f8d3ba) |
+| **StructaLink Group** | Reliability Engineering Intern | New York, NY | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9ccffe3d1e10c0200ee6) |
+| **Kuraray America, Inc.** | Mechanical Reliability Engineer Intern, Summer 2027 | La Porte, TX | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc1aa292b2612ef0f8cdf4) |
 | **Xcel Energy** | Performance Optimization Reliability Engineer Intern- TX | Earth, TX | Internship | 2026-09-28 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6a9e543cdacf777321a9181e) |
 | ↳ | Design & Equipment Reliability Engineering Intern - MN | Minneapolis, MN | Internship | 2026-09-28 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6a9e543e49f4604c7894e90f) |
 | **Fervo Energy** | Maintenance & Reliability Engineering Internship | Milford, UT | Internship | 2026-09-26 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a9b19cffe45b8490f606d81) |

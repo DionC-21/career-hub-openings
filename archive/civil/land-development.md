@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-208 postings from 90 to 180 days ago. Many of these have closed.
+209 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -163,8 +163,8 @@
 | **Kier + Wright** | Project Engineer I (Land Development) | Livermore, CA | Entry-level job | 2026-07-30 ~7:45 PM | [Apply](https://jobright.ai/jobs/info/6a513d7dae4052672fe9827c) |
 | **Dewberry** | Site/Civil Engineering Intern | Tallahassee, FL | Internship | 2026-07-30 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a68bb4ae53d5546ebf594ac) |
 | ↳ | Site/Civil Engineering Intern | Frederick, MD | Internship | 2026-07-30 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a6b592a57120971bf3a63ed) |
-| **Atwell, LLC** | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
-| ↳ | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
+| **Atwell, LLC** | Civil Engineer - Land Development | Rochester Hills, MI, US | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/69fd3fa0938a651755f9a1cf) |
+| ↳ | Civil Engineer - Land Development | Rochester, Michigan | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a1e76f0c5277c00c647fa3b) |
 | **GZA GeoEnvironmental, Inc.** | Entry Level Site-Civil Engineer | East Syracuse, New York | Entry-level job | 2026-07-29 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a57f1873330ca6f993c240a) |
 | **Kimley-Horn** | Civil Design Technician - Land Development | Saint Paul, MN | Entry-level job | 2026-07-29 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a68e59736d36c1ff2996e1d) |
 | **Trilon** | Civil Project Engineer - Land Development | Sanford, FL | Entry-level job | 2026-07-29 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a69f9dc8693c23e7fb78149) |
@@ -213,4 +213,5 @@
 | **Atwell, LLC** | Civil Engineer - Land Development | Shelby Township, Michigan | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a06fd329f57175bd581c871) |
 | **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
 | **Basis Partners** | Entry Level Drainage Engineer / Field Inspector | Colorado Springs, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32d12a910b734910711ea7) |
-| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |
+| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |
+| **Kimley-Horn** | Entry-Level Civil Design Technician - Land Development | St. Louis Park, MN, US | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a0e1f35beb4d73cb622f521) |

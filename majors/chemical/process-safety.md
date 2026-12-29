@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-14 postings from the last 90 days, newest first. Updated 2026-12-28.
+13 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -19,4 +19,3 @@
 | **Kiewit** | Kiewit OGC Engineering - Process Safety Engineer- Intern (Summer 2027) | Houston, TX | Internship | 2026-10-16 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6ad21ff225289a0b3bf543e2) |
 | **South Jersey Industries** | Engineering Process Safety Documentation Intern | Folsom, NJ | Internship | 2026-10-07 ~9:53 PM | [Apply](https://jobright.ai/jobs/info/6ac6b0b28ff3fb9b3bc8e92e) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Process Safety (Fall 2027) | Findlay, OH | Internship | 2026-10-07 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ac6c7760e027c0f3b3b458e) |
-| **Nutrien** | Co-op Student, Process Safety Engineer | Aurora, NC | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc13573217d1d13329ceef) |
