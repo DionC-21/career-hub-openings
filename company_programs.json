@@ -3347,6 +3347,30 @@
    "location": "Richardson, TX",
    "checked": "2026-12-29",
    "checked_how": "opened"
+  },
+  {
+   "company": "Break Through Tech (Cornell Tech)",
+   "type": "certificate",
+   "name": "AI Program with Cornell machine learning certificate",
+   "url": "https://www.breakthroughtech.org/programs/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application",
+   "deadline": "2027-03-01",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
   }
  ]
 }
