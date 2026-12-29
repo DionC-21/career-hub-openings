@@ -782,10 +782,8 @@
    "final": ""
   },
   "https://swe.org/apply-for-a-swe-scholarship/": {
-   "result": "ok",
-   "status": 200,
-   "title": "Apply for a SWE Scholarship - Society of Women Engineers",
-   "final": ""
+   "result": "blocked",
+   "status": 403
   },
   "https://techtrain.microchip.com/mu": {
    "result": "blocked",
@@ -874,8 +872,10 @@
    "final": ""
   },
   "https://www.agi.com/events": {
-   "result": "blocked",
-   "status": "timed out"
+   "result": "ok",
+   "status": 200,
+   "title": "AGI: Events",
+   "final": ""
   },
   "https://www.agilent.com/en/training-events": {
    "result": "blocked",
@@ -1242,6 +1242,10 @@
    "status": 200,
    "title": "How much does it cost to get a remote pilot certificate? | Federal Aviation Administration",
    "final": ""
+  },
+  "https://www.fda.gov/training-and-continuing-education/cdrh-learn": {
+   "result": "blocked",
+   "status": 404
   },
   "https://www.fpl.com/community/education-funding.html": {
    "result": "ok",
@@ -1684,10 +1688,8 @@
    "status": 403
   },
   "https://www.solidworks.com/certifications/additive-manufacturing-cswa-additive-manufacturing": {
-   "result": "ok",
-   "status": 200,
-   "title": "Additive Manufacturing (CSWA–Additive Manufacturing) | SOLIDWORKS",
-   "final": ""
+   "result": "blocked",
+   "status": "The read operation timed out"
   },
   "https://www.solidworks.com/certifications/electrical-cswa-electrical": {
    "result": "blocked",
@@ -1706,8 +1708,10 @@
    "status": "The read operation timed out"
   },
   "https://www.solidworks.com/sw/education/cad-certification-student-program.htm": {
-   "result": "blocked",
-   "status": "The read operation timed out"
+   "result": "ok",
+   "status": 200,
+   "title": "Academic Certification | SOLIDWORKS",
+   "final": "https://www.solidworks.com/certifications/academic-certification"
   },
   "https://www.spaceappschallenge.org": {
    "result": "blocked",
