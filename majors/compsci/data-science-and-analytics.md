@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-755 postings from the last 90 days, newest first. Updated 2026-12-29.
+754 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b16e2399f42096f7bd8ff15) |
 | **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
 | **Cologix** | Business Intelligence & Data Analytics Intern | Ashburn, VA; Columbus, OH; Denver, CO | Internship | 2026-12-28 8:38 PM | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | **Boston Children's Hospital** | People Analytics Intern | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841) |
@@ -82,7 +83,6 @@
 | **VSolvit** | Business Data Analyst 1 | Norco, CA | Entry-level job | 2026-12-25 2:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206594335396_1&requisitionId=9206594335396_1) |
 | ↳ | Data Scientist 1-Financial & Time Series Forecasting | Norco, CA | Entry-level job | 2026-12-25 2:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1) |
 | **Mapei** | Analytics Specialist Intern | Deerfield Beach, FL | Internship | 2026-12-25 2:47 PM | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
-| **First Solar** | Data Science Intern - Device Characterization | Perrysburg, OH | Internship | 2026-12-25 2:46 PM | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) |
 | **Stellantis** | Planning Student Program Intern - Data Analytics | Auburn Hills, MI; Remote in USA | Internship | 2026-12-25 2:22 PM | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
 | **SpaceX** | Data Visualization Engineer | Palo Alto, CA | Entry-level job | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b0e30cb7e6652edfa949841) |
 | **IBM** | Quantum Data Scientist Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:43 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776) |
@@ -303,7 +303,6 @@
 | **RAVE Aerospace** | Intern - Engineering Analytics | Brea, CA | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b171a1dcdbb1ec8fa4ab94a) |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Silver Spring, MD | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b04b4d57bec27df08f938c0) |
 | **Armstrong World Industries** | Junior Data Analyst | Lancaster, PA | Entry-level job | 2026-12-07 6:51 PM | [Apply](https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors) |
-| **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, NY | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2399f42096f7bd8ff15) |
 | **Springs Window Fashions** | Textile Engineering Analytics & Software Internship - summer 2027 | Middleton, WI | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6a99ab61551435518ebf0412) |
 | **Vertex Pharmaceuticals** | Statistical Programming Intern - Statistical Programming | Boston, MA | Internship | 2026-12-07 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
 | **Bristol Myers Squibb** | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA; Princeton, NJ | Internship | 2026-12-07 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |

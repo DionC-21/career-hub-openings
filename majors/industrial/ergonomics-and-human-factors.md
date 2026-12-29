@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AbbVie** | 2027 Human Factors Center of Excellence Intern | North Chicago, IL | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b16f444bacfefb9f725a95f) |
 | **Hubbell Incorporated** | 2027 Summer Intern: EHS - Occupational Ergonomics | Oklahoma City, OK | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6af863db86a9b19681af9b06) |
 | **International** | Entry-Level Human Factors and Ergonomics Engineer | Lisle, IL | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22caf7714c4b0694cee5c6) |
 | **Navistar Inc** | Entry-Level Human Factors and Ergonomics Engineer | Lisle, IL | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b22c8d0714c4b0694cee451) |
@@ -14,7 +15,6 @@
 | **UL Solutions** | Human Factors Associate | Concord, MA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6afe2f3b758942b6422b85b7) |
 | **BioSpace** | 2027 Human Factors Center of Excellence Intern | North Chicago, IL | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a4f5e857c8513ea4d4750) |
 | **Allergan Aesthetics, an AbbVie Company** | 2027 Human Factors Center of Excellence Intern | North Chicago, IL | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b17048ebacfefb9f725b7fa) |
-| **AbbVie** | 2027 Human Factors Center of Excellence Intern | North Chicago, IL | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f444bacfefb9f725a95f) |
 | **Tesla** | Internship, Human Factors & Ergonomics, Design Studio (Summer 2027) | Hawthorne, CA | Internship | 2026-12-05 ~9:31 PM | [Apply](https://jobright.ai/jobs/info/6b14af758417a14ef1862cf8) |
 | **Hubbell Incorporated** | EHS - Occupational Ergonomics Job Details / Hubbell Incorporated | Oklahoma City, OK | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6af863db86a9b19681af9b06) |
 | **Tesla** | Internship, Human Factors & Ergonomics, Design Studio (Winter/Spring 2027) | Hawthorne, CA | Internship | 2026-11-28 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6b0b7a43de8d0a95e27d9613) |

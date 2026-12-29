@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ID Logistics US** | Intern, Industrial Engineering | West Jefferson, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6ae3aa5ad45dc30fb7d2b7e6) |
+| **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **John Deere** | Part Time Student- Industrial Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b1532ff762b44279960e443) |
 | **Keurig Dr Pepper** | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305714520995) |
 | **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Fort Worth, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a339241a73c892d4c423) |
@@ -30,7 +32,6 @@
 | **Greenheck Group** | Industrial Engineer I | Bushnell, FL | Entry-level job | 2026-12-26 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b13307e593d8542eff552a1) |
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Nashua, NH | Nashua, NH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6afe2970f3e7976cc610ca0e) |
 | **Burlington Stores, Inc.** | Industrial Engineer | Redlands, CA 92374 | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa3962c959a10d7230d2906) |
-| **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **Mitsubishi Electric Research Laboratories** | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA | Internship | 2026-12-26 10:17 AM | [Apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
 | **HDR** | Industrial Environmental Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6aa1868b0ffb3d4fea6b522c) |
 | **Dexter** | Industrial Engineering Intern- Summer 2027 | Elkhart, IN | Internship | 2026-12-25 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6a85e948d34f700f87fbf101) |
@@ -146,7 +147,6 @@
 | **Barry-Wehmiller** | Industrial Engineering Intern | Green Bay, WI | Internship | 2026-12-08 ~11:14 PM | [Apply](https://jobright.ai/jobs/info/6b1887a3125a56f8b6ca420a) |
 | **Northrop Grumman** | 2027 Industrial Engineering Intern - San Diego CA | San Diego, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b1740a7de7588c096cb18f9) |
 | **ID Logistics US** | Intern, Industrial Engineering | Johns Creek, GA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6ada57d73a69033df2257fb0) |
-| ↳ | Intern, Industrial Engineering | West Jefferson, OH | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6ae3aa5ad45dc30fb7d2b7e6) |
 | **Siemens** | Industrial Engineer- Electrical Assembly- Rolling Stock | Sacramento, CA | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b188fb6cba916cb1a6389d7) |
 | **Fanatics** | Summer 2027 Internship - Industrial Engineering Intern | Sunnyvale, TX | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6af9ad2fa68705504beba37f) |
 | **CVS Health** | Junior Industrial Engineer (Waverly, NY) | Waverly, NY | Entry-level job | 2026-12-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b11f09259467c9f3c0982b0) |

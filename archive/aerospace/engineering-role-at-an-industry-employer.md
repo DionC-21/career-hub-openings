@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Safran Defense & Space, Inc.** | Manufacturing Engineering Internship Job Details / Safran DSI | Bedford, NH | Internship | 2026-11-21 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6acdf655ee9da536dc21b6f0) |
+| **Raytheon** | Analog & Power Electrical Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-11-21 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6ada7a12e4b94611ab85d216) |
 | **L3Harris Technologies** | Structural Engineer Internship | Canoga Park, CA | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b007cbb89d8ca1e84956963) |
 | ↳ | Intern, Mechanical Engineer | Amityville, NY | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b00598446419e65476b34e0) |
 | **Impulse Space** | Development Test Engineer | Redondo Beach, CA | Entry-level job | 2026-11-21 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6aa58015930bff471a29eec9) |
@@ -971,7 +973,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | RF Engineering Intern – Summer 2027 | Torrance, CA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a965d643843db015990a756) |
 | **General Dynamics Mission Systems** | Entry Level Systems Test Engineer | Scottsdale, AZ | Entry-level job | 2026-10-26 | [Apply](https://careers-gdms.icims.com/jobs/75785/job?mobile=true&needsRedirect=false) |
 | **General Dynamics** | Manufacturing Engineering Intern (Secret Clearance Preferred) | Canonsburg, PA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6acd7138ddd23cce28a12588) |
-| **Skydio** | PhD Autonomy Engineer Intern, 2027 | San Mateo, CA | Internship | 2026-10-25 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6ade8c8b9e3e874dbfba902d) |
 | **Textron Aviation** | 2027 Industrial Engineer Intern - Cartersville GA | Augusta, GA | Internship | 2026-10-25 ~5:14 PM | [Apply](https://jobright.ai/jobs/info/6ab95170ba1c25652c6146ad) |
 | **L3Harris Technologies** | Mechanical Engineering Intern | Rochester, NY | Internship | 2026-10-25 ~5:14 PM | [Apply](https://jobright.ai/jobs/info/6aa38623959a10d7230d21d4) |
 | ↳ | Systems Engineering Intern (Clifton, NJ) | Clifton, NJ | Internship | 2026-10-25 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa39989c5a856ac7e33a5bc) |
@@ -3007,4 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineer - Integration and Test | Hudson, New Hampshire | Internship | 2026-08-24 ~3:05 PM | [Apply](https://jobright.ai/jobs/info/6a8c7ed61d96e6541c8c139e) |
 | **Gulfstream Aerospace** | Spring 2027 - IEF - Electrical Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bc96a4afae74a083516e9) |
 | ↳ | Spring 2027 - IEF - Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-08-24 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6a8bce804afae74a08351872) |
-| **RTX** | Raytheon Full Time 2026 - Digital Electronics Electrical Engineer I | Tewksbury, MA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a8dc600a5639a481032778c) |

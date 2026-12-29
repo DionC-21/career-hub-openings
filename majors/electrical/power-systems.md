@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
+| **Burns & McDonnell** | Electrical Engineering Intern - Transmission & Distribution, Substation (Vancouver) | Vancouver, WA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b33b5808c97ce6de297612a) |
 | **HDR** | Power Delivery Engineering Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877cb425fc4e7ae3dad815) |
 | **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Houston, TX | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b33861d29124bfbce9ba4ed) |
 | **California ISO** | Transmission Assets Engineer (Local Hybrid) | Folsom, CA | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b176dac752291562189df70) |
@@ -36,7 +38,6 @@
 | ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
 | **Burns & McDonnell** | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Orlando) | Orlando, FL | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2fe866241a73c892d44d67) |
 | **Mortenson** | Solar Design Engineer I and II- Civil and Structural | Minneapolis, MN | Entry-level job | 2026-12-26 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ada2f0be4b94611ab859c97) |
-| **ERCOT** | Power Systems Engineer - Operations Stability Analysis | Taylor, TX | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adee10a065c4e77efaf50fc) |
 | **GE Vernova** | GE Vernova Advanced Research Fellow Intern - Power Systems, Electric Machines & High Voltage - Summer 2027 | Niskayuna, NY | Research | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6a9ae38f2cdc5958f53e8cda) |
 | **FirstEnergy** | Distribution Planning Engineer - Ohio | Ohio | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ad15e18ae21edea94fd5d16) |
 | **Burns & McDonnell** | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Newton, MA | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b2fc727a1c613142a3b3675) |
@@ -61,7 +62,6 @@
 | ↳ | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Newton, Massachusetts | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a67241a73c892d42d2b) |
 | ↳ | Energy & Utilities Analyst, 1898 & Co. - Grid Modernization & Distribution (Wallingford, CT, Morristown, NJ, or Conshohocken, PA)) | Wallingford, CT | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4aac2b2cc6cccfe73e7c) |
 | ↳ | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4abd241a73c892d42de9) |
-| ↳ | Electrical Engineering Intern - Transmission & Distribution, Substation (Vancouver) | Vancouver, WA | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab976ff64cd1eb4797b) |
 | ↳ | Electrical Engineering Intern (Spring 2027 Co-op) - Transmission & Distribution, Substation (Akron/Columbus) | Akron, OH | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a7076ff64cd1eb478d7) |
 | ↳ | Electrical Engineering Intern - Transmission & Distribution, Substation (Chattanooga) | Chattanooga, TN | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a68241a73c892d42d2d) |
 | ↳ | Electrical Engineering Intern - 1898 & Co., Transmission Planning (Houston) * | Houston, TX | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a6876ff64cd1eb478d2) |

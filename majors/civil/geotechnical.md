@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
+| **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Geotechnical Summer 2027 | Waltham, MA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6aa49703c1928370a285e993) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Denver, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a4e3d220ea38951a6ff2745) |
 | ↳ | Entry-Level Geotechnical Engineer | Syracuse, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a5b6d8f63a8f619507cb2e0) |
 | ↳ | Entry Level-Geotechnical Engineer | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a4e3d2a9469c0662034aa14) |
@@ -16,8 +18,7 @@
 | ↳ | Entry-Level Geotechnical Engineer | Boston, MA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b298e4314df4cb6e63d20be) |
 | **GHD** | Geotechnical Engineering Intern | Bluffton, SC | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6ac415640e027c0f3b3a9341) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | San Francisco Bay Area | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6adb358dcb58d64fcd3737a5) |
-| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Melville, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adb3580aee75c4e7d2e7820) |
+| ↳ | Entry-Level Geotechnical Engineer | Melville, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adb3580aee75c4e7d2e7820) |
 | ↳ | Geotechnical Engineer | Arlington, VA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6af82f2442ae65e2c8f3b5cb) |
 | **Infrastructure Consulting & Engineering** | Geotechnical Engineer | Virginia Beach, VA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a8f3670a10ee661e24d7172) |
 | **WSP in the U.S.** | Geotechnical Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b21ee7a3313803f205823a4) |
@@ -271,7 +272,6 @@
 | **Gannett Fleming** | Entry Level Geotechnical Engineer | East Brunswick, NJ | Entry-level job | 2026-12-07 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b173095bacfefb9f725d4e6) |
 | **Infrastructure Consulting & Engineering** | Geotechnical Design Intern | West Columbia, SC | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b048c16b4933fb9f435ed8a) |
 | **Geosyntec Consultants** | Geotechnical Engineering Intern | Chattanooga, TN | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b170bcbbacfefb9f725bbe8) |
-| **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Geotechnical Summer 2027 | Waltham, MA | Internship | 2026-12-07 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6aa49703c1928370a285e993) |
 | **GFT** | Entry Level Geotechnical Engineer | Mechanicsburg, PA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6ae3bba7d45dc30fb7d2c316) |
 | **GeoEngineers Inc.** | Staff Geotechnical Engineer | Spokane, WA | Entry-level job | 2026-12-06 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8cc3d82f736c304f2a7c81) |
 | ↳ | Staff Geotechnical Engineer | Portland, OR | Entry-level job | 2026-12-06 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8cc3d51d96e6541c8c2e64) |

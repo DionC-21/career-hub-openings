@@ -306,5 +306,5 @@
 | **CDM Smith** | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
 | **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |
-| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |
 | **Raytheon** | Environmental Test Engineer I | Tucson, AZ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462de04f64ba41dcb512fd) |
+| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |

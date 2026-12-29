@@ -167,4 +167,4 @@
 | **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
 | **Amazon** | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d3f427cdb525785fbc4c89) |
 | **TikTok** | Research Scientist Intern (Compute Platform - Database Acceleration) - 2026 Start (PhD) | San Jose, California | Research | 2026-07-02 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a2f9f0c093df201d07ae2d3) |
-| **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |
+| **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |

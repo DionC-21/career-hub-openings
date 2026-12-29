@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-456 postings from the last 90 days, newest first. Updated 2026-12-29.
+457 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Firefly Aerospace** | Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c51bacfefb9f725c7e1) |
+| **Astranis Space Technologies** | Flight Software Engineer | San Francisco, CA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aae10793d96632d741b05f0) |
+| **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
 | **SpaceX** | Launch Engineer, Control & Flight Operations (Falcon Launch Ops) | Vandenberg, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae267a405a39c3e2c71a242) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Stratolaunch** | Avionics Manufacturing Engineer | Mojave, CA | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a51d0f1ae4052672fe9b665) |
@@ -125,7 +128,6 @@
 | **DCS Corp** | Junior Avionics EE | Patuxent River, MD | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b206dbacc9b43b09beb57fe) |
 | **Impulse Space** | Avionics Test Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-14 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dc892c5b0bc482623e806) |
 | **SpaceX** | Avionics Engineer (Manufacturing & Test) | Hawthorne, CA | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b20619ecc9b43b09beb543d) |
-| **Astranis Space Technologies** | Flight Software Engineer | San Francisco, CA | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6a377f65649fdf16292fd3d2) |
 | **RTX** | Flight Controls Systems Intern (Summer 2027) - Onsite | Cedar Rapids, IA | Internship | 2026-12-13 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6aacce0c3d96632d741abe4f) |
 | **Boeing** | Entry-Level Guidance & Control Engineer | Saint Charles, MO | Entry-level job | 2026-12-12 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c7d49be37db81c2bc862b) |
 | **Astrolab** | Avionics Manufacturing Engineer (All Levels) | Hawthorne, CA | Entry-level job | 2026-12-12 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ac696f58ff3fb9b3bc8e0a9) |
@@ -175,7 +177,6 @@
 | **Lockheed Martin** | Flight Test Discipline Engineer Intern | Patuxent River, MD | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1731c70e5f00f17d06c2b2) |
 | ↳ | Flight Control Hardware - Intern | Fort Worth, TX | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b173187bacfefb9f725d5a4) |
 | **SpaceX** | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | Entry-level job | 2026-12-07 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b1727e4de7588c096cb0530) |
-| **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
 | **Katalyst Space** | Guidance, Navigation, and Control Engineer | Broomfield, CO | Entry-level job | 2026-12-06 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6a63d3245c7e2d715ebae3d9) |
 | **Vast** | Electrical Engineer - Crew Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a95af51cabc9f6703e192b9) |
 | ↳ | Electrical Design Engineer, Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a3f12f878237a036d5e66ef) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
@@ -53,7 +54,6 @@
 | **The Toro Company** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6abfc1cc372c01f6cd72889b) |
 | **yondu** | Mechatronics Intern (Spring) | Gardena, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a091c488581ad6430d545) |
 | **ArcBest / Vaux** | Intern, Mechatronics Engineer - 2027 Vaux | Fort Smith, AR | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6b182fd437079c74d558ae29) |
-| **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Woven** | Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion | Palo Alto, CA | Internship | 2026-12-07 9:26 PM | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply) |
 | **Nabors Industries** | Intern - Robotics/Mechatronics Engineering (Canrig) | Houston, TX | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dc729f42096f7bd8f86f) |
 | **Knorr-Bremse Lisieux – Systèmes pour Véhicules Utilitaires** | Co-op, Mechatronics Engineering Job Details / Knorr-Bremse | Avon, OH | Internship | 2026-12-05 | [Apply](https://jobright.ai/jobs/info/6af5b68a79862a378dced184) |

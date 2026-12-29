@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6addd5f546a8cabdc1ffa58c) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
 | ↳ | Intern/Co-op - Site/Civil Engineering | Richmond, VA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa4ea5e654b2a9424cf1d38) |
 | **BKF Engineers** | Design Engineer - Land Development | Walnut Creek, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd7af58ff3fb9b3bc70e9e) |
 | ↳ | Design Engineer - Land Development | Redwood City, CA | Entry-level job | 2026-12-26 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6abd7d74064da25272dfdfa4) |
@@ -274,7 +275,6 @@
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Denver, CO | Internship | 2026-10-27 ~8:03 AM | [Apply](https://jobright.ai/jobs/info/6ae077b8c5c64fa3d9cc3d32) |
 | **Gannett Fleming** | Entry Level Civil Site Design Engineer | Tampa, FL | Entry-level job | 2026-10-26 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6accee06ddd23cce28a0fba8) |
 | **BKF Engineers** | Civil Design Engineer - Land Development | Sacramento, California | Entry-level job | 2026-10-25 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a56db6e53b3962b910b2fa5) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Internship | 2026-10-25 ~8:02 AM | [Apply](https://jobright.ai/jobs/info/6addd5f546a8cabdc1ffa58c) |
 | **VHB** | Land Development Intern- Summer 2027 | Worcester, MA | Internship | 2026-10-25 ~6:50 AM | [Apply](https://jobright.ai/jobs/info/6ad67bda52aa6152bb695bf6) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Celina, TX | Internship | 2026-10-24 ~9:12 AM | [Apply](https://jobright.ai/jobs/info/6adc8bad389e06bb41ad6a32) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Las Vegas, NV | Internship | 2026-10-23 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6adb297f91f93f4b05716e0a) |

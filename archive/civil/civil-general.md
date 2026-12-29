@@ -1443,6 +1443,6 @@
 | **HBK Engineering, LLC** | Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a2af45dd3ec8317fe14617c) |
 | **Jacobs** | Entry-level Traffic/ Civil Engineer | Reston, VA | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4697314f64ba41dcb540f0) |
 | **Simpson Gumpertz & Heger (SGH)** | Internship, Civil Engineering Fall 2026 | Waltham, MA | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/69b86e5b3b74eb1e2c863bf9) |
-| **City of Dallas** | Engineer Assistant I- Planning and Development- Fire Protection (Civil Service) | 320 EASTJEFFERSON, US | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a466b2a0dd56c76cc2f94e6) |
-| **Burns & McDonnell** | Assistant Civil Engineer - Transmission (Wallingford or Portland, ME) | Wallingford, Connecticut | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a465b24971cd25b06f8d744) |
 | **Core States Group** | Civil Engineering Designer | Roseville, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d5c2dbe63cea7a8b6644a2) |
+| **City of Dallas** | Engineer Assistant I- Planning and Development- Fire Protection (Civil Service) | 320 EASTJEFFERSON, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466b2a0dd56c76cc2f94e6) |
+| **Burns & McDonnell** | Assistant Civil Engineer - Transmission (Wallingford or Portland, ME) | Wallingford, Connecticut | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b24971cd25b06f8d744) |

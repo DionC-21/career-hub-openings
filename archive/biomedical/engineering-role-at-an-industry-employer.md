@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-322 postings from 90 to 180 days ago. Many of these have closed.
+321 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -328,5 +328,4 @@ The title of these roles does not name the field, so read the posting before you
 | **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
 | **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
 | ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |
-| **Teleflex** | Engineering Intern, Research & Development Job Details / Teleflex | Pleasanton, CA, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4627654f64ba41dcb50d1c) |
+| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |

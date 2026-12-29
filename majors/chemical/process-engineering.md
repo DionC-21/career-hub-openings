@@ -6,6 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Michael Baker International** | Water/Wastewater Process Design Associate | Moon Township, PA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a6fd458160eda5948e8ccb3) |
+| **Regeneron** | Process Development Associate | Tarrytown, New York | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1b82b333da2cbc90ec82ca) |
+| ↳ | Process Development Associate | Tarrytown, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a7c81cff1146cbfb462c6) |
+| **Globe Composite Solutions** | Process Engineer I – Chemical Engineer | Stoughton, MA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6afb6e4dc96cba79575bed23) |
+| **AbbVie** | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b1709670e5f00f17d06a77f) |
+| **Kimball International** | Process Engineering Intern- Santa Claus, IN | Santa Claus, IN | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6aecb99bab48a7079381dd58) |
 | **Valence Surface Technologies** | Process Engineer | Lynwood, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b1702b1cdbb1ec8fa4aa9f2) |
 | **TTM Technologies** | Process Engineer Intern (Summer 2027) | Syracuse, NY | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32ec84253dbcd7bb02c4e3) |
 | **BAE Systems** | Engineer I - Materials &amp; Process Development Labs | Boulder, CO | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3304ae253dbcd7bb02ca96) |
@@ -46,7 +52,6 @@
 | **Amneal Pharmaceuticals** | Associate Process Engineer - Night Shift | Piscataway, NJ | Entry-level job | 2026-12-25 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1099016429fb42eecfa331) |
 | **SpaceX** | Process Engineer (Starlink/Akoustis) - Night Shift | Canandaigua, NY | Entry-level job | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ad22d02c4290cef14128b7a) |
 | **Takeda** | Process Engineer | Brooklyn Park, MN | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6abc7683752643de1e5d841b) |
-| **Regeneron** | Process Development Associate | Tarrytown, NY | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7c672b2cc6cccfe74328) |
 | **Walmart** | Process Engineer | Mount Crawford, VA | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6af22b5a8cbcfef4a59d9d54) |
 | ↳ | Process Engineer | Elwood, IL | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b18699da54f2b9c74e6723a) |
 | **Absolics Inc.** | Photo Process Engineer | Covington, GA | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b1afcc749662caa721af25f) |
@@ -96,8 +101,7 @@
 | **General Atomics** | Intern - Materials and Process Engineer | Poway, CA | Internship | 2026-12-21 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6b04e15a2d88b678f117a605) |
 | **Tesla** | Internship, Process Engineering, Cell Engineering (Summer 2027) | Austin, TX | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29c71cb389ac6326ad03a4) |
 | **General Atomics Aeronautical Systems** | Intern - Materials and Process Engineer | Poway, CA | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29ce868c05d77f41274a96) |
-| **Regeneron** | Process Development Associate | Tarrytown, New York | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b299e2c095adb9185293112) |
-| ↳ | Process Development Engineer I | Tarrytown, NY | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b296f2614df4cb6e63d0fa0) |
+| **Regeneron** | Process Development Engineer I | Tarrytown, NY | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b296f2614df4cb6e63d0fa0) |
 | ↳ | Process Development Engineer I | Tarrytown, New York | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b2375f1d32cd76f641e31dc) |
 | ↳ | Process Development Engineer 1, Co-op Conversion | Tarrytown, NY | Internship | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b2303821088b4cc18e465a1) |
 | ↳ | Process Development Engineer I, Co-op Conversion | Tarrytown, NY | Internship | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b23032f714c4b0694cf12a7) |
@@ -298,19 +302,15 @@
 | **WestRock Company** | Process Engineer | Covington, VA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6afba0bec2bd7db01b883775) |
 | **LSB Industries, Inc.** | Process Engineering Co-op/Intern (60430) | Oklahoma City, OK | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6aff7d9472b9be36852929b0) |
 | **TOTO USA** | Associate Process Engineer | Morrow, GA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ad3b018f2dbc216ac5a) |
-| **Michael Baker International** | Water/Wastewater Process Design Associate | Moon Township, PA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a6fd458160eda5948e8ccb3) |
-| **Globe Composite Solutions** | Process Engineer I – Chemical Engineer | Stoughton, MA | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6afb6e4dc96cba79575bed23) |
 | **Entegris** | Process Engineering Co-Op | Rockrimmon, Colorado Springs, CO | Internship | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afb51ee5305ed998d91c6bc) |
 | **Powders On Demand** | Materials And Process Engineer | Webster, MA | Entry-level job | 2026-12-07 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b17708bde7588c096cb2dee) |
 | **ASML** | Internship - Process Engineer | Wilton, CT | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6b17072d0e5f00f17d06a648) |
 | **BMW Group** | Overseas Packaging Plant Intern: Operations, Quality, Packaging and Process Engineering-Summer 2027 | Spartanburg, SC | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b17405e752291562189cbc3) |
 | **Allergan Aesthetics, an AbbVie Company** | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172889de7588c096cb0572) |
-| **AbbVie** | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b1709670e5f00f17d06a77f) |
 | **The Ritedose Corporation** | Process Development Intern | Columbia, SC | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b1085c9311724ec505fa5e9) |
 | **Henkel** | Process Engineer | West Hazleton, PA | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a803b25e51a1e18a241850b) |
 | **Amgen** | Associate Process Engineer | Holly Springs, NC | Entry-level job | 2026-12-07 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1208e4ceef8eadd2d727e8) |
 | **Shape Corp.** | Thixomolding Process Engineer Intern- Summer 2027 | Tanner, AL | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6af36c91769e9374033c6429) |
-| **Kimball International** | Process Engineering Intern- Santa Claus, IN | Santa Claus, IN | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6aecb99bab48a7079381dd58) |
 | **Axiom** | Process Engineer | Milpitas, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1ab94e4bab701e690c7e03) |
 | **CHEManager International** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b15a37eb9ba3f5e9530123e) |
 | **Honeywell Technologies** | Chemistry Lab Process Engineering Intern - Bachelor's | Shreveport, LA | Internship | 2026-12-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6adb8d64c5c64fa3d9caff99) |

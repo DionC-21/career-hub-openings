@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-577 postings from the last 90 days, newest first. Updated 2026-12-29.
+578 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1696099f42096f7bd8dfc7) |
+| **Alliance Group Services, LLC** | HVAC Designer | Rochester, NY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b33aeac7705faf5cbe8ad56) |
 | **Arup** | Plumbing Engineering Intern (Summer 2027) | Newark, NJ | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44c317abe715a25f9ae) |
 | ↳ | Plumbing Engineering Intern (Summer 2027) | New York, NY | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf443484fef921e0469b7) |
 | ↳ | Plumbing Engineering Intern (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf45e317abe715a25f9e4) |
@@ -16,7 +18,6 @@
 | ↳ | Graduate Plumbing Engineer (Available 2027) | Boston, MA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4667d1820d918c2569a) |
 | ↳ | Graduate Plumbing Engineer (Available 2027) | Chicago, IL | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf458484fef921e0469e2) |
 | **Blue Origin** | Thermal Engineer | Greater Seattle Area | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b1726facdbb1ec8fa4ac22f) |
-| **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aba82e6be5f1e9325115cdb) |
 | **WSP in the U.S.** | Early Career Plumbing Engineer | Dallas, TX | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a884635680f314a29d3b25d) |
 | **Mortenson** | MEP Project Engineer I | Rayville, LA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/69a0eb1481476f6176bb46a2) |
 | **Anduril Industries** | Thermal Design Engineer | Costa Mesa, CA | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a88a57d4afae74a0834cc76) |

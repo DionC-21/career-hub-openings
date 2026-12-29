@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Curtiss-Wright Corporation** | Manufacturing Engineer - Aerospace | Farmingdale, NY | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a8873e225fc4e7ae3db0725) |
 | **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
 | **General Atomics Aeronautical Systems** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b202c43a3e8a71b2c7deeaf) |
 | **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
@@ -55,7 +56,6 @@
 | **Sierra Space** | 2027 Summer Internship - Aerospace Engineering | Centennial, CO | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b008ad6d1fe3bc162e3c92d) |
 | **Astrion** | Aerospace Engineering Internship 2027 | Columbia, MD | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6afe11f8f3e7976cc610ba7c) |
 | **GE Aerospace** | GE Aerospace Research - Composites Internship, 2027 | Niskayuna, NY | Research | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6afc82a43786d28f21459b50) |
-| **Curtiss-Wright Corporation** | Manufacturing Engineer - Aerospace | Farmingdale, NY | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a8873e225fc4e7ae3db0725) |
 | **Parker Hannifin** | Product Design Engineering Co-Op - Aerospace January-August 2027 | Fort Worth, TX | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa5f2bd82e82a31997bf61d) |
 | **Fitch Group, Inc.** | Analyst, Aerospace & Defense / Transports (New York) | New York, NY | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6af7ea21c7349029d709958d) |
 | **Attalon, Inc.** | Quality Engineer - Aerospace and Defense | Richmond, CA | Entry-level job | 2026-12-04 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b126fc759467c9f3c09b2dc) |

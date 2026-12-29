@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Michael Baker International** | Water/Wastewater Process Design Associate | Moon Township, PA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a6fd458160eda5948e8ccb3) |
+| **Weston & Sampson** | Engineer I -Water/Wastewater (Hyannis, MA) | Hyannis, MA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a5ddc4667b2850e77ded883) |
 | **HDR** | Water Resources Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a8da9e1cc0cf270685244d4) |
 | ↳ | Water Resources Engineering Intern | Boise, ID | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6abab513ee0b348be729b052) |
 | ↳ | Water Resources Engineering Intern | Bozeman, MT | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b17001cbacfefb9f725b4e3) |
@@ -301,9 +303,7 @@
 | **Geosyntec Consultants** | Early-Career Water Resources Engineer | Yakima, WA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b183cb29ba6f7c1231d2f8e) |
 | **Apex Companies** | Landscape Laborer (Stormwater) | Hartford, CT | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/69fbb7f538179b6f1ae7ad4e) |
 | **Jacobs** | Water Engineering Intern - Summer 2027 | Oklahoma City, OK | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6adfc902065c4e77efafb909) |
-| **Michael Baker International** | Water/Wastewater Process Design Associate | Moon Township, PA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a6fd458160eda5948e8ccb3) |
 | **JMT** | Water Resources Intern | Houston, TX | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b181953a9b2dca430aef373) |
-| **Weston & Sampson** | Engineer I -Water/Wastewater (Hyannis, MA) | Hyannis, MA | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ddc4667b2850e77ded883) |
 | **Arup** | Water Engineering Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afaf455317abe715a25f9c2) |
 | **Stanley Consultants** | Student Intern 2027 - Civil, Water Resources | Minneapolis, MN | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b172f5fde7588c096cb09e4) |
 | **Novo Nordisk** | Water/Wastewater Engineer Job Details / Mott MacDonald | Iselin, NJ | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a4d0a4d6c2f815f48b85f) |

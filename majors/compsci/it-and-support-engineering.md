@@ -2,10 +2,19 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,391 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,396 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **VivSoft** | Junior Salesforce Developer | United States | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b33d3637705faf5cbe8b50a) |
+| **Vexra Engineering** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33c5968a2fac6e2201b18c) |
+| **Cintas** | IT Intern - SAP OTC Job Details / Cintas | Mason, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b05529042f2a3d16e7bfd35) |
+| ↳ | IT Intern - SAP OTC | Mason, OH | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afba755b2e06df257976700) |
+| **Baptist Health** | Associate Support Engineer, Technology and Digital, FT, 09:30A-6P (Key, FL ) | Marathon, FL | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6afb424a7f9ead6668ea01c1) |
+| **CareSource** | 2027 Summer Internship Program - IT Encounter modernization and Automation | United States | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b3268194eb7c84abddacdf4) |
+| **Valence Surface Technologies** | ERP/Business Systems Intern | Tempe, AZ | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afb6ccdbe8589f0b74bda44) |
+| **Hydromenta Systems** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a04429124bfbce9ba876) |
+| **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **California State University, Bakersfield** | CFMS Process & Systems Analyst | Bakersfield, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b339b937705faf5cbe8ab1b) |
 | **McLane Company, Inc.** | IT&D Intern I (Summer 2027) | Temple, Texas | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1a1fc347779124769adb48) |
 | **Savannah River Nuclear Solutions** | Summer Intern - IT Enterprise Operations | Aiken, SC | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b3303fa241a73c892d4e406) |
@@ -14,9 +23,9 @@
 | **Center for Vein Restoration** | SYSTEM ANALYST | Greenbelt, MD | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2039150f54700d3388dfdc) |
 | **Keurig Dr Pepper** | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |
 | **Tempus AI** | ServiceNow Engineer I | Chicago, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adba15e0a4cc7090f973f0e) |
-| **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710) |
 | **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f) |
+| **State of Hawaiʻi** | INFORMATION TECHNOLOGY (BAND A) - PROGRAMMER - OAHU | Downtown, HI | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33a428cf95b79b8de62e50) |
 | **State Compensation Insurance Fund** | Associate Systems Analyst | Solano County, California | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33649e2b2cc6cccfe8027c) |
 | **CoxHealth** | General Intern - IT Software Engineer | Springfield, MO | Internship | 2026-12-28 | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
 | **Commure** | Forward Deployed Engineer | Mountain View, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33527cc9f6180057495cca) |
@@ -82,7 +91,6 @@
 | **Fleet Response** | Help Desk Support Engineer I | Hudson, OH | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b126663085aa0770a933d12) |
 | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops | Columbus, OH | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b10142c0e58d1ef57a3f0ef) |
 | **Oracle** | Support Engineer 1 | Kansas City, MO | Entry-level job | 2026-12-24 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6b0f01ffbfbd3c7230fb5327) |
-| **Hydromenta Systems** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-23 ~10:06 PM | [Apply](https://jobright.ai/jobs/info/6b2c7318b9c5ea21ace0d8ca) |
 | **Impulse Space** | Kick-Stage Integration Engineer (All Levels) | Redondo Beach, CA | Entry-level job | 2026-12-23 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a075d7404ccda68b5cb67) |
 | **Rex Moore Electrical & Systems Contractors & Engineers** | Associate Systems Analyst | Sacramento, CA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2c6b40b9c5ea21ace0d697) |
 | **Minuteman Security & Life Safety** | Support Engineer I | Tinley Park, IL | Entry-level job | 2026-12-23 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c37cda09435ffa5771601) |
@@ -418,12 +426,10 @@
 | **CrossCountry Consulting** | Jr. Forward Deployed Software Engineer - (VA) | McLean, VA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4) |
 | **We Energies** | IT Applications Analyst - Developer Job Details / Career finder | Milwaukee, WI | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b1082ef0e58d1ef57a43776) |
 | **Cintas** | IT Intern - SCM | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6afba7b0be8589f0b74c007a) |
-| ↳ | IT Intern - SAP OTC | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6afba755b2e06df257976700) |
 | ↳ | IT Intern - SAP FICO | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6afba7a2c2bd7db01b883b0b) |
 | ↳ | IT Intern - SAP FICO Job Details / Cintas | Mason, OH | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6b05528d42f2a3d16e7bfd2f) |
 | **Analog Devices** | Associate System Integration Engineer | Durham, NC | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a8729704afae74a08346edf) |
 | **Palantir** | Support Engineer | Miami, FL | Entry-level job | 2026-12-08 11:36 AM | [Apply](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) |
-| **Baptist Health** | Associate Support Engineer, Technology and Digital, FT, 09:30A-6P (Key, FL ) | Marathon, FL | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6afb424a7f9ead6668ea01c1) |
 | **Micron Technology** | New College Grad - Fab Support Engineer | Manassas, VA | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6b1701760e5f00f17d06a2da) |
 | **Tucson Electric Power** | Student Intern, IT Energy Systems | Tucson, AZ | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6afb253c7f9ead6668e9ea26) |
 | **McLane Company, Inc.** | IT&D Intern I (Summer 2027) | Temple, TX | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6b17c80ab9f85466568f7a44) |
@@ -720,7 +726,6 @@
 | **Morgan Properties** | Information Technology - Intern | Conshohocken, PA | Internship | 2026-11-16 ~7:28 PM | [Apply](https://jobright.ai/jobs/info/6afb4020484fef921e0495f7) |
 | **PartnerOne** | Junior Support Engineer | Riverside, CA | Entry-level job | 2026-11-16 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6af22e3e1aaffa49f7382602) |
 | **CrossCountry Consulting** | Junior Forward Deployed Software Engineer | McLean, VA | Entry-level job | 2026-11-16 6:32 PM | [Apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply) |
-| **Valence Surface Technologies** | ERP/Business Systems Intern | Tempe, AZ | Internship | 2026-11-16 ~6:16 PM | [Apply](https://jobright.ai/jobs/info/6afb6ccdbe8589f0b74bda44) |
 | **Princess Cruises** | Intern, Corporate IT Sourcing | Miami, FL | Internship | 2026-11-16 ~6:16 PM | [Apply](https://jobright.ai/jobs/info/6afb790bc2bd7db01b881e9a) |
 | **CrossCountry Consulting** | Jr. Forward Deployed Software Engineer - (GA) | Georgia | Entry-level job | 2026-11-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6afb5e13484fef921e04ada3) |
 | ↳ | Jr. Forward Deployed Software Engineer - (PA) | Philadelphia, PA | Entry-level job | 2026-11-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6afb5dfb04af1c9f075c724d) |

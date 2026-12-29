@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-579 postings from the last 90 days, newest first. Updated 2026-12-29.
+578 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Qube Research & Technologies** | Data Center Operations Engineer | New York, NY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a395d746484fb75f2b30e9b) |
 | **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tulsa, OK | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6af43958942df8dece52c4c4) |
 | **Integra** | Intern - Operations Engineering | Akron, OH | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dde4a1c613142a3bc69d) |
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
@@ -109,7 +110,6 @@
 | **The Aerospace Corporation** | 2027 Trajectory Optimization Engineer | El Segundo, CA | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b22b826d650a1260a425f55) |
 | **Regeneron** | Quality Controls Operations Specialist (Overnights) | Rensselaer, NY | Entry-level job | 2026-12-16 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b0fba354b9d4901f11d65b4) |
 | **Virco** | Mfg Operations Intern-PT - 1st shift | Conway, AR | Internship | 2026-12-16 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b229eedd650a1260a4252bd) |
-| **CareSource** | AI Healthcare Operations Intern | Remote in USA | Internship | 2026-12-16 10:54 AM | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | **Precision Castparts** | Operations Co-Op Intern | Garden Grove, CA | Internship | 2026-12-16 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b1a84dd33da2cbc90ec1789) |
 | **Draper** | Simulation Engineering Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6b060c83dbad4c4bd2503c87) |
 | **Enviva** | Engineering and Operations Internship | Cottondale, FL | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a91e4a89864261ccd29f7a9) |
@@ -468,7 +468,6 @@
 | **VertoTech** | Launch Fluids and Operations Engineer Intern | Miami, FL | Internship | 2026-10-20 ~5:54 AM | [Apply](https://jobright.ai/jobs/info/6ad718e567bec1d0d9c738d6) |
 | **ENGIE North America Inc.** | Asset Optimization Intern | Houston, TX | Internship | 2026-10-19 ~10:48 PM | [Apply](https://jobright.ai/jobs/info/6ad6b742950ef68d5183c664) |
 | **JB Mobility** | Operations Engineer - Korean-English Bilingual | Costa Mesa, CA | Entry-level job | 2026-10-19 ~10:40 PM | [Apply](https://jobright.ai/jobs/info/6ad6c043e4b94611ab8418e6) |
-| **Qube Research & Technologies** | Data Center Operations Engineer | New York, NY | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a395d746484fb75f2b30e9b) |
 | **Government Tactical Solutions, LLC** | Operations Engineer | Monrovia, CA | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aad9cd36956574eac8b6bc3) |
 | **Trinity Solar** | Field Operations Specialist – Roofing & Solar | Wall, NJ | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad6314b52aa6152bb69263b) |
 | **Tech World Networking** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-19 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6ad6036fe4b94611ab83a60e) |

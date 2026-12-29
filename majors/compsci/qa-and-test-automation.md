@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-422 postings from the last 90 days, newest first. Updated 2026-12-29.
+424 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
+| **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
+| **StructaLink Group** | Firmware & Software Test Intern | Mequon, WI | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a1cecf95b79b8de62e1a) |
+| **My-Take** | QA Support Engineer | Westborough, MA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b33a1a129124bfbce9ba88a) |
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563) |
 | **Lagunitas Brewing Company** | QA Analyst | Petaluma, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333c7376ff64cd1eb53a16) |
 | **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
@@ -83,7 +87,6 @@
 | **The Goddard School** | Quality Assurance (QA) Monitor | Alexandria, VA, US | Entry-level job | 2026-12-15 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a1c9646c2a87d6cd3e08524) |
 | ↳ | Quality Assurance (QA) Monitor | Alexandria, VA | Entry-level job | 2026-12-15 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a5dc0d7686b4755d1e1ef32) |
 | **Onterris** | Environmental QA Associate I - Laboratories | Durham, NC | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b21bfd53313803f20580a8b) |
-| **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-14 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
 | **C&S Wholesale Grocers** | IC/QA Warehouse Auditor | Brattleboro, VT | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b2180a57f1a1669054d00c0) |
 | **Red River Commodities Inc** | QA Tech | Fargo, ND | Entry-level job | 2026-12-13 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f190fbfbd3c7230fb65c4) |
 | **StructaLink Group** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1d4bb249b4975ff6be0a21) |
@@ -125,7 +128,6 @@
 | **Vortexion Labs** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-08 ~12:18 PM | [Apply](https://jobright.ai/jobs/info/6b181b9b37079c74d558a28a) |
 | **Tata Consultancy Services** | Python Test Automation Engineer (SDET) | Cupertino, CA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b1824a9d3076a5cf9a9fc18) |
 | ↳ | Audio Test Automation Engineer | Cupertino, CA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b18211037079c74d558a4b8) |
-| **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
 | **The Berg Group** | QA/QC | Wytheville, VA | Entry-level job | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1739c6846376c5e53c9d5e) |
 | **RAVE Aerospace** | Intern - Software Engineering (Test Automation) | Laramie, WY | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b17252ebacfefb9f725cdd4) |
 | **Marketeq Digital Solutions** | Software Quality Assurance Internship ( U.S.A Only ) | United States | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b171385846376c5e53c7f1b) |

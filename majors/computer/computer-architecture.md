@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-36 postings from the last 90 days, newest first. Updated 2026-12-29.
+37 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GlobalFoundries** | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Internship | 2026-12-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) |
 | **NVIDIA** | NVIDIA 2027 Internships: Deep Learning Computer Architecture | Santa Clara, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aff740fc1c02a9acd80c061) |
 | ↳ | NVIDIA 2027 Internships: Computer Architecture | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a622c2b1d2eebe13576) |
 | **IBM** | Microarchitecture / Software Intern 2027 - AI Accelerators Research | Yorktown Heights, NY | Research | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6aea6473897466e69e31ea4d) |

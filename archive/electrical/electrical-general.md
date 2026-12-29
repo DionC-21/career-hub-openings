@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Electrical Engineering Intern - Summer 2027 | Cary, NC | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b00748fd1fe3bc162e3bb1c) |
+| **Mott MacDonald** | Electrical Engineering Internship - 2027 Job Details / Mott MacDonald | Austin, TX | Internship | 2026-11-20 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ae0dab45a5afc94bd2c8112) |
 | **Morrison-Maierle** | Electrical Engineer Internship | Bend, OR | Internship | 2026-11-20 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6abaa723ee0b348be729ab5d) |
 | **Honeywell Technologies** | Electrical Engineering - Summer 2027 Intern (US Person Required) | United States | Internship | 2026-11-20 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6a8dfbd8cc0cf27068526721) |
 | **Sargent & Lundy** | Electrical Drafter 2 - Nuclear Power | Wilmington, DE | Entry-level job | 2026-11-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a84f827d34f700f87fbba7c) |
@@ -1487,7 +1489,6 @@
 | ↳ | Summer 2027 - Electrical Engineering Intern - Austin, TX | Austin, TX | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acee39e680c80c8753beed9) |
 | ↳ | Summer 2027 - Electrical Engineering Intern - Lehigh Valley, PA | Coopersburg, PA | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acee39b4f3229123da3e500) |
 | **Electronic Theatre Controls** | Electrical Engineer Intern | Middleton, WI | Internship | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6a973476f5337b2cf73209b7) |
-| **Ditch Witch** | Electrical Design Engineer - Ditch Witch | Perry, OK | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad01ca7c9f40bec907ffd1b) |
 | **Cash Construction Company, Inc., a MasTec Company** | Project Field Engineer (Electrical) | Wellsville, Kansas | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad5ef6254bbabbab06f29af) |
 | **American Civil Constructors West Coast LLC,  a MasTec Company** | Project Field Engineer (Electrical) | Wellsville, Kansas | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad5efeb67bec1d0d9c695fb) |
 | **Blue Ventis** | Continuous Improvement Engineer Mechanical & Electrical | Arkansas | Entry-level job | 2026-10-12 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6acd8cada56e5406e57c1b2a) |
@@ -3005,4 +3006,3 @@
 | **Primera Engineers** | Electrical Engineering Intern | Chadds Ford, PA | Internship | 2026-08-11 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a7b615dbc05d77f2bdde8f9) |
 | **University of Rochester** | Electrical Engineer I | Rochester, NY | Entry-level job | 2026-08-11 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a7b2206ecf5194164fbc1c6) |
 | **GRAEF** | Electrical Engineer T1-Internship | Milwaukee, WI | Internship | 2026-08-11 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a7b6404b933773d16be6f06) |
-| **BAE Systems, Inc.** | FAST Labs Electrical Engineer I | Merrimack, NH | Entry-level job | 2026-08-11 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a7b55c5ecf5194164fbd58f) |

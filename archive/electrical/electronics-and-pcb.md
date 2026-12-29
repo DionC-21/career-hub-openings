@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-361 postings from 90 to 180 days ago. Many of these have closed.
+360 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -364,6 +364,5 @@
 | **Advanced Energy** | PCB Design Engineer I | Eden Prairie, MN, US | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46d04a3dbab558e29a8bff) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
 | **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
-| **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
-| **TSMC** | Summer/ Fall 2026 - Circuit Design Research Intern(7339) Job Details / TSMC | San Jose, CA, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46285007627158752a094d) |
+| **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
 | **Amazon** | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |

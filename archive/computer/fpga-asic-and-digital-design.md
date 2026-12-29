@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-414 postings from 90 to 180 days ago. Many of these have closed.
+412 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -416,7 +416,5 @@
 | ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |
 | ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
 | ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
-| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
-| **Siemens Digital Industries Software** | Strategic Student Program: Functional Verification (FV) Applications Engineering (Fall 2026; GSCS) | Boston, MA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a46700a3dbab558e29a7118) |
-| **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |
-| **Intel** | SOC AI Power and Performance Validation Undergrad Intern | Folsom, California | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462a5e07627158752a0aa5) |
+| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
+| **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |

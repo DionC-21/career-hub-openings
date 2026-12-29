@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,198 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,196 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pieper Automation** | Automation Engineering Intern | New Berlin, WI | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ae5408bfb2cd420ace5dc72) |
 | **GenScript** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a8c95a3581f2d7bfdfe4950) |
 | **HealthFitness** | Process Innovation & Automation Intern | Lake Forest, IL | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201) |
 | **Tolunay-Wong Engineers, Inc.** | Instrumentation and Deep Foundation Testing Field Engineer | Houston, TX | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b332f578e18639b54389262) |
@@ -136,7 +137,6 @@
 | **ProMach** | Controls Engineer -Summer Intern | Bay Shore, NY | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b2973f814df4cb6e63d1316) |
 | **Enterprise Automation, A Tetra Tech Company** | Controls Engineer (West Sacramento, CA) - March 29, 2027 | West Sacramento, CA | Entry-level job | 2026-12-21 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b29c97db389ac6326ad0597) |
 | **Intralox** | Controls Engineers- entry level | Baltimore, MD | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b29c6208adab3bec5618a59) |
-| **Riddell** | AI and Automation Intern | Irving, TX | Internship | 2026-12-21 7:06 PM | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | **Enterprise Automation, A Tetra Tech Company** | Controls Engineer (Bothell, WA) - Jan 2027 | Irvine, CA | Entry-level job | 2026-12-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b29755a14df4cb6e63d13df) |
 | **General Motors** | 2027 Summer Intern - Manufacturing Controls Engineer | Arlington, TX | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6b2966a4b389ac6326accd33) |
 | **CTS Corporation** | Intern, Automation Engineering | Bolingbrook, IL | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6b295912095adb9185290a91) |
@@ -453,7 +453,6 @@
 | ↳ | Automation Engineering Intern | Wrightstown, WI | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6abb189c3db4ca81fc7c68fb) |
 | **Lennox** | MES & Industrial Automation Intern | Richardson, TX | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b120c2fceef8eadd2d72977) |
 | **Pieper Automation** | Automation Engineering Intern | Wrightstown, WI | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6a5dc14663a8f619507d08e0) |
-| ↳ | Automation Engineering Intern | New Berlin, WI | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6aad8a116956574eac8b652e) |
 | **Greenheck Group** | Automation Engineer Co-op | Schofield, WI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b177eaed3076a5cf9a9ca25) |
 | **Constellation** | Engineer, Electrical I&C | Malta, Illinois | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179669d3076a5cf9a9d06e) |
 | ↳ | Automation & Controls Engineer | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179688846376c5e53cc15c) |
@@ -543,7 +542,6 @@
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - Early Career | Littleton, CO | Entry-level job | 2026-12-01 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b0e30669239b387cae186fd) |
 | **Worley** | Instrumentation and Controls Undergraduate Intern | Monrovia, CA | Internship | 2026-12-01 ~4:30 PM | [Apply](https://jobright.ai/jobs/info/6b0dde7c4ecd54c2a7ecba33) |
 | **Anton Paar USA** | Application Engineer Analytical Instrumentation | Vernon Hills, IL | Entry-level job | 2026-12-01 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6abaec053db4ca81fc7c5462) |
-| **Stock Yards Bank & Trust** | Enterprise Automation Engineer 1 | Louisville, KY | Entry-level job | 2026-12-01 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393) |
 | **Scanlan International, Inc.** | Instrumentation Artisan - Level I | St. Paul, MN | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ac697390e027c0f3b3b3517) |
 | **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027) | Maumee, OH | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a958a743843db015990596f) |
 | **NCR Atleos** | Robotics & Automation Intern | Dundee, UK | Internship | 2026-12-01 | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) |

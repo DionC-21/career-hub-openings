@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-185 postings from the last 90 days, newest first. Updated 2026-12-29.
+186 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **InterDigital, Inc.** | Ph.D. Intern, 6G RAN Research | Melville, NY | Research | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b2975218c05d77f41271992) |
 | **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |

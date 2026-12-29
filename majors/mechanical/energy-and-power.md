@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
 | **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **GE Vernova** | GE Vernova Nuclear LOCA & Containment Engineer | Wilmington, NC | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aeb697d65311d97105b850d) |
@@ -65,7 +66,6 @@
 | **We Energies** | Power Generation Engineer - RICE | Kronenwetter, WI | Entry-level job | 2026-12-02 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b10835a0e58d1ef57a437fb) |
 | **Naval Nuclear Laboratory (FMP)** | Entry Level Nuclear Engineer and Physicist | Niskayuna, NY | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b10851c4594df9bdec1eb8e) |
 | **Constellation** | Steam Turbine Engineer | Pasadena, TX | Entry-level job | 2026-12-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b0f1b469494bbeafd9b0881) |
-| **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Internship | 2026-11-30 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
 | **Westinghouse Electric Company** | Summer Intern - Nuclear Engineering | Rock Hill, SC | Internship | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6af822f334e2d29dcb7532d6) |
 | **Zachry Group** | Nuclear Engineer I Electrical - Internship | Stonington, CT | Internship | 2026-11-24 ~12:11 PM | [Apply](https://jobright.ai/jobs/info/6a5bef9ac8e3a473cb8b12bc) |
 | **Westinghouse Electric Company** | Summer Intern - Nuclear Safety Engineer Job Details / Westinghouse Electric Company, LLC | Burr Ridge, IL | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6af54816cd7be4db20d8bc15) |

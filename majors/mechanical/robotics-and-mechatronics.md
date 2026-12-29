@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
+| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
@@ -148,8 +150,6 @@
 | **GM Financial** | Robotic Process Automation Intern | Irving, TX | Internship | 2026-12-07 6:02 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | **Komatsu** | Robotics Intern | Warrendale, Pennsylvania | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e20aa0ce988b34cf7a26) |
 | **Nabors Industries** | Intern - Robotics/Mechatronics Engineering (Canrig) | Houston, TX | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dc729f42096f7bd8f86f) |
-| **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
-| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-07 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Heaven Robotics** | AI & Robotics Research Intern (Spring 2027) | Los Angeles, CA | Research | 2026-12-06 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6b15f66d6bbb371406ba76d7) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | North Reading, Massachusetts, USA | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/69f100ebecbc8c2f73203020) |
 | **Whelix** | Robotics Engineering Intern (Summer 2027) | Boston, MA | Internship | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1631f91b008128d0cd0141) |

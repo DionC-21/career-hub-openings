@@ -63,5 +63,5 @@
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, California | Entry-level job | 2026-07-08 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a32fe9a649fdf16292f0289) |
 | **Woolpert** | Transportation Structures Engineer in Training I (EIT) | Harrisburg, PA | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a303e35afabbe533fb89f46) |
 | **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
-| **Hermeus** | Structures Engineering Intern - Fall 2026 | Los Angeles, CA | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a28fc43fd37e62bb47ac416) |
-| **CB&I** | Assoc Plate Structures Designer | Plainfield, IL | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a294b770c4972328e7e29d8) |
+| **Hermeus** | Structures Engineering Intern - Fall 2026 | Los Angeles, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a28fc43fd37e62bb47ac416) |
+| **CB&I** | Assoc Plate Structures Designer | Plainfield, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a294b770c4972328e7e29d8) |

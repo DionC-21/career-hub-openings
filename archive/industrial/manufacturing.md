@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pivotal** | Internship, Manufacturing Engineering (Summer 2027) | Palo Alto, CA | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6af25bd01aaffa49f7384201) |
 | **ITW** | Manufacturing Engineer Intern - Summer 2027 | Fairmont, MN | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04c67d13646880439e56bc) |
 | **Crane Company** | Manufacturing Engineering Intern- Summer 2027 | Fort Walton Beach, FL | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6b04bec57fd2e33bde096e3f) |
 | **Audubon Companies** | Process Engineering Intern | Houston, TX | Internship | 2026-11-23 ~9:10 PM | [Apply](https://jobright.ai/jobs/info/6ae91a126c51033758f46410) |
@@ -731,7 +732,6 @@
 | **BWXT** | Manufacturing Engineer 1 - Night Shift Job Details / BWXT | Mount Vernon, IN | Entry-level job | 2026-11-02 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae88a2377c09cb3bd4bbc1d) |
 | ↳ | Mechanical Tooling Engineer 1 Job Details / BWXT | Mount Vernon, IN | Entry-level job | 2026-11-02 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae88a22061d6d7ff3d7ad25) |
 | ↳ | Process Engineer - TRISO Fuels (ENG 1) Job Details / BWXT | Lynchburg, VA | Entry-level job | 2026-11-02 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae88a20fb2cd420ace66827) |
-| **Butterball** | 2027 Summer Food Production Intern | Raeford, NC | Internship | 2026-11-02 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa9d7be6d0edc2d91b0beff) |
 | **SLAS (Society for Laboratory Automation and Screening)** | Manufacturing Automation Engineer I | Scarborough, Maine | Entry-level job | 2026-11-02 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ae87b276c51033758f404a2) |
 | **Knorr-Bremse Lisieux – Systèmes pour Véhicules Utilitaires** | Intern, Manufacturing Engineering Job Details / Knorr-Bremse | Grain Valley, MO | Internship | 2026-11-02 ~5:54 AM | [Apply](https://jobright.ai/jobs/info/6ae84ec7fb2cd420ace65943) |
 | ↳ | Intern, Process Engineering Job Details / Knorr-Bremse | Riverside, Missouri | Internship | 2026-11-02 ~5:54 AM | [Apply](https://jobright.ai/jobs/info/6ae84eafa2a252e2194263c2) |

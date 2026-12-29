@@ -6,13 +6,14 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
+| **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
+| ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
 | **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
 | ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Environmental & Occupational Health | Jersey City, NJ | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32dd6d253dbcd7bb02bfbe) |
 | **HF Sinclair** | Intern Environmental | Petrolia, Pennsylvania | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afef498b88323bd981ba7d8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
-| **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
-| ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
 | **GHD** | Environmental Risk Assessor Intern | Syracuse, NY | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aa421d48275e3a21175f131) |
 | **ERM** | Consulting Associate, Environmental Engineer | Walnut Creek, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ada24483a69033df2255e8e) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3) |
@@ -286,7 +287,6 @@
 | **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Indiana Harbor, Indiana | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6aa500f442411952ff9a66cf) |
 | **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
-| **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
 | **SCS Engineers** | Entry-level Civil or Environmental Engineer | Midlothian, VA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6aea122b1ba298c77776f165) |
 | **Grain & Protein Technologies** | Intern, Environmental | Assumption, IL | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b16d0249f42096f7bd8f117) |
 | **Nestlé** | 2027 Safety, Health & Environmental Intern | Marysville, OH | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb663982f0ac077443943f) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
 | **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
 | **SpaceX** | Materials Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3300e72b2cc6cccfe7f370) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
@@ -131,7 +132,6 @@
 | **Orvanta** | Materials Engineer Intern | El Segundo, CA | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b17e89ff28a70c90949437a) |
 | **Powders On Demand** | Materials And Process Engineer | Webster, MA | Entry-level job | 2026-12-07 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b17708bde7588c096cb2dee) |
 | **Intuitive Machines** | Intern, Composites Manufacturing Engineering | Mountain View, CA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173ee0b9f85466568f4df9) |
-| **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
 | **EJ** | Metallurgical Engineering Intern | Ardmore, OK | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6af208b462fb9f5fcd892fde) |
 | **Copeland** | Materials, Metallurgy, Chemistry & Polymer Engineering Internship Program (Spring & Summer 2027) | Sidney, OH | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6afaf78f04af1c9f075c2f7a) |
 | **CTL Aerospace, Inc** | Composite Manufacturing Engineer - Internship | Cincinnati, OH | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b16c6dd1b008128d0cd266c) |

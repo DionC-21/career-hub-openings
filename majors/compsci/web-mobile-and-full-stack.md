@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BNY** | Associate, Full-Stack Engineer | New York, NY | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b33c0e1266ae79a6dd807db) |
+| **iCapital** | Python Engineer and Developer - Associate | Stamford, CT | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a88c600d34f700f87fca7d2) |
 | **Venmo** | Software Engineer - Android | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727) |
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1) |
 | **BAE Systems** | Web Developer | Maple Grove, MN | Entry-level job | 2026-12-28 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6b0e20fa3b4fc075c775cf1a) |
@@ -104,7 +106,6 @@
 | **Netrolynx AI** | Backend Developer - Intern | United States | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2afa1d2c400b47be4a4b79) |
 | **Alphabet Inc.** | 2027 Intern, Software Engineering (Backend) | New York, NY | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2af29d0ca95bbbff87ed30) |
 | **Virtu Financial** | Software Engineer - Desktop Frontend Developer (C#) | New York, NY | Entry-level job | 2026-12-22 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ae42e0f76006e96e0d891) |
-| **BNY** | Associate, Full-Stack Engineer | New York, NY | Entry-level job | 2026-12-22 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2) |
 | **Punch Through** | Mobile Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aa5920ca95bbbff87c27b) |
 | **Oxy** | Full-Stack Software Engineer (University Relations) | Houston, TX | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b0df620c5b0bc4826240463) |
 | **Millennial Software** | Junior-Mid Full Stack Developer, TS/SCI with CI Poly - $95K-$180K + 15% 401k | Chantilly, VA | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a58d98e63a8f619507beb38) |
@@ -287,7 +288,6 @@
 | ↳ | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b1870b4a54f2b9c74e6795c) |
 | **Qualcomm** | #Engineer, Full-Stack Platform Development | San Diego, CA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b1763b5d3076a5cf9a9c1a3) |
 | **Verkada** | Backend Engineer - Connectivity | San Mateo, CA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6afb687a317abe715a26455f) |
-| **iCapital** | Python Engineer and Developer - Associate | Stamford, CT | Entry-level job | 2026-12-08 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a88c600d34f700f87fca7d2) |
 | **University of Nevada, Reno** | Junior Web Developer Intern - Student Worker | Reno, NV | Internship | 2026-12-08 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
 | **Philo Homes** | Full-Stack Engineer Intern | United States | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b17751837079c74d55872e7) |
 | **Orabase Solutions** | Consultant Web Developer | McKinney, TX | Entry-level job | 2026-12-07 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b176b99846376c5e53cb539) |

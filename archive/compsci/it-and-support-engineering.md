@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,029 postings from 90 to 180 days ago. Many of these have closed.
+1,028 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1029,9 +1029,8 @@
 | **Palantir Technologies** | Forward Deployed Software Engineer - Warp Speed | New York, NY | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a3f4cc6ce7cce40b3423624) |
 | **Kwik Trip, Inc.** | SAP Business Integrations Support Analyst | La Crosse, WI, US, 54603 | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a0ce778a235d749afa91ca5) |
 | **IQVIA** | Site Support Engineer 1 | Marietta, Georgia of America | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a467c69c2d11a6a4666f37c) |
-| **Skydio** | Product Support Engineer | San Mateo, California | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/69d681ef366bb95ba554cfe4) |
-| **Boeing** | Associate Business and Systems Analyst | USA - Seattle, WA, US | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a4663398204a812e98c838c) |
-| **A. O. Smith Corporation** | IT Intern, Digital Customer Experience Job Details / A. O. Smith Corporation | Nashville, TN, US, 37228 | Internship | 2026-07-02 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6a465d74971cd25b06f8dd0b) |
 | **Trane Technologies** | Product Support Engineer | Columbia, South Carolina, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3b8f1dd261407de97faca0) |
-| **Prime Therapeutics** | Rebates IT Software Engineer Assoc | Home, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4614f93dbab558e29a37e2) |
+| **Skydio** | Product Support Engineer | San Mateo, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d681ef366bb95ba554cfe4) |
 | **IDEXX** | Junior SAP SD Functional Analyst | Boston, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f24d69f154d768fbaa65c6) |
+| **Boeing** | Associate Business and Systems Analyst | USA - Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4663398204a812e98c838c) |
+| **A. O. Smith Corporation** | IT Intern, Digital Customer Experience Job Details / A. O. Smith Corporation | Nashville, TN, US, 37228 | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465d74971cd25b06f8dd0b) |

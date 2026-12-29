@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zotec Partners** | Information Security Intern - Summer 2027 | Carmel, IN | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33c1d58c97ce6de29763b4) |
+| **Proterra** | Cybersecurity Intern | Greer, SC | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b16c7261b008128d0cd267f) |
+| **Performance Contracting, Inc. (PCI)** | IT Security Intern | Lenexa, KS | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6afb9351c96cba79575c0740) |
+| **ModMed** | Security Operations Intern-1 | Boca Raton, FL | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b16f24cb9f85466568f123a) |
 | **Mach Industries** | Security Engineer | Huntington Beach, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afa00309501ee962015f943) |
 | **Bending Spoons** | Security engineer, US | Atlanta, GA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6ae29a261f9d9308370b34ab) |
 | **AMH** | IT Security Intern | Las Vegas, NV | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32f218253dbcd7bb02c660) |
@@ -418,7 +422,6 @@
 | **Calif** | Security Engineer, Penetration Testing | United States | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6adec80e5dc7953215a3c24b) |
 | **SAIC** | Security Analyst | Arlington, VA | Entry-level job | 2026-12-08 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b17450cb9f85466568f50ea) |
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op | Jackson, MS | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
-| **Performance Contracting, Inc. (PCI)** | IT Security Intern | Lenexa, KS | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6afb9351c96cba79575c0740) |
 | **RTX** | Embedded Cybersecurity Researcher - Onsite | Cedar Rapids, IA | Research | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afbdc001c71d952627ef222) |
 | **Sigma Defense Systems LLC** | 1807 - Cybersecurity Apprentice | Patuxent, MD | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a01a28efeb8502719b604) |
 | **OCLC** | Security Engineer Intern | Dublin, OH | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6b1741f4de7588c096cb1a07) |
@@ -432,10 +435,8 @@
 | **Schneider Electric** | Summer 2027 Security Analyst Co-Op | Andover, Massachusetts | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b17155bbacfefb9f725c208) |
 | **Children's National Hospital** | Cybersecurity Intern | Silver Spring, MD | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b16e0ade00bdd2555939081) |
 | **Rubrik** | Information Security Engineer | Palo Alto, CA | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6af204c162fb9f5fcd892d70) |
-| **ModMed** | Security Operations Intern-1 | Boca Raton, FL | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f24cb9f85466568f123a) |
 | **Heartflow** | Information Security Analyst Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16ddfb6bbb371406baaf2f) |
 | **MUFG** | Threat Detection & Response Tier 1 Analyst - AZ | Tempe, AZ | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6b0f34c8e67c242f7793f93c) |
-| **Proterra** | Cybersecurity Intern | Greer, SC | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b16c7261b008128d0cd267f) |
 | **BMW Group** | IT Security Intern (Summer 2027) | Greenville, SC | Internship | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6b1697ab1b008128d0cd18d5) |
 | **Tencent** | Cyber Security Engineer Intern | Palo Alto, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6aa8ab296d0edc2d91b06d71) |
 | **TD SYNNEX North America** | IT Security Analyst | Reston, VA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17235ebacfefb9f725cc28) |
@@ -1505,4 +1506,3 @@
 | **Grant Thornton (US)** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd57a84ac55253f5d5ce39) |
 | **CACI International Inc** | Junior Cyber Software Engineer | Aberdeen, MD | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a3dd2a93d5a97eb9a80) |
 | **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |
-| **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section East / Livonia CCU | Livonia, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd397c372c01f6cd71eff6) |

@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
+| **SPX Technologies** | Intern, Hardware / Systems Engineer | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b119c5d2334ce8f253bf60b) |
 | **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
 | **General Atomics** | PC Board Designer 1 | United States | Entry-level job | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240640) |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
@@ -305,7 +307,6 @@
 | **Austin Sensing Company** | Printed Circuit Board (PCB) Engineering Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1712e10e5f00f17d06ad1c) |
 | **Lockheed Martin** | Hardware Engineering Intern | Uniondale, NY | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f46fbacfefb9f725a9a7) |
 | **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
-| **SPX Technologies** | Intern, Hardware / Systems Engineer | Fremont, CA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b119c5d2334ce8f253bf60b) |
 | **Analog Devices** | PCB Design Co-op | Chelmsford, MA; Elizabeth, NJ | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | **United Launch Alliance (ULA)** | Electronics Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1a859f33da2cbc90ec17c5) |
 | **MechSpire** | Electronic Engineer Intern | El Segundo, CA | Internship | 2026-12-05 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b143611de6c72603b514753) |
@@ -400,7 +401,6 @@
 | **Meta** | Hardware Engineer Intern, Camera & Sensing Architecture | Sunnyvale, CA | Internship | 2026-11-27 ~7:54 AM | [Apply](https://jobright.ai/jobs/info/6acfa84f78d51ae69ce07464) |
 | **IMC Trading** | Hardware Machine Learning PhD Research Internship | Chicago, IL | Research | 2026-11-27 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6ab444140e0ae54eeea4796c) |
 | **PQShield** | Hardware Engineer Intern - Placement Year | Oxford, UK | Internship | 2026-11-26 1:25 PM | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
-| **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-11-26 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
 | **WD** | Fall 2026 PhD Intern - Hardware Development Engineering | Fremont, CA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a5946003ac7627fe9ffe819) |
 | **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-11-25 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b0781e4953742e82620316b) |
 | **Keysight Technologies** | Hardware Engineering Intern | Santa Rosa, CA | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6aea66c9913589212b1f69e0) |

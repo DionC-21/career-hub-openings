@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-793 postings from the last 90 days, newest first. Updated 2026-12-29.
+790 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -397,7 +397,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Solidigm** | Competitive Intelligence Undergraduate Intern | Rancho Cordova, CA | Internship | 2026-12-01 4:38 PM | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) |
 | **Formlabs** | Business Systems Engineer Intern | Somerville, MA | Internship | 2026-12-01 3:59 PM | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | **Microsoft** | UX Engineer Intern | Redmond, WA | Internship | 2026-12-01 6:01 AM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
-| **Stock Yards Bank & Trust** | Enterprise Automation Engineer 1 | Louisville, KY | Entry-level job | 2026-12-01 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393) |
 | **Wayve** | Intern | Sunnyvale, CA | Internship | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
 | **The Federal Reserve System** | Associate Data and Information Specialist | Atlanta, GA | Entry-level job | 2026-12-01 | [Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1) |
 | **S&P Global** | Summer Intern - Index Design | Dallas, TX | Internship | 2026-12-01 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
@@ -781,7 +780,6 @@ The title of these roles does not name the field, so read the posting before you
 | **The Aerospace Corporation** | Network Systems Graduate Intern | El Segundo, CA | Internship | 2026-10-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Network-Systems-Grad-Intern_R016836) |
 | **Salesforce** | Tableau Research Intern | Palo Alto, CA; Seattle, WA | Research | 2026-10-07 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1) |
 | **Nissan Global** | Systems Engineer Intern - Summer 2027 | Canton, MS | Internship | 2026-10-07 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882) |
-| **Lansing Board of Water & Light** | Geographical Information System Intern | Lansing, MI | Internship | 2026-10-07 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) |
 | **JP Morgan Chase** | Consumer & Community Banking Internship - Risk Modeling Associate Program | Palo Alto, CA; Plano, TX; Jersey City, NJ; Columbus, OH; Wilmington, DE | Internship | 2026-10-06 6:10 PM | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061) |
 | **Axos Bank** | Data Intern | Omaha, NE | Internship | 2026-10-06 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642) |
 | **Noblis** | Data Quality Assurance Analyst | McLean, VA | Entry-level job | 2026-10-05 6:25 PM | [Apply](https://careers.noblis.org/jobs/27961?icims=1) |
@@ -797,7 +795,6 @@ The title of these roles does not name the field, so read the posting before you
 | **GHD** | Graduate Data Consultant | London, UK | Entry-level job | 2026-10-02 6:11 PM | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28880) |
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | Internship | 2026-10-02 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) |
 | **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
-| **Liberty Global** | Technology Graduate | Leeds, UK | Entry-level job | 2026-10-01 | [Apply](https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Careers/job/Leeds/Technology-Graduate_REQ_00038717-2) |
 | **Microsoft** | Research Intern - Quantum Algorithms | Redmond, WA | Research | 2026-09-30 9:09 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557021663) |
 | **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL; NYC | Entry-level job | 2026-09-30 4:36 PM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
 | **NVIDIA** | PhD Research Intern - Programming Systems | Santa Clara, CA | Research | 2026-09-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |

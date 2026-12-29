@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Avynera Studios** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33becf8a2fac6e2201af3e) |
 | **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32db394eb7c84abddb2e49) |
 | **Applied Engineering, Inc.** | Mechanical Test Engineer | Fargo, ND | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b32821176ff64cd1eb4cb4f) |
 | **RTX** | Avionics Test Engineering -Systems Engineer Intern (Onsite) | Cedar Rapids, Iowa | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ac1a7cd0e027c0f3b3a2fb8) |
@@ -71,7 +72,6 @@
 | ↳ | Reliability Engineering Intern | West Bend, WI | Internship | 2026-12-13 ~2:48 PM | [Apply](https://jobright.ai/jobs/info/6ab2ffec326574570a0045fd) |
 | ↳ | Reliability Engineer Intern | Stephenville, TX | Internship | 2026-12-13 ~2:48 PM | [Apply](https://jobright.ai/jobs/info/6abc4b82b23c6fb2b81a621d) |
 | **Horizon Lane** | Reliability Engineering Intern | Andover, MA | Internship | 2026-12-13 ~2:48 PM | [Apply](https://jobright.ai/jobs/info/6b1ee232be37db81c2bcb7ec) |
-| **Avynera Studios** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b1d4f225ce7b69084d9fb7f) |
 | **Ahlstrom** | Reliability Engineer Co-op, Fall 2027 | Stevens Point, WI | Internship | 2026-12-12 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6a90d8e87c32860d14cfba42) |
 | **RTX** | Test Engineering Analysis Engineer I (Onsite) | East Hartford, CT | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6aab01eb4be87a72913a2b1f) |
 | **Vexra Engineering** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1c4e959ce4f699bf9cc0) |

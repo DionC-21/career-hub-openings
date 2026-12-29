@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-304 postings from the last 90 days, newest first. Updated 2026-12-29.
+307 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Firefly Aerospace** | Internship - Launch Site - Summer 2027 | Vandenberg, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b172390bacfefb9f725ccc8) |
+| ↳ | Internship - Launch Site Development - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c3b0e5f00f17d06b52d) |
+| ↳ | Internship - Mission Operations (Spacecraft) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c5c846376c5e53c8704) |
+| ↳ | Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c58de7588c096cafde8) |
 | **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |
 | ↳ | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
 | **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
@@ -126,7 +130,6 @@
 | **Sovera Corporation** | Mechanical Engineer, Satellite Systems (All Levels) | El Segundo, CA | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afe598ef3e7976cc610deba) |
 | **Varda Space Industries** | Spacecraft Systems Engineer, Flight Safety | El Segundo, CA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6afb9850c5917ce34b5dc89e) |
 | **SpaceX** | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |
-| **Firefly Aerospace** | Internship - Launch Site Development - Summer 2027 | Cedar Park, TX | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b171c3b0e5f00f17d06b52d) |
 | **Relativity Space** | Launch Operations Engineer I - Launch Operations | Cape Canaveral, FL | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6a8779ee680f314a29d39109) |
 | **DS2** | Junior Software Engineer – Special Operations Mission Systems | Niceville, FL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179f1537079c74d5587cfe) |
 | **Boeing** | Satellite Systems Engineer (Associate) | Schriever Air Force Base, Colorado | Entry-level job | 2026-12-05 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b14411705340fd786c52d62) |

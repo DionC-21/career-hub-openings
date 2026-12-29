@@ -729,8 +729,8 @@
 | **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
 | **LaBella Associates** | Transportation Project Engineer | Albany, NY | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/69d62de9cfdc6132f9468faf) |
 | **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
-| **Michael Baker International** | Civil Intern, Surface Transportation | Columbia, SC | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/68bb420b8043103d4f2273ca) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d545c1366bb95ba5543a56) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Hudson, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d55431e63cea7a8b660617) |
+| **Michael Baker International** | Civil Intern, Surface Transportation | Columbia, SC | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/68bb420b8043103d4f2273ca) |
 | **Horrocks** | Engineer-In-Training - Roadway | Reno, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a294e9c1de59e0682a7e6f1) |
 | **GFT** | Entry Level Traffic Designer / Engineer | Baltimore, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a28bc89883c0d3be6543ca0) |

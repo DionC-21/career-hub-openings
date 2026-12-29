@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-947 postings from 90 to 180 days ago. Many of these have closed.
+946 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -950,6 +950,5 @@
 | **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
 | **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
 | **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 ~2:57 PM | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
-| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
-| **Navy Federal Credit Union** | Intern - Year Round (Frontend Application Engineer) | 5510 Heritage Oaks Dr, Pensacola, FL, 32526, US | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4675e40dd56c76cc2f9726) |
-| **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |
+| **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |
+| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |

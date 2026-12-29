@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ASML** | Internship - Electronics Development | Wilton, CT | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b12fe9c1d0a5ca530b3f8b3) |
+| **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
+| **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
 | **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
 | **Murata Americas** | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
@@ -254,12 +257,10 @@
 | **WD** | Hardware Engineer | Colorado Springs, CO | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6af3a81d80020ca3a89783b0) |
 | **Analog Devices** | PCB Design Co-Op (Jan-June) | Chelmsford, Massachusetts | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b176421752291562189dbe6) |
 | **Tektronix** | Hardware Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17520fde7588c096cb2239) |
-| **ASML** | Internship - Electronics Development | Wilton, CT | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b12fe9c1d0a5ca530b3f8b3) |
 | **United Launch Alliance (ULA)** | Electronics Engineer 1 | Centennial, CO | Entry-level job | 2026-12-07 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b171e5ede7588c096caff16) |
 | **Ralliant** | Hardware Engineer Intern | Beaverton, OR | Internship | 2026-12-07 6:14 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) |
 | ↳ | Hardware Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1710b0de7588c096caf44b) |
 | **Austin Sensing Company** | Printed Circuit Board (PCB) Engineering Intern | Austin, TX | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1712e10e5f00f17d06ad1c) |
-| **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-07 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
 | **Lockheed Martin** | Hardware Engineering Intern | Uniondale, NY | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16f46fbacfefb9f725a9a7) |
 | **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b16e2506bbb371406bab43a) |
 | **Analog Devices** | PCB Design Co-op | Chelmsford, MA; Elizabeth, NJ | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
@@ -350,7 +351,6 @@
 | **Qualcomm** | #Digital Hardware Engineer | San Diego, CA | Entry-level job | 2026-11-27 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b007e1c3a9a0230ab027c6f) |
 | **Meta** | Hardware Engineer Intern, Camera & Sensing Architecture | Sunnyvale, CA | Internship | 2026-11-27 ~7:54 AM | [Apply](https://jobright.ai/jobs/info/6acfa84f78d51ae69ce07464) |
 | **PQShield** | Hardware Engineer Intern - Placement Year | Oxford, UK | Internship | 2026-11-26 1:25 PM | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
-| **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-11-26 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
 | **WD** | Fall 2026 PhD Intern - Hardware Development Engineering | Fremont, CA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a5946003ac7627fe9ffe819) |
 | **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-11-25 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b0781e4953742e82620316b) |
 | **Shield** | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX | Internship | 2026-11-25 ~7:14 PM | [Apply](https://jobright.ai/jobs/info/6b0761d9b624dcc57de79b2c) |

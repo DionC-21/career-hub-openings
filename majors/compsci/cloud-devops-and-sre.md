@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IBM** | Infrastructure Specialist-Cloud Application Operations | Brookhaven, GA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b1817f6a9b2dca430aef293) |
 | **TAIRC** | DevOps / Infrastructure Engineer | Indiana | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b3380d2cf95b79b8de62a2f) |
 | **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b176e8037079c74d5587124) |
 | **Oracle** | Software Engineer, Core Infrastructure | Nashville, TN | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b1cbbb275a7562d0085de93) |
@@ -398,8 +399,7 @@
 | **Relativity Space** | Infrastructure Engineer I | Stennis Space Center, MS | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b182d7937079c74d558ac74) |
 | **Hop Aero** | Junior System Administrator | Orange, California | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b18311cf28a70c909496152) |
 | **LinkedIn** | Systems & Infrastructure Engineer Intern, Masters - Summer 2027 (Mountain View, CA) | Mountain View, CA | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afb9092c5917ce34b5dc536) |
-| **IBM** | Infrastructure Specialist-Cloud Application Operations | Brookhaven, GA | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1817f6a9b2dca430aef293) |
-| ↳ | Application Developer-DevOps | Irving, TX | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6b12db81593d8542eff517b1) |
+| **IBM** | Application Developer-DevOps | Irving, TX | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6b12db81593d8542eff517b1) |
 | **Oracle** | System Administrator 1-IT | Kansas City, MO | Entry-level job | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a693dd8b22f1b56a602b718) |
 | **Reyes Beverage Group** | Release Engineer | Rosemont, IL | Entry-level job | 2026-12-08 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6afb8928b2e06df257975699) |
 | **University of Houston** | Storage Systems Administrator | Houston, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a19d94d6c2f815f48a720) |

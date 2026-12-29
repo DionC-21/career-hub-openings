@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-728 postings from the last 90 days, newest first. Updated 2026-12-29.
+729 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
+| **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332) |
+| ↳ | Intern, Embedded Software Engineer Job Details / our team | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b175293b9f85466568f58f3) |
 | **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61) |
 | **Divert** | Asset Performance Engineer | United States | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b20871ae336e7f922a2d8da) |
 | **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5) |
@@ -95,7 +98,6 @@
 | **Tesla** | Embedded Software Engineer Intern | Palo Alto, CA | Internship | 2026-12-21 2:44 PM | [Apply](https://www.tesla.com/careers/search/job/293546) |
 | **Marvell Technology** | Firmware Engineer Intern, BS - Summer 2027 | Santa Clara, CA | Internship | 2026-12-21 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6ace60bd4f3229123da3bb59) |
 | **Motional** | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA; Pittsburgh, PA | Internship | 2026-12-21 11:54 AM | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
-| **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-21 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
 | **Bobcat Company** | Embedded Software Engineer Student Experience - Summer 2027 Job Details / Doosan Corp | Bismarck, ND | Internship | 2026-12-21 ~6:15 AM | [Apply](https://jobright.ai/jobs/info/6af46807cd7be4db20d851e7) |
 | **Twenty-Six Defense** | Embedded Software Engineer Intern | Roanoke, VA | Internship | 2026-12-21 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
 | **Microchip Technology** | Graduate Embedded Software Engineer | Cambridge, UK | Entry-level job | 2026-12-21 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26) |
@@ -254,7 +256,6 @@
 | **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
 | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-07 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, IL | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172bb50e5f00f17d06bebf) |
-| **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332) |
 | **CoreWeave** | Firmware Engineer, FW Testing (FW Horizontal Workstream) | New York, NY / Sunnyvale, CA / Bellevue, WA | Entry-level job | 2026-12-07 6:30 PM | [Apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 | **IBM** | Entry Level H/w Performance Engineer (QE) & Lab Admin | Tucson, AZ | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16f3f2de7588c096cadfab) |
 | **Robert Bosch Venture Capital** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | Internship | 2026-12-07 2:27 PM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165827644) |

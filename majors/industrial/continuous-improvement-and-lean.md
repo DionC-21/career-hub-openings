@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
 | **Forward** | Productivity Engineer | Santa Clara, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b206038e8907145b65b69fb) |
 | **Lincoln Industries** | Operational Excellence Intern | Lincoln, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a4ef241a73c892d4c521) |
 | **Bombardier** | Intern/Co-op (Continuous Improvement) | Red Oak, TX | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af7eab935427cce9bb2acb1) |
@@ -110,7 +111,6 @@
 | **Sara Lee Frozen Bakery** | Engineering/Continuous Improvement Intern (Plant) | Tarboro, NC | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6ae24ddb6679108488c49cd8) |
 | **Vishay Intertechnology, Inc.** | Lean Intern | Yankton, SD | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6afb317704af1c9f075c4f4e) |
 | **Urenco Global** | 2027 UUSA Operational Excellence Intern | Eunice, NM | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17554937079c74d55867bd) |
-| **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
 | **Coastal Elite Pro** | Continuous Improvement Engineering Intern – Manufacturing | Westfield, MA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17541fd3076a5cf9a9bd29) |
 | **KLN Family Brands** | Continuous Improvement Internship | Delano, MN | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b1741d1de7588c096cb19dd) |
 | **Warker LLC** | Continuous Improvement Engineering Intern – Manufacturing | Westfield, MA | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b1370c0de6c72603b5123bc) |

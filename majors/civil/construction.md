@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CoreWeave** | Data Center Construction Project Engineer | Livingston, NJ | Entry-level job | 2026-12-29 11:21 AM | [Apply](https://coreweave.com/careers/job?4739050006&board=coreweave&gh_jid=4739050006) |
+| **Granite Construction** | Construction Engineer Intern | Memphis, TN | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b1749f9de7588c096cb1d22) |
 | **HDR** | Construction Services Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a877cb9680f314a29d391da) |
 | **Ecosystem** | Junior Construction Project Engineer | Davis, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338b6b29124bfbce9ba594) |
 | **Integra** | Summer 2027 Intern - Safety - Construction | Houston, TX | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32fa2ba1c613142a3bce94) |
@@ -664,7 +666,6 @@
 | ↳ | Field Engineer - Civil, Mechanical, and Electrical | Clinton, MS | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1cd9e4f37a0e9d31bf8bd8) |
 | ↳ | Field Engineer - Civil, Mechanical, and Electrical | Deming, NM | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1cd9ee75a7562d0085e2ee) |
 | ↳ | Field Engineer - Civil, Mechanical, and Electrical | Houston, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1cd9f5ca2a1f46a594606c) |
-| **Granite Construction** | Construction Engineer Intern | Memphis, TN | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6b1749f9de7588c096cb1d22) |
 | **ECS Group of Companies** | Construction Materials Internship (Level 1) | Orlando, FL | Internship | 2026-12-07 ~10:30 PM | [Apply](https://jobright.ai/jobs/info/6aa84ef982e82a31997c50d9) |
 | **Colliers Engineering & Design** | Rail Construction Engineer | Albany, NY | Entry-level job | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b174184d3076a5cf9a9b33a) |
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027) | Charleston, SC | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6a8c8e6cd34f700f87fd140c) |
@@ -1505,4 +1506,3 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Construction and Materials Engineering Intern | Ames, IA | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad8f6c639284cd5242820b7) |
 | **Article Student Living** | Construction & Development Intern | Chicago, IL | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad9302f950ef68d5184f055) |
 | **MG2 Design** | Rail Construction Engineer | Buffalo, NY | Entry-level job | 2026-10-21 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ad934fae4b94611ab8542da) |
-| **WW Clyde** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91b1b54bbabbab070ca3a) |

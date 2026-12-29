@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-52 postings from 90 to 180 days ago. Many of these have closed.
+51 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -57,4 +57,3 @@
 | **Starcloud** | Power Electronics Engineer | Redmond, WA | Entry-level job | 2026-07-12 ~8:07 AM | [Apply](https://jobright.ai/jobs/info/6a4226839dd7f954cafe9aa3) |
 | **Triton Systems, Inc.** | Electrical Engineer – Power Electronics, Ocean Products | Chelmsford,MA,US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a463ec1c2d11a6a4666d49a) |
 | **Penn State University** | Battery Systems Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fbf0dd56c76cc2f6459) |
-| **AMETEK** | Electrical Engineer Intern, Power Electronics - Compliance and Validation Testing Job Details / Ametek, Inc. | San Diego, CA, US, 92121 | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462803c2d11a6a4666c89d) |

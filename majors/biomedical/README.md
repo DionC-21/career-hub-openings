@@ -6,7 +6,7 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 470 | 23 | [322](../../archive/biomedical/engineering-role-at-an-industry-employer.md) |
+| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 470 | 24 | [321](../../archive/biomedical/engineering-role-at-an-industry-employer.md) |
 | [Biomedical (general)](biomedical-general.md) | 68 | 11 | [107](../../archive/biomedical/biomedical-general.md) |
 | [Medical devices](medical-devices.md) | 32 | 1 | [26](../../archive/biomedical/medical-devices.md) |
 | [Medical imaging](medical-imaging.md) | 37 | 1 | [16](../../archive/biomedical/medical-imaging.md) |

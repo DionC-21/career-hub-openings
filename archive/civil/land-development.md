@@ -214,4 +214,4 @@
 | **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
 | **Basis Partners** | Entry Level Drainage Engineer / Field Inspector | Colorado Springs, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32d12a910b734910711ea7) |
 | **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |
-| **Kimley-Horn** | Entry-Level Civil Design Technician - Land Development | St. Louis Park, MN, US | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a0e1f35beb4d73cb622f521) |
+| **Kimley-Horn** | Entry-Level Civil Design Technician - Land Development | St. Louis Park, MN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e1f35beb4d73cb622f521) |

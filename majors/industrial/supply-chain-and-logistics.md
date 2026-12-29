@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,025 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,027 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CoreWeave** | Procurement Coordinator | Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA | Entry-level job | 2026-12-29 11:22 AM | [Apply](https://coreweave.com/careers/job?4739044006&board=coreweave&gh_jid=4739044006) |
+| **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
+| ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
+| **Firefly Aerospace** | Internship - Supply Chain - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c39cdbb1ec8fa4abaf6) |
+| **Brilyon Ventures** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b33b4f38a2fac6e2201adcb) |
 | **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ac200b34ac55253f5d6b08d) |
 | ↳ | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
 | **Dameron Hospital Association** | SUPPLY CHAIN DISTRIBUTION TECH (FT) | Stockton, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3303d2a1c613142a3bd0cd) |
@@ -18,8 +23,6 @@
 | **Shriners Children's** | Supply Chain Tech | Spokane, WA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b21bd5c1622c669628fddb2) |
 | **GE Vernova** | GE Vernova Materials Management Internship - Summer 2027 | Greenville, South Carolina | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6af75f9ed0eefb7d11b8bc39) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
-| **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
-| ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
 | **ASSA ABLOY Group** | Rotational Development Program, Engineering, Operations, and Supply Chain | New Haven, CT | Entry-level job | 2026-12-27 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6af7ee90c7349029d7099a42) |
 | **Smith Seckman Reid, Inc.** | Transportation Intern | Nashville, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1bccd0ffb3d4fea6b6be5) |
 | ↳ | Transportation Intern | Memphis, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1c057500b01124c77ec18) |
@@ -161,7 +164,6 @@
 | **Watts Water Technologies** | MRP Buyer Co-op, January - June 2027 | North Andover, MA | Internship | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6aeb69e582f0ac07744397d3) |
 | **TRC Companies, Inc.** | Distribution Engineer I | Raleigh, NC | Entry-level job | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b07460e2c2b1d2eebe13a35) |
 | **DeSHAZO, LLC** | Copy of Production Planning & Manufacturing Intern | Alabaster, AL | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b2318b793b485be54344930) |
-| **Brilyon Ventures** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b23b63c155d4348d2e29cb1) |
 | **Leidos** | Associate Distribution Engineer | Morgantown, WV | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b259f648adab3bec560ae3d) |
 | **Dominion Energy** | Intern - Supply Chain - Electric Transmission Materials | Glen Allen, VA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b216e281622c669628fa372) |
 | **Anduril Industries** | 2027 Early Career Supply Chain Engineer | Costa Mesa, CA | Entry-level job | 2026-12-16 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6ad65b3d950ef68d51838f6a) |

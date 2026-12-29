@@ -921,8 +921,8 @@
 | **Simvay** | Junior Systems Administrator | Westlake, OH | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c65615d7b097d2df40462) |
 | **GE Vernova** | Generator Production Engineer-1 | Schenectady of America | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4d4731d27b2c4dda9b6ea9) |
 | **F5** | Cloud Support Engineer (SRE Development) | Denver, CO | Entry-level job | 2026-07-05 ~3:52 PM | [Apply](https://jobright.ai/jobs/info/69c76c7c1b5ad0288738cbbf) |
-| **Meta** | Production Engineer (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a2a2729d3ec8317fe14225e) |
-| ↳ | Production Engineer (University Grad) | Burlingame, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a29fbd5495d985b99426b2a) |
+| **Meta** | Production Engineer (University Grad) | Burlingame, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a29fbd5495d985b99426b2a) |
+| ↳ | Production Engineer (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a2a2729d3ec8317fe14225e) |
 | **RTX** | DevSecOps & Software Assurance Engineer I | US-IA-CEDAR RAPIDS-193 ~ 1120 Collins Rd NE ~ BLDG193 of America | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4da1a43122a76a8fd5628c) |
 | **Loretto** | Junior IT/Systems Administrator | Syracuse, NY, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a38bfb129c90c607e4e7ffd) |
 | **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA, USA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a28783d1dbd8437bebcb6db) |
@@ -956,6 +956,6 @@
 | **LCPtracker, Inc.** | DevOps Engineer | NEW BRAUNFELS TX 2967 - New Braunfels, TX 78132 | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a46953a8204a812e98c9086) |
 | **Visionist, Inc.** | Junior Cloud Software Engineer with Security Clearance | Columbia, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47db56c2d11a6a46673215) |
 | **Peraton** | Enterprise Services Administrator/Cloud | Herndon, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1537d62b48c68387950dd) |
-| **Penn State University** | DevSecOps Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fed971cd25b06f8ba26) |
-| ↳ | DevSecOps Research Computing Software Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fc1971cd25b06f8b9ff) |
+| **Penn State University** | DevSecOps Research Computing Software Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fc1971cd25b06f8b9ff) |
+| ↳ | DevSecOps Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fed971cd25b06f8ba26) |
 | **Google** | Optical Transport Network Engineer, Google Global Infrastructure | Sunnyvale, CA, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a463df73dbab558e29a5752) |

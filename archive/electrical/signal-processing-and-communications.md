@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-112 postings from 90 to 180 days ago. Many of these have closed.
+111 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -117,4 +117,3 @@
 | ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
 | **Penn State University** | Signal Processing Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462067c2d11a6a4666bff2) |
 | ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |
-| **Microchip Technology Inc.** | Intern (Communication Systems) | CA - Irvine, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46258d07627158752a0739) |

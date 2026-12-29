@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
+| **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
 | **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
 | ↳ | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
 | **General Atomics Aeronautical Systems** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2021038c0267a494462ae3) |
@@ -103,7 +105,6 @@
 | **James Madison University** | Sustainability Intern - IE | Harrisonburg, VA | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1732cd0e5f00f17d06c3a6) |
 | **PEG, LLC Careers** | Energy Analyst | Fairfax, VA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171bfa846376c5e53c86ce) |
 | **N.C. Department of Information Technology** | Sustainability Intern | Wake County, North Carolina | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16d4cd1b008128d0cd2c1c) |
-| **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
 | **The Haskell Company** | Summer 2027 Sustainability Intern | Jacksonville, FL | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dbf30e5f00f17d068097) |
 | **Cell Signaling Technology (CST)** | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b037848f8aac3fb5bbe47ee) |
 | **BMW Group** | Sustainability and Efficiency Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179154d3076a5cf9a9ce0f) |
@@ -202,7 +203,6 @@
 | ↳ | Energy Engineer: Commissioning | Whitestone, New York | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6a51401157513b72e0c65430) |
 | ↳ | Energy Engineer: Energy Modeling | Whitestone, New York | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6a51b6dabf63b66c7997b568) |
 | **Tesla** | Internship, Mechanical Design Engineer, Vehicle Power Electronics, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-16 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6afba9a2c2bd7db01b883be5) |
-| **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-11-16 ~1:45 PM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **KCI** | Clean Energy Engineering Intern (Summer 2027) | Sparks, MD | Internship | 2026-11-14 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6adbe9839e3e874dbfba2b00) |
 | **Holland America Line** | Intern, Marine and Port Operation Waste & Sustainability Analytics | Seattle, WA | Internship | 2026-11-14 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6af795a0c7349029d7097775) |
 | **Princess Cruises** | Intern, Marine and Port Operation Waste & Sustainability Analytics | Seattle, WA | Internship | 2026-11-13 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6af7a257e3d8d612bf42575c) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-559 postings from the last 90 days, newest first. Updated 2026-12-29.
+560 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arcadis** | Environmental Geologist | Atlanta, GA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b33c2917705faf5cbe8b0cd) |
+| **N.C. Department of Information Technology** | Assessment and Management of Coastal Fisheries Resources on the Outer Banks Intern | Dare County, NC | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b16d4e00e5f00f17d067cd2) |
+| ↳ | Marine Fisheries Recreational Finfish Intern | Carteret County, North Carolina | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b16d4cd9f42096f7bd8f3cd) |
 | **Mt. Cuba Center** | Plant Conservation Science Internship | Hockessin, Delaware | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b2449dd79cb96bfd8bf1f63) |
 | **AriensCo** | Conservation Intern | Brillion, WI | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cd91241a73c892d4d40d) |
 | **Apex Companies** | Environmental Scientist | Lakewood, CO | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b32cffaa1c613142a3bc2e0) |
@@ -219,8 +222,6 @@
 | **HDR** | Wetland Scientist Intern | Woodcliff Lake, NJ | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6afb25a67f9ead6668e9ea92) |
 | **ICF** | 2027 Summer Intern, Wildlife Biologist (TX) | Austin, TX | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b171a37b9f85466568f3296) |
 | **North Carolina Department of Agriculture and Consumer Services** | Conservation Intern | Baraboo, WI | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b1741bd37079c74d5585d72) |
-| **N.C. Department of Information Technology** | Assessment and Management of Coastal Fisheries Resources on the Outer Banks Intern | Dare County, NC | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b16d4e00e5f00f17d067cd2) |
-| ↳ | Marine Fisheries Recreational Finfish Intern | Carteret County, North Carolina | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b16d4cd9f42096f7bd8f3cd) |
 | **The Nature Conservancy** | Forest Monitoring Intern | Cass Lake, MN | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b170f75b9f85466568f2985) |
 | **VHB** | On-call Environmental Scientist | Williamsburg, VA | Entry-level job | 2026-12-07 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b048fe17bec27df08f9209b) |
 | **Kentucky Department of Education** | Environmental Scientist I | Frankfort, KY | Entry-level job | 2026-12-07 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b17118e0e5f00f17d06abb8) |

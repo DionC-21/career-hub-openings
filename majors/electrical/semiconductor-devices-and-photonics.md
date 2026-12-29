@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
 | **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) |
 | **BAE Systems** | Optical Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b0e091e2899ca384738c947) |
 | **nLIGHT, Inc.** | Optical Engineer- Defense | Camas, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff7376b47661ae4a62ca11) |
@@ -103,7 +104,6 @@
 | **ASML** | Internship - Optical Engineer (Co-op) | Wilton Center, CT | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b181b2b75229156218a1151) |
 | **OpenAI** | Manufacturing Optical Engineer | San Francisco; United States | Entry-level job | 2026-12-07 2:55 PM | [Apply](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) |
 | **Quantinuum** | Metasurface Resonant Photonic Design Intern - 988 | Broomfield, CO | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6aa4ecd2930bff471a29c224) |
-| **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
 | **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6abe794e372c01f6cd723ba3) |
 | **GlobalFoundries** | Device Engineering Intern, Silicon Photonics (Summer 2027) | Malta, New York | Internship | 2026-12-03 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6b120158d9699dd7c0d9138a) |
 | **RTX** | Semiconductor Foundry Intern (Summer 2027) | Andover, MA | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b0e1907c5b0bc4826241437) |

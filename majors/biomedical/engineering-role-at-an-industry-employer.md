@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Intuitive** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32cfbc241a73c892d4d50e) |
 | **Johnson & Johnson MedTech** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, GA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a32c76ff64cd1eb51097) |
 | **Intuitive Surgical** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 2:41 PM | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
@@ -118,8 +119,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Penumbra, Inc.** | Quality Engineer I | Alameda, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a62c547779124769aef10) |
 | **Boston Scientific** | Manufacturing Engineer I Job Details / Boston Scientific | Maple Grove, MN | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1bf056ca2a1f46a594294c) |
 | **Intuitive** | Computer Vision Engineering Intern | Sunnyvale, CA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b171554b9f85466568f2e9e) |
-| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-07 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
-| ↳ | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a50fd30ae4052672fe95cdf) |
+| **Neuralink** | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a50fd30ae4052672fe95cdf) |
 | **STERIS** | Manufacturing Engineering Co-op - Spring 2027 | Mentor, OH | Internship | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6abffc894ac55253f5d66ead) |
 | **BD** | Combination Product Test Engineer | Branchburg, NJ | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b130e078871bada0e27f0a6) |
 | **Cretex Medical Component and Device Technologies** | Sourcing/Supplier Quality Engineer Intern | Bloomington, MN | Internship | 2026-12-05 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6aa057efea127c3794696855) |
