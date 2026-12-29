@@ -1,0 +1,1159 @@
+{
+ "checked": "2026-12-29",
+ "links": {
+  "https://academy.claude.com/courses/building-with-the-claude-api": {
+   "result": "ok",
+   "status": 200,
+   "title": "Building with the Claude API · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/claude-code-in-action": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude Code in action · Claude Academy",
+   "final": ""
+  },
+  "https://academy.claude.com/courses/introduction-to-model-context-protocol": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Model Context Protocol · Claude Academy",
+   "final": ""
+  },
+  "https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://academy.nordicsemi.com/courses/designing-low-power-bluetooth-le-products/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://academy.openai.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "OpenAI Academy",
+   "final": ""
+  },
+  "https://academy.postman.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Postman Academy",
+   "final": ""
+  },
+  "https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Siemens Healthineers Academy",
+   "final": "https://academy.siemens-healthineers.com/en-us/ihe-basics-online-training/"
+  },
+  "https://academy.universal-robots.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Universal Robots Academy",
+   "final": ""
+  },
+  "https://avtcseries.org/about-avtc/": {
+   "result": "ok",
+   "status": 200,
+   "title": "About AVTC – Advanced Vehicle Technology Competitions",
+   "final": ""
+  },
+  "https://aws.amazon.com/education/awseducate/": {
+   "result": "ok",
+   "status": 200,
+   "title": "AWS Educate - Cloud Skills for Education- AWS",
+   "final": ""
+  },
+  "https://aws.amazon.com/training/badges/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Earn and Claim Digital Badges | AWS Training | AWS",
+   "final": ""
+  },
+  "https://bentley.com/education/edu-learn": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://bluedot.org/courses/technical-ai-safety": {
+   "result": "ok",
+   "status": 200,
+   "title": "Technical AI Safety Course | BlueDot Impact",
+   "final": ""
+  },
+  "https://blueskies.nianet.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "NASA's Gateways to Blue Skies Competition",
+   "final": ""
+  },
+  "https://build.microsoft.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Your home for Microsoft Build",
+   "final": "https://build.microsoft.com/en-US/home"
+  },
+  "https://cbid.bme.jhu.edu/news-events/design-competition/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://cerebralvalley.ai/events": {
+   "result": "ok",
+   "status": 200,
+   "title": "AI Events – Cerebral Valley",
+   "final": ""
+  },
+  "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open": {
+   "result": "ok",
+   "status": 200,
+   "title": "Google Cloud Next '27 registration is open | Google Cloud Blog",
+   "final": ""
+  },
+  "https://collieraerospace.com/hxuc-2027/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Hyper X User Conference 2027",
+   "final": ""
+  },
+  "https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "Earn the Atlassian Cloud Fundamentals certificate | Learning - Atlassian Community",
+   "final": ""
+  },
+  "https://dash.datadoghq.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "DASH by Datadog | The AI + Observability Event of the Year",
+   "final": ""
+  },
+  "https://developer.android.com/courses/android-basics-compose/course": {
+   "result": "ok",
+   "status": 200,
+   "title": "Android Basics with Compose course | Android Developers",
+   "final": "https://developer.android.com/courses/android-basics-compose/course?auto_signin=false"
+  },
+  "https://developer.apple.com/swift-student-challenge/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Swift Student Challenge - Apple Developer",
+   "final": ""
+  },
+  "https://devpost.com/hackathons": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://docs.edgeimpulse.com/knowledge/courses/edge-ai-fundamentals/test-and-certification": {
+   "result": "ok",
+   "status": 200,
+   "title": "Test and certification - Edge Impulse Documentation",
+   "final": ""
+  },
+  "https://eda.sw.siemens.com/en-US/eda-training/badging-certification": {
+   "result": "ok",
+   "status": 200,
+   "title": "Badging and Certification | Siemens",
+   "final": "https://www.siemens.com/en-us/training/eda/badging-certification/"
+  },
+  "https://education.github.com/experiences/foundations_certificate": {
+   "result": "ok",
+   "status": 200,
+   "title": "GitHub Foundations Certification - GitHub Education",
+   "final": ""
+  },
+  "https://education.ni.com/badges/resources/985/labview-programming": {
+   "result": "ok",
+   "status": 200,
+   "title": "LabVIEW Programming - National Instruments",
+   "final": ""
+  },
+  "https://events.aveva.com/aw27-register-interest": {
+   "result": "ok",
+   "status": 200,
+   "title": "AVEVA World 2027 - Register your interest",
+   "final": ""
+  },
+  "https://events.cadence.com/CadenceLIVESV27": {
+   "result": "ok",
+   "status": 200,
+   "title": "CadenceLIVE Silicon Valley - CadenceLIVE Silicon Valley 2027",
+   "final": "https://events.cadence.com/event/CadenceLIVESV27"
+  },
+  "https://events.sw.siemens.com/en-US/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Fairs and events | Siemens",
+   "final": "https://www.siemens.com/en-us/events/"
+  },
+  "https://events.sw.siemens.com/en-US/realizelive/americas/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Realize LIVE Americas 2027 | June 7-9, 2027 | Siemens",
+   "final": "https://www.siemens.com/en-us/events/realize-live/americas/"
+  },
+  "https://events.sw.siemens.com/en-US/u2uconference/north-america/": {
+   "result": "ok",
+   "status": 200,
+   "title": "User2User North America | Siemens",
+   "final": "https://www.siemens.com/en-us/events/u2u-conference/north-america/"
+  },
+  "https://gameoff.github.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "Game Off 2026 - itch.io",
+   "final": "https://itch.io/jam/game-off-2026"
+  },
+  "https://geosyntec.com/category/basic-pages/": {
+   "result": "blocked",
+   "status": "Remote end closed connection without response"
+  },
+  "https://geosyntec.com/on-demand-webinars/": {
+   "result": "blocked",
+   "status": "Remote end closed connection without response"
+  },
+  "https://grafana.com/events/grafanacon/": {
+   "result": "ok",
+   "status": 200,
+   "title": "GrafanaCON 2027 | Grafana Labs",
+   "final": ""
+  },
+  "https://graphacademy.neo4j.com/certifications/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Neo4j Certifications | GraphAcademy",
+   "final": "https://graphacademy.neo4j.com/certifications"
+  },
+  "https://huggingface.co/learn/agents-course/unit0/introduction": {
+   "result": "ok",
+   "status": 200,
+   "title": "Welcome to the 🤗 AI Agents Course · Hugging Face",
+   "final": ""
+  },
+  "https://huggingface.co/learn/deep-rl-course/unit0/introduction": {
+   "result": "ok",
+   "status": 200,
+   "title": "Welcome to the 🤗 Deep Reinforcement Learning Course · Hugging Face",
+   "final": ""
+  },
+  "https://huggingface.co/learn/mcp-course/unit0/introduction": {
+   "result": "ok",
+   "status": 200,
+   "title": "Welcome to the 🤗 Model Context Protocol (MCP) Course · Hugging Face",
+   "final": ""
+  },
+  "https://hulc.nianet.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "HuLC – NASA's Human Lander Challenge",
+   "final": ""
+  },
+  "https://ignite.microsoft.com/en-US/home": {
+   "result": "ok",
+   "status": 200,
+   "title": "Your home for Microsoft Ignite",
+   "final": ""
+  },
+  "https://innovation.ansys.com/public/learning/courses/contact-mechanics": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovation.ansys.com/public/learning/courses/fluid-flow-simulation-using-ansys-discovery": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovation.ansys.com/public/learning/courses/getting-started-with-ansys-mechanical": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovation.ansys.com/public/learning/courses/intro-to-ansys-fluent": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovation.ansys.com/public/learning/courses/modal-analysis": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://kicon.kicad.org/na2027/": {
+   "result": "ok",
+   "status": 200,
+   "title": "KiCon North America 2027",
+   "final": ""
+  },
+  "https://learn.getdbt.com/courses/dbt-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "dbt Learn",
+   "final": ""
+  },
+  "https://learn.grafana.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "GROT Academy",
+   "final": ""
+  },
+  "https://learn.microsoft.com/en-us/credentials/applied-skills/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Microsoft Applied Skills | Microsoft Learn",
+   "final": ""
+  },
+  "https://learn.newrelic.com/page/new-relic-verified-foundation-nvf": {
+   "result": "ok",
+   "status": 200,
+   "title": "New Relic Verified Foundation (NVF)",
+   "final": ""
+  },
+  "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-AC-04+V2": {
+   "result": "ok",
+   "status": 200,
+   "title": "Course Detail | NVIDIA",
+   "final": ""
+  },
+  "https://learn.oracle.com/ols/learning-path/become-an-oci-foundations-associate/163512/163541": {
+   "result": "ok",
+   "status": 200,
+   "title": "Oracle MyLearn",
+   "final": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-foundations-associate/163541"
+  },
+  "https://learn.snowflake.com/en/courses/uni-essdww101/": {
+   "result": "ok",
+   "status": 200,
+   "title": "",
+   "final": "https://learn.snowflake.com/en/courses/OD-ESS-DWW/"
+  },
+  "https://matlabacademy.mathworks.com/details/circuit-simulation-onramp/circuits": {
+   "result": "ok",
+   "status": 200,
+   "title": "Circuit Simulation Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/control-design-onramp-with-simulink/controls": {
+   "result": "ok",
+   "status": 200,
+   "title": "Control Design Onramp with Simulink | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/deep-learning-onramp/deeplearning": {
+   "result": "ok",
+   "status": 200,
+   "title": "Deep Learning Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/image-processing-onramp/imageprocessing": {
+   "result": "ok",
+   "status": 200,
+   "title": "Image Processing Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning": {
+   "result": "ok",
+   "status": 200,
+   "title": "Machine Learning Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted": {
+   "result": "ok",
+   "status": 200,
+   "title": "MATLAB Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/power-electronics-simulation-onramp/powerelectronics": {
+   "result": "ok",
+   "status": 200,
+   "title": "Power Electronics Simulation Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/signal-processing-onramp/signalprocessing": {
+   "result": "ok",
+   "status": 200,
+   "title": "Signal Processing Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/simulink-onramp/simulink": {
+   "result": "ok",
+   "status": 200,
+   "title": "Simulink Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://matlabacademy.mathworks.com/details/wireless-communications-onramp/wireless": {
+   "result": "ok",
+   "status": 200,
+   "title": "Wireless Communications Onramp | Self-Paced Online Courses - MATLAB & Simulink",
+   "final": ""
+  },
+  "https://moonbasechallenge.org": {
+   "result": "blocked",
+   "status": "Remote end closed connection without response"
+  },
+  "https://myevents.3ds.com/catia-user-symposium-americas-2027": {
+   "result": "ok",
+   "status": 200,
+   "title": "CATIA User Symposium Americas - CUSA | Dassault Systèmes",
+   "final": ""
+  },
+  "https://myevents.3ds.com/simulia-americas-users-conference-2027": {
+   "result": "ok",
+   "status": 200,
+   "title": "SIMULIA Americas Users Conference | Dassault Systèmes",
+   "final": ""
+  },
+  "https://mylearn.oracle.com/ou/learning-path/become-an-oci-ai-foundations-associate-2026/163544": {
+   "result": "ok",
+   "status": 200,
+   "title": "Oracle MyLearn",
+   "final": ""
+  },
+  "https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337": {
+   "result": "ok",
+   "status": 200,
+   "title": "Oracle MyLearn",
+   "final": ""
+  },
+  "https://opencv.org/university/free-opencv-course/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Free OpenCV Course - Official Certification by OpenCV",
+   "final": ""
+  },
+  "https://opencv.org/university/free-pytorch-course/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Free Pytorch Bootcamp - Official Certification by OpenCV",
+   "final": ""
+  },
+  "https://openhw.eu/": {
+   "result": "ok",
+   "status": 200,
+   "title": "AMD Open Hardware Design Competition",
+   "final": ""
+  },
+  "https://prod65.designcon.com/en/resources/webinars.html": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://prosperity.imc.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "IMC Prosperity 4 - A trading challenge of cosmic proportions | IMC Prosperity 4",
+   "final": ""
+  },
+  "https://rapid.aiche.org/education-workforce-development/cheme-cube-competition": {
+   "result": "ok",
+   "status": 200,
+   "title": "ChemE Cube Competition Powered by RAPID | ExxonMobil | AIChE",
+   "final": ""
+  },
+  "https://rascal.nianet.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "RASC-AL",
+   "final": ""
+  },
+  "https://riscv.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Home - RISC-V International",
+   "final": ""
+  },
+  "https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Trainer to the Pros — How Simpson Strong-Tie Educates the Industry -",
+   "final": ""
+  },
+  "https://skillsbuild.org/college-students/course-catalog/artificial-intelligence-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "IBM SkillsBuild Learning Catalog | Free AI, Cybersecurity, Data & Technology Courses",
+   "final": "https://skillsbuild.org/learning-catalog/university-catalog"
+  },
+  "https://skillsbuild.org/college-students/course-catalog/cybersecurity-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "IBM SkillsBuild Learning Catalog | Free AI, Cybersecurity, Data & Technology Courses",
+   "final": "https://skillsbuild.org/learning-catalog/university-catalog"
+  },
+  "https://soreno.ai/articles/deloitte-consulting-national-undergraduate-case-competition": {
+   "result": "ok",
+   "status": 200,
+   "title": "Deloitte National Undergraduate Case Competition Guide | Soreno",
+   "final": ""
+  },
+  "https://summerofcode.withgoogle.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "Home | Google Summer of Code",
+   "final": ""
+  },
+  "https://techtrain.microchip.com/mu": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner": {
+   "result": "ok",
+   "status": 200,
+   "title": "Admin Beginner | Salesforce Trailhead",
+   "final": ""
+  },
+  "https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity": {
+   "result": "ok",
+   "status": 200,
+   "title": "Fortinet Certified Fundamentals Cybersecurity | Training Institute",
+   "final": ""
+  },
+  "https://training.infineon.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Infineon product and application training at your fingertips",
+   "final": ""
+  },
+  "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Developing Secure Software (LFD121) - Linux Foundation - Education",
+   "final": ""
+  },
+  "https://training.linuxfoundation.org/training/introduction-to-linux/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Linux (LFS101) - Linux Foundation - Education",
+   "final": ""
+  },
+  "https://unbound.bluebeam.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "Unbound Conference 2027: Built to Deliver | Bluebeam",
+   "final": ""
+  },
+  "https://university.cockroachlabs.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Cockroach University | Home",
+   "final": "https://learn.cockroachlabs.com/"
+  },
+  "https://university.enphaseenergy.com/": {
+   "result": "blocked",
+   "status": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c"
+  },
+  "https://university.redis.io/learningpath/14q8m6gilfwltm": {
+   "result": "ok",
+   "status": 200,
+   "title": "Flockjay",
+   "final": ""
+  },
+  "https://urc.marssociety.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "Home",
+   "final": ""
+  },
+  "https://vtol.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "VFS - Welcome!",
+   "final": ""
+  },
+  "https://www.3dexperienceworld.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "3DEXPERIENCE World",
+   "final": ""
+  },
+  "https://www.agi.com/events": {
+   "result": "ok",
+   "status": 200,
+   "title": "AGI: Events",
+   "final": ""
+  },
+  "https://www.agilent.com/en/training-events": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.agilent.com/en/training-events/events/agilent-education": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiaa.org/dbf": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiche.org/community/awards/student-awards-competitions": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.allaboutcircuits.com/industry-webinars/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.altium.com/education/students": {
+   "result": "ok",
+   "status": 200,
+   "title": "Altium Student Lab - Free Licensing, Tools, and Resources for Students",
+   "final": ""
+  },
+  "https://www.amazon.science/nova-ai-challenge": {
+   "result": "ok",
+   "status": 200,
+   "title": "Amazon Nova AI Challenge: Trusted AI - Amazon Science",
+   "final": ""
+  },
+  "https://www.amug.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Additive Manufacturing Users Group",
+   "final": ""
+  },
+  "https://www.apexexpo.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Homepage | APEX EXPO 2027",
+   "final": ""
+  },
+  "https://www.autodesk.com/autodesk-university/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/learn/ondemand/course/introduction-to-bim-for-structural-design-and-engineering": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/learn/ondemand/course/learn-fusion-for-cad-in-90-minutes": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/learn/ondemand/course/learn-revit-in-90-minutes": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.automateshow.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Transform Your Business @ the Largest Automation Trade Show | Automate 2027",
+   "final": ""
+  },
+  "https://www.bmes.org/2026/student-design-competition": {
+   "result": "ok",
+   "status": 200,
+   "title": "Medtronic/BMES Student Design Competition 2026",
+   "final": ""
+  },
+  "https://www.cadence.com/en_US/home/training/digital-badges.html": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.capitalonecareers.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "Search Jobs and Careers at Capital One",
+   "final": ""
+  },
+  "https://www.ciscolive.com/global.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "Cisco Live 2027 - Cisco",
+   "final": ""
+  },
+  "https://www.citadel.com/careers/programs-and-events/datathons/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.citadelsecurities.com/careers/programs-and-events/terminal/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.comsol.com/conference/boston": {
+   "result": "ok",
+   "status": 200,
+   "title": "COMSOL Conference 2027",
+   "final": "https://www.comsol.com/conference"
+  },
+  "https://www.comsol.com/events/webinars": {
+   "result": "ok",
+   "status": 200,
+   "title": "Learn How to Use COMSOL Multiphysics® in a Guided Session",
+   "final": ""
+  },
+  "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro": {
+   "result": "ok",
+   "status": 200,
+   "title": "Bentley Education: Recognized Future Professional - STAAD.Pro - Credly",
+   "final": ""
+  },
+  "https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts": {
+   "result": "ok",
+   "status": 200,
+   "title": "IBM Z Xplore - Concepts - Credly",
+   "final": ""
+  },
+  "https://www.danfoss.com/en-us/service-and-support/learning/learning-faq/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Danfoss Learning - frequently asked questions | Danfoss",
+   "final": ""
+  },
+  "https://www.databricks.com/dataaisummit": {
+   "result": "ok",
+   "status": 200,
+   "title": "Home — Data + AI Summit 2027 | Databricks",
+   "final": ""
+  },
+  "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "",
+   "final": ""
+  },
+  "https://www.databricks.com/resources/learn/training/lakehouse-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "",
+   "final": "https://www.databricks.com/resources/learn/training/databricks-fundamentals"
+  },
+  "https://www.datadoghq.com/blog/datadog-learning-paths/": {
+   "result": "ok",
+   "status": 200,
+   "title": "New Learning Paths are now available in the Datadog Learning Center | Datadog",
+   "final": ""
+  },
+  "https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "Dell Technologies World 2027 | May 24-27 | Dell USA",
+   "final": ""
+  },
+  "https://www.designcon.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "DesignCon 2027 | February 2–4 | Santa Clara, CA | Premier Engineering & Design Conference",
+   "final": ""
+  },
+  "https://www.dynatrace.com/perform/pricing-travel/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Pricing & travel | Dynatrace Perform",
+   "final": ""
+  },
+  "https://www.emerson.com/en/corporate/events/emerson-exchange": {
+   "result": "ok",
+   "status": 200,
+   "title": "Exchange Home",
+   "final": ""
+  },
+  "https://www.esri.com/en-us/about/events/devtech/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Esri Developer & Technology Summit: March 9-12 in Palm Springs, CA",
+   "final": ""
+  },
+  "https://www.esri.com/en-us/about/events/education-summit/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Esri Education Summit",
+   "final": ""
+  },
+  "https://www.esri.com/en-us/about/events/geodesign-summit/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Esri Geodesign Summit | April 13-15, 2027, in Redlands, California",
+   "final": ""
+  },
+  "https://www.esri.com/en-us/about/events/uc/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Esri User Conference: Jul 12-16, 2027 in San Diego, CA",
+   "final": ""
+  },
+  "https://www.esri.com/en-us/industries/aec/events": {
+   "result": "ok",
+   "status": 200,
+   "title": "AEC Events, Conferences and Webinars",
+   "final": ""
+  },
+  "https://www.facebook.com/codingcompetitions/hacker-cup": {
+   "result": "blocked",
+   "status": 400
+  },
+  "https://www.grundfos.com/solutions/learn/ecademy": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.hackerrank.com/skills-verification/problem_solving_basic": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackerRank",
+   "final": ""
+  },
+  "https://www.hackerrank.com/skills-verification/python_basic": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackerRank",
+   "final": ""
+  },
+  "https://www.hackerrank.com/skills-verification/sql_basic": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackerRank",
+   "final": ""
+  },
+  "https://www.hackster.io/contests": {
+   "result": "ok",
+   "status": 200,
+   "title": "Hardware contests - Hackster.io",
+   "final": ""
+  },
+  "https://www.hilti.com/engineering": {
+   "result": "ok",
+   "status": 200,
+   "title": "Welcome to the Engineering Center - Hilti - Hilti USA",
+   "final": ""
+  },
+  "https://www.hpe.com/us/en/discover.html": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.illumina.com/services/training.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "NGS & Microarray Training | Hands-on or online Illumina training",
+   "final": ""
+  },
+  "https://www.janestreet.com/join-jane-street/programs-and-events/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Programs and Events :: Jane Street",
+   "final": ""
+  },
+  "https://www.jpmorganchase.com/careers": {
+   "result": "ok",
+   "status": 200,
+   "title": "Careers | JPMorganChase",
+   "final": ""
+  },
+  "https://www.kaggle.com/competitions": {
+   "result": "ok",
+   "status": 200,
+   "title": "Checking your browser - reCAPTCHA",
+   "final": ""
+  },
+  "https://www.kaggle.com/learn/intro-to-machine-learning": {
+   "result": "ok",
+   "status": 200,
+   "title": "Checking your browser - reCAPTCHA",
+   "final": ""
+  },
+  "https://www.kaggle.com/learn/intro-to-sql": {
+   "result": "ok",
+   "status": 200,
+   "title": "Checking your browser - reCAPTCHA",
+   "final": ""
+  },
+  "https://www.kaggle.com/learn/pandas": {
+   "result": "ok",
+   "status": 200,
+   "title": "Checking your browser - reCAPTCHA",
+   "final": ""
+  },
+  "https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.microsoft.com/en-us/startups/imaginecup2027": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.mongodb.com/students": {
+   "result": "ok",
+   "status": 200,
+   "title": "MongoDB Student Pack",
+   "final": ""
+  },
+  "https://www.nasa.gov/learning-resources/lunabotics-challenge/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Lunabotics Challenge - NASA",
+   "final": ""
+  },
+  "https://www.netacad.com/courses/c-plus-plus-essentials-1": {
+   "result": "ok",
+   "status": 200,
+   "title": "C++ Essentials 1: Intro to Programming for Beginners",
+   "final": ""
+  },
+  "https://www.netacad.com/courses/ethical-hacker": {
+   "result": "ok",
+   "status": 200,
+   "title": "Ethical Hacker",
+   "final": ""
+  },
+  "https://www.netacad.com/courses/introduction-to-cybersecurity": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Cybersecurity by Cisco: Free Online Course",
+   "final": ""
+  },
+  "https://www.netacad.com/courses/networking-basics": {
+   "result": "ok",
+   "status": 200,
+   "title": "Free Computer Networking Course by Cisco: Start Learning Now",
+   "final": ""
+  },
+  "https://www.netacad.com/courses/python-essentials-1": {
+   "result": "ok",
+   "status": 200,
+   "title": "Free Python Course by Cisco: No Prior Experience Necessary!",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-gb/training/online/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Deep Learning Online Courses | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/gtc/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NVIDIA GTC AI Conference 2027 | March 15–18 | San Jose, CA",
+   "final": ""
+  },
+  "https://www.oracle.com/ai-world/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Oracle AI World 2027",
+   "final": ""
+  },
+  "https://www.pmi.org/kickoff": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.procore.com/groundbreak": {
+   "result": "ok",
+   "status": 200,
+   "title": "Join us for Groundbreak 2027 in Anaheim | Procore",
+   "final": ""
+  },
+  "https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open": {
+   "result": "ok",
+   "status": 200,
+   "title": "Red Hat Summit 2027 call for proposals is now open",
+   "final": ""
+  },
+  "https://www.rockwellautomation.com/en-us/events/automation-fair.html": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.sae.org/events/student": {
+   "result": "ok",
+   "status": 200,
+   "title": "SAE International | Advancing mobility knowledge and solutions",
+   "final": ""
+  },
+  "https://www.sap.com/campaigns/nl/sap-sapphire-orlando": {
+   "result": "ok",
+   "status": 200,
+   "title": "SAP Sapphire & ASUG Annual Conference Orlando subscription page",
+   "final": ""
+  },
+  "https://www.se.com/us/en/about-us/university/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.servicenow.com/community/training-and-certifications/any-free-certifications-or-free-certification-vouchers-available/m-p/3580980": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.shellecomarathon.com/programme.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Programme | Shell Eco-marathon",
+   "final": ""
+  },
+  "https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy": {
+   "result": "ok",
+   "status": 200,
+   "title": "Siemens Healthineers Academy – Siemens Healthineers",
+   "final": ""
+  },
+  "https://www.skills.google/course_templates/536": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Generative AI | Google Skills",
+   "final": ""
+  },
+  "https://www.skills.google/course_templates/539": {
+   "result": "ok",
+   "status": 200,
+   "title": "Introduction to Large Language Models | Google Skills",
+   "final": ""
+  },
+  "https://www.snowflake.com/en/summit/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.solidworks.com/solidworks-certification-program": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.spaceappschallenge.org": {
+   "result": "blocked",
+   "status": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local "
+  },
+  "https://www.splunk.com/en_us/resources/splunk-academic-alliance.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "Splunk Academic Alliance: Free Training & Certifications for Students and Faculty | Splunk",
+   "final": ""
+  },
+  "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.synopsys.com/community/snug/snug-silicon-valley.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "SNUG Silicon Valley 2026 | Synopsys",
+   "final": ""
+  },
+  "https://www.tensarcorp.com/resources/webinars": {
+   "result": "ok",
+   "status": 200,
+   "title": "Free PDH Seminars on Geogrid Construction & More | Tensar",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/accenture-nam/advanced-software-engineering-yjeu": {
+   "result": "ok",
+   "status": 200,
+   "title": "Accenture North America Coding: Development & Advanced Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/aws-apac/solutions-architecture-ts4o": {
+   "result": "ok",
+   "status": 200,
+   "title": "AWS Solutions Architecture - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/bcg/data-science-ccdz": {
+   "result": "ok",
+   "status": 200,
+   "title": "BCG Data Science - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/cbre/project-management-x2vz": {
+   "result": "ok",
+   "status": 200,
+   "title": "CBRE Project Management - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy": {
+   "result": "ok",
+   "status": 200,
+   "title": "Deloitte Australia Data Analytics - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/ge-aerospace/engineering-xadc": {
+   "result": "ok",
+   "status": 200,
+   "title": "GE Aerospace Explore Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/ge-aerospace/explore-electrical-engineering-ftgs": {
+   "result": "ok",
+   "status": 200,
+   "title": "GE Aerospace Explore Electrical Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/ge-aerospace/supply-chain-n0yr": {
+   "result": "ok",
+   "status": 200,
+   "title": "GE Aerospace Explore Manufacturing Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc": {
+   "result": "ok",
+   "status": 200,
+   "title": "Johnson and Johnson Robotics and Controls - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/jpmorgan/advanced-software-engineering-r0fm": {
+   "result": "ok",
+   "status": 200,
+   "title": "JPMorganChase Software Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/mastercard/cybersecurity-t8ye": {
+   "result": "ok",
+   "status": 200,
+   "title": "mastercard Cybersecurity - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/pfizer-uk/molecule-market-prll": {
+   "result": "ok",
+   "status": 200,
+   "title": "Pfizer UK Molecule to Market - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22": {
+   "result": "ok",
+   "status": 200,
+   "title": "Siemens Mobility Operations Industrial Engineer - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/siemens-mobility/project-management-qydx": {
+   "result": "ok",
+   "status": 200,
+   "title": "Siemens Mobility Project Manager - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/skyscanner/front-end-software-engineering-cbwl": {
+   "result": "ok",
+   "status": 200,
+   "title": "Skyscanner Front-End Software Engineering - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/tata/data-analytics-t3zr": {
+   "result": "ok",
+   "status": 200,
+   "title": "Tata GenAI Powered Data Analytics - Forage",
+   "final": ""
+  },
+  "https://www.theforage.com/simulations/walmart/software-engineering-fceb": {
+   "result": "ok",
+   "status": 200,
+   "title": "Walmart USA Advanced Software Engineering - Forage",
+   "final": ""
+  },
+  "https://www.trimble.com/en/our-company/events/dimensions/overview": {
+   "result": "ok",
+   "status": 200,
+   "title": "Trimble Dimensions 2026 | User Conference & Offsite Expo",
+   "final": ""
+  },
+  "https://www.vector.com/en/business-unit/training-and-certification/elearning/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Vector E-Learning Courses & Learning Paths | Academy | Vector",
+   "final": ""
+  },
+  "https://www.vmware.com/explore/us": {
+   "result": "ok",
+   "status": 200,
+   "title": "VMware Explore | Las Vegas | May 10 – 13, 2027",
+   "final": ""
+  },
+  "https://www.worldquant.com/iqc/": {
+   "result": "ok",
+   "status": 200,
+   "title": "International Quant Championship 2026 - WorldQuant",
+   "final": "https://www.worldquant.com/brain/iqc/"
+  }
+ }
+}

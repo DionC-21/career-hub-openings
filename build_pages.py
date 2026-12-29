@@ -159,6 +159,8 @@ def main():
               "| `build_feed.py` | Writes `data/` for the career hub. |",
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
+              "| `company_programs.json`, `programs.py` | Certificates, webinars, conferences and competitions that companies run. `learning.py` and `events.py` add them to every major. |",
+              "| `check_programs.py` | Opens every company link and saves the result in `program_links.json`. Runs on GitHub when the list changes. |",
               "| `events.py` | Writes `events/` and `data/events/`: hackathons and conferences. See `EVENTS.md`. |",
               "| `ai_companies.json` | AI companies the hub always keeps, with their majors, careers page and job board. Add a line to add a company. |",
               "| `research.py`, `research_seed.json` | Writes `research/` and `data/research/`: summer research programs, each read on its own page. |",

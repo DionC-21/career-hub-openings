@@ -1,0 +1,20 @@
+name: Check company program links
+on:
+  push:
+    paths: [company_programs.json, check_programs.py]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Open every link
+        run: python3 check_programs.py
+      - name: Show the saved results
+        run: python3 -c "import json;print('RESULT '+json.dumps(json.load(open('program_links.json'))))"

@@ -32,6 +32,8 @@ import shutil
 import subprocess
 import sys
 
+import programs
+
 HERE = pathlib.Path(__file__).parent
 CACHE = HERE / "cache" / "events"
 NAMES = {"aerospace": "Aerospace engineering", "biomedical": "Biomedical engineering", "chemical": "Chemical engineering",
@@ -196,6 +198,10 @@ def hackathons(offline, today, stats):
         except (OSError, ValueError, KeyError) as e:
             print(f"  {REPOS[key]}: {e}", file=sys.stderr)
         stats[REPOS[key]] = n
+    for r in programs.hackathons(HACKATHON_MAJORS, today):               # run by companies
+        r.pop("full")
+        if name_key(r["name"]) not in seen and url_key(r["url"]) not in seen:
+            rows.append(r)
     rows.sort(key=lambda r: (r["start"] or "9999", r["name"].lower()))
     return rows
 
@@ -276,11 +282,14 @@ def seminars():
     for s in json.loads((HERE / "events_seed.json").read_text()).get("seminars", []):
         for m in s["majors"]:
             out[m].append({k: v for k, v in s.items() if k != "majors"})
+    for m in out:
+        have = {url_key(s["url"]) for s in out[m]}
+        out[m] += [w for w in programs.webinars(m) if url_key(w["url"]) not in have]
     return out
 
 
 def conferences(offline, today, stats):
-    rows = list(seed_conferences())
+    rows = list(seed_conferences()) + list(programs.conferences(HACKATHON_MAJORS, today))
     for key, reader in (("confs", lambda f: confs_tech(f, today)), ("ai", ai_deadlines), ("sec", sec_deadlines)):
         folder = fetch(REPOS[key], offline)
         if not folder:
@@ -360,8 +369,8 @@ def conference_page(major, rows, today, checked, talks=()):
              f"{len(rows)} upcoming conferences in the United States, Canada or online, soonest first. Collected on {today}."]
     if major in HACKATHON_MAJORS:
         lines += ["", "Hackathons are on [their own page](hackathons.md)."]
-    kinds = [("society", "Society and career conferences",
-              f"Checked by hand on {checked}. These are the ones with career fairs and student programs."),
+    kinds = [("society", "Society, career and company conferences",
+              f"Checked by hand on {checked} or later. Society ones have career fairs and student programs; company ones are run by employers."),
              ("developer", "Developer conferences", "From confs.tech. The date in the last column is when talk proposals close."),
              ("research", "Research conferences", "Where papers are published. The date in the last column is the next paper deadline.")]
     for kind, title, lead in kinds:
@@ -402,13 +411,16 @@ def write(hacks, confs, today, checked, stats):
     for m in sorted(NAMES, key=lambda k: NAMES[k]):
         rows = confs[m]
         (root / f"{m}.md").write_text(conference_page(m, rows, today, checked, talks[m]))
-        (data / f"{m}.json").write_text(json.dumps({"updated": today, "major": NAMES[m], "conferences": rows, "seminars": talks[m]},
+        (data / f"{m}.json").write_text(json.dumps({"updated": today, "major": NAMES[m], "conferences": rows, "seminars": talks[m],
+                                                    "competitions": programs.of("hackathon", m, today)},
                                                    separators=(",", ":"), ensure_ascii=False))
         k = {kind: sum(1 for r in rows if r["kind"] == kind) for kind in ("society", "developer", "research")}
         counts[m] = dict(k, total=len(rows), seminars=len(talks[m]))
         nxt = f"{cell(rows[0]['name'])}, {span(rows[0]['start'], rows[0]['end'])}" if rows else ""
         index.append(f"| [{NAMES[m]}]({m}.md) | {k['society']} | {k['developer']} | {k['research']} | {len(talks[m])} | {nxt} |")
-    index += ["", "## Where this comes from", ""]
+    index += ["", "[Everything run by companies, in one table](companies.md)", "", "## Where this comes from", ""]
+    (root / "companies.md").write_text(programs.page((("conference", "Conferences"), ("webinar", "Webinars"), ("hackathon", "Hackathons and competitions")),
+        "Conferences, webinars and competitions from companies", "Run or sponsored by companies, or where many employers exhibit. Past ones drop off by themselves.", today))
     index += [f"- [{repo}](https://github.com/{repo})" for repo in REPOS.values()]
     index += ["- `events_seed.json` in this repository, for the society conferences", ""]
     (root / "README.md").write_text("\n".join(index))

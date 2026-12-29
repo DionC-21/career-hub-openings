@@ -1,0 +1,3335 @@
+{
+ "checked": "2026-12-28",
+ "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read).",
+ "programs": [
+  {
+   "company": "JPMorganChase",
+   "type": "certificate",
+   "name": "Software Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/jpmorgan/advanced-software-engineering-r0fm",
+   "cost": "Free, 4-5 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Java, Spring Boot, Kafka and databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Walmart",
+   "type": "certificate",
+   "name": "Advanced Software Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/walmart/software-engineering-fceb",
+   "cost": "Free, 3-4 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Self-paced tasks set by Walmart engineers",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Accenture",
+   "type": "certificate",
+   "name": "Coding job simulation",
+   "url": "https://www.theforage.com/simulations/accenture-nam/advanced-software-engineering-yjeu",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Self-paced tasks from Accenture North America",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AWS",
+   "type": "certificate",
+   "name": "Solutions Architecture job simulation",
+   "url": "https://www.theforage.com/simulations/aws-apac/solutions-architecture-ts4o",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Design a cloud architecture for a client",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Mastercard",
+   "type": "certificate",
+   "name": "Cybersecurity job simulation",
+   "url": "https://www.theforage.com/simulations/mastercard/cybersecurity-t8ye",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Security awareness team tasks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "BCG",
+   "type": "certificate",
+   "name": "Data Science job simulation",
+   "url": "https://www.theforage.com/simulations/bcg/data-science-ccdz",
+   "cost": "Free, 8-9 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Customer churn analysis in Python",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Tata",
+   "type": "certificate",
+   "name": "GenAI-Powered Data Analytics job simulation",
+   "url": "https://www.theforage.com/simulations/tata/data-analytics-t3zr",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Data analysis with generative AI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Deloitte",
+   "type": "certificate",
+   "name": "Data Analytics job simulation",
+   "url": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Set by Deloitte Australia; open to anyone",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Skyscanner",
+   "type": "certificate",
+   "name": "Front-End Software Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/skyscanner/front-end-software-engineering-cbwl",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "React date picker task",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "GE Aerospace",
+   "type": "certificate",
+   "name": "Explore Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/ge-aerospace/engineering-xadc",
+   "cost": "Free, 3-4 hours",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical"
+   ],
+   "note": "Propulsion design choices and trade-offs",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "GE Aerospace",
+   "type": "certificate",
+   "name": "Explore Electrical Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/ge-aerospace/explore-electrical-engineering-ftgs",
+   "cost": "Free, 3-4 hours",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "electrical",
+    "computer"
+   ],
+   "note": "Introductory level",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "GE Aerospace",
+   "type": "certificate",
+   "name": "Explore Manufacturing Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/ge-aerospace/supply-chain-n0yr",
+   "cost": "Free, 3-4 hours",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Manufacturing and supply chain tasks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Johnson & Johnson",
+   "type": "certificate",
+   "name": "Robotics and Controls job simulation",
+   "url": "https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc",
+   "cost": "Free, 3-4 hours",
+   "free": true,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Robotics and control tasks from J&J",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens Mobility",
+   "type": "certificate",
+   "name": "Operations Industrial Engineering job simulation",
+   "url": "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22",
+   "cost": "Free, 2-3 hours",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Process analysis for rail manufacturing",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens Mobility",
+   "type": "certificate",
+   "name": "Project Manager job simulation",
+   "url": "https://www.theforage.com/simulations/siemens-mobility/project-management-qydx",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "civil"
+   ],
+   "note": "Rail project management",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "CBRE",
+   "type": "certificate",
+   "name": "Project Management job simulation",
+   "url": "https://www.theforage.com/simulations/cbre/project-management-x2vz",
+   "cost": "Free, 1-2 hours",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial"
+   ],
+   "note": "Building project management",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Pfizer",
+   "type": "certificate",
+   "name": "Molecule to Market job simulation",
+   "url": "https://www.theforage.com/simulations/pfizer-uk/molecule-market-prll",
+   "cost": "Free, 4-5 hours",
+   "free": true,
+   "majors": [
+    "biomedical",
+    "chemical"
+   ],
+   "note": "How a medicine is developed; set by Pfizer UK",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "MATLAB Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted",
+   "cost": "Free, about 2 hours",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer",
+    "biomedical",
+    "chemical",
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "Certificate on completion, no exam",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Simulink Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/simulink-onramp/simulink",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer",
+    "biomedical"
+   ],
+   "note": "Certificate on completion, no exam",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Control Design Onramp with Simulink",
+   "url": "https://matlabacademy.mathworks.com/details/control-design-onramp-with-simulink/controls",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "PID tuning and feedback control",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Signal Processing Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/signal-processing-onramp/signalprocessing",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "biomedical"
+   ],
+   "note": "Filtering and spectral analysis",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Image Processing Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/image-processing-onramp/imageprocessing",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "biomedical",
+    "compsci"
+   ],
+   "note": "Useful for medical imaging and vision",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Machine Learning Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "biomedical",
+    "industrial"
+   ],
+   "note": "Classification from start to finish",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Deep Learning Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/deep-learning-onramp/deeplearning",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "biomedical"
+   ],
+   "note": "Image classification with pretrained networks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Circuit Simulation Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/circuit-simulation-onramp/circuits",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Simscape circuits",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Power Electronics Simulation Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/power-electronics-simulation-onramp/powerelectronics",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical"
+   ],
+   "note": "Converters and motor drives",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "certificate",
+   "name": "Wireless Communications Onramp",
+   "url": "https://matlabacademy.mathworks.com/details/wireless-communications-onramp/wireless",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Digital communication links",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Getting Started with Ansys Mechanical",
+   "url": "https://innovation.ansys.com/public/learning/courses/getting-started-with-ansys-mechanical",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "civil",
+    "biomedical"
+   ],
+   "note": "Structural finite element analysis",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Intro to Ansys Fluent",
+   "url": "https://innovation.ansys.com/public/learning/courses/intro-to-ansys-fluent",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "chemical",
+    "environmental"
+   ],
+   "note": "Computational fluid dynamics",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Modal Analysis",
+   "url": "https://innovation.ansys.com/public/learning/courses/modal-analysis",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ],
+   "note": "Vibration of structures",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Contact Mechanics",
+   "url": "https://innovation.ansys.com/public/learning/courses/contact-mechanics",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ],
+   "note": "Contact in finite element models",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Structural Simulation Using Ansys Discovery",
+   "url": "https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "civil"
+   ],
+   "note": "Fast design checks",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Fluid Flow Simulation Using Ansys Discovery",
+   "url": "https://innovation.ansys.com/public/learning/courses/fluid-flow-simulation-using-ansys-discovery",
+   "cost": "Free digital badge",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "chemical"
+   ],
+   "note": "Fast flow checks",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Learn Revit in 90 Minutes",
+   "url": "https://www.autodesk.com/learn/ondemand/course/learn-revit-in-90-minutes",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil"
+   ],
+   "note": "Certificate after passing the course test",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Introduction to BIM for Structural Design and Engineering",
+   "url": "https://www.autodesk.com/learn/ondemand/course/introduction-to-bim-for-structural-design-and-engineering",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil"
+   ],
+   "note": "Certificate after passing the course test",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Learn Fusion for CAD in 90 Minutes",
+   "url": "https://www.autodesk.com/learn/ondemand/course/learn-fusion-for-cad-in-90-minutes",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "CAD basics in Fusion",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "STAAD.Pro Recognized Future Professional badge",
+   "url": "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil"
+   ],
+   "note": "Needs 80% on the assessment",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "Bentley Education software courses",
+   "url": "https://education.bentley.com/",
+   "cost": "Free for students",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "MicroStation, OpenRoads and STAAD, with certificates",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Altium",
+   "type": "certificate",
+   "name": "PCB Design certificate (Student Lab)",
+   "url": "https://www.altium.com/education/students",
+   "cost": "Free for students",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Certificate and badge for the full course; license included",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Programming learning badges",
+   "url": "https://education.ni.com/badges/resources/985/labview-programming",
+   "cost": "Free badges",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical"
+   ],
+   "note": "Short learning badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens EDA",
+   "type": "certificate",
+   "name": "Level 1 digital badges",
+   "url": "https://www.siemens.com/en-us/training/eda/badging-certification/",
+   "cost": "Free Level 1 badges",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Chip and board design tools",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cadence",
+   "type": "certificate",
+   "name": "Digital badges for online courses",
+   "url": "https://www.cadence.com/en_US/home/training/digital-badges.html",
+   "cost": "Free badge exams; courses come through a university or company account",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Analog, digital and verification tracks",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Microchip",
+   "type": "certificate",
+   "name": "Microchip University",
+   "url": "https://techtrain.microchip.com/mu",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Embedded control, motor control and power supply classes",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Infineon",
+   "type": "certificate",
+   "name": "Infineon Academy",
+   "url": "https://training.infineon.com/",
+   "cost": "Free account",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "More than 2,000 courses on power, sensors and microcontrollers",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "STMicroelectronics",
+   "type": "certificate",
+   "name": "STM32 online training",
+   "url": "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Course material only; no certificate stated",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "type": "certificate",
+   "name": "nRF Connect SDK Fundamentals",
+   "url": "https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/",
+   "cost": "Free; needs a development kit",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical"
+   ],
+   "note": "Zephyr real-time firmware, with a certificate",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "type": "certificate",
+   "name": "Bluetooth Low Energy Fundamentals",
+   "url": "https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/",
+   "cost": "Free; needs a development kit",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "biomedical"
+   ],
+   "note": "For wearables and connected devices, with a certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "type": "certificate",
+   "name": "Designing Low-Power Bluetooth LE Products",
+   "url": "https://academy.nordicsemi.com/courses/designing-low-power-bluetooth-le-products/",
+   "cost": "Free; needs extra hardware",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical"
+   ],
+   "note": "Battery life measurement",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Edge Impulse",
+   "type": "certificate",
+   "name": "Edge AI Fundamentals",
+   "url": "https://docs.edgeimpulse.com/knowledge/courses/edge-ai-fundamentals/test-and-certification",
+   "cost": "No fee listed",
+   "free": false,
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "note": "Needs 80% on a test you can retake",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Getting Started with AI on Jetson Nano",
+   "url": "https://www.nvidia.com/en-gb/training/online/",
+   "cost": "Free, 8 hours; needs a Jetson Nano",
+   "free": true,
+   "majors": [
+    "computer",
+    "compsci",
+    "electrical"
+   ],
+   "note": "On NVIDIA's self-paced course list",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Accelerated Computing in Modern CUDA C++",
+   "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-AC-04+V2",
+   "cost": "$90",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "GPU programming with a certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "OpenCV",
+   "type": "certificate",
+   "name": "OpenCV Bootcamp",
+   "url": "https://opencv.org/university/free-opencv-course/",
+   "cost": "Free, about 3 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Computer vision basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "OpenCV",
+   "type": "certificate",
+   "name": "PyTorch Bootcamp",
+   "url": "https://opencv.org/university/free-pytorch-course/",
+   "cost": "Free, about 5 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Deep learning basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Hugging Face",
+   "type": "certificate",
+   "name": "Deep Reinforcement Learning Course",
+   "url": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Pass 80% of the assignments for the certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Hugging Face",
+   "type": "certificate",
+   "name": "AI Agents Course",
+   "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Final project scored on a benchmark",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Hugging Face",
+   "type": "certificate",
+   "name": "Model Context Protocol Course",
+   "url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Connecting models to tools",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Building with the Claude API",
+   "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude Code in Action",
+   "url": "https://academy.claude.com/courses/claude-code-in-action",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Model Context Protocol",
+   "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "OpenAI Academy courses",
+   "url": "https://academy.openai.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Badges and completion certificates; OpenAI says these are not certifications",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google",
+   "type": "certificate",
+   "name": "Android Basics with Compose",
+   "url": "https://developer.android.com/courses/android-basics-compose/course",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Badges for each pathway",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google",
+   "type": "certificate",
+   "name": "Introduction to Generative AI",
+   "url": "https://www.skills.google/course_templates/536",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Google Skills badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google",
+   "type": "certificate",
+   "name": "Introduction to Large Language Models",
+   "url": "https://www.skills.google/course_templates/539",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Google Skills badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google (Kaggle)",
+   "type": "certificate",
+   "name": "Intro to Machine Learning",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google (Kaggle)",
+   "type": "certificate",
+   "name": "Intro to SQL",
+   "url": "https://www.kaggle.com/learn/intro-to-sql",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google (Kaggle)",
+   "type": "certificate",
+   "name": "Pandas",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Microsoft",
+   "type": "certificate",
+   "name": "Applied Skills credentials",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Lab-based assessments",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "GitHub",
+   "type": "certificate",
+   "name": "GitHub Foundations certification",
+   "url": "https://education.github.com/experiences/foundations_certificate",
+   "cost": "Free for verified students",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Exam fee waived for students",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AWS",
+   "type": "certificate",
+   "name": "AWS Educate badges",
+   "url": "https://aws.amazon.com/education/awseducate/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Cloud and machine learning badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AWS",
+   "type": "certificate",
+   "name": "AWS training badges",
+   "url": "https://aws.amazon.com/training/badges/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Knowledge badges from Skill Builder",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "IBM",
+   "type": "certificate",
+   "name": "SkillsBuild AI and cybersecurity fundamentals",
+   "url": "https://skillsbuild.org/learning-catalog/university-catalog",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "IBM digital credentials; pick the course in the catalog",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "IBM",
+   "type": "certificate",
+   "name": "IBM Z Xplore Concepts badge",
+   "url": "https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Mainframe skills",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Oracle",
+   "type": "certificate",
+   "name": "OCI Foundations Associate",
+   "url": "https://learn.oracle.com/ols/learning-path/become-an-oci-foundations-associate/163512/163541",
+   "cost": "Free training and exam",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "A full certification at no cost",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Oracle",
+   "type": "certificate",
+   "name": "OCI AI Foundations Associate",
+   "url": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-ai-foundations-associate-2026/163544",
+   "cost": "Free training and exam",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "A full certification at no cost",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Oracle",
+   "type": "certificate",
+   "name": "Primavera Cloud Schedule Management badge",
+   "url": "https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial"
+   ],
+   "note": "Construction scheduling; needs 80% on the assessment",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Databricks Fundamentals",
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Generative AI Fundamentals",
+   "url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Snowflake",
+   "type": "certificate",
+   "name": "Hands-On Essentials: Data Warehousing Workshop",
+   "url": "https://learn.snowflake.com/en/courses/uni-essdww101/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MongoDB",
+   "type": "certificate",
+   "name": "Associate Developer certification for students",
+   "url": "https://www.mongodb.com/students",
+   "cost": "Free for students",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Through the GitHub Student Developer Pack, after a learning path",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Salesforce",
+   "type": "certificate",
+   "name": "Trailhead Admin Beginner trail",
+   "url": "https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Hands-on badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Atlassian",
+   "type": "certificate",
+   "name": "Cloud Fundamentals certificate",
+   "url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Jira and Confluence basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Neo4j",
+   "type": "certificate",
+   "name": "Neo4j Certified Professional",
+   "url": "https://graphacademy.neo4j.com/certifications/",
+   "cost": "Free exam",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Graph databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "New Relic",
+   "type": "certificate",
+   "name": "New Relic Verified Foundation",
+   "url": "https://learn.newrelic.com/page/new-relic-verified-foundation-nvf",
+   "cost": "Free exam",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Monitoring and observability",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Datadog",
+   "type": "certificate",
+   "name": "Learning path badges",
+   "url": "https://www.datadoghq.com/blog/datadog-learning-paths/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Monitoring and reliability",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Grafana Labs",
+   "type": "certificate",
+   "name": "GROT Academy badges",
+   "url": "https://learn.grafana.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Dashboards and monitoring",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "dbt Labs",
+   "type": "certificate",
+   "name": "dbt Fundamentals",
+   "url": "https://learn.getdbt.com/courses/dbt-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Data pipelines",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cockroach Labs",
+   "type": "certificate",
+   "name": "CockroachDB University",
+   "url": "https://learn.cockroachlabs.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Distributed databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Postman",
+   "type": "certificate",
+   "name": "Postman Academy",
+   "url": "https://academy.postman.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci"
+   ],
+   "note": "API student expert badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "HackerRank",
+   "type": "certificate",
+   "name": "SQL (Basic) certificate",
+   "url": "https://www.hackerrank.com/skills-verification/sql_basic",
+   "cost": "Free, 30 minutes",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "HackerRank",
+   "type": "certificate",
+   "name": "Problem Solving (Basic) certificate",
+   "url": "https://www.hackerrank.com/skills-verification/problem_solving_basic",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "HackerRank",
+   "type": "certificate",
+   "name": "Python (Basic) certificate",
+   "url": "https://www.hackerrank.com/skills-verification/python_basic",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "industrial"
+   ],
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "certificate",
+   "name": "C++ Essentials 1",
+   "url": "https://www.netacad.com/courses/c-plus-plus-essentials-1",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "certificate",
+   "name": "Python Essentials 1",
+   "url": "https://www.netacad.com/courses/python-essentials-1",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "certificate",
+   "name": "Networking Basics",
+   "url": "https://www.netacad.com/courses/networking-basics",
+   "cost": "Free, 22 hours",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "certificate",
+   "name": "Introduction to Cybersecurity",
+   "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "certificate",
+   "name": "Ethical Hacker",
+   "url": "https://www.netacad.com/courses/ethical-hacker",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Longer, hands-on security course",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Fortinet",
+   "type": "certificate",
+   "name": "Fortinet Certified Fundamentals in Cybersecurity",
+   "url": "https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity",
+   "cost": "Free training",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "First level of Fortinet's program",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Splunk (Cisco)",
+   "type": "certificate",
+   "name": "Splunk Academic Alliance",
+   "url": "https://www.splunk.com/en_us/resources/splunk-academic-alliance.html",
+   "cost": "Free for university students",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Training and certifications",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Linux Foundation",
+   "type": "certificate",
+   "name": "Introduction to Linux (LFS101)",
+   "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+   "cost": "Free course",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Asked for in embedded and cloud roles",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Linux Foundation",
+   "type": "certificate",
+   "name": "Developing Secure Software (LFD121)",
+   "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "Universal Robots Academy",
+   "url": "https://academy.universal-robots.com/",
+   "cost": "Free online modules",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "computer",
+    "industrial"
+   ],
+   "note": "Robot arm programming",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Schneider Electric",
+   "type": "certificate",
+   "name": "Schneider Electric University",
+   "url": "https://www.se.com/us/en/about-us/university/",
+   "cost": "Free courses; certification exams cost extra",
+   "free": true,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "environmental",
+    "industrial",
+    "computer"
+   ],
+   "note": "Energy efficiency, data centers and automation",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Danfoss",
+   "type": "certificate",
+   "name": "Danfoss Learning",
+   "url": "https://www.danfoss.com/en-us/service-and-support/learning/learning-faq/",
+   "cost": "Free online courses",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "environmental"
+   ],
+   "note": "Drives, heating and cooling; certificates for full programs",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Grundfos",
+   "type": "certificate",
+   "name": "Grundfos Ecademy",
+   "url": "https://www.grundfos.com/solutions/learn/ecademy",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "Pumps and water systems; certificates per learning track",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Enphase",
+   "type": "certificate",
+   "name": "Enphase University",
+   "url": "https://university.enphaseenergy.com/local/pages/?id=9",
+   "cost": "See the site",
+   "free": false,
+   "majors": [
+    "electrical"
+   ],
+   "note": "Solar and battery installer and design training, with certificates",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Vector",
+   "type": "certificate",
+   "name": "Free automotive network courses",
+   "url": "https://www.vector.com/en/business-unit/training-and-certification/elearning/",
+   "cost": "Free starter courses",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "CAN and vehicle networks; certificate not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Simpson Strong-Tie",
+   "type": "certificate",
+   "name": "Free training for engineers",
+   "url": "https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil"
+   ],
+   "note": "Connections, anchors and wood framing; continuing education hours",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Agilent",
+   "type": "certificate",
+   "name": "Agilent University free courses",
+   "url": "https://www.agilent.com/en/training-events/events/agilent-education",
+   "cost": "Free self-paced library",
+   "free": true,
+   "majors": [
+    "chemical",
+    "biomedical",
+    "environmental"
+   ],
+   "note": "Chromatography and spectroscopy",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Illumina",
+   "type": "certificate",
+   "name": "Illumina training",
+   "url": "https://www.illumina.com/services/training.html",
+   "cost": "Free self-paced courses",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "DNA sequencing",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens Healthineers",
+   "type": "certificate",
+   "name": "IHE Basics Online Training",
+   "url": "https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/",
+   "cost": "Free account",
+   "free": true,
+   "majors": [
+    "biomedical",
+    "compsci"
+   ],
+   "note": "Healthcare data exchange; needs 80% to earn the certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "SOLIDWORKS certification exams",
+   "url": "https://www.solidworks.com/solidworks-certification-program",
+   "cost": "$99 for CSWA or CSWP, $20 for CSWA-E; free through some schools",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "CSWA and CSWP",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "BlueDot Impact",
+   "type": "certificate",
+   "name": "Technical AI Safety",
+   "url": "https://bluedot.org/courses/technical-ai-safety",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Application rounds through March 2027; certificate not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "PMI",
+   "type": "certificate",
+   "name": "Project management basics (KICKOFF)",
+   "url": "https://www.pmi.org/kickoff",
+   "cost": "Free, 45 minutes",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Earns a badge you can share",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Hilti",
+   "type": "webinar",
+   "name": "Engineering webinars",
+   "url": "https://www.hilti.com/engineering",
+   "cost": "Free to join",
+   "free": true,
+   "majors": [
+    "civil"
+   ],
+   "note": "Live sessions on anchors and baseplates with continuing education credit; one is set for January 6, 2027",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Tensar",
+   "type": "webinar",
+   "name": "Free geogrid webinars",
+   "url": "https://www.tensarcorp.com/resources/webinars",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "On demand, 30-60 minutes, with professional development hours",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Geosyntec",
+   "type": "webinar",
+   "name": "On-demand technical webinars",
+   "url": "https://geosyntec.com/on-demand-webinars/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "environmental",
+    "civil"
+   ],
+   "note": "Dams, stormwater, groundwater and industrial water",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "COMSOL",
+   "type": "webinar",
+   "name": "COMSOL webinars",
+   "url": "https://www.comsol.com/events/webinars",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "chemical",
+    "aerospace",
+    "biomedical"
+   ],
+   "note": "Live and on demand, by physics area",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Analog Devices and others",
+   "type": "webinar",
+   "name": "All About Circuits industry webinars",
+   "url": "https://www.allaboutcircuits.com/industry-webinars/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Sessions from Analog Devices, Altium and others, on demand",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Keysight and others",
+   "type": "webinar",
+   "name": "DesignCon on-demand webinars",
+   "url": "https://prod65.designcon.com/en/resources/webinars.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Signal integrity and high-speed boards",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Ansys (AGI)",
+   "type": "webinar",
+   "name": "STK events and webinars",
+   "url": "https://www.agi.com/events",
+   "cost": "Free, self-paced",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "electrical"
+   ],
+   "note": "Mission and orbit simulation",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Agilent",
+   "type": "webinar",
+   "name": "Live and on-demand webinars",
+   "url": "https://www.agilent.com/en/training-events",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "chemical",
+    "biomedical",
+    "environmental"
+   ],
+   "note": "Lab methods and instruments",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens Healthineers",
+   "type": "webinar",
+   "name": "Siemens Healthineers Academy",
+   "url": "https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy",
+   "cost": "Free account",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "Webinars and courses on imaging and diagnostics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Esri",
+   "type": "webinar",
+   "name": "Events and webinars for engineers",
+   "url": "https://www.esri.com/en-us/industries/aec/events",
+   "cost": "Free webinars",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "Mapping for infrastructure",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens",
+   "type": "webinar",
+   "name": "Events and webinars",
+   "url": "https://www.siemens.com/en-us/events/",
+   "cost": "Free webinars",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "electrical",
+    "industrial"
+   ],
+   "note": "Design, manufacturing and electronics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "conference",
+   "name": "NVIDIA GTC 2027",
+   "url": "https://www.nvidia.com/gtc/",
+   "cost": "Paid; check for student and virtual options",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "AI, robotics and accelerated computing",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "location": "San Jose, CA and online",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google",
+   "type": "conference",
+   "name": "Google Cloud Next 2027",
+   "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Cloud and AI",
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cisco",
+   "type": "conference",
+   "name": "Cisco Live US 2027",
+   "url": "https://www.ciscolive.com/global.html",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Networking and security",
+   "start": "2027-06-06",
+   "end": "2027-06-10",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Snowflake",
+   "type": "conference",
+   "name": "Snowflake Summit 2027",
+   "url": "https://www.snowflake.com/en/summit/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Data engineering. Dates come from an event calendar; confirm on the site",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "location": "San Francisco, CA",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Microsoft",
+   "type": "conference",
+   "name": "Microsoft Build 2027",
+   "url": "https://build.microsoft.com/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Developer conference",
+   "start": "2027-06-09",
+   "end": "2027-06-10",
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Databricks",
+   "type": "conference",
+   "name": "Data + AI Summit 2027",
+   "url": "https://www.databricks.com/dataaisummit",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Data engineering and AI",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "location": "San Francisco, CA and online",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Datadog",
+   "type": "conference",
+   "name": "DASH 2027",
+   "url": "https://dash.datadoghq.com/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Reliability and monitoring",
+   "start": "2027-06-15",
+   "end": "2027-06-16",
+   "location": "New York, NY",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "type": "conference",
+   "name": "HPE Discover 2027",
+   "url": "https://www.hpe.com/us/en/discover.html",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Servers, storage and networking",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "location": "Las Vegas, NV",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Dell",
+   "type": "conference",
+   "name": "Dell Technologies World 2027",
+   "url": "https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Computing infrastructure",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Red Hat",
+   "type": "conference",
+   "name": "Red Hat Summit 2027",
+   "url": "https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Open source and Linux",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "location": "Boston, MA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Broadcom (VMware)",
+   "type": "conference",
+   "name": "VMware Explore 2027",
+   "url": "https://www.vmware.com/explore/us",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Virtualization and private cloud",
+   "start": "2027-05-10",
+   "end": "2027-05-13",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Dynatrace",
+   "type": "conference",
+   "name": "Dynatrace Perform 2027",
+   "url": "https://www.dynatrace.com/perform/pricing-travel/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Observability",
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Grafana Labs",
+   "type": "conference",
+   "name": "GrafanaCON 2027",
+   "url": "https://grafana.com/events/grafanacon/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Monitoring",
+   "start": "2027-04-27",
+   "end": "2027-04-29",
+   "location": "New York, NY",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Oracle",
+   "type": "conference",
+   "name": "Oracle AI World 2027",
+   "url": "https://www.oracle.com/ai-world/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Cloud and databases",
+   "start": "2027-10-18",
+   "end": "2027-10-21",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Microsoft",
+   "type": "conference",
+   "name": "Microsoft Ignite 2027",
+   "url": "https://ignite.microsoft.com/en-US/home",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "compsci"
+   ],
+   "note": "Cloud and security",
+   "start": "2027-11-16",
+   "end": "2027-11-19",
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Dassault Systemes",
+   "type": "conference",
+   "name": "3DEXPERIENCE World 2027",
+   "url": "https://www.3dexperienceworld.com/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "SOLIDWORKS user conference",
+   "start": "2027-02-14",
+   "end": "2027-02-17",
+   "location": "Nashville, TN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Esri",
+   "type": "conference",
+   "name": "Esri Developer & Technology Summit 2027",
+   "url": "https://www.esri.com/en-us/about/events/devtech/overview",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "civil",
+    "environmental"
+   ],
+   "note": "Mapping software development",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "location": "Palm Springs, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Esri",
+   "type": "conference",
+   "name": "Geodesign Summit 2027",
+   "url": "https://www.esri.com/en-us/about/events/geodesign-summit/overview",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "Planning with GIS",
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "location": "Redlands, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Esri",
+   "type": "conference",
+   "name": "Esri Education Summit 2027",
+   "url": "https://www.esri.com/en-us/about/events/education-summit/overview",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental",
+    "compsci"
+   ],
+   "note": "GIS in education",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "location": "San Diego, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Esri",
+   "type": "conference",
+   "name": "Esri User Conference 2027",
+   "url": "https://www.esri.com/en-us/about/events/uc/overview",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental",
+    "compsci"
+   ],
+   "note": "The largest GIS conference",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "location": "San Diego, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Synopsys",
+   "type": "conference",
+   "name": "SNUG Silicon Valley 2027",
+   "url": "https://www.synopsys.com/community/snug/snug-silicon-valley.html",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Chip design users group. Dates come from an event calendar; confirm on the site",
+   "start": "2027-03-10",
+   "end": "2027-03-11",
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Cadence",
+   "type": "conference",
+   "name": "CadenceLIVE Silicon Valley 2027",
+   "url": "https://events.cadence.com/CadenceLIVESV27",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Chip, board and system design",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens EDA",
+   "type": "conference",
+   "name": "User2User North America 2027",
+   "url": "https://www.siemens.com/en-us/events/u2u-conference/north-america/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Chip design users",
+   "start": "2027-05-04",
+   "end": "2027-05-05",
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Siemens",
+   "type": "conference",
+   "name": "Realize LIVE Americas 2027",
+   "url": "https://www.siemens.com/en-us/events/realize-live/americas/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "CAD, simulation and manufacturing",
+   "start": "2027-06-07",
+   "end": "2027-06-09",
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "MathWorks",
+   "type": "conference",
+   "name": "MathWorks Automotive Conference 2027",
+   "url": "https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Vehicle software and controls",
+   "start": "2027-05-04",
+   "end": "2027-05-04",
+   "location": "Plymouth, MI",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Dassault Systemes",
+   "type": "conference",
+   "name": "SIMULIA Americas User Conference 2027",
+   "url": "https://myevents.3ds.com/simulia-americas-users-conference-2027",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ],
+   "note": "Simulation",
+   "start": "2027-05-03",
+   "end": "2027-05-05",
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Dassault Systemes",
+   "type": "conference",
+   "name": "CATIA User Symposium Americas 2027",
+   "url": "https://myevents.3ds.com/catia-user-symposium-americas-2027",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace"
+   ],
+   "note": "CAD",
+   "start": "2027-05-03",
+   "end": "2027-05-06",
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Collier Aerospace",
+   "type": "conference",
+   "name": "HyperX User Conference 2027",
+   "url": "https://collieraerospace.com/hxuc-2027/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Composite structure sizing",
+   "start": "2027-05-05",
+   "end": "2027-05-06",
+   "location": "Newport News, VA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AVEVA",
+   "type": "conference",
+   "name": "AVEVA World 2027",
+   "url": "https://events.aveva.com/aw27-register-interest",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "chemical",
+    "industrial",
+    "electrical"
+   ],
+   "note": "Process plant software",
+   "start": "2027-05-18",
+   "end": "2027-05-20",
+   "location": "Nashville, TN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Emerson",
+   "type": "conference",
+   "name": "Emerson Exchange 2027",
+   "url": "https://www.emerson.com/en/corporate/events/emerson-exchange",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "chemical",
+    "electrical",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Process automation",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Rockwell Automation",
+   "type": "conference",
+   "name": "Automation Fair 2027",
+   "url": "https://www.rockwellautomation.com/en-us/events/automation-fair.html",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "industrial",
+    "electrical",
+    "mechanical",
+    "chemical"
+   ],
+   "note": "Industrial automation",
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "location": "Chicago, IL",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Autodesk",
+   "type": "conference",
+   "name": "Autodesk University 2027",
+   "url": "https://www.autodesk.com/autodesk-university/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "civil",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Design, construction and manufacturing. Dates come from an event calendar; confirm on the site",
+   "start": "2027-09-14",
+   "end": "2027-09-16",
+   "location": "Las Vegas, NV",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Bluebeam",
+   "type": "conference",
+   "name": "Bluebeam Unbound 2027",
+   "url": "https://unbound.bluebeam.com",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "Construction documents",
+   "start": "2027-04-06",
+   "end": "2027-04-08",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Procore",
+   "type": "conference",
+   "name": "Groundbreak 2027",
+   "url": "https://www.procore.com/groundbreak",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "civil",
+    "industrial"
+   ],
+   "note": "Construction technology",
+   "start": "2027-09-15",
+   "end": "2027-09-16",
+   "location": "Anaheim, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Trimble",
+   "type": "conference",
+   "name": "Trimble Dimensions 2027",
+   "url": "https://www.trimble.com/en/our-company/events/dimensions/overview",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "Surveying and construction. Dates come from an event calendar; confirm on the site",
+   "start": "2027-10-25",
+   "end": "2027-10-27",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "COMSOL",
+   "type": "conference",
+   "name": "COMSOL Conference Boston 2027",
+   "url": "https://www.comsol.com/conference/boston",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "chemical",
+    "aerospace",
+    "biomedical"
+   ],
+   "note": "Multiphysics simulation",
+   "start": "2027-10-04",
+   "end": "2027-10-06",
+   "location": "Boston, MA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "SAP",
+   "type": "conference",
+   "name": "SAP Sapphire 2027",
+   "url": "https://www.sap.com/campaigns/nl/sap-sapphire-orlando",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Business software",
+   "start": "2027-05-24",
+   "end": "2027-05-26",
+   "location": "Orlando, FL",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Robotics industry (A3)",
+   "type": "conference",
+   "name": "Automate 2027",
+   "url": "https://www.automateshow.com/",
+   "cost": "Free registration",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "computer",
+    "industrial",
+    "compsci"
+   ],
+   "note": "The largest robotics show in North America; many employers exhibit",
+   "start": "2027-05-10",
+   "end": "2027-05-13",
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Electronics industry",
+   "type": "conference",
+   "name": "DesignCon 2027",
+   "url": "https://www.designcon.com/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Chip, board and system design",
+   "start": "2027-02-02",
+   "end": "2027-02-04",
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Electronics industry",
+   "type": "conference",
+   "name": "APEX EXPO 2027",
+   "url": "https://www.apexexpo.org/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Electronics manufacturing",
+   "start": "2027-04-03",
+   "end": "2027-04-08",
+   "location": "Anaheim, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "KiCad",
+   "type": "conference",
+   "name": "KiCon North America 2027",
+   "url": "https://kicon.kicad.org/na2027/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Open source circuit board design",
+   "start": "2027-06-09",
+   "end": "2027-06-11",
+   "location": "San Jose, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "RISC-V International",
+   "type": "conference",
+   "name": "RISC-V Summit North America 2027",
+   "url": "https://riscv.org/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Open processor architecture",
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Additive manufacturing industry",
+   "type": "conference",
+   "name": "AMUG Conference 2027",
+   "url": "https://www.amug.com/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "3D printing users",
+   "start": "2027-03-14",
+   "end": "2027-03-18",
+   "location": "Atlantic City, NJ",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Shell",
+   "type": "hackathon",
+   "name": "Shell Eco-marathon United States 2027",
+   "url": "https://www.shellecomarathon.com/programme.html",
+   "cost": "Free registration",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "aerospace",
+    "computer",
+    "chemical",
+    "environmental"
+   ],
+   "note": "Build an ultra-efficient vehicle; team event",
+   "start": "2027-04-06",
+   "end": "2027-04-10",
+   "location": "Indianapolis, IN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Citadel",
+   "type": "hackathon",
+   "name": "Citadel Women's Datathon 2027",
+   "url": "https://www.citadel.com/careers/programs-and-events/datathons/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Other datathons are announced on the same page",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "location": "Miami, FL",
+   "deadline": "2027-01-11",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Citadel Securities",
+   "type": "hackathon",
+   "name": "Citadel Securities Terminal",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/terminal/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Online algorithm game for teams; the round posted now is for India",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Citadel Securities",
+   "type": "hackathon",
+   "name": "The Trading Invitational",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Trading competition; 2027 dates not posted",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Jane Street",
+   "type": "hackathon",
+   "name": "Electronic Trading Challenge and programs",
+   "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "In person, by city",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "IMC Trading",
+   "type": "hackathon",
+   "name": "IMC Prosperity",
+   "url": "https://prosperity.imc.com",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Online trading game each spring; 2027 dates not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "WorldQuant",
+   "type": "hackathon",
+   "name": "International Quant Championship",
+   "url": "https://www.worldquant.com/iqc/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Usually starts in March; 2027 not announced when checked",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "JPMorganChase",
+   "type": "hackathon",
+   "name": "Code for Good",
+   "url": "https://www.jpmorganchase.com/careers",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Applications usually open in early August; can lead to internship interviews",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Capital One",
+   "type": "hackathon",
+   "name": "Tech Summit",
+   "url": "https://www.capitalonecareers.com",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Virtual; ran in late July 2026",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Microsoft",
+   "type": "hackathon",
+   "name": "Imagine Cup 2027",
+   "url": "https://www.microsoft.com/en-us/startups/imaginecup2027",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "For startups now, with a student category; listings give January 8 or February 28 as the deadline",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Apple",
+   "type": "hackathon",
+   "name": "Swift Student Challenge",
+   "url": "https://developer.apple.com/swift-student-challenge/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Opens each February",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Amazon",
+   "type": "hackathon",
+   "name": "Nova AI Challenge",
+   "url": "https://www.amazon.science/nova-ai-challenge",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "University teams",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google",
+   "type": "hackathon",
+   "name": "Google Summer of Code",
+   "url": "https://summerofcode.withgoogle.com",
+   "cost": "Free; pays a stipend",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Open source projects; applications usually open in March or April",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Google (Kaggle)",
+   "type": "hackathon",
+   "name": "Kaggle competitions",
+   "url": "https://www.kaggle.com/competitions",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Rolling; many are run by companies",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "GitHub",
+   "type": "hackathon",
+   "name": "Game Off",
+   "url": "https://gameoff.github.com",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Every November",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AWS, Google Cloud, Microsoft and others",
+   "type": "hackathon",
+   "name": "Company hackathons on Devpost",
+   "url": "https://devpost.com/hackathons",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Rolling; filter by online",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AI labs",
+   "type": "hackathon",
+   "name": "AI hackathons on Cerebral Valley",
+   "url": "https://cerebralvalley.ai/events",
+   "cost": "Free for most",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Usually announced a few weeks ahead",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AMD",
+   "type": "hackathon",
+   "name": "AMD Open Hardware Design Competition 2027",
+   "url": "https://openhw.eu/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "FPGA and GPU projects; project due June 15, 2027",
+   "start": "2027-03-15",
+   "end": "2027-06-15",
+   "location": "Online",
+   "deadline": "2027-03-15",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Infineon, Nordic, Arduino and others",
+   "type": "hackathon",
+   "name": "Hardware contests on Hackster",
+   "url": "https://www.hackster.io/contests",
+   "cost": "Free to enter",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Nordic's contest runs to April 26, 2027 and Arduino's to June 28",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "NASA Space Apps Challenge",
+   "url": "https://www.spaceappschallenge.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental"
+   ],
+   "note": "Every fall, in local sites and online",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "NASA Lunabotics",
+   "url": "https://www.nasa.gov/learning-resources/lunabotics-challenge/",
+   "cost": "Free to register",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Build a lunar robot; registration closes January 15, 2027",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "location": "Kennedy Space Center, FL",
+   "deadline": "2027-01-15",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "Moon Base Challenge",
+   "url": "https://moonbasechallenge.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "civil",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Registration closes January 25; papers due February 22",
+   "start": "2027-05-06",
+   "end": "2027-05-06",
+   "location": "See the site",
+   "deadline": "2027-01-25",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "Gateways to Blue Skies",
+   "url": "https://blueskies.nianet.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "environmental"
+   ],
+   "note": "Aviation systems; proposals due February 22",
+   "start": "2027-05-01",
+   "end": "2027-05-31",
+   "location": "See the site",
+   "deadline": "2027-02-22",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "RASC-AL",
+   "url": "https://rascal.nianet.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Space mission concepts; proposals due February 24",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "location": "Cocoa Beach, FL",
+   "deadline": "2027-02-24",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "NASA",
+   "type": "hackathon",
+   "name": "Human Lander Challenge",
+   "url": "https://hulc.nianet.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "chemical",
+    "electrical"
+   ],
+   "note": "Proposals due March 4",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "location": "Huntsville, AL",
+   "deadline": "2027-03-04",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Bell and the Vertical Flight Society",
+   "type": "hackathon",
+   "name": "Student Design Competition",
+   "url": "https://vtol.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "mechanical"
+   ],
+   "note": "Aircraft design by teams of up to ten",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "location": "Online",
+   "deadline": "2027-05-31",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "AIAA with industry sponsors",
+   "type": "hackathon",
+   "name": "Design/Build/Fly 2027",
+   "url": "https://www.aiaa.org/dbf",
+   "cost": "Team fee may apply",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical"
+   ],
+   "note": "Radio-controlled aircraft",
+   "start": "2027-04-15",
+   "end": "2027-04-18",
+   "location": "Tucson, AZ",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "The Mars Society",
+   "type": "hackathon",
+   "name": "University Rover Challenge 2027",
+   "url": "https://urc.marssociety.org",
+   "cost": "Team fee may apply",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Mars rover competition",
+   "start": "2027-06-02",
+   "end": "2027-06-05",
+   "location": "Utah",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "General Motors and SAE",
+   "type": "hackathon",
+   "name": "SAE student events: Baja, Aero Design, CivicProgress and Formula SAE",
+   "url": "https://www.sae.org/events/student",
+   "cost": "Varies",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "electrical",
+    "industrial"
+   ],
+   "note": "GM's virtual CivicProgress Challenge is April 16, 2027",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "General Motors, Stellantis and MathWorks",
+   "type": "hackathon",
+   "name": "EcoCAR Innovation Challenge",
+   "url": "https://avtcseries.org/about-avtc/",
+   "cost": "Free; through 20 selected universities",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Runs 2026 to 2030",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Medtronic and BMES",
+   "type": "hackathon",
+   "name": "Student Design Competition",
+   "url": "https://www.bmes.org/2026/student-design-competition",
+   "cost": "Free to submit",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "The 2026 deadline was June 23; the 2027 page was not up yet",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Johns Hopkins with medtech judges",
+   "type": "hackathon",
+   "name": "Healthcare Design Competition 2027",
+   "url": "https://cbid.bme.jhu.edu/news-events/design-competition/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Past judges came from Medtronic and J&J",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "ExxonMobil and AIChE RAPID",
+   "type": "hackathon",
+   "name": "ChemE Cube Competition",
+   "url": "https://rapid.aiche.org/education-workforce-development/cheme-cube-competition",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Build a one-cubic-foot plant; the 2027 topic is coming",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Chevron and AIChE",
+   "type": "hackathon",
+   "name": "Chem-E-Car and student competitions",
+   "url": "https://www.aiche.org/community/awards/student-awards-competitions",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Regional rounds lead to the national final",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Deloitte",
+   "type": "hackathon",
+   "name": "National Undergraduate Case Competition",
+   "url": "https://soreno.ai/articles/deloitte-consulting-national-undergraduate-case-competition",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "compsci",
+    "civil"
+   ],
+   "note": "Applications usually close in late January or early February; this link is a guide",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Geosyntec",
+   "type": "hackathon",
+   "name": "Groundwater student paper competition",
+   "url": "https://geosyntec.com/category/basic-pages/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "environmental",
+    "civil"
+   ],
+   "note": "For student papers on groundwater",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  }
+ ]
+}

@@ -2,6 +2,7 @@
 
 Two inputs:
   learning_seed.json     certificates checked by hand (name, cost for a student, link).
+  company_programs.json  certificates that companies run (read by programs.py).
   learning_sources.json  public GitHub lists of free courses. Each list is cloned, its
                          markdown is read, and every course link becomes one row.
 
@@ -27,6 +28,8 @@ import shutil
 import subprocess
 import sys
 from urllib.parse import urlparse
+
+import programs
 
 HERE = pathlib.Path(__file__).parent
 CACHE = HERE / "cache" / "learning"
@@ -262,6 +265,7 @@ def certificates():
             if general and any(c.get("url") and c["url"] == k.get("url") or k["name"].split()[0].lower() == first for k in out[m]):
                 continue                                               # the major already has its own row for this one
             out[m].append({k: v for k, v in c.items() if k != "majors"})
+    programs.add_certificates(out)
     for m in out:
         out[m].sort(key=lambda c: (0 if c["free"] else 2 if c.get("best_paid") else 1))
     return out, seed["checked"]
@@ -320,7 +324,9 @@ def write_pages(certs, courses, checked, today):
             page += ["", "## Courses", "", "No public course list for this major has been added yet."]
         (folder / "README.md").write_text("\n".join(page) + "\n")
     sources = json.loads((HERE / "learning_sources.json").read_text())["lists"]
-    index += ["", "## Where the courses come from", ""]
+    index += ["", "[Every company certificate in one table](companies.md)", "", "## Where the courses come from", ""]
+    (root / "companies.md").write_text(programs.page((("certificate", "Certificates and badges"),), "Certificates from companies",
+        "Certificates, badges and job simulations that companies run themselves."))
     index += [f"- [{s['repo']}](https://github.com/{s['repo']})" for s in sources]
     index += ["", "A course can sit under more than one major. Embedded systems shows under computer engineering and computer science.", ""]
     (root / "README.md").write_text("\n".join(index))

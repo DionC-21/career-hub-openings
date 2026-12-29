@@ -28,7 +28,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEAD_FILE = os.path.join(HERE, "dead_links.json")
-LISTS = ("certificates", "courses", "conferences", "seminars", "hackathons", "programs")
+LISTS = ("certificates", "courses", "conferences", "seminars", "hackathons", "programs", "competitions")
 AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
          "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 GONE = (404, 410)
