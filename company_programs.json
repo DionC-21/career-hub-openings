@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json.",
+ "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read).",
  "programs": [
   {
    "company": "JPMorganChase",
@@ -13,7 +13,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Java, Spring Boot, Kafka and databases"
+   "note": "Java, Spring Boot, Kafka and databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Walmart",
@@ -26,7 +28,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Self-paced tasks set by Walmart engineers"
+   "note": "Self-paced tasks set by Walmart engineers",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Accenture",
@@ -39,7 +43,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Self-paced tasks from Accenture North America"
+   "note": "Self-paced tasks from Accenture North America",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AWS",
@@ -52,7 +58,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Design a cloud architecture for a client"
+   "note": "Design a cloud architecture for a client",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Mastercard",
@@ -65,7 +73,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Security awareness team tasks"
+   "note": "Security awareness team tasks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "BCG",
@@ -78,7 +88,9 @@
     "compsci",
     "industrial"
    ],
-   "note": "Customer churn analysis in Python"
+   "note": "Customer churn analysis in Python",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Tata",
@@ -91,7 +103,9 @@
     "compsci",
     "industrial"
    ],
-   "note": "Data analysis with generative AI"
+   "note": "Data analysis with generative AI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Deloitte",
@@ -104,7 +118,9 @@
     "compsci",
     "industrial"
    ],
-   "note": "Set by Deloitte Australia; open to anyone"
+   "note": "Set by Deloitte Australia; open to anyone",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Skyscanner",
@@ -116,7 +132,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "React date picker task"
+   "note": "React date picker task",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "GE Aerospace",
@@ -129,7 +147,9 @@
     "aerospace",
     "mechanical"
    ],
-   "note": "Propulsion design choices and trade-offs"
+   "note": "Propulsion design choices and trade-offs",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "GE Aerospace",
@@ -143,7 +163,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Introductory level"
+   "note": "Introductory level",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "GE Aerospace",
@@ -157,7 +179,9 @@
     "mechanical",
     "industrial"
    ],
-   "note": "Manufacturing and supply chain tasks"
+   "note": "Manufacturing and supply chain tasks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Johnson & Johnson",
@@ -172,7 +196,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Robotics and control tasks from J&J"
+   "note": "Robotics and control tasks from J&J",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens Mobility",
@@ -185,7 +211,9 @@
     "industrial",
     "mechanical"
    ],
-   "note": "Process analysis for rail manufacturing"
+   "note": "Process analysis for rail manufacturing",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens Mobility",
@@ -199,7 +227,9 @@
     "mechanical",
     "civil"
    ],
-   "note": "Rail project management"
+   "note": "Rail project management",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "CBRE",
@@ -212,7 +242,9 @@
     "civil",
     "industrial"
    ],
-   "note": "Building project management"
+   "note": "Building project management",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Pfizer",
@@ -225,7 +257,9 @@
     "biomedical",
     "chemical"
    ],
-   "note": "How a medicine is developed; set by Pfizer UK"
+   "note": "How a medicine is developed; set by Pfizer UK",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -245,7 +279,9 @@
     "industrial",
     "environmental"
    ],
-   "note": "Certificate on completion, no exam"
+   "note": "Certificate on completion, no exam",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -261,7 +297,9 @@
     "computer",
     "biomedical"
    ],
-   "note": "Certificate on completion, no exam"
+   "note": "Certificate on completion, no exam",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -276,7 +314,9 @@
     "electrical",
     "computer"
    ],
-   "note": "PID tuning and feedback control"
+   "note": "PID tuning and feedback control",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -290,7 +330,9 @@
     "computer",
     "biomedical"
    ],
-   "note": "Filtering and spectral analysis"
+   "note": "Filtering and spectral analysis",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -305,7 +347,9 @@
     "biomedical",
     "compsci"
    ],
-   "note": "Useful for medical imaging and vision"
+   "note": "Useful for medical imaging and vision",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -321,7 +365,9 @@
     "biomedical",
     "industrial"
    ],
-   "note": "Classification from start to finish"
+   "note": "Classification from start to finish",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -336,7 +382,9 @@
     "electrical",
     "biomedical"
    ],
-   "note": "Image classification with pretrained networks"
+   "note": "Image classification with pretrained networks",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -349,7 +397,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Simscape circuits"
+   "note": "Simscape circuits",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -361,7 +411,9 @@
    "majors": [
     "electrical"
    ],
-   "note": "Converters and motor drives"
+   "note": "Converters and motor drives",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -374,7 +426,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Digital communication links"
+   "note": "Digital communication links",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -389,7 +443,9 @@
     "civil",
     "biomedical"
    ],
-   "note": "Structural finite element analysis"
+   "note": "Structural finite element analysis",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -404,7 +460,9 @@
     "chemical",
     "environmental"
    ],
-   "note": "Computational fluid dynamics"
+   "note": "Computational fluid dynamics",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -417,7 +475,9 @@
     "mechanical",
     "aerospace"
    ],
-   "note": "Vibration of structures"
+   "note": "Vibration of structures",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -430,7 +490,9 @@
     "mechanical",
     "aerospace"
    ],
-   "note": "Contact in finite element models"
+   "note": "Contact in finite element models",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -444,7 +506,9 @@
     "aerospace",
     "civil"
    ],
-   "note": "Fast design checks"
+   "note": "Fast design checks",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys",
@@ -458,7 +522,9 @@
     "aerospace",
     "chemical"
    ],
-   "note": "Fast flow checks"
+   "note": "Fast flow checks",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Autodesk",
@@ -470,7 +536,9 @@
    "majors": [
     "civil"
    ],
-   "note": "Certificate after passing the course test"
+   "note": "Certificate after passing the course test",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Autodesk",
@@ -482,7 +550,9 @@
    "majors": [
     "civil"
    ],
-   "note": "Certificate after passing the course test"
+   "note": "Certificate after passing the course test",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Autodesk",
@@ -497,7 +567,9 @@
     "industrial",
     "biomedical"
    ],
-   "note": "CAD basics in Fusion"
+   "note": "CAD basics in Fusion",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Bentley Systems",
@@ -509,20 +581,24 @@
    "majors": [
     "civil"
    ],
-   "note": "Needs 80% on the assessment"
+   "note": "Needs 80% on the assessment",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Bentley Systems",
    "type": "certificate",
    "name": "Bentley Education software courses",
-   "url": "https://bentley.com/education/edu-learn",
+   "url": "https://education.bentley.com/",
    "cost": "Free for students",
    "free": true,
    "majors": [
     "civil",
     "environmental"
    ],
-   "note": "MicroStation, OpenRoads and STAAD, with certificates"
+   "note": "MicroStation, OpenRoads and STAAD, with certificates",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Altium",
@@ -535,7 +611,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Certificate and badge for the full course; license included"
+   "note": "Certificate and badge for the full course; license included",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NI (Emerson)",
@@ -550,20 +628,24 @@
     "mechanical",
     "biomedical"
    ],
-   "note": "Short learning badges"
+   "note": "Short learning badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens EDA",
    "type": "certificate",
    "name": "Level 1 digital badges",
-   "url": "https://eda.sw.siemens.com/en-US/eda-training/badging-certification",
+   "url": "https://www.siemens.com/en-us/training/eda/badging-certification/",
    "cost": "Free Level 1 badges",
    "free": true,
    "majors": [
     "electrical",
     "computer"
    ],
-   "note": "Chip and board design tools"
+   "note": "Chip and board design tools",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cadence",
@@ -576,7 +658,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Analog, digital and verification tracks"
+   "note": "Analog, digital and verification tracks",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Microchip",
@@ -589,7 +673,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Embedded control, motor control and power supply classes; certificate when a class is completed"
+   "note": "Embedded control, motor control and power supply classes",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Infineon",
@@ -602,7 +688,9 @@
     "electrical",
     "computer"
    ],
-   "note": "More than 2,000 courses on power, sensors and microcontrollers"
+   "note": "More than 2,000 courses on power, sensors and microcontrollers",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "STMicroelectronics",
@@ -615,7 +703,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Course material only; no certificate stated"
+   "note": "Course material only; no certificate stated",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Nordic Semiconductor",
@@ -628,7 +718,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Zephyr real-time firmware, with a certificate"
+   "note": "Zephyr real-time firmware, with a certificate",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Nordic Semiconductor",
@@ -642,7 +734,9 @@
     "electrical",
     "biomedical"
    ],
-   "note": "For wearables and connected devices, with a certificate"
+   "note": "For wearables and connected devices, with a certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Nordic Semiconductor",
@@ -655,7 +749,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Battery life measurement"
+   "note": "Battery life measurement",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Edge Impulse",
@@ -669,7 +765,9 @@
     "electrical",
     "compsci"
    ],
-   "note": "Needs 80% on a test you can retake"
+   "note": "Needs 80% on a test you can retake",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NVIDIA",
@@ -683,7 +781,9 @@
     "compsci",
     "electrical"
    ],
-   "note": "On NVIDIA's self-paced course list"
+   "note": "On NVIDIA's self-paced course list",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NVIDIA",
@@ -696,7 +796,9 @@
     "compsci",
     "computer"
    ],
-   "note": "GPU programming with a certificate"
+   "note": "GPU programming with a certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "OpenCV",
@@ -710,7 +812,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Computer vision basics"
+   "note": "Computer vision basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "OpenCV",
@@ -723,7 +827,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Deep learning basics"
+   "note": "Deep learning basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Hugging Face",
@@ -736,7 +842,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Pass 80% of the assignments for the certificate"
+   "note": "Pass 80% of the assignments for the certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Hugging Face",
@@ -749,7 +857,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Final project scored on a benchmark"
+   "note": "Final project scored on a benchmark",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Hugging Face",
@@ -762,7 +872,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Connecting models to tools"
+   "note": "Connecting models to tools",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Anthropic",
@@ -775,7 +887,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Anthropic",
@@ -788,7 +902,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Anthropic",
@@ -801,7 +917,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "OpenAI",
@@ -814,7 +932,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Badges and completion certificates; OpenAI says these are not certifications"
+   "note": "Badges and completion certificates; OpenAI says these are not certifications",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google",
@@ -827,7 +947,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Badges for each pathway"
+   "note": "Badges for each pathway",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google",
@@ -840,7 +962,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Google Skills badge"
+   "note": "Google Skills badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google",
@@ -853,7 +977,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Google Skills badge"
+   "note": "Google Skills badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google (Kaggle)",
@@ -867,7 +993,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google (Kaggle)",
@@ -881,7 +1009,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google (Kaggle)",
@@ -895,7 +1025,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Course certificate"
+   "note": "Course certificate",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Microsoft",
@@ -908,7 +1040,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Lab-based assessments"
+   "note": "Lab-based assessments",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "GitHub",
@@ -921,7 +1055,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Exam fee waived for students"
+   "note": "Exam fee waived for students",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AWS",
@@ -934,7 +1070,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Cloud and machine learning badges"
+   "note": "Cloud and machine learning badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AWS",
@@ -947,13 +1085,15 @@
     "compsci",
     "computer"
    ],
-   "note": "Knowledge badges from Skill Builder"
+   "note": "Knowledge badges from Skill Builder",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "IBM",
    "type": "certificate",
-   "name": "Artificial Intelligence Fundamentals",
-   "url": "https://skillsbuild.org/college-students/course-catalog/artificial-intelligence-fundamentals",
+   "name": "SkillsBuild AI and cybersecurity fundamentals",
+   "url": "https://skillsbuild.org/learning-catalog/university-catalog",
    "cost": "Free",
    "free": true,
    "majors": [
@@ -961,20 +1101,9 @@
     "computer",
     "industrial"
    ],
-   "note": "IBM digital credential"
-  },
-  {
-   "company": "IBM",
-   "type": "certificate",
-   "name": "Cybersecurity Fundamentals",
-   "url": "https://skillsbuild.org/college-students/course-catalog/cybersecurity-fundamentals",
-   "cost": "Free",
-   "free": true,
-   "majors": [
-    "compsci",
-    "computer"
-   ],
-   "note": "IBM digital credential"
+   "note": "IBM digital credentials; pick the course in the catalog",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "IBM",
@@ -987,7 +1116,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Mainframe skills"
+   "note": "Mainframe skills",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Oracle",
@@ -1000,7 +1131,9 @@
     "compsci",
     "computer"
    ],
-   "note": "A full certification at no cost"
+   "note": "A full certification at no cost",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Oracle",
@@ -1013,7 +1146,9 @@
     "compsci",
     "computer"
    ],
-   "note": "A full certification at no cost"
+   "note": "A full certification at no cost",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Oracle",
@@ -1026,20 +1161,24 @@
     "civil",
     "industrial"
    ],
-   "note": "Construction scheduling; needs 80% on the assessment"
+   "note": "Construction scheduling; needs 80% on the assessment",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Databricks",
    "type": "certificate",
    "name": "Databricks Fundamentals",
-   "url": "https://www.databricks.com/resources/learn/training/lakehouse-fundamentals",
+   "url": "https://www.databricks.com/resources/learn/training/databricks-fundamentals",
    "cost": "Free",
    "free": true,
    "majors": [
     "compsci",
     "industrial"
    ],
-   "note": "Digital badge"
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Databricks",
@@ -1052,7 +1191,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Digital badge"
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Snowflake",
@@ -1065,7 +1206,9 @@
     "compsci",
     "industrial"
    ],
-   "note": "Digital badge"
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MongoDB",
@@ -1078,7 +1221,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Through the GitHub Student Developer Pack, after a learning path"
+   "note": "Through the GitHub Student Developer Pack, after a learning path",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Salesforce",
@@ -1090,7 +1235,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "Hands-on badges"
+   "note": "Hands-on badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Atlassian",
@@ -1103,7 +1250,9 @@
     "compsci",
     "industrial"
    ],
-   "note": "Jira and Confluence basics"
+   "note": "Jira and Confluence basics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Neo4j",
@@ -1115,7 +1264,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "Graph databases"
+   "note": "Graph databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "New Relic",
@@ -1127,7 +1278,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "Monitoring and observability"
+   "note": "Monitoring and observability",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Datadog",
@@ -1139,7 +1292,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "Monitoring and reliability"
+   "note": "Monitoring and reliability",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Grafana Labs",
@@ -1151,7 +1306,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "Dashboards and monitoring"
+   "note": "Dashboards and monitoring",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "dbt Labs",
@@ -1164,31 +1321,23 @@
     "compsci",
     "industrial"
    ],
-   "note": "Data pipelines"
-  },
-  {
-   "company": "Redis",
-   "type": "certificate",
-   "name": "Get Started with Redis",
-   "url": "https://university.redis.io/learningpath/14q8m6gilfwltm",
-   "cost": "Free",
-   "free": true,
-   "majors": [
-    "compsci"
-   ],
-   "note": "In-memory databases"
+   "note": "Data pipelines",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cockroach Labs",
    "type": "certificate",
    "name": "CockroachDB University",
-   "url": "https://university.cockroachlabs.com/",
+   "url": "https://learn.cockroachlabs.com/",
    "cost": "Free",
    "free": true,
    "majors": [
     "compsci"
    ],
-   "note": "Distributed databases"
+   "note": "Distributed databases",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Postman",
@@ -1200,7 +1349,9 @@
    "majors": [
     "compsci"
    ],
-   "note": "API student expert badges"
+   "note": "API student expert badges",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "HackerRank",
@@ -1214,7 +1365,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Timed test"
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "HackerRank",
@@ -1227,7 +1380,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Timed test"
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "HackerRank",
@@ -1242,7 +1397,9 @@
     "electrical",
     "industrial"
    ],
-   "note": "Timed test"
+   "note": "Timed test",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1256,7 +1413,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Completion badge"
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1272,7 +1431,9 @@
     "industrial",
     "mechanical"
    ],
-   "note": "Completion badge"
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1286,7 +1447,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Completion badge"
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1299,7 +1462,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Completion badge"
+   "note": "Completion badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1312,7 +1477,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Longer, hands-on security course"
+   "note": "Longer, hands-on security course",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Fortinet",
@@ -1325,7 +1492,9 @@
     "compsci",
     "computer"
    ],
-   "note": "First level of Fortinet's program"
+   "note": "First level of Fortinet's program",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Splunk (Cisco)",
@@ -1338,7 +1507,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Training and certifications"
+   "note": "Training and certifications",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Linux Foundation",
@@ -1352,7 +1523,9 @@
     "computer",
     "electrical"
    ],
-   "note": "Asked for in embedded and cloud roles"
+   "note": "Asked for in embedded and cloud roles",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Linux Foundation",
@@ -1365,19 +1538,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Digital badge"
-  },
-  {
-   "company": "ServiceNow",
-   "type": "certificate",
-   "name": "Micro-certifications",
-   "url": "https://www.servicenow.com/community/training-and-certifications/any-free-certifications-or-free-certification-vouchers-available/m-p/3580980",
-   "cost": "Free for most",
-   "free": true,
-   "majors": [
-    "compsci"
-   ],
-   "note": "A few need paid courses first"
+   "note": "Digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Universal Robots",
@@ -1392,7 +1555,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Robot arm programming"
+   "note": "Robot arm programming",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Schneider Electric",
@@ -1408,7 +1573,9 @@
     "industrial",
     "computer"
    ],
-   "note": "Energy efficiency, data centers and automation"
+   "note": "Energy efficiency, data centers and automation",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Danfoss",
@@ -1422,7 +1589,9 @@
     "electrical",
     "environmental"
    ],
-   "note": "Drives, heating and cooling; certificates for full programs"
+   "note": "Drives, heating and cooling; certificates for full programs",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Grundfos",
@@ -1437,19 +1606,23 @@
     "civil",
     "chemical"
    ],
-   "note": "Pumps and water systems; certificates per learning track"
+   "note": "Pumps and water systems; certificates per learning track",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Enphase",
    "type": "certificate",
    "name": "Enphase University",
-   "url": "https://university.enphaseenergy.com/",
-   "cost": "Free",
-   "free": true,
+   "url": "https://university.enphaseenergy.com/local/pages/?id=9",
+   "cost": "See the site",
+   "free": false,
    "majors": [
     "electrical"
    ],
-   "note": "Solar and battery design and installation"
+   "note": "Solar and battery installer and design training, with certificates",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Vector",
@@ -1463,7 +1636,9 @@
     "electrical",
     "mechanical"
    ],
-   "note": "CAN and vehicle networks; certificate not confirmed"
+   "note": "CAN and vehicle networks; certificate not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Simpson Strong-Tie",
@@ -1475,7 +1650,9 @@
    "majors": [
     "civil"
    ],
-   "note": "Connections, anchors and wood framing; continuing education hours"
+   "note": "Connections, anchors and wood framing; continuing education hours",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Agilent",
@@ -1489,7 +1666,9 @@
     "biomedical",
     "environmental"
    ],
-   "note": "Chromatography and spectroscopy"
+   "note": "Chromatography and spectroscopy",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Illumina",
@@ -1501,7 +1680,9 @@
    "majors": [
     "biomedical"
    ],
-   "note": "DNA sequencing"
+   "note": "DNA sequencing",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens Healthineers",
@@ -1514,14 +1695,16 @@
     "biomedical",
     "compsci"
    ],
-   "note": "Healthcare data exchange; needs 80% to earn the certificate"
+   "note": "Healthcare data exchange; needs 80% to earn the certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "SOLIDWORKS (Dassault Systemes)",
    "type": "certificate",
    "name": "SOLIDWORKS certification exams",
    "url": "https://www.solidworks.com/solidworks-certification-program",
-   "cost": "$20-$99; free through some schools",
+   "cost": "$99 for CSWA or CSWP, $20 for CSWA-E; free through some schools",
    "free": false,
    "majors": [
     "mechanical",
@@ -1529,7 +1712,9 @@
     "industrial",
     "biomedical"
    ],
-   "note": "CSWA and CSWP"
+   "note": "CSWA and CSWP",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "BlueDot Impact",
@@ -1542,7 +1727,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Application rounds through March 2027; certificate not confirmed"
+   "note": "Application rounds through March 2027; certificate not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "PMI",
@@ -1563,7 +1750,9 @@
     "industrial",
     "mechanical"
    ],
-   "note": "Badges for agile and predictive tracks"
+   "note": "Earns a badge you can share",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Hilti",
@@ -1575,7 +1764,9 @@
    "majors": [
     "civil"
    ],
-   "note": "Live sessions on anchors and baseplates with continuing education credit; one is set for January 6, 2027"
+   "note": "Live sessions on anchors and baseplates with continuing education credit; one is set for January 6, 2027",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Tensar",
@@ -1588,7 +1779,9 @@
     "civil",
     "environmental"
    ],
-   "note": "On demand, 30-60 minutes, with professional development hours"
+   "note": "On demand, 30-60 minutes, with professional development hours",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Geosyntec",
@@ -1601,7 +1794,9 @@
     "environmental",
     "civil"
    ],
-   "note": "Dams, stormwater, groundwater and industrial water"
+   "note": "Dams, stormwater, groundwater and industrial water",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "COMSOL",
@@ -1617,7 +1812,9 @@
     "aerospace",
     "biomedical"
    ],
-   "note": "Live and on demand, by physics area"
+   "note": "Live and on demand, by physics area",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Analog Devices and others",
@@ -1630,7 +1827,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Sessions from Analog Devices, Altium and others, on demand"
+   "note": "Sessions from Analog Devices, Altium and others, on demand",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Keysight and others",
@@ -1643,7 +1842,9 @@
     "electrical",
     "computer"
    ],
-   "note": "Signal integrity and high-speed boards"
+   "note": "Signal integrity and high-speed boards",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Ansys (AGI)",
@@ -1656,7 +1857,9 @@
     "aerospace",
     "electrical"
    ],
-   "note": "Mission and orbit simulation"
+   "note": "Mission and orbit simulation",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Agilent",
@@ -1670,7 +1873,9 @@
     "biomedical",
     "environmental"
    ],
-   "note": "Lab methods and instruments"
+   "note": "Lab methods and instruments",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens Healthineers",
@@ -1682,7 +1887,9 @@
    "majors": [
     "biomedical"
    ],
-   "note": "Webinars and courses on imaging and diagnostics"
+   "note": "Webinars and courses on imaging and diagnostics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Esri",
@@ -1695,13 +1902,15 @@
     "civil",
     "environmental"
    ],
-   "note": "Mapping for infrastructure"
+   "note": "Mapping for infrastructure",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens",
    "type": "webinar",
    "name": "Events and webinars",
-   "url": "https://events.sw.siemens.com/en-US/",
+   "url": "https://www.siemens.com/en-us/events/",
    "cost": "Free webinars",
    "free": true,
    "majors": [
@@ -1710,7 +1919,9 @@
     "electrical",
     "industrial"
    ],
-   "note": "Design, manufacturing and electronics"
+   "note": "Design, manufacturing and electronics",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NVIDIA",
@@ -1727,7 +1938,9 @@
    "note": "AI, robotics and accelerated computing",
    "start": "2027-03-15",
    "end": "2027-03-18",
-   "location": "San Jose, CA and online"
+   "location": "San Jose, CA and online",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google",
@@ -1743,7 +1956,9 @@
    "note": "Cloud and AI",
    "start": "2027-04-13",
    "end": "2027-04-15",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cisco",
@@ -1760,7 +1975,9 @@
    "note": "Networking and security",
    "start": "2027-06-06",
    "end": "2027-06-10",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Snowflake",
@@ -1773,10 +1990,12 @@
     "compsci",
     "industrial"
    ],
-   "note": "Data engineering",
+   "note": "Data engineering. Dates come from an event calendar; confirm on the site",
    "start": "2027-06-07",
    "end": "2027-06-10",
-   "location": "San Francisco, CA"
+   "location": "San Francisco, CA",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Microsoft",
@@ -1792,7 +2011,9 @@
    "note": "Developer conference",
    "start": "2027-06-09",
    "end": "2027-06-10",
-   "location": "San Francisco, CA"
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Databricks",
@@ -1808,7 +2029,9 @@
    "note": "Data engineering and AI",
    "start": "2027-06-21",
    "end": "2027-06-24",
-   "location": "San Francisco, CA and online"
+   "location": "San Francisco, CA and online",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Datadog",
@@ -1823,7 +2046,9 @@
    "note": "Reliability and monitoring",
    "start": "2027-06-15",
    "end": "2027-06-16",
-   "location": "New York, NY"
+   "location": "New York, NY",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Hewlett Packard Enterprise",
@@ -1839,7 +2064,9 @@
    "note": "Servers, storage and networking",
    "start": "2027-06-21",
    "end": "2027-06-24",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Dell",
@@ -1855,7 +2082,9 @@
    "note": "Computing infrastructure",
    "start": "2027-05-24",
    "end": "2027-05-27",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Red Hat",
@@ -1871,7 +2100,9 @@
    "note": "Open source and Linux",
    "start": "2027-05-24",
    "end": "2027-05-27",
-   "location": "Boston, MA"
+   "location": "Boston, MA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Broadcom (VMware)",
@@ -1887,7 +2118,9 @@
    "note": "Virtualization and private cloud",
    "start": "2027-05-10",
    "end": "2027-05-13",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Dynatrace",
@@ -1902,7 +2135,9 @@
    "note": "Observability",
    "start": "2027-02-16",
    "end": "2027-02-18",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Grafana Labs",
@@ -1917,7 +2152,9 @@
    "note": "Monitoring",
    "start": "2027-04-27",
    "end": "2027-04-29",
-   "location": "New York, NY"
+   "location": "New York, NY",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Oracle",
@@ -1932,7 +2169,9 @@
    "note": "Cloud and databases",
    "start": "2027-10-18",
    "end": "2027-10-21",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Microsoft",
@@ -1947,7 +2186,9 @@
    "note": "Cloud and security",
    "start": "2027-11-16",
    "end": "2027-11-19",
-   "location": "San Francisco, CA"
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Dassault Systemes",
@@ -1965,7 +2206,9 @@
    "note": "SOLIDWORKS user conference",
    "start": "2027-02-14",
    "end": "2027-02-17",
-   "location": "Nashville, TN"
+   "location": "Nashville, TN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Esri",
@@ -1982,7 +2225,9 @@
    "note": "Mapping software development",
    "start": "2027-03-09",
    "end": "2027-03-12",
-   "location": "Palm Springs, CA"
+   "location": "Palm Springs, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Esri",
@@ -1998,7 +2243,9 @@
    "note": "Planning with GIS",
    "start": "2027-04-13",
    "end": "2027-04-15",
-   "location": "Redlands, CA"
+   "location": "Redlands, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Esri",
@@ -2015,7 +2262,9 @@
    "note": "GIS in education",
    "start": "2027-07-10",
    "end": "2027-07-11",
-   "location": "San Diego, CA"
+   "location": "San Diego, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Esri",
@@ -2032,7 +2281,9 @@
    "note": "The largest GIS conference",
    "start": "2027-07-12",
    "end": "2027-07-16",
-   "location": "San Diego, CA"
+   "location": "San Diego, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Synopsys",
@@ -2045,10 +2296,12 @@
     "electrical",
     "computer"
    ],
-   "note": "Chip design users group",
+   "note": "Chip design users group. Dates come from an event calendar; confirm on the site",
    "start": "2027-03-10",
    "end": "2027-03-11",
-   "location": "Santa Clara, CA"
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Cadence",
@@ -2064,13 +2317,15 @@
    "note": "Chip, board and system design",
    "start": "2027-04-06",
    "end": "2027-04-07",
-   "location": "Santa Clara, CA"
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens EDA",
    "type": "conference",
    "name": "User2User North America 2027",
-   "url": "https://events.sw.siemens.com/en-US/u2uconference/north-america/",
+   "url": "https://www.siemens.com/en-us/events/u2u-conference/north-america/",
    "cost": "Check the site",
    "free": false,
    "majors": [
@@ -2080,13 +2335,15 @@
    "note": "Chip design users",
    "start": "2027-05-04",
    "end": "2027-05-05",
-   "location": "Santa Clara, CA"
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Siemens",
    "type": "conference",
    "name": "Realize LIVE Americas 2027",
-   "url": "https://events.sw.siemens.com/en-US/realizelive/americas/",
+   "url": "https://www.siemens.com/en-us/events/realize-live/americas/",
    "cost": "Paid",
    "free": false,
    "majors": [
@@ -2096,8 +2353,10 @@
    ],
    "note": "CAD, simulation and manufacturing",
    "start": "2027-06-07",
-   "end": "2027-06-10",
-   "location": "Detroit, MI"
+   "end": "2027-06-09",
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "MathWorks",
@@ -2114,7 +2373,9 @@
    "note": "Vehicle software and controls",
    "start": "2027-05-04",
    "end": "2027-05-04",
-   "location": "Plymouth, MI"
+   "location": "Plymouth, MI",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Dassault Systemes",
@@ -2130,7 +2391,9 @@
    "note": "Simulation",
    "start": "2027-05-03",
    "end": "2027-05-05",
-   "location": "Detroit, MI"
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Dassault Systemes",
@@ -2146,7 +2409,9 @@
    "note": "CAD",
    "start": "2027-05-03",
    "end": "2027-05-06",
-   "location": "Detroit, MI"
+   "location": "Detroit, MI",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Collier Aerospace",
@@ -2161,7 +2426,9 @@
    "note": "Composite structure sizing",
    "start": "2027-05-05",
    "end": "2027-05-06",
-   "location": "Newport News, VA"
+   "location": "Newport News, VA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AVEVA",
@@ -2178,7 +2445,9 @@
    "note": "Process plant software",
    "start": "2027-05-18",
    "end": "2027-05-20",
-   "location": "Nashville, TN"
+   "location": "Nashville, TN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Emerson",
@@ -2196,7 +2465,9 @@
    "note": "Process automation",
    "start": "2027-06-21",
    "end": "2027-06-24",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Rockwell Automation",
@@ -2214,7 +2485,9 @@
    "note": "Industrial automation",
    "start": "2027-11-08",
    "end": "2027-11-11",
-   "location": "Chicago, IL"
+   "location": "Chicago, IL",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Autodesk",
@@ -2228,10 +2501,12 @@
     "mechanical",
     "industrial"
    ],
-   "note": "Design, construction and manufacturing",
+   "note": "Design, construction and manufacturing. Dates come from an event calendar; confirm on the site",
    "start": "2027-09-14",
    "end": "2027-09-16",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Bluebeam",
@@ -2246,7 +2521,9 @@
    "note": "Construction documents",
    "start": "2027-04-06",
    "end": "2027-04-08",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Procore",
@@ -2262,7 +2539,9 @@
    "note": "Construction technology",
    "start": "2027-09-15",
    "end": "2027-09-16",
-   "location": "Anaheim, CA"
+   "location": "Anaheim, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Trimble",
@@ -2275,10 +2554,12 @@
     "civil",
     "environmental"
    ],
-   "note": "Surveying and construction",
+   "note": "Surveying and construction. Dates come from an event calendar; confirm on the site",
    "start": "2027-10-25",
    "end": "2027-10-27",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "COMSOL",
@@ -2297,7 +2578,9 @@
    "note": "Multiphysics simulation",
    "start": "2027-10-04",
    "end": "2027-10-06",
-   "location": "Boston, MA"
+   "location": "Boston, MA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "SAP",
@@ -2313,7 +2596,9 @@
    "note": "Business software",
    "start": "2027-05-24",
    "end": "2027-05-26",
-   "location": "Orlando, FL"
+   "location": "Orlando, FL",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Robotics industry (A3)",
@@ -2332,7 +2617,9 @@
    "note": "The largest robotics show in North America; many employers exhibit",
    "start": "2027-05-10",
    "end": "2027-05-13",
-   "location": "Las Vegas, NV"
+   "location": "Las Vegas, NV",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Electronics industry",
@@ -2348,7 +2635,9 @@
    "note": "Chip, board and system design",
    "start": "2027-02-02",
    "end": "2027-02-04",
-   "location": "Santa Clara, CA"
+   "location": "Santa Clara, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Electronics industry",
@@ -2365,7 +2654,9 @@
    "note": "Electronics manufacturing",
    "start": "2027-04-03",
    "end": "2027-04-08",
-   "location": "Anaheim, CA"
+   "location": "Anaheim, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "KiCad",
@@ -2381,7 +2672,9 @@
    "note": "Open source circuit board design",
    "start": "2027-06-09",
    "end": "2027-06-11",
-   "location": "San Jose, CA"
+   "location": "San Jose, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "RISC-V International",
@@ -2397,7 +2690,9 @@
    "note": "Open processor architecture",
    "start": "2027-02-16",
    "end": "2027-02-18",
-   "location": "San Francisco, CA"
+   "location": "San Francisco, CA",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Additive manufacturing industry",
@@ -2415,7 +2710,9 @@
    "note": "3D printing users",
    "start": "2027-03-14",
    "end": "2027-03-18",
-   "location": "Atlantic City, NJ"
+   "location": "Atlantic City, NJ",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Shell",
@@ -2435,12 +2732,14 @@
    "note": "Build an ultra-efficient vehicle; team event",
    "start": "2027-04-06",
    "end": "2027-04-10",
-   "location": "Indianapolis, IN"
+   "location": "Indianapolis, IN",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Citadel",
    "type": "hackathon",
-   "name": "Citadel datathons",
+   "name": "Citadel Women's Datathon 2027",
    "url": "https://www.citadel.com/careers/programs-and-events/datathons/",
    "cost": "Free",
    "free": true,
@@ -2449,11 +2748,13 @@
     "computer",
     "industrial"
    ],
-   "note": "Women's Datathon applications close January 11, 2027",
-   "start": "2027-02-01",
-   "end": "2027-02-15",
+   "note": "Other datathons are announced on the same page",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
    "location": "Miami, FL",
-   "deadline": "2027-01-11"
+   "deadline": "2027-01-11",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Citadel Securities",
@@ -2466,7 +2767,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Algorithm game; new rounds are posted through the year"
+   "note": "Online algorithm game for teams; the round posted now is for India",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Citadel Securities",
@@ -2480,7 +2783,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Trading competition; 2027 dates not posted"
+   "note": "Trading competition; 2027 dates not posted",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "Jane Street",
@@ -2493,7 +2798,9 @@
     "compsci",
     "computer"
    ],
-   "note": "In person, by city"
+   "note": "In person, by city",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "IMC Trading",
@@ -2507,7 +2814,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Online trading game each spring; 2027 dates not confirmed"
+   "note": "Online trading game each spring; 2027 dates not confirmed",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "WorldQuant",
@@ -2521,7 +2830,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Usually starts in March; 2027 not announced when checked"
+   "note": "Usually starts in March; 2027 not announced when checked",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "JPMorganChase",
@@ -2534,7 +2845,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Applications usually open in early August; can lead to internship interviews"
+   "note": "Applications usually open in early August; can lead to internship interviews",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Capital One",
@@ -2547,7 +2860,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Virtual; ran in late July 2026"
+   "note": "Virtual; ran in late July 2026",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Microsoft",
@@ -2560,7 +2875,9 @@
     "compsci",
     "computer"
    ],
-   "note": "For startups now, with a student category; listings give January 8 or February 28 as the deadline"
+   "note": "For startups now, with a student category; listings give January 8 or February 28 as the deadline",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Apple",
@@ -2573,7 +2890,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Opens each February"
+   "note": "Opens each February",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Amazon",
@@ -2586,20 +2905,9 @@
     "compsci",
     "computer"
    ],
-   "note": "University teams"
-  },
-  {
-   "company": "Meta",
-   "type": "hackathon",
-   "name": "Meta Hacker Cup",
-   "url": "https://www.facebook.com/codingcompetitions/hacker-cup",
-   "cost": "Free",
-   "free": true,
-   "majors": [
-    "compsci",
-    "computer"
-   ],
-   "note": "Fall programming contest"
+   "note": "University teams",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google",
@@ -2612,7 +2920,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Open source projects; applications usually open in March or April"
+   "note": "Open source projects; applications usually open in March or April",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Google (Kaggle)",
@@ -2626,7 +2936,9 @@
     "computer",
     "industrial"
    ],
-   "note": "Rolling; many are run by companies"
+   "note": "Rolling; many are run by companies",
+   "checked_how": "listed",
+   "checked": "2026-12-28"
   },
   {
    "company": "GitHub",
@@ -2639,7 +2951,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Every November"
+   "note": "Every November",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AWS, Google Cloud, Microsoft and others",
@@ -2652,7 +2966,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Rolling; filter by online"
+   "note": "Rolling; filter by online",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "AI labs",
@@ -2665,7 +2981,9 @@
     "compsci",
     "computer"
    ],
-   "note": "Usually announced a few weeks ahead"
+   "note": "Usually announced a few weeks ahead",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AMD",
@@ -2683,7 +3001,9 @@
    "start": "2027-03-15",
    "end": "2027-06-15",
    "location": "Online",
-   "deadline": "2027-03-15"
+   "deadline": "2027-03-15",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Infineon, Nordic, Arduino and others",
@@ -2697,7 +3017,9 @@
     "computer",
     "compsci"
    ],
-   "note": "Nordic's contest runs to April 26, 2027 and Arduino's to June 28"
+   "note": "Nordic's contest runs to April 26, 2027 and Arduino's to June 28",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2713,7 +3035,9 @@
     "electrical",
     "environmental"
    ],
-   "note": "Every fall, in local sites and online"
+   "note": "Every fall, in local sites and online",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2733,7 +3057,9 @@
    "start": "2027-05-24",
    "end": "2027-05-27",
    "location": "Kennedy Space Center, FL",
-   "deadline": "2027-01-15"
+   "deadline": "2027-01-15",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2754,7 +3080,9 @@
    "start": "2027-05-06",
    "end": "2027-05-06",
    "location": "See the site",
-   "deadline": "2027-01-25"
+   "deadline": "2027-01-25",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2773,7 +3101,9 @@
    "start": "2027-05-01",
    "end": "2027-05-31",
    "location": "See the site",
-   "deadline": "2027-02-22"
+   "deadline": "2027-02-22",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2792,7 +3122,9 @@
    "start": "2027-06-07",
    "end": "2027-06-10",
    "location": "Cocoa Beach, FL",
-   "deadline": "2027-02-24"
+   "deadline": "2027-02-24",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "NASA",
@@ -2811,7 +3143,9 @@
    "start": "2027-06-21",
    "end": "2027-06-24",
    "location": "Huntsville, AL",
-   "deadline": "2027-03-04"
+   "deadline": "2027-03-04",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Bell and the Vertical Flight Society",
@@ -2828,7 +3162,9 @@
    "start": "2027-05-31",
    "end": "2027-05-31",
    "location": "Online",
-   "deadline": "2027-05-31"
+   "deadline": "2027-05-31",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "AIAA with industry sponsors",
@@ -2845,7 +3181,9 @@
    "note": "Radio-controlled aircraft",
    "start": "2027-04-15",
    "end": "2027-04-18",
-   "location": "Tucson, AZ"
+   "location": "Tucson, AZ",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "The Mars Society",
@@ -2864,7 +3202,9 @@
    "note": "Mars rover competition",
    "start": "2027-06-02",
    "end": "2027-06-05",
-   "location": "Utah"
+   "location": "Utah",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "General Motors and SAE",
@@ -2879,7 +3219,9 @@
     "electrical",
     "industrial"
    ],
-   "note": "GM's virtual CivicProgress Challenge is April 16, 2027"
+   "note": "GM's virtual CivicProgress Challenge is April 16, 2027",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "General Motors, Stellantis and MathWorks",
@@ -2894,7 +3236,9 @@
     "computer",
     "compsci"
    ],
-   "note": "Runs 2026 to 2030"
+   "note": "Runs 2026 to 2030",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Medtronic and BMES",
@@ -2906,7 +3250,9 @@
    "majors": [
     "biomedical"
    ],
-   "note": "The 2026 deadline was June 23; the 2027 page was not up yet"
+   "note": "The 2026 deadline was June 23; the 2027 page was not up yet",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Johns Hopkins with medtech judges",
@@ -2922,7 +3268,9 @@
     "computer",
     "compsci"
    ],
-   "note": "Past judges came from Medtronic and J&J"
+   "note": "Past judges came from Medtronic and J&J",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "ExxonMobil and AIChE RAPID",
@@ -2934,7 +3282,9 @@
    "majors": [
     "chemical"
    ],
-   "note": "Build a one-cubic-foot plant; the 2027 topic is coming"
+   "note": "Build a one-cubic-foot plant; the 2027 topic is coming",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Chevron and AIChE",
@@ -2946,7 +3296,9 @@
    "majors": [
     "chemical"
    ],
-   "note": "Regional rounds lead to the national final"
+   "note": "Regional rounds lead to the national final",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   },
   {
    "company": "Deloitte",
@@ -2960,7 +3312,9 @@
     "compsci",
     "civil"
    ],
-   "note": "Applications usually close in late January or early February; this link is a guide"
+   "note": "Applications usually close in late January or early February; this link is a guide",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
   },
   {
    "company": "Geosyntec",
@@ -2973,7 +3327,9 @@
     "environmental",
     "civil"
    ],
-   "note": "For student papers on groundwater"
+   "note": "For student papers on groundwater",
+   "checked_how": "read",
+   "checked": "2026-12-28"
   }
  ]
 }
