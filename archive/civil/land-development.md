@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-211 postings from 90 to 180 days ago. Many of these have closed.
+208 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -213,7 +213,4 @@
 | **Atwell, LLC** | Civil Engineer - Land Development | Shelby Township, Michigan | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a06fd329f57175bd581c871) |
 | **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
 | **Basis Partners** | Entry Level Drainage Engineer / Field Inspector | Colorado Springs, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32d12a910b734910711ea7) |
-| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |
-| **Kimley-Horn** | Entry-Level Civil Design Technician - Land Development | St. Louis Park, MN, US | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a0e1f35beb4d73cb622f521) |
-| **BKF Engineers** | Civil Design Engineer - Land Development | Roseville, California | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a27134a2056260dd6e84fbe) |
-| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a34e522f6b55d12c791e578) |
+| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |

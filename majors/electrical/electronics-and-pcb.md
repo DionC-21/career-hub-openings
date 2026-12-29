@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-774 postings from the last 90 days, newest first. Updated 2026-12-28.
+773 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -279,7 +279,6 @@
 | ↳ | 2026 Intern Conversion : Hardware Engineer | Yorktown Heights, NY | Internship | 2026-12-04 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6a994f52f6de551aa0aaf41f) |
 | **Draper** | Integrated Circuits Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-04 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6acfd7552cc4e9d17e90abaf) |
 | **Eaton** | Hardware Engineer | Moon Township, PA | Entry-level job | 2026-12-04 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b120c36cb4e76ecee63db19) |
-| **ASRC Federal** | Electronics Engineer | Oklahoma City, OK | Entry-level job | 2026-12-04 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32432) |
 | **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
 | **Plexus** | Hardware Engineer Intern | Bathgate, UK | Internship | 2026-12-04 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837) |
 | **ASML** | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Internship | 2026-12-04 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |

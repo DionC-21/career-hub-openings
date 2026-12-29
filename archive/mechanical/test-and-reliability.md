@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-126 postings from 90 to 180 days ago. Many of these have closed.
+99 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -80,7 +80,6 @@
 | **GE Vernova** | Reliability Engineer Co-Op – Fall/Winter 2026 | Parsippany, NJ | Internship | 2026-07-29 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a6a62ce16c69119640fe062) |
 | **Freeport-McMoRan** | Reliability Engineer I | Green Valley, AZ | Entry-level job | 2026-07-27 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6a60d8cfe3f5ff347d7c5f3a) |
 | **BAE Systems** | BAE Systems - Reliability Engineer - C4ISR Systems | Greenlawn, NY | Entry-level job | 2026-07-25 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6a64ad208d53603449606c88) |
-| **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Internship | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a57132ee9b77f668bd66a1b) |
 | **Arxada** | Reliability Engineer | US - Rochester, NY of America | Entry-level job | 2026-07-23 ~5:44 AM | [Apply](https://jobright.ai/jobs/info/6a55b0983caa2642da419504) |
 | **Peak Energy** | Reliability Engineer Intern (Fall 2026) | Burlingame, CA | Internship | 2026-07-22 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a553bedae07d60a8d00fdf8) |
 | **Target** | Engineer - Reliability Engineering & Enablement | Brooklyn Park, MN | Entry-level job | 2026-07-21 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6a5f90cc193b5113096793c7) |
@@ -106,29 +105,3 @@
 | **Fox Corporation** | Broadcast Reliability Engineer I | USA - AZ - Tempe - 2010 E Centennial Cir of America | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a51e37157513b72e0c69836) |
 | **GE Vernova** | Availability & Reliability Engineer | Greenville | Entry-level job | 2026-07-07 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d634d4c6c9f7a619f784c) |
 | **SpaceX** | Build Reliability Engineer (Starship) | Westminster, MD | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69fd2dba666f063d3d6d391e) |
-| **Tesla** | Cell Reliability Engineer, Cell Quality & Reliability | Fremont, CA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a459fd74f64ba41dcb4df92) |
-| **Reworld Waste** | Boiler Reliability Engineer | Mountain Home, NC | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a0b70f5963f7a67d95cfa58) |
-| **Tesla** | Internship, Compliance Test Engineer, Energy Engineering (Fall 2026) | Fremont, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45fdfe3dbab558e29a3527) |
-| **Reworld Waste** | Boiler Reliability Engineer | USA, MA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1ce) |
-| ↳ | Boiler Reliability Engineer | USA, CT, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1d2) |
-| ↳ | Boiler Reliability Engineer | USA, PA, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39780411d7417a1ae1b8) |
-| ↳ | Boiler Reliability Engineer | USA, DC, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cd) |
-| ↳ | Boiler Reliability Engineer | USA, MI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1bd) |
-| ↳ | Boiler Reliability Engineer | USA, SC, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397d0411d7417a1ae1c8) |
-| ↳ | Boiler Reliability Engineer | USA, FL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397c0411d7417a1ae1c6) |
-| ↳ | Boiler Reliability Engineer | USA, WI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c3) |
-| ↳ | Boiler Reliability Engineer | USA, MD, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1b9) |
-| ↳ | Boiler Reliability Engineer | USA, MS, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1be) |
-| ↳ | Boiler Reliability Engineer | USA, GA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cc) |
-| ↳ | Boiler Reliability Engineer | USA, LA, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c4) |
-| ↳ | Boiler Reliability Engineer | USA, MO, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bc) |
-| ↳ | Boiler Reliability Engineer | USA, VA, Works from home | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397f0411d7417a1ae1cf) |
-| ↳ | Boiler Reliability Engineer | USA, IN, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1ba) |
-| ↳ | Boiler Reliability Engineer | USA, OH, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c1) |
-| ↳ | Boiler Reliability Engineer | USA, IL, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397a0411d7417a1ae1c0) |
-| ↳ | Boiler Reliability Engineer | USA, NJ, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b397b0411d7417a1ae1c2) |
-| ↳ | Boiler Reliability Engineer | USA, RI, Works from home, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b39790411d7417a1ae1bb) |
-| ↳ | Boiler Reliability Engineer | Forest Home, TN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b5ee8963f7a67d95cf1d9) |
-| ↳ | Boiler Reliability Engineer | Plantation Mobile Home Park, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b71220411d7417a1b0bcd) |
-| ↳ | Boiler Reliability Engineer | Home, KS | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b70fb538d03366dc85426) |
-| ↳ | Boiler Reliability Engineer | New Home, MO | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0b51a822d0d34036c8abb9) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-219 postings from the last 90 days, newest first. Updated 2026-12-28.
+220 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Internship, Chemical Engineer, Cell Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d450a1c613142a3bc49a) |
 | **The Chemours Company** | Chemical Engineer | New Johnsonville, TN | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a6a7ac816c69119640fe97d) |
 | **Packaging Corporation of America** | Chemical Engineer - International Falls | International Falls, MN | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6ad0444a1db1f75ea469f965) |
 | **General Atomics** | Intern - Chemical Engineering | San Diego, CA | Internship | 2026-12-25 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b2f012b253dbcd7bb022282) |

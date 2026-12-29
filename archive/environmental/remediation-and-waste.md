@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-61 postings from 90 to 180 days ago. Many of these have closed.
+60 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -66,4 +66,3 @@
 | **WM India** | Operations Specialist, Landfill | San Jose, CA | Entry-level job | 2026-07-07 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6a4da74c35e45603c4bb47fa) |
 | **VHB** | Environmental Scientist - Site Investigation & Remediation | Manasquan, NJ, US | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a329c3129c90c607e4d734d) |
 | **North Dakota Department of Environmental Quality** | Environmental Engineer for Solid Waste | Bismarck, ND | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4bb54e971cd25b06f97f61) |
-| **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a111dbe619335383fb36d69) |

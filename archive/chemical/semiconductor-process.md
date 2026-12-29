@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-40 postings from 90 to 180 days ago. Many of these have closed.
+39 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -45,4 +45,3 @@
 | **Applied Materials** | 2026 Fall Process Integration Engineer Co-op (Cambridge, MA) | Hudson,MA, US | Internship | 2026-07-09 ~11:01 PM | [Apply](https://jobright.ai/jobs/info/69e874c34b0fa35a707668ae) |
 | **Intel** | Intel Process Integration Engineer - (FE) | US, Oregon, Hillsboro of America | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a52c0648a74e077472f5da5) |
 | ↳ | Intel Process Integration Engineer - (FE) | US, Oregon, Hillsboro, US | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a284a482d6c332ee52e50c2) |
-| ↳ | Intel Process Integration Engineer - (FE) | US, Arizona, Phoenix, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a284cc3fd37e62bb47a8328) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-175 postings from the last 90 days, newest first. Updated 2026-12-28.
+176 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
 | ↳ | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |

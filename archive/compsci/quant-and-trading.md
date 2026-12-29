@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-135 postings from 90 to 180 days ago. Many of these have closed.
+127 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -133,11 +133,3 @@
 | **Amazon Web Services (AWS)** | Quantum Signal Train Engineer Internship, Amazon Center for Quantum Computing | Pasadena, CA | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/69d837779f97a42dc9c1b2ac) |
 | **Susquehanna International Group** | Trading System Engineering Internship: Summer 2027 | Bala-Cynwyd, PA | Internship | 2026-07-04 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a2a484b495d985b994285aa) |
 | ↳ | Quantitative Strategy Developer Internship: Summer 2027 | Bala-Cynwyd, PA | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2a484cd3ec8317fe14305b) |
-| **IMC Trading** | Quantitative Research Intern | Chicago, IL | Research | 2026-07-01 6:28 PM | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101) |
-| ↳ | Graduate Quantitative Researcher | Chicago, IL | Research | 2026-07-01 6:28 PM | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101) |
-| ↳ | Graduate Quantitative Researcher - PhD | Chicago, IL | Research | 2026-07-01 6:28 PM | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) |
-| **Optiver** | Graduate Quantitative Researcher | Austin, TX; Chicago, IL | Research | 2026-07-01 6:12 PM | [Apply](https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002) |
-| **Citadel** | Quantitative Research Engineer Intern | Greenwich, CT; Houston, TX; Miami, FL; NYC | Research | 2026-07-01 3:00 AM | [Apply](https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-us/) |
-| **Citadel Securities** | Quantitative Researcher PhD Intern | Miami, FL; NYC | Research | 2026-07-01 2:08 AM | [Apply](https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-intern-us/) |
-| ↳ | Quantitative Researcher PhD Intern | London, UK | Research | 2026-07-01 2:08 AM | [Apply](https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-intern-europe/) |
-| ↳ | Quantitative Research Engineer Intern | Miami, FL; NYC | Research | 2026-07-01 2:08 AM | [Apply](https://www.citadelsecurities.com/careers/details/quantitative-research-engineer-phd-intern-us/) |

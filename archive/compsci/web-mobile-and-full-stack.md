@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-941 postings from 90 to 180 days ago. Many of these have closed.
+933 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -934,16 +934,8 @@
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **Todd** | Backend Software Engineer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a46ea3e3dbab558e29a93e0) |
-| ↳ | Backend Software Developer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cf8dc2d11a6a466709ae) |
-| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
-| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
-| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 ~2:57 PM | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
-| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
-| **Navy Federal Credit Union** | Intern - Year Round (Frontend Application Engineer) | 5510 Heritage Oaks Dr, Pensacola, FL, 32526, US | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4675e40dd56c76cc2f9726) |
-| **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |
-| **IAB Tech Lab** | Full-Stack Developer, Business Platforms | New York, NY, US | Entry-level job | 2026-07-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6a45871e4f64ba41dcb4daab) |
-| **Nanobiosym** | Software Engineer: Web Developer | Cambridge,MA,US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a462214c2d11a6a4666c1f6) |
-| **MNJ SOFTWARE** | UI Developer Intern | Remote (Work From Home) | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a42ae8d6faf7560609678ea) |
-| **ByteDance** | Backend Development Engineer Intern (Infrastructure Platform Delivery) - 2026 Fall (BS/MS) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455b123dbab558e29a103b) |
-| **Bybit** | Java Development Engineer Intern | APAC - Remote | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a420b741afc66714d3cba0f) |
+| **Todd** | Backend Software Engineer Intern (Fall 26) | Los Angeles, CA | Internship | 2026-07-02 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6a4717ebc2d11a6a466717bc) |
+| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
+| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
+| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
+| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |

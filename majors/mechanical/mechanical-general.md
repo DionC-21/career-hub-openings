@@ -6,6 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ABB** | Mechanical Engineer R&D | Greenville, SC | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b1af94e33da2cbc90ec4790) |
+| **General Atomics Aeronautical Systems** | Intern - Mechanical Engineer | San Diego, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b20593d8c0267a494463f55) |
+| **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | San Diego, CA | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b32bb2d253dbcd7bb02b420) |
+| **SmartMove Solutions** | Mechanical Engineer Intern | El Segundo, CA | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b32bfd34eb7c84abddb24b3) |
+| **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA (Jan-June) | Waltham, MA | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c2816c556152b40920cac) |
+| **RK Industries** | Mechanical - Project Engineer | Phoenix, AZ | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c1ca4eb7c84abddb2540) |
 | **WSP in the U.S.** | Early Career Mechanical Engineering- Summer 2027 | Philadelphia, PA | Internship | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6affbd011126e09fee092413) |
 | **BAE Systems** | Engineer I – Mechanical Ground Support Equipment (MGSE) | Boulder, CO | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b6bf4eb7c84abddb220c) |
 | **WSP in the U.S.** | Mechanical Engineering Intern- Summer 2027 | Baltimore, MD | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b29596c14df4cb6e63d03d8) |
@@ -866,7 +872,6 @@
 | **Woodward, Inc.** | Mechanical Engineer I or II - Air Valve | Rockford, IL | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b06578bc4b81ca059e682) |
 | **Flint Hills Resources** | MECHANICAL ENGINEER | Rosemount, MN | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6afdf5e30cde47528ec1063b) |
 | **ABB** | Mechanical Engineer R&D | Greenville, South Carolina | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1af8ec33da2cbc90ec475d) |
-| ↳ | Mechanical Engineer R&D | Greenville, SC | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1af94e33da2cbc90ec4790) |
 | **Westinghouse Electric Company** | Mechanical Engineer Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6af8229634e2d29dcb7531d6) |
 | **Schneider Electric** | Mechanical Engineer Co-Op | Cedar Rapids, IA | Internship | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1a113304b7a4c0cd6a2662) |
 | ↳ | Mechanical Engineer Co-op | Foxborough, MA | Internship | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6aff58111c42ea8f6b9ff90f) |
@@ -1501,8 +1506,3 @@
 | **Ascendria Consulting** | Mechanical Engineering Intern / Full-Time | El Segundo, CA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff898fb47661ae4a62dcc1) |
 | **PAR Systems** | Early Career System Integration (SIE) Mechanical Engineer | Shoreview, MN | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6a98c1c02a9acd80bd63) |
 | **PAE** | Entry-Level Mechanical Engineer | New York, NY | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7d58b47661ae4a62d6da) |
-| **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
-| **Clark & Enersen** | Mechanical Engineer | Fort Collins, CO | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7cdb865dbcc3f26fd1d5) |
-| **TSI Titanium** | MECHANICAL ENGINEERING INTERN | Derry, PA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7bba72b9be3685292614) |
-| **TLC Engineering Solutions** | Summer 2027 Mechanical Intern | Nashville, Tennessee | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7b93865dbcc3f26fcf8f) |
-| **PAE** | Mechanical Engineer Internship Summer 2027 - Portland, OR | San Francisco, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d6b6f4ca73dfeb45030) |

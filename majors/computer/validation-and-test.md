@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-147 postings from the last 90 days, newest first. Updated 2026-12-28.
+146 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,6 @@
 | **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Entry-level job | 2026-12-26 10:22 AM | [Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec) |
 | **MIT Lincoln Laboratory** | Electronics and Test Engineer - Electronics, Circuits & Test Engineer | Lexington, MA | Entry-level job | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors) |
 | **IBM** | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, NY | Internship | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ad64c65e4b94611ab83cec3) |
-| ↳ | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) |
 | **Anton Paar** | Hardware Test Engineer | Ashland, VA | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) |
 | **Shield** | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, Washington | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6b10aa53a82eed946e874f06) |
 | **SpaceX** | Mechanical Hardware Test Engineer - Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ac3c402d9621c5b2839da68) |

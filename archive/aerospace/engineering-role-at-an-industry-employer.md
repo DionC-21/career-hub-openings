@@ -8,7 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **L3Harris Technologies** | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
+| **L3Harris Technologies** | Manufacturing Engineering Intern | Camden, AR | Internship | 2026-11-20 ~3:52 PM | [Apply](https://jobright.ai/jobs/info/6aff5c69b88323bd981be255) |
+| ↳ | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
 | **United Launch Alliance (ULA)** | Systems Test Engineer 1 | Decatur, AL | Entry-level job | 2026-11-20 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b007d90e0dc961959281660) |
 | **Safran Defense & Space, Inc.** | Mechanical Engineering Internship | Bedford, NH | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aac1e0a636cddf7396f2549) |
 | **RTX** | Electrical Engineering Co-op (Winter/Spring 2027) | Cedar Rapids, IA | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b00798ddfa58e4c244db772) |
@@ -1243,8 +1244,8 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | 2027 Associate Mechanical Engineer/Mechanical Engineer - Dulles VA | Dulles, VA | Entry-level job | 2026-10-17 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6ad233f8810010ec72f55f21) |
 | ↳ | 2027 Materials/Chemical Engineer Intern - Baltimore MD | Baltimore, MD | Internship | 2026-10-17 ~11:29 PM | [Apply](https://jobright.ai/jobs/info/6ad2526fc4290cef1412a1b2) |
 | **SpaceX** | Mechanical Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-10-17 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69d3fce7e63cea7a8b655620) |
-| ↳ | Manufacturing Automation Engineer, Solar - (Starlink) | Redmond, WA | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a4b995b971cd25b06f97ba1) |
 | ↳ | Integration & Test Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a4788bc3dbab558e29aac08) |
+| ↳ | Manufacturing Automation Engineer, Solar - (Starlink) | Redmond, WA | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a4b995b971cd25b06f97ba1) |
 | **Lockheed Martin** | Mechanical Design Engineer - Level 2 | Grand Prairie, TX | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ad262e783ada13a9da0586b) |
 | **Raytheon** | Digital Electronics Electrical Engineer I –Onsite | Tewksbury, MA | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ac91cc7c3a8af9c54a092f2) |
 | **RTX** | Mechanical Structural Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ad180fc09182f49edf4c15e) |
@@ -3007,4 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Anduril Industries** | Electrical Engineer, Maneuver Dominance | Costa Mesa, CA | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/69a8f1d22580d3183f011d5a) |
 | **Raytheon** | Mechanical Engineer I | Marlborough, MA | Entry-level job | 2026-08-23 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a8b1b8c4afae74a08350787) |
 | **Boeing** | Entry-Level Systems Engineer (Digital Comm & Networks Sys Engrg) | El Segundo, CA | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a6d0ca25c54bc4752cf0e53) |
-| **RTX** | ECAD Design Engineer I (Remote) | El Segundo, CA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8c98a0d34f700f87fd1877) |

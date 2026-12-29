@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-71 postings from 90 to 180 days ago. Many of these have closed.
+70 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -74,6 +74,5 @@
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Seattle, WA | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a2905fe883c0d3be6545636) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westborough, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f4ebf83d714428981e7f9) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |
-| ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
 | **Credo** | Hardware Validation Engineer | San Jose Office,United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2204f1902d19201c7bbb7f) |
-| **Google** | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28076d1dbd8437bebc84ff) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |

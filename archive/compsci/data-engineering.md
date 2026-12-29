@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-443 postings from 90 to 180 days ago. Many of these have closed.
+434 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -434,18 +434,9 @@
 | **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |
 | **Travelers** | Engineering Development Program (EDP) - Data Engineering | CT - Hartford of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a4734fe0dd56c76cc2fc44b) |
 | **Technology Resource Experts, LLC** | Database Engineer - L0 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4b4b394f64ba41dcb5c0a8) |
-| **AssetMark** | Associate Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46c2b9971cd25b06f90098) |
-| **Moda Health** | Data Engineer I, II | Oregon | Entry-level job | 2026-07-02 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6a46b5300dd56c76cc2fa953) |
-| **Phenom** | Associate Data Engineer | 300 Brookside Ave building 18 suite 200, Ambler, PA 19002, USA | Entry-level job | 2026-07-02 ~8:58 AM | [Apply](https://jobright.ai/jobs/info/6a29abb0d3ec8317fe13fbda) |
-| **TikTok** | Data Engineer Intern (Ads Data) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-02 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a30d20b524fd5657fe124a1) |
-| **TSMC** | Data Engineer (7747) Job Details / TSMC | San Jose, CA, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a4628104f64ba41dcb50dc4) |
-| **Booz Allen Hamilton** | Data Engineer | Honolulu, HI, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a4526353dbab558e29a0517) |
+| **TSMC** | Data Engineer (7747) Job Details / TSMC | San Jose, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4628104f64ba41dcb50dc4) |
+| **Phenom** | Associate Data Engineer | 300 Brookside Ave building 18 suite 200, Ambler, PA 19002, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29abb0d3ec8317fe13fbda) |
 | **Lincoln Financial** | Specialist, Actuarial Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d15c6538d03366dc93e41) |
 | **Intel** | DTCO Data Engineer Intern | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a473e2b3dbab558e29aa189) |
-| **Optum** | Associate Data Engineer | Eden Prairie, MN | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aec73dbab558e29a1f59) |
-| **Trident** | Database Engineer – GSE (Ground Support Engineer) | Sterling, VA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4541830dd56c76cc2f2c89) |
-| **ByteDance** | Site Reliability Engineer Intern (Data Infrastructure) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4564ce971cd25b06f88b94) |
-| **Babel Street** | Data Warehouse Software Engineer I | Remote - United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef80e122f340d29cf55b7) |
-| ↳ | Data Warehouse Software Engineer I | Chagrin Falls, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef81a122f340d29cf55bd) |
-| ↳ | Data Warehouse Software Engineer I | Reston, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef821122f340d29cf55c1) |
-| ↳ | Data Warehouse Software Engineer I | Somerville, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3ef819122f340d29cf55bc) |
+| **Booz Allen Hamilton** | Data Engineer | Honolulu, HI, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4526353dbab558e29a0517) |
+| **AssetMark** | Associate Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c2b9971cd25b06f90098) |

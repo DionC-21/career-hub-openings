@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-310 postings from 90 to 180 days ago. Many of these have closed.
+307 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -311,8 +311,5 @@
 | **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
 | **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
-| **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
-| **Skild AI** | Simulation Engineer | San Mateo, CA | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/699a167581476f6176b2b47b) |
-| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
-| **The Aerospace Corporation** | 2026 Network Modeling and Simulation Engineer | El Segundo, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455388c2d11a6a46668cd0) |
-| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
+| **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
+| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |

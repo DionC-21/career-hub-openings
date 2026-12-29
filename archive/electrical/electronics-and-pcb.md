@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-364 postings from 90 to 180 days ago. Many of these have closed.
+357 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -272,8 +272,8 @@
 | **Rendezvous Robotics** | Avionics Engineering Intern (Fall 2026) | Golden, CO | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a614ace11edf44d791601db) |
 | ↳ | Avionics Engineering Intern (Spring 2027) | Golden, CO | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a614076ab14335fc0f1725d) |
 | **Anyware Robotics** | Electronics Intern-Robotics (2026 Fall) | Fremont, CA | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a600e5ef68dd368023ea31d) |
-| **Mission Technologies, a division of HII** | ASICS Electronics Engineer Job Details / HII's Mission Technologies division | Adelphi, MD, Maryland | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a28c2d1fd37e62bb47aafbf) |
-| ↳ | ASICS Electronics Engineer | Adelphi, MD | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a5631e8efb06a45240d43e7) |
+| **Mission Technologies, a division of HII** | ASICS Electronics Engineer | Adelphi, MD | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a5631e8efb06a45240d43e7) |
+| ↳ | ASICS Electronics Engineer Job Details / HII's Mission Technologies division | Adelphi, MD, Maryland | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a28c2d1fd37e62bb47aafbf) |
 | **BCM Controls Corporation** | BAS Hardware Design Engineer | Woburn, MA (BCM HQ) | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/69da073f9f97a42dc9c2755b) |
 | **Northrop Grumman** | 2026 Associate Electronics Engineer/Electronics Engineer - Promontory UT | Corinne, UT | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a5fbe2af68dd368023e86c3) |
 | **Mission Technologies, a division of HII** | ASICS Electronics Engineer | Adelphi, MD | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a2863d340ac8e32932a12c7) |
@@ -358,15 +358,8 @@
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |
 | **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
 | **Persistent Systems, LLC** | Intern - Hardware Engineer (Fall 2026) | New York, NY, US | Internship | 2026-07-02 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a395e86214ae004c7a1e0f9) |
-| **Advanced Energy** | PCB Design Engineer I | Eden Prairie, MN, US | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46d04a3dbab558e29a8bff) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
-| **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
-| **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
-| **TSMC** | Summer/ Fall 2026 - Circuit Design Research Intern(7339) Job Details / TSMC | San Jose, CA, US | Research | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a46285007627158752a094d) |
-| **Amazon** | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |
-| **SpaceX** | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aa9a3dbab558e29a1e9e) |
-| **Pennsylvania State University** | Electronic Systems and Hardware Co-op | Warminster Township, PA | Internship | 2026-07-01 9:34 PM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1) |
-| **SpaceX** | Hardware Development Engineer- Microelectronics | Redmond, WA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a458e7e971cd25b06f892e9) |
-| **Stoke Space** | Avionics Electrical Development Test Engineer | Kent, WA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/69143cf29c388539cbdeb225) |
-| **Legrand, North America** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564560dd56c76cc2f348e) |
-| **Focal Point, LLC** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |
+| **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
+| **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |
+| ↳ | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |
+| **Advanced Energy** | PCB Design Engineer I | Eden Prairie, MN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d04a3dbab558e29a8bff) |

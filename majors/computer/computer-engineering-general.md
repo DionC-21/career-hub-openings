@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-73 postings from the last 90 days, newest first. Updated 2026-12-28.
+72 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,6 @@
 | **Arizona Public Service - APS** | Palo Verde Engineering Summer Internship (Electrical/Computer Engineer) Job Details / APS | Tonopah, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb9503f4a1104b2589c0) |
 | **Edison International** | 2027 Summer Internship - Mechanical or Computer Engineering (Redlands) Job Details / Southern California Edison | Redlands, CA | Internship | 2026-11-02 ~2:02 PM | [Apply](https://jobright.ai/jobs/info/6ae8bf0ca2a252e219428f16) |
 | **Longterm Technology Services** | IT Specialist - Computer Engineering | Troy, MI | Entry-level job | 2026-10-30 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ae4d401c3139b475b5b64a1) |
-| **ASRC Federal** | Computer Engineer | Oklahoma City, OK | Entry-level job | 2026-10-30 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30806) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Electrical and Computer Engineering Intern | Laurel, MD | Internship | 2026-10-29 ~7:12 PM | [Apply](https://jobright.ai/jobs/info/6ae3b5edfb2cd420ace536fd) |
 | **HII** | 2027 COLLEGE SUMMER INTERN-COMPUTER ENGINEERING Job Details / Huntington Ingalls | Pascagoula, MS | Internship | 2026-10-28 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6ac958a26355f8776ff18b87) |
 | **Allegion** | Summer Intern - Advanced Manufacturing Engineering, Computer Engineering | Carmel, IN | Internship | 2026-10-20 ~9:13 PM | [Apply](https://jobright.ai/jobs/info/6ad61f6c52aa6152bb691afb) |

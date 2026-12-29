@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-857 postings from the last 90 days, newest first. Updated 2026-12-28.
+856 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -325,7 +325,6 @@
 | **KLA** | PCB Manufacturing Applications Engineer (Frontline Software) | United States | Entry-level job | 2026-12-04 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ac3c9c18ff3fb9b3bc821c4) |
 | **IBM** | Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN | Rochester, MN | Entry-level job | 2026-12-04 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b129f89cb4e76ecee640721) |
 | **Eaton** | Hardware Engineer | Moon Township, PA | Entry-level job | 2026-12-04 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b120c36cb4e76ecee63db19) |
-| **ASRC Federal** | Electronics Engineer | Oklahoma City, OK | Entry-level job | 2026-12-04 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32432) |
 | **Plexus** | Hardware Engineer Intern | Bathgate, UK | Internship | 2026-12-04 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837) |
 | **Leidos** | Hardware in the Loop Test Engineer | Huntsville, AL | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b13357c8871bada0e2809da) |
 | **HP IQ** | Electrical Engineering Intern, Hardware (Summer 2027) | San Francisco, CA | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ae01c815dc7953215a455d3) |

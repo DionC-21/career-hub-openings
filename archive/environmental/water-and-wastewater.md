@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-520 postings from 90 to 180 days ago. Many of these have closed.
+518 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -520,9 +520,7 @@
 | **Bowman Consulting** | Environmental & Water Intern | Davis,California,United States | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a303cf8093df201d07b049e) |
 | **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
-| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |
-| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
-| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
+| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
 | **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
-| **Whitman, Requardt and Associates, LLP** | Water/Wastewater Process Mechanical Engineer - Entry Level | Baltimore, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44ce9a2b5dfc7165f61bed) |
-| **City of Ventura** | Engineer – Water/Wastewater | Ventura, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a44ff238206850566059d94) |
+| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
+| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |

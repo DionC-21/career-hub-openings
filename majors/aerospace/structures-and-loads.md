@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-133 postings from the last 90 days, newest first. Updated 2026-12-28.
+134 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
 | ↳ | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Relativity Space** | Vehicle Structures Engineer I | Long Beach, CA | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6af766d7c7349029d709552e) |

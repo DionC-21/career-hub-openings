@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-103 postings from 90 to 180 days ago. Many of these have closed.
+100 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -104,8 +104,5 @@
 | ↳ | Structural Analysis Engineer | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a2bfffbfc06447490547c12) |
 | **Inversion** | Simulation Engineer I, Arc Vehicle | Los Angeles, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2ca2717cd40a338fae7429) |
 | **F.tech R&D North America, Inc.** | CAE Engineer | Troy, OH | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a355bbbf6b55d12c791f78d) |
-| **Skild AI** | Simulation Engineer | San Mateo, CA | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/699a167581476f6176b2b47b) |
-| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
-| **Hyundai America Technical Center, Inc. (HATCI)** | NVH Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a4624f54f64ba41dcb50b03) |
-| **The Aerospace Corporation** | 2026 Network Modeling and Simulation Engineer | El Segundo, CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455388c2d11a6a46668cd0) |
-| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
+| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |
+| **Hyundai America Technical Center, Inc. (HATCI)** | NVH Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4624f54f64ba41dcb50b03) |

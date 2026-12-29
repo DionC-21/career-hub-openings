@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-182 postings from 90 to 180 days ago. Many of these have closed.
+180 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -180,13 +180,11 @@ The title of these roles does not name the field, so read the posting before you
 | **SpaceX** | Test Specialist - Hardware in the Loop - Satellites | Woodinville, WA | Entry-level job | 2026-07-23 6:23 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8639553002) |
 | **TAP Engineering** | CNO Analyst / Programmer Level 0 - TAP Engineering | Hanover, MD | Entry-level job | 2026-07-23 2:16 AM | [Apply](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/CNO-Analyst-Programmer-Level-0) |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Entry-level job | 2026-07-22 6:08 PM | [Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false) |
+| **L3Harris Technologies** | Software Engineering Associate | Melbourne, FL | Entry-level job | 2026-07-21 2:04 AM | [Apply](https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors) |
 | **Micron Technology** | New College Grad - Semiconductor Design Engineer | Boise, ID | Entry-level job | 2026-07-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer_JR106463) |
 | ↳ | Electrical Design Engineer New Grad - Design Method | Boise, ID | Entry-level job | 2026-07-20 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Sr-Design-Engineer--DEG-Design-Method_JR104060) |
 | **Nidec** | Test Lab Engineer Co-op | St. Louis, MO | Internship | 2026-07-17 | [Apply](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---WPE-MO/Test-Lab-Engineer-Co-op_R0016732) |
-| **Peak Energy** | Systems Integration and Test Engineer Intern - Winter 2027 | Burlingame, CA | Internship | 2026-07-13 6:11 PM | [Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5185852007&gh_jid=5185852007) |
 | **Micron Technology** | New College Grad - Design Engineer - Hbm | Richardson, TX | Entry-level job | 2026-07-13 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Design-Engineer--HBM_JR106212) |
 | ↳ | Design Engineer New Grad - Design Engineer - DRAM Technology and Products | Boise, ID | Entry-level job | 2026-07-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Design-Engineer--DRAM-Technology-and-Products_JR105519) |
 | **Cerebras** | Software Engineer New Grad | Sunnyvale, CA | Entry-level job | 2026-07-07 5:11 AM | [Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application) |
 | **Pennsylvania State University** | Engineering Support Intern | State College, PA | Internship | 2026-07-04 7:58 AM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Technologist-Intern_REQ_0000077694-1) |
-| ↳ | Electrical Engineering Support Specialist - Electrical and Mechanical Solutions Department - Applied Research Laboratory | State College, PA | Research | 2026-07-01 9:33 PM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Support-Specialist_REQ_0000077999-2) |
-| ↳ | Electrical Engineering Designer | University Park, State College, PA | Entry-level job | 2026-07-01 9:33 PM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Designer_REQ_0000076206-2) |

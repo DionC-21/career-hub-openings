@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Clark Construction Group** | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Sterling, VA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c4e09c59bb841665fd211) |
+| ↳ | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Louisa, VA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c4e1fc59bb841665fd22d) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
 | ↳ | Civil Engineer Intern - Water (North Central Region) Job Details / Black & Veatch Family of Companies | Blue Ash, OH | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb7030b2e06df25797447e) |
 | ↳ | Civil Engineer Intern - Water (Southwest Region) Job Details / Black & Veatch Family of Companies | Phoenix, AZ | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afb703bc5917ce34b5daeaa) |
@@ -38,7 +40,8 @@
 | **DOWL** | Water and Wastewater Internship - Summer 2027 | Reno, NV | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa409bdf7baf881567cce81) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Elko, NV | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa3e0a2c1928370a285b025) |
 | ↳ | Water and Wastewater Internship - Summer 2027 | Billings, MT | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa42d36f3aa936e2cdb01ad) |
-| **Arcadis** | Entry Level Water Engineer | Plantation, FL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af32d187c81de7a524bcd3e) |
+| **Arcadis** | Water Engineer | Rochester, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abbcc357119e56191ce944a) |
+| ↳ | Entry Level Water Engineer | Plantation, FL | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af32d187c81de7a524bcd3e) |
 | **Black & Veatch** | Civil Engineer Intern - Water (South Central Region) Job Details / Black & Veatch Family of Companies | Kansas City, MO | Internship | 2026-12-25 ~3:57 PM | [Apply](https://jobright.ai/jobs/info/6afb70b7c96cba79575bef94) |
 | **Lockwood, Andrews & Newnam, Inc. (LAN)** | Intern, Water Infrastructure (Summer 2027) | Frisco, TX | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b10b0273cc7346fb0b2904c) |
 | **Jacobs** | Water/Wastewater Engineering Intern – Summer 2027 | Huntsville, AL | Internship | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6aa0ea54500b01124c77b43a) |
@@ -111,9 +114,6 @@
 | **Trilon** | Entry Level Water Resources Engineer | Berlin, NJ | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b063dcedbad4c4bd2505430) |
 | **DOWL** | Water Resources Intern (Summer 2027) | Billings, MT | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6a96e42fb22f636c814145ad) |
 | ↳ | Water Resources Intern - Summer 2027 | Bellevue, WA | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2584688c05d77f41265bd0) |
-| **Clark Construction Group** | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Sterling, VA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c4e09c59bb841665fd211) |
-| ↳ | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Louisa, VA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c4e1fc59bb841665fd22d) |
-| **Arcadis** | Water Engineer | Rochester, NY | Entry-level job | 2026-12-21 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6abbcc357119e56191ce944a) |
 | **Gwinnett County Government** | Contracts Intern (Water Resources – Facility Operations) | Buford, GA | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b298adeb389ac6326ace0c7) |
 | **City of Lenexa** | Stormwater Intern - Community Development | Lenexa, KS | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b29897b095adb91852924b9) |
 | **BGE, Inc.** | HOUSTON - Hydrology and Hydraulics, Internship | Houston, TX | Internship | 2026-12-21 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b2978ecb389ac6326acd7e9) |

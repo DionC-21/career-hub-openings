@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-791 postings from 90 to 180 days ago. Many of these have closed.
+787 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -404,7 +404,7 @@
 | **Burns & McDonnell** | Energy & Utilities Analyst - 1898 & Co., Power Systems Planning - Electrical (Morristown) | Morristown, NJ | Entry-level job | 2026-08-24 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a8ca87725fc4e7ae3db9ad9) |
 | **1898 & Co.** | Energy & Utilities Analyst - 1898 & Co., Power Systems Planning - Electrical (Morristown) | Morristown, NJ | Entry-level job | 2026-08-24 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a8cb3add34f700f87fd23db) |
 | **Pedernales Electric Cooperative** | Electrical Distribution Designer, Associate Job Details / Pedernales Electric Cooperative | Austin, TX | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a74bc1e37da8525e8cda49d) |
-| **HDR** | Substation and Transmission Line Intern | United States-Texas-Houston | Internship | 2026-08-23 ~7:59 AM | [Apply](https://jobright.ai/jobs/info/6a50c76f2e2ceb72963b5bed) |
+| **HDR** | Substation and Transmission Line Intern | United States, Texas, Houston | Internship | 2026-08-23 ~7:59 AM | [Apply](https://jobright.ai/jobs/info/6a50c76f2e2ceb72963b5bed) |
 | **Pedernales Electric Cooperative** | Electrical Distribution Designer, Associate | Austin, TX | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a69181ab22f1b56a602abb7) |
 | **NorthWestern Energy** | South Dakota Transmission Planning Engineer (Open to South Dakota Service Territory and Butte, MT) | SD | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8c71411d96e6541c8c0c16) |
 | **Echo Electric** | Switchgear Quotations Specialist | Fullerton, CA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a8caf1325fc4e7ae3db9e41) |
@@ -771,29 +771,25 @@
 | **Eversource Energy** | Associate Engineer, Substation Engineering (Hybrid Schedule) | Manchester, NH of America | Entry-level job | 2026-07-03 ~11:54 PM | [Apply](https://jobright.ai/jobs/info/6a462e7c4f64ba41dcb51367) |
 | **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Conshohocken, PA, Newton, MA, Wallingford, CT, or Morristown, NJ) | Newton, MA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/69fd56e56b5b765031e82722) |
 | ↳ | Assistant Substation Engineer, Electrical - Transmission & Distribution (Conshohocken, PA, Newton, MA, Wallingford, CT, or Morristown, NJ) | Conshohocken, PA | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/69dd18f8738f2f099e8b472d) |
-| **Leidos** | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
+| **Leidos** | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
 | ↳ | Distribution Engineer | 9702 Cumberland RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853af) |
-| ↳ | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
-| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
-| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
-| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
-| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
-| ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
-| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
-| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
-| ↳ | Distribution Engineer | 3292 Coventry RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b922554b0e12c05853c0) |
-| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
-| ↳ | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
-| ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
 | ↳ | Distribution Engineer | Hope Valley, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b931554b0e12c05853cb) |
 | ↳ | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
+| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
+| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
+| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
+| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
+| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
+| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
+| ↳ | Distribution Engineer | 3292 Coventry RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b922554b0e12c05853c0) |
+| ↳ | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
+| ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
+| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
+| ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
+| ↳ | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
 | **Eversource Energy** | Distribution Design Associate Engineer - Stamford, CT | Stamford, CT of America | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a462e8107627158752a0e58) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Lake Mary, FL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e5e7909ecfd704b3e88c1) |
 | **HDR** | Substation Designer | Phoenix, AZ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69ba8b7756973837414029dd) |
 | ↳ | Substation Designer | Tucson, AZ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69eb40fe4b0fa35a70779e8b) |
 | **Pacific Gas and Electric Company** | Design Engineer, Transmission Line | Oakland, CA, US | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a4717c5c2d11a6a466717b6) |
 | **Arlington County Government** | Utility Engineering Cohort Intern | 4200 28th St S, Arlington, VA, 22206, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a451e89eb2c315422229f70) |
-| **Eversource Energy** | Associate Engineer (Civil), Transmission Line Engineering (Hybrid Schedule) | Hartford, CT of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4873844f64ba41dcb58fac) |
-| **Burns & McDonnell** | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Columbus, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2879b8fd37e62bb47a96e2) |
-| ↳ | Assistant Substation Engineer, Electrical Engineer - Transmission & Distribution (Akron or Columbus) | Akron, OH | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a287af41dbd8437bebcb809) |
-| **Ampirical** | Transmission Engineer | 5471 Kearny Villa Rd suite 110, San Diego, 92123, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a43606de09ecb4959644599) |

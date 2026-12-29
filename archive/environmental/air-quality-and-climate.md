@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-60 postings from 90 to 180 days ago. Many of these have closed.
+59 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -64,5 +64,4 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist (Air Quality) | Regional Maintenance Facility (RMF) - Eagan, MN | Entry-level job | 2026-07-20 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6a5e777727bf767ea68f6eab) |
 | **UChicago Committee on Environment, Geography and Urbanization (CEGU)** | Buro Happold – Advisory Intern: Climate Action and Resilience | Vigo County, IN | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a58711072fe7a7b98dce674) |
 | **TPG** | Climate Impact, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-05 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a4a7fe5971cd25b06f965ad) |
-| **TRC Companies, Inc.** | Environmental Scientist - Emissions Testing | Windsor,Connecticut,USA | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a439522d820f8296e35c972) |
-| **TPG** | Climate Digest, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453a3e48d2f00f2a86ccab) |
+| **TRC Companies, Inc.** | Environmental Scientist - Emissions Testing | Windsor,Connecticut,USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a439522d820f8296e35c972) |

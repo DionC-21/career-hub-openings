@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-121 postings from 90 to 180 days ago. Many of these have closed.
+117 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -121,9 +121,5 @@
 | **ZAP Engineering & Construction Services, Inc.** | Process Piping Designer | Corporate Headquarters - LAKEWOOD, CO 80215 | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a3f1d7178237a036d5e68de) |
 | **GE Vernova** | Nuclear Field Engineering Program | Wilmington, NC, USA | Entry-level job | 2026-07-07 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a461418c2d11a6a4666b55b) |
 | **BeaconMedaes** | Parts Administrator - Quincy Compressor Job Details / our company | Fairfield, NJ | Entry-level job | 2026-07-06 ~7:05 PM | [Apply](https://jobright.ai/jobs/info/6a4c16e2971cd25b06f99961) |
-| **AtkinsRéalis** | Nuclear Piping Engineer | Oak Ridge, TN | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a3ec5db4d047136e0937966) |
 | **NEO Property Solutions Ltd** | Fire Pump Engineer | ME14 1BG, Maidstone, South, ME14 1BG, GB | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4bd5e35d7b097d2df3e5d7) |
-| **AtkinsRéalis** | Nuclear Process Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3ec5bfd261407de980468f) |
-| ↳ | Nuclear Instrumentation & Controls Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4581d83dbab558e29a1821) |
-| ↳ | Nuclear Electrical Engineer | US.TN.Oak Ridge.545 Oak Ridge Turnpike, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a461d74076271587529fd73) |
-| ↳ | Nuclear Piping Engineer | 545 Oak Ridge Turnpike, Oak Ridge, TN, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a461d70971cd25b06f8b6f4) |
+| **AtkinsRéalis** | Nuclear Piping Engineer | Oak Ridge, TN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3ec5db4d047136e0937966) |

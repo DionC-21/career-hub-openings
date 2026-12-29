@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-728 postings from 90 to 180 days ago. Many of these have closed.
+716 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -715,22 +715,10 @@
 | **Arcadis** | Transportation Planning Intern | Irvine, CA | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a42c2a21cc9cc2b12fecbee) |
 | **Langan Engineering & Environmental Services** | Traffic Engineering Intern / Co-op - Fall 2026 | Pittsburgh, PA | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/699e3658ce78e77b4fe349ca) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
-| **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
-| **LaBella Associates** | Transportation Project Engineer | Albany, NY | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/69d62de9cfdc6132f9468faf) |
-| **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
-| **Michael Baker International** | Civil Intern, Surface Transportation | Columbia, SC | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/68bb420b8043103d4f2273ca) |
+| **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d545c1366bb95ba5543a56) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Hudson, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d55431e63cea7a8b660617) |
+| **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
+| **LaBella Associates** | Transportation Project Engineer | Albany, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d62de9cfdc6132f9468faf) |
 | **Horrocks** | Engineer-In-Training - Roadway | Reno, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a294e9c1de59e0682a7e6f1) |
 | **GFT** | Entry Level Traffic Designer / Engineer | Baltimore, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a28bc89883c0d3be6543ca0) |
-| **Mott MacDonald** | Graduate Rail and Transit Engineer - 2026 Job Details / Mott MacDonald | Los Angeles, CA, US | Entry-level job | 2026-07-01 ~11:06 PM | [Apply](https://jobright.ai/jobs/info/6a330ab17f3fdd180d4c544a) |
-| **Ohio Department of Transportation** | Paid College Internship - District 8 Construction, Design, Traffic Studies, Traffic Operations, Structures, Environmental, & Survey (Fall 2026) | Lebanon, OH | Internship | 2026-07-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a458c620dd56c76cc2f3c06) |
-| **STV** | Civil/Roadway Engineering Specialist | San Antonio, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0cb0b70411d7417a1bb49e) |
-| ↳ | Civil/Roadway Engineering Specialist | Austin, TX | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69d4fd05cdb525785fbcdaba) |
-| **Ohio BWC (official)** | Paid College Internship - District 8 Construction, Design, Traffic Studies, Traffic Operations, Structures, Environmental, & Survey (Fall 2026) | District 8 HQ, 505 South State Route 741, Lebanon, OH 45036 | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45653b4f64ba41dcb4d42c) |
-| **North Carolina Department of Agriculture and Consumer Services** | Transportation Engineer Trainee 1 - Kanawha County | Operations Division,  1900 Kanawha Blvd, East, Bldg 5, Charleston, WV | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45e9844f64ba41dcb4ec52) |
-| **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY, 12603 | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4cdc7bd27b2c4dda9b576c) |
-| **GFT** | Entry Level Traffic Designer / Engineer | Baltimore, Maryland | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d89) |
-| ↳ | Entry Level Traffic Designer / Engineer | Baltimore, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8db7061b51a3a5f7d8a) |
-| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, MD, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8b) |
-| ↳ | Entry Level Traffic Designer / Engineer | Owings Mills, Maryland | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28c8dc7061b51a3a5f7d8c) |

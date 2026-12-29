@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,402 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,403 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a959728c8763a3a87ffacc4) |
+| **Center for Vein Restoration** | SYSTEM ANALYST | Greenbelt, MD | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2039150f54700d3388dfdc) |
 | **Keurig Dr Pepper** | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |
 | **Tempus AI** | ServiceNow Engineer I | Chicago, IL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adba15e0a4cc7090f973f0e) |
 | **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
@@ -166,7 +168,6 @@
 | **Hadrian** | All Levels: Forward Deployed Engineer | Torrance, CA | Entry-level job | 2026-12-18 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a561f9221f64463ad352a79) |
 | **Daikin Applied Americas** | Digital (IT) Intern | United States | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aac105f3dbb1f8967ce8932) |
 | **Replit** | Support Engineer I (FC, Weekend Shift) | Foster City, CA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae93fff43826864b0fb8377) |
-| **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a959728c8763a3a87ffacc4) |
 | **Avynera Studios** | Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6b2533f2095adb9185283669) |
 | **ADUSA Distribution** | IT Risk and Controls Intern | Carlisle, PA | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6b2534576b78cb6383703805) |
 | ↳ | IT Risk and Controls Intern | Salisbury, NC | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6b25345614df4cb6e63c2bad) |

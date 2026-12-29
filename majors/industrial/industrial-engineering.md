@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **John Deere** | Part Time Student- Industrial Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b1532ff762b44279960e443) |
 | **Keurig Dr Pepper** | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305714520995) |
 | **DSV - Global Transport and Logistics** | Industrial Engineer, Labor Management | Fort Worth, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a339241a73c892d4c423) |
 | **Legrand** | Industrial Engineer Intern | Concord, NC | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b293a2814df4cb6e63cf234) |
@@ -158,7 +159,6 @@
 | **Highway Transport Logistics, Inc.** | Industrial Engineer/Analyst Intern | United States | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b16a109a0ce988b34cf5d7e) |
 | **Philips** | Co-op-Industrial Engineering-Reedsville, PA-(January to June 2027) | Reedsville, Pennsylvania | Internship | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6abcfd89d9621c5b28389907) |
 | **Boeing** | Next Generation Air Dominance Composite Industrial Engineer – Entry level/ Associate | Berkeley, Missouri | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1b36f762673928271bceba) |
-| **John Deere** | Part Time Student- Industrial Engineer - Waterloo, IA | Waterloo, IA | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b1532ff762b44279960e443) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Portland, OR | Portland, OR | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a98650483fc63335763143b) |
 | ↳ | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
 | ↳ | 2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA | Los Angeles, CA | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a983944af954907d6572036) |

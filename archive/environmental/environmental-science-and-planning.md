@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-418 postings from 90 to 180 days ago. Many of these have closed.
+414 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -417,10 +417,6 @@
 | **Bering Straits Native Corporation (BSNC)** | Jr. Geologist / Jr. Engineer | Seattle, WA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3915c07d4b6ae1c49e23) |
 | ↳ | Jr. Geologist / Jr. Engineer | Folsom, CA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3914c07d4b6ae1c49e22) |
 | **NJ Department of Environmental Protection** | WRM-2026-6i Environmental Services Intern | Trenton, NJ | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47ab82f9cbb100d1ab0bb4) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |
-| **Trileaf Corporation** | Environmental Project Scientist | Schaumburg, IL, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a3f52644d047136e093935c) |
-| **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |
-| **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist 1/2/3 | Baton Rouge, LA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a36d4f64ba41dcb4dff5) |
-| **VHB** | Entry Level Environmental Scientist | Watertown, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3aa29f649fdf1629304ed8) |
-| **Earth Engineering Incorporated** | Geologist/ Scientist I | Emmaus, PA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c405e982bb239f812f08f) |
-| **Apex Companies** | Environmental Scientist 1 - Northern NJ | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a28280f40ac8e329329f67a) |
+| **Trileaf Corporation** | Environmental Project Scientist | Schaumburg, IL, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3f52644d047136e093935c) |
+| **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-141 postings from the last 90 days, newest first. Updated 2026-12-28.
+140 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -136,7 +136,6 @@
 | **Amazon** | Mechatronic Apprentice I, RME | Coppell, TX | Internship | 2026-10-03 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aa49cdac1928370a285eaf4) |
 | **Stridar** | Robotics Hardware Engineer | Denver, CO | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a5cc376856af468ab00fae6) |
 | **Pro Integrate** | Mechatronics Engineer - Remote | New York, NY | Entry-level job | 2026-10-02 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6ac013034ac55253f5d67686) |
-| **The Toro Company** | Mechatronics Engineering Co-op | Bloomington, MN | Internship | 2026-10-02 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153) |
 | **Amazon** | Mechatronic Apprentice I | Appling, GA | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a57e9078f51964c0404587a) |
 | ↳ | Mechatronic Apprentice I | Greenwood, Indiana | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6258b71e089c0cc884be32) |
 | ↳ | Mechatronic Apprentice I | Greenwood, IN | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a84f442e12474455273d399) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-8 postings from 90 to 180 days ago. Many of these have closed.
+7 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -13,4 +13,3 @@
 | **Draper** | Tissue Engineer | Cambridge, MA | Entry-level job | 2026-07-22 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a61386ad51f6101c8fba579) |
 | **BioSpace** | Scientist I, Standardized Organoid Modeling Lab | Frederick, MD | Entry-level job | 2026-07-16 | [Apply](https://jobright.ai/jobs/info/6a59b2913ac7627fe9000706) |
 | **PAE** | Entry Level Building Performance Specialist, Regenerative Design - Seattle, WA | SEWA Seattle - Seattle, WA 98104 | Entry-level job | 2026-07-15 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6a57a20d10c4d945d864f4ad) |
-| **Frederick National Laboratory for Cancer Research** | Scientist I, Standardized Organoid Modeling Lab | Frederick, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a18ac6babc8f63abac7b363) |

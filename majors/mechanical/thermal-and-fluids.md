@@ -462,8 +462,8 @@
 | **Tech World Networking** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-19 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6ad6036fe4b94611ab83a60e) |
 | **Enervexa PowerLabs** | Vehicle Fluids Engineer Intern | California | Internship | 2026-10-18 ~2:01 PM | [Apply](https://jobright.ai/jobs/info/6ad4ebe5f04335fc70edc8dc) |
 | **AeroMatrix 12** | Vehicle Fluids Engineer Intern | Seattle, WA | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad4c14725289a0b3bf5da6d) |
-| **Munters** | Refrigeration Subassembly Brazer | US - Daleville (VA), US | Entry-level job | 2026-10-18 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a281f2a883c0d3be653f964) |
-| ↳ | Refrigeration Subassembly Brazer | Buena Vista (MUS) of America | Entry-level job | 2026-10-18 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a511d49bf63b66c79978f84) |
+| **Munters** | Refrigeration Subassembly Brazer | Buena Vista (MUS) of America | Entry-level job | 2026-10-18 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a511d49bf63b66c79978f84) |
+| ↳ | Refrigeration Subassembly Brazer | US - Daleville (VA), US | Entry-level job | 2026-10-18 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a281f2a883c0d3be653f964) |
 | ↳ | Refrigeration Subassembly Brazer | Daleville, VA | Entry-level job | 2026-10-18 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a6b28f7c00ae03109f82902) |
 | **CJD Engineering, LLC** | MEP Design Engineer | Springfield, MO | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad5d833361c015bf0cfc231) |
 | **Haag, a Salas O'Brien Company** | Entry-level Plumbing / Fire Protection Design Engineer | Rochester, New York | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a52c49ad007ee02d95f8ec2) |

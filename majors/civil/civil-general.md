@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Matrix Technologies, Inc.** | Civil Engineer | Westminster, CO | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b32e267241a73c892d4db5e) |
 | **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal - Summer 2027 | Jefferson, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa838fe2ed333b4ea5cdfb9) |
 | ↳ | Civil Engineering Intern - Municipal - Summer 2027 | Spencer, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa837eda77a53f5a1577f6b) |
 | **WSP in the U.S.** | Early Career, Civil Engineer | Lakewood, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ad11004ae21edea94fd326c) |
@@ -1505,4 +1506,3 @@
 | **Virgina Dept Of Transporation** | 99066 - EDGE Civil Engineering | Salem, VA | Entry-level job | 2026-11-02 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad8bf38950ef68d51849d88) |
 | **United Grid Solutions** | Engineer I - Civil | Greenwood Village, CO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6aeaa97ffc85f3a3943352bb) |
 | **HBK Engineering, LLC** | Associate Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-11-01 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aca85bb002e496d4beec2eb) |
-| **Texas Water Utilities** | Civil Engineering Designer | Covina, CA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae930e4fb2cd420ace6cce1) |

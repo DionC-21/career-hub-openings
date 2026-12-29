@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-39 postings from 90 to 180 days ago. Many of these have closed.
+38 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,3 @@
 | **Eurofins** | Pharmaceutical Process Data Entry, Review Assistant | Rensselaer, NY | Entry-level job | 2026-07-07 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d1688c643fd23fed3b97b) |
 | **ProFarm** | Intern, Bioprocess | Davis, CA | Internship | 2026-07-06 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6a4bf3bd4eb370649b27ba8b) |
 | **Sartorius** | Research Intern (Downstream Processing) - Onsite Marlborough, MA | Marlborough, MA | Research | 2026-07-06 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6a0e438809ecfd704b3e7908) |
-| **AV** | Associate Scientist - Microbial Fermentation and Bioprocessing | WPAFB, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c2c378bfad862bc9995c1) |

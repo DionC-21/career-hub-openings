@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-473 postings from the last 90 days, newest first. Updated 2026-12-28.
+474 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intuitive** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32cfbc241a73c892d4d50e) |
 | **Johnson & Johnson MedTech** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, GA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a32c76ff64cd1eb51097) |
 | **Intuitive Surgical** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 2:41 PM | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
 | **Tactile Medical** | Digital Firmware Engineer Intern | Minneapolis, MN | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b133fc864a918e3999f9d1c) |

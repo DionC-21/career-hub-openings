@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Toccata Data Solutions** | Junior Database Developer | Boca Raton, FL | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e3ed241a73c892d4dc2f) |
 | **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Jump Trading** | Campus Data Engineer (Intern) | Chicago, IL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6a4ec9ca0ea38951a6ff47ce) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6b22ffa9665b591caac3f102) |
@@ -345,7 +346,6 @@
 | **T-Mobile** | Summer 2027 Data Engineering Internship | Frisco, TX | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af268a862fb9f5fcd897733) |
 | **Citizen Watch America** | Data Engineer | New York, NY | Entry-level job | 2026-11-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6af391304ac248020e8d26c5) |
 | **Clayton County Water Authority** | Data Engineer I | Morrow, GA | Entry-level job | 2026-11-10 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af37ac080020ca3a8975f7b) |
-| **Toccata Data Solutions** | Junior Database Developer | Boca Raton, FL | Entry-level job | 2026-11-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6af3689e4ac248020e8d0abe) |
 | **Abacus Insights** | Associate Data Engineer | United States | Entry-level job | 2026-11-10 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af3608af6053e296fc7bda8) |
 | **Walker Advertising** | Data Engineer | United States | Entry-level job | 2026-11-10 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6af250e10cb834dad93263a1) |
 | **Universities of Wisconsin** | Data Engineer | Madison, WI | Entry-level job | 2026-11-10 | [Apply](https://jobright.ai/jobs/info/6af4ebf3cbd2ee75d155e5f3) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,030 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,031 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d433a1c613142a3bc489) |
+| **L3Harris Technologies** | Production Planning Intern | Rochester, NY | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ade231d0a4cc7090f97af3d) |
+| **Arandell** | Maintenance Purchasing Coordinator | Menomonee Falls, WI | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b0dbde2621caf01dbd9dfcf) |
 | **Enervexa PowerLabs** | Graduate Industrial Engineer/Supply Chain Intern | Jonestown, Pennsylvania | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a28d241a73c892d4c3ae) |
 | **Shriners Children's** | Supply Chain Tech | Spokane, WA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b21bd5c1622c669628fddb2) |
 | **GE Vernova** | GE Vernova Materials Management Internship - Summer 2027 | Greenville, South Carolina | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6af75f9ed0eefb7d11b8bc39) |
@@ -226,7 +229,6 @@
 | **Tesla** | Professional, Spring Campus Engagement, Supply Chain | Palo Alto, CA | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b2091294ae9a950287be17f) |
 | **UPMC** | Summer Associate - Supply Chain- Value Analysis Internship | Pittsburgh, PA | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b207611999440b862fdc8d8) |
 | **Bechtel Corporation** | Supply Chain Data Analyst | Clay, NY | Entry-level job | 2026-12-14 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b20548d5db7d5b78193bbfa) |
-| **Arandell** | Maintenance Purchasing Coordinator | Menomonee Falls, WI | Entry-level job | 2026-12-14 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b0dbde2621caf01dbd9dfcf) |
 | **Solidigm** | Supply Chain & Procurement Intern for Integrated Circuits (ICs) | San Jose, CA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6abe911bd9621c5b283901c7) |
 | **Michael Foods** | Intern - Egg Procurement Logistics | Wakefield, NE | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20314eb85f755e2216d6fe) |
 | **Samsung Semiconductor** | Engineer, Capacity Planning | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b203399a3e8a71b2c7df117) |
@@ -331,8 +333,7 @@
 | ↳ | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Warrenville, IL | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6aa42471422289703bd654d5) |
 | ↳ | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Tampa, FL | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6aa42014422289703bd6537a) |
 | ↳ | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Phoenix, AZ | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6aa41c79c1928370a285c8e4) |
-| **L3Harris Technologies** | Production Planning Intern | Rochester, NY | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6aa3b1e05c11cce360365b36) |
-| ↳ | Production Planning Intern Job Details / L3HHCM20 | Rochester, New York | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b140bebb9c61e97cf3d1ead) |
+| **L3Harris Technologies** | Production Planning Intern Job Details / L3HHCM20 | Rochester, New York | Internship | 2026-12-06 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b140bebb9c61e97cf3d1ead) |
 | **Southwest Airlines** | Associate Network Planning Analyst | Dallas, TX | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b172028bacfefb9f725ca4c) |
 | **Southwest Airline Career Page** | Associate Network Planning Analyst | Dallas, TX | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b17232f0e5f00f17d06b93f) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Cranberry Township, PA | Entry-level job | 2026-12-05 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af789ccd0eefb7d11b8d8b0) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,526 postings from 90 to 180 days ago. Many of these have closed.
+1,507 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **KPFF Consulting Engineers** | Early Career Design Engineer (0-3 years experience) | New York, NY | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a6130c711edf44d7915f557) |
+| **Micron Technology** | Intern - Memory Design Engineer, HBM | Richardson, TX | Internship | 2026-10-17 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6ac30bfed9621c5b2839c335) |
 | **Lightmatter** | Silicon Packaging Engineer - Intern & New Grad | Mountain View, CA | Internship | 2026-10-17 ~12:12 PM | [Apply](https://jobright.ai/jobs/info/6ab6ceec81e327c4bf2014a3) |
 | **KLA** | HPC Product Development Engineer | Milpitas, CA, US | Entry-level job | 2026-10-17 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a292aad1dbd8437bebcf4c4) |
 | **RTX** | Hot Section Engineering - Design Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-16 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6ad27703f04335fc70ed5b9b) |
@@ -1214,8 +1216,8 @@
 | **Motorola Solutions** | CAD/RMS System Administrator - Co-Op Program | Washington, DC | Internship | 2026-07-23 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a4623dfc2d11a6a4666c54a) |
 | **Bridger** | Early Career Product Engineer | New York, NY | Entry-level job | 2026-07-23 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a622e60846162391c9344c4) |
 | **Sargent & Lundy** | Substation Physical Drafter 1 -- Grid | Reading, PA | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a52ab9d9fbdab22fe13c896) |
-| **Price Industries** | Design Engineer | Winder Plant - Winder, GA 30680 | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a282ae340ac8e329329f7c6) |
-| ↳ | Design Engineer | Winder Plant - Winder, GA 30680 | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a54de73b361d54aceab78d0) |
+| **Price Industries** | Design Engineer | Winder Plant - Winder, GA 30680 | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a54de73b361d54aceab78d0) |
+| ↳ | Design Engineer | Winder Plant - Winder, GA 30680 | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a282ae340ac8e329329f7c6) |
 | **Haag, a Salas O'Brien Company** | Entry-level Mechanical Designer | San Jose, California | Entry-level job | 2026-07-23 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a50bc15d5d2a327b664d73f) |
 | **PCS Structural Solutions** | Design Engineer | Tacoma, WA | Entry-level job | 2026-07-23 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a620d18ab9bd4676324e7a8) |
 | **SynQor** | Junior Design Engineer | Plano, TX | Entry-level job | 2026-07-23 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a552a51ae07d60a8d00f591) |
@@ -1447,7 +1449,7 @@
 | **RBC Bearings** | Drafter Trainee | Rancho Dominguez, CA | Entry-level job | 2026-07-07 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6a4d8eb1d27b2c4dda9b80a8) |
 | **PACCAR** | Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-07 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d621c3122a76a8fd55490) |
 | **Anteris Technologies** | R&D Engineering Opportunities | Brooklyn Park, MN | Entry-level job | 2026-07-07 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/6a3d1a928bfad862bc99bcdc) |
-| **MarketEQ** | AI Product Engineer Internship | United States | Internship | 2026-07-07 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d4ab4d27b2c4dda9b6fdf) |
+| **MarketEQ** | AI Product Engineer — Internship | United States | Internship | 2026-07-07 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d4ab4d27b2c4dda9b6fdf) |
 | **ALTOR** | R&D Packaging Engineer I | Belcamp, MD | Entry-level job | 2026-07-07 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a39f2cc1232144fb156dc82) |
 | **Westwood Professional Services** | Site Design Engineering Intern, Wind | Plano,TX,US | Internship | 2026-07-07 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d2e923122a76a8fd5488f) |
 | ↳ | Site Design Engineering Intern, Wind | Plano, TX | Internship | 2026-07-07 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d2a293122a76a8fd54733) |
@@ -1503,32 +1505,11 @@
 | **KLA** | Mechanical Design Engineer (E) | Ann Arbor, MI, US | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a10f1a283d71442898293b4) |
 | **EVAPCO, Inc.** | Product Development Engineer | Taneytown, MD | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a3067a9524fd5657fe10c0a) |
 | **Dayton-Phoenix Group, Inc.** | Product Engineering Co-op/Intern - 1st Shift | Dayton Phoenix Group, 1619 Kuntz Rd, Dayton, Ohio of America | Internship | 2026-07-02 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6a45645048d2f00f2a86d6fe) |
-| **Flexaseal Engineered Seals and Systems, LLC** | Mechanical Design Engineer | Houston, TX | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a46e140c2d11a6a46670e17) |
-| **Andgar Food Processing Equipment** | Design Engineer | Ferndale, WA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46bb7d971cd25b06f8ff6c) |
-| **Marketeq Talent** | AI Product Engineer — Internship | Miami, FL | Internship | 2026-07-02 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a46849c0dd56c76cc2f9b3c) |
-| **LG Electronics North America** | Product Development Engineer I | Alpharetta, GA | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a29ad370c4972328e7e50fc) |
-| **ENTRUST Solutions Group** | Design Engineer I - New Grads Welcome! (May 2026) | Linthicum Heights, Maryland | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a4677fe0dd56c76cc2f9801) |
-| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
-| **Quaise Energy** | Jr. Mechanical CAD Designer | Houston, TX | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a466f9b8204a812e98c8530) |
-| **ENTRUST Solutions Group** | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |
-| **Family Health Centers of San Diego** | Architectural Drafter Intern | Lockridge - San Diego, CA, US | Internship | 2026-07-02 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a462dd70dd56c76cc2f7270) |
-| **Moog Inc.** | Associate Product Engineer | Buffalo, NY, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a4626473dbab558e29a4a32) |
-| **AMETEK** | Intern, Mechanical Designer Job Details / Ametek, Inc. | Laval, Quebec, CA, H7V 0A3 | Internship | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a46278c4f64ba41dcb50d3b) |
+| **Quaise Energy** | Jr. Mechanical CAD Designer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466f9b8204a812e98c8530) |
+| **Moog Inc.** | Associate Product Engineer | Buffalo, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4626473dbab558e29a4a32) |
+| **LG Electronics North America** | Product Development Engineer I | Alpharetta, GA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29ad370c4972328e7e50fc) |
 | **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c1f3d3ec8317fe1402f4) |
-| **Sunbelt Controls** | Design Engineer | Boise, ID | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a3ce0dd56c76cc2f404e) |
-| **SpaceX** | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45aa9a3dbab558e29a1e9e) |
-| **Benchmark** | Product Engineer I - 2nd Shift Support | Rochester, MN | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45ae8b48d2f00f2a86e499) |
-| **Empire Access** | Fiber Design Engineer | Elmira, NY | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a4599a20dd56c76cc2f3eba) |
-| **CELO** | Process Design Engineer | 32nd Street Southwest, Grand Rapids, US | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a29a7d3495d985b99424f31) |
-| **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Hood Design | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a457c1c3dbab558e29a16b6) |
-| **Framatome North America** | Early Career Mechanical Design Engineer | Richland, WA | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a45793d0dd56c76cc2f3887) |
-| **Moog Inc.** | Associate Product Engineer | Buffalo, NY | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4572b248d2f00f2a86d987) |
-| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
-| **Vanderweil Engineers** | Revit Drafter | Boston, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3c1417982bb239f812e375) |
-| **Twin City Fan & Blower** | Design Engineer-Field Services | Brookings, South Dakota | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455daf0dd56c76cc2f32f5) |
-| **SpaceX** | Harnessing Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69ebef3bdc35f7132c4b46c8) |
-| **Pyka** | Associate Mechanical Design Engineer (Pelican) | Alameda, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45549048d2f00f2a86d327) |
-| **Framatome** | Early Career Mechanical Design Engineer | Richland, WA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4528f40dd56c76cc2f2812) |
-| **Family Health Centers of San Diego** | Architectural Drafter Intern | San Diego, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a455f8c971cd25b06f88a65) |
-| **Caterpillar Inc.** | Associate Design Engineer | Mossville, IL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3f39aace7cce40b342345a) |
-| **Benchmark** | Product Engineer I | Rochester, MN | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a275bcf7d827633afffa3af) |
+| **Flexaseal Engineered Seals and Systems, LLC** | Mechanical Design Engineer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46e140c2d11a6a46670e17) |
+| **ENTRUST Solutions Group** | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |
+| ↳ | Design Engineer I - New Grads Welcome! (May 2026) | Linthicum Heights, Maryland | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4677fe0dd56c76cc2f9801) |
+| **Andgar Food Processing Equipment** | Design Engineer | Ferndale, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bb7d971cd25b06f8ff6c) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-31 postings from 90 to 180 days ago. Many of these have closed.
+30 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -36,4 +36,3 @@
 | **Micron Technology** | SSD Customer Validation Engineer | Longmont-MAX- Office, CO of America | Entry-level job | 2026-07-12 ~8:07 AM | [Apply](https://jobright.ai/jobs/info/6a51a33457513b72e0c659b6) |
 | ↳ | SSD Customer Validation Engineer | Longmont, CO, US | Entry-level job | 2026-07-12 ~8:07 AM | [Apply](https://jobright.ai/jobs/info/69ea678bdc35f7132c4a9cdb) |
 | **General Dynamics Mission Systems** | Infrastructure Hardware Systems Engineer - Entry Level | National City, CA | Entry-level job | 2026-07-11 ~9:04 AM | [Apply](https://jobright.ai/jobs/info/6a521a809fbdab22fe13a103) |
-| **Amazon Web Services (AWS)** | Electrical Design Engineer, Data Center Design Engineering | Seattle, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a298923d3ec8317fe13e8ca) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-202 postings from 90 to 180 days ago. Many of these have closed.
+198 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -30,7 +30,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Charter Manufacturing** | Digital Integration Intern | Mequon, WI | Internship | 2026-09-22 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Digital-Integration-Intern--Year-Round-_R08129) |
 | **Macy's** | Summer Internship - Technology | Johns Creek, GA | Internship | 2026-09-21 6:08 PM | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92293) |
 | **InterSystems** | Technical Graduate | Edinburgh, UK; Windsor, UK | Entry-level job | 2026-09-21 10:40 AM | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/7998006003) |
-| **Symbotic** | Bot Controls Intern | Wilmington, MA | Internship | 2026-09-21 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965) |
 | **NVIDIA** | Research Intern - Robotics | Seattle, WA; Santa Clara, CA | Research | 2026-09-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647) |
 | ↳ | PhD Research Intern | Santa Clara, CA | Research | 2026-09-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405) |
 | **AeroVironment** | Autonomy & Robotics Engineer Intern | Moorpark, CA | Internship | 2026-09-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551) |
@@ -45,7 +44,6 @@ The title of these roles does not name the field, so read the posting before you
 | **NVIDIA** | PhD Research Intern - Generalist Embodied Agents Research | Remote in USA; Santa Clara, CA | Research | 2026-09-17 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103) |
 | **Hewlett Packard Enterprise** | PhD Research Intern | Milpitas, CA | Research | 2026-09-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/PhD-Research-Intern_1213426) |
 | **onsemi** | Data and Visualization Intern | Hopewell Junction, NY | Internship | 2026-09-16 9:07 PM | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506638) |
-| **Arizona State University** | Student Strategic Research Assistant | Tempe, AZ | Research | 2026-09-16 9:04 PM | [Apply](https://asuep.wd5.myworkdayjobs.com/ASUFoundation/job/Tempe-AZ/Student-Strategic-Research-Assistant_R1427) |
 | **Cyvl** | Data Operations Intern - Summer 2027 | Boston, MA; Somerville, MA | Internship | 2026-09-16 6:23 PM | [Apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application?embed=true) |
 | **The Voleon Group** | Research Intern | London, UK | Research | 2026-09-16 6:19 PM | [Apply](https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e/application?embed=true) |
 | **GM financial** | Economic Analysis Intern | Fort Worth, TX | Internship | 2026-09-16 6:18 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260775) |
@@ -208,5 +206,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Pennsylvania State University** | Computer Engineer | State College, PA | Entry-level job | 2026-07-04 7:04 AM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Computer-Engineer_REQ_0000077378-2) |
 | **AES** | Wind Development Intern - Wind Development | Lafayette, CO | Internship | 2026-07-04 6:34 AM | [Apply](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Louisville-CO/Summer-Intern---Wind-Development_R1063534) |
 | **Pennsylvania State University** | Research Assistant - Analyst | University Park, State College, PA | Research | 2026-07-04 6:13 AM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time---Axson-Nursing-Lab---Analyst_REQ_0000054009-1) |
-| **Micron Technology** | New College Grad - Product Yield Enhancement Engineer - High Bandwidth Memory | Boise, ID | Entry-level job | 2026-07-01 9:48 PM | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Yield-Enhancement-Engineer--HBM_JR104805) |
-| **Gentex Corporation** | Machine Vision Development Engineer 1 | Holland, MI | Entry-level job | 2026-07-01 10:08 AM | [Apply](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Machine-Vision-Development-Engineer-I_REQ026227) |

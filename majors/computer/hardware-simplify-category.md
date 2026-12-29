@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-633 postings from the last 90 days, newest first. Updated 2026-12-28.
+631 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -148,8 +148,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Research & Development Intern - Maths & Physics | Londonderry, UK | Research | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors) |
 | ↳ | Device Physics Intern | Bloomington, MN | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors) |
 | **Yunex Traffic** | Software Engineer Apprentice | England, UK | Internship | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors) |
-| **AMETEK** | Integrated Production Services Design Intern | Pasadena, CA | Internship | 2026-12-21 6:28 PM | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
-| ↳ | Electrical Engineer Intern - Power Electronics | San Diego, CA | Internship | 2026-12-21 6:28 PM | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
+| **AMETEK** | Electrical Engineer Intern - Power Electronics | San Diego, CA | Internship | 2026-12-21 6:28 PM | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
 | **Vicor** | Associate Electrical Design Product Engineer | Andover, MA | Entry-level job | 2026-12-21 6:19 PM | [Apply](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors) |
 | **General Motors** | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Research | 2026-12-21 2:13 PM | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | **Westinghouse Electric Company** | Summer Intern - Advanced Sensors | Churchill, PA | Internship | 2026-12-21 11:01 AM | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
@@ -302,7 +301,6 @@ The title of these roles does not name the field, so read the posting before you
 | **KLA** | Electrical Engineer Intern | Milpitas, CA | Internship | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) |
 | **Firefly Aerospace** | Electrical Engineer Intern | Cedar Park, TX | Internship | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) |
 | ↳ | Software Engineering Intern | Cedar Park, TX | Internship | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
-| **Draper** | Systems Integration & Test Intern | Cambridge, MA | Internship | 2026-12-07 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | **Crane Co.** | Software Engineer Intern | Saddle Brook, NJ | Internship | 2026-12-07 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | **Boston Dynamics** | Platform Electrical Engineer Co-op | Waltham, MA | Internship | 2026-12-07 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | **Analog Devices** | Test Engineering Intern | San Jose, CA; United States | Internship | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |

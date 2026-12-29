@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
+| **Clark & Enersen** | Mechanical Engineer | Fort Collins, CO | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7cdb865dbcc3f26fd1d5) |
+| **TSI Titanium** | MECHANICAL ENGINEERING INTERN | Derry, PA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7bba72b9be3685292614) |
+| **TLC Engineering Solutions** | Summer 2027 Mechanical Intern | Nashville, Tennessee | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7b93865dbcc3f26fcf8f) |
+| **PAE** | Mechanical Engineer Internship Summer 2027 - Portland, OR | San Francisco, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d6b6f4ca73dfeb45030) |
 | **MUM Industries Inc.** | Spring 2027 Mechanical Engineer Co-Op- OH | Mentor, OH | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d77865dbcc3f26fd31f) |
 | **King Technology, Inc.** | Mechanical Engineering Intern | Minnetonka, MN | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7f6f6f4ca73dfeb451c9) |
 | **Aquatech** | 2027 Summer Internship - Quality (Mechanical Engineering) - AIC | Canonsburg, PA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d4e865dbcc3f26fd2af) |
@@ -3001,8 +3006,3 @@
 | **Roush** | Mechanical Engineering Intern - Fall 2026 | Livonia, MI | Internship | 2026-07-30 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6b244657120971bf3a507f) |
 | **AeroSpec, Inc.** | Mechanical Engineering Intern | Chandler, AZ | Internship | 2026-07-30 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6b27255c54bc4752ce7817) |
 | **Verustruct** | Mechanical Engineer, Level I | Torrance, CA | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6c0aa35c54bc4752cec3ca) |
-| **United States Steel Corporation** | Management Associate - Mechanical Maintenance | Granite City, IL | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6c0d355c54bc4752cec499) |
-| **SAIC** | Mechanical Engineer | Lakehurst, NJ | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/69fb5629d21cf86d1e3d231d) |
-| **Lockheed Martin** | Systems Engineer (Mechanical) - GMD Weapons Systems (GWS) | Huntsville, AL | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a457f094f64ba41dcb4d958) |
-| ↳ | Mechanical Engineer (Level 2 - 5) | Sunnyvale, CA | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6da28757120971bf3b0e7f) |
-| **Jacobs** | Mechanical Engineering Co-op Spring 2027 | Cincinnati, OH | Internship | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6da65757120971bf3b10aa) |

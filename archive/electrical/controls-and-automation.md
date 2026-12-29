@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-651 postings from 90 to 180 days ago. Many of these have closed.
+639 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,6 @@
 | **Sierra Space** | Guidance, Navigation & Controls Engineer I | Centennial, CO | Entry-level job | 2026-09-21 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6ab13a4cd2a93d5a97eb954e) |
 | **SLAS (Society for Laboratory Automation and Screening)** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-09-21 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6ab133cb32552369083e0ac3) |
 | **AIR Control Concepts** | Controls Engineer Intern | Overland Park, KS | Internship | 2026-09-21 ~10:16 AM | [Apply](https://jobright.ai/jobs/info/6ab1241ef9692ca98b047e62) |
-| **Symbotic** | Bot Controls Intern | Wilmington, MA | Internship | 2026-09-21 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965) |
 | **GlobalFoundries** | Fab Automation Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab2f5b030340229a3230a88) |
 | **Baxter - Made in Italy** | Controls Engineer I (Nights) | Marion, NC 28752 | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab2e6cb78c69ff506c41116) |
 | **AV** | Guidance, Navigation, and Controls Engineering Intern | Moorpark, CA | Internship | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab1c3a3f9692ca98b04bb52) |
@@ -637,23 +636,12 @@
 | **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
 | **HDR** | Controls Systems Designer/EIT | United States-New York-New York | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a1e84f6dce5db1256d0f034) |
 | **Samsung Semiconductor** | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |
-| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-07-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6a46dcda0dd56c76cc2fb399) |
-| **Brock Solutions** | Control Systems Engineer | Newark, NJ | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46d1653dbab558e29a8c5c) |
-| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
-| **GE Vernova** | Engineer – I&C Systems Design | Wilmington NC USA, US | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a298e33495d985b99424230) |
-| **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |
-| ↳ | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Denver, CO, US | Internship | 2026-07-02 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a299dbd495d985b99424b7b) |
-| ↳ | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Space Coast, FL, US | Internship | 2026-07-02 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a299dbb495d985b99424b79) |
-| ↳ | Spring 2027 Guidance, Navigation & Controls Internship - Graduate | Greater Seattle Area, US | Internship | 2026-07-02 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a299dbe495d985b99424b7d) |
-| **Penn State University** | Guidance and Control Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a461ff8c2d11a6a4666bf92) |
 | **Ultradent Products, Inc.** | Automation Engineering Intern | Salt Lake City, UT | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4758d63dbab558e29aa476) |
+| **Penn State University** | Guidance and Control Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461ff8c2d11a6a4666bf92) |
+| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46dcda0dd56c76cc2fb399) |
+| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
 | **GEA Group** | Electrical Project Engineer - Control Systems | York : 3475 Board Road, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3006eeeace377055eb400d) |
 | **Daikin Applied Americas** | Controls System Integrator I | Elmhurst, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e5e8083d7144289818925) |
 | **Daifuku** | Controls Engineer I | Erlanger, KY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42e5831cc9cc2b12fed417) |
-| **Lockheed Martin** | Guidance, Navigation & Controls Engineer - Early Career | Sunnyvale, CA | Entry-level job | 2026-07-01 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a45a4b24f64ba41dcb4e013) |
-| **AtkinsRéalis** | Nuclear Instrumentation & Controls Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4581d83dbab558e29a1821) |
-| **Solar Turbines** | Associate Controls Engineer - Entry Level 2026 | San Diego, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45cb8c0dd56c76cc2f4513) |
-| **Georgia-Pacific LLC** | Georgia-Pacific Fall 2026 Process Control Engineer Co-op/Internship - Big Island, VA | Big Island, VA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2e2d36d3ec94183f4c0974) |
-| **City of Austin** | EMS/ADMS SCADA Analyst I | System Control Center (SCC), US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
-| ↳ | EMS/ADMS SCADA Analyst I | System Control Center (SCC) of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a450d949b6dfb6da322c021) |
-| **ASC Process Systems** | Automation and Controls Engineer | Valencia, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4552733dbab558e29a0e10) |
+| **Brock Solutions** | Control Systems Engineer | Newark, NJ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d1653dbab558e29a8c5c) |
+| **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |

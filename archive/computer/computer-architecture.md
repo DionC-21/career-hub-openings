@@ -42,4 +42,4 @@
 | **Qualcomm** | CPU Verification Engineer | Santa Clara, CA | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d640c4c6c9f7a619f78d5) |
 | ↳ | GPU Software Engineer | Boxborough, MA | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a10737569bd827926aee686) |
 | **Google** | Hardware Architecture Modeling Engineer, PhD, University Graduate | Sunnyvale, CA | Entry-level job | 2026-07-05 ~2:53 PM | [Apply](https://jobright.ai/jobs/info/6973fc58bc8e722e7b18e120) |
-| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
+| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |

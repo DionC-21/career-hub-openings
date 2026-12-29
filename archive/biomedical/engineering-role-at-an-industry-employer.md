@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-320 postings from 90 to 180 days ago. Many of these have closed.
+317 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -321,10 +321,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
-| **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |
-| **Teleflex** | Engineering Intern, Research & Development Job Details / Teleflex | Pleasanton, CA, US | Research | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a4627654f64ba41dcb50d1c) |
-| **STERIS** | Manufacturing Engineer Co-op - Fall 2026 | Mentor, OH | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4554770dd56c76cc2f309e) |
-| **Cook Medical** | Engineering Intern | West Lafayette, IN, US | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3139332ee3ac1b4beed51a) |
+| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
+| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
+| **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
+| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |

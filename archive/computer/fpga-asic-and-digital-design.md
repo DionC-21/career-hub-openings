@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-410 postings from 90 to 180 days ago. Many of these have closed.
+400 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -307,8 +307,8 @@
 | **NVIDIA** | ASIC Physical Design and Timing Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-22 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6a425cb36a9c2774b3fa5e73) |
 | ↳ | Software R&D Engineer, VLSI Physical Design - New College Grad 2026 | US, TX, Austin of America | Entry-level job | 2026-07-22 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6a51ec6178e364789ca5eb14) |
 | ↳ | ASIC Physical Design and Timing Engineer New Grad | United States | Entry-level job | 2026-07-22 6:16 PM | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Timing-Engineer---New-College-Grad-2026_JR2013177) |
-| **Mission Technologies, a division of HII** | ASICS Electronics Engineer Job Details / HII's Mission Technologies division | Adelphi, MD, Maryland | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a28c2d1fd37e62bb47aafbf) |
-| ↳ | ASICS Electronics Engineer | Adelphi, MD | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a5631e8efb06a45240d43e7) |
+| **Mission Technologies, a division of HII** | ASICS Electronics Engineer | Adelphi, MD | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a5631e8efb06a45240d43e7) |
+| ↳ | ASICS Electronics Engineer Job Details / HII's Mission Technologies division | Adelphi, MD, Maryland | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a28c2d1fd37e62bb47aafbf) |
 | **Qualcomm** | DFT Engineer | San Diego, CA | Entry-level job | 2026-07-22 ~12:46 PM | [Apply](https://jobright.ai/jobs/info/6a5ff58ef68dd368023e9d0b) |
 | **SK hynix memory solutions America Inc.** | Physical Design Intern | San Jose, CA | Internship | 2026-07-22 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a44213ab156014e414bb7fb) |
 | **ITI Solutions, Inc.** | SOC Defensive Cyber Operations (DCO) Analyst Jr. | Schriever, CO | Entry-level job | 2026-07-22 ~6:43 AM | [Apply](https://jobright.ai/jobs/info/6a6082992a30b85637874338) |
@@ -404,15 +404,5 @@
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |
 | ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |
 | ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
-| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
-| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
-| **Siemens Digital Industries Software** | Strategic Student Program: Functional Verification (FV) Applications Engineering (Fall 2026; GSCS) | Boston, MA | Internship | 2026-07-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a46700a3dbab558e29a7118) |
-| **Intel** | SOC AI Power and Performance Validation Undergrad Intern | Folsom, California | Internship | 2026-07-02 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a462a5e07627158752a0aa5) |
-| **SpaceX** | New Graduate Engineer, ASIC Design (Starshield) | Hawthorne, CA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a2855722d6c332ee52e53d8) |
-| **NVIDIA AI** | ASIC Physical Design and Timing Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a456dcb0dd56c76cc2f364a) |
-| ↳ | ASIC Floorplan Design Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4564cf971cd25b06f88b95) |
-| **ByteDance** | Design Verification Engineer Graduate (Video Silicon IP) - 2026 Start (BS/MS) | San Jose, CA | Entry-level job | 2026-07-01 ~6:03 PM | [Apply](https://jobright.ai/jobs/info/6a4566ee48d2f00f2a86d783) |
-| **WD** | EDA- CAD Engineer | San Jose, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a433703cbf92c7bcd36f024) |
-| **Texas Instruments** | Career Accelerator Program - Digital Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3876e129c90c607e4e79cd) |
-| **Qualcomm** | SoC Systems Performance Engineer | San Diego, California of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a448d250153061b8b3e09c7) |
-| **Nokia** | ASIC Verification Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3d2ca68bfad862bc99bf53) |
+| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
+| **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |

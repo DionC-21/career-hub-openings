@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Launch Engineer, Control & Flight Operations (Falcon Launch Ops) | Vandenberg, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae267a405a39c3e2c71a242) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Stratolaunch** | Avionics Manufacturing Engineer | Mojave, CA | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a51d0f1ae4052672fe9b665) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Flight Test & Ops | Huntington Beach, CA | Entry-level job | 2026-12-28 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa39d32c5a856ac7e33a723) |
@@ -38,7 +39,6 @@
 | **SpaceX** | Electrical Design Engineer (Falcon & Dragon Avionics) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a51d4b9bf63b66c7997d960) |
 | ↳ | Avionics System Engineer, HITL (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aea3a35fc85f3a394331a9e) |
 | ↳ | GNC Engineer - Embedded Controls (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a9b03d6fe45b8490f6066b5) |
-| ↳ | Launch Engineer, Control & Flight Operations (Falcon Launch Ops) | Vandenberg, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ae267a405a39c3e2c71a242) |
 | ↳ | Avionics Systems Engineer (Special Programs) - Top Secret Clearance | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aea6ca0913589212b1f6c9e) |
 | ↳ | Avionics Systems Engineer (Special Programs) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aea6c8e897466e69e31eec0) |
 | ↳ | Electrical Design Engineer (Starfall Avionics) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b01e381df73191d2e6b21cd) |

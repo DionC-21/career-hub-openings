@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-22 postings from 90 to 180 days ago. Many of these have closed.
+21 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -27,4 +27,3 @@
 | **Koch** | Georgia-Pacific Fall 2026 Process Control Engineer Co-op/Internship | Big Island, VA | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a6034c02a30b856378734dc) |
 | **Metallus Inc.** | Process Control Engineering Intern | Canton, OH 44706 | Internship | 2026-07-20 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a5e50bef3674a0545d28393) |
 | **Packaging Corporation of America** | Process Control Engineering CO-OP Fall 2026 | 861 Fiber Plant Rd, Gladstone, VA 24553, USA | Internship | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a509d2dddd293054ccaa498) |
-| **Georgia-Pacific LLC** | Georgia-Pacific Fall 2026 Process Control Engineer Co-op/Internship - Big Island, VA | Big Island, VA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2e2d36d3ec94183f4c0974) |

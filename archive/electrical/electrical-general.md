@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hewlett Packard Enterprise** | Electrical Engineer Intern | Chippewa Falls, WI | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5f05aea17e3f50eb0064) |
 | **SYNCRIS** | Electrical Engineer I | Bloomington, MN | Entry-level job | 2026-11-19 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6affbb74dd029d798066e521) |
 | **Tektronix** | Electrical Design Engineer Intern (Summer 2027) | Beaverton, OR | Internship | 2026-11-19 ~10:50 PM | [Apply](https://jobright.ai/jobs/info/6aff9ef3b47661ae4a62e68d) |
 | **United Launch Alliance (ULA)** | Electrical Engineer 1 | Centennial, CO | Entry-level job | 2026-11-19 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6afa56de9501ee9620160506) |
@@ -2829,8 +2830,8 @@
 | **Kenworth Truck Co.** | Associate Electrical Design Engineer | Kirkland, WA, US, 98033 | Entry-level job | 2026-08-22 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a2a31b90c4972328e7e7bb4) |
 | ↳ | Associate Electrical Design Engineer Job Details / PACCAR | Kirkland, WA, US, 98033 | Entry-level job | 2026-08-22 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a32969829c90c607e4d723e) |
 | **Lincoln Electric** | Engineering Assistant Intern- Electrical Job Details / Lincoln Electric | Fort Loramie, OH | Internship | 2026-08-22 ~3:00 PM | [Apply](https://jobright.ai/jobs/info/6a89d593cde3717f9e9b8b57) |
-| **ADM** | Electrical Engineer - Decatur, IL | Decatur, IL - Illinois | Entry-level job | 2026-08-22 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a3fe279b526a24fc31302b6) |
-| ↳ | Electrical Engineer - Decatur, IL | Decatur, IL | Entry-level job | 2026-08-22 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a3fe278b526a24fc31302b4) |
+| **ADM** | Electrical Engineer - Decatur, IL | Decatur, IL | Entry-level job | 2026-08-22 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a3fe278b526a24fc31302b4) |
+| ↳ | Electrical Engineer - Decatur, IL | Decatur, IL - Illinois | Entry-level job | 2026-08-22 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a3fe279b526a24fc31302b6) |
 | **John Deere** | Part Time Student - Electrical Systems Engineer - Silvis, IL | Silvis, IL | Entry-level job | 2026-08-22 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a724e8a71acd469eeda7488) |
 | **Michael Baker International** | Electrical Engineering Associate | Houston, TX | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69fb1a1287a4820e6da84d7d) |
 | **Exponent** | Mechanical Engineer or Electrical Engineer (Ph.D.) | Denver, CO | Entry-level job | 2026-08-22 | [Apply](https://jobright.ai/jobs/info/69202eeaa49a885af9a374d7) |
@@ -3005,4 +3006,3 @@
 | ↳ | Associate, Electrical Engineer | Yorba Linda, CA | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a7b0bad3b399d106e4d410e) |
 | **Intertek** | Project Engineer - Electrical Safety | 1809 10th Street, Suite 400, Plano, TX, 75074, US | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a2cc7efa1d15e3c552fd265) |
 | ↳ | Project Engineer - Electrical Safety | Plano, TX | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a609b92a4b66100689cbca3) |
-| **Shield AI** | Electrical Engineer I (TX) | Dallas, TX | Entry-level job | 2026-08-11 | [Apply](https://jobright.ai/jobs/info/69e97275e0cd471b2f13d6b1) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-531 postings from 90 to 180 days ago. Many of these have closed.
+525 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -527,13 +527,7 @@
 | **Packaging Corporation of America** | Engineer Process I | Filer City, MI 49634, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/69f8f2e6b1fc847fc1ae9c9d) |
 | **IKO North America** | Chemical Process Engineer Co-Op - Fall 2026 | Seville, OH | Internship | 2026-07-03 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a0e4338beb4d73cb6230cb2) |
 | **MilliporeSigma** | Process Engineer | Carlsbad, California | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a3c72708bfad862bc99a76a) |
-| **Avery Dennison** | Process Engineer | 5750 Heisley Rd, Mentor, OH 44060, USA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a28d7e4883c0d3be65445fc) |
-| **CRB** | Process Engineer I - New Grad | Denver, CO, USA | Entry-level job | 2026-07-02 ~1:58 PM | [Apply](https://jobright.ai/jobs/info/6a4567860dd56c76cc2f352c) |
-| **L3Harris Technologies** | Associate, Materials Process Engineering | Redmond, WA | Entry-level job | 2026-07-02 ~11:00 AM | [Apply](https://jobright.ai/jobs/info/6a454719c2d11a6a46668a3e) |
-| **Integer Holdings Corporation** | Process Development Engineer | Plymouth, MN, US | Entry-level job | 2026-07-02 ~6:58 AM | [Apply](https://jobright.ai/jobs/info/6a462aaf0dd56c76cc2f6f2e) |
-| **Packaging Corporation of America** | Process Engineer | International Falls, MN 56649, USA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3e91bd882f121f56a3a738) |
-| **CELO** | Process Design Engineer | 32nd Street Southwest, Grand Rapids, US | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a29a7d3495d985b99424f31) |
-| **AtkinsRéalis** | Nuclear Process Engineer | Oak Ridge, TN | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a3ec5bfd261407de980468f) |
-| **Diodes Incorporated** | Process Engineering Intern | South Portland, ME, US | Internship | 2026-07-01 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a45820dc2d11a6a466696f8) |
-| **Panasonic Energy Corporation of North America** | Process Engineer | Columbus, GA 31907, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a453b4648d2f00f2a86ccf7) |
-| **CRB** | New Grad Process Engineer I (St.Louis) | Denver, CO, USA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a454a863dbab558e29a0cbc) |
+| **L3Harris Technologies** | Associate, Materials Process Engineering | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a454719c2d11a6a46668a3e) |
+| **Integer Holdings Corporation** | Process Development Engineer | Plymouth, MN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462aaf0dd56c76cc2f6f2e) |
+| **CRB** | Process Engineer I - New Grad | Denver, CO, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4567860dd56c76cc2f352c) |
+| **Avery Dennison** | Process Engineer | 5750 Heisley Rd, Mentor, OH 44060, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a28d7e4883c0d3be65445fc) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,194 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,196 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
+| **City of Loveland** | Electric Distribution Project Engineer I | Loveland, CO | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32ea3676ff64cd1eb52aaa) |
+| **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f) |
 | ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a997bcaad752e2ad54ffc1e) |
 | ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Maitland, FL | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02) |
@@ -22,6 +25,7 @@
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b2bec46c59bb841665f9ea7) |
 | **TRC Companies, Inc.** | Distribution Engineer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e3b2253dbcd7bb024583) |
 | ↳ | Distribution Designer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e4db2b2cc6cccfe76f0f) |
+| **Pedernales Electric Cooperative** | Electrical Distribution Designer, Associate | Liberty Hill, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32cec776ff64cd1eb52109) |
 | **HKS Civil** | Dry Utility Design Engineer | Denver, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a93da1c613142a3bb576) |
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650) |
 | ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
@@ -211,7 +215,6 @@
 | **National Laboratory of the Rockies** | Graduate Intern (One Year) Grid Planning Modeling | Golden, CO | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b2180ae3313803f2057ddca) |
 | ↳ | Graduate Year Round Intern - Agentic SI for Power System EMT Modeling and Simulations | Golden, CO | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b21b9e73e9ec7da8310d9ac) |
 | **Evergy** | Protection and Control Design Engineer - Evergy Kansas | Wichita, KS | Entry-level job | 2026-12-15 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b21b4da7f1a1669054d26d2) |
-| **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-15 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **Enerflex Ltd.** | Intern - Power Generation | Houston, TX | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171d5f16ddea9fb4bedf3) |
 | **Ameren** | Distribution Design Specialist/Consultant | Excelsior Springs, MO | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b215bd73e9ec7da8310961e) |
 | **Orbital Engineering, Inc.** | Substation Engineering Intern | United States | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b2167c73e9ec7da83109b8c) |
@@ -788,7 +791,6 @@
 | **TRC** | Distribution Engineer I | Asheville, NC | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aebd6c1fbe13dfb53df7b34) |
 | **Orbital Engineering, Inc.** | Distribution Engineer - Hagerstown / Williamsport, MD Area | Hagerstown, MD | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeb5858fbe13dfb53df2c9e) |
 | **Nebraska Public Power District** | Water System / Renewable Energy Engineering Intern | North Platte, NE | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeacfb31ba298c777774ece) |
-| **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-11-02 ~10:18 PM | [Apply](https://jobright.ai/jobs/info/6ae9046503f4a1104b258e10) |
 | **The University of Texas at Austin** | Utility Performance Engineer 1 or 2 or 3 | Austin, TX | Entry-level job | 2026-11-02 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6adbf66bc5c64fa3d9cb23d7) |
 | **American Electric Power** | Distribution Design Engineer | Laredo, TX | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8f93003f4a1104b2587e8) |
 | **Arizona Public Service - APS** | 2027 Summer Internship - Transmission and Distribution Engineering (Electrical, Civil, Mechanical) Job Details / APS | Phoenix, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fbb203f4a1104b2589da) |

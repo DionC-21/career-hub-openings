@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-122 postings from 90 to 180 days ago. Many of these have closed.
+120 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -125,6 +125,4 @@
 | **Northrop Grumman** | 2026 Associate Engineer Aeronautical/Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a509cf8f08ee8320766a1af) |
 | **Gulfstream Aerospace** | Completions Trainee Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a37375629c90c607e4e624e) |
 | ↳ | Aftermarket Expediter Assoc Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d25d7b097d2df3a39e) |
-| **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |
-| **Blue Origin** | Spring 2027 Aerospace Systems Engineering Internship - Undergraduate | Denver, CO | Internship | 2026-07-02 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a2a2cc40c4972328e7e74ee) |
-| **TRIGO Aerospace Defense & Rail** | Aerospace Quality Specialist | Redmond, WA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a31931de7b7d514a3bd4346) |
+| **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |

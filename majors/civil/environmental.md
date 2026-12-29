@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3) |
@@ -95,7 +96,6 @@
 | ↳ | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
 | ↳ | Entry-Level Environmental Engineer, Scientist or Geologist | Parsippany, NJ | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad66d9f67bec1d0d9c6ecf7) |
 | ↳ | Entry-Level Environmental Engineer, Scientist or Geologist | Seattle, WA | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6aa3c36b5c11cce3603663c8) |
-| ↳ | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **Trinnex** | Environmental Engineering Intern - Water Services (Summer 2027!) | Hartford, CT | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b201c7122255db1d5b29d2c) |
 | **Jacobs** | Environmental Remediation Intern - Summer 2027 | Reston, VA | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b2016644ae9a950287bb6f7) |
 | **CDM Smith** | Masters - Environmental Engineering COOP | Knoxville, TN | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b202336cc9b43b09beb3e77) |

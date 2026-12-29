@@ -10,6 +10,7 @@
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |
+| **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32d6614eb7c84abddb2d66) |
 | **Lockheed Martin** | Manufacturing Robotics Engineer Associate | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b72e4b94611ab83c24a) |
 | **Anyware Robotics** | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-26 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c66ec3e6a59afa76cdcac) |
 | **Brewer Science** | Electro-Mechanical Systems Intern | Strafford, MO | Internship | 2026-12-26 6:03 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) |
@@ -449,7 +450,6 @@
 | **Pro Integrate** | Mechatronics Engineer - Remote | New York, NY | Entry-level job | 2026-10-02 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6ac013034ac55253f5d67686) |
 | **Rocket Lab** | Ground Systems Engineer I - Structures and Mechanisms | Wallops Island, VA | Entry-level job | 2026-10-02 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a3dc1c18bfad862bc99e6a5) |
 | **AeroNex Systems** | Vehicle Structures and Mechanisms Engineer Intern | Detroit, MI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6abf6b3a064da25272e050fe) |
-| **The Toro Company** | Mechatronics Engineering Co-op | Bloomington, MN | Internship | 2026-10-02 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153) |
 | **RoboForce** | Robotics Mechanical Engineering Intern (Fall/Winter 2026) | Milpitas, CA | Internship | 2026-10-01 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6abf07f44ac55253f5d64183) |
 | **Ricoh USA, Inc.** | Robotics Engineer Intern | Boulder, CO | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec90e372c01f6cd725cda) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |

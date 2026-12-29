@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-680 postings from the last 90 days, newest first. Updated 2026-12-28.
+679 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -35,8 +35,7 @@
 | **NVIDIA** | Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-25 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b07ab50bdbb485d4ec68d68) |
 | **Siemens** | Software Development Intern - EDA | Burlington, MA | Internship | 2026-12-25 10:55 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) |
 | ↳ | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Internship | 2026-12-25 10:55 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) |
-| **IBM** | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) |
-| ↳ | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) |
+| **IBM** | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) |
 | **GE HealthCare** | FPGA Designer | Niskayuna, NY | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b11c0b0ffcc4a68edc52219) |
 | **Intel** | SOC Design Verification Intern (2026 intern) | Santa Clara, CA | Internship | 2026-12-25 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6b11bf332334ce8f253c1ec0) |
 | **MatX** | Formal Verification Engineer | Mountain View, CA | Entry-level job | 2026-12-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6a8dbb62cc0cf27068524b7a) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-246 postings from 90 to 180 days ago. Many of these have closed.
+243 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -248,7 +248,4 @@
 | **Langan Engineering & Environmental Services** | Geotechnical and Modeling Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a2ae9350ad4053b108c96e2) |
 | **WSP in the U.S.** | Associate Civil/Geotechnical Engineer (Mine Waste) | St Louis, MO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/699cd997e0bddb6acacbe24e) |
 | **Langan Engineering & Environmental Services** | Geotechnical and Modeling Engineer - Entry Level | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2ad1362cde2824469c3350) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |
-| **Schnabel Engineering** | Entry-Level Geotechnical Engineer | Houston, TX | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a0b7116538d03366dc85454) |
-| **YU & Associates** | Entry Level Geotechnical Engineer | Elmwood Park, NJ | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a35154629c90c607e4e11a0) |
-| **Burns & McDonnell** | Assistant Geotechnical Engineer (Chicago) | Chicago, IL | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45cb390dd56c76cc2f450c) |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | San Francisco Bay Area | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6adb358dcb58d64fcd3737a5) |
 | **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Melville, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adb3580aee75c4e7d2e7820) |
 | ↳ | Geotechnical Engineer | Arlington, VA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6af82f2442ae65e2c8f3b5cb) |
@@ -277,7 +278,6 @@
 | ↳ | Staff Geotechnical Engineer | Boise, ID | Entry-level job | 2026-12-06 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8cd748d34f700f87fd2e09) |
 | ↳ | Staff Geotechnical Engineer | North Charleston, SC | Entry-level job | 2026-12-06 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a8de80d25fc4e7ae3dbe8f2) |
 | ↳ | Staff Geotechnical Engineers | Seattle, WA | Entry-level job | 2026-12-06 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b12f4481d0a5ca530b3f1c4) |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | San Francisco Bay Area | Entry-level job | 2026-12-06 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6adb358dcb58d64fcd3737a5) |
 | **Jacobs** | Geotechnical Engineering Intern - Winter 2027 | Boston, MA | Internship | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6adfd5efc5c64fa3d9cc019d) |
 | **Terracon** | Construction Materials Testing (CMT) Intern | Auburn, AL | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6b062eb5460ce5352ae3ee4d) |
 | ↳ | Construction Materials Testing Intern | Morgantown, WV | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6b12fb6164a918e3999f7036) |

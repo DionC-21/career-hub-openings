@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-562 postings from the last 90 days, newest first. Updated 2026-12-28.
+563 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Apex Companies** | Environmental Scientist | Lakewood, CO | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b32cffaa1c613142a3bc2e0) |
+| **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **Conservation Legacy** | Ecology Assistant (52 Weeks) - AmeriCorps | Moab, UT | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6b321c7ea1c613142a3b60bc) |
@@ -158,7 +160,6 @@
 | ↳ | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a4e3d229469c0662034aa0a) |
 | ↳ | Entry-Level Environmental Engineer, Scientist or Geologist | Parsippany, NJ | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad66d9f67bec1d0d9c6ecf7) |
 | ↳ | Entry-Level Environmental Engineer, Scientist or Geologist | Seattle, WA | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6aa3c36b5c11cce3603663c8) |
-| ↳ | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **Stantec** | Environmental Scientist | Charlottesville, VA | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b203594cc9b43b09beb443c) |
 | **Kleinfelder** | Entry-level Professional / Intern - Engineering and Environmental Sciences | Dover, DE | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6a91d78a8e596854533780e6) |
 | **Idaho National Laboratory** | Ecology Crew Member Internship - Summer 2027 | Idaho Falls, ID | Internship | 2026-12-14 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6af2220b0cb834dad932438d) |

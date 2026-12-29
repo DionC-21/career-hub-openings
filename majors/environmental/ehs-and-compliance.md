@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |
+| **Triumvirate Environmental** | Environmental Specialist | Newington, CT | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b20335f4ae9a950287bc194) |
+| ↳ | Environmental Specialist | Cranston, RI | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b20336cb85f755e2216d7f2) |
+| ↳ | Environmental Specialist | Somerville, MA | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6afb0bc87f9ead6668e9dbd3) |
 | **Amazon** | EHS Specialist | Salt Lake City, UT | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b328a02253dbcd7bb02843e) |
 | ↳ | EHS Specialist, ORD4 WHS | Monee, IL | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3289cf241a73c892d49c1d) |
 | **TerraForm Power** | Intern, Environmental Affairs | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b328478241a73c892d48519) |
@@ -45,13 +49,10 @@
 | **Diversified Energy Company** | 2027 Summer Intern- Environmental, Health, and Safety | Houston, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ad2db1cf04335fc70ed7e2d) |
 | **Interfor** | Environmental, Health & Safety Intern | Port Angeles, WA | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6aa51e0382e82a31997bc464) |
 | **Triumvirate Environmental** | Environmental Specialist | Astoria, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aee8918caf8e660b87e0438) |
-| ↳ | Environmental Specialist | Newington, CT | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b20335f4ae9a950287bc194) |
 | ↳ | Environmental Specialist | San Leandro, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aac54603d96632d741aa85c) |
-| ↳ | Environmental Specialist | Cranston, RI | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b20336cb85f755e2216d7f2) |
 | ↳ | Environmental Specialist | Portsmouth, NH | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aeb89aaa0b134121d99bbc5) |
 | ↳ | Environmental Specialist | Frederick, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e2dc241a73c892d46efd) |
 | ↳ | Environmental Specialist | Boulder, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b29838f8c05d77f4127218d) |
-| ↳ | Environmental Specialist | Somerville, MA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afb0bc87f9ead6668e9dbd3) |
 | ↳ | Environmental Specialist | Melrose Park, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b073f9e20135524ca72b2d7) |
 | ↳ | Environmental Specialist | Ashland, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e2df241a73c892d46f00) |
 | ↳ | Environmental Specialist | Richmond, VA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b31e2ea76ff64cd1eb4bbcf) |
@@ -221,7 +222,6 @@
 | **The State University of New York** | Student Intern for the Office of Environmental Health and Safety | Albany, NY | Internship | 2026-12-14 ~8:49 PM | [Apply](https://jobright.ai/jobs/info/6b207de9b60c288f0739d3d4) |
 | **Amazon** | EHS Specialist | Aurora, CO | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b20856b999440b862fdcdf3) |
 | **Precision Castpart** | EHS Specialist | Washington, IN | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b207356b85f755e2216edba) |
-| **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-14 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |
 | **New York State Office of Mental Health** | Environmental Specialist 1/Trainee 2/Trainee 1 (NY HELPS) Region 5 Design | Buffalo, NY | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b2043dab60c288f0739c078) |
 | **Woodward, Inc.** | Environmental Health & Safety Specialist I | Niles, IL | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20224be336e7f922a2b66c) |
 | **Triumvirate Environmental** | Environmental Specialist | Baltimore, MD | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b186845125a56f8b6ca2e06) |

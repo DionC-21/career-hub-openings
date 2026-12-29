@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-429 postings from 90 to 180 days ago. Many of these have closed.
+422 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -423,15 +423,8 @@
 | **Tessera Data** | Income Verification QA Analyst, Truework | Nashville, TN | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47b14ff9cbb100d1ab0ca7) |
 | **Nokia** | Software/QA Development Coop | 1 Robbins Road, Westford, Massachusetts, 01886-4113, US | Internship | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/69f23de58feca91f14923d5a) |
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488ee54f64ba41dcb59223) |
-| **Cisco** | Systems Quality Assurance Test Automation Engineer I (Full Time) - United States ENG/I&SG ETR | Maynard, Massachusetts, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46b6a40dd56c76cc2fa9ba) |
-| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
-| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
-| **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 ~2:58 PM | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |
-| **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
-| **Wells Enterprises** | QA Lab Tech-DICP | Dunkirk, NY | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a454f2ac2d11a6a46668c27) |
-| **The Campbell's Company** | Part Time QA Admin Asst. | USA - UT - Richmond, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3bdfd0122f340d29ceb8a2) |
-| **ORC** | Right of Way QA/QC Specialist - Remote - (1822) | United States | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a442ec565e80d3c99f2bf3d) |
-| **Frederick National Laboratory for Cancer Research** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45f867076271587529f376) |
-| **Columbia Energy & Environmental Services, Inc.** | QA Specialist | Richland, Washington | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4527333dbab558e29a054e) |
-| **Axcelis Technologies** | Software Quality Assurance (SQA) Engineer I | Beverly, MA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a3dece9d261407de98023c2) |
-| **American Foods Group** | QA Sorter | Gibbon, NE, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2439b514de9460dc8464c5) |
+| **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
+| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
+| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
+| **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |
+| **Cisco** | Systems Quality Assurance Test Automation Engineer I (Full Time) - United States ENG/I&SG ETR | Maynard, Massachusetts, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46b6a40dd56c76cc2fa9ba) |

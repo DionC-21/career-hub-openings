@@ -4,16 +4,16 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,925 | 660 | 3,794 |
-| [Biomedical engineering](majors/biomedical/README.md) | 695 | 62 | 530 |
-| [Chemical engineering](majors/chemical/README.md) | 1,953 | 201 | 1,157 |
-| [Civil engineering](majors/civil/README.md) | 8,030 | 1,167 | 6,081 |
-| [Computer engineering](majors/computer/README.md) | 3,511 | 519 | 1,846 |
-| [Computer science](majors/compsci/README.md) | 11,639 | 2,560 | 11,979 |
-| [Electrical engineering](majors/electrical/README.md) | 6,150 | 911 | 5,552 |
-| [Environmental engineering](majors/environmental/README.md) | 3,585 | 460 | 2,140 |
-| [Industrial engineering](majors/industrial/README.md) | 5,484 | 965 | 6,985 |
-| [Mechanical engineering](majors/mechanical/README.md) | 7,533 | 1,232 | 8,617 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,926 | 668 | 3,775 |
+| [Biomedical engineering](majors/biomedical/README.md) | 696 | 63 | 526 |
+| [Chemical engineering](majors/chemical/README.md) | 1,956 | 205 | 1,143 |
+| [Civil engineering](majors/civil/README.md) | 8,030 | 1,174 | 6,020 |
+| [Computer engineering](majors/computer/README.md) | 3,505 | 517 | 1,805 |
+| [Computer science](majors/compsci/README.md) | 11,643 | 2,584 | 11,874 |
+| [Electrical engineering](majors/electrical/README.md) | 6,153 | 920 | 5,518 |
+| [Environmental engineering](majors/environmental/README.md) | 3,586 | 463 | 2,111 |
+| [Industrial engineering](majors/industrial/README.md) | 5,486 | 980 | 6,925 |
+| [Mechanical engineering](majors/mechanical/README.md) | 7,535 | 1,248 | 8,518 |
 
 ## Certificates and courses
 
@@ -37,12 +37,12 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Aerospace (general)](majors/aerospace/aerospace-general.md) (183)
 - [Propulsion](majors/aerospace/propulsion.md) (184)
 - [Aircraft and rotorcraft](majors/aerospace/aircraft-and-rotorcraft.md) (115)
-- [Structures and loads](majors/aerospace/structures-and-loads.md) (133)
+- [Structures and loads](majors/aerospace/structures-and-loads.md) (134)
 - [Aerodynamics](majors/aerospace/aerodynamics.md) (44)
 
 ### Biomedical engineering
 
-- [Engineering role at an industry employer](majors/biomedical/engineering-role-at-an-industry-employer.md) (473)
+- [Engineering role at an industry employer](majors/biomedical/engineering-role-at-an-industry-employer.md) (474)
 - [Biomedical (general)](majors/biomedical/biomedical-general.md) (68)
 - [Medical devices](majors/biomedical/medical-devices.md) (32)
 - [Medical imaging](majors/biomedical/medical-imaging.md) (37)
@@ -54,9 +54,9 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 ### Chemical engineering
 
-- [Process engineering](majors/chemical/process-engineering.md) (1,014)
+- [Process engineering](majors/chemical/process-engineering.md) (1,016)
 - [Water and environmental](majors/chemical/water-and-environmental.md) (377)
-- [Chemical (general)](majors/chemical/chemical-general.md) (219)
+- [Chemical (general)](majors/chemical/chemical-general.md) (220)
 - [Pharma / bioprocess](majors/chemical/pharma-bioprocess.md) (98)
 - [Semiconductor process](majors/chemical/semiconductor-process.md) (81)
 - [Oil, gas and refining](majors/chemical/oil-gas-and-refining.md) (37)
@@ -82,14 +82,14 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 ### Computer engineering
 
-- [Hardware engineering](majors/computer/hardware-engineering.md) (857)
-- [Embedded and firmware](majors/computer/embedded-and-firmware.md) (792)
-- [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (680)
-- [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (633)
-- [Robotics and autonomy hardware](majors/computer/robotics-and-autonomy-hardware.md) (141)
-- [Validation and test](majors/computer/validation-and-test.md) (147)
+- [Hardware engineering](majors/computer/hardware-engineering.md) (856)
+- [Embedded and firmware](majors/computer/embedded-and-firmware.md) (793)
+- [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (679)
+- [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (631)
+- [Robotics and autonomy hardware](majors/computer/robotics-and-autonomy-hardware.md) (140)
+- [Validation and test](majors/computer/validation-and-test.md) (146)
 - [Systems software](majors/computer/systems-software.md) (105)
-- [Computer engineering (general)](majors/computer/computer-engineering-general.md) (73)
+- [Computer engineering (general)](majors/computer/computer-engineering-general.md) (72)
 - [Networking and data center hardware](majors/computer/networking-and-data-center-hardware.md) (47)
 - [Computer architecture](majors/computer/computer-architecture.md) (36)
 
@@ -98,23 +98,23 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Software engineering](majors/compsci/software-engineering.md) (1,500)
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
 - [Security](majors/compsci/security.md) (1,500)
-- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,402)
-- [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,224)
-- [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (986)
-- [Systems and low-level](majors/compsci/systems-and-low-level.md) (730)
-- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (772)
+- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,403)
+- [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,225)
+- [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (987)
+- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (769)
+- [Systems and low-level](majors/compsci/systems-and-low-level.md) (731)
 - [Data engineering](majors/compsci/data-engineering.md) (580)
-- [Software (Simplify category)](majors/compsci/software-simplify-category.md) (776)
+- [Software (Simplify category)](majors/compsci/software-simplify-category.md) (780)
 - [QA and test automation](majors/compsci/qa-and-test-automation.md) (422)
-- [Quant and trading](majors/compsci/quant-and-trading.md) (157)
+- [Quant and trading](majors/compsci/quant-and-trading.md) (156)
 - [Games and graphics](majors/compsci/games-and-graphics.md) (90)
 
 ### Electrical engineering
 
 - [Electrical (general)](majors/electrical/electrical-general.md) (1,500)
-- [Power systems](majors/electrical/power-systems.md) (1,194)
-- [Controls and automation](majors/electrical/controls-and-automation.md) (1,201)
-- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (774)
+- [Power systems](majors/electrical/power-systems.md) (1,196)
+- [Controls and automation](majors/electrical/controls-and-automation.md) (1,203)
+- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (773)
 - [Analog and RF](majors/electrical/analog-and-rf.md) (659)
 - [Semiconductor devices and photonics](majors/electrical/semiconductor-devices-and-photonics.md) (293)
 - [Buildings and facilities](majors/electrical/buildings-and-facilities.md) (231)
@@ -125,7 +125,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 - [EHS and compliance](majors/environmental/ehs-and-compliance.md) (1,034)
 - [Water and wastewater](majors/environmental/water-and-wastewater.md) (888)
-- [Environmental science and planning](majors/environmental/environmental-science-and-planning.md) (562)
+- [Environmental science and planning](majors/environmental/environmental-science-and-planning.md) (563)
 - [Environmental engineering](majors/environmental/environmental-engineering.md) (602)
 - [Sustainability and energy](majors/environmental/sustainability-and-energy.md) (314)
 - [Remediation and waste](majors/environmental/remediation-and-waste.md) (104)
@@ -135,8 +135,8 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 - [Manufacturing](majors/industrial/manufacturing.md) (1,500)
 - [Quality](majors/industrial/quality.md) (1,500)
-- [Supply chain and logistics](majors/industrial/supply-chain-and-logistics.md) (1,030)
-- [Operations and analytics](majors/industrial/operations-and-analytics.md) (584)
+- [Supply chain and logistics](majors/industrial/supply-chain-and-logistics.md) (1,031)
+- [Operations and analytics](majors/industrial/operations-and-analytics.md) (585)
 - [Industrial engineering](majors/industrial/industrial-engineering.md) (466)
 - [Continuous improvement and lean](majors/industrial/continuous-improvement-and-lean.md) (296)
 - [Facilities and project planning](majors/industrial/facilities-and-project-planning.md) (82)
@@ -151,9 +151,9 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Thermal and fluids](majors/mechanical/thermal-and-fluids.md) (584)
 - [Robotics and mechatronics](majors/mechanical/robotics-and-mechatronics.md) (456)
 - [Materials and welding](majors/mechanical/materials-and-welding.md) (393)
-- [Test and reliability](majors/mechanical/test-and-reliability.md) (248)
+- [Test and reliability](majors/mechanical/test-and-reliability.md) (249)
+- [Analysis and simulation](majors/mechanical/analysis-and-simulation.md) (176)
 - [Energy and power](majors/mechanical/energy-and-power.md) (157)
-- [Analysis and simulation](majors/mechanical/analysis-and-simulation.md) (175)
 - [Vehicles and powertrain](majors/mechanical/vehicles-and-powertrain.md) (148)
 
 ## How this list works

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,201 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,203 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Solar Turbines** | Entry Level Controls Design Engineer | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e727253dbcd7bb02c3bb) |
+| **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d40f253dbcd7bb02bd53) |
+| **Precision Castparts** | Intern, Automation Engineering | Phoenix, AZ | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dbff241a73c892d4d93c) |
+| **Howmet Aerospace** | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) | Whitehall, MI | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d8b44eb7c84abddb2df5) |
 | **SpaceX** | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b23a2b2cc6cccfe7dbaf) |
 | **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
@@ -24,6 +28,7 @@
 | ↳ | Automation & Controls Engineering Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd92850e027c0f3b3968c9) |
 | **Nominal** | Instrumentation Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abc8b63187b1378d873e62a) |
 | **HDR** | Control Systems Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6aa1865def23570cae2443e5) |
+| **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32d6614eb7c84abddb2d66) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - E1 | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad8f35a67bec1d0d9c80fd2) |
 | ↳ | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afdc70c0324c008a17e0e90) |
 | ↳ | Guidance/Navigation/Control Engineering - E2 | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2157a03e9ec7da83109409) |
@@ -56,7 +61,6 @@
 | ↳ | Intern -3P Supply Chain Job Details / Hikma Pharmaceuticals PLC | Columbus, OH | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b1c63322e69ff207dfbb785) |
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June) | Needham, MA | Internship | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6af5011e3a9a26aee70a2716) |
 | **Lightmatter** | Package Layout Automation Internship - Summer 2027 | Mountain View, CA | Internship | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6af50453cd7be4db20d8a7c1) |
-| **IBM** | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | Internship | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) |
 | **Burns & McDonnell** | Instrument & Controls Engineering Intern (Kansas City) | Kansas City, MO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4aa4241a73c892d42db4) |
 | **TRC Companies, Inc.** | Automation Engineer I | Augusta, ME | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e45dda1c613142a3b1915) |
 | **The Toro Company** | Automation Engineering Intern - The Toro Company | Bloomington, MN | Internship | 2026-12-25 ~6:09 AM | [Apply](https://jobright.ai/jobs/info/6b0f303e3537ca63765f50a2) |
@@ -574,7 +578,6 @@
 | **ATI** | Summer 2027 Intern - Process Controls and Automation | Washington, Pennsylvania | Internship | 2026-11-27 ~10:03 AM | [Apply](https://jobright.ai/jobs/info/6b0982f00dcf7f64923b4183) |
 | **Tesla** | Internship, System Controls Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-26 ~9:09 PM | [Apply](https://jobright.ai/jobs/info/6b08d41503dd5bd15ba48641) |
 | **Markel** | Markel AI Automation Intern | Woodland Hills, CA | Internship | 2026-11-26 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6aeca141a2661405dc2c4aaf) |
-| **Howmet Aerospace** | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) | Whitehall, MI | Internship | 2026-11-26 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ace4514680c80c8753bbb4e) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | Detroit, MI | Internship | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6a95e9764c22023a07936de2) |
 | **Winpak** | AutoCAD Controls Engineer - (Must Reside in California) | Rialto, CA | Entry-level job | 2026-11-26 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ace8e96bb78de94580d6ee7) |
 | **Hewlett Packard Enterprise** | AI Automation Engineer Graduate | Spring, TX | Entry-level job | 2026-11-25 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b03ad9e6300701fae1ae3bb) |
@@ -959,7 +962,6 @@
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - Early Career | Huntsville, AL | Entry-level job | 2026-10-23 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6adaefdec5c64fa3d9cac98d) |
 | **Ford Motor Company** | PS&L Automation Engineer | Livonia, MI | Entry-level job | 2026-10-23 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6aa082c2dbc0e60e37e0e2a8) |
 | **Sixense Group** | Project Engineer - Instrumentation and Monitoring | Chicago, IL | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adfef16c5c64fa3d9cc125e) |
-| **Solar Turbines** | Entry Level Controls Design Engineer | San Diego, CA | Entry-level job | 2026-10-22 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6adac2a62dd1bb40306100c8) |
 | **Westinghouse Electric Company** | Summer Intern - Instrumentation & Control System Engineering Job Details / Westinghouse Electric Company, LLC | New Stanton, PA | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0b13a69033df225b5ce) |
 | ↳ | I&C Engineer - Catalyst Rotation Program Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6adab094950ef68d51859cc0) |
 | **Impulse Space** | Guidance, Navigation, and Control Intern (Summer 2027) | Louisville, Colorado | Internship | 2026-10-22 ~9:50 PM | [Apply](https://jobright.ai/jobs/info/6aa3f8e0c1928370a285bbd8) |

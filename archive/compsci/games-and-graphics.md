@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-34 postings from 90 to 180 days ago. Many of these have closed.
+32 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -38,5 +38,3 @@
 | **ByteDance** | 3D Graphics Engineer Intern (PICO Foundation) - 2026 Summer (BS/MS) | San Jose, California | Internship | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a55a3363caa2642da41904c) |
 | **The Ai Training Company** | Junior Python Game Developer | United States | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4c00864f64ba41dcb5e131) |
 | **Tencent** | Game Research & Development Intern - Engine Research | Bellevue, WA | Research | 2026-07-04 7:52 AM | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1) |
-| **Electronic Arts (EA)** | Rendering Software Engineer Intern - FALL 2026 | Orlando, Florida of America | Internship | 2026-07-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a45899b0dd56c76cc2f3ba2) |
-| **ByteDance** | 3D Graphics Engineer Intern (PICO Foundation) - 2026 Summer (BS/MS) | San Jose, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45714d4f64ba41dcb4d609) |

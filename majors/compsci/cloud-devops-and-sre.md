@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,224 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,225 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Xpansiv** | DevOps Intern (February- April 2027) | New York, NY | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32df6876ff64cd1eb5263e) |
+| **STR** | Classified Systems Administrator | Atlanta, GA | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b204680999440b862fdb84b) |
 | **BAE Systems** | Lab Systems Administrator &amp; Facility Support Specialist | Rome, New York | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32ab4b2b2cc6cccfe7d8dd) |
 | **General Dynamics Information Technology** | Network/System Administrator (Net/Sys Admin) I | Colorado Springs, CO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b327c3b2b2cc6cccfe78dcf) |
 | **Palantir Technologies** | Software Engineer, Internship - Infrastructure | New York, NY | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a5312428576ec69c014e7de) |
@@ -203,7 +205,6 @@
 | **RTX** | High Performance Computing System Administrator, Analyst, Onsite Tucson AZ | Tucson, AZ | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6aea4dee897466e69e31dd4e) |
 | **Expedition Technology** | Software Engineer - Cloud Development - R116 | Herndon, VA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ad3bd92f04335fc70eda0f7) |
 | **Tyler Technologies** | DevOps Engineer Intern, Summer 2027 | Plano, Texas | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ab74584ba1c25652c611e63) |
-| **STR** | Classified Systems Administrator | Atlanta, GA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b204680999440b862fdb84b) |
 | **CrowdStrike** | Network Development Engineer, IT Cloud & Infrastructure | California | Entry-level job | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b1202e9085aa0770a931bca) |
 | **The D. E. Shaw Group** | Systems Administrator (New York) | New York, NY | Entry-level job | 2026-12-17 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6a854be8e459fa3baa8621db) |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-17 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b23bc72155d4348d2e29e3f) |

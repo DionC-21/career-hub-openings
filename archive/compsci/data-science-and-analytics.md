@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-351 postings from 90 to 180 days ago. Many of these have closed.
+346 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,6 @@
 | **Zekelman Industries** | Business Intelligence Intern - Program Development | Austin, TX; Troy, MI | Internship | 2026-09-23 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) |
 | **Bristol Myers Squibb** | Associate Scientist, Biologics Process Analytics | New Brunswick, NJ | Entry-level job | 2026-09-22 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6ab2952678c69ff506c3f0a8) |
 | **Waymo** | Data Science Intern - PhD | SF; Mountain View, CA | Internship | 2026-09-22 6:39 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221956) |
-| **Eastern Research Group** | Occupational Safety and Health Data Analyst | Fairfax, VA | Entry-level job | 2026-09-22 6:19 PM | [Apply](https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1/apply) |
 | **Esri** | Enterprise Business Intelligence Intern | Redlands, CA | Internship | 2026-09-22 1:09 PM | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246028007) |
 | **Honeywell Aerospace** | Information Systems, IT & Data Science Full Time Employee - Recent Grad 2027 (U.S. Person Required) | United States | Entry-level job | 2026-09-22 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a95e9e0cabc9f6703e1af24) |
 | ↳ | Information Systems, IT, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | United States | Entry-level job | 2026-09-22 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a95e97a9fcec544237302aa) |
@@ -352,8 +351,4 @@
 | **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
 | **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **Allied HOA Partners** | Data Science/ Software Engineer Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-07-02 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a46d300c2d11a6a46670aa9) |
-| **Metropolitan Transportation Authority** | Reliability Analytics, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/69f1b06e8feca91f14921d3b) |
-| **Applied Optimization** | Applied Mathematics & Statistics Intern | Fairborn, OH | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a468f3e8204a812e98c8e25) |
-| **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |
-| **SpaceX** | Data Engineer (Starlink Network Analytics, Wi-Fi) | Redmond, WA | Entry-level job | 2026-07-01 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a458e753dbab558e29a19eb) |
+| **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |

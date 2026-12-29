@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-238 postings from 90 to 180 days ago. Many of these have closed.
+234 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -236,11 +236,7 @@
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (AZ) | Tucson, AZ | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a4cfd22d27b2c4dda9b5aaf) |
 | **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a47800bc2d11a6a466728be) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG, US | Entry-level job | 2026-07-02 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6a4673444f64ba41dcb535cb) |
+| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
+| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4917325d7b097d2df3ac2d) |
-| **NX Automotive Logistics USA, Inc.** | Fall 2026 - Industrial Engineering Co-op | East Liberty, OH | Internship | 2026-07-01 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a4581a84f64ba41dcb4d9fc) |
-| **NXP Semiconductors** | Global Industrial Engineer Intern - Fall 2026 | Austin, TX | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45723a971cd25b06f88d94) |
-| **Applied Materials** | Industrial Engineer New College Grad - Undergrad (Santa Clara, Ca) | Santa Clara,CA, US | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a45496dc2d11a6a46668acb) |
-| **Amazon** | Amazon Industrial Robotics - Applied Scientist II Intern / Co-op - 2026, Amazon Industrial Robotics | Westboro, WI | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/69267766f0beb072326251fb) |
+| **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4673444f64ba41dcb535cb) |

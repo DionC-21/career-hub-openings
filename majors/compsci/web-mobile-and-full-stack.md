@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-986 postings from the last 90 days, newest first. Updated 2026-12-28.
+987 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **United Airlines** | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-28 6:05 PM | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | **Verkada** | Backend Engineer - Intercom | San Mateo, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a837241a73c892d4c6af) |
 | **Motorola Solutions** | Android Software Engineer | Plantation, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b11cceb3e3468f6f3dbb4d9) |
 | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |
@@ -18,6 +19,7 @@
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b30f12ca1c613142a3b4d44) |
 | **ByteDance** | Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b1aa6a033da2cbc90ec20ca) |
 | ↳ | Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~4:32 AM | [Apply](https://jobright.ai/jobs/info/6b30cf4d241a73c892d45e38) |
+| **United Airlines** | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b) |
 | **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8) |
 | **Citi** | Digital Android Software Engineer | Irving, TX | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b1308ae593d8542eff53811) |
 | **Rhoback** | Associate Frontend Developer, UI/UX | Charlottesville, VA | Entry-level job | 2026-12-26 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031) |
@@ -37,8 +39,7 @@
 | **Hidden Level** | Full Stack Software Engineer Intern - Summer 2027 | Syracuse, NY | Internship | 2026-12-25 2:42 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1) |
 | **Autodesk** | Software Engineer Intern - JavaScript, Time Tracking | Sheffield, UK | Internship | 2026-12-25 2:38 PM | [Apply](https://autodesk.eightfold.ai/careers/job/1443154045294) |
 | **PathAI** | Software Engineer I, Fullstack | Boston, MA | Entry-level job | 2026-12-25 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ab6d5a581e327c4bf20165f) |
-| **IBM** | Back End Developer Intern | Poughkeepsie, NY | Internship | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
-| ↳ | Entry Level Back End Developer | Poughkeepsie, NY | Entry-level job | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787) |
+| **IBM** | Entry Level Back End Developer | Poughkeepsie, NY | Entry-level job | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787) |
 | **ByteDance** | Backend Development Engineer Intern (Infrastructure Platform Delivery) - 2027 Summer | San Jose, CA | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2778968adab3bec560fccf) |
 | ↳ | Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-25 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b250df814df4cb6e63c236b) |
 | **ZOVU** | Mobile Application Developer Internship (Remote) | New York, NY | Internship | 2026-12-24 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b2d5e0c7dc005e5d757556f) |

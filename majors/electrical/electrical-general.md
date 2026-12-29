@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6adcfe4f9e3e874dbfba5be9) |
 | **Emerson** | Electrical Design Engineer | Shakopee, MN | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32bb0b241a73c892d4cda3) |
 | **Yank Technologies, Inc.** | Electrical Engineering Intern | Brooklyn, NY | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a4d5241a73c892d4c512) |
 | **Vistra Corp.** | Intern Undergrad Electrical Engineering | Tatum, TX | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b327bffa1c613142a3b69fe) |
@@ -42,7 +43,6 @@
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, CA | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b245df74f423626a864e964) |
 | **L3Harris Technologies** | Electrical Engineering Intern | Rochester, NY | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b140bdf19a2251d9057f4a8) |
 | ↳ | Electrical Engineering Intern | San Diego, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b07d2590bb3d71a62318fb0) |
-| ↳ | Electrical Engineering Intern | Bristol, PA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6af82a4886a9b19681af7f6e) |
 | ↳ | Electrical Engineer Intern | Clifton, NJ | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b140b3605340fd786c522c0) |
 | ↳ | Electrical Engineering Intern | Londonderry, NH | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b05bbde63d280053ef844f5) |
 | ↳ | Electrical Engineering Intern Job Details / L3HHCM20 | Bristol, PA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b140bbf77e3753873e205a6) |
@@ -74,6 +74,7 @@
 | ↳ | Electrical Engineer Asc - E1 | Kings Bay, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aeb406ea0b134121d998c91) |
 | ↳ | Electrical Engineer- Early Career | Liverpool, New York | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2319bed650a1260a42ac7f) |
 | ↳ | Electrical Engineer (Power Design) - Early Career | Moorestown, NJ | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b249066426e3652083277cb) |
+| **IMEG** | Electrical Engineering New Graduate / New York, NY | Manhattan, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32bf184eb7c84abddb2455) |
 | **Data Device Corporation** | Electrical Engineer Intern | Poway, CA | Internship | 2026-12-26 7:18 PM | [Apply](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) |
 | **Westlake** | 2027 Intern- Electrical Engineer | Lake Charles, LA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6aa04d5cea127c37946963ed) |
 | **Vexra Engineering** | Electrical Engineering Intern | Milpitas, CA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b300108253dbcd7bb0238ef) |
@@ -1505,4 +1506,3 @@
 | **Jacobs** | Entry Level Electrical Engineer | San Antonio, TX | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6ae36fe6d45dc30fb7d29631) |
 | **Hottinger Brüel & Kjaer** | Electrical Engineer | Willow Grove, PA | Entry-level job | 2026-11-20 | [Apply](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466) |
 | **Hewlett Packard Enterprise** | Electrical Engineering Intern | Spring, Texas | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aed0729a9ea762a040944b9) |
-| ↳ | Electrical Engineer Intern | Chippewa Falls, WI | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5f05aea17e3f50eb0064) |

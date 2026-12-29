@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-97 postings from 90 to 180 days ago. Many of these have closed.
+94 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -98,8 +98,5 @@
 | ↳ | Machine Learning Applications and Compiler Engineer, LPX - New College Grad 2026 | Canada, Toronto, CA | Entry-level job | 2026-07-09 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/69f8f8cfb1fc847fc1aea0f3) |
 | **NVIDIA AI** | Performance Engineer Intern, Systems Software- Fall 2026 | St Louis, MO | Internship | 2026-07-07 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d7bea35e45603c4bb4179) |
 | **Georgia Tech Research Institute** | Test Systems Software Intern - Fall 2026 - ELSYS | Smyrna, GA | Internship | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a300de2093df201d07af3af) |
-| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
-| **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
-| **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-07-01 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6a45aa62971cd25b06f897b6) |
-| **Zipline** | Enterprise Systems Software Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a2899cf40ac8e32932a29f1) |
-| **NVIDIA AI** | Compiler Engineer - Smart Network Devices- New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4561e94f64ba41dcb4d371) |
+| **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
+| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |

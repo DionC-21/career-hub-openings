@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
+| **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |
+| ↳ | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b0dad0e4ecd54c2a7ec9adb) |
 | **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
 | ↳ | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
 | ↳ | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA; Silver Spring, MD | Internship | 2026-12-28 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
@@ -223,7 +224,6 @@
 | ↳ | Internship - Launch Site Development - Spring 2027 | Cedar Park, TX | Internship | 2026-11-03 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6ae45a80fb2cd420ace5716c) |
 | **PSC by Rocket Lab** | Test and Launch Operations Engineer I | Wallops Island, VA | Entry-level job | 2026-11-03 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6aea1f31913589212b1f3afe) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Tactical Satellite Communications (Group 06-64) Job Details / MIT Lincoln Laboratory | Lexington, MA | Research | 2026-11-03 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6ae9dc0da291a1db4de25b1c) |
-| **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-11-02 ~10:18 PM | [Apply](https://jobright.ai/jobs/info/6ae9046503f4a1104b258e10) |
 | **Rocket Lab** | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | Internship | 2026-11-02 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6ae91fca061d6d7ff3d80a1d) |
 | ↳ | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | Internship | 2026-11-02 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6ae91d8efb2cd420ace6c470) |
 | **Varda Space Industries** | Space Systems Engineer, Flight Safety | El Segundo, CA | Entry-level job | 2026-11-02 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6abf2f284ac55253f5d64623) |

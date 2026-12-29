@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-776 postings from the last 90 days, newest first. Updated 2026-12-28.
+780 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Boston Children's Hospital** | Research Data Quality Intern - College COACH Program | Boston, MA | Research | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765) |
+| ↳ | Innovation Intern - COACH College Program | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| ↳ | Clinical Informatics Intern | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
+| **Mobius Logic** | Computational Research & Autonomous Systems Intern | Remote in USA | Research | 2026-12-28 6:03 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Internship | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
 | **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors) |
 | ↳ | R&D Associate - Robotics and Navigation | Oak Ridge, TN | Entry-level job | 2026-12-28 3:06 PM | [Apply](https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors) |
@@ -225,7 +229,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Samsung Research America** | Summer Intern - Speech Research - Voice Isolation | Mountain View, CA | Research | 2026-12-16 3:44 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) |
 | **CoServ** | GIS Real Estate Intern | Corinth, TX | Internship | 2026-12-16 3:03 PM | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | **Microsoft** | Research Intern - Multiple Teams | Cambridge, UK | Research | 2026-12-16 2:43 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138809) |
-| **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN; Atlanta, GA | Internship | 2026-12-16 2:21 PM | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | **Samsung Research America** | Speech Research Intern - ASR Interpretability | Mountain View, CA | Research | 2026-12-16 2:16 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) |
 | **Amtrak** | System Engineer Intern | Wilmington, DE | Internship | 2026-12-16 2:14 PM | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | **Meta** | Robotics Intern | Menlo Park, CA | Internship | 2026-12-16 2:08 PM | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
@@ -643,6 +646,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Microsoft** | Research Intern - MSR Systems Research Group | Redmond, WA | Research | 2026-10-28 6:39 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557050039) |
 | **Berkshire Hathaway Energy** | Data Systems Intern | Bridgeport, WV | Internship | 2026-10-28 6:07 PM | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005970) |
 | **Anduril** | Library Science Co-op | Santa Ana, CA | Internship | 2026-10-28 4:44 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5278662007) |
+| **Pennsylvania State University** | Research and Development Engineer Intern | State College, PA | Research | 2026-10-28 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000083854-1) |
 | **Boston Dynamics** | VLA Research Intern | Waltham, MA | Research | 2026-10-28 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317) |
 | **Commonwealth Fusion Systems** | Plasma Physics Intern | Devens, MA | Internship | 2026-10-27 6:06 PM | [Apply](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a/apply) |
 | **Amazon** | PhD Economics Intern - Finance, Macroeconomics, And Forecasting | Seattle, WA; Arlington County, Arlington, VA; NYC; Bellevue, WA | Internship | 2026-10-27 6:03 PM | [Apply](https://amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027) |

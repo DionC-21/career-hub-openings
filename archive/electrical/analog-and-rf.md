@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-356 postings from 90 to 180 days ago. Many of these have closed.
+352 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -357,8 +357,4 @@
 | **NVIDIA** | Signal and Power Integrity Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d8) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c47a0d3ec94183f4bc1da) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |
-| **SpaceX** | RFIC Layout Designer (RFIC Engineering) | Sunnyvale, CA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4297136a9c2774b3fa6820) |
-| **Raytheon** | 2026- Fulltime- Power and Analog Design Electrical Engineer I- Onsite | Marlborough, MA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a0c3f58538d03366dc8b4b9) |
-| ↳ | Fulltime Raytheon 2026 - Power & Analog Design Engineer I | Mckinney, Texas of America | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a4331a4cbf92c7bcd36eae1) |
-| **Amazon Web Services (AWS)** | Cloud Systems Engineer I, ADC System Security Engineering | Herndon, VA | Entry-level job | 2026-07-01 | [Apply](https://jobright.ai/jobs/info/6a298913d3ec8317fe13e8c9) |
+| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |

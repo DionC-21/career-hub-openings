@@ -62,4 +62,4 @@
 | **Florida Polytechnic University** | Student Worker - Computer Engineering | JD Alexander Florida Polytechnic Main Campus of America | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a50eeaa02522b5b722e6024) |
 | **Penn State University** | Computer Engineer | Penn State University Park of America | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
 | **Pennsylvania State University** | Computer Engineer | State College, PA | Entry-level job | 2026-07-04 7:04 AM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Computer-Engineer_REQ_0000077378-2) |
-| **Penn State University** | Computer Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
+| **Penn State University** | Computer Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |

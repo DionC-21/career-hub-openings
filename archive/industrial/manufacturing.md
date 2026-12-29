@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mercedes-Benz Group AG** | Internship in Assembly Operations (International Student) | Vance, AL | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6b04beaab4933fb9f4360eac) |
+| **Machina Labs** | Robotic Process Engineer, Intern | Chatsworth, CA | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6a5a52d6686b4755d1e14786) |
+| **Idaho National Laboratory** | Advanced Manufacturing Sintering Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6b04b8db13646880439e4bf7) |
+| **SynQor** | Manufacturing Coordinator | Salem, NH | Entry-level job | 2026-11-23 6:14 PM | [Apply](https://jobs.jobvite.com/synqor-careers/job/opKeAfwH?nl=1&nl=1&fr=false) |
 | **Utility Trailer Manufacturing Company** | Process Engineering Intern | Glade Spring, VA | Internship | 2026-11-23 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6b04a1c9b4933fb9f435fd28) |
 | **Mercedes-Benz in the UK** | Internship in Assembly Operations (International Student) | Vance, AL | Internship | 2026-11-23 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6b04ad1eb4933fb9f4360584) |
 | **Merrick & Company** | Process Engineer Intern | Oak Ridge, Tennessee | Internship | 2026-11-23 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b0499212d88b678f1177a14) |
@@ -3002,7 +3006,3 @@
 | **Corning Incorporated** | Process Engineer Job Details / Corning | Charlotte, NC, US, 28216 | Entry-level job | 2026-08-07 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a50b4185165966a1161b234) |
 | **Tokyo Electron US** | Process Engineer-Contract Role | Albany, NY | Entry-level job | 2026-08-07 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a31b3015958816970016577) |
 | **Quest Global** | Associate Manufacturing Engineer - Remote | Phoenix, AZ | Entry-level job | 2026-08-07 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a7626f67b3417772ade6fc1) |
-| **ETS** | Junior Manufacturing Engineer | Scotia, New York | Entry-level job | 2026-08-07 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a764ec367a1ad0bc53c9d35) |
-| **PACCAR** | Machining Production Management (Block) Co-OP/ Intern Fall 2026 | Columbus, MS | Internship | 2026-08-07 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6a568064efb06a45240d62c9) |
-| **Motorola Mobility (a Lenovo Company)** | Manufacturing Engineer Intern (Fall 2026) | Whitsett, NC | Internship | 2026-08-07 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6a63cb6c5c7e2d715ebadfe1) |
-| **Clopay Corporation** | Production Engineer I (Entry- Level) | Goodyear, AZ | Entry-level job | 2026-08-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6a595ee7686b4755d1e10307) |
