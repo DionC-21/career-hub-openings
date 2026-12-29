@@ -18,12 +18,15 @@ import years
 from build_pages import NAMES, slug, table, title_case
 
 HERE = pathlib.Path(__file__).parent
+FIRST_YEAR = 2026      # this repository has no openings from before
 ROWS = 1500            # per page, so GitHub can still show it
 
 
 def needed(day, root=HERE / "archive"):
     """(year, last date) still to be archived, or None."""
     last = years.archive_through(day)
+    if last.year < FIRST_YEAR:
+        return None
     f = root / str(last.year) / "summary.json"
     done = json.loads(f.read_text())["through"] if f.exists() else ""
     return None if done >= last.isoformat() else (last.year, last.isoformat())

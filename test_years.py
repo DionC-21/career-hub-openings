@@ -39,6 +39,7 @@ def test_archive_runs_twice_then_stops():
                 for p in ("2025-12-30", "2026-03-01", "2026-11-30", "2026-12-20", "2027-01-02")]
         for m in NAMES:
             (src / f"{m}_listings.json").write_text(json.dumps(rows))
+        assert archive_year.needed(D("2026-12-29"), root) is None
         assert archive_year.needed(D("2027-01-01"), root) == (2026, "2026-11-30")
         assert set(archive_year.write(2026, "2026-11-30", src, root).values()) == {2}
         assert archive_year.needed(D("2027-01-15"), root) is None
