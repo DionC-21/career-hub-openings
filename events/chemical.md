@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/chemical/README.md) · [Certificates and courses](../learning/chemical/README.md)
 
-17 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
+19 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
 
 ## Society, career and company conferences
 
@@ -19,8 +19,10 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | [National Conference on Undergraduate Research (NCUR) 2027](https://www.cur.org/events-services/ncur/) | Apr 12–14, 2027 | Grand Rapids, MI | Council on Undergraduate Research | Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027 |
 | [AISTech 2027](https://www.aist.org/getmedia/61dcfb2f-64ff-4a8e-924a-9e6ec4e6df93/AISTech-2027-Call-for-Papers.pdf) | May 3–5, 2027 | Nashville, TN | Association for Iron & Steel Technology | Steelmaking, plant equipment and process automation |
 | [AVEVA World 2027](https://events.aveva.com/aw27-register-interest) | May 18–20, 2027 | Nashville, TN | AVEVA | Process plant software. Paid |
+| [AWWA ACE27](https://ace.awwa.org/) | Jun 13–16, 2027 | San Diego, CA | Water industry (AWWA) | The main drinking water conference; many water firms exhibit. Registration is open. Paid; ask about student rates |
 | [Emerson Exchange 2027](https://www.emerson.com/en/corporate/events/emerson-exchange) | Jun 21–24, 2027 | Las Vegas, NV | Emerson | Process automation. Paid |
 | [Human Lander Challenge (student competition)](https://hulc.nianet.org) | Jun 21–24, 2027 | Huntsville, AL | NASA | Apply by 2027-03-04. Proposals due March 4. Free |
+| [WEFTEC 2027](https://www.weftec.org/) | Sep 25–29, 2027 | Chicago, IL | Water industry (WEF) | The largest water quality show in North America. Paid; ask about student rates |
 | [COMSOL Conference Boston 2027](https://www.comsol.com/conference/boston) | Oct 4–6, 2027 | Boston, MA | COMSOL | Multiphysics simulation. Paid; ask about student rates |
 | [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
 | [AISES National Conference 2027](https://aises.org/events/2027-national-conference/) | Oct 14–16, 2027 | Aurora, CO | AISES | STEM careers and education for Indigenous peoples |

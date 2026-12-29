@@ -18,3 +18,20 @@
 | [Boston University Photonics REUs](https://www.bu.edu/photonics-programs/reu/programs/) | See page | May 30 – Aug 7, 2027 |  | Boston, MA | Several programs; no research experience needed |
 | [Cornell NanoScale Facility summer programs](https://cnf.cornell.edu/education/reu) | See page | Summer 2027 |  | Ithaca, NY | Microelectronics and materials, plus a cardiac engineering program |
 | [Wake Forest Biomedical Engineering and Informatics](https://school.wakehealth.edu/departments/biomedical-engineering/center-for-injury-biomechanics/summer-research-opportunities) | See page | May 25 – Jul 30, 2027 |  | Winston-Salem, NC | Injury biomechanics, imaging and informatics. Up to 50 students |
+
+## Company programs, fellowships and lab internships
+
+| Name | From | Apply by | Pay or award | Note |
+| --- | --- | --- | --- | --- |
+| [Amgen Scholars Program](https://amgenscholars.com/) | Amgen | Feb 1, 2027 | Paid, 8 to 10 weeks | Summer research at one of 14 US universities for sophomores, juniors and non-graduating seniors who are US citizens or permanent residents |
+| [Research Student Internships, summer 2027](https://www.ornl.gov/internships/undergraduates/) | Oak Ridge National Laboratory | Feb 25, 2027 | Paid, 10 weeks | Work with Oak Ridge researchers for the summer |
+| [NASA internships, summer 2027](https://intern.nasa.gov/) | NASA | Feb 26, 2027 | Paid | Needs a 3.0 GPA and US citizenship. The fall 2027 deadline is May 21 |
+
+## Scholarships from companies and agencies
+
+| Name | From | Apply by | Pay or award | Note |
+| --- | --- | --- | --- | --- |
+| [Medtronic Spark Scholarship](https://www.iie.org/programs/medtronicsparkscholarship/scholarship/) | Medtronic | Jan 15, 2027 | Up to $15,000 a year | For students in health technology fields such as biomedical engineering, mechatronics and data science. Renewable, with Medtronic mentors |
+| [EPP/MSI Undergraduate Scholarship](https://www.noaa.gov/office-education/epp-msi/undergraduate-scholarship/prospective) | NOAA | Jan 31, 2027 | Up to $45,000 in total | For rising juniors at minority serving institutions. It shares one application with the Hollings scholarship |
+| [Hollings Undergraduate Scholarship](https://www.noaa.gov/office-education/hollings-scholarship/prospective) | NOAA | Jan 31, 2027 | Up to $9,500 a year for two years, plus a paid internship | For sophomores graduating December 2028 to August 2029 in engineering, computing or science |
+| [SWE collegiate scholarships](https://swe.org/apply-for-a-swe-scholarship/) | Society of Women Engineers, with Chevron and other sponsors | Feb 1, 2027 | Varies | For women entering their sophomore, junior or senior year in an ABET program with a 3.0 GPA. One application covers every award |

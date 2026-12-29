@@ -1,4 +1,4 @@
-"""Writes the summer research pages from research_seed.json.
+"""Writes the summer research pages from research_seed.json, plus company programs and scholarships from company_programs.json.
 
 research/README.md, research/<major>.md, data/research/<major>.json, data/research/index.json.
 A program leaves the pages the day after its deadline. Programs with no deadline shown stay, listed last.
@@ -9,6 +9,7 @@ import pathlib
 import shutil
 
 import years
+import programs
 from events import NAMES, cell, short
 
 HERE = pathlib.Path(__file__).parent
@@ -23,6 +24,7 @@ def main():
     today = years.today().isoformat()
     seed = json.loads((HERE / "research_seed.json").read_text())
     rows = open_programs(seed["programs"], today)
+    extra = open_programs(list(programs.research_rows(today)), today)      # run by companies, labs and agencies
     root, data = HERE / "research", HERE / "data" / "research"
     for folder in (root, data):
         shutil.rmtree(folder, ignore_errors=True)
@@ -30,7 +32,9 @@ def main():
     index = ["# Summer research for undergraduates", "", "[Openings by major](../README.md)", "",
              f"{len(rows)} summer programs still open. Each one was read on the program's own page on {short(seed['checked'])}. "
              "Many NSF-funded programs take only US citizens and permanent residents, so check before you apply.", "",
-             "| Major | Programs | Next deadline |", "| --- | --- | --- |"]
+             f"Each major's page also lists {len(extra)} company programs, fellowships and scholarships. "
+             "[All of them in one table](companies.md).", "",
+             "| Major | Research programs | Company programs and scholarships | Next research deadline |", "| --- | --- | --- | --- |"]
     counts = {}
     for m in sorted(NAMES, key=lambda k: NAMES[k]):
         mine = [p for p in rows if p["majors"] == ["all"] or m in p["majors"]]
@@ -40,12 +44,23 @@ def main():
                 "| Program | Apply by | Dates | Pay | Where | Note |", "| --- | --- | --- | --- | --- | --- |"]
         page += [f"| [{cell(p['name'])}]({p['url']}) | {short(p['deadline']) or 'See page'} | {cell(p['dates'])} | {cell(p['pay'])} | "
                  f"{cell(p['where'])} | {cell(p['note'])} |" for p in mine]
+        for kind, title in (("program", "Company programs, fellowships and lab internships"), ("scholarship", "Scholarships from companies and agencies")):
+            part = [p for p in extra if p["kind"] == kind and m in p["majors"]]
+            if part:
+                page += ["", f"## {title}", "", "| Name | From | Apply by | Pay or award | Note |", "| --- | --- | --- | --- | --- |"]
+                page += [f"| [{cell(p['name'])}]({p['url']}) | {cell(p['org'])} | {short(p['deadline']) or 'See page'} | {cell(p['pay'])} | {cell(p['note'])} |"
+                         for p in part]
+            mine = mine + part
+        company = len(mine) - counts[m]
         (root / f"{m}.md").write_text("\n".join(page) + "\n")
         (data / f"{m}.json").write_text(json.dumps({"updated": today, "major": NAMES[m], "programs": mine}, ensure_ascii=False, separators=(",", ":")))
-        first = f"{cell(mine[0]['name'])}, {short(mine[0]['deadline']) or 'see page'}" if mine else ""
-        index.append(f"| [{NAMES[m]}]({m}.md) | {len(mine)} | {first} |")
+        first = f"{cell(mine[0]['name'])}, {short(mine[0]['deadline']) or 'see page'}" if counts[m] else ""
+        index.append(f"| [{NAMES[m]}]({m}.md) | {counts[m]} | {company} | {first} |")
     index += ["", "More programs: [Pathways to Science](https://www.pathwaystoscience.org/programs.aspx) searches summer research across the country.", ""]
     (root / "README.md").write_text("\n".join(index))
+    (root / "companies.md").write_text(programs.page((("program", "Programs, fellowships and lab internships"), ("scholarship", "Scholarships")),
+        "Company programs and scholarships", "Early-career programs, fellowships, lab internships and scholarships run or paid for by employers. "
+        "Each leaves the day after its deadline.", today))
     (data / "index.json").write_text(json.dumps({"updated": today, "checked": seed["checked"], "programs": len(rows), "majors": counts}, indent=1))
     print(json.dumps(counts))
 

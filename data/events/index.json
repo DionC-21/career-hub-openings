@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-29",
  "seed_checked": "2026-12-26",
- "hackathons": 218,
+ "hackathons": 216,
  "hackathons_shown": 164,
  "conferences": {
   "aerospace": {
@@ -12,24 +12,24 @@
    "seminars": 5
   },
   "biomedical": {
-   "society": 11,
+   "society": 14,
    "developer": 0,
    "research": 0,
-   "total": 11,
+   "total": 14,
    "seminars": 3
   },
   "chemical": {
-   "society": 17,
+   "society": 19,
    "developer": 0,
    "research": 0,
-   "total": 17,
+   "total": 19,
    "seminars": 3
   },
   "civil": {
-   "society": 17,
+   "society": 20,
    "developer": 0,
    "research": 0,
-   "total": 17,
+   "total": 20,
    "seminars": 7
   },
   "computer": {
@@ -47,37 +47,37 @@
    "seminars": 1
   },
   "electrical": {
-   "society": 36,
+   "society": 37,
    "developer": 0,
    "research": 2,
-   "total": 38,
+   "total": 39,
    "seminars": 8
   },
   "environmental": {
-   "society": 15,
+   "society": 17,
    "developer": 0,
    "research": 0,
-   "total": 15,
+   "total": 17,
    "seminars": 6
   },
   "industrial": {
-   "society": 23,
+   "society": 24,
    "developer": 4,
    "research": 0,
-   "total": 27,
+   "total": 28,
    "seminars": 1
   },
   "mechanical": {
-   "society": 32,
+   "society": 34,
    "developer": 0,
    "research": 1,
-   "total": 33,
+   "total": 35,
    "seminars": 3
   }
  },
  "lists": {
   "Hack-HQ/hackhq": 79,
-  "gkarpe2204/student-opportunities": 170,
+  "gkarpe2204/student-opportunities": 166,
   "tech-conferences/conference-data": 657,
   "huggingface/ai-deadlines": 119,
   "sec-deadlines/sec-deadlines.github.io": 217

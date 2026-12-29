@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read).",
+ "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read). sector: the watchlist.json field a find belongs to (newer rows only). New finds go in through add_programs.py.",
  "programs": [
   {
    "company": "JPMorganChase",
@@ -3371,6 +3371,755 @@
    "deadline": "2027-03-01",
    "checked": "2026-12-29",
    "checked_how": "opened"
+  },
+  {
+   "company": "Microsoft",
+   "type": "program",
+   "name": "Explore Microsoft internship for first- and second-year students",
+   "url": "https://careers.microsoft.com/v2/global/en/universityinternship",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "12 weeks trying different software roles. A guide checked in December said the first-year posting stays open into February 2027",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Citadel",
+   "type": "program",
+   "name": "Discover Citadel and Citadel Securities",
+   "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
+   "cost": "Free; travel and hotel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Two days in New York in early April 2027 for students graduating December 2028 to June 2030",
+   "sector": "Software and tech",
+   "deadline": "2027-03-05",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Citadel",
+   "type": "program",
+   "name": "The Software Engineering Forum",
+   "url": "https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/",
+   "cost": "Free; travel and hotel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Two days in New York in mid-April 2027 with Citadel engineers",
+   "sector": "Software and tech",
+   "deadline": "2027-03-05",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Jane Street",
+   "type": "program",
+   "name": "First-Year Trading and Technology Program",
+   "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "For first-year students. One tracker lists January 3, 2027 as the deadline; confirm on the page",
+   "sector": "Software and tech",
+   "deadline": "2027-01-03",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Goldman Sachs",
+   "type": "program",
+   "name": "Possibilities Series and Virtual Insight Series",
+   "url": "https://www.goldmansachs.com/careers/students/programs-and-internships",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Short virtual programs for first-year students and other undergraduates. They ran in spring last cycle; 2027 dates were not posted when checked",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "D. E. Shaw",
+   "type": "program",
+   "name": "Fellowships for first- and second-year students",
+   "url": "https://www.deshaw.com/careers/fellowships",
+   "cost": "Free; travel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Short programs in New York such as Nexus, Discovery and Latitude. Applications usually open in the fall",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "program",
+   "name": "Ignite internship for first- and second-year students",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Applications usually open between August and October",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Duolingo",
+   "type": "program",
+   "name": "Thrive internship for second-year students",
+   "url": "https://careers.duolingo.com/",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Ten weeks in Pittsburgh. The summer 2027 round closed September 30, 2026; watch for the next one in September",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "MATS, with mentors from Anthropic, OpenAI and Google DeepMind",
+   "type": "program",
+   "name": "MATS summer 2027 research program",
+   "url": "https://www.matsprogram.org/",
+   "cost": "Paid stipend",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "About three months of AI safety research in Berkeley or London. One tracker lists January 10, 2027; confirm on the site",
+   "sector": "AI labs and companies",
+   "deadline": "2027-01-10",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Anthropic",
+   "type": "program",
+   "name": "Anthropic Fellows Program",
+   "url": "https://www.anthropic.com/careers",
+   "cost": "Paid, four months",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Funded AI safety research with Anthropic mentors. The January 2027 group is closed and the next round is not announced",
+   "sector": "AI labs and companies",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Cohere",
+   "type": "program",
+   "name": "Cohere Labs Scholars Program",
+   "url": "https://cohere.com/research/scholars-program",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Mentored machine learning research, remote. February 15, 2027 is the reported deadline; confirm on the page",
+   "sector": "AI labs and companies",
+   "deadline": "2027-02-15",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Oak Ridge National Laboratory",
+   "type": "program",
+   "name": "Pathways to Computing Internship Program",
+   "url": "https://www.ornl.gov/internships/undergraduates/",
+   "cost": "Paid, 10 weeks",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "For computing majors with a 3.0 GPA and no earlier Oak Ridge internship",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-01-29",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Oak Ridge National Laboratory",
+   "type": "program",
+   "name": "Research Student Internships, summer 2027",
+   "url": "https://www.ornl.gov/internships/undergraduates/",
+   "cost": "Paid, 10 weeks",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Work with Oak Ridge researchers for the summer",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-02-25",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "NASA",
+   "type": "program",
+   "name": "NASA internships, summer 2027",
+   "url": "https://intern.nasa.gov/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Needs a 3.0 GPA and US citizenship. The fall 2027 deadline is May 21",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-02-26",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Brooke Owens Fellowship, with hosts such as SpaceX and Blue Origin",
+   "type": "program",
+   "name": "Brooke Owens Fellowship",
+   "url": "https://www.brookeowensfellowship.org/",
+   "cost": "Paid internship and mentors",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "For undergraduate women and gender-minority students in aerospace. The class of 2027 closed October 4, 2026; it opens again each fall",
+   "sector": "Aerospace and defense",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Patti Grace Smith Fellowship, with aerospace host companies",
+   "type": "program",
+   "name": "Patti Grace Smith Fellowship",
+   "url": "https://www.pgsfellowship.org/",
+   "cost": "Paid internship, scholarship and mentors",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "A first aerospace internship for Black undergraduates. The class of 2027 closed in October 2026; it opens again each August",
+   "sector": "Aerospace and defense",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Intel and Central State University",
+   "type": "program",
+   "name": "Intel-sponsored summer internship in semiconductors",
+   "url": "https://www.centralstate.edu/semiconductors/Intel",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer",
+    "chemical"
+   ],
+   "note": "Hands-on chip design and fabrication training in Ohio, June 1 to July 23, 2027",
+   "sector": "Semiconductors and computer hardware",
+   "deadline": "2027-03-31",
+   "start": "2027-06-01",
+   "end": "2027-07-23",
+   "location": "Wilberforce, OH",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Amgen",
+   "type": "program",
+   "name": "Amgen Scholars Program",
+   "url": "https://amgenscholars.com/",
+   "cost": "Paid, 8 to 10 weeks",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "chemical"
+   ],
+   "note": "Summer research at one of 14 US universities for sophomores, juniors and non-graduating seniors who are US citizens or permanent residents",
+   "sector": "Chemical, materials and consumer goods",
+   "deadline": "2027-02-01",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Medtronic",
+   "type": "scholarship",
+   "name": "Medtronic Spark Scholarship",
+   "url": "https://www.iie.org/programs/medtronicsparkscholarship/scholarship/",
+   "cost": "Up to $15,000 a year",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "For students in health technology fields such as biomedical engineering, mechatronics and data science. Renewable, with Medtronic mentors",
+   "sector": "Medical devices",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "NOAA",
+   "type": "scholarship",
+   "name": "Hollings Undergraduate Scholarship",
+   "url": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+   "cost": "Up to $9,500 a year for two years, plus a paid internship",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For sophomores graduating December 2028 to August 2029 in engineering, computing or science",
+   "sector": "Public agencies and utilities",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "NOAA",
+   "type": "scholarship",
+   "name": "EPP/MSI Undergraduate Scholarship",
+   "url": "https://www.noaa.gov/office-education/epp-msi/undergraduate-scholarship/prospective",
+   "cost": "Up to $45,000 in total",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For rising juniors at minority serving institutions. It shares one application with the Hollings scholarship",
+   "sector": "Public agencies and utilities",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "AIAA Foundation, with Lockheed Martin and other sponsors",
+   "type": "scholarship",
+   "name": "AIAA undergraduate scholarships",
+   "url": "https://www.aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
+   "cost": "$500 to $10,000",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "For sophomores, juniors and seniors who are AIAA student members. One application covers every award",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "ACEC Research Institute, with Kimley-Horn and other firms",
+   "type": "scholarship",
+   "name": "ACEC national scholarships",
+   "url": "https://www.acec.org/research-institute/scholarships/",
+   "cost": "Varies",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental",
+    "mechanical",
+    "electrical",
+    "chemical"
+   ],
+   "note": "For engineering students, paid for by consulting engineering firms. Applications for 2027-28 are open",
+   "sector": "Civil, construction and environmental",
+   "deadline": "2027-03-12",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "AWWA, with AECOM and Brown and Caldwell",
+   "type": "scholarship",
+   "name": "AWWA water scholarships",
+   "url": "https://www.awwa.org/water-equation/awwa-scholarship-program/",
+   "cost": "$5,000 for the Dave Caldwell award",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "For students interested in drinking water and water infrastructure. Some awards are for graduate students only",
+   "sector": "Civil, construction and environmental",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Society of Women Engineers, with Chevron and other sponsors",
+   "type": "scholarship",
+   "name": "SWE collegiate scholarships",
+   "url": "https://swe.org/apply-for-a-swe-scholarship/",
+   "cost": "Varies",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For women entering their sophomore, junior or senior year in an ABET program with a 3.0 GPA. One application covers every award",
+   "sector": "Industrial, logistics and manufacturing",
+   "deadline": "2027-02-01",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Florida Power & Light (NextEra Energy)",
+   "type": "scholarship",
+   "name": "FPL workforce development scholarships",
+   "url": "https://www.fpl.com/community/education-funding.html",
+   "cost": "See the page",
+   "free": false,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "environmental",
+    "computer",
+    "industrial"
+   ],
+   "note": "New this year. FPL says applications open at the beginning of 2027",
+   "sector": "Automotive and energy",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "SAE International",
+   "type": "scholarship",
+   "name": "SAE SmartMobility Evolution Scholarship",
+   "url": "https://www.scholarships.com/scholarships/sae-smartmobility-evolution-scholarship",
+   "cost": "$5,000",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci",
+    "mechanical"
+   ],
+   "note": "For software, electronics, electrical and mechatronics students in ABET programs. This link is a listing; the award comes from SAE",
+   "sector": "Automotive and energy",
+   "deadline": "2027-02-28",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Emerson",
+   "type": "scholarship",
+   "name": "Emerson Discrete Automation Scholarship",
+   "url": "https://www.scholarships.com/scholarships/emerson-discrete-automation-scholarship",
+   "cost": "$5,000",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "computer"
+   ],
+   "note": "Two awards for US students in engineering and science. This link is a listing; the award comes from Emerson",
+   "sector": "Industrial, logistics and manufacturing",
+   "deadline": "2027-04-18",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "L'Oréal",
+   "type": "hackathon",
+   "name": "L'Oréal Brandstorm 2027",
+   "url": "https://www.loreal.com/en/brandstorm/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "chemical",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Teams of three, ages 18 to 30, invent a product or service using science and technology. Registration is open",
+   "sector": "Chemical, materials and consumer goods",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Dyson",
+   "type": "hackathon",
+   "name": "James Dyson Award",
+   "url": "https://www.jamesdysonaward.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "biomedical",
+    "aerospace",
+    "computer"
+   ],
+   "note": "Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15",
+   "sector": "Wearables and consumer hardware",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Procter & Gamble",
+   "type": "hackathon",
+   "name": "P&G CEO Challenge",
+   "url": "https://www.pg-ceochallenge.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "chemical"
+   ],
+   "note": "Teams solve a real business case for a P&G brand. 2027 dates were not posted when checked",
+   "sector": "Chemical, materials and consumer goods",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction",
+   "type": "hackathon",
+   "name": "ASC Regions 6 and 7 Student Competition 2027",
+   "url": "https://www.asc67.org/competition.html",
+   "cost": "Entry is through a school team",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "Construction companies set the problems and recruit at the job fair",
+   "sector": "Civil, construction and environmental",
+   "end": "2027-02-06",
+   "location": "Sparks, NV",
+   "checked": "2026-12-29",
+   "checked_how": "listed",
+   "start": "2027-02-03"
+  },
+  {
+   "company": "Design-Build Institute of America",
+   "type": "hackathon",
+   "name": "National Design-Build Student Competition",
+   "url": "https://dbia.org/student-engagement/student-competition/",
+   "cost": "See the page",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "School teams answer a design-build project brief. Details for the 2027 round come in spring 2027",
+   "sector": "Civil, construction and environmental",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "MD&M West 2027",
+   "url": "https://www.mdmwest.com",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Medical design and manufacturing show with about 1,500 exhibitors",
+   "sector": "Medical devices",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "location": "Anaheim, CA",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "DeviceTalks Boston 2027",
+   "url": "https://boston.devicetalks.com",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "Medical device engineering talks",
+   "sector": "Medical devices",
+   "start": "2027-06-02",
+   "end": "2027-06-03",
+   "location": "Boston, MA",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "MD&M Midwest 2027",
+   "url": "https://www.mdmmidwest.com",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical"
+   ],
+   "note": "Medical design and manufacturing show",
+   "sector": "Medical devices",
+   "start": "2027-10-26",
+   "end": "2027-10-28",
+   "location": "Minneapolis, MN",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Water industry (AWWA)",
+   "type": "conference",
+   "name": "AWWA ACE27",
+   "url": "https://ace.awwa.org/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "The main drinking water conference; many water firms exhibit. Registration is open",
+   "sector": "Civil, construction and environmental",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "location": "San Diego, CA",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Water industry (WEF)",
+   "type": "conference",
+   "name": "WEFTEC 2027",
+   "url": "https://www.weftec.org/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "The largest water quality show in North America",
+   "sector": "Civil, construction and environmental",
+   "start": "2027-09-25",
+   "end": "2027-09-29",
+   "location": "Chicago, IL",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Electric utility industry",
+   "type": "conference",
+   "name": "DTECH 2027",
+   "url": "https://www.distributech.com/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "electrical"
+   ],
+   "note": "Grid and electric utility technology. Dates come from an event calendar; confirm on the site",
+   "sector": "Automotive and energy",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "location": "Atlanta, GA",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Caterpillar",
+   "type": "certificate",
+   "name": "Technicians for the World",
+   "url": "https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Self-paced online courses on equipment systems: engines, hydraulics and electrical",
+   "sector": "Industrial, logistics and manufacturing",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
   }
  ]
 }

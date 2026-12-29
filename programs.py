@@ -9,7 +9,10 @@ webinar       the free seminars of data/events/<major>.json and events/companies
 conference    the conferences of data/events/<major>.json and events/companies.md
 hackathon     data/events/hackathons.json for compsci and computer; the conferences of the other majors
               when it has a date; always "competitions" in data/events/<major>.json and events/companies.md
+program       early-career programs, fellowships and lab internships: data/research/<major>.json and research/companies.md
+scholarship   the same two places, marked as a scholarship
 
+New finds go in through add_programs.py, which leaves out what is already listed or not tied to this repository.
 Python 3.9+, standard library only.
 """
 import json
@@ -22,7 +25,7 @@ HERE = pathlib.Path(__file__).parent
 NAMES = {"aerospace": "Aerospace", "biomedical": "Biomedical", "chemical": "Chemical", "civil": "Civil",
          "compsci": "Computer science", "computer": "Computer", "electrical": "Electrical",
          "environmental": "Environmental", "industrial": "Industrial", "mechanical": "Mechanical"}
-TYPES = ("certificate", "webinar", "conference", "hackathon")
+TYPES = ("certificate", "webinar", "conference", "hackathon", "program", "scholarship")
 # a company here and the name its postings use, when they differ
 POSTED_AS = {"google (kaggle)": "google", "siemens eda": "siemens", "siemens mobility": "siemens", "ni (emerson)": "emerson",
              "splunk (cisco)": "splunk", "broadcom (vmware)": "broadcom", "solidworks (dassault systemes)": "dassault systemes",
@@ -42,7 +45,7 @@ def load(today=None):
     rows = []
     for r in read("company_programs.json").get("programs", []):
         last = r.get("end") or r.get("start") or ""
-        if r["url"] in dead or (last and last < today) or (r["type"] == "hackathon" and r.get("deadline") and r["deadline"] < today):
+        if r["url"] in dead or (last and last < today) or (r["type"] in ("hackathon", "program", "scholarship") and r.get("deadline") and r["deadline"] < today):
             continue
         rows.append(r)
     return rows
@@ -106,6 +109,16 @@ def hackathons(hackathon_majors, today=None):
                "apply_by": r.get("deadline", ""), "prize": "", "source": r["company"]}
 
 
+def research_rows(today=None):
+    """Company programs and scholarships, shaped like the rows of research_seed.json. kind tells them apart from research."""
+    for r in load(today):
+        if r["type"] in ("program", "scholarship"):
+            dates = f"{r['start']} to {r['end']}" if r.get("start") and r.get("end") else ""
+            yield {"name": r["name"] + (" (scholarship)" if r["type"] == "scholarship" and "scholarship" not in r["name"].lower() else ""),
+                   "org": r["company"], "where": r.get("location", ""), "majors": r["majors"], "deadline": r.get("deadline", ""), "dates": dates,
+                   "pay": r["cost"], "url": r["url"], "note": r["note"], "checked": r["checked"], "kind": r["type"]}
+
+
 def openings():
     return {re.sub(r"[^a-z0-9]", "", c[0].lower()): c[1] for c in read("data/companies.json").get("companies", [])}
 
@@ -129,7 +142,7 @@ def page(kinds, title, lead, today=None):
             key = POSTED_AS.get(r["company"].lower(), r["company"].lower())
             n = count.get(re.sub(r"[^a-z0-9]", "", key), "")
             majors = "All" if len(r["majors"]) == len(NAMES) else ", ".join(NAMES[m] for m in r["majors"])
-            when = f"{r.get('start', '')}{' to ' + r['end'] if r.get('end') and r['end'] != r['start'] else ''} | {cell(r.get('location'))} | " if dated else ""
+            when = f"{r.get('start', '')}{' to ' + r['end'] if r.get('end') and r['end'] != r.get('start') else ''} | {cell(r.get('location'))} | " if dated else ""
             note = cell(with_deadline(r, today))
             if r["checked_how"] == "listed":
                 note += ". The site hides its page from checks, so confirm the details there"

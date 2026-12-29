@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/electrical/README.md) · [Certificates and courses](../learning/electrical/README.md)
 
-38 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
+39 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
 
 ## Society, career and company conferences
 
@@ -13,6 +13,7 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | [IEEE PES Electrical Energy Storage Applications and Technologies (EESAT)](https://ieee-pes.org/events/) | Jan 13–15, 2027 | St. Pete Beach, FL | IEEE Power & Energy Society | Energy storage and batteries on the grid. In Florida |
 | [DesignCon 2027](https://www.designcon.com/) | Feb 2–4, 2027 | Santa Clara, CA | Electronics industry | Chip, board and system design. Check the site |
 | [RISC-V Summit North America 2027](https://riscv.org/) | Feb 16–18, 2027 | San Francisco, CA | RISC-V International | Open processor architecture. Check the site |
+| [DTECH 2027](https://www.distributech.com/) | Mar 1–4, 2027 | Atlanta, GA | Electric utility industry | Grid and electric utility technology. Dates come from an event calendar; confirm on the site. Paid |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [SNUG Silicon Valley 2027](https://www.synopsys.com/community/snug/snug-silicon-valley.html) | Mar 10–11, 2027 | Santa Clara, CA | Synopsys | Chip design users group. Dates come from an event calendar; confirm on the site. Check the site |
 | [AMD Open Hardware Design Competition 2027 (student competition)](https://openhw.eu/) | Mar 15 – Jun 15, 2027 | Online | AMD | Apply by 2027-03-15. FPGA and GPU projects; project due June 15, 2027. Free |

@@ -3,62 +3,62 @@
  "certificates_checked": "2026-12-26",
  "majors": {
   "aerospace": {
-   "certificates": 31,
-   "free_certificates": 22,
+   "certificates": 32,
+   "free_certificates": 23,
    "courses": 109,
    "courses_with_certificate": 4
   },
   "biomedical": {
-   "certificates": 27,
-   "free_certificates": 21,
+   "certificates": 28,
+   "free_certificates": 22,
    "courses": 123,
    "courses_with_certificate": 4
   },
   "chemical": {
-   "certificates": 16,
-   "free_certificates": 12,
+   "certificates": 17,
+   "free_certificates": 13,
    "courses": 45,
    "courses_with_certificate": 4
   },
   "civil": {
-   "certificates": 28,
-   "free_certificates": 19,
+   "certificates": 29,
+   "free_certificates": 20,
    "courses": 7,
    "courses_with_certificate": 4
   },
   "compsci": {
-   "certificates": 90,
-   "free_certificates": 76,
+   "certificates": 91,
+   "free_certificates": 77,
    "courses": 1775,
    "courses_with_certificate": 134
   },
   "computer": {
-   "certificates": 85,
-   "free_certificates": 75,
+   "certificates": 86,
+   "free_certificates": 76,
    "courses": 315,
    "courses_with_certificate": 15
   },
   "electrical": {
-   "certificates": 51,
-   "free_certificates": 42,
+   "certificates": 52,
+   "free_certificates": 43,
    "courses": 116,
    "courses_with_certificate": 10
   },
   "environmental": {
-   "certificates": 17,
-   "free_certificates": 10,
+   "certificates": 18,
+   "free_certificates": 11,
    "courses": 7,
    "courses_with_certificate": 4
   },
   "industrial": {
-   "certificates": 39,
-   "free_certificates": 31,
+   "certificates": 41,
+   "free_certificates": 33,
    "courses": 48,
    "courses_with_certificate": 16
   },
   "mechanical": {
-   "certificates": 40,
-   "free_certificates": 31,
+   "certificates": 42,
+   "free_certificates": 33,
    "courses": 123,
    "courses_with_certificate": 6
   }
@@ -77,6 +77,7 @@
   "awelist/awesome-environmental-engineering": 3,
   "awelist/awesome-mechanical-engineering": 2,
   "awelist/awesome-aerospace-engineering": 2,
-  "ossu/bioinformatics": 42
+  "ossu/bioinformatics": 42,
+  "devarjun/Free-Certifications-2026": "unavailable"
  }
 }
