@@ -20,7 +20,6 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Grundfos Ecademy](https://www.grundfos.com/solutions/learn/ecademy) | Grundfos | Free | Pumps and water systems; certificates per learning track |
 | [Agilent University free courses](https://www.agilent.com/en/training-events/events/agilent-education) | Agilent | Free self-paced library | Chromatography and spectroscopy |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
-| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [OSHA 10-Hour General Industry](https://www.osha.gov/training/outreach) | Plant safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Process improvement | $434 | No experience required |
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |

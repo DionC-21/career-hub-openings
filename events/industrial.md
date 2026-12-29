@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/industrial/README.md) · [Certificates and courses](../learning/industrial/README.md)
 
-28 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
+27 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
 
 ## Society, career and company conferences
 
@@ -11,7 +11,6 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
 | [Citadel Women's Datathon 2027 (student competition)](https://www.citadel.com/careers/programs-and-events/datathons/) | Feb 5–7, 2027 | Miami, FL | Citadel | Apply by 2027-01-11. Other datathons are announced on the same page. Free |
-| [MD&M West 2027](https://www.mdmwest.com) | Feb 9–11, 2027 | Anaheim, CA | Medical device industry | Medical design and manufacturing show with about 1,500 exhibitors. Check the site |
 | [3DEXPERIENCE World 2027](https://www.3dexperienceworld.com/) | Feb 14–17, 2027 | Nashville, TN | Dassault Systemes | SOLIDWORKS user conference. Paid; ask about student rates |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [AMUG Conference 2027](https://www.amug.com/) | Mar 14–18, 2027 | Atlantic City, NJ | Additive manufacturing industry | 3D printing users. Paid |

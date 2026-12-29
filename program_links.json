@@ -55,6 +55,18 @@
    "title": "Universal Robots Academy",
    "final": ""
   },
+  "https://ace.awwa.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "ACE - American Water Works Association",
+   "final": ""
+  },
+  "https://amgenscholars.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "One moment, please...",
+   "final": ""
+  },
   "https://avtcseries.org/about-avtc/": {
    "result": "ok",
    "status": 200,
@@ -73,10 +85,6 @@
    "title": "Earn and Claim Digital Badges | AWS Training | AWS",
    "final": ""
   },
-  "https://bentley.com/education/edu-learn": {
-   "result": "blocked",
-   "status": 403
-  },
   "https://bluedot.org/courses/technical-ai-safety": {
    "result": "ok",
    "status": 200,
@@ -86,7 +94,13 @@
   "https://blueskies.nianet.org": {
    "result": "ok",
    "status": 200,
-   "title": "NASA's Gateways to Blue Skies Competition",
+   "title": "",
+   "final": ""
+  },
+  "https://boston.devicetalks.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "DeviceTalks® Boston",
    "final": ""
   },
   "https://build.microsoft.com/": {
@@ -94,6 +108,18 @@
    "status": 200,
    "title": "Your home for Microsoft Build",
    "final": "https://build.microsoft.com/en-US/home"
+  },
+  "https://careers.duolingo.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Duolingo Careers",
+   "final": ""
+  },
+  "https://careers.microsoft.com/v2/global/en/universityinternship": {
+   "result": "ok",
+   "status": 200,
+   "title": "University internships | Microsoft Careers",
+   "final": ""
   },
   "https://cbid.bme.jhu.edu/news-events/design-competition/": {
    "result": "blocked",
@@ -129,6 +155,12 @@
    "title": "DASH by Datadog | The AI + Observability Event of the Year",
    "final": ""
   },
+  "https://dbia.org/student-engagement/student-competition/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Student Competition - DBIA",
+   "final": ""
+  },
   "https://developer.android.com/courses/android-basics-compose/course": {
    "result": "ok",
    "status": 200,
@@ -151,11 +183,9 @@
    "title": "Test and certification - Edge Impulse Documentation",
    "final": ""
   },
-  "https://eda.sw.siemens.com/en-US/eda-training/badging-certification": {
-   "result": "ok",
-   "status": 200,
-   "title": "Badging and Certification | Siemens",
-   "final": "https://www.siemens.com/en-us/training/eda/badging-certification/"
+  "https://education.bentley.com/": {
+   "result": "blocked",
+   "status": 403
   },
   "https://education.github.com/experiences/foundations_certificate": {
    "result": "ok",
@@ -176,28 +206,8 @@
    "final": ""
   },
   "https://events.cadence.com/CadenceLIVESV27": {
-   "result": "ok",
-   "status": 200,
-   "title": "CadenceLIVE Silicon Valley - CadenceLIVE Silicon Valley 2027",
-   "final": "https://events.cadence.com/event/CadenceLIVESV27"
-  },
-  "https://events.sw.siemens.com/en-US/": {
-   "result": "ok",
-   "status": 200,
-   "title": "Fairs and events | Siemens",
-   "final": "https://www.siemens.com/en-us/events/"
-  },
-  "https://events.sw.siemens.com/en-US/realizelive/americas/": {
-   "result": "ok",
-   "status": 200,
-   "title": "Realize LIVE Americas 2027 | June 7-9, 2027 | Siemens",
-   "final": "https://www.siemens.com/en-us/events/realize-live/americas/"
-  },
-  "https://events.sw.siemens.com/en-US/u2uconference/north-america/": {
-   "result": "ok",
-   "status": 200,
-   "title": "User2User North America | Siemens",
-   "final": "https://www.siemens.com/en-us/events/u2u-conference/north-america/"
+   "result": "blocked",
+   "status": 403
   },
   "https://gameoff.github.com": {
    "result": "ok",
@@ -224,6 +234,12 @@
    "status": 200,
    "title": "Neo4j Certifications | GraphAcademy",
    "final": "https://graphacademy.neo4j.com/certifications"
+  },
+  "https://hackutd.co": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackUTD",
+   "final": ""
   },
   "https://huggingface.co/learn/agents-course/unit0/introduction": {
    "result": "ok",
@@ -279,10 +295,22 @@
    "result": "blocked",
    "status": "The read operation timed out"
   },
+  "https://intern.nasa.gov/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NASA Internship Programs - NASA",
+   "final": "https://www.nasa.gov/learning-resources/internship-programs/"
+  },
   "https://kicon.kicad.org/na2027/": {
    "result": "ok",
    "status": 200,
    "title": "KiCon North America 2027",
+   "final": ""
+  },
+  "https://learn.cockroachlabs.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Cockroach University | Home",
    "final": ""
   },
   "https://learn.getdbt.com/courses/dbt-fundamentals": {
@@ -452,7 +480,7 @@
   "https://rascal.nianet.org": {
    "result": "ok",
    "status": 200,
-   "title": "RASC-AL",
+   "title": "",
    "final": ""
   },
   "https://riscv.org/": {
@@ -467,17 +495,11 @@
    "title": "Trainer to the Pros — How Simpson Strong-Tie Educates the Industry -",
    "final": ""
   },
-  "https://skillsbuild.org/college-students/course-catalog/artificial-intelligence-fundamentals": {
+  "https://skillsbuild.org/learning-catalog/university-catalog": {
    "result": "ok",
    "status": 200,
    "title": "IBM SkillsBuild Learning Catalog | Free AI, Cybersecurity, Data & Technology Courses",
-   "final": "https://skillsbuild.org/learning-catalog/university-catalog"
-  },
-  "https://skillsbuild.org/college-students/course-catalog/cybersecurity-fundamentals": {
-   "result": "ok",
-   "status": 200,
-   "title": "IBM SkillsBuild Learning Catalog | Free AI, Cybersecurity, Data & Technology Courses",
-   "final": "https://skillsbuild.org/learning-catalog/university-catalog"
+   "final": ""
   },
   "https://soreno.ai/articles/deloitte-consulting-national-undergraduate-case-competition": {
    "result": "ok",
@@ -489,6 +511,12 @@
    "result": "ok",
    "status": 200,
    "title": "Home | Google Summer of Code",
+   "final": ""
+  },
+  "https://swe.org/apply-for-a-swe-scholarship/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Apply for a SWE Scholarship - Society of Women Engineers",
    "final": ""
   },
   "https://techtrain.microchip.com/mu": {
@@ -531,21 +559,9 @@
    "title": "Unbound Conference 2027: Built to Deliver | Bluebeam",
    "final": ""
   },
-  "https://university.cockroachlabs.com/": {
-   "result": "ok",
-   "status": 200,
-   "title": "Cockroach University | Home",
-   "final": "https://learn.cockroachlabs.com/"
-  },
-  "https://university.enphaseenergy.com/": {
+  "https://university.enphaseenergy.com/local/pages/?id=9": {
    "result": "blocked",
    "status": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c"
-  },
-  "https://university.redis.io/learningpath/14q8m6gilfwltm": {
-   "result": "ok",
-   "status": 200,
-   "title": "Flockjay",
-   "final": ""
   },
   "https://urc.marssociety.org": {
    "result": "ok",
@@ -554,15 +570,19 @@
    "final": ""
   },
   "https://vtol.org": {
-   "result": "ok",
-   "status": 200,
-   "title": "VFS - Welcome!",
-   "final": ""
+   "result": "blocked",
+   "status": "timed out"
   },
   "https://www.3dexperienceworld.com/": {
    "result": "ok",
    "status": 200,
    "title": "3DEXPERIENCE World",
+   "final": ""
+  },
+  "https://www.acec.org/research-institute/scholarships/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Scholarships - ACEC",
    "final": ""
   },
   "https://www.agi.com/events": {
@@ -580,6 +600,10 @@
    "status": 403
   },
   "https://www.aiaa.org/dbf": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/": {
    "result": "blocked",
    "status": 403
   },
@@ -609,10 +633,22 @@
    "title": "Additive Manufacturing Users Group",
    "final": ""
   },
+  "https://www.anthropic.com/careers": {
+   "result": "ok",
+   "status": 200,
+   "title": "Careers \\ Anthropic",
+   "final": ""
+  },
   "https://www.apexexpo.org/": {
    "result": "ok",
    "status": 200,
    "title": "Homepage | APEX EXPO 2027",
+   "final": ""
+  },
+  "https://www.asc67.org/competition.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "ASC Regions 6 & 7 Student Competition",
    "final": ""
   },
   "https://www.autodesk.com/autodesk-university/": {
@@ -637,10 +673,28 @@
    "title": "Transform Your Business @ the Largest Automation Trade Show | Automate 2027",
    "final": ""
   },
+  "https://www.awwa.org/water-equation/awwa-scholarship-program/": {
+   "result": "ok",
+   "status": 200,
+   "title": "AWWA Scholarship Program - American Water Works Association",
+   "final": ""
+  },
   "https://www.bmes.org/2026/student-design-competition": {
    "result": "ok",
    "status": 200,
    "title": "Medtronic/BMES Student Design Competition 2026",
+   "final": ""
+  },
+  "https://www.breakthroughtech.org/programs/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Programs | Break Through Tech",
+   "final": ""
+  },
+  "https://www.brookeowensfellowship.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Brooke Owens Fellowship",
    "final": ""
   },
   "https://www.cadence.com/en_US/home/training/digital-badges.html": {
@@ -653,6 +707,18 @@
    "title": "Search Jobs and Careers at Capital One",
    "final": ""
   },
+  "https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "Technicians For The World: Learn The Basics Of Mechanics For Free | Cat | Caterpillar United States",
+   "final": ""
+  },
+  "https://www.centralstate.edu/semiconductors/Intel": {
+   "result": "ok",
+   "status": 200,
+   "title": "Intel Semiconductor Education Program at CSU (ISEP-CSU) | Central State University",
+   "final": ""
+  },
   "https://www.ciscolive.com/global.html": {
    "result": "ok",
    "status": 200,
@@ -660,6 +726,14 @@
    "final": ""
   },
   "https://www.citadel.com/careers/programs-and-events/datathons/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.citadel.com/careers/programs-and-events/discover-citadel/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/": {
    "result": "blocked",
    "status": 403
   },
@@ -707,17 +781,17 @@
    "title": "Home — Data + AI Summit 2027 | Databricks",
    "final": ""
   },
-  "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals": {
+  "https://www.databricks.com/resources/learn/training/databricks-fundamentals": {
    "result": "ok",
    "status": 200,
    "title": "",
    "final": ""
   },
-  "https://www.databricks.com/resources/learn/training/lakehouse-fundamentals": {
+  "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals": {
    "result": "ok",
    "status": 200,
    "title": "",
-   "final": "https://www.databricks.com/resources/learn/training/databricks-fundamentals"
+   "final": ""
   },
   "https://www.datadoghq.com/blog/datadog-learning-paths/": {
    "result": "ok",
@@ -731,10 +805,22 @@
    "title": "Dell Technologies World 2027 | May 24-27 | Dell USA",
    "final": ""
   },
+  "https://www.deshaw.com/careers/fellowships": {
+   "result": "ok",
+   "status": 200,
+   "title": "How To Join – The D. E. Shaw Group",
+   "final": "https://www.deshaw.com/careers"
+  },
   "https://www.designcon.com/": {
    "result": "ok",
    "status": 200,
    "title": "DesignCon 2027 | February 2–4 | Santa Clara, CA | Premier Engineering & Design Conference",
+   "final": ""
+  },
+  "https://www.distributech.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "DTECH®: The leading T&D Event",
    "final": ""
   },
   "https://www.dynatrace.com/perform/pricing-travel/": {
@@ -779,13 +865,21 @@
    "title": "AEC Events, Conferences and Webinars",
    "final": ""
   },
-  "https://www.facebook.com/codingcompetitions/hacker-cup": {
-   "result": "blocked",
-   "status": 400
+  "https://www.fpl.com/community/education-funding.html": {
+   "result": "ok",
+   "status": 200,
+   "title": "FPL | Community | Education Funding Opportunities",
+   "final": ""
+  },
+  "https://www.goldmansachs.com/careers/students/programs-and-internships": {
+   "result": "ok",
+   "status": 200,
+   "title": "Programs and Internships | Goldman Sachs",
+   "final": ""
   },
   "https://www.grundfos.com/solutions/learn/ecademy": {
    "result": "blocked",
-   "status": "The read operation timed out"
+   "status": 403
   },
   "https://www.hackerrank.com/skills-verification/problem_solving_basic": {
    "result": "ok",
@@ -821,10 +915,22 @@
    "result": "blocked",
    "status": "The read operation timed out"
   },
+  "https://www.iie.org/programs/medtronicsparkscholarship/scholarship/": {
+   "result": "ok",
+   "status": 200,
+   "title": "About this Scholarship | IIE",
+   "final": ""
+  },
   "https://www.illumina.com/services/training.html": {
    "result": "ok",
    "status": 200,
    "title": "NGS & Microarray Training | Hands-on or online Illumina training",
+   "final": ""
+  },
+  "https://www.jamesdysonaward.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "International design competition | James Dyson Award",
    "final": ""
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/": {
@@ -863,9 +969,33 @@
    "title": "Checking your browser - reCAPTCHA",
    "final": ""
   },
+  "https://www.loreal.com/en/brandstorm/": {
+   "result": "ok",
+   "status": 200,
+   "title": "L'Oréal Brandstorm : Our Youth Innovation Competition",
+   "final": ""
+  },
   "https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html": {
    "result": "blocked",
    "status": 403
+  },
+  "https://www.matsprogram.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "MATS Research",
+   "final": ""
+  },
+  "https://www.mdmmidwest.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "MD&M Midwest 2026 | Advanced & Critical Manufacturing Expo",
+   "final": ""
+  },
+  "https://www.mdmwest.com": {
+   "result": "ok",
+   "status": 200,
+   "title": "MD&M West | Leading Medical Device and Manufacturing Event",
+   "final": ""
   },
   "https://www.microsoft.com/en-us/startups/imaginecup2027": {
    "result": "blocked",
@@ -913,10 +1043,28 @@
    "title": "Free Python Course by Cisco: No Prior Experience Necessary!",
    "final": ""
   },
+  "https://www.noaa.gov/office-education/epp-msi/undergraduate-scholarship/prospective": {
+   "result": "ok",
+   "status": 200,
+   "title": "Prospective EPP undergraduate scholars | National Oceanic and Atmospheric Administration",
+   "final": ""
+  },
+  "https://www.noaa.gov/office-education/hollings-scholarship/prospective": {
+   "result": "ok",
+   "status": 200,
+   "title": "Prospective scholars | National Oceanic and Atmospheric Administration",
+   "final": ""
+  },
   "https://www.nvidia.com/en-gb/training/online/": {
    "result": "ok",
    "status": 200,
    "title": "Deep Learning Online Courses | NVIDIA",
+   "final": ""
+  },
+  "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
+   "result": "ok",
+   "status": 200,
+   "title": "University Recruiting and Early-Talent Programs | NVIDIA Career",
    "final": ""
   },
   "https://www.nvidia.com/gtc/": {
@@ -929,6 +1077,20 @@
    "result": "ok",
    "status": 200,
    "title": "Oracle AI World 2027",
+   "final": ""
+  },
+  "https://www.ornl.gov/internships/undergraduates/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.pg-ceochallenge.com/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.pgsfellowship.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Patti Grace Smith Fellowship",
    "final": ""
   },
   "https://www.pmi.org/kickoff": {
@@ -963,24 +1125,54 @@
    "title": "SAP Sapphire & ASUG Annual Conference Orlando subscription page",
    "final": ""
   },
+  "https://www.scholarships.com/scholarships/emerson-discrete-automation-scholarship": {
+   "result": "ok",
+   "status": 200,
+   "title": "Emerson Discrete Automation Scholarship - Scholarships.com",
+   "final": ""
+  },
+  "https://www.scholarships.com/scholarships/sae-smartmobility-evolution-scholarship": {
+   "result": "ok",
+   "status": 200,
+   "title": "SAE SmartMobility Evolution Scholarship - Scholarships.com",
+   "final": ""
+  },
   "https://www.se.com/us/en/about-us/university/": {
    "result": "blocked",
    "status": 403
   },
-  "https://www.servicenow.com/community/training-and-certifications/any-free-certifications-or-free-certification-vouchers-available/m-p/3580980": {
+  "https://www.shellecomarathon.com/programme.html": {
    "result": "blocked",
    "status": 403
-  },
-  "https://www.shellecomarathon.com/programme.html": {
-   "result": "ok",
-   "status": 200,
-   "title": "2027 Programme | Shell Eco-marathon",
-   "final": ""
   },
   "https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy": {
    "result": "ok",
    "status": 200,
    "title": "Siemens Healthineers Academy – Siemens Healthineers",
+   "final": ""
+  },
+  "https://www.siemens.com/en-us/events/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Fairs and events | Siemens",
+   "final": ""
+  },
+  "https://www.siemens.com/en-us/events/realize-live/americas/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Realize LIVE Americas 2027 | June 7-9, 2027 | Siemens",
+   "final": ""
+  },
+  "https://www.siemens.com/en-us/events/u2u-conference/north-america/": {
+   "result": "ok",
+   "status": 200,
+   "title": "User2User North America | Siemens",
+   "final": ""
+  },
+  "https://www.siemens.com/en-us/training/eda/badging-certification/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Badging and Certification | Siemens",
    "final": ""
   },
   "https://www.skills.google/course_templates/536": {
@@ -1014,8 +1206,10 @@
    "final": ""
   },
   "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html": {
-   "result": "blocked",
-   "status": "The read operation timed out"
+   "result": "ok",
+   "status": 200,
+   "title": "STM32 Online Training - STMicroelectronics",
+   "final": ""
   },
   "https://www.synopsys.com/community/snug/snug-silicon-valley.html": {
    "result": "ok",
@@ -1147,6 +1341,12 @@
    "result": "ok",
    "status": 200,
    "title": "VMware Explore | Las Vegas | May 10 – 13, 2027",
+   "final": ""
+  },
+  "https://www.weftec.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "WEFTEC 2027 - WEFTEC",
    "final": ""
   },
   "https://www.worldquant.com/iqc/": {

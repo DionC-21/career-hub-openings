@@ -8,7 +8,7 @@ Openings is how many postings from that company are in this repository now. A bl
 
 ## Certificates and badges
 
-115 from 70 companies and groups.
+113 from 68 companies and groups.
 
 | Company | Openings | Name | Cost | Majors | Note |
 | --- | --- | --- | --- | --- | --- |
@@ -35,9 +35,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Bentley Systems |  | [Bentley Education software courses](https://education.bentley.com/) | Free for students | Civil, Environmental | MicroStation, OpenRoads and STAAD, with certificates. The site hides its page from checks, so confirm the details there |
 | Bentley Systems |  | [STAAD.Pro Recognized Future Professional badge](https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro) | Free | Civil | Needs 80% on the assessment |
 | BlueDot Impact |  | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) | Free | Computer science, Computer | Application rounds through March 2027; certificate not confirmed |
-| Break Through Tech (Cornell Tech) |  | [AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Free | All | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | Cadence | 6 | [Digital badges for online courses](https://www.cadence.com/en_US/home/training/digital-badges.html) | Free badge exams; courses come through a university or company account | Electrical, Computer | Analog, digital and verification tracks |
-| Caterpillar | 1 | [Technicians for the World](https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html) | Free | Mechanical, Industrial | Self-paced online courses on equipment systems: engines, hydraulics and electrical. The site hides its page from checks, so confirm the details there |
 | CBRE | 4 | [Project Management job simulation](https://www.theforage.com/simulations/cbre/project-management-x2vz) | Free, 1-2 hours | Civil, Industrial | Building project management |
 | Cisco | 62 | [C++ Essentials 1](https://www.netacad.com/courses/c-plus-plus-essentials-1) | Free | Computer science, Computer, Electrical | Completion badge |
 | Cisco | 62 | [Ethical Hacker](https://www.netacad.com/courses/ethical-hacker) | Free | Computer science, Computer | Longer, hands-on security course |

@@ -1,1 +1,219 @@
-{"updated":"2026-12-29","major":"Biomedical engineering","conferences":[{"name":"BMES Cellular and Molecular Bioengineering Conference 2027","org":"BMES","start":"2027-01-03","end":"2027-01-07","location":"San Diego, CA","url":"https://www.bmes.org/events","note":"Smaller research meeting on cell and molecular bioengineering","kind":"society","region":"US","topic":"BMES","source":"checked by hand","deadline":"","deadline_label":""},{"name":"MD&M West 2027","org":"Medical device industry","url":"https://www.mdmwest.com","start":"2027-02-09","end":"2027-02-11","location":"Anaheim, CA","region":"US","kind":"society","topic":"Medical device industry","note":"Medical design and manufacturing show with about 1,500 exhibitors. Check the site","source":"company","deadline":"","deadline_label":""},{"name":"3DEXPERIENCE World 2027","org":"Dassault Systemes","url":"https://www.3dexperienceworld.com/","start":"2027-02-14","end":"2027-02-17","location":"Nashville, TN","region":"US","kind":"society","topic":"Dassault Systemes","note":"SOLIDWORKS user conference. Paid; ask about student rates","source":"company","deadline":"","deadline_label":""},{"name":"Emerging Researchers National (ERN) Conference in STEM","org":"AAAS and NSF","start":"2027-03-04","end":"2027-03-06","location":"Atlanta, GA","url":"https://emerging-researchers.org/","note":"For undergraduates and graduate students. Registration was extended to January 8, 2027","checked":"2026-12-27","kind":"society","region":"US","topic":"AAAS and NSF","source":"checked by hand","deadline":"","deadline_label":""},{"name":"AMUG Conference 2027","org":"Additive manufacturing industry","url":"https://www.amug.com/","start":"2027-03-14","end":"2027-03-18","location":"Atlantic City, NJ","region":"US","kind":"society","topic":"Additive manufacturing industry","note":"3D printing users. Paid","source":"company","deadline":"","deadline_label":""},{"name":"NSBE Annual Convention 2027","org":"National Society of Black Engineers","start":"2027-03-31","end":"2027-04-04","location":"Boston, MA","url":"https://convention.nsbe.org/home-copy/","note":"Career fair with 16,000+ attendees; open to every engineering major","kind":"society","region":"US","topic":"National Society of Black Engineers","source":"checked by hand","deadline":"","deadline_label":""},{"name":"National Conference on Undergraduate Research (NCUR) 2027","org":"Council on Undergraduate Research","start":"2027-04-12","end":"2027-04-14","location":"Grand Rapids, MI","url":"https://www.cur.org/events-services/ncur/","note":"Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027","checked":"2026-12-27","kind":"society","region":"US","topic":"Council on Undergraduate Research","source":"checked by hand","deadline":"","deadline_label":""},{"name":"DeviceTalks Boston 2027","org":"Medical device industry","url":"https://boston.devicetalks.com","start":"2027-06-02","end":"2027-06-03","location":"Boston, MA","region":"US","kind":"society","topic":"Medical device industry","note":"Medical device engineering talks. Paid","source":"company","deadline":"","deadline_label":""},{"name":"COMSOL Conference Boston 2027","org":"COMSOL","url":"https://www.comsol.com/conference/boston","start":"2027-10-04","end":"2027-10-06","location":"Boston, MA","region":"US","kind":"society","topic":"COMSOL","note":"Multiphysics simulation. Paid; ask about student rates","source":"company","deadline":"","deadline_label":""},{"name":"BMES Annual Meeting 2027","org":"BMES","start":"2027-10-06","end":"2027-10-09","location":"Columbus, OH","url":"https://www.bmes.org/events","note":"The main biomedical engineering meeting of the year","kind":"society","region":"US","topic":"BMES","source":"checked by hand","deadline":"","deadline_label":""},{"name":"SHPE National Convention 2027","org":"Society of Hispanic Professional Engineers","start":"2027-10-06","end":"2027-10-09","location":"Houston, TX","url":"https://shpe.org/2027","note":"Career fair; some listing sites show a different city and week, the dates here are from shpe.org","kind":"society","region":"US","topic":"Society of Hispanic Professional Engineers","source":"checked by hand","deadline":"","deadline_label":""},{"name":"AISES National Conference 2027","org":"AISES","start":"2027-10-14","end":"2027-10-16","location":"Aurora, CO","url":"https://aises.org/events/2027-national-conference/","note":"STEM careers and education for Indigenous peoples","checked":"2026-12-27","kind":"society","region":"US","topic":"AISES","source":"checked by hand","deadline":"","deadline_label":""},{"name":"MD&M Midwest 2027","org":"Medical device industry","url":"https://www.mdmmidwest.com","start":"2027-10-26","end":"2027-10-28","location":"Minneapolis, MN","region":"US","kind":"society","topic":"Medical device industry","note":"Medical design and manufacturing show. Check the site","source":"company","deadline":"","deadline_label":""},{"name":"SWE WE27","org":"Society of Women Engineers","start":"2027-11-04","end":"2027-11-06","location":"Denver, CO","url":"https://mediakit.swe.org/events/","note":"Large career fair; open to every engineering major","kind":"society","region":"US","topic":"Society of Women Engineers","source":"checked by hand","deadline":"","deadline_label":""}],"seminars":[{"name":"COMSOL webinars","org":"COMSOL","url":"https://www.comsol.com/events/webinars","when":"See the page","note":"Live and on demand, by physics area","checked":"2026-12-28"},{"name":"Live and on-demand webinars","org":"Agilent","url":"https://www.agilent.com/en/training-events","when":"See the page","note":"Lab methods and instruments","checked":"2026-12-28"},{"name":"Siemens Healthineers Academy","org":"Siemens Healthineers","url":"https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy","when":"See the page","note":"Webinars and courses on imaging and diagnostics","checked":"2026-12-28"}],"competitions":[{"company":"Medtronic and BMES","type":"hackathon","name":"Student Design Competition","url":"https://www.bmes.org/2026/student-design-competition","cost":"Free to submit","free":true,"majors":["biomedical"],"note":"The 2026 deadline was June 23; the 2027 page was not up yet","checked_how":"opened","checked":"2026-12-28"},{"company":"Johns Hopkins with medtech judges","type":"hackathon","name":"Healthcare Design Competition 2027","url":"https://cbid.bme.jhu.edu/news-events/design-competition/","cost":"Check the site","free":false,"majors":["biomedical","mechanical","electrical","computer","compsci"],"note":"Past judges came from Medtronic and J&J","checked_how":"read","checked":"2026-12-28"},{"company":"L'Oréal","type":"hackathon","name":"L'Oréal Brandstorm 2027","url":"https://www.loreal.com/en/brandstorm/","cost":"Free","free":true,"majors":["chemical","industrial","biomedical"],"note":"Teams of three, ages 18 to 30, invent a product or service using science and technology. Registration is open","sector":"Chemical, materials and consumer goods","checked":"2026-12-29","checked_how":"listed"},{"company":"Dyson","type":"hackathon","name":"James Dyson Award","url":"https://www.jamesdysonaward.org/","cost":"Free","free":true,"majors":["mechanical","electrical","industrial","biomedical","aerospace","computer"],"note":"Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15","sector":"Wearables and consumer hardware","checked":"2026-12-29","checked_how":"listed"}]}
+{
+ "updated": "2026-12-29",
+ "major": "Biomedical engineering",
+ "conferences": [
+  {
+   "name": "BMES Cellular and Molecular Bioengineering Conference 2027",
+   "org": "BMES",
+   "start": "2027-01-03",
+   "end": "2027-01-07",
+   "location": "San Diego, CA",
+   "url": "https://www.bmes.org/events",
+   "note": "Smaller research meeting on cell and molecular bioengineering",
+   "kind": "society",
+   "region": "US",
+   "topic": "BMES",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "3DEXPERIENCE World 2027",
+   "org": "Dassault Systemes",
+   "url": "https://www.3dexperienceworld.com/",
+   "start": "2027-02-14",
+   "end": "2027-02-17",
+   "location": "Nashville, TN",
+   "region": "US",
+   "kind": "society",
+   "topic": "Dassault Systemes",
+   "note": "SOLIDWORKS user conference. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "Emerging Researchers National (ERN) Conference in STEM",
+   "org": "AAAS and NSF",
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "location": "Atlanta, GA",
+   "url": "https://emerging-researchers.org/",
+   "note": "For undergraduates and graduate students. Registration was extended to January 8, 2027",
+   "checked": "2026-12-27",
+   "kind": "society",
+   "region": "US",
+   "topic": "AAAS and NSF",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "AMUG Conference 2027",
+   "org": "Additive manufacturing industry",
+   "url": "https://www.amug.com/",
+   "start": "2027-03-14",
+   "end": "2027-03-18",
+   "location": "Atlantic City, NJ",
+   "region": "US",
+   "kind": "society",
+   "topic": "Additive manufacturing industry",
+   "note": "3D printing users. Paid",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "National Conference on Undergraduate Research (NCUR) 2027",
+   "org": "Council on Undergraduate Research",
+   "start": "2027-04-12",
+   "end": "2027-04-14",
+   "location": "Grand Rapids, MI",
+   "url": "https://www.cur.org/events-services/ncur/",
+   "note": "Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027",
+   "checked": "2026-12-27",
+   "kind": "society",
+   "region": "US",
+   "topic": "Council on Undergraduate Research",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "COMSOL Conference Boston 2027",
+   "org": "COMSOL",
+   "url": "https://www.comsol.com/conference/boston",
+   "start": "2027-10-04",
+   "end": "2027-10-06",
+   "location": "Boston, MA",
+   "region": "US",
+   "kind": "society",
+   "topic": "COMSOL",
+   "note": "Multiphysics simulation. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "BMES Annual Meeting 2027",
+   "org": "BMES",
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "location": "Columbus, OH",
+   "url": "https://www.bmes.org/events",
+   "note": "The main biomedical engineering meeting of the year",
+   "kind": "society",
+   "region": "US",
+   "topic": "BMES",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "SHPE National Convention 2027",
+   "org": "Society of Hispanic Professional Engineers",
+   "start": "2027-10-06",
+   "end": "2027-10-09",
+   "location": "Houston, TX",
+   "url": "https://shpe.org/2027",
+   "note": "Career fair; some listing sites show a different city and week, the dates here are from shpe.org",
+   "kind": "society",
+   "region": "US",
+   "topic": "Society of Hispanic Professional Engineers",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "AISES National Conference 2027",
+   "org": "AISES",
+   "start": "2027-10-14",
+   "end": "2027-10-16",
+   "location": "Aurora, CO",
+   "url": "https://aises.org/events/2027-national-conference/",
+   "note": "STEM careers and education for Indigenous peoples",
+   "checked": "2026-12-27",
+   "kind": "society",
+   "region": "US",
+   "topic": "AISES",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "SWE WE27",
+   "org": "Society of Women Engineers",
+   "start": "2027-11-04",
+   "end": "2027-11-06",
+   "location": "Denver, CO",
+   "url": "https://mediakit.swe.org/events/",
+   "note": "Large career fair; open to every engineering major",
+   "kind": "society",
+   "region": "US",
+   "topic": "Society of Women Engineers",
+   "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  }
+ ],
+ "seminars": [
+  {
+   "name": "COMSOL webinars",
+   "org": "COMSOL",
+   "url": "https://www.comsol.com/events/webinars",
+   "when": "See the page",
+   "note": "Live and on demand, by physics area",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Live and on-demand webinars",
+   "org": "Agilent",
+   "url": "https://www.agilent.com/en/training-events",
+   "when": "See the page",
+   "note": "Lab methods and instruments",
+   "checked": "2026-12-28"
+  },
+  {
+   "name": "Siemens Healthineers Academy",
+   "org": "Siemens Healthineers",
+   "url": "https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy",
+   "when": "See the page",
+   "note": "Webinars and courses on imaging and diagnostics",
+   "checked": "2026-12-28"
+  }
+ ],
+ "competitions": [
+  {
+   "company": "Medtronic and BMES",
+   "type": "hackathon",
+   "name": "Student Design Competition",
+   "url": "https://www.bmes.org/2026/student-design-competition",
+   "cost": "Free to submit",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "The 2026 deadline was June 23; the 2027 page was not up yet",
+   "checked_how": "opened",
+   "checked": "2026-12-28"
+  },
+  {
+   "company": "Johns Hopkins with medtech judges",
+   "type": "hackathon",
+   "name": "Healthcare Design Competition 2027",
+   "url": "https://cbid.bme.jhu.edu/news-events/design-competition/",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "Past judges came from Medtronic and J&J",
+   "checked_how": "read",
+   "checked": "2026-12-28"
+  }
+ ]
+}

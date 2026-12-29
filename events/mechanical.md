@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/mechanical/README.md) · [Certificates and courses](../learning/mechanical/README.md)
 
-35 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
+33 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-29.
 
 ## Society, career and company conferences
 
@@ -11,7 +11,6 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
 | [AIAA SciTech Forum 2027](https://scitech.aiaa.org/about/future-scitech-dates/) | Jan 11–15, 2027 | Orlando, FL | AIAA | The largest aerospace research event of the year; ask AIAA about student rates |
-| [MD&M West 2027](https://www.mdmwest.com) | Feb 9–11, 2027 | Anaheim, CA | Medical device industry | Medical design and manufacturing show with about 1,500 exhibitors. Check the site |
 | [3DEXPERIENCE World 2027](https://www.3dexperienceworld.com/) | Feb 14–17, 2027 | Nashville, TN | Dassault Systemes | SOLIDWORKS user conference. Paid; ask about student rates |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [AMUG Conference 2027](https://www.amug.com/) | Mar 14–18, 2027 | Atlantic City, NJ | Additive manufacturing industry | 3D printing users. Paid |
@@ -40,7 +39,6 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | [COMSOL Conference Boston 2027](https://www.comsol.com/conference/boston) | Oct 4–6, 2027 | Boston, MA | COMSOL | Multiphysics simulation. Paid; ask about student rates |
 | [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
 | [AISES National Conference 2027](https://aises.org/events/2027-national-conference/) | Oct 14–16, 2027 | Aurora, CO | AISES | STEM careers and education for Indigenous peoples |
-| [MD&M Midwest 2027](https://www.mdmmidwest.com) | Oct 26–28, 2027 | Minneapolis, MN | Medical device industry | Medical design and manufacturing show. Check the site |
 | [ASME IMECE 2027](https://event.asme.org/IMECE) | Oct 31 – Nov 4, 2027 | Orlando, FL | ASME | Poster and presentation abstracts are due June 29, 2027 |
 | [SWE WE27](https://mediakit.swe.org/events/) | Nov 4–6, 2027 | Denver, CO | Society of Women Engineers | Large career fair; open to every engineering major |
 | [Automation Fair 2027](https://www.rockwellautomation.com/en-us/events/automation-fair.html) | Nov 8–11, 2027 | Chicago, IL | Rockwell Automation | Industrial automation. Check the site |
