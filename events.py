@@ -33,6 +33,7 @@ import subprocess
 import sys
 
 import programs
+import years
 
 HERE = pathlib.Path(__file__).parent
 CACHE = HERE / "cache" / "events"
@@ -434,7 +435,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="reuse cache/events, do not touch the network")
     a = ap.parse_args()
-    today = dt.date.today().isoformat()
+    today = years.today().isoformat()
     stats = {}
     hacks = hackathons(a.offline, today, stats)
     confs = conferences(a.offline, today, stats)

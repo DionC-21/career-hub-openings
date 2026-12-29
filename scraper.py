@@ -203,16 +203,49 @@ def seen_at(commit_time, posted):
 
 
 # -------------------------------------------------------- GitHub sources ---
+# The lists carry a year in their names. When a new season's list appears under the next year, it is read as well,
+# so nothing here has to be edited in January. A list that was only renamed answers with the same newest commit and is read once.
 SIMPLIFY = {
-    "simplify-intern":  "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
-    "simplify-newgrad": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+    "simplify-intern":  "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "simplify-newgrad": "https://github.com/SimplifyJobs/New-Grad-Positions",
 }
+YEAR = re.compile(r"20\d\d")
+
+def head_of(url):
+    """The newest commit of a public repository, or None when there is no such repository."""
+    r = subprocess.run(["git", "ls-remote", url, "HEAD"], capture_output=True, text=True, timeout=60,
+                       env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+    return r.stdout.split()[0] if r.returncode == 0 and r.stdout else None
+
+def editions(lists, today, head=head_of):
+    """The lists plus any newer year of them: {name: url}. Looks up to the year after next, which is how far ahead they are named."""
+    out = {}
+    for name, url in lists.items():
+        out[name] = url
+        m = YEAR.search(url)
+        if not m:
+            continue
+        seen = {head(url)}
+        for year in range(int(m.group()) + 1, today.year + 3):
+            newer = YEAR.sub(str(year), url, count=1)
+            commit = head(newer)
+            if commit and commit not in seen:
+                seen.add(commit)
+                out[f"{name}-{year}"] = newer
+    return out
 
 def src_simplify(stats):
-    for name, url in SIMPLIFY.items():
+    for name, page in editions(SIMPLIFY, dt.date.today()).items():
+        url = page.replace("github.com", "raw.githubusercontent.com") + "/dev/.github/scripts/listings.json"
         f = CACHE / (name + ".json")
         if not f.exists() or time.time() - f.stat().st_mtime > 3600:
-            f.write_bytes(http(url, timeout=120))
+            try:
+                f.write_bytes(http(url, timeout=120))
+            except Exception as e:                       # one list being down must not stop the others
+                print(f"  {name}: {e}", file=sys.stderr)
+                stats[name] = "unavailable"
+                if not f.exists():
+                    continue
         data = json.loads(f.read_text())
         stats[name] = len(data)
         for x in data:
@@ -236,10 +269,15 @@ def git(repo, *args):
 def src_jobright(stats, since):
     """The README shows only the newest ~100 rows, so read every commit since
     `since`. One `git log -p` per repo: added lines are new postings."""
-    for name, url in JOBRIGHT.items():
+    for name, url in editions(JOBRIGHT, dt.date.today()).items():
         repo = CACHE / name
         if not repo.exists():
-            subprocess.run(["git", "clone", "-q", "--single-branch", f"--shallow-since={since}", url, str(repo)], check=True)
+            try:
+                subprocess.run(["git", "clone", "-q", "--single-branch", f"--shallow-since={since}", url, str(repo)], check=True)
+            except subprocess.CalledProcessError:        # for example a new list with nothing in it yet
+                print(f"  {name}: could not clone", file=sys.stderr)
+                stats[name] = "unavailable"
+                continue
         else:
             subprocess.run(["git", "-C", str(repo), "pull", "-q", f"--shallow-since={since}"], check=False)
         # streamed: the full history diff is hundreds of MB

@@ -8,6 +8,8 @@ import json
 import pathlib
 import re
 
+import years
+
 HERE = pathlib.Path(__file__).parent
 PAGE = "Careers page"
 
@@ -37,7 +39,7 @@ def add(index, shards, companies, today):
 
 
 def main():
-    today = dt.date.today().isoformat()
+    today = years.today().isoformat()
     companies = json.loads((HERE / "company_pages.json").read_text())["companies"]
     f = HERE / "data" / "companies.json"
     data = json.loads(f.read_text())
