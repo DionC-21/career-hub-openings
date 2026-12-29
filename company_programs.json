@@ -650,7 +650,9 @@
    ],
    "note": "Short learning badges",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "NI Learning",
+   "level": "Beginner"
   },
   {
    "company": "Siemens EDA",
@@ -725,7 +727,9 @@
    ],
    "note": "Course material only; no certificate stated",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "STM32 Education",
+   "level": "Beginner"
   },
   {
    "company": "Nordic Semiconductor",
@@ -1748,7 +1752,9 @@
    ],
    "note": "CSWA and CSWP",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam"
   },
   {
    "company": "BlueDot Impact",
@@ -5352,6 +5358,863 @@
    "catalog": true,
    "checked": "2026-12-29",
    "checked_how": "opened"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 1: STK Certification",
+   "url": "https://help.agi.com/stk/Content/training/Certification.htm",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Test on orbit and mission modeling in the free version of STK. Ansys also lists a $250 version for STK Pro, so confirm the price when you register",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Beginner",
+   "length": "4-6 hours",
+   "certificate": "Certificate and pin",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 2: STK Master Integration Certification",
+   "url": "https://innovationspace.ansys.com/?p=48133",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Building and automating an STK scenario with Python. Needs Level 1 first",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Intermediate",
+   "length": "6+ hours",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 1: ODTK Certification",
+   "url": "https://innovationspace.ansys.com/product/level-1-odtk-certification/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Orbit determination basics: scenarios, reports and videos in ODTK",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Beginner",
+   "length": "4-6 hours",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA - Academic: CAD Design Associate",
+   "url": "https://www.solidworks.com/certifications/solidworks-cad-design-academic",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "length": "3 hours",
+   "certificate": "Certificate with ID employers can verify",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-S: Simulation Associate",
+   "url": "https://www.solidworks.com/sw/education/cad-certification-student-program.htm",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Stress analysis basics in SOLIDWORKS Simulation",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-AM: Additive Manufacturing Associate",
+   "url": "https://www.solidworks.com/certifications/additive-manufacturing-cswa-additive-manufacturing",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Basic knowledge of the 3D printing market, materials and design rules",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWP - Academic: CAD Design Professional",
+   "url": "https://www.solidworks.com/certifications/taking-certified-solidworks-associate-cswp-academic-exam",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Advanced part and assembly modeling in three segments. You must hold the CSWA for 30 days first",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-E: Electrical Design Associate",
+   "url": "https://www.solidworks.com/certifications/electrical-cswa-electrical",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Schematics and electrical design basics in SOLIDWORKS Electrical",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "PTC (Onshape)",
+   "type": "certificate",
+   "name": "Onshape Learning Center: CAD Basics pathway",
+   "url": "https://www.onshape.com/en/education/student-resources",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Onshape Learning Center",
+   "level": "Beginner",
+   "certificate": "Certificate of completion",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "PTC (Onshape)",
+   "type": "certificate",
+   "name": "Certified Onshape Associate exam",
+   "url": "https://www.onshape.com/en/blog/onshape-certified-associate-cad-exam",
+   "cost": "$50 exam",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Timed test on part modeling, assemblies, drawings and collaboration. A free practice exam is in the Learning Center",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Onshape Learning Center",
+   "level": "Exam",
+   "length": "3 hours",
+   "certificate": "Certificate and digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Autodesk Certified Associate in CAD for Mechanical Design",
+   "url": "https://www.autodesk.com/certification/all-certifications/cad-mechanical-design-associate",
+   "cost": "$200 exam",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Proctored exam on parametric design, drawings and direct modeling in Fusion. A free prep course comes with it",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Autodesk Learn",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Autodesk certification",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Design for Manufacturing with Fusion: certification prep",
+   "url": "https://www.autodesk.com/certification/learn/course/fusion360-design-for-manufacturing-cert-prep/6T5V2JIOMyyzjYeqdRFwVU",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Prep course for the Autodesk Certified Professional exam in design for manufacturing. The exam itself is paid",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Autodesk Learn",
+   "level": "Advanced",
+   "length": "5-15 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "AutoCAD for Design and Drafting: certification prep",
+   "url": "https://www.autodesk.com/certification/learn/course/autocad-design-drafting-cert-prep/2oqqxc8O1EHIfKRbJvW1Ae",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "mechanical",
+    "environmental"
+   ],
+   "note": "Prep course with practice tests for the Autodesk Certified Professional exam in AutoCAD. The exam itself is paid",
+   "sector": "Civil, construction and environmental",
+   "academy": "Autodesk Learn",
+   "level": "Intermediate",
+   "length": "5-15 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Engineer",
+   "url": "https://support.procore.com/certification/courses",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "How an engineer on a project answers RFIs, reviews submittals and tracks documents in Procore",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Project Manager (Core Tools)",
+   "url": "https://www.procore.com/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "The core Procore tools a project manager at a general contractor uses",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "length": "1-2 hours",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Superintendent",
+   "url": "https://learn.procore.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "Field tools for running a job site: daily logs, punch lists, inspections and schedules",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "length": "3.5 hours",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "OpenRoads Designer Recognized Future Professional badge",
+   "url": "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-openroads-designer.1",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "For enrolled students who finish the guided learning paths and pass an assessment in road design software",
+   "sector": "Civil, construction and environmental",
+   "academy": "Bentley Education",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "Bentley student software courses",
+   "url": "https://www.bentley.com/education/edu-learn",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "More than 50 courses on MicroStation, OpenRoads, STAAD and iTwin, most at the fundamental level, with free student software",
+   "sector": "Civil, construction and environmental",
+   "academy": "Bentley Education",
+   "level": "Beginner",
+   "certificate": "Certificate of completion",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Esri",
+   "type": "certificate",
+   "name": "Esri MOOCs",
+   "url": "https://www.esri.com/training/mooc",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "Mapping and spatial analysis courses on set dates, with free ArcGIS software while the course is open. Finish before it closes to get the certificate",
+   "sector": "Civil, construction and environmental",
+   "academy": "Esri Academy",
+   "level": "Beginner",
+   "length": "4 to 6 weeks, 2-3 hours a week",
+   "certificate": "Certificate of completion",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "IS-100.c: Introduction to the Incident Command System",
+   "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "How emergency response is organized. Often asked of people who work on public infrastructure. Needs a free FEMA student ID for the exam",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Beginner",
+   "length": "2 hours",
+   "certificate": "Certificate of achievement",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "FEMA Professional Development Series",
+   "url": "https://training.fema.gov/programs/independent-study/pds.aspx",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "Seven independent study courses on the basics of emergency management",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Intermediate",
+   "length": "7 courses",
+   "certificate": "Series certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "FEMA Independent Study course list",
+   "url": "https://training.fema.gov/is/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "About 200 self-paced courses, each with a final exam, on hazards, mitigation and disaster response",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Beginner",
+   "certificate": "Certificate of achievement",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "EPA",
+   "type": "certificate",
+   "name": "Watershed Academy Web Training Certificate",
+   "url": "https://www.epa.gov/watershedacademy",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "Self-paced modules on watershed management, water quality and the Clean Water Act",
+   "sector": "Public agencies and utilities",
+   "academy": "EPA Watershed Academy",
+   "level": "Beginner",
+   "length": "15 modules",
+   "certificate": "Training certificate",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FDA",
+   "type": "certificate",
+   "name": "CDRH Learn: how FDA regulates medical devices",
+   "url": "https://www.fda.gov/cdrhlearn",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework",
+   "sector": "Medical devices",
+   "academy": "FDA CDRH Learn",
+   "level": "Beginner",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: An Introduction to Process Safety",
+   "url": "https://www.aiche.org/ili/academy/courses/ela950/sacher-introduction-process-safety",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "What process safety is and how it differs from workplace safety",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: Identifying and Minimizing Process Safety Hazards",
+   "url": "https://www.aiche.org/ili/academy/courses/ela952/sacher-identifying-minimizing-process-safety-hazards",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Hazards, what sets off an accident, and a case study",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: An Introduction to Managing Process Safety Hazards",
+   "url": "https://www.aiche.org/academy/courses/ela953/sacher-certificate-program-introduction-managing-process-safety-hazards",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Safeguards and how safety systems are used in a plant",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: Process Safety Lessons Taught from Experience",
+   "url": "https://www.aiche.org/ili/academy/courses/ela908/sacher-process-safety-lessons-taught-experience",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Lessons from past incidents in chemical plants",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Intermediate",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AspenTech",
+   "type": "certificate",
+   "name": "Aspen Plus and Aspen HYSYS User Certification",
+   "url": "https://www.aspentech.com/en/knowledge/aspen-user-certification-program",
+   "cost": "Price on the page",
+   "free": false,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Online exam on building process models. AspenTech posts free promo codes at times; check before you pay",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AspenTech University",
+   "level": "Exam",
+   "certificate": "Certificate and digital badge",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Environment badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-environment",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Finding your way around LabVIEW, running a VI and testing connected hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Programming Fundamentals badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-programming-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Simple VIs with loops, arrays and SubVIs",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Syntax badge",
+   "url": "https://credly.com/org/ni/badge/labview-syntax",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Reading LabVIEW code and predicting how it runs",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Diagnostics badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-diagnostics",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Running and troubleshooting LabVIEW applications. Earned from a set of other badges",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Intermediate",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "STMicroelectronics",
+   "type": "certificate",
+   "name": "STM32Cube basics MOOC with hands-on exercises",
+   "url": "https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "First microcontroller project with STM32Cube tools. Needs an STM32 Discovery board. No certificate confirmed",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "STM32 Education",
+   "level": "Beginner",
+   "length": "8 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "STMicroelectronics",
+   "type": "certificate",
+   "name": "FreeRTOS on STM32 MOOC",
+   "url": "https://www.st.com/content/st_com/en/support/learning/stm32-moocs.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Tasks, queues and timing with a real-time operating system on STM32. No certificate confirmed",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "STM32 Education",
+   "level": "Intermediate",
+   "length": "10 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Schneider Electric",
+   "type": "certificate",
+   "name": "Data Center Certified Associate (DCCA) courses",
+   "url": "https://www.se.com/ww/en/about-us/university/",
+   "cost": "Free courses, exam price on the page",
+   "free": true,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "environmental",
+    "computer"
+   ],
+   "note": "Power, cooling, racks and physical security for data centers, leading to the DCCA exam",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Schneider Electric University",
+   "level": "Intermediate",
+   "certificate": "DCCA certification",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "e-Series Core Track e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Programming a collaborative robot in a simulator: tools, safety settings and a first application",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Beginner",
+   "length": "14 short modules",
+   "certificate": "Certificate",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "e-Series Pro Track e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/e-series-pro-track/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Program flow, feature coordinates and force control",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Intermediate",
+   "length": "3 modules",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "Risk Assessment e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/risk-assessment-e-learning",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "How to assess and reduce the risks in a robot application",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Intermediate",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SAP",
+   "type": "certificate",
+   "name": "SAP Learning Hub, student edition",
+   "url": "https://learning.sap.com/jumpstart-your-career-as-a-student",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "compsci"
+   ],
+   "note": "Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SAP Learning",
+   "level": "Beginner",
+   "certificate": "SAP certification",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FAA",
+   "type": "certificate",
+   "name": "Part 107 Remote Pilot Certificate",
+   "url": "https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate",
+   "cost": "About $175 test fee",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "civil",
+    "environmental"
+   ],
+   "note": "The license for flying drones for work, such as survey, inspection or research flights. A knowledge test at a testing center",
+   "sector": "Public agencies and utilities",
+   "academy": "FAA",
+   "level": "Exam",
+   "certificate": "FAA remote pilot certificate",
+   "checked_how": "read",
+   "checked": "2026-12-29"
   }
  ]
 }
