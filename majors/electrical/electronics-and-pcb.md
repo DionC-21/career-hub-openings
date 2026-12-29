@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-773 postings from the last 90 days, newest first. Updated 2026-12-28.
+774 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
 | **Murata Americas** | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
 | **Spectral AI** | Hardware Engineering Intern | Dallas, TX | Internship | 2026-12-28 10:38 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |

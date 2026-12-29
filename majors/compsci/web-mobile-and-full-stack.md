@@ -2,11 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-987 postings from the last 90 days, newest first. Updated 2026-12-28.
+991 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **United Airlines** | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-28 6:05 PM | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
+| **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | Entry-level job | 2026-12-28 8:46 PM | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
+| **Infosys** | Java Developer | Hartford, CT | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597) |
+| ↳ | Java Fullstack Developer | Richardson, TX | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) |
+| ↳ | Java Developer | Richardson, TX | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401) |
+| **United Airlines** | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-28 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b) |
+| ↳ | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-28 6:05 PM | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | **Verkada** | Backend Engineer - Intercom | San Mateo, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a837241a73c892d4c6af) |
 | **Motorola Solutions** | Android Software Engineer | Plantation, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b11cceb3e3468f6f3dbb4d9) |
 | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |
@@ -19,7 +24,6 @@
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b30f12ca1c613142a3b4d44) |
 | **ByteDance** | Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b1aa6a033da2cbc90ec20ca) |
 | ↳ | Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~4:32 AM | [Apply](https://jobright.ai/jobs/info/6b30cf4d241a73c892d45e38) |
-| **United Airlines** | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b) |
 | **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8) |
 | **Citi** | Digital Android Software Engineer | Irving, TX | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b1308ae593d8542eff53811) |
 | **Rhoback** | Associate Frontend Developer, UI/UX | Charlottesville, VA | Entry-level job | 2026-12-26 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031) |

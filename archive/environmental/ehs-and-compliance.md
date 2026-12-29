@@ -501,8 +501,8 @@
 | **Amazon** | EHS Specialist | Arlington Heights, Illinois, USA | Entry-level job | 2026-07-21 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6a0f82aa9f654b3359ce67a5) |
 | ↳ | EHS Specialist | Chandler, AZ | Entry-level job | 2026-07-21 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6a5546a84119652ff38648b7) |
 | **Lockheed Martin** | Environmental Health &amp; Safety Engineer | New York, New York | Entry-level job | 2026-07-21 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6a533773d007ee02d95faac2) |
-| **Amazon** | EHS Specialist | San Jose, California, USA | Entry-level job | 2026-07-20 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a35de15f6b55d12c7921655) |
-| ↳ | EHS Specialist | Taunton, Massachusetts, USA | Entry-level job | 2026-07-20 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a307770093df201d07b1985) |
+| **Amazon** | EHS Specialist | Taunton, Massachusetts, USA | Entry-level job | 2026-07-20 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a307770093df201d07b1985) |
+| ↳ | EHS Specialist | San Jose, California, USA | Entry-level job | 2026-07-20 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a35de15f6b55d12c7921655) |
 | **Risk 1 Consulting** | Project Intern - Entry Level EHS Analyst | Jacksonville, FL | Internship | 2026-07-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a5e7993f3674a0545d293c2) |
 | **N.C. Department of Information Technology** | Environmental Specialist I | Iredell County, NC | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ef0d0f3674a0545d2b532) |
 | **Android Industries** | EHS Intern | Auburn Hills, Michigan | Internship | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ee368f29acc1a11749cd3) |
@@ -514,9 +514,9 @@
 | **Spartan X** | Field Permitting Specialist - Pittsburgh | Pittsburgh, PA | Entry-level job | 2026-07-17 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6a5923a8856af468ab001fd4) |
 | **Crusoe** | Environmental Specialist | Denver, CO - US | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a21a4e5c00e701fe836fa2a) |
 | **BSI** | Industrial Hygienist | Seattle, WA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/69cc165d891d7b11cfcaa4c4) |
-| **Amazon** | EHS Specialist | Spartanburg, South Carolina, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a468d3b3dbab558e29a78d3) |
-| ↳ | EHS Specialist | West Jefferson, Ohio, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a29a858d3ec8317fe13f95a) |
+| **Amazon** | EHS Specialist | West Jefferson, Ohio, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a29a858d3ec8317fe13f95a) |
 | ↳ | EHS Specialist | Memphis, Tennessee, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/69fe7b6452e2b44f558b1e9e) |
+| ↳ | EHS Specialist | Spartanburg, South Carolina, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a468d3b3dbab558e29a78d3) |
 | ↳ | EHS Specialist | Desert Hot Springs, California, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a2c4b1ea1d15e3c552fb0bc) |
 | ↳ | EHS Specialist | Plainfield, Indiana, USA | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a51bdc1bf63b66c7997bd92) |
 | ↳ | EHS Specialist | Fort Worth, TX | Entry-level job | 2026-07-17 | [Apply](https://jobright.ai/jobs/info/6a550eae268af95237be8eeb) |
@@ -534,15 +534,15 @@
 | ↳ | EHS Specialist | Roseville, California, USA | Entry-level job | 2026-07-15 ~1:23 PM | [Apply](https://jobright.ai/jobs/info/6a3edbcfd261407de9804c5c) |
 | ↳ | EHS Specialist | Suffolk, VA | Entry-level job | 2026-07-15 ~1:23 PM | [Apply](https://jobright.ai/jobs/info/6a524eb6e726ec56126a2785) |
 | ↳ | EHS Specialist | Canton, Mississippi | Entry-level job | 2026-07-15 ~1:23 PM | [Apply](https://jobright.ai/jobs/info/6a567baff7517b519ad55f0c) |
-| ↳ | EHS Specialist | Tualatin, Oregon, USA | Entry-level job | 2026-07-14 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a427a516c326942b4e82f57) |
 | ↳ | EHS Specialist | Brooklyn, New York, USA | Entry-level job | 2026-07-14 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a443e8a0153061b8b3dfd5e) |
+| ↳ | EHS Specialist | Tualatin, Oregon, USA | Entry-level job | 2026-07-14 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a427a516c326942b4e82f57) |
 | ↳ | EHS Specialist | Manteca, CA | Entry-level job | 2026-07-14 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a52f6c18576ec69c014e1a7) |
-| ↳ | EHS Specialist | Greenfield, Indiana, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a42d0e16a9c2774b3fa7687) |
-| ↳ | EHS Specialist | Balch Springs, Texas, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a303fa3afabbe533fb89fe3) |
 | ↳ | EHS Specialist | Spanaway, Washington, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a062c006c07461fe171d050) |
-| ↳ | EHS Specialist | Little Rock, Arkansas, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a3acbc706a4fd4b1fabee21) |
-| ↳ | EHS Specialist | Crest Hill, Illinois, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a29c4691de59e0682a815cc) |
 | ↳ | EHS Specialist | Patterson, California, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a3d52a14d047136e0932f6f) |
+| ↳ | EHS Specialist | Little Rock, Arkansas, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a3acbc706a4fd4b1fabee21) |
+| ↳ | EHS Specialist | Greenfield, Indiana, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a42d0e16a9c2774b3fa7687) |
+| ↳ | EHS Specialist | Crest Hill, Illinois, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a29c4691de59e0682a815cc) |
+| ↳ | EHS Specialist | Balch Springs, Texas, USA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a303fa3afabbe533fb89fe3) |
 | ↳ | EHS Specialist | Desert Hot Springs, CA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a2c4b1ea1d15e3c552fb0bc) |
 | ↳ | EHS Specialist | Redlands, CA | Entry-level job | 2026-07-13 ~11:15 AM | [Apply](https://jobright.ai/jobs/info/6a5368438a74e077472f84aa) |
 | **Village of Oak Park** | Environmental Health Intern | Oak Park, IL 60302 | Internship | 2026-07-13 | [Apply](https://jobright.ai/jobs/info/6a55cd9c14f1040fa611c124) |
@@ -552,17 +552,17 @@
 | **N.C. Department of Information Technology** | Environmental Specialist I | Buncombe County, NC | Entry-level job | 2026-07-12 | [Apply](https://jobright.ai/jobs/info/6a5464a8d007ee02d95fe9eb) |
 | **Amazon** | EHS Specialist | Iowa City, Iowa, USA | Entry-level job | 2026-07-11 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6a440612b156014e414bb20a) |
 | ↳ | EHS Specialist | Rossford, OH | Entry-level job | 2026-07-11 | [Apply](https://jobright.ai/jobs/info/6a185718c2a87d6cd3def594) |
+| ↳ | EHS Specialist | Airway Heights, Washington, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a2dd4bec260bb1b8ae19696) |
 | ↳ | EHS Specialist | Spokane, Washington, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a42ecb4a5e15b106837ab41) |
 | ↳ | EHS Specialist | Perrysburg, Ohio, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a0b55d60411d7417a1af8f6) |
 | ↳ | EHS Specialist | Nashville, Tennessee, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a3edc8a882f121f56a3bada) |
 | ↳ | EHS Specialist | Valencia, California, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a3edbf24d047136e0937e9f) |
-| ↳ | EHS Specialist | Airway Heights, Washington, USA | Entry-level job | 2026-07-10 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a2dd4bec260bb1b8ae19696) |
 | **N.C. Department of Information Technology** | Environmental Specialist I (Temporary - New Hanover) | Wilmington, NC | Entry-level job | 2026-07-10 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6a509eced5d2a327b664c50d) |
 | **U.S. Pacific Fleet** | INDUSTRIAL HYGIENIST/ CHEMICAL ENGINEER (INTERDISCIPLINARY) | Bremerton, WA | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51d8298d7d3e6cf1cc3b63) |
 | **Amcor** | EHS Year Round Intern - Injection Molding | RPSNA Evansville (EVV) IN of America | Internship | 2026-07-09 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a3ab154797099171917b183) |
 | **Amazon** | EHS Specialist | Providence, Rhode Island, USA | Entry-level job | 2026-07-09 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/69dd1f605356a60f40fec8db) |
-| ↳ | EHS Specialist | Greensboro, North Carolina, USA | Entry-level job | 2026-07-09 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/6a0cc32122d0d34036c97dc1) |
 | ↳ | EHS Specialist | Hebron, Kentucky, USA | Entry-level job | 2026-07-09 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/6a0d50040411d7417a1c124a) |
+| ↳ | EHS Specialist | Greensboro, North Carolina, USA | Entry-level job | 2026-07-09 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/6a0cc32122d0d34036c97dc1) |
 | ↳ | EHS Specialist | Tukwila, Washington, USA | Entry-level job | 2026-07-09 ~12:54 PM | [Apply](https://jobright.ai/jobs/info/6a1ffd68c00e701fe8366f2c) |
 | **N.C. Department of Information Technology** | Environmental Specialist I (Temporary - New Hanover) | New Hanover County, NC of America | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a509eced5d2a327b664c50d) |
 | **Advanced Sterilization Products** | Environmental Compliance Specialist | Everett, WA | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a57f3093330ca6f993c24ea) |

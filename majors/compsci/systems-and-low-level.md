@@ -2,11 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-731 postings from the last 90 days, newest first. Updated 2026-12-28.
+732 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Divert** | Asset Performance Engineer | United States | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b20871ae336e7f922a2d8da) |
 | **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5) |
+| ↳ | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
+| ↳ | Embedded Software Engineer - Wireless | Redmond, WA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001002002) |
 | **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
 | **Doosan** | Embedded Software Engineer Intern | Bismarck, ND; Fargo, ND | Internship | 2026-12-28 2:45 PM | [Apply](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) |
 | **Leonardo DRS** | Embedded Software Engineer Intern | Goleta, CA | Internship | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
@@ -95,7 +98,6 @@
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-21 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
 | **Bobcat Company** | Embedded Software Engineer Student Experience - Summer 2027 Job Details / Doosan Corp | Bismarck, ND | Internship | 2026-12-21 ~6:15 AM | [Apply](https://jobright.ai/jobs/info/6af46807cd7be4db20d851e7) |
 | **Twenty-Six Defense** | Embedded Software Engineer Intern | Roanoke, VA | Internship | 2026-12-21 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
-| **NVIDIA** | System Software Engineer New Grad | United States | Entry-level job | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
 | **Microchip Technology** | Graduate Embedded Software Engineer | Cambridge, UK | Entry-level job | 2026-12-21 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26) |
 | **Littelfuse** | Firmware Engineer | Highland | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29d5698c05d77f41274ba9) |
 | **Baxter International** | Embedded Software Intern - R&D | Raleigh, NC | Internship | 2026-12-21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
@@ -249,7 +251,6 @@
 | **Leonardo DRS** | Embedded Software Engineer Intern | Bridgeton, MO | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b0e955f9494bbeafd9ac71e) |
 | ↳ | Embedded Software Engineer Intern Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afd3066f1e9f80d47c33772) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start | San Jose, CA | Research | 2026-12-08 ~10:08 AM | [Apply](https://jobright.ai/jobs/info/6b17fafe75229156218a0587) |
-| **Scout AI** | Embedded Software Engineer Intern | Sunnyvale, CA | Internship | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) |
 | **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
 | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-07 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, IL | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172bb50e5f00f17d06bebf) |

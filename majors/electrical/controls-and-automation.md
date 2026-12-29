@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nestlé** | Electrical & Automation Engineer | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6ad63301950ef68d51837066) |
+| ↳ | Electrical & Automation Engineer Job Details / Nestle Operational Services Worldwide SA | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6afd696ac287c018be3aab80) |
+| **Applied Engineering, Inc.** | Electrical Controls Engineer | Antigo, WI | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a568aa1e9b77f668bd64199) |
+| **Precision Castpart** | Intern, Automation Engineering | Phoenix, AZ | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32e29b241a73c892d4db8a) |
 | **Solar Turbines** | Entry Level Controls Design Engineer | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e727253dbcd7bb02c3bb) |
 | **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d40f253dbcd7bb02bd53) |
 | **Precision Castparts** | Intern, Automation Engineering | Phoenix, AZ | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dbff241a73c892d4d93c) |
@@ -279,8 +283,6 @@
 | **Fluor Corporation** | Designer I - Control Systems Job Details / Fluor Careers | Houston, TX | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b094779a58d22a4055284ae) |
 | **DMC Engineering** | Automation Engineer Intern (UW Seattle Summer 2027) | Seattle, WA | Internship | 2026-12-14 ~5:25 PM | [Apply](https://jobright.ai/jobs/info/6b2051180f54700d3388e75b) |
 | **Kafene** | Revenue Operations Automation Engineer | United States | Entry-level job | 2026-12-14 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b204b33999440b862fdb9b8) |
-| **Nestlé** | Electrical & Automation Engineer | Jonesboro, AR | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad63301950ef68d51837066) |
-| ↳ | Electrical & Automation Engineer Job Details / Nestle Operational Services Worldwide SA | Jonesboro, AR | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6afd696ac287c018be3aab80) |
 | **Decagon** | Internal Tools and Automation Engineer | San Francisco; New York City; Remote; United States | Entry-level job | 2026-12-14 3:13 PM | [Apply](https://jobs.ashbyhq.com/decagon/c319f356-1671-4655-b7c1-cbef66a3d9d0) |
 | **Dematic** | Controls Engineering Intern/Co-Op | Henrietta, NY | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b1b3776cff1146cbfb4aa8b) |
 | **Bosch Building Technologies North America** | Intern - BAS/PLC | Las Vegas, NV | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203180999440b862fdb186) |
@@ -535,7 +537,6 @@
 | **Shamrock Foods Company** | Summer 2027 - Automation Engineering Intern | Phoenix, AZ | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b0f4250f9455b0083ac05cd) |
 | **PPL Corporation** | Summer 2027 (Hybrid) - AI Governance & Automation Intern | Louisville, KY | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b0f3bb9adb1c9c7ace6b669) |
 | **Uni-Systems Engineering** | Junior Electrical/Controls Engineer | Minneapolis, MN | Entry-level job | 2026-12-01 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b0f413e3537ca63765f5c1f) |
-| **Applied Engineering, Inc.** | Electrical Controls Engineer | Antigo, WI | Entry-level job | 2026-12-01 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6a568aa1e9b77f668bd64199) |
 | **Tetra Tech** | Controls Engineer I (Bothell, WA) | Bothell, WA | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6afe3fdb0324c008a17e5cc5) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Asc - Early Career | Littleton, CO | Entry-level job | 2026-12-01 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b0e30669239b387cae186fd) |
 | **Worley** | Instrumentation and Controls Undergraduate Intern | Monrovia, CA | Internship | 2026-12-01 ~4:30 PM | [Apply](https://jobright.ai/jobs/info/6b0dde7c4ecd54c2a7ecba33) |
@@ -951,7 +952,6 @@
 | **Vexra Engineering** | Data & Control Systems Engineer Intern | Long Beach, CA | Internship | 2026-10-24 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6adcc4f30a4cc7090f9782c0) |
 | **Cleveland-Cliffs** | Process Control Engineering Intern | New Carlisle, Indiana | Internship | 2026-10-24 ~11:28 AM | [Apply](https://jobright.ai/jobs/info/6aa379b8cb2e99857c270539) |
 | **Worley** | Undergraduate Instrumentation Engineer | Reading, PA | Internship | 2026-10-24 ~8:02 AM | [Apply](https://jobright.ai/jobs/info/6abed06cd9621c5b28391bbe) |
-| **Fortinet** | AI Automation Engineer | Sunnyvale, CA | Entry-level job | 2026-10-23 9:34 PM | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771) |
 | **Black & Veatch** | Instrument & Controls Intern - APG Job Details / Black & Veatch Family of Companies | Overland Park, KS | Internship | 2026-10-23 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6adbccb2389e06bb41ad4513) |
 | ↳ | Instrument & Controls Intern - Water Job Details / Black & Veatch Family of Companies | Cary, NC | Internship | 2026-10-23 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6adbccae5dc7953215a34ed3) |
 | ↳ | Instrument & Controls Intern - Water (Kanas City) Job Details / Black & Veatch Family of Companies | Overland Park, KS | Internship | 2026-10-23 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6adbcc615dc7953215a34e90) |

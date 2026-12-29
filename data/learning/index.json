@@ -3,62 +3,62 @@
  "certificates_checked": "2026-12-26",
  "majors": {
   "aerospace": {
-   "certificates": 16,
-   "free_certificates": 8,
+   "certificates": 31,
+   "free_certificates": 22,
    "courses": 109,
    "courses_with_certificate": 4
   },
   "biomedical": {
-   "certificates": 10,
-   "free_certificates": 5,
+   "certificates": 27,
+   "free_certificates": 21,
    "courses": 123,
    "courses_with_certificate": 4
   },
   "chemical": {
-   "certificates": 9,
-   "free_certificates": 5,
+   "certificates": 16,
+   "free_certificates": 12,
    "courses": 45,
    "courses_with_certificate": 4
   },
   "civil": {
-   "certificates": 15,
-   "free_certificates": 6,
+   "certificates": 28,
+   "free_certificates": 19,
    "courses": 7,
    "courses_with_certificate": 4
   },
   "compsci": {
-   "certificates": 27,
-   "free_certificates": 15,
+   "certificates": 90,
+   "free_certificates": 76,
    "courses": 1775,
    "courses_with_certificate": 134
   },
   "computer": {
-   "certificates": 15,
-   "free_certificates": 7,
+   "certificates": 85,
+   "free_certificates": 75,
    "courses": 315,
    "courses_with_certificate": 15
   },
   "electrical": {
-   "certificates": 15,
-   "free_certificates": 8,
+   "certificates": 51,
+   "free_certificates": 42,
    "courses": 116,
    "courses_with_certificate": 10
   },
   "environmental": {
-   "certificates": 9,
-   "free_certificates": 2,
+   "certificates": 17,
+   "free_certificates": 10,
    "courses": 7,
    "courses_with_certificate": 4
   },
   "industrial": {
-   "certificates": 13,
-   "free_certificates": 6,
+   "certificates": 39,
+   "free_certificates": 31,
    "courses": 48,
    "courses_with_certificate": 16
   },
   "mechanical": {
-   "certificates": 16,
-   "free_certificates": 8,
+   "certificates": 40,
+   "free_certificates": 31,
    "courses": 123,
    "courses_with_certificate": 6
   }

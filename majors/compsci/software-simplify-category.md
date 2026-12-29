@@ -2,12 +2,26 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-780 postings from the last 90 days, newest first. Updated 2026-12-28.
+799 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Progress Rail** | Intern 3 - Student Support | Southlake, TX | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
+| **Infosys** | Technology Consultant 1 - Multiple Teams | San Jose, CA | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2254963) |
+| ↳ | Healthcare Tech Consultant | Tempe, AZ | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574) |
+| **BAE Systems** | Technical Intern 3 | Fort Wayne, IN | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) |
+| ↳ | Technical Intern 3 | Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) |
+| ↳ | Technical Intern 4 | Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) |
+| ↳ | Technical 3 Intern | United States | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) |
+| ↳ | Technical Intern 3 | Durham, NC | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) |
+| **General Atomics** | Undergraduate Intern - Technical | Tyngsborough, MA | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) |
+| ↳ | Undergraduate Intern - Technical | Charlottesville, VA | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
+| ↳ | Undergraduate Intern - Technical | United States | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) |
+| **BAE Systems** | Technical Intern 3 | Westminster, CO; Boulder, CO | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264) |
+| **Archer Daniels Midland** | Power BI & Database Management Intern | Decatur, IL | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) |
+| **Bitdeer** | Research Engineer Model Efficiency Intern | Austin, TX; Singapore | Research | 2026-12-28 8:36 PM | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
 | **Boston Children's Hospital** | Research Data Quality Intern - College COACH Program | Boston, MA | Research | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765) |
 | ↳ | Innovation Intern - COACH College Program | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
 | ↳ | Clinical Informatics Intern | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
@@ -32,6 +46,12 @@ The title of these roles does not name the field, so read the posting before you
 | **ICM** | Commercial Analyst Intern | Colwich, KS | Internship | 2026-12-28 10:08 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) |
 | **Ball** | Sustainability Engineer Intern | Westminster, CO | Internship | 2026-12-28 5:54 AM | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | **Trellix** | Undergraduate Intern - Technical | Aylesbury, UK | Internship | 2026-12-28 | [Apply](https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038190) |
+| **S&P Global** | Upstream Intern - Impact | Houston, TX; Washington, DC; Gurugram, Haryana, India; Spain; United Kingdom; Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Internship | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1) |
+| ↳ | Etss Intern - Impact | London, UK; Houston, TX; Washington, DC; Gurugram, Haryana, India; Spain; Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Internship | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569) |
+| ↳ | Fcrs Intern - Impact | Houston, TX | Internship | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553) |
+| ↳ | Summer Intern - Gpcs, Impact | Washington, DC | Internship | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1) |
+| ↳ | IMPACT Graduate | Washington, DC | Entry-level job | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/IMPACT-Graduate---GPCS---DC_333540-1) |
+| ↳ | IMPACT Graduate New Grad | Houston, TX | Entry-level job | 2026-12-28 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2) |
 | **Milwaukee Bucks** | Research and Insights Intern | Milwaukee, WI | Research | 2026-12-27 7:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
 | **NIKSUN** | Junior Engineer - Products, Python | Princeton, NJ | Entry-level job | 2026-12-27 6:52 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1) |
 | **Seminole Electric Cooperative** | Load Forecasting Co-op | Tampa, FL | Internship | 2026-12-27 6:36 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1) |
@@ -398,7 +418,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Keysight Technologies** | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA | Internship | 2026-11-30 4:47 PM | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
 | **PatientPoint** | Data Governance Engineer Intern | Cincinnati, OH | Internship | 2026-11-30 4:12 PM | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
 | **Waymo** | Intern - Multiple Teams | Mountain View, CA | Internship | 2026-11-30 1:04 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) |
-| **SPLC** | Development Intern - Systems & Data Integrity | Atlanta, GA; Montgomery, AL | Internship | 2026-11-30 12:59 PM | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
 | **Anduril** | Business Systems Engineer Intern | Costa Mesa, CA | Internship | 2026-11-30 12:54 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
 | **University Corporation for Atmospheric Research** | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Research | 2026-11-30 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | **Menarini Group** | Associate Insights Analyst - US Medical Affairs | Bridgewater, NJ | Entry-level job | 2026-11-30 | [Apply](https://menarini.wd103.myworkdayjobs.com/Menarini_Global_Careers/job/Remote-Field-Medical---Bridgewater-New-Jersey-USA/Associate--Insights-Analyst--US-Medical-Affairs_JR100134) |

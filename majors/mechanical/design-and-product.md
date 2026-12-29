@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics Aeronautical Systems** | Mechanical Design Engineer | Poway, CA | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b207983e8907145b65b7197) |
+| **NOABRANDS** | Junior Engineer/CAD Drafter | Somerset, NJ | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b05a4a32cb8a4d8561c55da) |
 | **Solar Turbines** | Entry Level Controls Design Engineer | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e727253dbcd7bb02c3bb) |
 | **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d433a1c613142a3bc489) |
 | ↳ | Internship, Mechanical Design Engineer, Terafab (Summer 2027) | Hawthorne, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d3ff4eb7c84abddb2c65) |
@@ -309,7 +311,6 @@
 | **SoLa Impact** | Mechanical Design Engineer | Los Angeles, CA | Entry-level job | 2026-12-16 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6aea53ea897466e69e31e0cb) |
 | **Redwire** | Packaging Design Engineer | San Luis Obispo, CA | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22c5a5d650a1260a426d17) |
 | **Navistar Inc** | Entry-Level Product Engineer, Product Compliance | Lisle, IL | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ce73665b591caac3c8ff) |
-| **NOABRANDS** | Junior Engineer/CAD Drafter | Somerset, NJ | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b181a4f37079c74d558a1dd) |
 | **International** | Entry-Level Product Engineer, Product Compliance | Lisle, IL | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22d0a193b485be54341220) |
 | **Evergy** | Protection and Control Design Engineer - Evergy Metro | Kansas City, Missouri | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ceaf1088b4cc18e43aa2) |
 | **Avante** | Applied AI Product Engineer | Seattle, WA | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22cf2d1088b4cc18e43af2) |
@@ -1505,4 +1506,3 @@
 | **InstaLILY AI** | Design Engineer | New York, NY | Entry-level job | 2026-10-18 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a2fb3c1093df201d07ae412) |
 | **Wabash** | Design Engineer Intern - Summer 2027 | New Lisbon, WI | Internship | 2026-10-18 ~8:25 AM | [Apply](https://jobright.ai/jobs/info/6aa8475a2ed333b4ea5ce687) |
 | **Diodes Incorporated** | Design Engineer (New College Graduate), 5195 | Milpitas, CA | Entry-level job | 2026-10-17 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ad41f1825289a0b3bf5c5b9) |
-| **Lockheed Martin** | Mechanical Design Engineer - Level 2 | Grand Prairie, TX | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ad262e783ada13a9da0586b) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Mechanical Design Engineer - Level 2 | Grand Prairie, TX | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ad262e783ada13a9da0586b) |
 | **KPFF Consulting Engineers** | Early Career Design Engineer (0-3 years experience) | New York, NY | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a6130c711edf44d7915f557) |
 | **Micron Technology** | Intern - Memory Design Engineer, HBM | Richardson, TX | Internship | 2026-10-17 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6ac30bfed9621c5b2839c335) |
 | **Lightmatter** | Silicon Packaging Engineer - Intern & New Grad | Mountain View, CA | Internship | 2026-10-17 ~12:12 PM | [Apply](https://jobright.ai/jobs/info/6ab6ceec81e327c4bf2014a3) |
@@ -1500,16 +1501,15 @@
 | **SharkNinja** | Fall 2026: Product Design Engineering Co-op, Shark (July/August to December) | Needham, MA | Internship | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a476c8a8204a812e98cbab3) |
 | **Cervélo** | Design Engineer | Aliso Viejo, CA, US | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a4705388204a812e98cad21) |
 | ↳ | Design Engineer | Aliso Viejo, CA of America | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a4705388204a812e98cad21) |
-| **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems Job Details / PACCAR | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a3296a07f3fdd180d4c27af) |
-| ↳ | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a2a1f580c4972328e7e6e2e) |
-| **KLA** | Mechanical Design Engineer (E) | Ann Arbor, MI, US | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a10f1a283d71442898293b4) |
-| **EVAPCO, Inc.** | Product Development Engineer | Taneytown, MD | Entry-level job | 2026-07-02 ~11:03 PM | [Apply](https://jobright.ai/jobs/info/6a3067a9524fd5657fe10c0a) |
-| **Dayton-Phoenix Group, Inc.** | Product Engineering Co-op/Intern - 1st Shift | Dayton Phoenix Group, 1619 Kuntz Rd, Dayton, Ohio of America | Internship | 2026-07-02 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6a45645048d2f00f2a86d6fe) |
 | **Quaise Energy** | Jr. Mechanical CAD Designer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466f9b8204a812e98c8530) |
 | **Moog Inc.** | Associate Product Engineer | Buffalo, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4626473dbab558e29a4a32) |
 | **LG Electronics North America** | Product Development Engineer I | Alpharetta, GA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29ad370c4972328e7e50fc) |
-| **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c1f3d3ec8317fe1402f4) |
-| **Flexaseal Engineered Seals and Systems, LLC** | Mechanical Design Engineer | Houston, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46e140c2d11a6a46670e17) |
+| **Kenworth Truck Co.** | Associate Mechanical Design Engineer - Air Systems Job Details / PACCAR | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3296a07f3fdd180d4c27af) |
+| ↳ | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2a1f580c4972328e7e6e2e) |
+| ↳ | Associate Mechanical Design Engineer - Air Systems | Kirkland, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c1f3d3ec8317fe1402f4) |
+| **KLA** | Mechanical Design Engineer (E) | Ann Arbor, MI, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a10f1a283d71442898293b4) |
+| **EVAPCO, Inc.** | Product Development Engineer | Taneytown, MD | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3067a9524fd5657fe10c0a) |
 | **ENTRUST Solutions Group** | Entry Level Design Engineer - Gas Utilities | Milford, Ohio | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b944f64ba41dcb52298) |
 | ↳ | Design Engineer I - New Grads Welcome! (May 2026) | Linthicum Heights, Maryland | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4677fe0dd56c76cc2f9801) |
+| **Dayton-Phoenix Group, Inc.** | Product Engineering Co-op/Intern - 1st Shift | Dayton Phoenix Group, 1619 Kuntz Rd, Dayton, Ohio of America | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45645048d2f00f2a86d6fe) |
 | **Andgar Food Processing Equipment** | Design Engineer | Ferndale, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bb7d971cd25b06f8ff6c) |

@@ -612,22 +612,22 @@
 | **JBS USA** | BEEF IMPORTS DEMAND PLANNER ANALYST | Greeley, CO | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a29c96dc07d4b6ae1c42ddc) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Burlington, NJ | Burlington, NJ | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f800b9f654b3359ce6552) |
 | ↳ | Traffic/Transportation Intern -Fort Washington, PA | Fort Washington, PA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a1a62259111f771d1a0c38c) |
-| **Leidos** | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
+| **Leidos** | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
+| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
+| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
 | ↳ | Distribution Engineer | 9702 Cumberland RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853af) |
 | ↳ | Distribution Engineer | Hope Valley, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b931554b0e12c05853cb) |
-| ↳ | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
-| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
-| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
-| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
-| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
-| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
-| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
+| ↳ | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
 | ↳ | Distribution Engineer | 3292 Coventry RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b922554b0e12c05853c0) |
+| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
 | ↳ | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
-| ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
-| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
-| ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
+| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
+| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
 | ↳ | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
+| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
+| ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
+| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
+| ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Lake Mary, FL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e5e7909ecfd704b3e88c1) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
 | **Tata Consultancy Services** | Business Analytics AI and Supply Chain Analyst | Spring, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466fc98204a812e98c853a) |

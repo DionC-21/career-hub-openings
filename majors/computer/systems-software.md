@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-105 postings from the last 90 days, newest first. Updated 2026-12-28.
+104 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -23,8 +23,7 @@
 | **NVIDIA** | System Software Engineer - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2a04138c05d77f412756e8) |
 | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, MA | Internship | 2026-12-21 ~2:17 PM | [Apply](https://jobright.ai/jobs/info/6b295a52095adb9185290b76) |
 | ↳ | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA; Pittsburgh, PA | Internship | 2026-12-21 11:54 AM | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
-| **NVIDIA** | System Software Engineer New Grad | United States | Entry-level job | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
-| **Motional** | 2027 Engineering Intern - MS/PhD - Infrastructure (Onboard Operating System) | Pittsburgh, PA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29ef958c05d77f4127527a) |
+| ↳ | 2027 Engineering Intern - MS/PhD - Infrastructure (Onboard Operating System) | Pittsburgh, PA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29ef958c05d77f4127527a) |
 | **Incredible Technologies** | Junior Systems Software Engineer | Lincolnshire, IL | Entry-level job | 2026-12-18 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b25926a6b78cb63837063bd) |
 | **Torentify** | Machine Learning Engineer - Compiler | Raleigh, NC | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b230bdd93b485be54343fa7) |
 | **NVIDIA** | Systems Software Engineer - New College Grad 2026 | Hillsboro, OR | Entry-level job | 2026-12-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b21cb66232bf49fe2e75b2e) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,196 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,197 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Stantec** | Power Delivery Engineering Intern | Salt Lake City, UT | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32a960a1c613142a3bb581) |
 | **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **City of Loveland** | Electric Distribution Project Engineer I | Loveland, CO | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32ea3676ff64cd1eb52aaa) |
 | **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |

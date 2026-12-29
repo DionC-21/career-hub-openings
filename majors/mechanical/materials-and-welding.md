@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-393 postings from the last 90 days, newest first. Updated 2026-12-28.
+394 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Materials Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3300e72b2cc6cccfe7f370) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
 | **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
 | **ATI** | Summer 2027 Intern - Metallurgical R&D | Natrona Heights, PA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6adba7d99e3e874dbfba10fe) |

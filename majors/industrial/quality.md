@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **C&S Wholesale Grocers** | Inventory Control Quality Assurance Auditor | Plant City, FL | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b32d535a1c613142a3bc4ea) |
+| **Black & Veatch** | 1239 - Quality Intern | Field Assignment, Kansas | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cba4a1c613142a3bc0ab) |
+| **AriensCo** | Product & Validation Engineer | Brillion, WI | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b329a9aa1c613142a3baf9c) |
 | **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32db394eb7c84abddb2e49) |
 | **LJC** | Quality Engineer Intern | St. Louis, MO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32df1e2b2cc6cccfe7ea2c) |
 | **HENSEL PHELPS** | Quality Control Engineer | Southern California | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6af8200835427cce9bb2b8dd) |
@@ -34,6 +37,7 @@
 | **Parker Hannifin** | Intern Quality | Naples, Florida | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6af73b49c7349029d709361d) |
 | **DVM Power + Control** | Quality Engineer | Belle Chasse, LA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6af743d7c7349029d7093da9) |
 | **Advisors Excel** | Client Quality Intern | Topeka, KS | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6af7937a8242286400646ebd) |
+| **Pharmavite** | Supplier Quality Coordinator | 16 Delta Drive | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b330ea42b2cc6cccfe7f7ee) |
 | **Lockheed Martin** | Program Quality Engineer Asc - E1 | Littleton, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2b11c0fa9450e2fd07e14f) |
 | ↳ | Quality Engineer Asc - E1 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a99a16a040e5c3d07597aa9) |
 | ↳ | Quality Engineer 2nd Shift - Chelmsford, MA | Chelmsford, Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a82c0193eeac101cfa9be1f) |
@@ -46,7 +50,6 @@
 | ↳ | Reliability Engineer - E2 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b036be8f8aac3fb5bbe4512) |
 | ↳ | Program Quality Engineer Asc - E1 | Marietta, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2351bf21619f0a4a429242) |
 | **C&S Wholesale Grocers** | Inventory Control Quality Assurance Auditor Warehouse | Miami, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32d533253dbcd7bb02bdd0) |
-| ↳ | Inventory Control Quality Assurance Auditor | Plant City, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32d535a1c613142a3bc4ea) |
 | **SWIVEL** | Quality Engineering Intern | San Antonio, TX | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa0c1e7ea127c3794698e43) |
 | **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Internship | 2026-12-26 3:11 PM | [Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) |
 | **Motorola Solutions** | Quality & Process Engineer Summer Internship 2027 | Elgin, IL | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6aa1b9cdef23570cae245ca9) |
@@ -1503,6 +1506,3 @@
 | **Metalenz** | Optical Metrology Intern | Boston, MA | Internship | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application?embed=true) |
 | **HII** | QUALITY ANALYST 1 | Newport News, VA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee24f7caf8e660b87db921) |
 | **CVS Health** | Quality Specialist | Texas | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee20dbcaf8e660b87db37d) |
-| **CNH** | Plant Quality Engineer | Grand Island, NE | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6a965c434c22023a07939038) |
-| **PCI Pharma Services** | Quality Intern | Rockford, IL | Internship | 2026-11-04 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb975ea0b134121d99c358) |
-| **Lenovo** | Communication and Media Intern (Quality Engineering Team) - Spring 2027 | Morrisville, NC | Internship | 2026-11-04 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6ac40e438ff3fb9b3bc83d41) |

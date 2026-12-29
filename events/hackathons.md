@@ -2,11 +2,11 @@
 
 [All events](README.md) · [Openings by major](../README.md)
 
-137 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-28. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+164 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-28. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
 
 ## In person: United States
 
-54 events, soonest first.
+60 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [HackBU 2027](https://hackbu.org/) | Jan 30–31, 2027 | Vestal, NY |  | TBA | HackHQ |
 | [RoseHack](https://rosehackucr.com/) | Jan 30–31, 2027 | Riverside, California |  |  | MLH |
 | [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30–31, 2027 | College Station, TX |  | TBA | HackHQ |
+| [Citadel Women's Datathon 2027](https://www.citadel.com/careers/programs-and-events/datathons/) | Feb 5–7, 2027 | Miami, FL | Jan 11, 2027 |  | Citadel |
 | [PennApps XXVII](https://pennapps.com/) | Feb 5–7, 2027 | Philadelphia, PA | Jan 6, 2027 | $25,000 in prizes | HackHQ |
 | [UGAHacks](https://12.ugahacks.com/) | Feb 5–7, 2027 | Athens , Georgia |  |  | MLH |
 | [UGAHacks 12](https://ugahacks.com) | Feb 5–7, 2027 | Athens, GA |  | TBA | HackHQ |
@@ -60,10 +61,15 @@
 | [Bitcamp 2027](https://bit.camp/) | Mar 26–28, 2027 | College Park, MD |  | TBA | HackHQ |
 | [YHack 2027](https://www.yhack.org/) | Mar 26–28, 2027 | New Haven, CT |  | $100K in prizes | HackHQ |
 | [DiamondHacks 2027](https://diamondhacks.acmucsd.com) | Apr 3–4, 2027 | La Jolla, CA |  | TBA | HackHQ |
+| [Shell Eco-marathon United States 2027](https://www.shellecomarathon.com/programme.html) | Apr 6–10, 2027 | Indianapolis, IN |  |  | Shell |
 | [HackKU27](https://hackku.org/) | Apr 9–11, 2027 | Lawrence, KS |  | TBA | HackHQ |
 | [Build305](https://build305.devpost.com/) | Apr 10–11, 2027 | Venue TBA - Miami, FL |  |  | Devpost |
 | [WEHack 2027](https://wehackutd.com/) | Apr 10–11, 2027 | Richardson, TX |  | TBA | HackHQ |
 | [LA Hacks 2027](https://lahacks.com/) | Apr 16–18, 2027 | Los Angeles, CA |  | $60K in prizes | HackHQ |
+| [Moon Base Challenge](https://moonbasechallenge.org) | May 6, 2027 | See the site | Jan 25, 2027 |  | NASA |
+| [NASA Lunabotics](https://www.nasa.gov/learning-resources/lunabotics-challenge/) | May 24–27, 2027 | Kennedy Space Center, FL | Jan 15, 2027 |  | NASA |
+| [University Rover Challenge 2027](https://urc.marssociety.org) | Jun 2–5, 2027 | Utah |  |  | The Mars Society |
+| [RASC-AL](https://rascal.nianet.org) | Jun 7–10, 2027 | Cocoa Beach, FL | Feb 24, 2027 |  | NASA |
 
 ## In person: Canada
 
@@ -93,7 +99,7 @@
 
 ## Online
 
-55 events, soonest first.
+56 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -141,6 +147,7 @@
 | [WiCS Hackathon](https://wics-hackathon.devpost.com/) | Feb 28 – Mar 2, 2027 | Online |  |  | Devpost |
 | [Build Beyond Hackathon](https://build-beyond.devpost.com/) | Mar 1–15, 2027 | Online |  | $5,000 in prizes | Devpost |
 | [VaultHacks](https://vaulthacks.devpost.com/) | Mar 13–15, 2027 | Online |  |  | Devpost |
+| [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | Mar 15 – Jun 15, 2027 | Online | Mar 15, 2027 |  | AMD |
 | [KeanUHackThis 2027](https://keauhackthis-2027.devpost.com/) | Apr 2–3, 2027 | Online |  |  | Devpost |
 | [Knightlytics](https://knightlytics.devpost.com/) | Apr 9–11, 2027 | Online |  | $100 in prizes | Devpost |
 | [SourceHacks V2](https://sourcehacksv2.devpost.com/) | Apr 9–10, 2027 | Online |  | $100 in prizes | Devpost |
@@ -155,18 +162,38 @@
 
 ## Dates not set yet
 
-9 events, soonest first.
+29 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
+| [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) | Dates not set | Online |  |  | AI labs |
 | [Bark to Reality 2027](https://students.washington.edu/xra/hackathon/2027/) | Dates not set | Seattle, WA |  | TBA | HackHQ |
 | [BeaverHacks 2027](https://beaverhacks.org/event) | Dates not set | Corvallis, OR |  | TBA | HackHQ |
 | [Cal Hacks](https://www.calhacks.io) | Dates not set | San Francisco, CA |  |  | student-opportunities |
+| [Citadel Securities Terminal](https://www.citadelsecurities.com/careers/programs-and-events/terminal/) | Dates not set | Online |  |  | Citadel Securities |
+| [Code for Good](https://www.jpmorganchase.com/careers) | Dates not set | Online |  |  | JPMorganChase |
+| [Company hackathons on Devpost](https://devpost.com/hackathons) | Dates not set | Online |  |  | AWS, Google Cloud, Microsoft and others |
+| [EcoCAR Innovation Challenge](https://avtcseries.org/about-avtc/) | Dates not set | Online |  |  | General Motors, Stellantis and MathWorks |
+| [Electronic Trading Challenge and programs](https://www.janestreet.com/join-jane-street/programs-and-events/) | Dates not set | Online |  |  | Jane Street |
+| [Game Off](https://gameoff.github.com) | Dates not set | Online |  |  | GitHub |
+| [Google Summer of Code](https://summerofcode.withgoogle.com) | Dates not set | Online |  |  | Google |
 | [Hack the North](https://hackthenorth.com) | Dates not set | Waterloo, ON, Canada |  |  | student-opportunities |
 | [HackBeanpot 2027 (Student Hackathon)](https://linktr.ee/hackbeanpot) | Dates not set | Boston, MA |  | TBA | HackHQ |
 | [HackGT](https://hack.gt) | Dates not set | Atlanta, GA |  |  | student-opportunities |
 | [HackHarvard](https://hackharvard.io) | Dates not set | Cambridge, MA |  |  | student-opportunities |
 | [HackMIT](https://hackmit.org) | Dates not set | Cambridge, MA |  |  | student-opportunities |
+| [Hardware contests on Hackster](https://www.hackster.io/contests) | Dates not set | Online |  |  | Infineon, Nordic, Arduino and others |
+| [Healthcare Design Competition 2027](https://cbid.bme.jhu.edu/news-events/design-competition/) | Dates not set | Online |  |  | Johns Hopkins with medtech judges |
+| [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) | Dates not set | Online |  |  | Microsoft |
+| [IMC Prosperity](https://prosperity.imc.com) | Dates not set | Online |  |  | IMC Trading |
+| [International Quant Championship](https://www.worldquant.com/iqc/) | Dates not set | Online |  |  | WorldQuant |
+| [Kaggle competitions](https://www.kaggle.com/competitions) | Dates not set | Online |  |  | Google (Kaggle) |
 | [MIT Hacking Medicine GrandHack](https://grandhack.mit.edu) | Dates not set | Cambridge, MA |  |  | student-opportunities |
+| [NASA Space Apps Challenge](https://www.spaceappschallenge.org) | Dates not set | Online |  |  | NASA |
+| [National Undergraduate Case Competition](https://soreno.ai/articles/deloitte-consulting-national-undergraduate-case-competition) | Dates not set | Online |  |  | Deloitte |
+| [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) | Dates not set | Online |  |  | Amazon |
+| [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) | Dates not set | Online |  |  | Apple |
+| [Tech Summit](https://www.capitalonecareers.com) | Dates not set | Online |  |  | Capital One |
+| [The Trading Invitational](https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/) | Dates not set | Online |  |  | Citadel Securities |
 
 54 more in other countries are in `data/events/hackathons.json`.

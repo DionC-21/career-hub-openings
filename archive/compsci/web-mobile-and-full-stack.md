@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-933 postings from 90 to 180 days ago. Many of these have closed.
+932 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -934,7 +934,6 @@
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **Todd** | Backend Software Engineer Intern (Fall 26) | Los Angeles, CA | Internship | 2026-07-02 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6a4717ebc2d11a6a466717bc) |
 | **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
 | **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
 | **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |

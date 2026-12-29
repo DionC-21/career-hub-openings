@@ -14,11 +14,37 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [freeCodeCamp Data Analysis with Python](https://www.freecodecamp.org/news/free-certificates/) | Data analysis | Free | Project-based |
 | [ASCM student membership](https://www.ascm.org/unemployment-membership/) | Supply chain | Free for full-time students | Lowers prices on ASCM exams below |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
+| [BCG: Data Science job simulation](https://www.theforage.com/simulations/bcg/data-science-ccdz) | BCG | Free, 8-9 hours | Customer churn analysis in Python |
+| [Tata: GenAI-Powered Data Analytics job simulation](https://www.theforage.com/simulations/tata/data-analytics-t3zr) | Tata | Free | Data analysis with generative AI |
+| [Deloitte: Data Analytics job simulation](https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy) | Deloitte | Free | Set by Deloitte Australia; open to anyone |
+| [GE Aerospace: Explore Manufacturing Engineering job simulation](https://www.theforage.com/simulations/ge-aerospace/supply-chain-n0yr) | GE Aerospace | Free, 3-4 hours | Manufacturing and supply chain tasks |
+| [Siemens Mobility: Operations Industrial Engineering job simulation](https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22) | Siemens Mobility | Free, 2-3 hours | Process analysis for rail manufacturing |
+| [Siemens Mobility: Project Manager job simulation](https://www.theforage.com/simulations/siemens-mobility/project-management-qydx) | Siemens Mobility | Free, 1-2 hours | Rail project management |
+| [CBRE: Project Management job simulation](https://www.theforage.com/simulations/cbre/project-management-x2vz) | CBRE | Free, 1-2 hours | Building project management |
+| [MathWorks: MATLAB Onramp](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted) | MathWorks | Free, about 2 hours | Certificate on completion, no exam |
+| [MathWorks: Machine Learning Onramp](https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning) | MathWorks | Free | Classification from start to finish |
+| [Autodesk: Learn Fusion for CAD in 90 Minutes](https://www.autodesk.com/learn/ondemand/course/learn-fusion-for-cad-in-90-minutes) | Autodesk | Free | CAD basics in Fusion |
+| [Google (Kaggle): Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) | Google (Kaggle) | Free | Course certificate |
+| [Google (Kaggle): Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) | Google (Kaggle) | Free | Course certificate |
+| [Google (Kaggle): Pandas](https://www.kaggle.com/learn/pandas) | Google (Kaggle) | Free | Course certificate |
+| [IBM: SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | IBM | Free | IBM digital credentials; pick the course in the catalog |
+| [Oracle: Primavera Cloud Schedule Management badge](https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337) | Oracle | Free | Construction scheduling; needs 80% on the assessment |
+| [Databricks Fundamentals](https://www.databricks.com/resources/learn/training/databricks-fundamentals) | Databricks | Free | Digital badge |
+| [Snowflake: Hands-On Essentials: Data Warehousing Workshop](https://learn.snowflake.com/en/courses/uni-essdww101/) | Snowflake | Free | Digital badge |
+| [Atlassian: Cloud Fundamentals certificate](https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals) | Atlassian | Free | Jira and Confluence basics |
+| [dbt Fundamentals](https://learn.getdbt.com/courses/dbt-fundamentals) | dbt Labs | Free | Data pipelines |
+| [HackerRank: SQL (Basic) certificate](https://www.hackerrank.com/skills-verification/sql_basic) | HackerRank | Free, 30 minutes | Timed test |
+| [HackerRank: Python (Basic) certificate](https://www.hackerrank.com/skills-verification/python_basic) | HackerRank | Free | Timed test |
+| [Cisco: Python Essentials 1](https://www.netacad.com/courses/python-essentials-1) | Cisco | Free | Completion badge |
+| [Universal Robots Academy](https://academy.universal-robots.com/) | Universal Robots | Free online modules | Robot arm programming |
+| [Schneider Electric University](https://www.se.com/us/en/about-us/university/) | Schneider Electric | Free courses; certification exams cost extra | Energy efficiency, data centers and automation |
+| [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality | $434 | No experience required |
 | [Microsoft Power BI Data Analyst (PL-300)](https://trainingsupport.microsoft.com/en-us/mcp/forum/all/exam-discounts-for-students/7066683e-5dce-43ea-b22d-ec4dd7dde2ee) | Dashboards and analytics | Verified students get about 45% off role-based Microsoft exams | Common in operations roles |
 | [CAPM](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 with a $32 PMI student membership | Entry step before the PMP, which needs work experience |
 | [ASCM CPIM](https://www.examcert.app/blog/cpim-requirements-2026/) | Planning and inventory | $495 for ASCM PLUS members, $645 otherwise | No eligibility requirements; 150 questions |
 | [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
+| [SOLIDWORKS certification exams](https://www.solidworks.com/solidworks-certification-program) | SOLIDWORKS (Dassault Systemes) | $99 for CSWA or CSWP, $20 for CSWA-E; free through some schools | CSWA and CSWP |
 | **Best paid:** Lean Six Sigma Green Belt | Process improvement | IASSC Green Belt about $402, no prerequisite | ASQ’s Green Belt ($483) needs three years of work experience, so take IASSC as a student |
 | **Best paid:** [FE exam](https://ncees.org/engineering/fe/) | Licensure (Engineer in Training) | $225 paid to NCEES, plus any state board fee | 110 questions; take it in your final year while coursework is fresh. It is the first step toward a PE license |
 

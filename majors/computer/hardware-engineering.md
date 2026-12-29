@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-856 postings from the last 90 days, newest first. Updated 2026-12-28.
+858 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
+| **General Atomics** | PC Board Designer 1 | United States | Entry-level job | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240640) |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
 | **Murata Americas** | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
 | **IBM** | Hardware Developer Intern | Tucson, AZ | Internship | 2026-12-28 3:13 PM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |

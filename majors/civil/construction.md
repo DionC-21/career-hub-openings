@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Integra** | Summer 2027 Intern - Safety - Construction | Houston, TX | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32fa2ba1c613142a3bce94) |
+| **Fluor Corporation** | Infrastructure Construction Engineering Intern | College Station, TX | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cb82241a73c892d4d2a0) |
+| **We Energies** | Intern - Construction Safety | Chicago, IL | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32c9784eb7c84abddb2760) |
 | **Tremco CPG Inc.** | Construction Internship Program | Beachwood, OH | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32ab5b76ff64cd1eb5154b) |
 | **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 Job Details / Kiewit | Omaha, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af0397f9f8e479a8bcff9c6) |
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
@@ -1503,6 +1506,3 @@
 | **WW Clyde** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91b1b54bbabbab070ca3a) |
 | **TMG Construction Corporation** | Construction Intern | Leesburg, VA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad90700950ef68d5184cf04) |
 | **Sunpro Corporation** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91a9db0725dc268dd9c37) |
-| **Suncore** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad918e667bec1d0d9c83369) |
-| **Quanta Services, Inc.** | Construction Management Intern | Beaumont, TX | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad923d754bbabbab070d10f) |
-| **North Carolina Department of Agriculture and Consumer Services** | Construction Engineering Intern | Manchester, IA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad92110950ef68d5184e537) |

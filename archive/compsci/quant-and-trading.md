@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-127 postings from 90 to 180 days ago. Many of these have closed.
+128 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -113,6 +113,7 @@
 | ↳ | Quantitative Researcher | Chicago, IL; NYC | Research | 2026-07-13 6:15 PM | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8030406) |
 | **Citadel** | Quantitative Research Engineer Intern | London, UK | Research | 2026-07-13 6:12 PM | [Apply](https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-europe/) |
 | **Akuna Capital University** | Quantitative Development & Strategy Intern | Chicago, IL | Internship | 2026-07-13 6:09 PM | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
+| ↳ | Junior Quantitative Researcher | Chicago, IL | Research | 2026-07-13 6:09 PM | [Apply](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) |
 | ↳ | Junior Quantitative Developer & Strategist | Chicago, IL | Entry-level job | 2026-07-13 6:09 PM | [Apply](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687) |
 | **Jump Trading** | Campus Quantitative Researcher M1/M2 Intern | London, UK | Research | 2026-07-13 10:19 AM | [Apply](https://boards.greenhouse.io/embed/job_app?token=8059384) |
 | ↳ | Campus Quantitative Trader Intern | London, UK | Internship | 2026-07-13 10:19 AM | [Apply](https://boards.greenhouse.io/embed/job_app?token=8050772) |

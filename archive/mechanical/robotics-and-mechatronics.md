@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-339 postings from 90 to 180 days ago. Many of these have closed.
+338 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -344,4 +344,3 @@
 | **Symbotic** | New Grad- Robotics Reliability Engineer | Wilmington, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0cf5e0538d03366dc92fae) |
 | ↳ | New Grad- Robotics Reliability Engineer | USA Wilmington,  MA - HQ, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0ca690963f7a67d95d9eb3) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |

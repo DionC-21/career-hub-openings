@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,031 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,033 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dameron Hospital Association** | SUPPLY CHAIN DISTRIBUTION TECH (FT) | Stockton, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3303d2a1c613142a3bd0cd) |
+| **James Hardie** | Production Planner | Chicago, IL | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32f8dba1c613142a3bce4d) |
+| **American Honda Motor Company, Inc.** | Procurement Sourcing Specialist | Raymond, OH | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b071e68b624dcc57de779a3) |
 | **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d433a1c613142a3bc489) |
 | **L3Harris Technologies** | Production Planning Intern | Rochester, NY | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ade231d0a4cc7090f97af3d) |
 | **Arandell** | Maintenance Purchasing Coordinator | Menomonee Falls, WI | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b0dbde2621caf01dbd9dfcf) |
@@ -223,7 +226,6 @@
 | **PPG** | Entry-Level Material Planner, Aerospace | Sylmar, CA | Entry-level job | 2026-12-15 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b20cb7ae336e7f922a2e3a5) |
 | **KBR, Inc.** | Procurement and Material Control Assistant | Lexington Park, MD | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b22c50793b485be54340bcf) |
 | **Ferguson** | Associate Systems Administrator - Supply Chain Rapid Response Team (Remote) | United States | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b20592ba3e8a71b2c7dfefd) |
-| **American Honda Motor Company, Inc.** | Procurement Sourcing Specialist | Raymond, OH | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b071e68b624dcc57de779a3) |
 | **GXO Logistics, Inc.** | Industrial Engineer - 1st Shift Job Details / GXO Logistics | Chino, CA | Entry-level job | 2026-12-14 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b1248bbcb4e76ecee63ee81) |
 | **HDR** | Transportation Intern | Denver, CO | Internship | 2026-12-14 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b16f819846376c5e53c6b2f) |
 | **Tesla** | Professional, Spring Campus Engagement, Supply Chain | Palo Alto, CA | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b2091294ae9a950287be17f) |

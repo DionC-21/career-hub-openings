@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,042 postings from 90 to 180 days ago. Many of these have closed.
+1,044 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Agency Cybersecurity** | Junior Cybersecurity Analyst - NYC | New York, NY | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd348bd9621c5b2838a794) |
+| **Devon Energy** | Cyber Security Intern 2027 | Oklahoma City, OK | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aa08b773b5aa83237b09cca) |
 | **American National** | Blue Team / Cybersecurity Intern | League City, TX | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aa043fb500b01124c777ed9) |
 | **American Express** | Campus Undergraduate Summer Internship Program - 2027 Cybersecurity Analyst, Enterprise Technology Services- Sunrise, FL | Phoenix, AZ | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a83a4851081a745e97107fd) |
 | **RSM US LLP** | Cyber Testing Associate - Summer 2027 | Cedar Rapids, IA | Internship | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6abd1d7bd9621c5b2838a054) |
@@ -1036,7 +1038,6 @@
 | **Oracle** | GDI Information Security Analyst Intern - OVIP | Austin, TX | Internship | 2026-07-03 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a0ea2b383d714428981a434) |
 | **Google** | Security Engineer, Access Security Team | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f3423a58b23a2329da34f6) |
 | ↳ | Security Engineer, Access Security Team | New York, NY, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f3241ec78b9e45189537ed) |
-| **Air Force Civilian Service** | IT Cybersecurity - Defensive Cyber Ops / Cyber Protection Team | San Antonio, TX | Entry-level job | 2026-07-02 ~11:58 PM | [Apply](https://jobright.ai/jobs/info/6a47173c0dd56c76cc2fbec4) |
 | **Worldpay** | CyberSecurity Intern | Columbus, GA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cfa08204a812e98ca097) |
 | **Tevora** | Cybersecurity Internship Fall 2026 - Threat | Irvine, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a34a3e629c90c607e4e0057) |
 | **Penn State University** | Cyber Information Assurance Analyst | Reston, VA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4620743dbab558e29a4277) |
@@ -1048,3 +1049,4 @@
 | **Inseego Corp** | Junior Security Engineer | Remote (United States) | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ae9fc2d11a6a4667012f) |
 | **General Dynamics** | Entry Level Cybersecurity Systems Engineer | Port Orchard, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a9f94f64ba41dcb5455f) |
 | **ByteDance** | Software Engineer Project Intern (Security Engineering) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a7a84f64ba41dcb5443b) |
+| **Air Force Civilian Service** | IT Cybersecurity - Defensive Cyber Ops / Cyber Protection Team | San Antonio, TX | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a47173c0dd56c76cc2fbec4) |

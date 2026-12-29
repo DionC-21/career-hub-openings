@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-793 postings from the last 90 days, newest first. Updated 2026-12-28.
+794 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5) |
+| ↳ | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
+| ↳ | Embedded Software Engineer - Wireless | Redmond, WA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001002002) |
 | **Doosan** | Embedded Software Engineer Intern | Bismarck, ND; Fargo, ND | Internship | 2026-12-28 2:45 PM | [Apply](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) |
 | **Leonardo DRS** | Embedded Software Engineer Intern | Goleta, CA | Internship | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
 | **Ghost Robotics** | ENGINEER, EMBEDDED SYSTEMS (ELECTRONICS) | Philadelphia, PA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b329fdd76ff64cd1eb50f3a) |
@@ -275,7 +277,6 @@
 | ↳ | Embedded Software Engineer Intern Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afd3066f1e9f80d47c33772) |
 | **Seagate Technology** | Intern - Advanced Signal Processing and Embedded Engineer | Shakopee, MN | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b0f3602f9455b0083abff0a) |
 | **RTX** | Embedded Cybersecurity Researcher - Onsite | Cedar Rapids, IA | Research | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6afbdc001c71d952627ef222) |
-| **Scout AI** | Embedded Software Engineer Intern | Sunnyvale, CA | Internship | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) |
 | **General Dynamics** | Junior Embedded RUST Software Engineer (cleared) | Dedham, MA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1ae7fce958dcd034885a53) |
 | **Ford Pro** | Software & Embedded Engineering (Talent Pipeline) - Early Career Program, Advanced EV | Chanhassen, MN | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b0dd3fc2899ca384738a88e) |
 | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-07 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |

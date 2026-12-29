@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,403 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,405 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Savannah River Nuclear Solutions** | Summer Intern - IT Enterprise Operations | Aiken, SC | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b3303fa241a73c892d4e406) |
+| **United States Steel** | IT / Software Intern | Fairfield, AL | Internship | 2026-12-28 8:45 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
 | **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a959728c8763a3a87ffacc4) |
 | **Center for Vein Restoration** | SYSTEM ANALYST | Greenbelt, MD | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2039150f54700d3388dfdc) |
 | **Keurig Dr Pepper** | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA | Internship | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |

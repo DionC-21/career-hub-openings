@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hazelett Corporation** | MANUFACTURING ENGINEERING INTERN | Colchester, VT | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32e58d2b2cc6cccfe7ed5b) |
+| **Structavia Consulting Engineers** | Manufacturing Engineering Intern | Decatur, AL | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32f138253dbcd7bb02c5dc) |
+| **AriensCo** | Manufacturing Operations Intern | Brillion, WI | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cd584eb7c84abddb2959) |
+| **Mojave Energy Systems, Inc.** | Manufacturing Engineer Intern - May through August 2027 | Greenville, SC | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32ef6b4eb7c84abddb3443) |
+| **ABB** | Manufacturing Engineering Intern - Summer 2027 | Hackettstown, NJ | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32d14a253dbcd7bb02bc3d) |
 | **Honeywell Technologies** | Manufacturing Engineer I | Northford, CT | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32ce6f241a73c892d4d49d) |
 | **Haas Automation, Inc.** | Tooling Eng 1 (50273) | Oxnard, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a791faa67a1ad0bc53ce808) |
 | **GlobalFoundries** | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b21d32f232bf49fe2e75ef2) |
@@ -1501,8 +1506,3 @@
 | **Dsc International** | Manufacturing Quality Engineer - Korean Language Required | Indianapolis, IN | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ada23c53a69033df2255e44) |
 | **Abbott** | Manufacturing Process Engineer | Temecula, CA | Entry-level job | 2026-11-02 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6ad9260b39284cd524284beb) |
 | **ITW** | Intern - New Product Implementation (NPI) (Summer 2027) (for student graduating in 2028) | Lake Forest, IL | Internship | 2026-11-02 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6ae8e0f303f4a1104b257579) |
-| **Adient** | Manufacturing Intern | Plymouth, MI | Internship | 2026-11-02 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6ae9293e777c336eb6d6a167) |
-| **Mueller Water Products** | Manufacturing Engineering - Development Program | Atlanta, GA | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8f439777c336eb6d67f11) |
-| **Applied Composites** | Manufacturing Engineer 1 | Los Alamitos, CA | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6ae91b3503f4a1104b259d19) |
-| **POLYMER CONCEPTS TECHNOLOGIES INC.** | Manufacturing Engineering Intern | Hanover, PA | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8f7e36c51033758f44d3c) |
-| **PACCAR** | 2027 Summer Internship: Advanced Manufacturing Engineer | Denton, TX | Internship | 2026-11-02 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6ae8edaaa2a252e21942ae2b) |

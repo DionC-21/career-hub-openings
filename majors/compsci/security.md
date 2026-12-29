@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bending Spoons** | Security engineer, US | Atlanta, GA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6ae29a261f9d9308370b34ab) |
+| **AMH** | IT Security Intern | Las Vegas, NV | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32f218253dbcd7bb02c660) |
+| **City of Baltimore** | Security Operations Analyst - Baltimore City Information Technology | Baltimore, MD | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32eccc76ff64cd1eb52b2e) |
+| **St. Luke's Health System** | Intern-Cyber Security - 161529 | Boise, ID | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32e1b4a1c613142a3bc7ec) |
 | **General Dynamics Information Technology** | Cybersecurity Analyst | Oklahoma City, OK | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32cc1a2b2cc6cccfe7e3be) |
 | **AssistRx** | Facilities & Security Operations Associate | Overland Park, KS | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b1065ab6aaa284d4e201d0a) |
 | **BAE Systems** | Cyber Security Software Developer Internship | Virginia | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b203b9a8c0267a494463463) |
@@ -33,7 +37,6 @@
 | ↳ | Classified Cyber Security Asc - E1 | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2054f722255db1d5b2b06c) |
 | ↳ | Embedded Cyber Software Eng | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b22da9d93b485be54341f62) |
 | ↳ | Computer Systems Security Analyst, COMSEC - E2 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2c5401c59bb841665fd4b4) |
-| **City of Baltimore** | Security Operations Analyst - Baltimore City Information Technology | Baltimore, MD | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32eccc76ff64cd1eb52b2e) |
 | **Paylocity** | Associate Security Engineer Response Automation | United States | Entry-level job | 2026-12-26 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b13656a19a2251d9057d418) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Identity & Access Management) | Vienna, VA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c1) |
 | ↳ | Summer Associate Internship (Information Security Analyst) | Vienna, VA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa1631b0ffb3d4fea6b481d) |
@@ -91,7 +94,6 @@
 | **Booz Allen Hamilton** | Software Security Engineer | El Segundo, CA | Entry-level job | 2026-12-24 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6b2cee8d01d02c0be7f111ae) |
 | **MEMX** | Information Security Engineer | United States | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1055c74594df9bdec1c82d) |
 | **American Honda Motor Company, Inc.** | Operational Technology Security Engineer | Marysville, OH | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2f32ed4eb7c84abdda9364) |
-| **Bending Spoons** | Security engineer, US | Atlanta, GA | Entry-level job | 2026-12-23 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6ae29a261f9d9308370b34ab) |
 | **Emerson Collective** | Summer Intern, Technology: Cyber Operations | Washington, D.C. | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b1afe2c5eb9f35750a98ddb) |
 | **ExtraHop** | Security Analyst I / Security Operations | United States | Entry-level job | 2026-12-23 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c4702c59bb841665fccf7) |
 | **Booz Allen Hamilton** | Information Security Risk Specialist | O'Fallon, IL | Entry-level job | 2026-12-23 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c37de3e6a59afa76cc901) |
@@ -1504,5 +1506,3 @@
 | **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |
 | **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section East / Livonia CCU | Livonia, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd397c372c01f6cd71eff6) |
 | **Hollstadt Consulting** | Junior Cybersecurity Analyst | Minneapolis, MN | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd2e38372c01f6cd71eaa6) |
-| **Agency Cybersecurity** | Junior Cybersecurity Analyst - NYC | New York, NY | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd348bd9621c5b2838a794) |
-| **Devon Energy** | Cyber Security Intern 2027 | Oklahoma City, OK | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aa08b773b5aa83237b09cca) |

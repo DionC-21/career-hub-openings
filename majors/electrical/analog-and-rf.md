@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | RF Radar Design Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0085443a9a0230ab027f99) |
 | **NVIDIA** | NVIDIA 2027 Internships: Mixed Signal Design | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a682c2b1d2eebe1357f) |
 | **Murata Americas** | RFIC Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) |
 | ↳ | Analog Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
@@ -169,7 +170,6 @@
 | ↳ | RF Systems Engineer I (Onsite) | El Segundo, CA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b24079e4f423626a864b781) |
 | **Pierce Manufacturing** | EMC and Hardware Development Engineer | McConnellsburg, PA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b205d6e8c0267a4944640aa) |
 | **Oshkosh Corporation** | EMC and Hardware Development Engineer | McConnellsburg, PA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b207005e8907145b65b6eda) |
-| **Rocket Lab** | RF Radar Design Engineer I | Long Beach, CA | Entry-level job | 2026-12-12 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b1d406775a7562d0085ebb7) |
 | **Mercury Systems** | RF Engineer, Rotational Engineering Program | Oxnard, CA | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6ae4e569d45dc30fb7d335dd) |
 | **Skyworks Solutions, Inc.** | RFIC Design / 6-month Summer/Fall Co-op (June '27 - Dec '27) | Andover, MA | Internship | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c8eb5ca2a1f46a5945459) |
 | ↳ | RF Design Summer/Fall Co-Op | Andover, MA | Internship | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c8e9d90b92e4d0cd57f2c) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-602 postings from the last 90 days, newest first. Updated 2026-12-28.
+603 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Port Authority of New York & New Jersey** | Summer Intern, Environmental & Occupational Health | Jersey City, NJ | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32dd6d253dbcd7bb02bfbe) |
 | **HF Sinclair** | Intern Environmental | Petrolia, Pennsylvania | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afef498b88323bd981ba7d8) |
 | **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
 | ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
@@ -64,6 +65,7 @@
 | ↳ | Environmental Intern | Fort Collins, CO | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6ad661f967bec1d0d9c6e4cb) |
 | **Amrize** | Environmental Engineer Intern (Summer 2027) Job Details / Amrize | Midlothian, TX | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b06307c3e56157448ed42eb) |
 | **City of New York** | Assistant Environmental Engineer/Technical Review | Corona, NY | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b2d0d2f7dc005e5d75740d3) |
+| **Jacobs** | Entry Level Environmental Engineer | El Paso, TX | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b123514ceef8eadd2d738ef) |
 | **Terracon** | Environmental Intern | Greenville, SC | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6ae22eb605a39c3e2c717a0b) |
 | ↳ | Environmental Intern | Savannah, GA | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6ae2511c829a3bada160380f) |
 | **DOWL** | Environmental Intern - Summer 2027 | Anchorage, AK | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b2c263eb9c5ea21ace0baa9) |
@@ -315,8 +317,7 @@
 | **Terracon** | Intern - Environmental | Dallas, TX | Internship | 2026-12-02 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b1059eb311724ec505f8728) |
 | **Ramboll** | Intern, Environmental Engineering/Science | Dublin, OH | Internship | 2026-12-02 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6b1051e1311724ec505f80a8) |
 | **Mott MacDonald** | Environmental Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6af7eeb335427cce9bb2b002) |
-| **Jacobs** | Entry Level Environmental Engineer | El Paso, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6adf9f9bc5c64fa3d9cbdb9f) |
-| ↳ | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
+| **Jacobs** | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
 | ↳ | Environmental Engineering Intern - Summer 2027 | Bellevue, WA | Internship | 2026-12-01 ~11:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f89175f38f8f66eaa1e81) |
 | **AECOM** | Graduate Environmental Engineer | Arlington, VA | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b05f6910e7eacd1ea644d78) |
 | **WM** | Engineering / Environmental Intern | Camden, TN | Internship | 2026-12-01 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f24dfadb1c9c7ace69fc0) |

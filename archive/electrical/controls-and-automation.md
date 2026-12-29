@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-639 postings from 90 to 180 days ago. Many of these have closed.
+638 postings from 90 to 180 days ago. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -643,5 +643,4 @@
 | **GEA Group** | Electrical Project Engineer - Control Systems | York : 3475 Board Road, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3006eeeace377055eb400d) |
 | **Daikin Applied Americas** | Controls System Integrator I | Elmhurst, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e5e8083d7144289818925) |
 | **Daifuku** | Controls Engineer I | Erlanger, KY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42e5831cc9cc2b12fed417) |
-| **Brock Solutions** | Control Systems Engineer | Newark, NJ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d1653dbab558e29a8c5c) |
 | **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |

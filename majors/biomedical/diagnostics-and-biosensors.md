@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-28 postings from the last 90 days, newest first. Updated 2026-12-28.
+29 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Roche** | 2027 Summer Intern - PHCS Assay Development | Tucson, AZ | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32e8cb76ff64cd1eb52a5a) |
 | **General Proximity** | Research Associate Intern, Assay Development & Cell Biology | San Francisco, CA | Research | 2026-12-26 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6b1c8d0d90b92e4d0cd57eac) |
 | **10x Genomics** | Molecular Biology Intern- Assay Development | Pleasanton, CA | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b1654216bbb371406ba8c20) |
 | ↳ | Intern, Research Associate, Reagent Stability for Lab Automation | Pleasanton, CA | Research | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b250cf7095adb9185282e0f) |

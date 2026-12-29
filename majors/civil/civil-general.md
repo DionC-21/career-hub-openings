@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02) |
+| **Langan Engineering & Environmental Services** | Staff Civil Engineer | Chicago, IL | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6adb2bd75dc7953215a3167e) |
 | **Matrix Technologies, Inc.** | Civil Engineer | Westminster, CO | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b32e267241a73c892d4db5e) |
 | **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal - Summer 2027 | Jefferson, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa838fe2ed333b4ea5cdfb9) |
 | ↳ | Civil Engineering Intern - Municipal - Summer 2027 | Spencer, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa837eda77a53f5a1577f6b) |
@@ -25,7 +27,6 @@
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **Smith Seckman Reid, Inc.** | Civil Intern | Nashville, TN | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1bcc7dbc0e60e37e1348e) |
 | **Jacobs** | Civil Engineering Intern - Rail & Track Design - Summer 2027 | Boston, MA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6adfc89f0a4cc7090f9832e5) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02) |
 | **WSP in the U.S.** | Civil Engineering Intern- Summer 2027 | Mooresville, NC | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6b074f2a20135524ca72bbc1) |
 | ↳ | Associate Civil Engineer, Renewable Energy | Chelmsford, MA | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6abea0510e027c0f3b399d61) |
 | **Michael Baker International** | Civil Engineering Intern (Spring / Summer 2027) | Pennington, NJ | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6abe80810e027c0f3b399315) |
@@ -219,8 +220,7 @@
 | ↳ | Graduate Civil Engineer | Haddon Heights, NJ | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b242177155d4348d2e2c59d) |
 | **Mortenson** | Safety Engineer I & II -Civil | Rayville, LA | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ad812fa3dc655658d8f2d36) |
 | **Metropolitan Transportation Authority** | Assistant Civil Engineer/ Civil Engineer Series | Brooklyn, NY | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b0dd801f91499900ee59e94) |
-| **Langan Engineering & Environmental Services** | Staff Civil Engineer | Chicago, IL | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a4e3d260ea38951a6ff274c) |
-| ↳ | Entry-Level Civil Engineer | Melville, NY | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a527d648ef95364ead8e9bb) |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Melville, NY | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a527d648ef95364ead8e9bb) |
 | ↳ | Entry-Level Civil Engineer | Albany, NY | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6aa9cfce3387a3d9b67d71f1) |
 | ↳ | Staff Civil Engineer | Denver, CO | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ab5925b4873fd3fd852ab84) |
 | **TAIT & Associates, Inc** | Civil Design Engineer | Sacramento, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b0eeea3ee8438c63c016bec) |

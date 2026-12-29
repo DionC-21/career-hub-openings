@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-104 postings from the last 90 days, newest first. Updated 2026-12-28.
+105 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Oak Ridge Institute for Science and Education** | EPA: Research Opportunity on the Aquatic Toxicity, Uptake, and Partitioning of Per-and Polyfluoroalkyl Substances (PFAS) | Duluth, MN | Research | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3306ee4eb7c84abddb3ad2) |
 | **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa49d05c1928370a285eb07) |
 | **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6af7d012c7349029d7098b61) |
 | **Burns & McDonnell** | Geologist Intern - Environmental Services, Remediation (Minneapolis) | Minneapolis, MN | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2fe8644eb7c84abddaa122) |

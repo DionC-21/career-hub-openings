@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
+| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
+| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
@@ -39,9 +42,6 @@
 | ↳ | Firmware Engineer Intern, Robotics and Surgery Engineering | South San Francisco, California | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6a3e325f78237a036d5e388a) |
 | **SpaceX** | Mechanical Engineer, Electro-Mechanical (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aed0b1ca2661405dc2c8b53) |
 | **Starpath** | Mechanical Engineer (Rotary Actuators) - Space Solar | Carson, CA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a336eacce501060b5ced5d1) |
-| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
-| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
-| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b2c66efa09435ffa5772903) |
 | **JOST International** | Mechatronics Engineering Intern MI | Grand Haven, MI | Internship | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b2c098a3e6a59afa76cae32) |
 | **ifm** | BPM / Robotics Process Automation - Winter Intern | Malvern, PA | Internship | 2026-12-23 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b0714686c5083822fdc69c2) |

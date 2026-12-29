@@ -2,23 +2,43 @@
 
 [All events](README.md) · [Openings](../majors/compsci/README.md) · [Certificates and courses](../learning/compsci/README.md)
 
-58 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-28.
+78 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-28.
 
 Hackathons are on [their own page](hackathons.md).
 
-## Society and career conferences
+## Society, career and company conferences
 
-Checked by hand on 2026-12-26. These are the ones with career fairs and student programs.
+Checked by hand on 2026-12-26 or later. Society ones have career fairs and student programs; company ones are run by employers.
 
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
+| [Dynatrace Perform 2027](https://www.dynatrace.com/perform/pricing-travel/) | Feb 16–18, 2027 | Las Vegas, NV | Dynatrace | Observability. Paid |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
+| [Esri Developer & Technology Summit 2027](https://www.esri.com/en-us/about/events/devtech/overview) | Mar 9–12, 2027 | Palm Springs, CA | Esri | Mapping software development. Paid |
+| [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | Mar 15–18, 2027 | San Jose, CA and online | NVIDIA | AI, robotics and accelerated computing. Paid; check for student and virtual options |
 | [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |
 | [National Conference on Undergraduate Research (NCUR) 2027](https://www.cur.org/events-services/ncur/) | Apr 12–14, 2027 | Grand Rapids, MI | Council on Undergraduate Research | Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027 |
+| [Google Cloud Next 2027](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open) | Apr 13–15, 2027 | Las Vegas, NV | Google | Cloud and AI. Paid |
+| [GrafanaCON 2027](https://grafana.com/events/grafanacon/) | Apr 27–29, 2027 | New York, NY | Grafana Labs | Monitoring. Paid |
+| [Automate 2027](https://www.automateshow.com/) | May 10–13, 2027 | Las Vegas, NV | Robotics industry (A3) | The largest robotics show in North America; many employers exhibit. Free registration |
+| [VMware Explore 2027](https://www.vmware.com/explore/us) | May 10–13, 2027 | Las Vegas, NV | Broadcom (VMware) | Virtualization and private cloud. Paid |
+| [Dell Technologies World 2027](https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview) | May 24–27, 2027 | Las Vegas, NV | Dell | Computing infrastructure. Paid |
+| [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | May 24–27, 2027 | Boston, MA | Red Hat | Open source and Linux. Paid |
+| [SAP Sapphire 2027](https://www.sap.com/campaigns/nl/sap-sapphire-orlando) | May 24–26, 2027 | Orlando, FL | SAP | Business software. Paid |
+| [Cisco Live US 2027](https://www.ciscolive.com/global.html) | Jun 6–10, 2027 | Las Vegas, NV | Cisco | Networking and security. Paid |
+| [Snowflake Summit 2027](https://www.snowflake.com/en/summit/) | Jun 7–10, 2027 | San Francisco, CA | Snowflake | Data engineering. Dates come from an event calendar; confirm on the site. Paid |
+| [Microsoft Build 2027](https://build.microsoft.com/) | Jun 9–10, 2027 | San Francisco, CA | Microsoft | Developer conference. Check the site |
+| [DASH 2027](https://dash.datadoghq.com/) | Jun 15–16, 2027 | New York, NY | Datadog | Reliability and monitoring. Paid |
+| [Data + AI Summit 2027](https://www.databricks.com/dataaisummit) | Jun 21–24, 2027 | San Francisco, CA and online | Databricks | Data engineering and AI. Check the site |
+| [HPE Discover 2027](https://www.hpe.com/us/en/discover.html) | Jun 21–24, 2027 | Las Vegas, NV | Hewlett Packard Enterprise | Servers, storage and networking. Paid |
+| [Esri Education Summit 2027](https://www.esri.com/en-us/about/events/education-summit/overview) | Jul 10–11, 2027 | San Diego, CA | Esri | GIS in education. Check the site |
+| [Esri User Conference 2027](https://www.esri.com/en-us/about/events/uc/overview) | Jul 12–16, 2027 | San Diego, CA | Esri | The largest GIS conference. Paid; ask about student rates |
 | [MOPTA 2027: Modeling and Optimization](https://connect.informs.org/discussion/mopta-2027-august-17-18-lehigh-university-1) | Aug 17–18, 2027 | Bethlehem, PA | Lehigh University | Small operations research meeting. Abstracts are due April 15, 2027 |
 | [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
 | [AISES National Conference 2027](https://aises.org/events/2027-national-conference/) | Oct 14–16, 2027 | Aurora, CO | AISES | STEM careers and education for Indigenous peoples |
+| [Oracle AI World 2027](https://www.oracle.com/ai-world/) | Oct 18–21, 2027 | Las Vegas, NV | Oracle | Cloud and databases. Paid |
 | [SWE WE27](https://mediakit.swe.org/events/) | Nov 4–6, 2027 | Denver, CO | Society of Women Engineers | Large career fair; open to every engineering major |
+| [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | Nov 16–19, 2027 | San Francisco, CA | Microsoft | Cloud and security. Check the site |
 
 ## Developer conferences
 

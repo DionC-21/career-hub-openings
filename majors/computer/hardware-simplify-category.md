@@ -2,12 +2,26 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-631 postings from the last 90 days, newest first. Updated 2026-12-28.
+646 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Redwire** | Software Engineer Intern | Centennial, CO | Internship | 2026-12-28 8:46 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) |
+| **BAE Systems** | Technical Intern 1 | Cedar Rapids, IA | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) |
+| ↳ | Technical Intern 2 | United States | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) |
+| ↳ | Software Engineer 2 Intern | Wayne, NJ | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469) |
+| ↳ | Technical Intern 1 | Endicott, NY | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) |
+| ↳ | Systems Engineer 1 | Nashua, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823) |
+| ↳ | Electrical Engineer 1 | Cedar Rapids, IA | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305853) |
+| ↳ | Power Supply Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) |
+| ↳ | Components Engineer 1 | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113) |
+| ↳ | Product Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056) |
+| **General Atomics** | Undergraduate Intern - Technical | Fredericksburg, VA | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) |
+| ↳ | X-Ray Calibration Scientist | Livermore, CA | Entry-level job | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240118) |
+| ↳ | Software Developer 2 | Poway, CA | Entry-level job | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870) |
+| ↳ | Software Developer 1 | United States | Entry-level job | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237488) |
 | **Crown Equipment Corporation** | Electronic Test Engineer | New Bremen, OH | Entry-level job | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors) |
 | **Murata Americas** | RFIC Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) |
 | ↳ | Analog Design Intern | San Diego, CA | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
@@ -179,6 +193,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Pacific Northwest National Laboratory** | Post Masters Research Associate - Electrical Engineer | Richland, WA | Research | 2026-12-16 7:08 PM | [Apply](https://careers.pnnl.gov/jobs/16422?icims=1&lang=en-us) |
 | **Amperesand** | Reliability Engineering Intern | Reno, NV | Internship | 2026-12-16 7:07 PM | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | Entry-level job | 2026-12-16 6:27 PM | [Apply](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply) |
+| **KEB America** | Software Design Engineer | Shakopee, MN | Entry-level job | 2026-12-16 3:30 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656) |
 | **Cantor Fitzgerald** | UK Technology Intern - FMX | London, UK | Internship | 2026-12-16 10:48 AM | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937) |
 | **Nokia** | Radio Frequency Integrated Circuit Research Co-op | New Providence, NJ | Research | 2026-12-16 10:32 AM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879) |
 | ↳ | Opto-Electronic Integration Research Co-op | New Providence, NJ | Research | 2026-12-16 10:32 AM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824) |
@@ -325,7 +340,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Micron Technology** | Engineer New Grad - Advanced Packaging Development, Design Enablement & Layout | Boise, ID | Entry-level job | 2026-12-03 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1) |
 | **Analog Devices** | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA | Internship | 2026-12-03 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
 | **SK hynix** | ECC Design Engineering Intern | San Jose, CA | Internship | 2026-12-02 7:52 PM | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) |
-| **Diamond Foundry** | Device Engineering Intern | South SF; Stanford, CA | Internship | 2026-12-02 6:48 PM | [Apply](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) |
 | **North Atlantic Industries** | Test Engineer 1 | Bohemia, NY | Entry-level job | 2026-12-02 4:48 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704000) |
 | **RTX** | Engineer Intern - Agile Software Development | East Hartford, CT | Internship | 2026-12-02 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
 | **Microchip Technology** | Engineer 1 - Product - Analog IC | Reading, PA | Entry-level job | 2026-12-02 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Reading/Engineer-I-Product--Analog-IC-_R4727-26) |
@@ -581,6 +595,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Sierra Space** | Software Engineer 1 - Flight Software | Centennial, CO; Louisville, CO | Entry-level job | 2026-10-13 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/Software-Engineer-I---Flight-Software_R26390-1) |
 | **KLA Corporation** | Research Scientist Intern - Plasma Light Source Characterization | Ann Arbor, MI | Research | 2026-10-13 | [Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1) |
 | **KLA** | Research Scientist Intern - Plasma Light Source Characterization | Ann Arbor, MI | Research | 2026-10-13 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-2) |
+| **Draper** | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA | Internship | 2026-10-13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | **Boeing** | Entry Level Design and Analysis Engineer - Support Equipt Design, Elect | St Charles, MO | Entry-level job | 2026-10-13 | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227) |
 | **Analog Devices** | Associate Test Engineer - Product Development | Chandler, AZ | Entry-level job | 2026-10-13 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Product-Development_R265969) |
 | **Keysight Technologies** | Tech 2 Intern | Roseville, CA | Internship | 2026-10-12 6:12 PM | [Apply](https://jobs.keysight.com/jobs/54715?icims=1) |

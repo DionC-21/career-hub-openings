@@ -383,8 +383,8 @@
 | **Synopsys Inc** | Hardware Verification Engineer, Entry Level | Sunnyvale, CA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a479739c2d11a6a46672b3a) |
 | **Bio-Techne** | Hardware Engineer Intern | San Jose, CA | Internship | 2026-07-04 6:24 AM | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533) |
 | **NVIDIA** | Applied Machine Learning Engineer, Circuit Design - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/69f28b10ab4ec4779fff99e8) |
-| **Persistent Systems, LLC** | Intern - Hardware Engineer (Fall 2026) | New York, NY, US | Internship | 2026-07-02 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a395e86214ae004c7a1e0f9) |
 | **X Development** | PhD Residency Intern - Physical ML & Hardware-in-the-Loop - Future of Compute | Mountain View, CA | Internship | 2026-07-02 6:30 PM | [Apply](https://x.company/careers/8616839002?gh_jid=8616839002) |
+| **Persistent Systems, LLC** | Intern - Hardware Engineer (Fall 2026) | New York, NY, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a395e86214ae004c7a1e0f9) |
 | **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
 | **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
 | **Amazon** | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |

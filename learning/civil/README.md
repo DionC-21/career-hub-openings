@@ -14,6 +14,19 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Procore certifications](https://www.procore.com/en-ae/certification) | Construction management | Free | A student certification plus role-based ones; links straight to LinkedIn |
 | [SOLIDWORKS Simulation Associate (CSWA-S)](https://blogs.solidworks.com/products/solidworks/lesson-10-solidworks-academic-certification-solidworks-simulation-associate-cswa-s/) | Structural analysis | Free through a provider school | Recommended for structural and civil undergraduates |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
+| [Siemens Mobility: Project Manager job simulation](https://www.theforage.com/simulations/siemens-mobility/project-management-qydx) | Siemens Mobility | Free, 1-2 hours | Rail project management |
+| [CBRE: Project Management job simulation](https://www.theforage.com/simulations/cbre/project-management-x2vz) | CBRE | Free, 1-2 hours | Building project management |
+| [MathWorks: MATLAB Onramp](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted) | MathWorks | Free, about 2 hours | Certificate on completion, no exam |
+| [Getting Started with Ansys Mechanical](https://innovation.ansys.com/public/learning/courses/getting-started-with-ansys-mechanical) | Ansys | Free digital badge | Structural finite element analysis |
+| [Structural Simulation Using Ansys Discovery](https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery) | Ansys | Free digital badge | Fast design checks |
+| [Autodesk: Learn Revit in 90 Minutes](https://www.autodesk.com/learn/ondemand/course/learn-revit-in-90-minutes) | Autodesk | Free | Certificate after passing the course test |
+| [Autodesk: Introduction to BIM for Structural Design and Engineering](https://www.autodesk.com/learn/ondemand/course/introduction-to-bim-for-structural-design-and-engineering) | Autodesk | Free | Certificate after passing the course test |
+| [Bentley Systems: STAAD.Pro Recognized Future Professional badge](https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro) | Bentley Systems | Free | Needs 80% on the assessment |
+| [Bentley Education software courses](https://education.bentley.com/) | Bentley Systems | Free for students | MicroStation, OpenRoads and STAAD, with certificates |
+| [Oracle: Primavera Cloud Schedule Management badge](https://mylearn.oracle.com/ou/learning-path/primavera-cloud-schedule-management/94337) | Oracle | Free | Construction scheduling; needs 80% on the assessment |
+| [Grundfos Ecademy](https://www.grundfos.com/solutions/learn/ecademy) | Grundfos | Free | Pumps and water systems; certificates per learning track |
+| [Simpson Strong-Tie: Free training for engineers](https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/) | Simpson Strong-Tie | Free | Connections, anchors and wood framing; continuing education hours |
+| [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Civil 3D, Revit | Courses free; exams paid | Prepare for the Autodesk exams below |
 | [OSHA 10-Hour Construction](https://www.osha.gov/training/outreach) | Site safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [LEED Green Associate](https://umbrex.com/resources/professional-credentials-directory/leed-ga/) | Sustainable buildings | $100 for verified students ($250 standard) | A harder exam version replaced the old one in spring 2026 |

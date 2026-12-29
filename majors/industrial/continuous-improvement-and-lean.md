@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Forward** | Productivity Engineer | Santa Clara, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b206038e8907145b65b69fb) |
 | **Lincoln Industries** | Operational Excellence Intern | Lincoln, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a4ef241a73c892d4c521) |
 | **Bombardier** | Intern/Co-op (Continuous Improvement) | Red Oak, TX | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af7eab935427cce9bb2acb1) |
 | **Regions Bank** | Quality/Process Improvement Analyst I: Consumer Collections (Location: Birmingham, AL) | Hoover, AL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32982276ff64cd1eb50d32) |
@@ -75,7 +76,6 @@
 | **VSE Aviation** | Intern - Industrial Engineer/Quality & Process Improvement (3558) | Bridgeport, WV | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216ef31622c669628fa4a0) |
 | ↳ | Intern - Industrial Engineer/Quality & Process Improvement | Bridgeport, WV | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216e983313803f2057d091) |
 | **Excelitas Technologies Corp.** | Continuous Improvement Intern | Billerica, MA | Internship | 2026-12-15 ~11:24 AM | [Apply](https://jobright.ai/jobs/info/6af7ea0e42ae65e2c8f3a166) |
-| **Forward** | Productivity Engineer | Santa Clara, CA | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b206038e8907145b65b69fb) |
 | **Entegris** | AI Continuous Improvement Co-Op | Decatur, TX | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b20718eb60c288f0739d052) |
 | **ABB** | Continuous Improvement Intern | Phoenix, AZ | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b205a9c8c0267a494464011) |
 | **creative werks** | Sanitation Continuous Improvement Specialist / Company Hiring | Cook County, IL | Entry-level job | 2026-12-14 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b2068ef8c0267a49446444b) |

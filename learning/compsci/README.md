@@ -23,12 +23,75 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [freeCodeCamp](https://freecodecamp.org/) | Software and DevOps | Free | Courses, projects and certifications are all free |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Software and DevOps | Free for verified students | Git and GitHub basics |
 | Linux Foundation introductory courses | Software and DevOps | Free | For example Introduction to Linux |
+| [JPMorganChase: Software Engineering job simulation](https://www.theforage.com/simulations/jpmorgan/advanced-software-engineering-r0fm) | JPMorganChase | Free, 4-5 hours | Java, Spring Boot, Kafka and databases |
+| [Walmart: Advanced Software Engineering job simulation](https://www.theforage.com/simulations/walmart/software-engineering-fceb) | Walmart | Free, 3-4 hours | Self-paced tasks set by Walmart engineers |
+| [Accenture: Coding job simulation](https://www.theforage.com/simulations/accenture-nam/advanced-software-engineering-yjeu) | Accenture | Free | Self-paced tasks from Accenture North America |
+| [AWS: Solutions Architecture job simulation](https://www.theforage.com/simulations/aws-apac/solutions-architecture-ts4o) | AWS | Free | Design a cloud architecture for a client |
+| [Mastercard: Cybersecurity job simulation](https://www.theforage.com/simulations/mastercard/cybersecurity-t8ye) | Mastercard | Free, 1-2 hours | Security awareness team tasks |
+| [BCG: Data Science job simulation](https://www.theforage.com/simulations/bcg/data-science-ccdz) | BCG | Free, 8-9 hours | Customer churn analysis in Python |
+| [Tata: GenAI-Powered Data Analytics job simulation](https://www.theforage.com/simulations/tata/data-analytics-t3zr) | Tata | Free | Data analysis with generative AI |
+| [Deloitte: Data Analytics job simulation](https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy) | Deloitte | Free | Set by Deloitte Australia; open to anyone |
+| [Skyscanner: Front-End Software Engineering job simulation](https://www.theforage.com/simulations/skyscanner/front-end-software-engineering-cbwl) | Skyscanner | Free, 1-2 hours | React date picker task |
+| [MathWorks: Image Processing Onramp](https://matlabacademy.mathworks.com/details/image-processing-onramp/imageprocessing) | MathWorks | Free | Useful for medical imaging and vision |
+| [MathWorks: Machine Learning Onramp](https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning) | MathWorks | Free | Classification from start to finish |
+| [MathWorks: Deep Learning Onramp](https://matlabacademy.mathworks.com/details/deep-learning-onramp/deeplearning) | MathWorks | Free | Image classification with pretrained networks |
+| [NVIDIA: Getting Started with AI on Jetson Nano](https://www.nvidia.com/en-gb/training/online/) | NVIDIA | Free, 8 hours; needs a Jetson Nano | On NVIDIA's self-paced course list |
+| [OpenCV Bootcamp](https://opencv.org/university/free-opencv-course/) | OpenCV | Free, about 3 hours | Computer vision basics |
+| [OpenCV: PyTorch Bootcamp](https://opencv.org/university/free-pytorch-course/) | OpenCV | Free, about 5 hours | Deep learning basics |
+| [Hugging Face: Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/unit0/introduction) | Hugging Face | Free | Pass 80% of the assignments for the certificate |
+| [Hugging Face: AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Hugging Face | Free | Final project scored on a benchmark |
+| [Hugging Face: Model Context Protocol Course](https://huggingface.co/learn/mcp-course/unit0/introduction) | Hugging Face | Free | Connecting models to tools |
+| [Anthropic: Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Anthropic | Free | Course certificate |
+| [Anthropic: Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic | Free | Course certificate |
+| [Anthropic: Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Anthropic | Free | Course certificate |
+| [OpenAI Academy courses](https://academy.openai.com/) | OpenAI | Free | Badges and completion certificates; OpenAI says these are not certifications |
+| [Google: Android Basics with Compose](https://developer.android.com/courses/android-basics-compose/course) | Google | Free | Badges for each pathway |
+| [Google: Introduction to Generative AI](https://www.skills.google/course_templates/536) | Google | Free | Google Skills badge |
+| [Google: Introduction to Large Language Models](https://www.skills.google/course_templates/539) | Google | Free | Google Skills badge |
+| [Google (Kaggle): Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) | Google (Kaggle) | Free | Course certificate |
+| [Google (Kaggle): Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) | Google (Kaggle) | Free | Course certificate |
+| [Google (Kaggle): Pandas](https://www.kaggle.com/learn/pandas) | Google (Kaggle) | Free | Course certificate |
+| [AWS training badges](https://aws.amazon.com/training/badges/) | AWS | Free | Knowledge badges from Skill Builder |
+| [IBM: SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | IBM | Free | IBM digital credentials; pick the course in the catalog |
+| [IBM Z Xplore Concepts badge](https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts) | IBM | Free | Mainframe skills |
+| [Oracle: OCI Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oci-foundations-associate/163512/163541) | Oracle | Free training and exam | A full certification at no cost |
+| [Oracle: OCI AI Foundations Associate](https://mylearn.oracle.com/ou/learning-path/become-an-oci-ai-foundations-associate-2026/163544) | Oracle | Free training and exam | A full certification at no cost |
+| [Databricks Fundamentals](https://www.databricks.com/resources/learn/training/databricks-fundamentals) | Databricks | Free | Digital badge |
+| [Databricks: Generative AI Fundamentals](https://www.databricks.com/resources/learn/training/generative-ai-fundamentals) | Databricks | Free | Digital badge |
+| [Snowflake: Hands-On Essentials: Data Warehousing Workshop](https://learn.snowflake.com/en/courses/uni-essdww101/) | Snowflake | Free | Digital badge |
+| [MongoDB: Associate Developer certification for students](https://www.mongodb.com/students) | MongoDB | Free for students | Through the GitHub Student Developer Pack, after a learning path |
+| [Salesforce: Trailhead Admin Beginner trail](https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner) | Salesforce | Free | Hands-on badges |
+| [Atlassian: Cloud Fundamentals certificate](https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals) | Atlassian | Free | Jira and Confluence basics |
+| [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/) | Neo4j | Free exam | Graph databases |
+| [New Relic Verified Foundation](https://learn.newrelic.com/page/new-relic-verified-foundation-nvf) | New Relic | Free exam | Monitoring and observability |
+| [Datadog: Learning path badges](https://www.datadoghq.com/blog/datadog-learning-paths/) | Datadog | Free | Monitoring and reliability |
+| [Grafana Labs: GROT Academy badges](https://learn.grafana.com/) | Grafana Labs | Free | Dashboards and monitoring |
+| [dbt Fundamentals](https://learn.getdbt.com/courses/dbt-fundamentals) | dbt Labs | Free | Data pipelines |
+| [CockroachDB University](https://learn.cockroachlabs.com/) | Cockroach Labs | Free | Distributed databases |
+| [Postman Academy](https://academy.postman.com/) | Postman | Free | API student expert badges |
+| [HackerRank: SQL (Basic) certificate](https://www.hackerrank.com/skills-verification/sql_basic) | HackerRank | Free, 30 minutes | Timed test |
+| [HackerRank: Problem Solving (Basic) certificate](https://www.hackerrank.com/skills-verification/problem_solving_basic) | HackerRank | Free | Timed test |
+| [HackerRank: Python (Basic) certificate](https://www.hackerrank.com/skills-verification/python_basic) | HackerRank | Free | Timed test |
+| [Cisco: C++ Essentials 1](https://www.netacad.com/courses/c-plus-plus-essentials-1) | Cisco | Free | Completion badge |
+| [Cisco: Python Essentials 1](https://www.netacad.com/courses/python-essentials-1) | Cisco | Free | Completion badge |
+| [Cisco: Networking Basics](https://www.netacad.com/courses/networking-basics) | Cisco | Free, 22 hours | Completion badge |
+| [Cisco: Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity) | Cisco | Free | Completion badge |
+| [Cisco: Ethical Hacker](https://www.netacad.com/courses/ethical-hacker) | Cisco | Free | Longer, hands-on security course |
+| [Fortinet Certified Fundamentals in Cybersecurity](https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity) | Fortinet | Free training | First level of Fortinet's program |
+| [Splunk Academic Alliance](https://www.splunk.com/en_us/resources/splunk-academic-alliance.html) | Splunk (Cisco) | Free for university students | Training and certifications |
+| [Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) | Linux Foundation | Free course | Asked for in embedded and cloud roles |
+| [Linux Foundation: Developing Secure Software (LFD121)](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) | Linux Foundation | Free | Digital badge |
+| [Siemens Healthineers: IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Siemens Healthineers | Free account | Healthcare data exchange; needs 80% to earn the certificate |
+| [BlueDot Impact: Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) | BlueDot Impact | Free | Application rounds through March 2027; certificate not confirmed |
+| [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion) | Cybersecurity | No longer free | The free program stopped taking new people on May 20, 2026 |
 | [CompTIA Security+](https://hackerdna.com/blog/costo-certificacion-security-plus) | Cybersecurity | $439 list; about $209 through CompTIA’s academic store | The usual first paid security certification; new SY0-801 version since November 17, 2026 |
 | [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/learn/training/support/) | Data and AI | Many courses free; paid ones start at $30 | Select courses give a certificate of competency after an assessment |
 | [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality and process improvement | $434 exam; ASQ members save $100 | Green Belt is the version employers ask for most |
+| [Edge AI Fundamentals](https://docs.edgeimpulse.com/knowledge/courses/edge-ai-fundamentals/test-and-certification) | Edge Impulse | No fee listed | Needs 80% on a test you can retake |
+| [NVIDIA: Accelerated Computing in Modern CUDA C++](https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-AC-04+V2) | NVIDIA | $90 | GPU programming with a certificate |
 | **Best paid:** [CISSP](https://www.isc2.org/Insights/2026/05/CISSP-Experiene-Waiver-Updates) | Cybersecurity | $749 | Needs five years of work in two of eight domains. Pass it earlier and you become an Associate of ISC2, with six years to earn the experience |
 | **Best paid:** AWS Solutions Architect Associate | Cloud | Check AWS for the current price | The most requested cloud certification for entry-level roles |
 | **Best paid:** CCNA | Networking | Discounted through the course above | The standard networking credential |

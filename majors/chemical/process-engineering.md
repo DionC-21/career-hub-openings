@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-1,016 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,017 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **BAE Systems** | Materials &amp; Process Engineering Intern, Summer 2027 | Westminster, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de9bec5b0bc482623fe67) |
+| **TTM Technologies** | Process Engineer Intern (Summer 2027) | Syracuse, NY | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32ec84253dbcd7bb02c4e3) |
+| **BAE Systems** | Engineer I - Materials &amp; Process Development Labs | Boulder, CO | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3304ae253dbcd7bb02ca96) |
+| ↳ | Materials &amp; Process Engineering Intern, Summer 2027 | Westminster, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de9bec5b0bc482623fe67) |
 | **IFAB Engineering Partners Ltd.** | Entry Level Process Engineer (Start Summer 2027) | Duluth, GA | Internship | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c1d5a1c613142a3bbd54) |
 | **Teledyne Technologies Incorporated** | Process Development Engineer | Mountain View, CA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b329cf1a1c613142a3bb02f) |
 | **Curtiss-Wright Corporation** | Process Engineer, Assoc. | East Windsor, CT | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6ac006574ac55253f5d671f8) |
@@ -158,8 +160,7 @@
 | **Regeneron** | Process Development Engineer I, Late-Stage Purification | Tarrytown, NY | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6aea31e2fc85f3a394331518) |
 | ↳ | Process Development Associate, Analytics | Tarrytown, NY | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b23f48279cb96bfd8bef02f) |
 | **Eurofins** | mRNA Process Development Scientist | Boston, MA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b1b4b818a4d453428b015b2) |
-| **TTM Technologies** | Process Engineer Intern (Summer 2027) | Syracuse, NY | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ab18ac523005eee3545b082) |
-| ↳ | Process Engineer Intern (Jan-Aug 2027) | Syracuse, NY | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ab18ad8d2a93d5a97ebb478) |
+| **TTM Technologies** | Process Engineer Intern (Jan-Aug 2027) | Syracuse, NY | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ab18ad8d2a93d5a97ebb478) |
 | **Novelis** | Process Engineering Intern | Davenport, IA | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ab14464d2a93d5a97eb990a) |
 | **Harris Corporation** | Associate Process Engineer | Thousand Oaks, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b25f9a614df4cb6e63c824f) |
 | **Green Bay Packaging** | Process Engineer Intern/ Co-op | Richfield, WI | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b05b9012cb8a4d8561c60a2) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-180 postings from 90 to 180 days ago. Many of these have closed.
+181 postings from 90 to 180 days ago. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -46,6 +46,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Illinois Tool Works** | Software Engineer Intern | Appleton, WI | Internship | 2026-09-18 6:20 PM | [Apply](https://careers.itw.com/global/en/job/JR10122) |
 | **Tesla** | Internship - Electrical Engineer - Power Electronics - Optimus - Winter/Spring 2027 | Palo Alto, CA | Internship | 2026-09-18 2:10 AM | [Apply](https://www.tesla.com/careers/search/job/284009) |
 | ↳ | Internship - System Integration & Test Automation Engineer - Energy Engineering - Winter/Spring 2027 | Palo Alto, CA | Internship | 2026-09-18 2:09 AM | [Apply](https://www.tesla.com/careers/search/job/284026) |
+| **KEB America** | Software Design Engineer Intern | Shakopee, MN | Internship | 2026-09-17 2:03 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357) |
 | **NVIDIA** | Architecture Research Intern - Architecture - 2027 | Seattle, WA; Santa Clara, CA; Westford, MA | Research | 2026-09-17 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395) |
 | **Moog** | Associate Test Engineer | Santa Barbara, CA | Entry-level job | 2026-09-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Santa-Barbara-CA/Test-Engineer_R-26-20172) |
 | **Marvell** | Design for Test Intern - MS | Santa Clara, CA | Internship | 2026-09-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Design-For-Test-Intern--MS---Summer-2027_2603788) |

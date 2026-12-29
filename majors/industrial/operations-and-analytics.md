@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tulsa, OK | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6af43958942df8dece52c4c4) |
 | **Integra** | Intern - Operations Engineering | Akron, OH | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dde4a1c613142a3bc69d) |
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
 | **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
@@ -180,8 +181,7 @@
 | **Samsung Electronics** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a3394cb7d2a9b3f64e3af) |
 | **Cleveland Clinic** | Epic Access Optimization Analyst I/II - Capacity Management | Ohio | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a214a18e1c1bd2ce4b824) |
 | **ASML** | Proto Operations Engineer Intern | Wilton, CT | Internship | 2026-12-08 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
-| **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tulsa, OK | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6af43958942df8dece52c4c4) |
-| ↳ | JR14227 2027 Summer Intern, Operations/Engineering | Dickerson, MD | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b11afdf3a8d78505c9be343) |
+| **Reworld Waste** | JR14227 2027 Summer Intern, Operations/Engineering | Dickerson, MD | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b11afdf3a8d78505c9be343) |
 | **Molina Healthcare** | Provider Network & Operations Internship- Freshman and Sophomore | Wisconsin | Internship | 2026-12-07 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6b1718acbacfefb9f725c4b4) |
 | **Avis Budget Group** | Accelerate - IT Solutions and Operations Intern - Summer 2027 | Parsippany, NJ | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6ad66cb0950ef68d51839bcc) |
 | **Siemens** | Energy Market Modeling & Optimization for Smart Grids Internship | Princeton, NJ | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6afaa8811b2ad3687b071dba) |

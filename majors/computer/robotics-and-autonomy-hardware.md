@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
+| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
+| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
@@ -17,9 +20,6 @@
 | **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7b33a1c613142a3b1f0c) |
 | **Evolv Technology** | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Waltham, MA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b2d3d1201d02c0be7f11f1d) |
 | **Evolve Technology** | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Internship | 2026-12-24 10:31 AM | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
-| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
-| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
-| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b2c66efa09435ffa5772903) |
 | **JOST International** | Mechatronics Engineering Intern MI | Grand Haven, MI | Internship | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b2c098a3e6a59afa76cae32) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Johnston, RI | Internship | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c01fe8933287d37336e4e) |

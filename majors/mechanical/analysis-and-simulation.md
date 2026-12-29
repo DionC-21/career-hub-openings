@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-176 postings from the last 90 days, newest first. Updated 2026-12-28.
+177 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
 | ↳ | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
@@ -17,7 +18,6 @@
 | ↳ | Dynamics Engineer (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aa9cc2810b1cd4f41607f8e) |
 | **Leonardo DRS** | Mechanical Engineer I - FEA & Shock | Fitchburg, MA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a56d6c321f64463ad357294) |
 | ↳ | Mechanical Engineer I - FEA & Shock Job Details / Leonardo DRS, Inc. | Fitchburg, MA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6afd305df1e9f80d47c3376a) |
-| **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **American Honda Motor Company, Inc.** | Equipment Production Simulation Engineer | Marysville, OH | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2f32e6241a73c892d44036) |
 | **Pratt Miller** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-23 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c53108933287d37339824) |
 | **Space Dynamics Laboratory** | Structural Analysis & Dynamics Mechanical Engineer | North Logan, UT | Entry-level job | 2026-12-23 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c2c197906d2159fe496a9) |
@@ -167,6 +167,7 @@
 | **SharkNinja France** | SPRING 2027: NOISE & VIBRATIONS ENGINEERING CO-OP (JANUARY TO JUNE) | Needham, MA | Internship | 2026-10-16 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ad215aa810010ec72f5549f) |
 | **Impulse Space** | Dynamics Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-10-16 ~6:19 AM | [Apply](https://jobright.ai/jobs/info/6aac8d7695c707f49dff1bb1) |
 | **Wing** | Simulation Engineering Intern, Summer 2027 | Palo Alto, CA | Internship | 2026-10-13 ~8:59 PM | [Apply](https://jobright.ai/jobs/info/6aceaa5f680c80c8753be27c) |
+| **Draper** | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA | Internship | 2026-10-13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | **Corvid HPC** | HPC/CAE Applications Engineer – Intern / Co-op | Mooresville, NC | Internship | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6acd2a96002e496d4bef0f67) |
 | **K2 Space Corporation** | Dynamics Engineering Intern – Summer 2027 | Torrance, CA | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6a965c399fcec544237325a2) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Flight/System Simulation Engineer Collegiate Associate Intern | Savannah, GA | Internship | 2026-10-07 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ac4123f8ff3fb9b3bc83ec7) |

@@ -37,6 +37,7 @@
 | **Amrize** | Environmental Engineer Intern (Summer 2027) Job Details / Amrize | Midlothian, TX | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b06307c3e56157448ed42eb) |
 | **TRC Companies, Inc.** | Environmental Engineer, Geologist or Scientist | Madison, WI | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b103c136aaa284d4e1ff677) |
 | **City of New York** | Assistant Environmental Engineer/Technical Review | Corona, NY | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b2d0d2f7dc005e5d75740d3) |
+| **Jacobs** | Entry Level Environmental Engineer | El Paso, TX | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b123514ceef8eadd2d738ef) |
 | **NYS Department of Environmental Conservation** | Environmental Permitting Intern (SUNY – University of Buffalo students ONLY) | Buffalo, NY | Internship | 2026-12-23 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6b2c75a2a09435ffa5772e17) |
 | **Ramboll** | Associate Staff Engineer, Civil/Environmental | Syracuse, NY | Entry-level job | 2026-12-23 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b295aa48adab3bec5614f62) |
 | **New York State Office of Mental Health** | Environmental Permitting Intern (SUNY – University of Buffalo students ONLY) | Albany, NY | Internship | 2026-12-23 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b2c3693c59bb841665fc7ea) |
@@ -170,8 +171,7 @@
 | **Ramboll** | Intern, Environmental Engineering/Science | Dublin, OH | Internship | 2026-12-02 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6b1051e1311724ec505f80a8) |
 | **Mott MacDonald** | Environmental Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6af7eeb335427cce9bb2b002) |
 | **Arcadis** | Scientist 1 (Geologist, Environmental Scientist, or Environmental Engineer) | San Diego, CA | Entry-level job | 2026-12-02 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af387bf80020ca3a8976b07) |
-| **Jacobs** | Entry Level Environmental Engineer | El Paso, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6adf9f9bc5c64fa3d9cbdb9f) |
-| ↳ | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
+| **Jacobs** | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
 | ↳ | Environmental Engineering Intern - Summer 2027 | Bellevue, WA | Internship | 2026-12-01 ~11:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f89175f38f8f66eaa1e81) |
 | **AECOM** | Graduate Environmental Engineer | Arlington, VA | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b05f6910e7eacd1ea644d78) |
 | **Langan Engineering & Environmental Services** | Staff Environmental Engineer, Scientist, or Geologist | Princeton, NJ | Entry-level job | 2026-12-01 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af197b212d6a5addb2fe296) |

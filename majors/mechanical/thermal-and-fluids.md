@@ -6,10 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aba82e6be5f1e9325115cdb) |
+| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **WSP in the U.S.** | Early Career Plumbing Engineer | Dallas, TX | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a884635680f314a29d3b25d) |
 | **Mortenson** | MEP Project Engineer I | Rayville, LA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/69a0eb1481476f6176bb46a2) |
 | **Anduril Industries** | Thermal Design Engineer | Costa Mesa, CA | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a88a57d4afae74a0834cc76) |
-| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Vast** | Integration Engineer, Fluid Systems Test | Long Beach, CA | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6af2902616c956f235783e0a) |
 | **LaBella Associates** | Junior Plumbing Engineer | Buffalo, NY | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b1534d68417a14ef18636a5) |
 | **GE Vernova** | Nuclear Thermal Hydraulics Engineer - LOCA & Containment | Wilmington, NC | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b061d3b3e56157448ed390d) |
@@ -187,8 +188,7 @@
 | **Blue Origin** | Thermal Engineer | Greater Seattle Area | Entry-level job | 2026-12-07 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1726facdbb1ec8fa4ac22f) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Boise, ID | Internship | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6aa43dd1422289703bd65ca1) |
 | **Anduril Industries** | Thermal Engineer, Hypersonic Air Vehicles | Costa Mesa, CA | Entry-level job | 2026-12-07 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a8a08ac25fc4e7ae3db42f8) |
-| **LaBella Associates** | Junior Plumbing Engineer | Rochester, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696099f42096f7bd8dfc7) |
-| ↳ | Junior Plumbing Engineer | Ithaca, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954c) |
+| **LaBella Associates** | Junior Plumbing Engineer | Ithaca, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954c) |
 | ↳ | Junior Plumbing Engineer | Elmira, NY | Entry-level job | 2026-12-07 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954d) |
 | **Tesla** | Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027) | Palo Alto, CA | Internship | 2026-12-06 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b1609729f42096f7bd8c403) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-06 ~11:13 AM | [Apply](https://jobright.ai/jobs/info/6afd1a40d96a0d1196c72f7f) |

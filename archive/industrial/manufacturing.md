@@ -6,6 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zimmer Biomet** | 2027 Spring & Summer Co-Op, Manufacturing Engineering | Fair Lawn, NJ | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b0491f658147eafa2993c25) |
+| **Post Holdings** | Process Engineering Intern | Gaylord, MN | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b04c23eb4933fb9f436136d) |
+| **Mercedes-Benz U.S. International, Inc.** | Internship in Assembly Operations (International Student) | Vance, AL | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6b04c1592d88b678f1179794) |
+| **ABB** | Manufacturing Process Engineering Intern- Summer 2027 | Bartlesville, OK | Internship | 2026-11-23 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6af259751aaffa49f7384157) |
+| **Xybix Systems, Inc.** | Manufacturing Engineer | Littleton, CO | Entry-level job | 2026-11-23 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b04cb4a7fd2e33bde097847) |
+| **Senior Bird Bellows** | Manufacturing Engineering Intern | Burbank, CA | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6b04bed2b4933fb9f4360ec5) |
 | **Mercedes-Benz Group AG** | Internship in Assembly Operations (International Student) | Vance, AL | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6b04beaab4933fb9f4360eac) |
 | **Machina Labs** | Robotic Process Engineer, Intern | Chatsworth, CA | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6a5a52d6686b4755d1e14786) |
 | **Idaho National Laboratory** | Advanced Manufacturing Sintering Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-11-23 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6b04b8db13646880439e4bf7) |
@@ -1181,7 +1187,6 @@
 | **Mettler-Toledo International, Inc** | Summer 2027 - Manufacturing Services Engineering Intern (Tampa) | Tampa, FL | Internship | 2026-10-19 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ad698e9950ef68d5183b8fd) |
 | **Mercedes-Benz in the UK** | Internship in Factory Planning - Onsite Support (International Student) | Vance, AL | Internship | 2026-10-19 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ab163f8191d8c340dbda604) |
 | **TS Conductor** | PROCESS ENGINEER | Huntington Beach, CA | Entry-level job | 2026-10-19 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6ad69051e4b94611ab840333) |
-| **Structavia Consulting Engineers** | Manufacturing Engineering Intern | Decatur, AL | Internship | 2026-10-19 ~7:06 PM | [Apply](https://jobright.ai/jobs/info/6ad67e9b67bec1d0d9c6f837) |
 | **Entegris** | Manufacturing Engineering Co-Op | Bloomington, MN | Internship | 2026-10-19 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6aa16f0c500b01124c77c9b0) |
 | ↳ | Manufacturing Engineering Co-Op | Colorado Springs, CO | Internship | 2026-10-19 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6aa3b750959a10d7230d3780) |
 | **3D Glass Solutions, Inc.** | Process Engineer | Albuquerque, NM | Entry-level job | 2026-10-19 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6ad6697852aa6152bb69508f) |
@@ -1829,7 +1834,6 @@
 | **Fervo Energy** | Plant Operations Internship | Milford, UT | Internship | 2026-09-26 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a9b19cbfe45b8490f606d7d) |
 | **Owens Corning** | Manufacturing Engineering Co-Op (Spring 2027) | Toledo, OH | Internship | 2026-09-26 ~2:22 PM | [Apply](https://jobright.ai/jobs/info/6a9af4f090a313642c65733b) |
 | **Eaton** | Manufacturing Engineer | Youngsville, North Carolina | Entry-level job | 2026-09-26 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6aadbf3a3d96632d741afa9c) |
-| **ABB** | Manufacturing Engineering Intern - Summer 2027 | Hackettstown, NJ | Internship | 2026-09-26 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a9ebadca7ba386c5d67363a) |
 | **Gems Setra** | Manufacturing Engineer I | Boxborough, MA | Entry-level job | 2026-09-26 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6ab7ac3a39fd8792cb73e5fb) |
 | **Saab, Inc.** | Manufacturing Engineer (Summer Intern 2027) | West Lafayette, IN | Internship | 2026-09-26 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6a9b090c13883870605964b2) |
 | **Kem Krest** | Manufacturing Intern | Brighton, MI | Internship | 2026-09-25 ~11:51 PM | [Apply](https://jobright.ai/jobs/info/6aabf4ed3d96632d741a85bc) |
@@ -3002,7 +3006,3 @@
 | **Leonardo DRS** | Summer 2026 Manufacturing Engineering Intern | Fort Walton Beach, FL | Internship | 2026-08-08 ~12:48 PM | [Apply](https://jobright.ai/jobs/info/6a21b83e902d19201c7b94c4) |
 | **Samsung Semiconductor** | Photo Process Engineer | Taylor, TX | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/69fb2e5986d5cd46527d3b48) |
 | **Moog Inc.** | Manufacturing Engineer | Murphy, NC | Entry-level job | 2026-08-08 | [Apply](https://jobright.ai/jobs/info/6a06577ff3d6cc51d6392b10) |
-| **FreeForm** | Production Engineer | Los Angeles, CA | Entry-level job | 2026-08-07 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a72be270354c20775f65194) |
-| **Corning Incorporated** | Process Engineer Job Details / Corning | Charlotte, NC, US, 28216 | Entry-level job | 2026-08-07 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6a50b4185165966a1161b234) |
-| **Tokyo Electron US** | Process Engineer-Contract Role | Albany, NY | Entry-level job | 2026-08-07 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a31b3015958816970016577) |
-| **Quest Global** | Associate Manufacturing Engineer - Remote | Phoenix, AZ | Entry-level job | 2026-08-07 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a7626f67b3417772ade6fc1) |

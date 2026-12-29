@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-769 postings from the last 90 days, newest first. Updated 2026-12-28.
+771 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | Internship | 2026-12-28 8:43 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
+| **Cologix** | Business Intelligence & Data Analytics Intern | Ashburn, VA; Columbus, OH; Denver, CO | Internship | 2026-12-28 8:38 PM | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | **Boston Children's Hospital** | People Analytics Intern | Boston, MA | Internship | 2026-12-28 6:04 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841) |
 | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA | Internship | 2026-12-28 2:58 PM | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) |
 | **Cintas** | Data Analytics Intern | Mason, OH | Internship | 2026-12-28 2:46 PM | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |

@@ -6,16 +6,18 @@ Certificates were checked by hand on 2026-12-26. Course lists were collected on 
 
 | Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |
 | --- | --- | --- | --- | --- |
-| [Aerospace engineering](aerospace/README.md) | 16 | 8 | 4 | 105 |
-| [Biomedical engineering](biomedical/README.md) | 10 | 5 | 4 | 119 |
-| [Chemical engineering](chemical/README.md) | 9 | 5 | 4 | 41 |
-| [Civil engineering](civil/README.md) | 15 | 6 | 4 | 3 |
-| [Computer engineering](computer/README.md) | 15 | 7 | 15 | 300 |
-| [Computer science](compsci/README.md) | 27 | 15 | 134 | 1,641 |
-| [Electrical engineering](electrical/README.md) | 15 | 8 | 10 | 106 |
-| [Environmental engineering](environmental/README.md) | 9 | 2 | 4 | 3 |
-| [Industrial engineering](industrial/README.md) | 13 | 6 | 16 | 32 |
-| [Mechanical engineering](mechanical/README.md) | 16 | 8 | 6 | 117 |
+| [Aerospace engineering](aerospace/README.md) | 31 | 22 | 4 | 105 |
+| [Biomedical engineering](biomedical/README.md) | 27 | 21 | 4 | 119 |
+| [Chemical engineering](chemical/README.md) | 16 | 12 | 4 | 41 |
+| [Civil engineering](civil/README.md) | 28 | 19 | 4 | 3 |
+| [Computer engineering](computer/README.md) | 85 | 75 | 15 | 300 |
+| [Computer science](compsci/README.md) | 90 | 76 | 134 | 1,641 |
+| [Electrical engineering](electrical/README.md) | 51 | 42 | 10 | 106 |
+| [Environmental engineering](environmental/README.md) | 17 | 10 | 4 | 3 |
+| [Industrial engineering](industrial/README.md) | 39 | 31 | 16 | 32 |
+| [Mechanical engineering](mechanical/README.md) | 40 | 31 | 6 | 117 |
+
+[Every company certificate in one table](companies.md)
 
 ## Where the courses come from
 

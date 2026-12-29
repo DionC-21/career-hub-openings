@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,225 postings from the last 90 days, newest first. Updated 2026-12-28.
+1,226 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hawaiian Telcom** | Network Engineer I | Honolulu, HI | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b2d45bb01d02c0be7f120dc) |
+| **Chartway Credit Union** | Summer Internship - IT System Administrator | South Jordan, UT | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b2d7af4baa602310700ce3d) |
+| **Bitdeer** | Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX; San Jose, CA | Entry-level job | 2026-12-28 8:36 PM | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
 | **Xpansiv** | DevOps Intern (February- April 2027) | New York, NY | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32df6876ff64cd1eb5263e) |
 | **STR** | Classified Systems Administrator | Atlanta, GA | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b204680999440b862fdb84b) |
 | **BAE Systems** | Lab Systems Administrator &amp; Facility Support Specialist | Rome, New York | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32ab4b2b2cc6cccfe7d8dd) |
@@ -66,9 +69,7 @@
 | **Boeing** | Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems) | El Segundo, CA | Entry-level job | 2026-12-24 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2c7a883e6a59afa76ce29f) |
 | **Maximus** | Cloud Platform Engineer Intern | United States | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b237d38e1324869ae9fa320) |
 | **IBM** | Cloud Developer Intern - Storage - Austin, TX - 2027 | Austin, TX | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6af24df062fb9f5fcd896d54) |
-| **Chartway Credit Union** | Summer Internship - IT System Administrator | South Jordan, UT | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b2d7af4baa602310700ce3d) |
 | **SMX** | System Administrator - MC2 (5933) | Patuxent River, MD | Entry-level job | 2026-12-24 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2d74cb1ed0bb053507175b) |
-| **Hawaiian Telcom** | Network Engineer I | Honolulu, HI | Entry-level job | 2026-12-24 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2d45bb01d02c0be7f120dc) |
 | **NVIDIA** | Systems Research Intern, Observability – Summer 2027 | Santa Clara, CA | Research | 2026-12-24 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b2a3fd56b78cb638371619d) |
 | **Varda Space Industries** | Site Reliability Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6aee632dc7498922fe0cc5a4) |
 | **Pitch Aeronautics** | IT Systems Administrator Intern (Part-Time) | Boise, ID | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b2d47867dc005e5d7574e82) |

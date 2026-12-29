@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-110 postings from the last 90 days, newest first. Updated 2026-12-28.
+111 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Power Supply Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) |
 | **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, CA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280aaf) |
 | **GE Vernova** | GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine) | Bangor, ME | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6adba8355dc7953215a33cb5) |

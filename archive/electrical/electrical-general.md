@@ -6,7 +6,16 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Hewlett Packard Enterprise** | Electrical Engineer Intern | Chippewa Falls, WI | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5f05aea17e3f50eb0064) |
+| **Thermagia Engineering** | Electrical Engineering Intern Assistant | Andover, MA | Internship | 2026-11-20 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b0053c10f536e0ba72730ce) |
+| **Jacobs** | Electrical Engineering Intern - Summer 2027 | Conshohocken, PA | Internship | 2026-11-20 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b0059dfd1fe3bc162e3aecb) |
+| **Rehlko** | Electrical Engineering Intern 2027 | Sheboygan, WI | Internship | 2026-11-20 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6aab5caff6bd9d2d17c1c5e5) |
+| **Noble Machines** | Electrical Engineer (Early Career) | Sunnyvale, CA | Entry-level job | 2026-11-20 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ae3d5bbfb2cd420ace54667) |
+| **Bobcat Company** | Electrical Test Engineer Student Experience - Spring 2027 Job Details / Doosan Corp | Bismarck, North Dakota | Internship | 2026-11-20 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6af904e1a68705504beb9435) |
+| **Our Next Energy** | Electrical Engineer | Novi, MI | Entry-level job | 2026-11-20 2:43 AM | [Apply](https://recruiting.ultipro.com/our1002onxe/JobBoard/5c7eeefc-e61c-417a-8468-f976a704a34d/OpportunityDetail?opportunityId=369d3ee2-d483-4b00-8814-7e984530877f) |
+| **Jacobs** | Entry Level Electrical Engineer | San Antonio, TX | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6ae36fe6d45dc30fb7d29631) |
+| **Hottinger Brüel & Kjaer** | Electrical Engineer | Willow Grove, PA | Entry-level job | 2026-11-20 | [Apply](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466) |
+| **Hewlett Packard Enterprise** | Electrical Engineering Intern | Spring, Texas | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aed0729a9ea762a040944b9) |
+| ↳ | Electrical Engineer Intern | Chippewa Falls, WI | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aff5f05aea17e3f50eb0064) |
 | **SYNCRIS** | Electrical Engineer I | Bloomington, MN | Entry-level job | 2026-11-19 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6affbb74dd029d798066e521) |
 | **Tektronix** | Electrical Design Engineer Intern (Summer 2027) | Beaverton, OR | Internship | 2026-11-19 ~10:50 PM | [Apply](https://jobright.ai/jobs/info/6aff9ef3b47661ae4a62e68d) |
 | **United Launch Alliance (ULA)** | Electrical Engineer 1 | Centennial, CO | Entry-level job | 2026-11-19 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6afa56de9501ee9620160506) |
@@ -364,14 +373,9 @@
 | **Sierra Space** | Electrical Engineer I (C&DH/GNC Hardware) | Centennial, CO | Entry-level job | 2026-11-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6af38743f6053e296fc7d8e0) |
 | **Tesla** | Associate Electrical Design Engineer, Infrastructure Design | Palo Alto, CA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6af3b8f54ac248020e8d40ea) |
 | **PAE** | Entry Level Electrical Engineer - Boston, MA | Boston, MA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6a74f4c720b26a6e93f49f12) |
-| ↳ | Entry-Level Electrical Engineer | Seattle, WA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab554af6bd9d2d17c1c452) |
 | ↳ | Entry-Level Electrical Engineer | San Francisco, CA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab556d8e1bf0f764af94ee) |
-| ↳ | Entry-Level Electrical Engineer | Boston, MA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab5515c85610f4a484465b) |
-| ↳ | Entry-Level Electrical Engineer | New York, NY | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aebd27965311d97105bc3b1) |
 | ↳ | Entry-Level Electrical Engineer | Denver, CO | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab714d8e1bf0f764af98f8) |
-| ↳ | Entry-Level Electrical Engineer | Portland, OR | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab8dbc8e1bf0f764af9bc8) |
 | ↳ | Entry-Level Electrical Engineer | Los Angeles, CA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aab5548f6bd9d2d17c1c44f) |
-| ↳ | Entry Level Electrical Engineer - Spokane, WA | Spokane, WA | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ada76c1950ef68d51857df4) |
 | **WSP** | Electrical Engineering Intern - Summer 2027 | Hamilton, NJ | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af3998e769e9374033c8192) |
 | **Kimley-Horn** | Electrical Engineering Analyst | Greenwood Village, CO | Entry-level job | 2026-11-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6af398cd769e9374033c7faf) |
 | **Stantec** | Electrical Engineering Co-op Student - Winter 2027 | St. John's, NL, Canada | Internship | 2026-11-10 ~5:48 PM | [Apply](https://jobright.ai/jobs/info/6af3869cf6053e296fc7d832) |
@@ -3002,7 +3006,3 @@
 | **General Dynamics** | Electrical Engineer – Entry Level *CLEARANCE REQUIRED* | Pittsfield, MA | Entry-level job | 2026-08-11 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a7b4733b933773d16be639f) |
 | **Florida Municipal Power Agency** | Electrical Engineer Intern | Orlando, FL | Internship | 2026-08-11 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a7b4d57ecfd29770753806f) |
 | **Danfoss** | Electrical Engineer Intern | Tallahassee, FL | Internship | 2026-08-11 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6a5e997bf29acc1a11748900) |
-| **L3Harris Technologies** | Assoc, Electrical Engrg | Rochester, New York | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a7aac05a26ccc369f83f1f7) |
-| ↳ | Associate, Electrical Engineer | Yorba Linda, CA | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a7b0bad3b399d106e4d410e) |
-| **Intertek** | Project Engineer - Electrical Safety | 1809 10th Street, Suite 400, Plano, TX, 75074, US | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a2cc7efa1d15e3c552fd265) |
-| ↳ | Project Engineer - Electrical Safety | Plano, TX | Entry-level job | 2026-08-11 ~9:43 AM | [Apply](https://jobright.ai/jobs/info/6a609b92a4b66100689cbca3) |

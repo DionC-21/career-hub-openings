@@ -244,7 +244,7 @@
 | **Zipline** | Autonomy Flight Test Specialist | Half Moon Bay, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f458d12f8b43cf397d0cc) |
 | **SpaceX** | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4199f6b526a24fc3131b4e) |
 | **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
-| **Rocket Lab** | Avionics Automation Test Engineer I | Long Beach, CA | Entry-level job | 2026-07-02 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6a46f7d04f64ba41dcb55980) |
+| **Rocket Lab** | Avionics Automation Test Engineer I | Long Beach, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46f7d04f64ba41dcb55980) |
 | **Penn State University** | Guidance and Control Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461ff8c2d11a6a4666bf92) |
 | **General Dynamics** | Guidance Assembly/Wire | Pittsfield, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d2e7971cd25b06f9058e) |
 | **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |

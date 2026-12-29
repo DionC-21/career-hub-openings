@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PAR Systems** | Early Career System Integration (SIE) Mechanical Engineer | Shoreview, MN | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6a98c1c02a9acd80bd63) |
+| **PAE** | Entry-Level Mechanical Engineer | New York, NY | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7d58b47661ae4a62d6da) |
 | **Intel** | Mechanical or Electrical Tool Install Engineer | Hillsboro, OR | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6aa2b47661ae4a62c79a) |
 | **Clark & Enersen** | Mechanical Engineer | Fort Collins, CO | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7cdb865dbcc3f26fd1d5) |
 | **TSI Titanium** | MECHANICAL ENGINEERING INTERN | Derry, PA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7bba72b9be3685292614) |
@@ -3004,5 +3006,3 @@
 | **Wilder Systems Robots** | Mechanical Engineer I | AUSTIN, TX | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a6b226c5c54bc4752ce708d) |
 | **Evergy** | Engineer (Strategic, Mechanical, Electrical, Nuclear, Other) | Burlington, Kansas | Entry-level job | 2026-07-30 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a6b2dccc00ae03109f82b10) |
 | **Roush** | Mechanical Engineering Intern - Fall 2026 | Livonia, MI | Internship | 2026-07-30 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6b244657120971bf3a507f) |
-| **AeroSpec, Inc.** | Mechanical Engineering Intern | Chandler, AZ | Internship | 2026-07-30 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6b27255c54bc4752ce7817) |
-| **Verustruct** | Mechanical Engineer, Level I | Torrance, CA | Entry-level job | 2026-07-30 | [Apply](https://jobright.ai/jobs/info/6a6c0aa35c54bc4752cec3ca) |

@@ -13,6 +13,13 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [SAChE process safety certificates](https://aiche.org/sache) | Process safety | Free with a free AIChE undergraduate membership | Non-members pay $159–$239 per course; each course is its own certificate |
 | [CCPS Process Safety Fundamentals Certificate (CCPSf)](https://chenected.aiche.org/2024/06/chat-louisa-nara-process-safety-resources-every-level-expertise) | Process safety | Free for students who complete the SAChE courses | Awarded for passing 24 of the 36 SAChE courses with at least 80% on each |
 | [GitHub Foundations](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) | Any major that writes code | Free for students verified through GitHub Education | Version control and collaboration basics |
+| [Pfizer: Molecule to Market job simulation](https://www.theforage.com/simulations/pfizer-uk/molecule-market-prll) | Pfizer | Free, 4-5 hours | How a medicine is developed; set by Pfizer UK |
+| [MathWorks: MATLAB Onramp](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted) | MathWorks | Free, about 2 hours | Certificate on completion, no exam |
+| [Intro to Ansys Fluent](https://innovation.ansys.com/public/learning/courses/intro-to-ansys-fluent) | Ansys | Free digital badge | Computational fluid dynamics |
+| [Fluid Flow Simulation Using Ansys Discovery](https://innovation.ansys.com/public/learning/courses/fluid-flow-simulation-using-ansys-discovery) | Ansys | Free digital badge | Fast flow checks |
+| [Grundfos Ecademy](https://www.grundfos.com/solutions/learn/ecademy) | Grundfos | Free | Pumps and water systems; certificates per learning track |
+| [Agilent University free courses](https://www.agilent.com/en/training-events/events/agilent-education) | Agilent | Free self-paced library | Chromatography and spectroscopy |
+| [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [OSHA 10-Hour General Industry](https://www.osha.gov/training/outreach) | Plant safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Process improvement | $434 | No experience required |
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |

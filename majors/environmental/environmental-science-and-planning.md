@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-563 postings from the last 90 days, newest first. Updated 2026-12-28.
+564 postings from the last 90 days, newest first. Updated 2026-12-28.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mt. Cuba Center** | Plant Conservation Science Internship | Hockessin, Delaware | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b2449dd79cb96bfd8bf1f63) |
+| **AriensCo** | Conservation Intern | Brillion, WI | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cd91241a73c892d4d40d) |
 | **Apex Companies** | Environmental Scientist | Lakewood, CO | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b32cffaa1c613142a3bc2e0) |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
@@ -101,7 +103,6 @@
 | ↳ | Intern - Fisheries Management (Summer) | Webster, SD | Internship | 2026-12-17 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6ac7f65d44d6e65604a0549b) |
 | **AECOM** | Environmental Scientist | Chicago, IL | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b06143f3e56157448ed3441) |
 | **State of South Dakota** | Intern - Fisheries Management (Summer) | Rapid City, SD | Internship | 2026-12-17 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6b2454d04f423626a864e68d) |
-| **Mt. Cuba Center** | Plant Conservation Science Internship | Hockessin, Delaware | Internship | 2026-12-17 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b2449dd79cb96bfd8bf1f63) |
 | **EA Engineering, Science, and Technology, Inc., PBC** | Early Career Environmental Scientist | Sacramento, CA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b243323426e365208324d61) |
 | **Schnabel Engineering** | Geologist Intern | Greensboro, NC | Internship | 2026-12-17 ~12:05 PM | [Apply](https://jobright.ai/jobs/info/6a957914dfb52f4cf300f5d2) |
 | **Kimley-Horn** | Environmental Science Intern | Tampa, FL | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b11e231ceef8eadd2d70c83) |

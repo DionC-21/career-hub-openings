@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
+| ↳ | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
 | **General Atomics Aeronautical Systems** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2021038c0267a494462ae3) |
 | **General Atomics** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b2028d8e8907145b65b55bb) |
 | **Eaton** | Multi-Family &amp; Sustainability Analyst | Fairfax, VA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b20281f999440b862fdae0f) |
@@ -34,7 +36,6 @@
 | ↳ | Sustainability Strategist | Los Angeles, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b240b32426e36520832334b) |
 | ↳ | Sustainability Strategist | Portland, OR | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b240b274f423626a864ba2a) |
 | **RISE** | Clean Energy Intern | Cranston, Rhode Island | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29c8a98c05d77f412748fd) |
-| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
 | **HDR** | Renewable Energy Intern-RR | Round Rock, TX | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29bb96b389ac6326acffa1) |
 | **Rise Group Capital** | Clean Energy Intern | Cranston, RI | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b29abb7095adb9185293a99) |
 | **American Honda Motor Company, Inc.** | Environmental/Safety/Sustainability Co-op/Intern - Fall 2027 | East Liberty, OH | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b2999278adab3bec5617185) |
@@ -107,7 +108,6 @@
 | **Cell Signaling Technology (CST)** | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b037848f8aac3fb5bbe47ee) |
 | **BMW Group** | Sustainability and Efficiency Intern (Summer 2027) | Spartanburg, SC | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179154d3076a5cf9a9ce0f) |
 | **Tesla** | Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b1362f694d171c12f0e1bba) |
-| **PAE** | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-04 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
 | **Veolia / North America** | Sustainability Analyst | Boston, MA | Entry-level job | 2026-12-04 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b134a1c1d0a5ca530b42b5a) |
 | **Veolia** | Sustainability Analyst | Boston, MA | Entry-level job | 2026-12-04 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b132daf27e95e21ac717d04) |
 | **Populous** | Building Performance Analyst | New York, NY | Entry-level job | 2026-12-04 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6aee06625c81f621d3110a7a) |

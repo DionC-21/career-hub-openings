@@ -2,19 +2,35 @@
 
 [All events](README.md) · [Openings](../majors/computer/README.md) · [Certificates and courses](../learning/computer/README.md)
 
-38 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-28.
+54 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-28.
 
 Hackathons are on [their own page](hackathons.md).
 
-## Society and career conferences
+## Society, career and company conferences
 
-Checked by hand on 2026-12-26. These are the ones with career fairs and student programs.
+Checked by hand on 2026-12-26 or later. Society ones have career fairs and student programs; company ones are run by employers.
 
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
+| [DesignCon 2027](https://www.designcon.com/) | Feb 2–4, 2027 | Santa Clara, CA | Electronics industry | Chip, board and system design. Check the site |
+| [RISC-V Summit North America 2027](https://riscv.org/) | Feb 16–18, 2027 | San Francisco, CA | RISC-V International | Open processor architecture. Check the site |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
+| [SNUG Silicon Valley 2027](https://www.synopsys.com/community/snug/snug-silicon-valley.html) | Mar 10–11, 2027 | Santa Clara, CA | Synopsys | Chip design users group. Dates come from an event calendar; confirm on the site. Check the site |
+| [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | Mar 15–18, 2027 | San Jose, CA and online | NVIDIA | AI, robotics and accelerated computing. Paid; check for student and virtual options |
 | [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |
+| [CadenceLIVE Silicon Valley 2027](https://events.cadence.com/CadenceLIVESV27) | Apr 6–7, 2027 | Santa Clara, CA | Cadence | Chip, board and system design. Check the site |
 | [National Conference on Undergraduate Research (NCUR) 2027](https://www.cur.org/events-services/ncur/) | Apr 12–14, 2027 | Grand Rapids, MI | Council on Undergraduate Research | Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027 |
+| [Google Cloud Next 2027](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open) | Apr 13–15, 2027 | Las Vegas, NV | Google | Cloud and AI. Paid |
+| [MathWorks Automotive Conference 2027](https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html) | May 4, 2027 | Plymouth, MI | MathWorks | Vehicle software and controls. Check the site |
+| [User2User North America 2027](https://www.siemens.com/en-us/events/u2u-conference/north-america/) | May 4–5, 2027 | Santa Clara, CA | Siemens EDA | Chip design users. Check the site |
+| [Automate 2027](https://www.automateshow.com/) | May 10–13, 2027 | Las Vegas, NV | Robotics industry (A3) | The largest robotics show in North America; many employers exhibit. Free registration |
+| [VMware Explore 2027](https://www.vmware.com/explore/us) | May 10–13, 2027 | Las Vegas, NV | Broadcom (VMware) | Virtualization and private cloud. Paid |
+| [Dell Technologies World 2027](https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview) | May 24–27, 2027 | Las Vegas, NV | Dell | Computing infrastructure. Paid |
+| [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | May 24–27, 2027 | Boston, MA | Red Hat | Open source and Linux. Paid |
+| [Cisco Live US 2027](https://www.ciscolive.com/global.html) | Jun 6–10, 2027 | Las Vegas, NV | Cisco | Networking and security. Paid |
+| [KiCon North America 2027](https://kicon.kicad.org/na2027/) | Jun 9–11, 2027 | San Jose, CA | KiCad | Open source circuit board design. Paid |
+| [Microsoft Build 2027](https://build.microsoft.com/) | Jun 9–10, 2027 | San Francisco, CA | Microsoft | Developer conference. Check the site |
+| [HPE Discover 2027](https://www.hpe.com/us/en/discover.html) | Jun 21–24, 2027 | Las Vegas, NV | Hewlett Packard Enterprise | Servers, storage and networking. Paid |
 | [Design Automation Conference (DAC 2027)](https://ieee-ceda.org/event/conference/2027-64th-ieeeacm-design-automation-conference) | Jul 11–14, 2027 | San Jose, CA | IEEE and ACM | Chip design and design automation, with an exhibit floor of semiconductor employers |
 | [SHPE National Convention 2027](https://shpe.org/2027) | Oct 6–9, 2027 | Houston, TX | Society of Hispanic Professional Engineers | Career fair; some listing sites show a different city and week, the dates here are from shpe.org |
 | [AISES National Conference 2027](https://aises.org/events/2027-national-conference/) | Oct 14–16, 2027 | Aurora, CO | AISES | STEM careers and education for Indigenous peoples |
@@ -72,3 +88,5 @@ Online and free to join live. Each page was read on the date shown.
 | Series | Run by | When | Note | Checked |
 | --- | --- | --- | --- | --- |
 | [IEEE free webinars and virtual events](https://innovate.ieee.org/free-webinars-from-ieee/) | IEEE | Live and recorded | Mostly on using IEEE Xplore for research and patents | Dec 27, 2026 |
+| [All About Circuits industry webinars](https://www.allaboutcircuits.com/industry-webinars/) | Analog Devices and others | See the page | Sessions from Analog Devices, Altium and others, on demand | Dec 28, 2026 |
+| [DesignCon on-demand webinars](https://prod65.designcon.com/en/resources/webinars.html) | Keysight and others | See the page | Signal integrity and high-speed boards | Dec 28, 2026 |
