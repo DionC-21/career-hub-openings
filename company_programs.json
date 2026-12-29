@@ -5375,7 +5375,7 @@
    "level": "Beginner",
    "length": "4-6 hours",
    "certificate": "Certificate and pin",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5481,7 +5481,7 @@
    "level": "Exam",
    "certificate": "Certificate",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5544,7 +5544,7 @@
    "academy": "Onshape Learning Center",
    "level": "Beginner",
    "certificate": "Certificate of completion",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5567,7 +5567,7 @@
    "length": "3 hours",
    "certificate": "Certificate and digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5652,7 +5652,7 @@
    "level": "Beginner",
    "certificate": "Procore certificate for LinkedIn",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5674,7 +5674,7 @@
    "length": "1-2 hours",
    "certificate": "Procore certificate for LinkedIn",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5696,7 +5696,7 @@
    "length": "3.5 hours",
    "certificate": "Procore certificate for LinkedIn",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5716,7 +5716,7 @@
    "level": "Beginner",
    "certificate": "Digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5757,7 +5757,7 @@
    "level": "Beginner",
    "length": "4 to 6 weeks, 2-3 hours a week",
    "certificate": "Certificate of completion",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5778,7 +5778,7 @@
    "level": "Beginner",
    "length": "2 hours",
    "certificate": "Certificate of achievement",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5800,7 +5800,7 @@
    "length": "7 courses",
    "certificate": "Series certificate",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5821,7 +5821,7 @@
    "level": "Beginner",
    "certificate": "Certificate of achievement",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5842,14 +5842,14 @@
    "level": "Beginner",
    "length": "15 modules",
    "certificate": "Training certificate",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
    "company": "FDA",
    "type": "certificate",
    "name": "CDRH Learn: how FDA regulates medical devices",
-   "url": "https://www.fda.gov/cdrhlearn",
+   "url": "https://www.fda.gov/training-and-continuing-education/cdrh-learn",
    "cost": "Free",
    "free": true,
    "majors": [
@@ -5953,7 +5953,7 @@
    "academy": "AspenTech University",
    "level": "Exam",
    "certificate": "Certificate and digital badge",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5976,7 +5976,7 @@
    "level": "Beginner",
    "certificate": "Digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -5999,7 +5999,7 @@
    "level": "Beginner",
    "certificate": "Digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6022,7 +6022,7 @@
    "level": "Beginner",
    "certificate": "Digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6045,7 +6045,7 @@
    "level": "Intermediate",
    "certificate": "Digital badge",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6129,7 +6129,7 @@
    "level": "Beginner",
    "length": "14 short modules",
    "certificate": "Certificate",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6152,7 +6152,7 @@
    "length": "3 modules",
    "certificate": "Certificate",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6174,7 +6174,7 @@
    "level": "Intermediate",
    "certificate": "Certificate",
    "catalog": true,
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6193,7 +6193,7 @@
    "academy": "SAP Learning",
    "level": "Beginner",
    "certificate": "SAP certification",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   },
   {
@@ -6213,7 +6213,7 @@
    "academy": "FAA",
    "level": "Exam",
    "certificate": "FAA remote pilot certificate",
-   "checked_how": "read",
+   "checked_how": "opened",
    "checked": "2026-12-29"
   }
  ]

@@ -265,6 +265,24 @@
    "title": "Universal Robots Academy",
    "final": ""
   },
+  "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/": {
+   "result": "ok",
+   "status": 200,
+   "title": "e-Series e-Learning",
+   "final": ""
+  },
+  "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/e-series-pro-track/": {
+   "result": "ok",
+   "status": 200,
+   "title": "e-Series Pro Track",
+   "final": ""
+  },
+  "https://academy.universal-robots.com/free-e-learning/risk-assessment-e-learning": {
+   "result": "ok",
+   "status": 200,
+   "title": "Risk Assessment e-Learning",
+   "final": ""
+  },
   "https://ace.awwa.org/": {
    "result": "ok",
    "status": 200,
@@ -358,6 +376,12 @@
    "status": 200,
    "title": "Earn the Atlassian Cloud Fundamentals certificate | Learning - Atlassian Community",
    "final": ""
+  },
+  "https://credly.com/org/ni/badge/labview-syntax": {
+   "result": "ok",
+   "status": 200,
+   "title": "LabVIEW Syntax - Credly",
+   "final": "https://www.credly.com/org/ni/badge/labview-syntax"
   },
   "https://dash.datadoghq.com/": {
    "result": "ok",
@@ -453,6 +477,12 @@
    "title": "HackUTD",
    "final": ""
   },
+  "https://help.agi.com/stk/Content/training/Certification.htm": {
+   "result": "ok",
+   "status": 200,
+   "title": "Become Level 1 - STK Certified",
+   "final": ""
+  },
   "https://huggingface.co/learn/agents-course/unit0/introduction": {
    "result": "ok",
    "status": 200,
@@ -504,6 +534,14 @@
    "status": "The read operation timed out"
   },
   "https://innovation.ansys.com/public/learning/courses/structural-simulation-using-ansys-discovery": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovationspace.ansys.com/?p=48133": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://innovationspace.ansys.com/product/level-1-odtk-certification/": {
    "result": "blocked",
    "status": "The read operation timed out"
   },
@@ -561,11 +599,23 @@
    "title": "Oracle MyLearn",
    "final": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-foundations-associate/163541"
   },
+  "https://learn.procore.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Procore Learning",
+   "final": ""
+  },
   "https://learn.snowflake.com/en/courses/uni-essdww101/": {
    "result": "ok",
    "status": 200,
    "title": "",
    "final": "https://learn.snowflake.com/en/courses/OD-ESS-DWW/"
+  },
+  "https://learning.sap.com/jumpstart-your-career-as-a-student": {
+   "result": "ok",
+   "status": 200,
+   "title": "Student edition for SAP Learning",
+   "final": "https://learning.sap.com/free-student-edition"
   },
   "https://matlabacademy.mathworks.com/details/circuit-simulation-onramp/circuits": {
    "result": "ok",
@@ -725,6 +775,12 @@
    "title": "Home | Google Summer of Code",
    "final": ""
   },
+  "https://support.procore.com/certification/courses": {
+   "result": "ok",
+   "status": 200,
+   "title": "Procore Certification - Courses - Procore",
+   "final": ""
+  },
   "https://swe.org/apply-for-a-swe-scholarship/": {
    "result": "ok",
    "status": 200,
@@ -739,6 +795,24 @@
    "result": "ok",
    "status": 200,
    "title": "Admin Beginner | Salesforce Trailhead",
+   "final": ""
+  },
+  "https://training.fema.gov/is/": {
+   "result": "ok",
+   "status": 200,
+   "title": "NDEMU | Independent Study Program",
+   "final": "https://training.fema.gov/programs/independent-study/"
+  },
+  "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en": {
+   "result": "ok",
+   "status": 200,
+   "title": "NDEMU | Introduction to the Incident Command System, ICS 100 | IS-100.C",
+   "final": "https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en"
+  },
+  "https://training.fema.gov/programs/independent-study/pds.aspx": {
+   "result": "ok",
+   "status": 200,
+   "title": "NDEMU | Independent Study Program | Professional Development Series",
    "final": ""
   },
   "https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity": {
@@ -800,10 +874,8 @@
    "final": ""
   },
   "https://www.agi.com/events": {
-   "result": "ok",
-   "status": 200,
-   "title": "AGI: Events",
-   "final": ""
+   "result": "blocked",
+   "status": "timed out"
   },
   "https://www.agilent.com/en/training-events": {
    "result": "blocked",
@@ -821,7 +893,23 @@
    "result": "blocked",
    "status": 403
   },
+  "https://www.aiche.org/academy/courses/ela953/sacher-certificate-program-introduction-managing-process-safety-hazards": {
+   "result": "blocked",
+   "status": 403
+  },
   "https://www.aiche.org/community/awards/student-awards-competitions": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiche.org/ili/academy/courses/ela908/sacher-process-safety-lessons-taught-experience": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiche.org/ili/academy/courses/ela950/sacher-introduction-process-safety": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.aiche.org/ili/academy/courses/ela952/sacher-identifying-minimizing-process-safety-hazards": {
    "result": "blocked",
    "status": 403
   },
@@ -865,7 +953,25 @@
    "title": "ASC Regions 6 & 7 Student Competition",
    "final": ""
   },
+  "https://www.aspentech.com/en/knowledge/aspen-user-certification-program": {
+   "result": "ok",
+   "status": 200,
+   "title": "Aspen User Certification Program | AspenTech",
+   "final": ""
+  },
   "https://www.autodesk.com/autodesk-university/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/certification/all-certifications/cad-mechanical-design-associate": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/certification/learn/course/autocad-design-drafting-cert-prep/2oqqxc8O1EHIfKRbJvW1Ae": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.autodesk.com/certification/learn/course/fusion360-design-for-manufacturing-cert-prep/6T5V2JIOMyyzjYeqdRFwVU": {
    "result": "blocked",
    "status": 403
   },
@@ -892,6 +998,10 @@
    "status": 200,
    "title": "AWWA Scholarship Program - American Water Works Association",
    "final": ""
+  },
+  "https://www.bentley.com/education/edu-learn": {
+   "result": "blocked",
+   "status": 403
   },
   "https://www.bmes.org/2026/student-design-competition": {
    "result": "ok",
@@ -971,6 +1081,12 @@
    "title": "Learn How to Use COMSOL Multiphysics® in a Guided Session",
    "final": ""
   },
+  "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-openroads-designer.1": {
+   "result": "ok",
+   "status": 200,
+   "title": "Bentley Education: Recognized Future Professional - OpenRoads Designer - Credly",
+   "final": ""
+  },
   "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro": {
    "result": "ok",
    "status": 200,
@@ -981,6 +1097,24 @@
    "result": "ok",
    "status": 200,
    "title": "IBM Z Xplore - Concepts - Credly",
+   "final": ""
+  },
+  "https://www.credly.com/org/ni/badge/labview-diagnostics": {
+   "result": "ok",
+   "status": 200,
+   "title": "LabVIEW Diagnostics - Credly",
+   "final": ""
+  },
+  "https://www.credly.com/org/ni/badge/labview-environment": {
+   "result": "ok",
+   "status": 200,
+   "title": "LabVIEW Environment - Credly",
+   "final": ""
+  },
+  "https://www.credly.com/org/ni/badge/labview-programming-fundamentals": {
+   "result": "ok",
+   "status": 200,
+   "title": "LabVIEW Programming Fundamentals - Credly",
    "final": ""
   },
   "https://www.danfoss.com/en-us/service-and-support/learning/learning-faq/": {
@@ -1061,6 +1195,12 @@
    "title": "Exchange Home",
    "final": ""
   },
+  "https://www.epa.gov/watershedacademy": {
+   "result": "ok",
+   "status": 200,
+   "title": "Watershed Academy | US EPA",
+   "final": ""
+  },
   "https://www.esri.com/en-us/about/events/devtech/overview": {
    "result": "ok",
    "status": 200,
@@ -1089,6 +1229,18 @@
    "result": "ok",
    "status": 200,
    "title": "AEC Events, Conferences and Webinars",
+   "final": ""
+  },
+  "https://www.esri.com/training/mooc": {
+   "result": "ok",
+   "status": 200,
+   "title": "MOOCs & Live Training Seminars | Free Online Courses",
+   "final": "https://www.esri.com/en-us/training/catalog/live-training-seminars-moocs"
+  },
+  "https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate": {
+   "result": "ok",
+   "status": 200,
+   "title": "How much does it cost to get a remote pilot certificate? | Federal Aviation Administration",
    "final": ""
   },
   "https://www.fpl.com/community/education-funding.html": {
@@ -1377,6 +1529,18 @@
    "title": "NVIDIA GTC AI Conference 2027 | March 15–18 | San Jose, CA",
    "final": ""
   },
+  "https://www.onshape.com/en/blog/onshape-certified-associate-cad-exam": {
+   "result": "ok",
+   "status": 200,
+   "title": "Prove Your CAD Proficiency with the Certified Onshape Associate Exam",
+   "final": ""
+  },
+  "https://www.onshape.com/en/education/student-resources": {
+   "result": "ok",
+   "status": 200,
+   "title": "Student Resources | Onshape for Education",
+   "final": ""
+  },
   "https://www.oracle.com/ai-world/": {
    "result": "ok",
    "status": 200,
@@ -1400,6 +1564,12 @@
   "https://www.pmi.org/kickoff": {
    "result": "blocked",
    "status": 403
+  },
+  "https://www.procore.com/certification": {
+   "result": "ok",
+   "status": 200,
+   "title": "Procore Certification and Training Courses | Procore",
+   "final": ""
   },
   "https://www.procore.com/groundbreak": {
    "result": "ok",
@@ -1442,6 +1612,10 @@
    "final": ""
   },
   "https://www.se.com/us/en/about-us/university/": {
+   "result": "blocked",
+   "status": 403
+  },
+  "https://www.se.com/ww/en/about-us/university/": {
    "result": "blocked",
    "status": 403
   },
@@ -1509,7 +1683,29 @@
    "result": "blocked",
    "status": 403
   },
+  "https://www.solidworks.com/certifications/additive-manufacturing-cswa-additive-manufacturing": {
+   "result": "ok",
+   "status": 200,
+   "title": "Additive Manufacturing (CSWA–Additive Manufacturing) | SOLIDWORKS",
+   "final": ""
+  },
+  "https://www.solidworks.com/certifications/electrical-cswa-electrical": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.solidworks.com/certifications/solidworks-cad-design-academic": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.solidworks.com/certifications/taking-certified-solidworks-associate-cswp-academic-exam": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
   "https://www.solidworks.com/solidworks-certification-program": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.solidworks.com/sw/education/cad-certification-student-program.htm": {
    "result": "blocked",
    "status": "The read operation timed out"
   },
@@ -1522,6 +1718,14 @@
    "status": 200,
    "title": "Splunk Academic Alliance: Free Training & Certifications for Students and Faculty | Splunk",
    "final": ""
+  },
+  "https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html": {
+   "result": "blocked",
+   "status": "The read operation timed out"
+  },
+  "https://www.st.com/content/st_com/en/support/learning/stm32-moocs.html": {
+   "result": "blocked",
+   "status": "The read operation timed out"
   },
   "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html": {
    "result": "blocked",
