@@ -281,7 +281,9 @@
    ],
    "note": "Certificate on completion, no exam",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -299,7 +301,9 @@
    ],
    "note": "Certificate on completion, no exam",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -316,7 +320,9 @@
    ],
    "note": "PID tuning and feedback control",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -332,7 +338,9 @@
    ],
    "note": "Filtering and spectral analysis",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -349,7 +357,9 @@
    ],
    "note": "Useful for medical imaging and vision",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -367,7 +377,9 @@
    ],
    "note": "Classification from start to finish",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -384,7 +396,9 @@
    ],
    "note": "Image classification with pretrained networks",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -399,7 +413,9 @@
    ],
    "note": "Simscape circuits",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -413,7 +429,9 @@
    ],
    "note": "Converters and motor drives",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -428,7 +446,9 @@
    ],
    "note": "Digital communication links",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "Ansys",
@@ -783,7 +803,9 @@
    ],
    "note": "On NVIDIA's self-paced course list",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "NVIDIA",
@@ -798,7 +820,9 @@
    ],
    "note": "GPU programming with a certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Certificate"
   },
   {
    "company": "OpenCV",
@@ -889,7 +913,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "Anthropic",
@@ -904,7 +930,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "Anthropic",
@@ -919,7 +947,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "OpenAI",
@@ -932,7 +962,7 @@
     "compsci",
     "computer"
    ],
-   "note": "Badges and completion certificates; OpenAI says these are not certifications",
+   "note": "The whole academy. Single courses are listed under OpenAI Academy",
    "checked_how": "opened",
    "checked": "2026-12-28"
   },
@@ -1178,7 +1208,9 @@
    ],
    "note": "Digital badge",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Databricks",
@@ -1193,7 +1225,9 @@
    ],
    "note": "Digital badge",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Snowflake",
@@ -1940,7 +1974,9 @@
    "end": "2027-03-18",
    "location": "San Jose, CA and online",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Certificate"
   },
   {
    "company": "Google",
@@ -2031,7 +2067,9 @@
    "end": "2027-06-24",
    "location": "San Francisco, CA and online",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Datadog",
@@ -2375,7 +2413,9 @@
    "end": "2027-05-04",
    "location": "Plymouth, MI",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "Dassault Systemes",
@@ -3487,7 +3527,9 @@
    "note": "Applications usually open between August and October",
    "sector": "Software and tech",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "level": "Intermediate",
+   "certificate": "Certificate"
   },
   {
    "company": "Duolingo",
@@ -3536,7 +3578,9 @@
    "note": "Funded AI safety research with Anthropic mentors. The January 2027 group is closed and the next round is not announced",
    "sector": "AI labs and companies",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "Oak Ridge National Laboratory",
@@ -4103,6 +4147,1211 @@
    "sector": "Industrial, logistics and manufacturing",
    "checked": "2026-12-29",
    "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude 101",
+   "url": "https://academy.claude.com/courses/claude-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Everyday work with Claude and its main features",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude Code 101",
+   "url": "https://academy.claude.com/courses/claude-code-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude Code in a daily development workflow",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude Platform 101",
+   "url": "https://academy.claude.com/courses/claude-platform-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "First steps building on the Claude API",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Claude Cowork",
+   "url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Working with Claude on real files and projects",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "2.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency: Framework and Foundations",
+   "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "How to work with AI well, safely and ethically",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "4 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Capabilities and Limitations",
+   "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "An introduction to how AI works and where it fails",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "3.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Students",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "AI for learning, career planning and coursework",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Builders",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Taking a project from problem to shipped solution with AI",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Scientists (beta)",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "AI in research work",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "3 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Building Effective Human-Agent Teams (beta)",
+   "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Sharing work between people and AI agents",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "45 minutes",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Agent Skills",
+   "url": "https://academy.claude.com/courses/introduction-to-agent-skills",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build, set up and share reusable skills in Claude Code",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1 hour",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Subagents",
+   "url": "https://academy.claude.com/courses/introduction-to-subagents",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Create and use subagents in Claude Code",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "30 minutes",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Build an MCP Server",
+   "url": "https://academy.claude.com/courses/build-an-mcp-server",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Connect Claude to your own tools and data",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "2.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Model Context Protocol: Advanced Topics",
+   "url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Production patterns for MCP servers",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Advanced",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI-Native SDLC Playbook",
+   "url": "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Running a software team's development cycle with AI",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Tool Use with the Messages API",
+   "url": "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Letting Claude call your functions",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Give Claude the Right Context",
+   "url": "https://academy.claude.com/courses/give-claude-the-right-context",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Choosing what a model needs to see",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "2 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Evals",
+   "url": "https://academy.claude.com/courses/introduction-to-evals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Testing an AI application",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1 hour",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude with Amazon Bedrock",
+   "url": "https://academy.claude.com/courses/claude-with-amazon-bedrock",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude through AWS",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "8 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude with Google Cloud's Vertex AI",
+   "url": "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude through Google Cloud",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "8.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI Foundations",
+   "url": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "How language models work, prompting basics and safe use",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 40 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Applied AI Foundations",
+   "url": "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Turn prompting skills into a repeatable workflow",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 50 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Agents and Workflows",
+   "url": "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Direct an agent and refine what it produces",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "2 hours",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI for College Students",
+   "url": "https://academy.openai.com/public/courses/ai-for-college-students-gxgmr",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Study planning, group projects and job search preparation",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 5 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Scope AI Solutions",
+   "url": "https://academy.openai.com/public/courses/scope-ai-solutions-kjplw",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Find where AI helps and plan a solution",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 15 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Evaluate AI Applications",
+   "url": "https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build test cases and measure changes to an app",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 40 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Design and Build Agentic Systems",
+   "url": "https://academy.openai.com/public/courses/design-and-build-agentic-systems-k5uke",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Agent roles, tool limits and handoffs between agents",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours 20 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Build with Retrieval-Augmented Generation",
+   "url": "https://academy.openai.com/public/courses/build-with-retrieval-augmented-generation-2v6xg",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build a retrieval pipeline over your own data",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours 10 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Optimize AI Application Performance",
+   "url": "https://academy.openai.com/public/courses/optimize-ai-application-performance-1k50h",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Compare versions on quality, speed, reliability and cost",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 15 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Get Started with Codex",
+   "url": "https://academy.openai.com/public/courses/get-started-with-codex-jkhsq",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Give Codex a task in a code repository and check its work",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 50 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Extend Codex Workflows",
+   "url": "https://academy.openai.com/public/courses/extend-codex-workflows-4e61p",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Turn recurring coding tasks into shared skills",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Scale Codex Across Teams and Systems",
+   "url": "https://academy.openai.com/public/courses/scale-codex-across-teams-and-systems-jr83a",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Split large changes into parallel, checked tasks",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Advanced",
+   "length": "2 hours 10 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI Leadership",
+   "url": "https://academy.openai.com/public/courses/ai-leadership-kaf7k",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Draft an AI strategy tied to goals and governance",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "3 hours 30 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI LLMs, Associate (NCA-GENL)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on building with large language models",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI Multimodal, Associate (NCA-GENM)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on models that mix text, images and audio",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Accelerated Data Science, Associate (NCA-ADS)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on GPU data science",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Infrastructure and Operations, Associate (NCA-AIIO)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on AI computing hardware and operations",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI LLMs, Professional (NCP-GENL)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Designing, training and fine-tuning large language models",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Agentic AI, Professional (NCP-AAI)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Building AI agent systems",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Accelerated Data Science, Professional (NCP-ADS)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Advanced GPU data science",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "OpenUSD Development, Professional (NCP-OUSD)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "3D scene and simulation pipelines",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Infrastructure, Professional (NCP-AII)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Deploying and validating AI data center hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Networking, Professional (NCP-AIN)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Networks for AI data centers",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Rack and Interconnect, Professional (NCP-ARI)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Rack-level AI hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Operations, Professional (NCP-AIO)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+   "cost": "$500",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Monitoring and tuning AI infrastructure",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Free self-paced courses",
+   "url": "https://www.nvidia.com/en-us/training/find-training/?Free+Courses=Free",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "NVIDIA's current list of free courses. Paid ones start at $30, and joining the free Developer Program gives one paid course at no cost",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA Deep Learning Institute",
+   "level": "Beginner",
+   "length": "2 to 8 hours each",
+   "certificate": "Certificate on select courses",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "AI Agent Fundamentals badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "How AI agents and multi-agent systems work",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Beginner",
+   "length": "About 1 hour",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Analytics Fundamentals badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Dashboards and the modern analytics stack",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Beginner",
+   "length": "About 1 hour",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Platform Administrator badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Administration, governance and security",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Intermediate",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Platform Architect badges for AWS, Azure and Google Cloud",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Setting Databricks up on each cloud",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Intermediate",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Databricks certification exams",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "$200 each",
+   "free": false,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Proctored exams for data engineer, machine learning and other roles. The training is free",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Exam",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Qualcomm",
+   "type": "certificate",
+   "name": "AI Upskilling Certificate: Technical Foundations",
+   "url": "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Technical-Foundations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "note": "Five short courses on AI, generative AI and AI on devices",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Qualcomm Academy",
+   "level": "Beginner",
+   "length": "5 hours",
+   "certificate": "Certificate and badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Qualcomm",
+   "type": "certificate",
+   "name": "AI Upskilling Certificate: Hands-On Development from Model to App",
+   "url": "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Development-from-Model-to-App",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "note": "Three projects from collecting data to running a model on a device",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Qualcomm Academy",
+   "level": "Intermediate",
+   "certificate": "Certificate and badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Siemens",
+   "type": "certificate",
+   "name": "Xcelerator Academy for students",
+   "url": "https://www.siemens.com/en-us/products/designcenter/cad-software/academic/student-software/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Free for students who verify their status; courses on NX, Solid Edge and Simcenter with free student software",
+   "sector": "Automotive and energy",
+   "academy": "Siemens Xcelerator Academy",
+   "level": "Beginner",
+   "certificate": "Course badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Siemens",
+   "type": "certificate",
+   "name": "NX CAD certification for students",
+   "url": "https://plm.sw.siemens.com/en-US/nx/student-software",
+   "cost": "Ask your school about vouchers",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Exams that prove NX design skills. Take the free Academy courses first",
+   "sector": "Automotive and energy",
+   "academy": "Siemens Xcelerator Academy",
+   "level": "Exam",
+   "certificate": "Course badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Arm",
+   "type": "certificate",
+   "name": "Arm Education courses on edX",
+   "url": "https://www.edx.org/school/armeducation",
+   "cost": "Free to audit; small fee for the certificate",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical"
+   ],
+   "note": "Embedded systems, Internet of Things and machine learning on Arm chips",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Arm Education",
+   "level": "Beginner",
+   "certificate": "Paid certificate optional",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Google",
+   "type": "certificate",
+   "name": "Google Skills learning paths and skill badges",
+   "url": "https://www.skills.google/paths",
+   "cost": "Free tier with 35 credits a month",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Hands-on labs in cloud and AI. Paths lead to exams such as Cloud Digital Leader and Associate Cloud Engineer, which are paid",
+   "sector": "Software and tech",
+   "academy": "Google Skills",
+   "level": "Beginner",
+   "certificate": "Skill badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "listed"
   }
  ]
 }

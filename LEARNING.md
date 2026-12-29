@@ -50,3 +50,20 @@ Major keys are the scraper's ten (`compsci` and `computer` are separate, `aerosp
 - If a list changes its layout the count for it drops. Check `lists` in `index.json`.
 
 Rows added from December 27, 2026 on carry their own `checked` date: the linked page was read that day.
+
+## Company academies
+
+Rows of `company_programs.json` with `type: "certificate"` can name an `academy`, a `level` (Beginner, Intermediate,
+Advanced or Exam), a `length` and what the student gets (`certificate`). A row with `catalog: true` is one course of a
+whole academy catalog: it stays out of the per-major certificate lists and shows in `learning/academies.md`.
+
+**For the website.** Everything a page needs is in `data/learning/academies.json`:
+
+    {"updated": "...", "caution": "...", "levels": ["Beginner", "Intermediate", "Advanced", "Exam"],
+     "academies": [{"academy": "Anthropic Academy", "company": "Anthropic", "majors": ["compsci", "computer"], "free": 23,
+                    "courses": [{"name", "url", "level", "length", "cost", "free", "certificate", "note", "checked"}]}]}
+
+Courses are already sorted: beginner first, paid exams last. Each `data/learning/<major>.json` also has `caution` and
+`academies` (name, company, number of courses, number free) for the academies that fit the major.
+Show `caution` wherever certificates are listed. It says that a certificate shows interest but does not replace
+projects, and that two or three matched to a target company are enough.

@@ -68,6 +68,23 @@ def test_filter_leaves_out_what_is_known_or_unrelated():
     assert why(company="Kiewit", majors=["law"]) == "unknown type or major"
 
 
+def test_academies_and_caution():
+    groups = programs.academies("2026-12-30")
+    names = [g["academy"] for g in groups]
+    assert {"Anthropic Academy", "OpenAI Academy", "NVIDIA certification", "MATLAB Academy"} <= set(names)
+    for g in groups:
+        levels = [c["level"] for c in g["courses"] if c["level"]]
+        assert set(levels) <= set(programs.LEVELS), g["academy"]
+        assert levels == sorted(levels, key=programs.LEVELS.index), g["academy"]          # easiest first, exams last
+    page = programs.academies_page("2026-12-30")
+    assert programs.CAUTION in page and programs.CAUTION in programs.page((("certificate", "x"),), "t", "l", "2026-12-30")
+    catalog = [r for r in ROWS if r.get("catalog")]
+    assert catalog and all(r["type"] == "certificate" and r.get("academy") and r.get("level") in programs.LEVELS for r in catalog)
+    listed = {c["url"] for c in programs.add_certificates({"compsci": []}, "2026-12-30")["compsci"]}
+    assert "https://academy.claude.com/courses/claude-101" not in listed              # catalog rows stay out of the major lists
+    assert "https://academy.claude.com/courses/claude-code-in-action" in listed
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

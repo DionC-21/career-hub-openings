@@ -12,6 +12,10 @@ hackathon     data/events/hackathons.json for compsci and computer; the conferen
 program       early-career programs, fellowships and lab internships: data/research/<major>.json and research/companies.md
 scholarship   the same two places, marked as a scholarship
 
+A certificate row can also carry academy (such as "Anthropic Academy"), level (Beginner, Intermediate, Advanced or Exam), length,
+certificate (what you get) and catalog. catalog: true keeps a course out of the per-major lists, so a whole academy catalog does not
+bury them; it shows in learning/academies.md and data/learning/academies.json. CAUTION below goes on every page that lists certificates.
+
 New finds go in through add_programs.py, which leaves out what is already listed or not tied to this repository.
 Python 3.9+, standard library only.
 """
@@ -30,6 +34,20 @@ TYPES = ("certificate", "webinar", "conference", "hackathon", "program", "schola
 POSTED_AS = {"google (kaggle)": "google", "siemens eda": "siemens", "siemens mobility": "siemens", "ni (emerson)": "emerson",
              "splunk (cisco)": "splunk", "broadcom (vmware)": "broadcom", "solidworks (dassault systemes)": "dassault systemes",
              "dell": "dell technologies"}
+
+
+CAUTION = ("A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. "
+           "Pick two or three that match the company or role you want, and list them below your projects.")
+LEVELS = ("Beginner", "Intermediate", "Advanced", "Exam")
+# rows added before academies were named: the academy each company's certificates belong to
+ACADEMY = {"Anthropic": "Anthropic Academy", "OpenAI": "OpenAI Academy", "NVIDIA": "NVIDIA Deep Learning Institute", "MathWorks": "MATLAB Academy",
+           "Cisco": "Cisco Networking Academy", "Ansys": "Ansys Innovation Courses", "Google": "Google Skills", "Google (Kaggle)": "Kaggle Learn",
+           "Hugging Face": "Hugging Face Learn", "Nordic Semiconductor": "Nordic Developer Academy", "Autodesk": "Autodesk Learn",
+           "Oracle": "Oracle University", "IBM": "IBM SkillsBuild", "AWS": "AWS training", "Microsoft": "Microsoft Learn",
+           "Databricks": "Databricks Academy", "Snowflake": "Snowflake University", "MongoDB": "MongoDB University", "Salesforce": "Salesforce Trailhead",
+           "Linux Foundation": "Linux Foundation Training", "Microchip": "Microchip University", "Infineon": "Infineon Academy",
+           "Schneider Electric": "Schneider Electric University", "Universal Robots": "Universal Robots Academy", "Bentley Systems": "Bentley Education",
+           "Siemens Healthineers": "Siemens Healthineers Academy", "Procore": "Procore Learning", "GitHub": "GitHub Education"}
 
 
 def read(name):
@@ -71,6 +89,8 @@ def add_certificates(certs, today=None):
         links = {same(c.get("url")) for c in have}
         names = [c["name"].lower() for c in have]
         for r in of("certificate", m, today):
+            if r.get("catalog"):
+                continue
             title = r["name"] if r["company"].split()[0].lower() in r["name"].lower() else f"{r['company']}: {r['name']}"
             if same(r["url"]) in links or any(n in title.lower() for n in names):
                 continue
@@ -119,6 +139,43 @@ def research_rows(today=None):
                    "pay": r["cost"], "url": r["url"], "note": r["note"], "checked": r["checked"], "kind": r["type"]}
 
 
+def academies(today=None):
+    """Every academy with its courses, easiest first: [{academy, company, majors, courses: [...]}], largest academy first."""
+    groups = {}
+    for r in of("certificate", None, today):
+        name = r.get("academy") or ACADEMY.get(r["company"])
+        if not name:
+            continue
+        g = groups.setdefault(name, {"academy": name, "company": r["company"], "majors": [], "courses": []})
+        g["majors"] = sorted(set(g["majors"]) | set(r["majors"]))
+        g["courses"].append({"name": r["name"], "url": r["url"], "level": r.get("level", ""), "length": r.get("length", ""), "cost": r["cost"],
+                             "free": r["free"], "certificate": r.get("certificate", ""), "note": with_deadline(r, today), "checked": r["checked"]})
+    order = {level: i for i, level in enumerate(LEVELS)}
+    for g in groups.values():
+        g["courses"].sort(key=lambda c: (order.get(c["level"], 1), not c["free"], c["name"].lower()))
+        g["free"] = sum(c["free"] for c in g["courses"])
+    return sorted(groups.values(), key=lambda g: (-len(g["courses"]), g["academy"].lower()))
+
+
+def academies_page(today=None):
+    cell = lambda t: str(t or "").replace("|", "/").replace("\n", " ").strip()
+    groups = academies(today)
+    lines = ["# Company academies", "", "[Openings by major](../README.md) · [Certificates and courses by major](README.md) · "
+             "[Every company certificate](companies.md)", "", f"> **Before you start:** {CAUTION}", "",
+             f"{sum(len(g['courses']) for g in groups)} courses, badges and exams from {len(groups)} company academies. "
+             "Beginner courses come first in each table and paid exams last.", "",
+             "| Academy | Courses | Free | Majors |", "| --- | --- | --- | --- |"]
+    anchor = lambda name: re.sub(r"[^a-z0-9 -]", "", name.lower()).replace(" ", "-")
+    for g in groups:
+        majors = "All" if len(g["majors"]) == len(NAMES) else ", ".join(NAMES[m] for m in g["majors"])
+        lines.append(f"| [{cell(g['academy'])}](#{anchor(g['academy'])}) | {len(g['courses'])} | {g['free']} | {majors} |")
+    for g in groups:
+        lines += ["", f"## {g['academy']}", "", "| Course | Level | Length | Cost | What you get | Note |", "| --- | --- | --- | --- | --- | --- |"]
+        lines += [f"| [{cell(c['name'])}]({c['url']}) | {c['level']} | {cell(c['length'])} | {cell(c['cost'])} | {cell(c['certificate'])} | {cell(c['note'])} |"
+                  for c in g["courses"]]
+    return "\n".join(lines) + "\n"
+
+
 def openings():
     return {re.sub(r"[^a-z0-9]", "", c[0].lower()): c[1] for c in read("data/companies.json").get("companies", [])}
 
@@ -129,6 +186,7 @@ def page(kinds, title, lead, today=None):
     cell = lambda t: str(t or "").replace("|", "/").replace("\n", " ").strip()
     lines = [f"# {title}", "", "[Openings by major](../README.md) · [Certificates and courses](../learning/README.md) · "
              "[Hackathons and conferences](../events/README.md)", "", lead, "",
+             *([f"> **Before you start:** {CAUTION}", ""] if any(k == "certificate" for k, _ in kinds) else []),
              "Openings is how many postings from that company are in this repository now. A blank means no match by name.", ""]
     for kind, heading in kinds:
         part = sorted((r for r in rows if r["type"] == kind), key=lambda r: (r["company"].lower(), r["name"].lower()))
