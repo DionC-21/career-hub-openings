@@ -39,6 +39,12 @@ def test_no_double_certificates():
     assert sum("AWS Educate" in c["name"] for c in certs["compsci"]) == 1
 
 
+def test_old_deadlines_are_not_shown():
+    row = {"note": "N", "deadline": "2027-03-01"}
+    assert programs.with_deadline(row, "2027-03-01") == "N. Apply by 2027-03-01" and programs.with_deadline(row, "2027-03-02") == "N"
+    assert programs.with_deadline({"note": "N"}) == "N"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

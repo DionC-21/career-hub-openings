@@ -56,6 +56,12 @@ def same(url):
     return re.sub(r"^https?://(www\.)?", "", (url or "").split("?")[0]).rstrip("/").lower()
 
 
+def with_deadline(r, today=None):
+    """The note, plus the date to apply by while it is still ahead."""
+    ahead = r.get("deadline") and r["deadline"] >= (today or years.today().isoformat())
+    return f"{r['note']}. Apply by {r['deadline']}" if ahead else r["note"]
+
+
 def add_certificates(certs, today=None):
     """Adds the company rows to {major: [certificate rows]}, skipping what the major already has."""
     for m, have in certs.items():
@@ -66,7 +72,7 @@ def add_certificates(certs, today=None):
             if same(r["url"]) in links or any(n in title.lower() for n in names):
                 continue
             have.append({"name": title, "area": r["company"], "cost": r["cost"], "free": r["free"], "best_paid": False,
-                         "notes": r["note"], "url": r["url"], "cost_source": "", "checked": r["checked"]})
+                         "notes": with_deadline(r, today), "url": r["url"], "cost_source": "", "checked": r["checked"]})
     return certs
 
 
@@ -124,7 +130,7 @@ def page(kinds, title, lead, today=None):
             n = count.get(re.sub(r"[^a-z0-9]", "", key), "")
             majors = "All" if len(r["majors"]) == len(NAMES) else ", ".join(NAMES[m] for m in r["majors"])
             when = f"{r.get('start', '')}{' to ' + r['end'] if r.get('end') and r['end'] != r['start'] else ''} | {cell(r.get('location'))} | " if dated else ""
-            note = cell(r["note"]) + (f". Apply by {r['deadline']}" if r.get("deadline") else "")
+            note = cell(with_deadline(r, today))
             if r["checked_how"] == "listed":
                 note += ". The site hides its page from checks, so confirm the details there"
             lines.append(f"| {cell(r['company'])} | {n} | [{cell(r['name'])}]({r['url']}) | {when}{cell(r['cost'])} | {majors} | {note} |")
