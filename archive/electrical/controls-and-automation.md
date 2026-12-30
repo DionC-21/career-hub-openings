@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-647 postings from 90 to 180 days ago. Many of these have closed.
+644 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -532,7 +532,6 @@
 | **DMC Engineering** | Entry Level Automation Engineer | Boston, MA, US | Entry-level job | 2026-07-22 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6a49485bc2d11a6a46675768) |
 | **Daikin Applied Americas** | Controls System Integrator I | United States | Entry-level job | 2026-07-22 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a60e4fbeaa37f43e758628b) |
 | **LYNA** | Automation Engineer Intern (Growth & GTM) | United States | Internship | 2026-07-22 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6a60d53ea0dbef49469b9339) |
-| **Gotion Inc.** | Junior Controls Engineer | Manteno, IL | Entry-level job | 2026-07-22 ~11:44 AM | [Apply](https://jobright.ai/jobs/info/6a42b448ff87fd527f98531c) |
 | **Interstates** | Control Systems Developer I - Brainerd, MN | Brainerd, MN | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6a3ea382d261407de9803c37) |
 | **ProVal Technologies** | AI Automation Engineer (Entry Level) | Altamonte Springs, FL | Entry-level job | 2026-07-21 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6a4d78214c6c9f7a619f7e25) |
 | **Greenheck Group** | Automation Engineer I/II | Schofield, WI, US | Entry-level job | 2026-07-21 ~6:29 PM | [Apply](https://jobright.ai/jobs/info/6a2730fb4ec8d737d6dfe82c) |
@@ -643,13 +642,11 @@
 | **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
 | **HDR** | Controls Systems Designer/EIT | United States-New York-New York | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a1e84f6dce5db1256d0f034) |
 | **Samsung Semiconductor** | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |
-| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-07-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6a46dcda0dd56c76cc2fb399) |
-| **Brock Solutions** | Control Systems Engineer | Newark, NJ | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46d1653dbab558e29a8c5c) |
-| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
 | **Ultradent Products, Inc.** | Automation Engineering Intern | Salt Lake City, UT | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4758d63dbab558e29aa476) |
 | **Penn State University** | Guidance and Control Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461ff8c2d11a6a4666bf92) |
+| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46dcda0dd56c76cc2fb399) |
+| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
 | **GEA Group** | Electrical Project Engineer - Control Systems | York : 3475 Board Road, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3006eeeace377055eb400d) |
-| **GE Vernova** | Engineer – I&C Systems Design | Wilmington NC USA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a298e33495d985b99424230) |
 | **Daikin Applied Americas** | Controls System Integrator I | Elmhurst, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0e5e8083d7144289818925) |
 | **Daifuku** | Controls Engineer I | Erlanger, KY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42e5831cc9cc2b12fed417) |
 | **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |

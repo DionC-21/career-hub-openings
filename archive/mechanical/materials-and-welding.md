@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-189 postings from 90 to 180 days ago. Many of these have closed.
+190 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lawrence Livermore National Laboratory** | Materials Science Division Graduate Intern - Fall 2026 | Livermore, CA | Internship | 2026-10-31 ~4:24 PM | [Apply](https://jobright.ai/jobs/info/6ae63ae1eab1f967309832dd) |
 | **State of South Dakota** | Intern - Materials and Surfacing Engineering (Summer) | Pierre, SD | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc26e63217d1d13329d867) |
 | **GE Vernova** | Materials Engineer - Nondestructive Evaluation (NDE) | Greenville, SC | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc1c043217d1d13329d2ee) |
 | **FAMU National Alumni Association** | 2026-2027 Facilities Engineering Material Engineering Intern | El Segundo, CA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f2d5c3c457517cc417d) |

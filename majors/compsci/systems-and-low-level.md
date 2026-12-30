@@ -2,10 +2,19 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-729 postings from the last 90 days, newest first. Updated 2026-12-29.
+731 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ENGIE North America Inc.** | Intern_Utility Performance Engineer | Iowa City, IA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34599b266ae79a6dd8389a) |
+| **We Energies** | Intern- Gas Storage Engineering | Fisher, IL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b341bbe7705faf5cbe8cfdf) |
+| **BAE Systems** | Embedded Software Engineer I | Maple Grove, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b21c0307f1a1669054d2e34) |
+| **ENGIE** | Utility Performance Engineer Intern | Iowa City, IA | Internship | 2026-12-29 7:00 PM | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
+| **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
+| **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b3418888a2fac6e2201cdfb) |
+| **Redwire** | Summer Simulation Software Engineering Intern | Denver, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b34017429124bfbce9bc484) |
+| **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL | Internship | 2026-12-29 3:12 PM | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) |
+| **Redwire** | Simulation Software Engineer Intern | Denver, CO | Internship | 2026-12-29 2:07 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
 | **Hidden Level** | Embedded Software Engineering Intern – Summer 2027 | Syracuse, NY | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b2d23bd7dc005e5d7574690) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Entry-level job | 2026-12-29 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c) |
 | **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332) |
@@ -21,6 +30,7 @@
 | **TerraForm Power** | Intern, Performance Engineering | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b3284884eb7c84abddad9de) |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Internship | 2026-12-28 10:39 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) |
 | **Intuitive Machines** | Simulation Software Engineer | San Jose, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6ad64c903dc655658d8e4483) |
+| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34606d266ae79a6dd83940) |
 | **BAE Systems** | Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa15bf92f936e4a53dab61d) |
 | **Samsung Semiconductor** | Intern, SSD Firmware Development | San Jose, CA | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af75ef7e3d8d612bf422c00) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
@@ -173,7 +183,6 @@
 | **Antunes** | Firmware Engineer Intern | Carol Stream, IL | Internship | 2026-12-15 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/189bbbda99614edf0e784c09ec260f66/jobs/559877) |
 | **Tesla** | Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027) | Palo Alto, CA | Internship | 2026-12-14 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b209127a3e8a71b2c7e1246) |
 | **Tektronix** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH | Internship | 2026-12-14 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b207020999440b862fdc6c3) |
-| **Coats** | Embedded Software Engineer 1 | La Vergne, TN | Entry-level job | 2026-12-14 6:39 PM | [Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) |
 | **Keenfinity Group** | Associate Firmware Engineer | Fairport, NY | Entry-level job | 2026-12-14 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b206748a3e8a71b2c7e03af) |
 | **Tesla** | Internship, Embedded Software Engineer, High Voltage Systems (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-14 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b20574e4ae9a950287bce85) |
 | **Ralliant** | Firmware Engineer Co-op | Solon, OH | Internship | 2026-12-14 6:06 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
@@ -254,7 +263,6 @@
 | ↳ | Embedded Software Engineer Intern Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afd3066f1e9f80d47c33772) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start | San Jose, CA | Research | 2026-12-08 ~10:08 AM | [Apply](https://jobright.ai/jobs/info/6b17fafe75229156218a0587) |
 | **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
-| **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-07 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, IL | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172bb50e5f00f17d06bebf) |
 | **CoreWeave** | Firmware Engineer, FW Testing (FW Horizontal Workstream) | New York, NY / Sunnyvale, CA / Bellevue, WA | Entry-level job | 2026-12-07 6:30 PM | [Apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 | **IBM** | Entry Level H/w Performance Engineer (QE) & Lab Admin | Tucson, AZ | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16f3f2de7588c096cadfab) |
@@ -300,7 +308,6 @@
 | **Northrop Grumman** | 2027 Associate Embedded Software Engineer Beavercreek Ohio | Beavercreek, OH | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f1745ee8438c63c0188b2) |
 | **Intuitive** | Embedded Software Engineering Intern | Sunnyvale, CA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f70667f9bce3d56c5a308) |
 | **Tensordyne** | System Software / Embedded Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-01 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f52c03537ca63765f69df) |
-| **BAE Systems** | Embedded Software Engineer I | Maple Grove, MN | Entry-level job | 2026-12-01 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f592b3537ca63765f6c90) |
 | **Corvid HPC** | HPC Systems and Connectivity Engineer – Intern / Co-op | Mooresville, NC | Internship | 2026-12-01 ~3:25 PM | [Apply](https://jobright.ai/jobs/info/6b0f153abfbd3c7230fb62f2) |
 | **Zipline** | Embedded Software Engineering Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-12-01 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6b0f05997e6652edfa94df48) |
 | **CesiumAstro** | Summer 2027 - Embedded Software Engineering Internship | Austin, TX | Internship | 2026-12-01 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6aa9e2a96d0edc2d91b0c400) |
@@ -390,7 +397,6 @@
 | **Ultra Maritime** | Embedded Software Engineer | Victor, NY | Entry-level job | 2026-11-19 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6aaac21e4be87a72913a11c1) |
 | **Lockheed Martin** | Embedded Software Engineer - Early Career | Littleton, CO | Entry-level job | 2026-11-19 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6afe04058cffea7c97c8f535) |
 | **RFA Engineering** | Embedded Software Engineer | Dubuque, IA | Entry-level job | 2026-11-19 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aff136eb88323bd981bb25a) |
-| **Castelion** | Embedded Software Engineer Intern - Summer 2026 (Avionics) | Torrance, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/69b102c474950064509836a5) |
 | **Formlabs** | Embedded Software Engineer | Boston, MA | Entry-level job | 2026-11-19 9:37 AM | [Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093) |
 | **GE Vernova** | Embedded Software Engineer | Roanoke, VA | Entry-level job | 2026-11-19 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Roanoke-US-VA-3/Embedded-Software-Engineer_R5059206-2) |
 | **Applied Engineering** | Electrical Engineer: Embedded Software | West Bend, WI | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b04b06fb4933fb9f4360709) |
@@ -439,7 +445,6 @@
 | **Samsung** | Compiler Engineer Intern | San Jose, CA | Internship | 2026-11-13 1:23 AM | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
 | **North Atlantic Industries** | Intern - Embedded Software Engineer (Spring 2027) | Bohemia, NY | Internship | 2026-11-12 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6af6459080054650a5e7de35) |
 | **Zoox** | Firmware Engineer Intern - FW Core System Services | Seattle, WA; Foster City, CA; San Diego, CA | Internship | 2026-11-12 6:32 PM | [Apply](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply) |
-| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Entry-level job | 2026-11-12 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6ae50a5d77c09cb3bd4b1622) |
 | **Entegris** | Embedded Software Engineering Intern | Bloomington, MN | Internship | 2026-11-12 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6af5e5cea4a5218a07e811a9) |
 | **Boeing** | Embedded Software Engineer | Long Beach, CA | Entry-level job | 2026-11-12 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af515ffcd7be4db20d8adfa) |
 | **K2 Space Corporation** | Simulation Software Engineering Intern - Summer 2027 | Torrance, CA | Internship | 2026-11-12 ~9:19 AM | [Apply](https://jobright.ai/jobs/info/6aa0d339ea127c3794699159) |
@@ -491,7 +496,6 @@
 | **Ultima Genomics** | Firmware Engineer 1 | Fremont, CA | Entry-level job | 2026-11-05 4:59 PM | [Apply](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) |
 | **Peraton** | Mission Systems Software & Edge Computing Intern - Norman, OK | Norman, OK | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6ad018702cc4e9d17e90c15d) |
 | **Leonardo DRS** | Senior Technical Intern - Firmware | San Diego, CA | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aea0e04440b469a1c0a9de2) |
-| **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 Job Details / Advanced Energy Industries, Inc | Fort Collins, CO | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6ae8fbad777c336eb6d687b6) |
 | **Mill** | Firmware Engineer | San Bruno, CA | Entry-level job | 2026-11-05 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ab441c07bd0813713316a16) |
 | **Ultra Intelligence and Communications** | FPGA/Firmware Engineer New Grad | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-2) |
 | **Ultra** | FPGA/Firmware Engineer New Grad | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/ultra-careers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-3) |
@@ -583,8 +587,7 @@
 | **ENGIE North America Inc.** | Intern Performance Engineering | Boston, MA | Internship | 2026-10-20 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6ad80cb367bec1d0d9c7b925) |
 | **Garmin** | Embedded Software Engineer 1 | Yarmouth, ME | Entry-level job | 2026-10-20 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6a88bd184afae74a0834d5d7) |
 | **North Carolina Department of Agriculture and Consumer Services** | Systems Programmer (PCN 113005) | Juneau, AK | Entry-level job | 2026-10-20 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ad7f9b852aa6152bb6a17b6) |
-| **Seagate Technology** | Embedded Software Engineer (Bachelor's Level, Summer 2026 Intern) | Longmont, CO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ad28f54c4290cef1412b9e5) |
-| ↳ | Embedded Software Engineering Intern | Longmont, CO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ad28f5825289a0b3bf576e2) |
+| **Seagate Technology** | Embedded Software Engineering Intern | Longmont, CO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ad28f5825289a0b3bf576e2) |
 | **Skydio** | Embedded Software Engineer Intern - Winer 2027 | San Mateo, CA | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ad7d71854bbabbab0702e9c) |
 | **General Dynamics** | Embedded Software Engineer – Entry Level | Bloomington, MN | Entry-level job | 2026-10-20 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6ac53051064da25272e155b5) |
 | **Humble Robotics** | Embedded Software Engineer, 2027 Internship | San Francisco, CA | Internship | 2026-10-20 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ad7c39a54bbabbab0701ff3) |
@@ -638,7 +641,6 @@
 | **Figure** | Embedded Software Engineering Intern, Platform | San Jose, CA | Internship | 2026-10-14 ~6:30 PM | [Apply](https://jobright.ai/jobs/info/6acfdeb72cc4e9d17e90ad24) |
 | **Aurora** | Software Engineer, Performance Engineering Optimization | Mountain View, CA | Entry-level job | 2026-10-14 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6acfcc08c0dd9da253cf4a68) |
 | **Robynex Automation** | Integrated Performance Engineer Intern | California | Internship | 2026-10-14 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6acfa37ec9f40bec907fd3f2) |
-| **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 | Fort Collins, CO | Internship | 2026-10-14 ~12:44 PM | [Apply](https://jobright.ai/jobs/info/6ac01c8e4ac55253f5d67ab7) |
 | **Eaton** | Internship: Embedded Software Engineering | Franksville, WI | Internship | 2026-10-14 ~7:59 AM | [Apply](https://jobright.ai/jobs/info/6ab19fe9d43eb922ca0c0283) |
 | **TP-Link Systems** | Embedded Software Engineer | United States | Entry-level job | 2026-10-14 | [Apply](https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032) |
 | **Altera** | High Level Synthesis Intern - High Level Synthesis - Compiler Engineer | Marlow, UK | Internship | 2026-10-14 | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/Marlow-Buckinghamshire-United-Kingdom/High-Level-Synthesis--HLS--Compiler-Engineer--Intern--_R03313) |

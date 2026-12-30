@@ -39,6 +39,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Grundfos Ecademy](https://www.grundfos.com/solutions/learn/ecademy) | Grundfos | Free | Pumps and water systems; certificates per learning track |
 | [Vector: Free automotive network courses](https://www.vector.com/en/business-unit/training-and-certification/elearning/) | Vector | Free starter courses | CAN and vehicle networks; certificate not confirmed |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Fusion, Inventor, CAM | Courses free; exams paid | Beta exams have sometimes given passers a free voucher |
 | [Autodesk Certified Professional in Design for Manufacturing (Fusion)](https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional) | CAD and manufacturing | $200 | Valid three years |
 | [Autodesk Certified Professional in CAM for 3-Axis Milling](https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional) | Machining | $200 | 120-minute exam |
@@ -51,7 +52,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-123 courses in 16 topics, collected from public lists. [See every course](courses.md).
+124 courses in 17 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
@@ -65,6 +66,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Mechanism Design](courses.md#mechanism-design) | 2 | 0 |
 | [Numerical Analysis](courses.md#numerical-analysis) | 2 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |
 | [Robotics and Control](courses.md#robotics-and-control) | 94 | 0 |
 | [Robotics and IoT](courses.md#robotics-and-iot) | 2 | 2 |
 | [Sheet Metal Forming](courses.md#sheet-metal-forming) | 1 | 0 |

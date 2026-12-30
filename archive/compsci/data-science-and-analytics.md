@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-360 postings from 90 to 180 days ago. Many of these have closed.
+357 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Allied HOA Partners** | Data Science/ Software Engineer Intern Fall 2026 Internship La Jolla, San Diego, CA | San Diego, CA | Internship | 2026-10-12 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6accfd70d113c967e3c7b83f) |
 | **Vertex Pharmaceuticals** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc391c3217d1d13329de5a) |
 | **ibotta** | Business Intelligence Intern | Denver, CO | Internship | 2026-09-29 6:23 PM | [Apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true) |
 | **KEEN** | Jr. Analytics Engineer | Portland, OR | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbfefe7119e56191ceaa91) |
@@ -201,7 +202,6 @@
 | **The Home Depot** | Data Science & Analytics Intern | Atlanta, GA | Internship | 2026-08-31 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) |
 | **Oshkosh** | Supply Chain Data Analytics Intern - Year Round | Greenville, WI | Internship | 2026-08-31 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907) |
 | **Defense Counterintelligence and Security Agency (DCSA)** | MATHEMATICS & STATISTICS STUDENT TRAINEE (COMPUTER & DATA SCIENCE) | Fort Meade, MD | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a966d7226613756de6d8005) |
-| **Arch Capital Group** | Data and Analytics Intern | Farmington, CT | Internship | 2026-08-31 | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845) |
 | **PerkinElmer** | Associate Scientist, HTP Aerosol & Flavor Analytics | Richmond, VA | Entry-level job | 2026-08-30 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6a919a7ac12c90443efc6ec9) |
 | **Hewlett Packard Enterprise** | Data Science Intern | Andover, MA; Bloomington, MN; San Jose, CA; Spring, TX; Durham, NC; Westford, MA; Chippewa Falls, WI; Fort Collins, CO; Sunnyvale, CA; Roseville, CA | Internship | 2026-08-30 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Data-Science-Intern_1213632) |
 | **The Leading Hotels of the World** | Quality Analytics Intern | New York, NY | Internship | 2026-08-29 ~11:02 AM | [Apply](https://jobright.ai/jobs/info/6a7629a8a26ccc369f8340dd) |
@@ -277,7 +277,6 @@
 | **Amazon** | Data Engineer- Data Science Focus, Ads Science Analysis & Tech (ASAT) | New York, NY | Entry-level job | 2026-08-06 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a7495e07b3417772ade0619) |
 | **SANMINA-SCI TECHNOLOGY INDIA PRIVATE LIMITED** | Intern, Quality Data Analyst | Carrollton, TX | Internship | 2026-08-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a74865d20b26a6e93f476de) |
 | **CVS Health** | Analytics & Behavior Change – Engineering Undergrad (Conversion) | New York, NY | Entry-level job | 2026-08-06 | [Apply](https://jobright.ai/jobs/info/6a761099b17cba569035c704) |
-| **Saalex** | Junior Data Integrity Engineer - Avionics Software & Data Analysis | Patuxent River, MD | Entry-level job | 2026-08-05 9:17 PM | [Apply](https://apply.workable.com/saalex/j/2D1B9D4A3C/apply) |
 | **Virginia Tech Academy of Data Science** | Associate Data and Analytics Engineer | Blacksburg, VA | Entry-level job | 2026-08-05 ~4:46 PM | [Apply](https://jobright.ai/jobs/info/6a7385618dc3d52d8ed9ff34) |
 | **The Prospective Group** | Entry-Level Data Engineer / Data Scientist | Washington, DC | Entry-level job | 2026-08-05 ~4:46 PM | [Apply](https://jobright.ai/jobs/info/6a7385458cd88e7ccbf58f18) |
 | **SpaceX** | Data Engineer (Starlink Network Analytics, Wi-Fi) | Redmond, WA | Entry-level job | 2026-08-05 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6a458e753dbab558e29a19eb) |
@@ -363,6 +362,4 @@
 | **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
 | **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **Allied HOA Partners** | Data Science/ Software Engineer Intern (Fall 2026, La Jolla/ San Diego Area) | San Diego, CA | Internship | 2026-07-02 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a46d300c2d11a6a46670aa9) |
-| **Metropolitan Transportation Authority** | Reliability Analytics, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f1b06e8feca91f14921d3b) |
 | **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |

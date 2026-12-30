@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-946 postings from 90 to 180 days ago. Many of these have closed.
+943 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -567,7 +567,6 @@
 | ↳ | Backend Development Engineer Graduate - Infrastructure Platform Delivery | San Jose, CA | Entry-level job | 2026-08-05 9:14 PM | [Apply](https://jobs.bytedance.com/en/position/7668484998475663621/detail) |
 | **PRIME Education** | React Native Mobile Engineer I | Austin, TX | Entry-level job | 2026-08-05 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a567b1721f64463ad354c4c) |
 | **e2f, inc.** | Associate Full-stack Software Engineer (Intern) | United States | Internship | 2026-08-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a73813ae55c73319eb17b35) |
-| **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Internship | 2026-08-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a737c8f8cd88e7ccbf58b69) |
 | **Esri** | Software Developer I - Android Apps | Portland, ME | Entry-level job | 2026-08-05 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a7373938cd88e7ccbf58864) |
 | **Vazkor Technologies** | Full Stack Engineer Intern (Fall 2026) - Unpaid | Boynton Beach, FL | Internship | 2026-08-05 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a73476e32ebbc14ffb4de0d) |
 | **TikTok** | Backend Software Engineer Intern - Creation Platform | San Jose, CA | Internship | 2026-08-05 5:17 AM | [Apply](https://lifeattiktok.com/search/7670289874020993285) |
@@ -945,10 +944,8 @@
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **Todd** | Backend Software Engineer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a46ea3e3dbab558e29a93e0) |
-| ↳ | Backend Software Developer Intern (Fall '26) | Los Angeles, CA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cf8dc2d11a6a466709ae) |
-| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |
-| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
-| **Verkada** | Backend Software Engineering Intern - Fall 2026 | San Mateo, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d433a0cfdc6132f945880f) |
+| **Todd** | Backend Software Engineer Intern (Fall 26) | Los Angeles, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4717ebc2d11a6a466717bc) |
 | **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
+| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
 | **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
+| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |

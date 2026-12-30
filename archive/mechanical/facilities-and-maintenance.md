@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-801 postings from 90 to 180 days ago. Many of these have closed.
+803 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 | Vancouver, WA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
+| ↳ | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
 | **Baker Hughes** | Jr. Field Service Engineer | Sharonville, OH | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc2e8f3217d1d13329dbb6) |
 | **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
 | **Beckman Coulter Life Sciences** | Field Service Engineer I - Kansas City, MO | Kansas City, MO | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abd5faf372c01f6cd7201bf) |
@@ -404,8 +406,8 @@
 | **Clearwater Industries, Inc.** | Field Service Engineer | Brown Deer, WI | Entry-level job | 2026-08-11 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6a7b7b63b933773d16be7abb) |
 | **Hilton Cincinnati Netherland Plaza** | Hotel Maintenance Engineer | Cincinnati, OH | Entry-level job | 2026-08-11 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a7b4563bc05d77f2bddddfe) |
 | **Sony Biotechnology Inc.** | Associate Field Service Engineer (Fixed Term – 12-month assignment) | New York, NY | Entry-level job | 2026-08-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a7b37633b399d106e4d5063) |
-| **Thermo Fisher Scientific** | Field Service Engineer I | Maryland | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a69545036d36c1ff29995c8) |
-| ↳ | Field Service Engineer I | United States | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a299337495d985b994244c1) |
+| **Thermo Fisher Scientific** | Field Service Engineer I | United States | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a299337495d985b994244c1) |
+| ↳ | Field Service Engineer I | Maryland | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a69545036d36c1ff29995c8) |
 | ↳ | Field Service Engineer I | Remote, Maryland of America | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a29930e495d985b994244a5) |
 | **TRC Companies, Inc.** | Testing and Commissioning Engineer | Dallas,Texas,USA | Entry-level job | 2026-08-11 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a08318d939a5f01db957264) |
 | **Coastal Hospitality Associates** | Holiday Inn Express - Maintenance Engineer (Part Time) | Virginia Beach, VA | Entry-level job | 2026-08-11 ~7:42 AM | [Apply](https://jobright.ai/jobs/info/6a7ae33ba26ccc369f83f7ed) |
@@ -792,9 +794,8 @@
 | ↳ | Field Service Engineer - Semiconductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/6a2bb8bc1de59e0682a89fdd) |
 | **Beckman Coulter Diagnostics** | Associate Field Service Engineer (Territory: New England States) | Marlborough, MA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2aa7271de59e0682a85547) |
 | ↳ | Field Service Engineer - Wichita, KS | Wichita, KS | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b5f2f2cde2824469c65f5) |
-| **Thermo Fisher Scientific** | Field Service Engineer (Electron Microscopy)(REMOTE) | Remote, Kansas of America | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a43b27f8208843cea1f25b9) |
-| ↳ | Field Service Engineer I - Remote, Orange County CA | Remote, California of America | Entry-level job | 2026-07-02 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6a46cd8a0dd56c76cc2faf89) |
-| **Beckman Coulter Diagnostics** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, PA | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a46ba7ec2d11a6a46670467) |
+| **Thermo Fisher Scientific** | Field Service Engineer I - Remote, Orange County CA | Remote, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cd8a0dd56c76cc2faf89) |
+| ↳ | Field Service Engineer (Electron Microscopy)(REMOTE) | Remote, Kansas of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a43b27f8208843cea1f25b9) |
 | **TSMC** | Equipment Engineer-Diffusion Job Details / TSMC | Camas, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462853971cd25b06f8c374) |
 | **Sony Electronics** | Associate Field Service Engineer (Fixed Term – 12-month assignment) | Remote - Massachusetts, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461d66c2d11a6a4666bca4) |
 | **Quest Global** | Controls Commissioning Engineer | Richmond, Virginia | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950cc2d11a6a4666f9fc) |
@@ -807,3 +808,4 @@
 | **Block Imaging** | Field Service Engineer Apprentice | Philadelphia, PA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4655844f64ba41dcb520db) |
 | **Beckman Coulter Life Sciences** | Field Service Engineer - High Point, NC | Winston-Salem, North Carolina | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4699df0dd56c76cc2fa292) |
 | ↳ | Assoicate Field Service Engineer - Harrisburg | Harrisburg, Pennsylvania of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a467db1c2d11a6a4666f3c6) |
+| **Beckman Coulter Diagnostics** | Assoicate Field Service Engineer - Harrisburg | Harrisburg, PA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ba7ec2d11a6a46670467) |

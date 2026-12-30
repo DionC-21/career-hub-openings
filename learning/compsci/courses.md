@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Computer science certificates](README.md)
 
-1,775 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
+1,800 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Advanced Information Security
 
@@ -186,6 +186,14 @@
 | --- | --- | --- | --- | --- |
 | [CS107: C++ Programming](https://learn.saylor.org/course/view.php?id=65) | Saylor Academy | Free | Yes | 40 h |
 | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft) | freeCodeCamp | Free | Yes | 35 h |
+
+## Cloud
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Google Cloud Skills Boost Badges](https://www.cloudskillsboost.google/) | Google Cloud | Free | Yes |  |
+| [Microsoft Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Microsoft | Free | Yes |  |
+| [OCI Foundations Associate (1Z0-1085-26)](https://mylearn.oracle.com/) | Oracle | Free | Yes |  |
 
 ## Cloud Computing
 
@@ -516,6 +524,12 @@
 | --- | --- | --- | --- | --- |
 | [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) | MIT | Free |  |  |
 
+## Cybersecurity
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Developing Secure Software (LFD121)](https://training.linuxfoundation.org/) | Linux Foundation / OpenSSF | Free | Yes |  |
+
 ## Cypher
 
 | Course | Provider | Cost | Certificate | Length |
@@ -543,6 +557,13 @@
 | [Data Science Methodologies](https://cognitiveclass.ai/courses/data-science-methodology-2) | IBM / Cognitive Class | Free | Yes | 3 h |
 | [Data Science Tools](https://cognitiveclass.ai/courses/data-science-hands-open-source-tools-2) | IBM / Cognitive Class | Free | Yes | 4 h |
 | [Python for Data Science](https://cognitiveclass.ai/courses/python-for-data-science) | IBM / Cognitive Class | Free | Yes | 3 h |
+
+## Data Science & AI/ML
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Databricks Fundamentals Badge](https://www.databricks.com/learn/training/certification) | Databricks | Free | Yes |  |
+| [IBM SkillsBuild](https://skillsbuild.org/) | IBM | Free | Yes |  |
 
 ## Data Science Tools & Methods
 
@@ -700,6 +721,7 @@
 | Course | Provider | Cost | Certificate | Length |
 | --- | --- | --- | --- | --- |
 | [Business Intelligence Concepts, Tools, and Applications](https://www.coursera.org/learn/business-intelligence-tools) | Coursera | Free to audit |  |  |
+| [CockroachDB University](https://university.cockroachlabs.com/) | Cockroach Labs | Free | Yes |  |
 | [Collaboration, Marketplace & Cost Estimation Workshop](https://learn.snowflake.com/en/courses/OD-ESS-CMCW/) | Snowflake | Free | Yes | 6 h |
 | [Data Application Builders Workshop](https://learn.snowflake.com/en/courses/OD-ESS-DABW/) | Snowflake | Free | Yes | 6 h |
 | [Data Engineering Workshop](https://learn.snowflake.com/en/courses/OD-ESS-DNGW/) | Snowflake | Free | Yes | 6 h |
@@ -710,6 +732,8 @@
 | [Database Management Essentials](https://www.coursera.org/learn/database-management) | Coursera | Free to audit |  |  |
 | [Design and Build a Data Warehouse for Business Intelligence Implementation](https://www.coursera.org/learn/data-warehouse-bi-building) | Coursera | Free to audit |  |  |
 | [MongoDB for Developers Learning Path](https://learn.mongodb.com/pages/mongodb-developer-learning-paths) | learn.mongodb.com | Free |  |  |
+| [MongoDB University](https://university.mongodb.com/) | MongoDB | Free | Yes |  |
+| [Neo4j Certified Professional](https://graphacademy.neo4j.com/) | Neo4j | Free | Yes |  |
 | [Relational Database Support for Data Warehouses](https://www.coursera.org/learn/dwrelational) | Coursera | Free to audit |  |  |
 
 ## DevOps
@@ -1585,11 +1609,31 @@
 | [NDG Linux Essentials](https://www.netacad.com/courses/os-it/ndg-linux-essentials) | Cisco Networking Academy | Free | Yes | 70 h |
 | [NDG Linux Unhatched](https://www.netacad.com/courses/os-it/ndg-linux-unhatched) | Cisco Networking Academy | Free | Yes | 8 h |
 
+## Performance Testing & Observability
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Apache JMeter – Intro / Pro](https://university.blazemeter.com/learn) | BlazeMeter University | Free | Yes |  |
+| [Datadog Learning Center Badges](https://www.datadoghq.com/blog/datadog-learning-paths/) | Datadog | Free | Yes |  |
+| [Gremlin Certified Chaos Engineering Practitioner](https://www.gremlin.com/certification) | Gremlin | Free | Yes |  |
+| [GROT Academy Badges (6)](https://learn.grafana.com/) | Grafana | Free | Yes |  |
+| [New Relic Verified Foundation (NVF)](https://learn.newrelic.com/page/new-relic-verified-foundation-nvf) | New Relic University | Free | Yes |  |
+
 ## Prerequisites
 
 | Course | Provider | Cost | Certificate | Length |
 | --- | --- | --- | --- | --- |
 | [high school math](https://ossu.dev/precollege-math) | ossu.dev | Free |  |  |
+
+## Programming & Development
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Developer Certifications (10+)](https://www.freecodecamp.org/learn) | freeCodeCamp | Free | Yes |  |
+| [HackerRank Skills Certification](https://www.hackerrank.com/skills-verification) | HackerRank | Free | Yes |  |
+| [Kaggle Learn Micro-courses](https://www.kaggle.com/learn) | Kaggle | Free | Yes |  |
+| [Python / JavaScript / Linux Essentials](https://www.netacad.com/) | Cisco Networking Academy | Free | Yes |  |
+| [Saylor Academy CS Courses](https://www.saylor.org/) | Saylor.org | Free | Yes |  |
 
 ## Programming Languages / Compilers
 
@@ -1628,6 +1672,12 @@
 | [KICKOFF](https://www.pmi.org/kickoff) | Project Management Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.msicertified.com/project-management/project-management-essentials-certified/) | Management and Strategy Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.disasterready.org/free-certificate-project-management) | Disaster Ready | Free | Yes | 5 h |
+
+## Project Management & Agile
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [PMI Kickoff](https://kickoff.pmi.org/) | PMI | Free | Yes |  |
 
 ## Python
 
@@ -2055,6 +2105,16 @@
 | [Storage Systems - IISC Bangalore](https://nptel.ac.in/courses/106108058/) | NPTEL | Free |  |  |
 | [Systems - Aduni](http://aduni.org/courses/systems/index.php?view=cw) | aduni.org | Free |  |  |
 | [UNC Comp533 - Distributed Systems Spring 2020](https://www.youtube.com/playlist?list=PLH5XTBxCO2hzgww9p5sew30lx3ngJsxcB) | YouTube | Free |  |  |
+
+## Testing & QA
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [BrowserStack Test University](https://www.browserstack.com/test-university) | BrowserStack | Free | Yes |  |
+| [Katalon Certifications](https://academy.katalon.com/certifications/practitioner/) | Katalon | Free | Yes |  |
+| [Test Automation University](https://testautomationu.applitools.com/) | Applitools | Free | Yes |  |
+| [TestMu AI Certifications](https://lambdatest.com/certifications) | TestMu AI (formerly LambdaTest) | Free | Yes |  |
+| [Tricentis Tosca AS1 / AS2](https://www.tricentis.com/) | Tricentis | Free | Yes |  |
 
 ## Theoretical CS and Programming Languages
 

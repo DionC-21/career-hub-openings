@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **DRMP** | Structures Intern | Orlando, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2ad3e30f76006e96e0cf8d) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
 | ↳ | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
@@ -60,7 +61,6 @@
 | **Boeing** | Loads and Dynamics Engineer - Entry level/Associate | Berkeley, Missouri | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff245497dcc4fc8dca9006) |
 | **Relativity Space** | Vehicle Structures & Mechanisms Engineer Intern | Long Beach, CA | Internship | 2026-11-18 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6ac532ee0e027c0f3b3ad7a9) |
 | **Lockheed Martin** | Stress Analysis Engineer - Early Career | Marietta, GA | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afba2a2c5917ce34b5dce7b) |
-| **DRMP** | Structures Intern | Orlando, FL | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aeb28a365311d97105b526a) |
 | **United Launch Alliance (ULA)** | Structural Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6afc513207bef169f5000612) |
 | **RTX** | Composite Engineering Intern (Summer 2027)(Onsite) | Middletown, CT | Internship | 2026-11-14 ~8:28 PM | [Apply](https://jobright.ai/jobs/info/6af8c641a68705504beb8873) |
 | ↳ | Aftermarket and Sustainment Engineering - Structures Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-11-14 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6abef321d9621c5b2839262c) |

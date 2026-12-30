@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-458 postings from the last 90 days, newest first. Updated 2026-12-29.
+456 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Castelion** | Intern, Flight Operations | Torrance, CA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b218ae03313803f2057e85f) |
 | **SpaceX** | Avionics Test Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7dfd0419ce4e6e9d9308d7) |
 | ↳ | Avionics Test Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aac36e695c707f49dff032b) |
 | **Relativity Space** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33d5947705faf5cbe8b57c) |
@@ -119,7 +120,6 @@
 | **RTX** | Head-up Guidance Systems Engineering Co-op (Summer/Fall 2027) - Onsite | Wilsonville, OR | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ab1b3da23005eee3545c462) |
 | **Northrop Grumman** | 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ | Gilbert, AZ | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b208ddcb85f755e2216f66a) |
 | **BAE Systems** | Guidance, Navigation, and Control Systems Engineer (ONSITE & Relocation Available) | Cedar Rapids, IA | Entry-level job | 2026-12-15 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b21af51232bf49fe2e74a17) |
-| **Castelion** | Intern, Flight Operations | Torrance, CA | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b218ae03313803f2057e85f) |
 | **SpaceX** | Avionics Test Engineer, HASS (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6afc8d256919d6792ef9f15d) |
 | **Hermeus** | Avionics Electrical Engineer | Atlanta, GA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b215e971622c669628f986c) |
 | ↳ | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-15 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aa16dd80ffb3d4fea6b4a71) |
@@ -259,7 +259,6 @@
 | **Anduril Industries** | 2027 Flight Software Engineer Intern | Costa Mesa, CA | Internship | 2026-11-19 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6aa9bb393387a3d9b67d66bd) |
 | **Lockheed Martin** | Software Engineer (Flight Controls) - Early Career | Fort Worth, TX | Entry-level job | 2026-11-19 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6afe042b758942b6422b686e) |
 | **Anduril Industries** | GNC Engineer, Space Emerging Talent | Costa Mesa, CA | Entry-level job | 2026-11-19 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae2352805a39c3e2c717ee5) |
-| **Castelion** | Embedded Software Engineer Intern - Summer 2026 (Avionics) | Torrance, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/69b102c474950064509836a5) |
 | **CACI International Inc** | Early Career NASA Space Reactor – 1 Freedom Flight Software Development Engineer | Houston, TX | Entry-level job | 2026-11-19 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afe4caa758942b6422b9231) |
 | **Northrop Grumman** | 2027 Associate Engineer GNC / Engineer GNC - CA | El Segundo, CA | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afe3ff1758942b6422b8cdd) |
 | **CNA Corporation** | Flight Test Intern (Summer 2027) | Point Mugu, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6aff971db47661ae4a62e23b) |
@@ -302,7 +301,6 @@
 | ↳ | 2027 Summer Engineering Intern - Military Flight Controls Division, Dublin, GA | Dublin, GA | Internship | 2026-11-11 ~8:10 PM | [Apply](https://jobright.ai/jobs/info/6af4985ecbd2ee75d155b19e) |
 | **AV** | GNC / Autonomy Engineering Intern | Simi Valley, CA | Internship | 2026-11-11 ~8:10 PM | [Apply](https://jobright.ai/jobs/info/6ae38965c3139b475b5adf4b) |
 | ↳ | GNC / Autonomy Engineering Intern | Lawrence, KS | Internship | 2026-11-11 ~8:10 PM | [Apply](https://jobright.ai/jobs/info/6af4e1292278454e18c39355) |
-| **Georgia Tech Research Institute** | Electronic Warfare and Avionics Graduate Intern – Fall 2026 - Warner Robins, GA - ELSYS | Warner Robins, GA | Internship | 2026-11-11 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6af49e023a9a26aee709efa2) |
 | **RTX** | Systems Engineer I - Guidance, Navigation, and Control (Onsite) | Tucson, AZ | Entry-level job | 2026-11-11 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ae1484005a39c3e2c71190f) |
 | **Northrop Grumman** | Associate Aeronautical / Aeronautical Engineer - Flight Test VMS | Edwards Air Force Base, CA | Entry-level job | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af390a77c81de7a524c0eb8) |
 | **Sierra Space** | Electrical Engineer I (C&DH/GNC Hardware) | Centennial, CO | Entry-level job | 2026-11-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6af38743f6053e296fc7d8e0) |

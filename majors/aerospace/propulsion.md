@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-184 postings from the last 90 days, newest first. Updated 2026-12-29.
+185 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Quantum Space** | Propulsion Engineering Intern | Rockville, MD | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341a7829124bfbce9bcc0f) |
 | **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
 | ↳ | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
 | **Stratolaunch** | Propulsion Engineer | Mojave, CA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b178fdcde7588c096cb3537) |

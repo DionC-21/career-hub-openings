@@ -8,6 +8,9 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Forj Medical** | Electrical Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b33ed2a29124bfbce9bbc35) |
+| ↳ | Design Mechanical Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b34048d8a2fac6e2201c8b4) |
+| ↳ | Manufacturing Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b34268b8a2fac6e2201d2fc) |
 | **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Intuitive** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32cfbc241a73c892d4d50e) |
 | **Johnson & Johnson MedTech** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, GA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a32c76ff64cd1eb51097) |
@@ -189,7 +192,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Boston Scientific** | AI Solutions Engineering Intern | Arden Hills, MN | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b0077cad1fe3bc162e3bd46) |
 | **Insulet Corporation** | Co-op, Systems Engineering - Design Verification: January - June 2027 (Onsite) | Acton, MA | Internship | 2026-11-20 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aab014d40807b73bd393486) |
 | **Johnson & Johnson MedTech** | Design and Development, Co-Op Spring 2027 | Cincinnati, OH | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6a8f5da7d7c91d0cf446ef1f) |
-| **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
 | **Medtronic** | Reliability Engineer I | Mounds View, MN | Entry-level job | 2026-11-19 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6aff558e72b9be3685290b14) |
 | **Boston Scientific** | AI Engineering Intern (Generative & Agentic AI) | Marlborough, MA | Internship | 2026-11-19 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6afb13ec7f9ead6668e9df84) |
 | ↳ | R&D Firmware Engineer Intern | Arden Hills, MN | Internship | 2026-11-19 ~4:22 PM | [Apply](https://jobright.ai/jobs/info/6aff26e272b9be368528edab) |
@@ -206,7 +208,6 @@ The title of these roles does not name the field, so read the posting before you
 | **STERIS** | Engineering Co-Op - Spring 2027 | Montgomery, AL | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6aa95ae309ae03adcacdcf58) |
 | ↳ | Engineering Co-Op - Spring 2027 | Conroe, TX | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6abffc78d9621c5b28395ae7) |
 | **Zimmer Biomet** | Associate Quality Engineer - Design | Englewood, CO | Entry-level job | 2026-11-18 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ac44376064da25272e123a1) |
-| **Varian** | Mechanical Engineering Co-op Fall 2026 | United States | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff49f672b9be36852904f5) |
 | **Boston Scientific** | Process Development Co-op - Summer/Fall 2027 | Arden Hills, MN | Internship | 2026-11-17 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6ae9fab4a291a1db4de26794) |
 | ↳ | Process Development Engineering Co-op | Arden Hills, MN | Internship | 2026-11-17 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6afb8658c5917ce34b5dbdbb) |
 | ↳ | Process Development Engineering Co-op Job Details / Boston Scientific | Arden Hills, MN | Internship | 2026-11-17 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6afcf8c894232f5ac42d3b80) |
@@ -404,8 +405,7 @@ The title of these roles does not name the field, so read the posting before you
 | **GE HealthCare** | Quality & Regulatory Leadership Program Internship | Waukesha, WI | Internship | 2026-10-16 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6a982d72af954907d6571bf8) |
 | **Zimmer Biomet** | Manufacturing Engineer I | Norfolk, VA | Entry-level job | 2026-10-16 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ab12eb4f9692ca98b04803b) |
 | **Johnson & Johnson MedTech** | Impella Pump Systems Test Engineering Co-Op | Danvers, MA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ab49cc70e0ae54eeea4900c) |
-| **GE HealthCare** | Engineering Co-op/Intern - Spring 2026 | Florence, SC | Internship | 2026-10-15 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ad174f6a4f99fef8194482d) |
-| **Johnson & Johnson MedTech** | AIC Systems Test Engineering Co-Op | Danvers, MA | Internship | 2026-10-15 ~9:40 PM | [Apply](https://jobright.ai/jobs/info/6ab49cc364816213f2d99a12) |
+| ↳ | AIC Systems Test Engineering Co-Op | Danvers, MA | Internship | 2026-10-15 ~9:40 PM | [Apply](https://jobright.ai/jobs/info/6ab49cc364816213f2d99a12) |
 | **Johnson & Johnson Innovative Medicine** | Technology IM R&D Off Cycle Co-Op | Raritan, NJ | Internship | 2026-10-15 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ad148eba4f99fef8194359d) |
 | **STERIS** | Mechanical Engineer I | Birmingham, AL | Entry-level job | 2026-10-15 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ab457ab64816213f2d98d23) |
 | **ZOLL Medical Corporation** | Manufacturing Engineering Co-Op | Chelmsford, MA | Internship | 2026-10-15 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ab43c4955e9168cf5ea5377) |

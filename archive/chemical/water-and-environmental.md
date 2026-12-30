@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-270 postings from 90 to 180 days ago. Many of these have closed.
+273 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Trinnex** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6b181ce5a9b2dca430aef569) |
+| **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ec575229156218a12cf) |
+| **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
 | **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
 | **Dakota Gasification Company** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
 | **Amrize** | Environmental Engineer Intern (Summer 2027) | Midlothian, Texas | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abba1b65716c5ea52d0851f) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-148 postings from the last 90 days, newest first. Updated 2026-12-29.
+146 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -103,8 +103,6 @@
 | **Kyndrix** | Vehicle Integration & Test Engineer Intern | Los Angeles, CA | Internship | 2026-10-26 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6ae0062e9e3e874dbfbb25ef) |
 | **AeroMatrix 12** | Vehicle Integration and Test Engineer Intern - Remote | San Diego, CA | Internship | 2026-10-26 ~6:55 PM | [Apply](https://jobright.ai/jobs/info/6adfb56ac5c64fa3d9cbeaa3) |
 | ↳ | Vehicle Integration & Test Engineer Intern - Remote | San Diego, CA | Internship | 2026-10-26 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6adfa425065c4e77efaf9e9e) |
-| **Roush** | Electrified Powertrain Calibration Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a5794d6a791c6211befee2a) |
-| ↳ | Electrified Powertrain Calibration Internship - Fall 2026 | Livonia, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a579448f7517b519ad5af85) |
 | **Enervexa PowerLabs** | Vehicle Integration & Test Engineer | California | Entry-level job | 2026-10-25 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ade7ed6c5c64fa3d9cb8258) |
 | **AeroMatrix 12** | Vehicle Integration and Test Engineer Intern, Remote | Long Beach, CA | Internship | 2026-10-23 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6adbcd70c5c64fa3d9cb1ae5) |
 | **Tech World Networking** | Vehicle Integration & Test Engineer Intern | California | Internship | 2026-10-23 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6adb96970a4cc7090f973b96) |

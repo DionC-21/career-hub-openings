@@ -84,6 +84,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Siemens Healthineers: IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Siemens Healthineers | Free account | Healthcare data exchange; needs 80% to earn the certificate |
 | [BlueDot Impact: Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) | BlueDot Impact | Free | Application rounds through March 2027; certificate not confirmed |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion) | Cybersecurity | No longer free | The free program stopped taking new people on May 20, 2026 |
 | [CompTIA Security+](https://hackerdna.com/blog/costo-certificacion-security-plus) | Cybersecurity | $439 list; about $209 through CompTIA’s academic store | The usual first paid security certification; new SY0-801 version since November 17, 2026 |
 | [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/learn/training/support/) | Data and AI | Many courses free; paid ones start at $30 | Select courses give a certificate of competency after an assessment |
@@ -101,7 +102,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-1,775 courses in 74 topics, collected from public lists. [See every course](courses.md).
+1,800 courses in 81 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
@@ -117,6 +118,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Blockchain Development](courses.md#blockchain-development) | 12 | 0 |
 | [Business Analytics](courses.md#business-analytics) | 3 | 3 |
 | [C](courses.md#c) | 2 | 2 |
+| [Cloud](courses.md#cloud) | 3 | 3 |
 | [Cloud Computing](courses.md#cloud-computing) | 3 | 3 |
 | [Computational Biology](courses.md#computational-biology) | 39 | 0 |
 | [Computational Finance](courses.md#computational-finance) | 18 | 0 |
@@ -135,13 +137,15 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Cross-platform Development](courses.md#cross-platform-development) | 5 | 5 |
 | [CS Theory](courses.md#cs-theory) | 13 | 0 |
 | [CS Tools](courses.md#cs-tools) | 1 | 0 |
+| [Cybersecurity](courses.md#cybersecurity) | 1 | 1 |
 | [Cypher](courses.md#cypher) | 1 | 1 |
 | [Data Analysis and Visualization](courses.md#data-analysis-and-visualization) | 8 | 8 |
 | [Data Science](courses.md#data-science) | 4 | 4 |
+| [Data Science & AI/ML](courses.md#data-science--aiml) | 2 | 2 |
 | [Data Science Tools & Methods](courses.md#data-science-tools--methods) | 3 | 0 |
 | [Data Structures and Algorithms](courses.md#data-structures-and-algorithms) | 111 | 0 |
 | [Database Systems](courses.md#database-systems) | 22 | 0 |
-| [Databases](courses.md#databases) | 12 | 6 |
+| [Databases](courses.md#databases) | 15 | 9 |
 | [DevOps](courses.md#devops) | 4 | 4 |
 | [Embedded Systems](courses.md#embedded-systems) | 25 | 0 |
 | [Front-End](courses.md#front-end) | 6 | 6 |
@@ -162,9 +166,12 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Network Science](courses.md#network-science) | 5 | 0 |
 | [Networking](courses.md#networking) | 2 | 2 |
 | [Operating Systems](courses.md#operating-systems) | 3 | 3 |
+| [Performance Testing & Observability](courses.md#performance-testing--observability) | 5 | 5 |
 | [Prerequisites](courses.md#prerequisites) | 1 | 0 |
+| [Programming & Development](courses.md#programming--development) | 5 | 5 |
 | [Programming Languages / Compilers](courses.md#programming-languages--compilers) | 24 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |
 | [Python](courses.md#python) | 7 | 7 |
 | [Quantum Computing](courses.md#quantum-computing) | 29 | 0 |
 | [R](courses.md#r) | 2 | 2 |
@@ -177,5 +184,6 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Statistics & Probability](courses.md#statistics--probability) | 4 | 0 |
 | [Systems](courses.md#systems) | 37 | 0 |
 | [Systems Programming](courses.md#systems-programming) | 63 | 0 |
+| [Testing & QA](courses.md#testing--qa) | 5 | 5 |
 | [Theoretical CS and Programming Languages](courses.md#theoretical-cs-and-programming-languages) | 67 | 0 |
 | [Web Programming and Internet Technologies](courses.md#web-programming-and-internet-technologies) | 16 | 0 |

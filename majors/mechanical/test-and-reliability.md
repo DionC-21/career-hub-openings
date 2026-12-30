@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Andover, MA | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
 | **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
 | ↳ | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
 | **Avynera Studios** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b33becf8a2fac6e2201af3e) |
@@ -92,8 +93,7 @@
 | **Torani (R. Torre & Co.)** | Reliability Engineer | San Leandro, CA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1837302577beec1bc148da) |
 | **Lockheed Martin** | Mechanical Test Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f475de7588c096cae02c) |
 | **Semtech** | Junior Reliability Engineer - Semiconductors | Bristol, UK | Entry-level job | 2026-12-08 | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Junior-Reliability-Engineer--Semiconductors_REQ3755) |
-| **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Andover, MA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
-| ↳ | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20096) | Andover, MA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d59846376c5e53ca010) |
+| **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20096) | Andover, MA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d59846376c5e53ca010) |
 | ↳ | 2027 Summer Reliability Engineering Co-op (R20164) | Rochester, NY | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d4bde7588c096cb1666) |
 | **Intuitive Machines** | Intern, Reliability Engineering | Palo Alto, CA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173eced3076a5cf9a9b13a) |
 | **Ford Pro** | ESE Reliability Engineer | Dearborn, MI | Entry-level job | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1734cb846376c5e53c9742) |

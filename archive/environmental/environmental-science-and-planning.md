@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-418 postings from 90 to 180 days ago. Many of these have closed.
+419 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Environmental Science Intern - Fall 2026 | Sunrise, Florida | Internship | 2026-10-09 ~11:59 AM | [Apply](https://jobright.ai/jobs/info/6a906d5da1988648667610f1) |
 | **LSA** | Assistant Environmental Planner | Irvine, CA | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc71c62668e0eab35c2434) |
 | **State of Tennessee** | ECOLOGY TECHNICAL SPECIALIST - 09222026-81096 | Knoxville, TN | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6ab24485f9692ca98b04cffb) |
 | **Tighe & Bond** | Entry Level Environmental Scientist- Wetlands - Summer 2027 | Portsmouth, NH | Internship | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbec73a9a644f965688ea1) |
@@ -421,6 +422,6 @@
 | **Bering Straits Native Corporation (BSNC)** | Jr. Geologist / Jr. Engineer | Seattle, WA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3915c07d4b6ae1c49e23) |
 | ↳ | Jr. Geologist / Jr. Engineer | Folsom, CA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3914c07d4b6ae1c49e22) |
 | **NJ Department of Environmental Protection** | WRM-2026-6i Environmental Services Intern | Trenton, NJ | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47ab82f9cbb100d1ab0bb4) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |
-| **Trileaf Corporation** | Environmental Project Scientist | Schaumburg, IL, US | Entry-level job | 2026-07-02 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6a3f52644d047136e093935c) |
+| **Trileaf Corporation** | Environmental Project Scientist | Schaumburg, IL, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3f52644d047136e093935c) |
 | **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2986f5d3ec8317fe13e85b) |

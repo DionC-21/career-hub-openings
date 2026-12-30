@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-580 postings from the last 90 days, newest first. Updated 2026-12-29.
+583 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PAE** | Plumbing Design Engineer Internship Summer 2027 - Los Angeles, CA | Los Angeles, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b3455ed29124bfbce9bdd64) |
+| **Syska Hennessy Group** | Plumbing Engineering Summer Intern | San Diego, CA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f659266ae79a6dd81997) |
+| **Futurewei Technologies, Inc.** | Thermal Engineering Intern | San Jose, CA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b34001229124bfbce9bc3de) |
 | **LaBella Associates** | Junior Plumbing Engineer | Elmira, NY | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954d) |
 | **Sargent & Lundy** | HVAC Engineer 1 (Entry-Level) - Project Services | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e139cf95b79b8de63c9e) |
 | **Consulting Engineering Services (CES)** | Mechanical Engineer in MEP | Norwood, MA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33dcba8c97ce6de2976ad2) |
@@ -24,9 +27,9 @@
 | **WSP in the U.S.** | Early Career Plumbing Engineer | Dallas, TX | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a884635680f314a29d3b25d) |
 | **Mortenson** | MEP Project Engineer I | Rayville, LA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/69a0eb1481476f6176bb46a2) |
 | **Anduril Industries** | Thermal Design Engineer | Costa Mesa, CA | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a88a57d4afae74a0834cc76) |
+| **GE Vernova** | Nuclear Thermal Hydraulics Engineer - LOCA & Containment | Wilmington, NC | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34038629124bfbce9bc553) |
 | **Vast** | Integration Engineer, Fluid Systems Test | Long Beach, CA | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6af2902616c956f235783e0a) |
 | **LaBella Associates** | Junior Plumbing Engineer | Buffalo, NY | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b1534d68417a14ef18636a5) |
-| **GE Vernova** | Nuclear Thermal Hydraulics Engineer - LOCA & Containment | Wilmington, NC | Entry-level job | 2026-12-27 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b061d3b3e56157448ed390d) |
 | **WSP in the U.S.** | Mechanical Engineering (Thermal Generation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-27 ~10:11 AM | [Apply](https://jobright.ai/jobs/info/6aa181a82f936e4a53dabf97) |
 | **LaBella Associates** | Junior Plumbing Engineer | Albany, NY | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1544dc741fcdbeaa472b98) |
 | **Siemens** | Scientific ML for Fluid Dynamics Simulations Internship | United States | Internship | 2026-12-26 ~11:25 PM | [Apply](https://jobright.ai/jobs/info/6b13b38319a2251d9057e23d) |

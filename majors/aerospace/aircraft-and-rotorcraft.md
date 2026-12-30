@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ameriflight, LLC** | Aircraft Records Analyst | Dallas, TX | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b340dadcf95b79b8de64ed5) |
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
 | **Lockheed Martin** | Manufacturing / Process Engineer (Missile Assembly) - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac7f5570e573df8adc75483) |
@@ -63,7 +64,6 @@
 | **Ardurra** | Aviation Engineering Intern | Coeur d'Alene, ID | Internship | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6a95b6e8f28891320e85d707) |
 | **Sequoia** | Missile Industrial Base Intern | Alexandria, VA | Internship | 2026-11-25 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b0722dcb624dcc57de77b16) |
 | **Garver** | Aviation Electrical Engineering Intern | Birmingham, AL | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aabff253dbb1f8967ce82fd) |
-| **SIG SAUER** | Electrical/Computer Engineering Intern - Uncrewed Systems | Sanford, NC | Internship | 2026-11-20 6:13 PM | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=3af1fb9e-2e3d-4fd9-89f0-d2b9bc090053) |
 | **CACI International Inc** | Munitions Engineer | Picatinny Arsenal, NJ | Entry-level job | 2026-11-19 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6aee042ac7498922fe0c6b3c) |
 | **Northrop Grumman** | 2027 Associate Liaison/MRB Engineer/ Liaison/MRB Engineer | Clearfield, UT | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afdc4b30324c008a17e0d2a) |
 | **Garmin** | Aviation Programs Engineer Intern | Olathe, KS | Internship | 2026-11-18 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6ad67bdde4b94611ab83f31a) |

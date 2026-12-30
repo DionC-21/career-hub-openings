@@ -6,10 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **Sargent & Lundy** | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1f98a2fac6e2201b9be) |
 | **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
 | **Ameren** | Turbine Engineer - Mechanical | St. Louis, MO | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a302253dbcd7bb02aac0) |
-| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **GE Vernova** | GE Vernova Nuclear LOCA & Containment Engineer | Wilmington, NC | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aeb697d65311d97105b850d) |
 | **Day & Zimmermann** | Piping Designer | Greenville, SC | Entry-level job | 2026-12-26 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abf4fe2d9621c5b2839354d) |
 | **Jacobs** | Piping Design Intern - Summer 2027 | Tempe, AZ | Internship | 2026-12-26 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6b135c388871bada0e282222) |

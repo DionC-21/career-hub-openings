@@ -17,7 +17,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | AVEVA | 3 | [AVEVA World 2027](https://events.aveva.com/aw27-register-interest) | 2027-05-18 to 2027-05-20 | Nashville, TN | Paid | Chemical, Industrial, Electrical | Process plant software |
 | Bluebeam |  | [Bluebeam Unbound 2027](https://unbound.bluebeam.com) | 2027-04-06 to 2027-04-08 | Las Vegas, NV | Paid | Civil | Construction documents |
 | Broadcom (VMware) | 6 | [VMware Explore 2027](https://www.vmware.com/explore/us) | 2027-05-10 to 2027-05-13 | Las Vegas, NV | Paid | Computer science, Computer | Virtualization and private cloud |
-| Cadence | 6 | [CadenceLIVE Silicon Valley 2027](https://events.cadence.com/CadenceLIVESV27) | 2027-04-06 to 2027-04-07 | Santa Clara, CA | Check the site | Electrical, Computer | Chip, board and system design |
+| Cadence | 5 | [CadenceLIVE Silicon Valley 2027](https://events.cadence.com/CadenceLIVESV27) | 2027-04-06 to 2027-04-07 | Santa Clara, CA | Check the site | Electrical, Computer | Chip, board and system design |
 | Cisco | 62 | [Cisco Live US 2027](https://www.ciscolive.com/global.html) | 2027-06-06 to 2027-06-10 | Las Vegas, NV | Paid | Computer science, Computer, Electrical | Networking and security |
 | Collier Aerospace |  | [HyperX User Conference 2027](https://collieraerospace.com/hxuc-2027/) | 2027-05-05 to 2027-05-06 | Newport News, VA | Check the site | Aerospace | Composite structure sizing |
 | COMSOL |  | [COMSOL Conference Boston 2027](https://www.comsol.com/conference/boston) | 2027-10-04 to 2027-10-06 | Boston, MA | Paid; ask about student rates | Mechanical, Electrical, Chemical, Aerospace, Biomedical | Multiphysics simulation |
@@ -42,7 +42,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | MathWorks | 0 | [MathWorks Automotive Conference 2027](https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html) | 2027-05-04 | Plymouth, MI | Check the site | Mechanical, Electrical, Computer | Vehicle software and controls |
 | Microsoft | 165 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
 | Microsoft | 165 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
-| NVIDIA | 188 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
+| NVIDIA | 186 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
 | Oracle | 28 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
 | Procore |  | [Groundbreak 2027](https://www.procore.com/groundbreak) | 2027-09-15 to 2027-09-16 | Anaheim, CA | Paid | Civil, Industrial | Construction technology |
 | Red Hat | 4 | [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | 2027-05-24 to 2027-05-27 | Boston, MA | Paid | Computer science, Computer | Open source and Linux |
@@ -50,8 +50,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Robotics industry (A3) |  | [Automate 2027](https://www.automateshow.com/) | 2027-05-10 to 2027-05-13 | Las Vegas, NV | Free registration | Mechanical, Electrical, Computer, Industrial, Computer science | The largest robotics show in North America; many employers exhibit |
 | Rockwell Automation | 21 | [Automation Fair 2027](https://www.rockwellautomation.com/en-us/events/automation-fair.html) | 2027-11-08 to 2027-11-11 | Chicago, IL | Check the site | Industrial, Electrical, Mechanical, Chemical | Industrial automation |
 | SAP | 23 | [SAP Sapphire 2027](https://www.sap.com/campaigns/nl/sap-sapphire-orlando) | 2027-05-24 to 2027-05-26 | Orlando, FL | Paid | Computer science, Industrial | Business software |
-| Siemens | 91 | [Realize LIVE Americas 2027](https://www.siemens.com/en-us/events/realize-live/americas/) | 2027-06-07 to 2027-06-09 | Detroit, MI | Paid | Mechanical, Aerospace, Industrial | CAD, simulation and manufacturing |
-| Siemens EDA | 91 | [User2User North America 2027](https://www.siemens.com/en-us/events/u2u-conference/north-america/) | 2027-05-04 to 2027-05-05 | Santa Clara, CA | Check the site | Electrical, Computer | Chip design users |
+| Siemens | 90 | [Realize LIVE Americas 2027](https://www.siemens.com/en-us/events/realize-live/americas/) | 2027-06-07 to 2027-06-09 | Detroit, MI | Paid | Mechanical, Aerospace, Industrial | CAD, simulation and manufacturing |
+| Siemens EDA | 90 | [User2User North America 2027](https://www.siemens.com/en-us/events/u2u-conference/north-america/) | 2027-05-04 to 2027-05-05 | Santa Clara, CA | Check the site | Electrical, Computer | Chip design users |
 | Snowflake | 10 | [Snowflake Summit 2027](https://www.snowflake.com/en/summit/) | 2027-06-07 to 2027-06-10 | San Francisco, CA | Paid | Computer science, Industrial | Data engineering. Dates come from an event calendar; confirm on the site |
 | Synopsys | 5 | [SNUG Silicon Valley 2027](https://www.synopsys.com/community/snug/snug-silicon-valley.html) | 2027-03-10 to 2027-03-11 | Santa Clara, CA | Check the site | Electrical, Computer | Chip design users group. Dates come from an event calendar; confirm on the site |
 | Trimble | 4 | [Trimble Dimensions 2027](https://www.trimble.com/en/our-company/events/dimensions/overview) | 2027-10-25 to 2027-10-27 | Las Vegas, NV | Paid | Civil, Environmental | Surveying and construction. Dates come from an event calendar; confirm on the site |
@@ -70,19 +70,19 @@ Openings is how many postings from that company are in this repository now. A bl
 | Geosyntec |  | [On-demand technical webinars](https://geosyntec.com/on-demand-webinars/) | Free | Environmental, Civil | Dams, stormwater, groundwater and industrial water |
 | Hilti |  | [Engineering webinars](https://www.hilti.com/engineering) | Free to join | Civil | Live sessions on anchors and baseplates with continuing education credit; one is set for January 6, 2027 |
 | Keysight and others |  | [DesignCon on-demand webinars](https://prod65.designcon.com/en/resources/webinars.html) | Free | Electrical, Computer | Signal integrity and high-speed boards |
-| Siemens | 91 | [Events and webinars](https://www.siemens.com/en-us/events/) | Free webinars | Mechanical, Aerospace, Electrical, Industrial | Design, manufacturing and electronics |
-| Siemens Healthineers | 24 | [Siemens Healthineers Academy](https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy) | Free account | Biomedical | Webinars and courses on imaging and diagnostics |
+| Siemens | 90 | [Events and webinars](https://www.siemens.com/en-us/events/) | Free webinars | Mechanical, Aerospace, Electrical, Industrial | Design, manufacturing and electronics |
+| Siemens Healthineers | 23 | [Siemens Healthineers Academy](https://www.siemens-healthineers.com/en-iq/services/customer-services/workforce-education/siemens-healthineers-academy) | Free account | Biomedical | Webinars and courses on imaging and diagnostics |
 | Tensar |  | [Free geogrid webinars](https://www.tensarcorp.com/resources/webinars) | Free | Civil, Environmental | On demand, 30-60 minutes, with professional development hours |
 
 ## Hackathons and competitions
 
-36 from 30 companies and groups.
+37 from 31 companies and groups.
 
 | Company | Openings | Name | Dates | Where | Cost | Majors | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI labs |  | [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) |  |  | Free for most | Computer science, Computer | Usually announced a few weeks ahead |
 | AIAA with industry sponsors |  | [Design/Build/Fly 2027](https://www.aiaa.org/dbf) | 2027-04-15 to 2027-04-18 | Tucson, AZ | Team fee may apply | Aerospace, Mechanical, Electrical | Radio-controlled aircraft |
-| Amazon | 574 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
+| Amazon | 576 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
 | AMD | 28 | [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | 2027-03-15 to 2027-06-15 | Online | Free | Electrical, Computer, Computer science | FPGA and GPU projects; project due June 15, 2027. Apply by 2027-03-15 |
 | Apple | 88 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
 | AWS, Google Cloud, Microsoft and others |  | [Company hackathons on Devpost](https://devpost.com/hackathons) |  |  | Free | Computer science, Computer | Rolling; filter by online |
@@ -100,6 +100,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | GitHub | 1 | [Game Off](https://gameoff.github.com) |  |  | Free | Computer science, Computer | Every November |
 | Google | 29 | [Google Summer of Code](https://summerofcode.withgoogle.com) |  |  | Free; pays a stipend | Computer science, Computer | Open source projects; applications usually open in March or April |
 | Google (Kaggle) | 29 | [Kaggle competitions](https://www.kaggle.com/competitions) |  |  | Free | Computer science, Computer, Industrial | Rolling; many are run by companies. The site hides its page from checks, so confirm the details there |
+| HackUTD (UT Dallas) |  | [HackUTD 2027](https://hackutd.co) |  | Richardson, TX | Free | Computer science, Computer, Electrical | 24 hours, in person, open to students from any school. 2027 dates not posted yet; the 2026 one was November 7-8 with a priority deadline of October 3 |
 | IMC Trading | 7 | [IMC Prosperity](https://prosperity.imc.com) |  |  | Free | Computer science, Computer, Industrial | Online trading game each spring; 2027 dates not confirmed |
 | Infineon, Nordic, Arduino and others |  | [Hardware contests on Hackster](https://www.hackster.io/contests) |  |  | Free to enter | Electrical, Computer, Computer science | Nordic's contest runs to April 26, 2027 and Arduino's to June 28 |
 | Jane Street | 11 | [Electronic Trading Challenge and programs](https://www.janestreet.com/join-jane-street/programs-and-events/) |  |  | Free | Computer science, Computer | In person, by city |

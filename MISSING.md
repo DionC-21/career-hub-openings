@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2026-12-29 against 9,193 companies with an open posting.
+Checked 2026-12-29 against 9,203 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
@@ -21,7 +21,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Automotive and energy
 
-7 of 51 missing: NextEra, Enphase, [QuantumScape](https://careers.quantumscape.com/), TAE, Fervo, [Florida Power & Light](https://www.nexteraenergy.com/careers/join-our-team/recent-grads.html), Fluence.
+6 of 51 missing: NextEra, Enphase, [QuantumScape](https://careers.quantumscape.com/), TAE, [Florida Power & Light](https://www.nexteraenergy.com/careers/join-our-team/recent-grads.html), Fluence.
 
 ## Civil, construction and environmental
 

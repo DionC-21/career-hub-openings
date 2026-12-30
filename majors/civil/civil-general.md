@@ -6,6 +6,29 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Denver, CO | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6aa80097930bff471a2a4937) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Tampa, FL | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6aa800942ed333b4ea5cca08) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Novi, MI | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6aa9591428e24cb385139e5e) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Salem, VA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6aac0a9f636cddf7396f1d5c) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Panama City, FL | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6aa38c6b5c11cce360364b97) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Houston, Texas | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6ab5808bd85922de20ce161e) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Asheville, NC | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6ad1509a256e49282e6545b5) |
+| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Jacksonville, FL | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6ad3a2ba25289a0b3bf5b164) |
+| **ACT Engineers** | Civil Engineering Intern | Robbinsville, NJ 08691 | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b3443367705faf5cbe8dc8f) |
+| **GeoTek** | Civil Engineering Staff Professional | Meridian, ID | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b344589266ae79a6dd83417) |
+| ↳ | Civil Engineering Staff Professional | Hayden, ID | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b344acc29124bfbce9bdab6) |
+| **Basin Engineering & Surveying** | Civil Designer / Civil CAD Drafter | Metairie, LA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6a5c3748686b4755d1e1b40f) |
+| **Stantec** | Civil Engineering Internship - Community Development (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6ae52a62c3139b475b5b942e) |
+| ↳ | Civil Engineering Intern - Infrastructure (Summer 2027) | Naples, FL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6ae11b471f9d9308370a7b66) |
+| **GeoTek** | Civil Engineering Staff Professional | Las Vegas, NV | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c0e11b9c5ea21ace0aa97) |
+| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02) |
+| **GeoTek** | Civil Engineering Staff Professional | Albuquerque, NM | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b342a5729124bfbce9bd199) |
+| **Alliant Engineering, Inc.** | Graduate Civil Engineer | Minneapolis, MN | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b009487d1fe3bc162e3ced0) |
+| **CME Associates, Inc.** | Civil Engineering Technician Summer Internship | Elmira, NY | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b21a3b01622c669628fcc59) |
+| **RS&H** | Civil Field Engineering/CEI Inspector | Salem, VA | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6aaaeb4cc85610f4a4842793) |
+| **Stantec** | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33ffbc8a2fac6e2201c6d4) |
+| ↳ | Civil Engineering Internship - Infrastructure (Summer 2027) | Okemos, MI | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33ffae266ae79a6dd81df6) |
+| **Olsson** | Civil Engineering Internship - Rail Traffic | Irvine, CA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b216d407f1a1669054cefcc) |
 | **Sargent & Lundy** | Civil Engineering Intern - Project Services (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1ff266ae79a6dd8111a) |
 | **Mead & Hunt** | Civil Engineering Intern | Windsor, California | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6ad5dc0fe4b94611ab837ae8) |
 | ↳ | Civil Engineering Intern | Fargo, ND | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6ad5dbdacfd70948fba49125) |
@@ -36,7 +59,6 @@
 | **Arup** | Civil Engineering Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6afaf446484fef921e0469bd) |
 | **GHD** | Civil Design Intern | Buffalo, NY | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6aa442a9c1928370a285d4e5) |
 | **Horrocks** | Field Civil Engineer | Taylorsville, UT | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b3329bab6ded0b229276c37) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02) |
 | **Langan Engineering & Environmental Services** | Staff Civil Engineer | Chicago, IL | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6adb2bd75dc7953215a3167e) |
 | **Matrix Technologies, Inc.** | Civil Engineer | Westminster, CO | Entry-level job | 2026-12-28 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b32e267241a73c892d4db5e) |
 | **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal - Summer 2027 | Jefferson, IA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa838fe2ed333b4ea5cdfb9) |
@@ -176,13 +198,11 @@
 | ↳ | Civil Design Technician | Virginia Beach, VA | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a57c6509662e9fafe1680) |
 | ↳ | Civil Engineering Analyst | Seattle, Washington | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af3994910c7aed77861c27d) |
 | ↳ | Civil Engineering Analyst | Aspen, CO | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0620d3460ce5352ae3e78e) |
-| **GeoTek** | Civil Engineering Staff Professional | Albuquerque, NM | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c1e2a3e6a59afa76cbc0b) |
 | **FOCUS Consulting** | Civil Engineer | Meridian, ID | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c13e98933287d37337710) |
 | **WM** | Civil Engineering / Environmental Intern | Camden, TN | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b0f24dfadb1c9c7ace69fc0) |
 | ↳ | Civil Engineering / Environmental Intern | Nashville, TN | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b0f1004bfbd3c7230fb5d81) |
 | **Baxter & Woodman** | Civil Engineering Intern | West Palm Beach, FL | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b2c106f3e6a59afa76cb268) |
-| **GeoTek** | Civil Engineering Staff Professional | Las Vegas, NV | Entry-level job | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c0e11b9c5ea21ace0aa97) |
-| ↳ | Civil Staff Professional | Corona, CA | Entry-level job | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c0e1a8933287d373373a4) |
+| **GeoTek** | Civil Staff Professional | Corona, CA | Entry-level job | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c0e1a8933287d373373a4) |
 | **Austin Brockenbrough & Associates, LLC** | Civil Design Engineer | Wilkesboro, NC | Entry-level job | 2026-12-23 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b12726fceef8eadd2d74d01) |
 | **Schnabel Engineering** | Civil Engineering Intern – Dams | Greensboro, NC | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6a95791bdfb52f4cf300f5df) |
 | ↳ | Civil Engineering Intern – Dams | Jersey City, NJ | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6b203868e8907145b65b5c13) |
@@ -396,7 +416,6 @@
 | **Bolton & Menk, Inc.** | Civil Engineering Intern - Municipal Summer 2027 | Saint Cloud, MN | Internship | 2026-12-16 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b230c65665b591caac3f71b) |
 | **Bowman Consulting** | Civil Engineering Intern | Raleigh, NC | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b22fe7d93b485be54343976) |
 | **Galloway & Company, LLC** | Civil Design Engineer | Salt Lake City metropolitan area | Entry-level job | 2026-12-16 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6ae24dd605a39c3e2c718d0b) |
-| **WGI** | Intern - Civil Fall 2026 | San Antonio, TX, US | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6a3556e5649fdf16292f8904) |
 | **Kimley-Horn** | Civil Engineering Intern | Deerfield, IL | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6a7b9673ecfd29770753a210) |
 | **Dewberry** | Civil Engineering Intern | Peoria, IL | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6aa03c78a2266b538d22efbe) |
 | ↳ | Civil Engineering Intern | Virginia Beach, VA | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22db4b93b485be54342079) |
@@ -472,7 +491,6 @@
 | ↳ | Civil Engineering Intern | Schaumburg, IL | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6af363714ac248020e8d07e9) |
 | ↳ | Civil Engineering Intern | Rosemont, IL | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6af363a580020ca3a897503c) |
 | ↳ | Civil Engineering Intern | Murfreesboro, TN | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6af363507c81de7a524bef49) |
-| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | San Jose, CA | Entry-level job | 2026-12-15 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/69e786aff8fa2f3ec32a8305) |
 | **Progressive Companies** | Summer 2027 Civil Engineering Intern | Charlotte, NC | Internship | 2026-12-15 ~9:25 PM | [Apply](https://jobright.ai/jobs/info/6a96619bf28891320e8612bf) |
 | **MacKay** | Civil Design Engineer in Training (EIT) - Entry-Level | Albuquerque, NM | Entry-level job | 2026-12-15 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ad783e067bec1d0d9c75ee3) |
 | **Dewberry** | Entry Level Civil Engineer - Electric Vehicle (EV) & Telecommunications | Parsippany, NJ | Entry-level job | 2026-12-15 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b21cc8c232bf49fe2e75bd7) |
@@ -481,15 +499,11 @@
 | **WSP in the U.S.** | Civil Engineering Intern- Spring 2027 | Boston, MA | Internship | 2026-12-15 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b21bfcb7f1a1669054d2dbb) |
 | **WSP** | Civil Engineering Intern- Spring 2027 | Philadelphia, PA | Internship | 2026-12-15 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b21bfde232bf49fe2e75346) |
 | ↳ | Civil Engineering Intern- Summer 2027 | Portland, OR | Internship | 2026-12-15 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b21bfb21622c669628fdf98) |
-| **CME Associates, Inc.** | Civil Engineering Technician Summer Internship | Elmira, NY | Internship | 2026-12-15 ~6:01 PM | [Apply](https://jobright.ai/jobs/info/6b21a3b01622c669628fcc59) |
 | **North Carolina Department of Agriculture and Consumer Services** | Civil Engineering Intern | Coon Rapids, MN | Internship | 2026-12-15 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b2060328c0267a49446417f) |
 | **RETTEW** | Civil Engineering Internship (Municipal) - Summer 2027 | Lancaster, PA | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b218009232bf49fe2e725de) |
 | **MG2 Design** | Civil Engineering Materials Lab Intern | Mays Landing, NJ | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2172ea7f1a1669054cf773) |
 | **LJB Inc.** | Civil Engineering Co-op / Internship 2027 | Independence, OH | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171a67f1a1669054cf65c) |
-| **Olsson** | Civil Engineering Internship - Rail Traffic | Irvine, CA | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216d407f1a1669054cefcc) |
 | **Kimley-Horn** | Civil Engineering Intern | Palm Beach Gardens, FL | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216b5c1622c669628f9f35) |
-| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | Santa Rosa, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a2924202d6c332ee52ea0ce) |
-| ↳ | 2025 Summer Civil Engineer Assistant | Walnut Creek, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/69ea2bc258811370cb131b0f) |
 | **Mott MacDonald** | Graduate Civil Engineer - 2027 Job Details / Mott MacDonald | Arlington, VA | Entry-level job | 2026-12-15 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6af7eeef4ddfc50167b952ff) |
 | ↳ | Graduate Civil Engineer - 2027 | Orange, CA | Entry-level job | 2026-12-15 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a9a347e8a8b765bc55f7d58) |
 | ↳ | Graduate Civil Engineer - 2027 | Seattle, WA | Entry-level job | 2026-12-15 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6aab67af40807b73bd394e4b) |
@@ -520,9 +534,6 @@
 | **Kimley-Horn** | Civil Engineering Intern | Fort Collins, CO | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6aa85bf482e82a31997c565f) |
 | ↳ | Civil Engineering Intern | Las Vegas, NV | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b1a11a23323ac5e829eb775) |
 | **KPFF Consulting Engineers** | Civil Engineering Designer | Seattle, WA | Entry-level job | 2026-12-14 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b13209f8871bada0e27fc82) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Panama City, FL | Internship | 2026-12-14 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6aa38c6b5c11cce360364b97) |
-| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Houston, Texas | Internship | 2026-12-14 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6ab5808bd85922de20ce161e) |
-| ↳ | Civil Field Engineering/CEI Inspector | Salem, VA | Entry-level job | 2026-12-14 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aaaeb4cc85610f4a4842793) |
 | **WSP in the U.S.** | Civil Engineering Intern (Transmission) - Spring/Summer 2027 | Freeport, ME | Internship | 2026-12-14 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6aac19f83dbb1f8967ce8d1f) |
 | **Kimley-Horn** | Civil Engineering Intern | Daytona Beach, FL | Internship | 2026-12-14 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fec145db7d5b781939d6f) |
 | **Westinghouse Electric Company** | Civil Engineer I | Rock Hill, SC, US, 29730 | Entry-level job | 2026-12-14 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6a5600a5efb06a45240d2c27) |
@@ -577,10 +588,8 @@
 | ↳ | Civil Engineering Intern | Austin, TX | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b208e04b60c288f0739d9c0) |
 | **HDR** | Substation Civil EIT/Coordinator | Madison, WI | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6ae712b3d7424a2a828f0a29) |
 | **Freeport-McMoRan** | Civil Engineer I | Miami, Arizona | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b2091d1e8907145b65b78e5) |
-| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | Redwood City, CA | Entry-level job | 2026-12-13 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/689498aa8c6d6b4426772d12) |
 | **Basin Engineering & Surveying** | Entry-Level Civil Engineer | Vestavia Hills, AL, US, 35203 | Entry-level job | 2026-12-13 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6a43320ecbf92c7bcd36ebbb) |
 | ↳ | Entry-Level Civil Engineer | Metairie, LA | Entry-level job | 2026-12-13 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6ad3945725289a0b3bf5ae9e) |
-| ↳ | Civil Designer / Civil CAD Drafter | Metairie, LA | Entry-level job | 2026-12-13 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6a5c3748686b4755d1e1b40f) |
 | ↳ | Entry-Level Civil Engineer | Vestavia Hills, AL | Entry-level job | 2026-12-13 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6ad39454c4290cef1412f216) |
 | **Bowman Consulting** | Civil Engineering Intern - Immediate Start | Fort Lauderdale, FL | Internship | 2026-12-13 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ad5bf6b54bbabbab06eed40) |
 | ↳ | Civil Engineer I (IL) | Chicago, IL | Entry-level job | 2026-12-13 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6ad5bf6ab0d1ea25e9f78dd7) |
@@ -593,7 +602,6 @@
 | **City of Tacoma** | Hydropower Generation Civil Engineer | Tacoma, WA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b20f374b60c288f0739e692) |
 | **Kiewit** | Civil/Transmission Line Engineer Intern - Kiewit Power Engineering (Summer 2027) | Houston, TX | Internship | 2026-12-12 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b1dca41ca2a1f46a59471c5) |
 | **Lake Superior Consulting** | Civil Engineer (entry level) | Duluth, MN | Entry-level job | 2026-12-12 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b1b4a0b49662caa721b1216) |
-| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | Pleasanton, CA | Entry-level job | 2026-12-12 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/69e3989e91e75b75f04efc0c) |
 | **KPFF Consulting Engineers** | CAD Drafter (Civil 3D) | Long Beach, CA | Entry-level job | 2026-12-12 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b01ac56f6ef85c61a50fb9a) |
 | **Barr Engineering Co.** | Civil Designer – Entry Level (Hybrid) | Minneapolis, MN | Entry-level job | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b00af71dfa58e4c244dd738) |
 | **Benesch** | Railroad Track Design - Civil Engineering Internship | Milwaukee, WI | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aaafa7476707040fb083641) |
@@ -618,7 +626,6 @@
 | **GAI Consultants, Inc.** | Civil Engineering Intern | Bridgeport, WV | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6aa9440c3387a3d9b67d42e3) |
 | ↳ | Civil Engineer Intern | Louisville, KY | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6aa944056d0edc2d91b08c91) |
 | **Jacobs** | Entry Level Civil Engineer - Rail & Track Design | Boston, MA | Entry-level job | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ae26b14829a3bada1604d7a) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Salem, VA | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6aac0a9f636cddf7396f1d5c) |
 | **WSP** | Civil Engineering Intern- Summer 2027 | South Jordan, UT | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6b1c2abe4818b9566e318c6b) |
 | **EVS, Inc.** | Civil Engineer - Entry Level | Minnesota | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a7a457ea26ccc369f83d94c) |
 | **Kimley-Horn** | Civil Engineering Intern | Richardson, TX | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1f8f8765b02ed79b5c19) |
@@ -711,8 +718,6 @@
 | **Wiley/Wilson** | Civil Engineer-in-Training (EIT) - New Graduate | Alexandria, VA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a910ea12e254e06fb9f3778) |
 | ↳ | Civil Engineer-in-Training (EIT) - New Graduate | Richmond, VA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a910ea1d96ad228f1263cd8) |
 | ↳ | Civil Engineer-in-Training (EIT) - New Graduate | Raleigh, NC | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a910e9e2e254e06fb9f3773) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Tampa, FL | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6aa800942ed333b4ea5cca08) |
-| ↳ | Civil Field Engineering Inspection Intern (Summer 27) | Novi, MI | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6aa9591428e24cb385139e5e) |
 | **Kimley-Horn** | Civil Engineering Intern | Gainesville, FL | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6a6a3f1c0b42f866b6197908) |
 | ↳ | Civil Engineering Intern | Fort Lauderdale, FL | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6b12e19c8871bada0e27d000) |
 | ↳ | Civil Engineering Intern | Arlington, VA | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6a7f29c0e51a1e18a2410a32) |
@@ -924,7 +929,6 @@
 | **MG2 Design** | Civil Engineering Intern | Houston, TX | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b103fdb6aaa284d4e1ffa26) |
 | ↳ | Civil Engineering Intern | San Antonio, TX | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b103fd09889c8801051786b) |
 | **Souder, Miller & Associates** | Staff Civil Engineer | Denver, CO | Entry-level job | 2026-12-02 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b103e024594df9bdec1b294) |
-| **Alliant Engineering, Inc.** | Graduate Civil Engineer | Minneapolis, MN | Entry-level job | 2026-12-02 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b009487d1fe3bc162e3ced0) |
 | **Acuren** | Assistant Civil Engineer - Utility | New York, NY | Entry-level job | 2026-12-02 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b1044cd2359c0f0a54e9594) |
 | **Jacobs** | Civil Engineering Intern - Airports/ Aviation Infrastructure | Cary, NC | Internship | 2026-12-02 ~11:30 AM | [Apply](https://jobright.ai/jobs/info/6af4413d55dfd18e245c3a55) |
 | **Stantec** | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI | Internship | 2026-12-02 ~10:23 AM | [Apply](https://jobright.ai/jobs/info/6b101b452359c0f0a54e8209) |
@@ -982,10 +986,8 @@
 | **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil) NY HELPS - Region 10 | North Merrick, NY | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6af7105641166cab75647c05) |
 | **Hampton, Lenzini and Renwick, Inc. (HLR)** | Entry Level Civil Engineer | Springfield, IL | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0f4a053537ca63765f6271) |
 | **WSP** | Civil Engineering Intern- Summer 2027 | Indianapolis, IN | Internship | 2026-11-28 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6ad1080da4f99fef819413af) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Jacksonville, FL | Internship | 2026-11-28 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad3a2ba25289a0b3bf5b164) |
 | **Bowman Consulting** | Civil Engineer I | Winchester, VA | Entry-level job | 2026-11-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ad5bf7d361c015bf0cfa1bb) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Asheville, NC | Internship | 2026-11-28 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6ad1509a256e49282e6545b5) |
-| **Bowman Consulting** | Civil Engineering Intern - Summer 2027 | Tempe, AZ | Internship | 2026-11-28 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6ad5bf79b0d1ea25e9f78df4) |
+| ↳ | Civil Engineering Intern - Summer 2027 | Tempe, AZ | Internship | 2026-11-28 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6ad5bf79b0d1ea25e9f78df4) |
 | **Burns & McDonnell** | Civil Engineering Intern (Kansas City) | Kansas City, MO | Internship | 2026-11-28 ~11:28 AM | [Apply](https://jobright.ai/jobs/info/6a99036283fc633357632c51) |
 | **WSP** | Civil Engineering (Renewables) Intern - Summer 2027 | Cincinnati, OH | Internship | 2026-11-28 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6ad14f8f18608b6f36f832dd) |
 | **VHB** | Civil Engineer | Watertown, MA | Entry-level job | 2026-11-28 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a9843e5c8ed473c5c762e8c) |
@@ -1153,7 +1155,6 @@
 | **LJB Inc.** | Civil Engineering Co-op / Internship 2027 | Richardson, TX | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afff25a3a9a0230ab025409) |
 | **American Electric Power** | Civil Engineer (Transmission Line) | New Albany, OH | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b00bfd4dfa58e4c244de32a) |
 | **AECOM** | Entry Level Civil Engineer | Minneapolis, MN | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6affd2a9b47661ae4a62f2a9) |
-| **Stantec** | Civil Engineering Internship - Infrastructure (Summer 2027) | Okemos, MI | Internship | 2026-11-18 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6afe47920cde47528ec13709) |
 | **SeamonWhiteside** | Civil Engineering Intern (Columbia) | Columbia, SC | Internship | 2026-11-18 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6a984bd283fc633357630965) |
 | **Colliers Engineering & Design** | Civil/Site Engineering Intern | Holmdel, NJ | Internship | 2026-11-18 ~8:51 PM | [Apply](https://jobright.ai/jobs/info/6ac3b62b372c01f6cd731ad3) |
 | **MG2 Design** | Civil/Site Engineering Intern | San Antonio, TX | Internship | 2026-11-18 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6afe1a3bf3e7976cc610bf0f) |
@@ -1166,7 +1167,6 @@
 | **City of New York** | Assistant Civil Engineer | Queens, NY | Entry-level job | 2026-11-18 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6afc5b0b1e98d304ea7f0420) |
 | ↳ | BOB- Assistant Engineer (Civil) | Long Island City, NY | Entry-level job | 2026-11-18 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab7d0a2ba1c25652c612710) |
 | **Timmons Group** | Civil Engineering Internship - Summer 2027 | Raleigh, NC | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6afdd40df170d82b3966e526) |
-| **RS&H** | Civil Field Engineering Inspection Intern (Summer 27) | Denver, CO | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6aa80097930bff471a2a4937) |
 | **Barr Engineering Co.** | Internship – Civil Engineer – 6 Month (Hybrid) | Hibbing, MN | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6ae0b9e2829a3bada15f63fe) |
 | **Koysman Engineering** | Civil Engineer | Brooklyn, NY | Entry-level job | 2026-11-18 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6afdd7ddf3e7976cc61093f0) |
 | **ENTRUST Solutions Group** | Design Engineer (Civil Engineering / Survey Team) | Linthicum Heights, MD | Entry-level job | 2026-11-18 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6aa84abd654b2a9424cfbde7) |

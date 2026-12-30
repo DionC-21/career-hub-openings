@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-236 postings from 90 to 180 days ago. Many of these have closed.
+236 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (AZ) | Tucson, AZ | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a4cfd22d27b2c4dda9b5aaf) |
 | **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a47800bc2d11a6a466728be) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
+| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
 | ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4917325d7b097d2df3ac2d) |
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4673444f64ba41dcb535cb) |

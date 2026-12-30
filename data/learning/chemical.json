@@ -133,6 +133,17 @@
    "checked": "2026-12-28"
   },
   {
+   "name": "Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate",
+   "area": "Break Through Tech (Cornell Tech)",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
+   "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "OSHA 10-Hour General Industry",
    "area": "Plant safety",
    "cost": "About $59–$89",
@@ -591,6 +602,17 @@
    "level": "Beginner",
    "hours": "5",
    "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "PMI Kickoff",
+   "url": "https://kickoff.pmi.org/",
+   "provider": "PMI",
+   "topic": "Project Management & Agile",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "SAFEChE - Process Safety Across the Chemical Engineering Curriculum",

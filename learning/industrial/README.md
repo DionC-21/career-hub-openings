@@ -39,6 +39,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Universal Robots Academy](https://academy.universal-robots.com/) | Universal Robots | Free online modules | Robot arm programming |
 | [Schneider Electric University](https://www.se.com/us/en/about-us/university/) | Schneider Electric | Free courses; certification exams cost extra | Energy efficiency, data centers and automation |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality | $434 | No experience required |
 | [Microsoft Power BI Data Analyst (PL-300)](https://trainingsupport.microsoft.com/en-us/mcp/forum/all/exam-discounts-for-students/7066683e-5dce-43ea-b22d-ec4dd7dde2ee) | Dashboards and analytics | Verified students get about 45% off role-based Microsoft exams | Common in operations roles |
 | [CAPM](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 with a $32 PMI student membership | Entry step before the PMP, which needs work experience |
@@ -50,7 +51,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-48 courses in 14 topics, collected from public lists. [See every course](courses.md).
+49 courses in 15 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
@@ -65,6 +66,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Machine Learning/Data Mining](courses.md#machine-learningdata-mining) | 6 | 0 |
 | [Multivariable Calculus](courses.md#multivariable-calculus) | 1 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |
 | [Single Variable Calculus](courses.md#single-variable-calculus) | 3 | 0 |
 | [Statistics](courses.md#statistics) | 1 | 1 |
 | [Statistics & Probability](courses.md#statistics--probability) | 4 | 0 |

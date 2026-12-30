@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-111 postings from the last 90 days, newest first. Updated 2026-12-29.
+110 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -112,7 +112,6 @@
 | **RTX** | Power Electronics Test Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ac3f413d9621c5b2839ecb4) |
 | **EMCOR Group, Inc.** | Building Management Systems (BMS) Service Coordinator | New York, NY | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ab175a7f9692ca98b049bde) |
 | **Amperesand** | Power Electronics Design Intern | San Francisco, CA | Internship | 2026-10-05 ~1:06 PM | [Apply](https://jobright.ai/jobs/info/6abc3329b23c6fb2b81a5d00) |
-| **Astranis Space Technologies** | Power Electronics Intern (Fall 2026) | San Francisco, CA | Internship | 2026-10-05 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6a51bfac8d7d3e6cf1cc246e) |
 | **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Spring 2027 | Findlay, PA | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6ac10d3d372c01f6cd72cf0a) |
 | **Amperesand** | Power Electronics Control Intern | Reno, NV | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aaf501b0ebc8fb2313ed9fa) |
 | **Apex** | Early Power Electronics Engineer | Los Angeles | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed3c64ac55253f5d63152) |

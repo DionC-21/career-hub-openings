@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-98 postings from 90 to 180 days ago. Many of these have closed.
+99 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GlobalFoundries** | Device Engineering Intern, ULP CMOS (Fall 2026) | Malta, NY | Internship | 2026-10-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ab992dd62bb1fbd451e084f) |
 | **MIT Lincoln Laboratory** | Optical Engineering Intern - Optical Specialist (Summer 2027) - Group 78 | Lexington, MA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc28d4d6acfd3dd29fc845) |
 | **Spectrum** | 2027 Summer Intern: Mobile Device Engineer | Greenwood Village, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1dd33217d1d13329d3a3) |
 | **Koch Engineered Solutions** | Application Engineer - Optoelectronics | Carlsbad, CA | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abc04bad6acfd3dd29fb8b7) |

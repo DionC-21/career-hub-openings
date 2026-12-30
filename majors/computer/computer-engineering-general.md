@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
+| **TSC** | Computer Engineer Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
 | **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
 | **Yazaki North America** | Intern, Electrical or Computer Engineer, Ford Business Unit | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182b3b4fc075c775caf2) |
 | ↳ | Intern, Electrical or Computer Engineer, Test System Development | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182ac5b0bc48262413c9) |
@@ -26,7 +28,6 @@
 | **Applied Optimization** | Computer Science/Computer Engineering Intern | Fairborn, OH | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1a63a447779124769aef36) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies | Laurel, MD | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b28ab8a4d453428b00317) |
 | **ABB** | Computer Engineering Intern | Greenville, SC | Internship | 2026-12-10 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
-| ↳ | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
 | **Parsons Corporation** | Computer Engineering - Intern (Spring 2027) | Virginia | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2c4f63a63eb5748ecc93) |
 | **Naval Nuclear Laboratory (FMP)** | Entry Level Computer Engineer/Software Developer | Niskayuna, NY | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b14af7cb9ba3f5e952ffe4d) |
 | **Aerotech, Inc.** | Electrical/Computer Engineering Internship or Co-op 2027 | Pittsburgh, PA | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6a9572e60924ae4764cad94b) |
@@ -37,7 +38,6 @@
 | **Illinois Tool Works** | Software or Computer Engineer Intern | Fairmont, MN | Internship | 2026-11-23 6:44 PM | [Apply](https://careers.itw.com/global/en/job/JR11356) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Optical, Electrical, or Computer Engineer - Imaging Systems | Laurel, MD | Internship | 2026-11-23 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6b04ad387bec27df08f93533) |
 | **BAE Systems, Inc.** | Software or Computer Engineering Co-op 2027 | Sterling Heights, MI | Internship | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b04bb5713646880439e4dae) |
-| **SIG SAUER** | Electrical/Computer Engineering Intern - Uncrewed Systems | Sanford, NC | Internship | 2026-11-20 6:13 PM | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=3af1fb9e-2e3d-4fd9-89f0-d2b9bc090053) |
 | **Bart & Associates, Inc.** | Computer Engineer | Alexandria, VA | Entry-level job | 2026-11-20 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6a71022f9a0ca4480c7d2944) |
 | **HII** | 2027 COLLEGE SUMMER INTERN-COMPUTER ENGINEERING | Pascagoula, MS | Internship | 2026-11-19 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6af54c3b3a9a26aee70a40fe) |
 | **Westinghouse Electric Company** | Summer Intern -Computer Engineering / Software Engineering | Cranberry Township, PA | Internship | 2026-11-19 ~8:46 AM | [Apply](https://jobright.ai/jobs/info/6af8233acb5a5d4a77fca321) |

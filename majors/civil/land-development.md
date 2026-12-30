@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-344 postings from the last 90 days, newest first. Updated 2026-12-29.
+342 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -177,7 +177,6 @@
 | **Parsons Corporation** | Associate Drainage Engineer | Denver, CO | Entry-level job | 2026-11-19 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6afba665c96cba79575c10b0) |
 | **JMT** | Site Design Intern | Newark, DE | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d4372b9be36852928c4) |
 | ↳ | Site Design Intern | Hunt Valley, MD | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff7d33865dbcc3f26fd26f) |
-| **Kiewit** | Drainage Engineer Intern - Kiewit Infrastructure Engineers (Fall 2026) | Lone Tree, CO | Internship | 2026-11-19 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6aff3f2897dcc4fc8dcaa392) |
 | **Woolpert** | Site Civil/Energy Internship (Summer 2027) | King of Prussia, PA | Internship | 2026-11-19 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6ac66187372c01f6cd73ce2b) |
 | ↳ | Site Civil/ Energy Internship (Summer 2027) | Columbus, OH | Internship | 2026-11-19 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6ac66148d9621c5b283a8862) |
 | **LJA** | Civil Engineering Intern - Land Development | Austin, TX | Internship | 2026-11-19 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aff0433b88323bd981babcc) |
@@ -209,8 +208,7 @@
 | **VHB** | Land Development Co-op | Hauppauge, NY | Internship | 2026-11-11 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6af486a81b2c5dcbbcd619b4) |
 | ↳ | Site Civil Designer | Portland, ME | Entry-level job | 2026-11-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af486be1b2c5dcbbcd619c1) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Spring 2027) | Milwaukee, WI | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6aa9c52628e24cb38513c19f) |
-| **VHB** | Land Development Intern - Summer 2026 | Atlanta, GA | Internship | 2026-11-10 ~2:24 PM | [Apply](https://jobright.ai/jobs/info/6ac3a8e5d9621c5b2839d1f9) |
-| ↳ | Land Development Intern – Summer 2027 | Orlando, FL | Internship | 2026-11-10 ~2:24 PM | [Apply](https://jobright.ai/jobs/info/6ac509c50e027c0f3b3ac714) |
+| **VHB** | Land Development Intern – Summer 2027 | Orlando, FL | Internship | 2026-11-10 ~2:24 PM | [Apply](https://jobright.ai/jobs/info/6ac509c50e027c0f3b3ac714) |
 | ↳ | Land Development Intern - Summer 2027 | Bedford, NH | Internship | 2026-11-10 ~12:07 PM | [Apply](https://jobright.ai/jobs/info/6af332c310c7aed778617f0b) |
 | **Legacy Engineering, P.C.** | Civil Engineer I - Land Development | Fredericksburg, VA | Entry-level job | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6af2172462fb9f5fcd893882) |
 | **CRB** | Process Utilities Engineer Intern (Summer 2027) | Kansas City, MO | Internship | 2026-11-09 ~6:47 PM | [Apply](https://jobright.ai/jobs/info/6af24075905985ccaa40b07f) |

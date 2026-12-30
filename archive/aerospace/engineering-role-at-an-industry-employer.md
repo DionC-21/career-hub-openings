@@ -2,12 +2,17 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-3,000 postings from 90 to 180 days ago. Many of these have closed.
+3,000 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Agile Space Industries** | Summer Intern 2027 / Additive Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b02206dbf981a0458227bbe) |
+| ↳ | Summer Intern 2027 / Analysis Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b021d08b2c65d24f91ed16e) |
+| ↳ | Summer Intern 2027 / Manufacturing Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b022069b2c65d24f91ed36d) |
+| ↳ | Summer Intern 2027 / Quality Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b02206aa950ebd73b60c1bc) |
+| **Mission Technologies, a division of HII** | Systems Engineer - 30471 | Pocasset, MA | Entry-level job | 2026-11-21 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6af82d344ddfc50167b962ca) |
 | **BAE Systems, Inc.** | Program Quality Engineer I | Nashua, NH | Entry-level job | 2026-11-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ac817ccfe8f33a85d4fef3e) |
 | **Lockheed Martin** | Electrical Engineering Intern | Grand Prairie, TX | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afe954b21364a3788bcf030) |
 | **Safran Defense & Space, Inc.** | Manufacturing Engineering Internship Job Details / Safran DSI | Bedford, NH | Internship | 2026-11-21 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6acdf655ee9da536dc21b6f0) |
@@ -185,7 +190,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Service Life Analysis Engineer Intern | Marietta, GA | Internship | 2026-11-17 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6afcb421d163750294925baa) |
 | **Impulse Space** | Manufacturing Engineering Intern (Summer 2027) | Louisville, Colorado | Internship | 2026-11-17 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6afca4e02ac165125e4cb215) |
 | **Northrop Grumman** | 2027 Associate Systems Modeling Sim Engineer - Dulles VA | Dulles, VA | Entry-level job | 2026-11-17 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afc9d0afed10357f942fd8c) |
-| **General Atomics** | Intern - Mechanical Engineer | Huntsville, AL | Internship | 2026-11-17 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6afc8e456919d6792ef9f1ec) |
 | **BAE Systems** | Electrical Engineering Intern (C4ISR) - Summer 2027 | Fort Wayne, IN | Internship | 2026-11-17 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6afc704b755d7cdf65800811) |
 | **Anduril** | Machine Learning Engineer Intern | Santa Ana, CA | Internship | 2026-11-17 2:17 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007) |
 | **Lockheed Martin** | Manufacturing Engineer - E2 | Lufkin, TX | Entry-level job | 2026-11-17 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a995d488a8b765bc55f2aa2) |
@@ -864,7 +868,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Industrial Engineering Internship - Summer 2027 Job Details / United Launch Alliance | Cape Canaveral, FL | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae29d0feb7e8f715a60f552) |
 | ↳ | Weld Engineering Internship - Summer 2027 Job Details / United Launch Alliance | Decatur, AL | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae29d0a829a3bada16064b9) |
 | **The Aerospace Corporation** | 2027 Space Communications and Network Systems Undergrad Intern | El Segundo, CA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae2a7dfde23f466ec8c8007) |
-| **Rocket Lab** | Mechanical Development & Test Engineer I | Long Beach, CA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae34dd3c3139b475b5abdaf) |
 | **RTX** | Mechanical Engineer Intern (Summer 2027) | El Segundo, CA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae2cff7e37c39926d3b3df0) |
 | ↳ | Systems Engineer I | Marlborough, MA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae3c5a0c3139b475b5b01f0) |
 | **Northrop Grumman** | 2027 Systems Engineering Intern - Aurora CO | Aurora, CO | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae10f3567c31ab3489a026f) |
@@ -894,7 +897,6 @@ The title of these roles does not name the field, so read the posting before you
 | **RTX** | HWIL Electrical Engineer I | Tucson, AZ | Entry-level job | 2026-10-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ac41e30d9621c5b2839fbfe) |
 | **General Dynamics Mission Systems** | Virginia Tech ISE Program - Industrial and Systems Engineering Internship | Marion, VA | Internship | 2026-10-27 ~4:17 PM | [Apply](https://jobright.ai/jobs/info/6ae0e5bc1f9d9308370a56c2) |
 | **BAE Systems** | Systems Engineer - New Grad | Cedar Rapids, IA | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac3fdd0d9621c5b2839ef7f) |
-| **Sierra Nevada Corporation** | Project Engineer Intern (For SNC Summer 2026 Intern Only) | Hagerstown, MD | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0d5385a5afc94bd2c7be1) |
 | **RTX** | Mechanical Engineer Intern (Summer 2027) | Marlborough, MA | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0d7be67c31ab34899db2e) |
 | ↳ | Systems Engineering Intern (Summer 2027) | Aurora, CO | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0d7e01f9d9308370a4c6c) |
 | ↳ | F135 Base High-Pressure Compressor Design Intern (Summer 2027) (Onsite) | Jupiter, FL | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0d6e105a39c3e2c70d272) |
@@ -1070,7 +1072,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | 2027 Associate Electrical Engineer / Electrical Engineer - Huntsville AL | Huntsville, AL | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ad8b1b6950ef68d51849706) |
 | ↳ | 2026 Test Systems Engineer Level 1 or 2 - Promontory UT | Promontory, UT | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adf5e5b065c4e77efaf6d35) |
 | **Collins Aerospace** | Manufacturing Electrical Engineer I (Onsite) | Bellevue, IA | Entry-level job | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6adc50aa0a4cc7090f976dff) |
-| **Sierra Nevada Corporation** | Electrical Engineer Intern (For SNC Summer 2026 Intern Only) | Hagerstown, MD | Internship | 2026-10-21 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad91dcf67bec1d0d9c836ba) |
 | **K2 Space Corporation** | Platform Engineering Intern – Summer 2027 | Torrance, CA | Internship | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ac6ba4b372c01f6cd73ed0d) |
 | **BAE Systems, Inc.** | Manufacturing Engineering Intern II, Summer 2027 | Austin, TX | Internship | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ad94240b0725dc268ddb8bb) |
 | ↳ | Continuous Improvement Engineering Intern III (Summer 2027) Merrimac, NH | Merrimack, NH | Internship | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ad9423467bec1d0d9c8501b) |
@@ -1206,7 +1207,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Mechanical Design Engineer I (Onsite) | Medley, FL | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad93ce5b0725dc268ddb3a0) |
 | ↳ | Secure Systems Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad9abff39284cd524287fdf) |
 | ↳ | Manufacturing Electrical Engineer I (Onsite) | Melbourne, FL | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad9ac0667bec1d0d9c871a6) |
-| **Boeing** | Intern to Entry Level Conversion - Engineering (Summer 2026 Intern Program) | Seattle, WA | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad92cd6b0725dc268dda9e0) |
 | **Textron** | 2027 Intern - Mechanical Engineer (Electronic Systems) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-10-19 ~10:48 PM | [Apply](https://jobright.ai/jobs/info/6ad6b6ef3dc655658d8e89ce) |
 | **Sierra Nevada Corporation** | RF Engineer Intern | Lone Tree, CO | Internship | 2026-10-19 ~10:48 PM | [Apply](https://jobright.ai/jobs/info/6ad69575e4b94611ab8405a3) |
 | **Draper** | Optoelectronics Electrical Engineering Co-Op | Cambridge, MA | Internship | 2026-10-19 ~10:40 PM | [Apply](https://jobright.ai/jobs/info/6ad6754867bec1d0d9c6f10e) |
@@ -1219,7 +1219,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Lockheed Martin** | Electronics Engineer Intern | Palo Alto, CA | Internship | 2026-10-19 ~7:06 PM | [Apply](https://jobright.ai/jobs/info/6ad675fc54bbabbab06f8567) |
 | **L3Harris Technologies** | Associate, Electrical Engineer | Carlsbad, CA | Entry-level job | 2026-10-19 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6ad676da950ef68d5183a0e7) |
 | **Ursa Major** | 2027 Summer Test Engineering Internship | Berthoud, CO | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad6588d67bec1d0d9c6dd9b) |
-| **Impulse Space** | Opto-mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad663b7950ef68d51839592) |
 | **General Dynamics Electric Boat** | Naval Architecture and Structural Design and Engineering - 2027 Engineering Summer Internship | Groton, CT | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ab15d1423005eee35459e23) |
 | **Ursa Major** | 2027 Summer Design Engineering Intern | Berthoud, CO | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad6546d54bbabbab06f6dfc) |
 | **General Dynamics Mission Systems** | Electrical Intern Engineer | Canonsburg, PA | Internship | 2026-10-19 ~2:07 PM | [Apply](https://jobright.ai/jobs/info/6ab2f30930340229a3230915) |
@@ -1539,7 +1538,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Manufacturing Engineering Intern | Salt Lake City, UT | Internship | 2026-10-08 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6ac6ee8c064da25272e1cd9b) |
 | ↳ | Manufacturing Engineer Intern | Londonderry, NH | Internship | 2026-10-08 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6abd0ef10e027c0f3b39339c) |
 | ↳ | Manufacturing Engineering Intern | Londonderry, New Hampshire | Internship | 2026-10-08 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6abd09b7372c01f6cd71df9e) |
-| **Sierra Nevada Corporation** | Test Engineer I (For SNC Summer 2026 Interns Only) | Lone Tree, CO | Internship | 2026-10-08 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6ac7d80351a1b3e4219eeed4) |
 | **General Dynamics Electric Boat** | COLUMBIA Electrical Systems - 2027 Engineering Summer Internship | Groton, CT | Internship | 2026-10-08 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ab54af89d4843569fe48d56) |
 | **Raytheon** | RF/Microwave Engineering Intern (Summer 2027) | Andover, MA | Internship | 2026-10-08 ~2:26 PM | [Apply](https://jobright.ai/jobs/info/6abd771e4ac55253f5d5d8d6) |
 | **Airbus** | Long-Term Internship - Engineering Technical Aide | Wichita, KS | Internship | 2026-10-08 ~1:11 PM | [Apply](https://jobright.ai/jobs/info/6a8e374b581f2d7bfdfeb62a) |
@@ -1699,7 +1697,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Systems Engineering Summer Intern- Onsite | Windsor Locks, CT | Internship | 2026-10-06 ~8:30 AM | [Apply](https://jobright.ai/jobs/info/6aa85bff654b2a9424cfc47f) |
 | **Raytheon** | Electrical Engineer, Test Engineer I (Onsite) | Largo, FL | Entry-level job | 2026-10-06 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6aba9c88be5f1e9325116636) |
 | **Moog Inc.** | Electrical Design Engineer | Buffalo, NY of America | Entry-level job | 2026-10-06 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6a46aa3a971cd25b06f8faaa) |
-| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a693a3c05bae84301b5b30a) |
 | **Raytheon** | Mechanical Test Engineer I | Tewksbury, MA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac66d014ac55253f5d7a041) |
 | ↳ | Electrical Test Engineer I | Andover, MA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac66d084ac55253f5d7a044) |
 | ↳ | Materials Engineer I | Andover, MA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aca78ce002e496d4beec217) |
@@ -1906,6 +1903,14 @@ The title of these roles does not name the field, so read the posting before you
 | **Northrop Grumman** | 2027 Intern Systems Engineer - CA & ND | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abaf54cd2914e9273eee37f) |
 | ↳ | 2027 Test Engineering Intern - VSFB CA | Vandenberg AFB, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abbf4fbd6acfd3dd29faf8e) |
 | **General Dynamics Land Systems** | Summer Intern - Systems Requirements and Design (EE/CE engineer student) | Sterling Heights, MI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd61d44ac55253f5d5d1c4) |
+| **BAE Systems** | Systems Engineering Intern for Combat Vehicles/Weapon Systems - Summer 2026 | Sterling Heights, MI | Internship | 2026-12-19 ~5:01 PM | [Apply](https://jobright.ai/jobs/info/6b01d9a2af6fea8c089b7df4) |
+| **HEICO** | Quality Engineering Intern, Summer 2026 | South Windsor, CT | Internship | 2026-12-12 ~8:22 AM | [Apply](https://jobright.ai/jobs/info/6aa18c3fef23570cae2446da) |
+| **Sierra Nevada Corporation** | Project Engineer Intern (For SNC Summer 2026 Intern Only) | Hagerstown, MD | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0d5385a5afc94bd2c7be1) |
+| ↳ | Electrical Engineer Intern (For SNC Summer 2026 Intern Only) | Hagerstown, MD | Internship | 2026-10-21 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad91dcf67bec1d0d9c836ba) |
+| **Boeing** | Intern to Entry Level Conversion - Engineering (Summer 2026 Intern Program) | Seattle, WA | Internship | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad92cd6b0725dc268dda9e0) |
+| **Impulse Space** | Opto-mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad663b7950ef68d51839592) |
+| **Sierra Nevada Corporation** | Test Engineer I (For SNC Summer 2026 Interns Only) | Lone Tree, CO | Internship | 2026-10-08 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6ac7d80351a1b3e4219eeed4) |
+| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6a693a3c05bae84301b5b30a) |
 | **Textron Specialized Vehicles** | 2027 Quality Engineer Intern | Augusta, Georgia | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6a97424f246d697dcee0488b) |
 | **Draper** | Co-Op Student Engineering | Cambridge, MA | Internship | 2026-09-29 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6abc2c7092b2612ef0f8d84d) |
 | **L3Harris Technologies** | Intern, Integration and Test Engineer | Palm Bay, FL | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6a844b4785e0d023aaea30ff) |
@@ -3003,8 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Multi-Product Power & Digital Electrical Engineer I – Onsite | McKinney, TX | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f7be27c32860d14cf5f7f) |
 | **Lockheed Martin** | Chemical Engineer Asc - Early Career | Camden, AR | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a9038b62e254e06fb9efb14) |
 | ↳ | EMI/EMC Systems Engineer | Littleton, CO | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a909d97a19886486676225a) |
-| **Astranis Space Technologies** | Environmental Test Engineer Intern (Fall 2026) | San Francisco, CA | Internship | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a47352f0dd56c76cc2fc45e) |
-| **BAE Systems, Inc.** | Systems Engineer - Integration and Test | Hudson, NH | Internship | 2026-08-24 ~8:44 PM | [Apply](https://jobright.ai/jobs/info/6a8d0b7a581f2d7bfdfe694a) |
-| **Lockheed Martin** | Materials Engineer | Sunnyvale, CA | Entry-level job | 2026-08-24 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a8c93e5cde3717f9e9be06b) |
-| **BAE Systems** | Systems Integration & Test Engineer I – Test Engineer and Scripting - Space Vehicles | Boulder, CO | Entry-level job | 2026-08-24 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a8c995e2f736c304f2a6bf8) |
-| ↳ | Systems Engineer - Integration and Test | Hudson, New Hampshire | Internship | 2026-08-24 ~3:05 PM | [Apply](https://jobright.ai/jobs/info/6a8c7ed61d96e6541c8c139e) |

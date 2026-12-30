@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Stantec** | Environmental Engineer In Training (EIT) | Fort Collins, CO | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b3457e37705faf5cbe8e0d9) |
+| **WWF Mesoamérica** | Agri-Environmental Indicators Research Intern | Washington, DC | Research | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341d3b29124bfbce9bcd1c) |
+| **Mead & Hunt** | Civil/Environmental Engineering Summer Intern | Daytona Beach, FL | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6ad5dbdf950ef68d51832c94) |
+| **New York State Parks, Recreation & Historic Preservation** | Environmental Stewardship Intern (SUNY Climate Corps/Park & Recreation Aide 4-6) | Niagara Falls, NY | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f8548c97ce6de297769c) |
 | **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **New York State Office of Mental Health** | Environmental Stewardship Intern (SUNY Climate Corps/Park & Recreation Aide 4-6) | Niagara Falls, NY | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e7288a2fac6e2201bca2) |
 | **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
@@ -250,7 +254,6 @@
 | ↳ | Environmental Intern | Baton Rouge, LA | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b208e65a3e8a71b2c7e11bc) |
 | ↳ | Environmental Intern | Liverpool, NY | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b208e615db7d5b78193cf7b) |
 | ↳ | Environmental Intern | Madison, WI | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b208e4e4ae9a950287be0e6) |
-| **Mead & Hunt** | Civil/Environmental Engineering Summer Intern | Daytona Beach, FL | Internship | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6ad5dbdf950ef68d51832c94) |
 | **Barr Engineering Co.** | Internship – Environmental Focus – Engineering or Geology (Hybrid) | Ann Arbor, MI | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6ae49af3fb2cd420ace58110) |
 | **SCS Engineers** | Civil or Environmental Engineering Intern | Houston, TX | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afe1ee70324c008a17e472f) |
 | ↳ | Civil or Environmental Engineering Intern | Fort Worth, TX | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afe1f1b0cde47528ec11eb5) |
@@ -344,7 +347,6 @@
 | **HDR** | Civil/Environmental EIT/Coordinator | Denver, CO | Entry-level job | 2026-11-26 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ab60331d85922de20ce40f3) |
 | **Tepa Companies** | Environmental GIS Intern - Summer 2027 | Denver, CO | Internship | 2026-11-25 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6aeb6db065311d97105b87ed) |
 | **Terracon** | Environmental 2027 Summer Intern | Midvale, UT | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6aff50a5aea17e3f50eaf92b) |
-| **Kiewit** | Environmental Intern- KPC- Fall 2026 | Homer City, PA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b05fb5671c8f4e3660ea7ef) |
 | **Jacobs** | Environmental Engineering Intern - Summer 2027 | Boston, MA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b063b270e7eacd1ea646ff2) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Billings, MT | Entry-level job | 2026-11-24 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6adbd2289e3e874dbfba24b2) |
 | **Environmental Science Associates** | Intern - Florida Environmental Internship (Winter and Summer 2027) | Tampa, FL | Internship | 2026-11-24 ~12:11 PM | [Apply](https://jobright.ai/jobs/info/6ae8c262fb2cd420ace68797) |
@@ -390,7 +392,6 @@
 | **ATI** | Environmental Intern, Air Program | Albany, Oregon | Internship | 2026-11-13 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6af7a72ce3d8d612bf4258cd) |
 | **CAMS** | Environmental Intern | Houston, TX | Internship | 2026-11-13 ~6:14 PM | [Apply](https://jobright.ai/jobs/info/6aac9c933e3ce93970c7e035) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Irvine, CA | Internship | 2026-11-13 ~6:57 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc57ef23570cae245d51) |
-| **Simon** | SIMON / Environmental Intern Summer 2025-Corporate 1 | Cheyenne, WY | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7ed8242ae65e2c8f3a4ae) |
 | **SCS Engineers** | Entry-Level Civil or Environmental Engineer | Bedford, TX | Entry-level job | 2026-11-12 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ae115c905a39c3e2c70fee2) |
 | **Robynex Automation** | Product Environmental Intern | Broomfield, CO | Internship | 2026-11-12 ~5:18 PM | [Apply](https://jobright.ai/jobs/info/6af61b72323c531f31e2fdd6) |
 | **SWCA Environmental Consultants** | Environmental Engineering Intern | Lombard, IL | Internship | 2026-11-12 ~4:11 PM | [Apply](https://jobright.ai/jobs/info/6af60e7c79862a378dcf052e) |
@@ -579,7 +580,6 @@
 | **Ohio's Electric Cooperatives** | Environmental Intern | Brilliant, Ohio | Internship | 2026-10-06 ~11:01 AM | [Apply](https://jobright.ai/jobs/info/6ac4f144d9621c5b283a25b9) |
 | **Novelis** | Environmental Engineering Intern | Bay Minette, AL | Internship | 2026-10-06 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6aa840ef2ed333b4ea5ce38f) |
 | **CDM Smith** | Environmental Engineer 1 (2026 Hire) | Denver, CO | Entry-level job | 2026-10-05 ~10:40 PM | [Apply](https://jobright.ai/jobs/info/6ac44d8d4ac55253f5d7217e) |
-| **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
 | **Trinnex** | Environmental Engineer 1 (2026 Hire) | Denver, CO | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ac4113a8ff3fb9b3bc83e76) |
 | **Dallas Fort Worth International Airport (DFW)** | 2027 Undergraduate Internship - Environmental Technical Projects | Dallas, Texas | Internship | 2026-10-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ab34429326574570a0056d5) |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - MSU Civil & Environmental Engineering Career Fair 2026 | Detroit, MI | Internship | 2026-10-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ac3d9284ac55253f5d6f706) |

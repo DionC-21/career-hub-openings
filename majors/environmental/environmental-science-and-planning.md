@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-562 postings from the last 90 days, newest first. Updated 2026-12-29.
+564 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Environment for the Americas** | Historically Black Colleges and Universities Internship Program / Forest Composition and Structure Intern / Caribbean Inventory and Monitoring Network | Palmetto Bay, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341747cf95b79b8de6518c) |
+| **Baxter & Woodman** | Restoration Ecologist - Stewardship Crew Intern | Naperville, IL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f9808a2fac6e2201c442) |
 | **State of Tennessee** | ENVIRONMENTAL SCIENTIST 1- 12292026-83885 | Knoxville, TN | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e884cf95b79b8de64036) |
 | **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
 | **California Correctional Health Care Services** | Environmental Scientist | Sacramento County | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e330266ae79a6dd811ba) |
@@ -19,6 +21,7 @@
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **Conservation Legacy** | Ecology Assistant (52 Weeks) - AmeriCorps | Moab, UT | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6b321c7ea1c613142a3b60bc) |
+| **State of Tennessee** | ENVIRONMENTAL SCIENTIST 1- 12292026-83885 | Knoxville, Tennessee | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b340ddecf95b79b8de64eda) |
 | **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Atlanta) | Atlanta, GA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6b3137e5a1c613142a3b512b) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Atlanta) | Atlanta, GA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6b3137f82b2cc6cccfe77456) |
 | ↳ | Environmental Scientist Intern - Environmental Services, Environmental Studies (Newton, MA) | Newton, MA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6b3137e72b2cc6cccfe77451) |
@@ -515,8 +518,7 @@
 | **Langan Engineering & Environmental Services** | Environmental Scientist, Geologist, or Environmental Engineer - Entry Level | Syracuse, NY, US, 13202 | Entry-level job | 2026-10-10 ~6:40 AM | [Apply](https://jobright.ai/jobs/info/6a435327e09ecb4959644146) |
 | **North Carolina Department of Agriculture and Consumer Services** | Natural Resources Intern (Environmental Planning/Sciences) | Ames, IA | Internship | 2026-10-09 ~5:16 PM | [Apply](https://jobright.ai/jobs/info/6ac940eefe8f33a85d503049) |
 | **Arcadis** | Field Scientist/Geologist | Hanover, MD | Entry-level job | 2026-10-09 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ac9083ffcdafb60c6a4a60c) |
-| **WSP in the U.S.** | Environmental Science Intern - Fall 2026 | Sunrise, Florida | Internship | 2026-10-09 ~11:59 AM | [Apply](https://jobright.ai/jobs/info/6a906d5da1988648667610f1) |
-| **Arcadis** | Environmental Scientist/Geologist | Concord, CA | Entry-level job | 2026-10-09 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac7895851a1b3e4219ed39d) |
+| ↳ | Environmental Scientist/Geologist | Concord, CA | Entry-level job | 2026-10-09 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac7895851a1b3e4219ed39d) |
 | **Ayuda Companies** | Biologist / Environmental Scientist | Denver, CO | Entry-level job | 2026-10-08 ~10:42 PM | [Apply](https://jobright.ai/jobs/info/6ac8382b0e573df8adc76994) |
 | **Grifols** | Spring Semester Intern - Wildlife Management | Clayton, NC | Internship | 2026-10-08 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6ac7cccf0e573df8adc744bc) |
 | **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Kansas City) | Kansas City, MO | Internship | 2026-10-08 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6ac7e60d51a1b3e4219ef45c) |

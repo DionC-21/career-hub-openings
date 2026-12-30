@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-246 postings from 90 to 180 days ago. Many of these have closed.
+247 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Castelion** | Embedded Software Engineer Intern - Summer 2026 (Avionics) | Torrance, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/69b102c474950064509836a5) |
+| **Georgia Tech Research Institute** | Electronic Warfare and Avionics Graduate Intern – Fall 2026 - Warner Robins, GA - ELSYS | Warner Robins, GA | Internship | 2026-11-11 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6af49e023a9a26aee709efa2) |
 | **Draper** | GN&C Modeling, Simulation and Analysis Intern (Summer 2027) | Cambridge, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6abbb515a9a644f9656879f0) |
 | **CRABI Robotics** | Field GNC Intern/Co op (Winter 2026 - 27) | Medford, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6abbaa34de8f79e124276d3d) |
 | **RTX** | Flight Control Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aba9a75ee0b348be729a697) |
@@ -158,7 +160,6 @@
 | **Astranis Space Technologies** | Electrical Integration Intern - Avionics (Fall 2026) | San Francisco, CA | Internship | 2026-08-07 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a3be4c1982bb239f812d7b6) |
 | **CACI International Inc** | Trajectory Simulation & Analysis Aerospace Engineer | Santa Maria, CA | Entry-level job | 2026-08-06 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a749988b17cba5690356671) |
 | **Impulse Space** | Avionics Manufacturing Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-08-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a74a6fd37da8525e8cd9b07) |
-| **Saalex** | Junior Data Integrity Engineer - Avionics Software & Data Analysis | Patuxent River, MD | Entry-level job | 2026-08-05 9:17 PM | [Apply](https://apply.workable.com/saalex/j/2D1B9D4A3C/apply) |
 | **BAE Systems** | Engineer I - Space Vehicle Systems Avionics | Boulder, CO | Entry-level job | 2026-08-05 ~5:41 AM | [Apply](https://jobright.ai/jobs/info/6a72e34410edfd1ac5c16fe0) |
 | **Space Kinetic Corp.** | Guidance, Navigation and Control (GNC) Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a6c41f932f9300c3a3e2de3) |
 | **Parker Hannifin** | Drafter - Military Flight Controls Division | Irvine, CA | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a75977a37da8525e8cddb27) |
@@ -246,9 +247,9 @@
 | **Zipline** | Autonomy Flight Test Specialist | Half Moon Bay, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f458d12f8b43cf397d0cc) |
 | **SpaceX** | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4199f6b526a24fc3131b4e) |
 | **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
-| **Rocket Lab** | Avionics Automation Test Engineer I | Long Beach, CA | Entry-level job | 2026-07-02 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6a46f7d04f64ba41dcb55980) |
-| **General Dynamics** | Guidance Assembly/Wire | Pittsfield, MA, US | Entry-level job | 2026-07-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6a46d2e7971cd25b06f9058e) |
+| **Rocket Lab** | Avionics Automation Test Engineer I | Long Beach, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46f7d04f64ba41dcb55980) |
 | **Penn State University** | Guidance and Control Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461ff8c2d11a6a4666bf92) |
+| **General Dynamics** | Guidance Assembly/Wire | Pittsfield, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d2e7971cd25b06f9058e) |
 | **Blue Origin** | Guidance, Navigation & Control Engineer I - Early Career (2026 Starts) | Denver, CO | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699b8d9dce78e77b4fe015ef) |
 | ↳ | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Los Angeles, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a297e950c4972328e7e3bca) |
 | ↳ | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Greater Seattle Area of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a35bd6cce501060b5cf55d6) |

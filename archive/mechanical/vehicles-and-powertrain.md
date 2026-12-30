@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-64 postings from 90 to 180 days ago. Many of these have closed.
+66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Roush** | Electrified Powertrain Calibration Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a5794d6a791c6211befee2a) |
+| ↳ | Electrified Powertrain Calibration Internship - Fall 2026 | Livonia, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a579448f7517b519ad5af85) |
 | **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-09-28 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a8ca8062f736c304f2a7110) |
 | **MechNova** | Vehicle Integration & Test Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20d5ee0b348be729dcb8) |
 | **Constellium** | Automotive Packaging Engineer Intern - FALL 2026 Job Details / constellium | Van Buren Township, Michigan | Internship | 2026-09-25 ~3:09 PM | [Apply](https://jobright.ai/jobs/info/6ab6a75ad85922de20ce5fc4) |
@@ -68,5 +70,5 @@
 | **Ford Pro** | Vehicle Dynamics Test Engineer (Motorsports) | 7295 Westwinds Blvd NW, Concord, NC 28027 | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4e531e1544d7246c0d24bc) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain Performance Test Engineer Job Details / Hyundai Motor Company | Chino, CA, US, 91710 | Entry-level job | 2026-07-05 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a4625834f64ba41dcb50ba6) |
 | **Harbinger** | Intern, Powertrain Manufacturing | Garden Grove, CA | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2cbb55f1751b183c819b99) |
-| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
+| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Test and Development Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46250707627158752a06c9) |

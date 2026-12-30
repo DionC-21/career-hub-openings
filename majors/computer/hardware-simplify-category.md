@@ -2,12 +2,15 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-643 postings from the last 90 days, newest first. Updated 2026-12-29.
+644 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **L3Harris Technologies** | Software Engineering Intern | Lynchburg, VA | Internship | 2026-12-29 6:59 PM | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
+| **Redwire** | Simulation Software Engineer Intern | Denver, CO | Internship | 2026-12-29 2:07 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
+| **Parsons** | Electro-Optical Systems / Computer Vision Intern | Westminster, CO | Internship | 2026-12-29 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) |
 | **Redwire** | Software Engineer Intern | Centennial, CO | Internship | 2026-12-28 8:46 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) |
 | **BAE Systems** | Technical Intern 1 | Cedar Rapids, IA | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) |
 | ↳ | Technical Intern 2 | United States | Internship | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) |
@@ -355,7 +358,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Cummins** | Electronic Systems Product Engineer | Columbus, IN | Entry-level job | 2026-12-01 6:11 PM | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443487) |
 | **Anduril** | Optical Engineer Intern | Waltham, MA; Boulder, CO | Internship | 2026-12-01 2:49 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | **NVIDIA** | Verification and Validation Engineer | Austin, TX | Entry-level job | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676) |
-| **Micron Technology** | Mask Technology Intern | Boise, ID | Internship | 2026-12-01 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |
 | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | Research | 2026-12-01 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516) |
 | **Applied Materials** | Quantum Technology Engineer Intern | Santa Clara, CA | Internship | 2026-12-01 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
 | **Amentum** | Flight Software Engineer Intern - Software Engineering | Houston, TX | Internship | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) |
@@ -393,7 +395,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Williams International** | Engineer Software/Controls - Rotation | Pontiac, MI | Entry-level job | 2026-11-20 6:11 PM | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0) |
 | **Pride Mobility Products** | Junior Electrical Engineer | Duryea, PA | Entry-level job | 2026-11-20 6:05 PM | [Apply](https://recruiting.ultipro.com/PRI1023PMPC/JobBoard/dfafc2d9-d71d-42e8-810a-be81d9719fbb/OpportunityDetail?opportunityId=4cdca2a3-9454-4ce8-849c-720f50ea615d) |
 | **Astera Labs** | Post-Si Electrical Validation Engineer | San Jose, CA | Entry-level job | 2026-11-20 5:06 PM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4753762005) |
-| **Metrea** | Engineer Co-op | Victor, NY | Internship | 2026-11-20 1:56 PM | [Apply](https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009) |
 | **Our Next Energy** | Electrical Engineer | Novi, MI | Entry-level job | 2026-11-20 2:43 AM | [Apply](https://recruiting.ultipro.com/our1002onxe/JobBoard/5c7eeefc-e61c-417a-8468-f976a704a34d/OpportunityDetail?opportunityId=369d3ee2-d483-4b00-8814-7e984530877f) |
 | **Honeywell Aerospace** | Semiconductor Engineer Intern | United States | Internship | 2026-11-20 2:28 AM | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
 | **The Aerospace Corporation** | Electronic Components Lab Intern | El Segundo, CA | Internship | 2026-11-20 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Grad-Intern_R017284) |
@@ -444,6 +445,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Viavi Solutions** | Software Engineering Co-op | Germantown, MD | Internship | 2026-11-15 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1) |
 | **Meta** | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA | Research | 2026-11-13 6:49 PM | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
 | ↳ | Research Scientist Intern - Diffractive Optics | Redmond, WA | Research | 2026-11-13 6:49 PM | [Apply](https://www.metacareers.com/jobs/1158829233342350) |
+| **Elevate Semiconductor** | Analog Design Engineer | San Diego, CA | Entry-level job | 2026-11-13 6:10 PM | [Apply](https://apply.workable.com/elevate-semiconductor/j/1A8827A74E/apply) |
 | **Texas Instruments** | Analog Design Engineer Intern - Power | Dallas, TX | Internship | 2026-11-13 6:04 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019495) |
 | ↳ | Analog Design Engineer Intern - High-speed/RF/mm-wave | Dallas, TX | Internship | 2026-11-13 6:04 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016349) |
 | ↳ | Analog Design Engineer Intern - High-Speed/RF | Santa Clara, CA | Internship | 2026-11-13 6:04 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016352) |
@@ -555,7 +557,6 @@ The title of these roles does not name the field, so read the posting before you
 | **John Deere** | Software Engineer Intern - Product Engineering | Waterloo, IA; Cary, NC | Internship | 2026-10-23 6:44 PM | [Apply](https://johndeere.eightfold.ai/careers/job/137483990265) |
 | **Simbe Robotics** | Robot Software Engineer Intern | Burlingame, CA | Internship | 2026-10-23 6:11 PM | [Apply](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c/apply) |
 | **KLA Corporation** | Engineer Intern | Milpitas, CA | Internship | 2026-10-23 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-Intern_2642277) |
-| **GlobalFoundries** | Tapeout Engineer Intern - Tapeout Operations | Essex Junction, VT | Internship | 2026-10-23 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Tapeout-Engineering-Intern--Tapeout-Operations--Summer-2027-_JR-2604923) |
 | **Rivian and Volkswagen Group Technologies** | Electromechanical Design Engineering Intern - Summer 2027 | Palo Alto, CA; Irvine, CA | Internship | 2026-10-22 9:29 PM | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true) |
 | **Peak Energy** | Systems Integration and Test Engineer Intern | Burlingame, CA | Internship | 2026-10-22 6:38 PM | [Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007) |
 | **Keysight Technologies** | R&D IC Engineering Intern | Colorado Springs, CO | Internship | 2026-10-22 6:14 PM | [Apply](https://jobs.keysight.com/jobs/54191?icims=1) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-356 postings from 90 to 180 days ago. Many of these have closed.
+360 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tacit** | RF Hardware Intern (Fall 2026) | San Francisco, CA | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6a727ed6cb96192a3684e4eb) |
+| **pSemi, A Murata Company** | Intern, RFIC Design Validation and Characterization - Spring 2026 | Arlington Heights, IL | Internship | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6af343ba7c81de7a524bdaa4) |
+| ↳ | Intern, Analog Design, Technology Platforms - Spring 2026 | San Diego, CA | Internship | 2026-11-03 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6aea09464f991d64376c9796) |
+| ↳ | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2026 | Austin, TX | Internship | 2026-10-14 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6acfaba52cc4e9d17e909b83) |
 | **Skyworks Solutions, Inc.** | RF Circuit Design Winter/Spring Co-Op (Jan-June '27) | Andover, MA | Internship | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2ba8a9a644f96568ac6b) |
 | **MACOM** | RF Product Modeling Intern | Morrisville, NC | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1ab77119e56191ceb53e) |
 | ↳ | RF Power Product Engineering Intern | Mesa, AZ | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe2977119e56191ce9a29) |

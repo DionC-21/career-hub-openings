@@ -2,7 +2,7 @@
 
 [Openings by major](../README.md)
 
-25 summer 2027 programs still open. Each one was read on the program's own page on Dec 27, 2026. Many NSF-funded programs take only US citizens and permanent residents, so check before you apply.
+25 summer programs still open. Each one was read on the program's own page on Dec 27, 2026. Many NSF-funded programs take only US citizens and permanent residents, so check before you apply.
 
 | Major | Programs | Next deadline |
 | --- | --- | --- |

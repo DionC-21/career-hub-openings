@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-95 postings from 90 to 180 days ago. Many of these have closed.
+94 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -59,8 +59,7 @@
 | **ByteDance** | Operating System Engineer Graduate - Operating System-System Technologies and Engineering | San Jose, CA | Entry-level job | 2026-08-05 9:14 PM | [Apply](https://jobs.bytedance.com/en/position/7668461589331642677/detail) |
 | **Bolt Graphics** | GPU Compiler Developer | Sunnyvale, CA | Entry-level job | 2026-08-05 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a72dc936ffeee418e5b77f2) |
 | **NVIDIA AI** | Systems Software Engineer - New College Grad 2026 | Hillsboro, OR | Entry-level job | 2026-08-05 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6a73009ce55c73319eb1535d) |
-| **ByteDance** | Student Researcher - Compiler - Seed Infra | San Jose, CA | Research | 2026-08-04 9:15 PM | [Apply](https://jobs.bytedance.com/en/position/7670317975513794869/detail) |
-| ↳ | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, California of America | Research | 2026-08-04 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a4a51305d7b097d2df3c190) |
+| **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, California of America | Research | 2026-08-04 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a4a51305d7b097d2df3c190) |
 | ↳ | Student Researcher - (Seed Infra-Compiler) - 2026 Start (BS/MS) | San Jose, CA | Research | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a703830a605182afe22e61a) |
 | **NVIDIA** | Performance Engineer Intern, Systems Software- Fall 2026 | US, MO, St. Louis | Internship | 2026-08-01 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a4c0f494eb370649b27c0ff) |
 | **Tesla** | Internship, Software Compiler Engineer, AI Inference (Fall 2026 or Winter 2027) | Palo Alto, CA | Internship | 2026-07-31 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6a6d1682ba7efe79c2f68688) |
@@ -99,5 +98,5 @@
 | ↳ | Machine Learning Applications and Compiler Engineer, LPX - New College Grad 2026 | Canada, Toronto, CA | Entry-level job | 2026-07-09 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/69f8f8cfb1fc847fc1aea0f3) |
 | **NVIDIA AI** | Performance Engineer Intern, Systems Software- Fall 2026 | St Louis, MO | Internship | 2026-07-07 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d7bea35e45603c4bb4179) |
 | **Georgia Tech Research Institute** | Test Systems Software Intern - Fall 2026 - ELSYS | Smyrna, GA | Internship | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a300de2093df201d07af3af) |
-| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 ~5:59 PM | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |
-| **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
+| **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
+| **Coherent Corp.** | Systems Software Engineer, Test & Automation Infrastructure | 48800 Milmont Drive, Fremont, CA, 94538, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a363757649fdf16292fb133) |

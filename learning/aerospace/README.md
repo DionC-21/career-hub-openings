@@ -30,6 +30,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Fluid Flow Simulation Using Ansys Discovery](https://innovation.ansys.com/public/learning/courses/fluid-flow-simulation-using-ansys-discovery) | Ansys | Free digital badge | Fast flow checks |
 | [Autodesk: Learn Fusion for CAD in 90 Minutes](https://www.autodesk.com/learn/ondemand/course/learn-fusion-for-cad-in-90-minutes) | Autodesk | Free | CAD basics in Fusion |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Fusion, Inventor, CAM | Courses free; exams paid | Beta exams have sometimes given passers a free voucher |
 | [Autodesk Certified Professional in Design for Manufacturing (Fusion)](https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional) | CAD and manufacturing | $200 | Valid three years |
 | [Autodesk Certified Professional in CAM for 3-Axis Milling](https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional) | Machining | $200 | 120-minute exam |
@@ -42,7 +43,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-109 courses in 22 topics, collected from public lists. [See every course](courses.md).
+110 courses in 23 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
@@ -64,6 +65,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Mechanical Engineering Design](courses.md#mechanical-engineering-design) | 1 | 0 |
 | [Orbital Mechanics](courses.md#orbital-mechanics) | 6 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |
 | [Rocket Propulsion](courses.md#rocket-propulsion) | 3 | 0 |
 | [Space Mission Analysis and Design](courses.md#space-mission-analysis-and-design) | 5 | 0 |
 | [Strength of Materials](courses.md#strength-of-materials) | 2 | 0 |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-111 postings from 90 to 180 days ago. Many of these have closed.
+111 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -114,6 +114,6 @@
 | ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
 | **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |
 | **Zachary Piper Solutions** | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a509cc95165966a11619720) |
-| ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
+| ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
 | **Penn State University** | Signal Processing Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462067c2d11a6a4666bff2) |
 | ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |

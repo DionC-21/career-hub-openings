@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,207 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,206 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
+| **ENGIE** | Utility Performance Engineer Intern | Iowa City, IA | Internship | 2026-12-29 7:00 PM | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
+| **Sargent & Lundy** | Transmission Line Engineer 1 (Entry-Level) - Grid | Warrenville, IL | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b3404448c97ce6de2977c25) |
+| **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b173eedb9f85466568f4e00) |
 | **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2b029124bfbce9bb780) |
 | ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Charlotte, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e29dcf95b79b8de63d5e) |
 | ↳ | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Cary, NC | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2588c97ce6de2976d2f) |
@@ -45,8 +49,7 @@
 | ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc) |
 | ↳ | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb) |
 | ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2) |
-| **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c) |
+| ↳ | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-28 ~11:11 AM | [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c) |
 | **HDR** | Transmission Intern | Fargo, ND | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa38ce05c11cce360364bd0) |
 | **WSP** | Early Career Distribution Engineer | Syracuse, NY | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b15d9e56bbb371406ba73e7) |
 | **Yazaki North America** | Intern, Mechanical Engineer, High Voltage Component | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e184b0b5cbee9a01ecd9e) |
@@ -304,7 +307,6 @@
 | **Carter Machinery** | ELECTRIC POWER GENERATION (EPG) FIELD SERVICE ASSISTANT | Manassas, VA | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b02ed4bab701e690caa85) |
 | **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
 | **Qualus** | Engineer I - Substation (Engineering Boot Camp July 2027) | Lake Mary, FL | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac540ba064da25272e15b1e) |
-| **GE Vernova** | GE Vernova- Grid Engineering Internship - Summer 2026 | Bellevue, Washington | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1ad3fc8a4d453428afd5d2) |
 | **STV** | Substation Designer, Protection & Control | Irvine, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae9c78bc4b81ca059d833) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6ac554854ac55253f5d760a9) |
 | **Energy Vault** | Intern, Power Electronics Engineering – Power Systems | United States | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6afe1e88f3e7976cc610c11e) |
@@ -354,7 +356,6 @@
 | **NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1aa9f41cfd1407e7fdd656) |
 | **Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b18873ccba916cb1a638326) |
 | **The Davey Tree Expert Company** | UAM Utility Designer 1 / Make Ready Engineering, Villa Rica, GA | Villa Rica, GA | Entry-level job | 2026-12-07 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b175284752291562189d58d) |
-| **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173eedb9f85466568f4e00) |
 | **Sargent & Lundy** | Transmission & Distribution Engineer Intern - Grid (Summer 2027) | Reading, PA | Internship | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6aa419718275e3a21175ee5d) |
 | **WSP** | Entry Level Substation Engineer | Richmond, VA | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16f8fa0e5f00f17d069a5d) |
 | **MasTec Communications Group** | Field Engineer -High Voltage | Rockford, IL | Entry-level job | 2026-12-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b16facd0e5f00f17d069bab) |
@@ -737,7 +738,6 @@
 | **Burns & McDonnell** | Electrical Engineering Intern - Transmission & Distribution, Substation (Lexington) | Lexington, KY | Internship | 2026-11-08 ~1:00 PM | [Apply](https://jobright.ai/jobs/info/6a9b13b62cdc5958f53eac0f) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Austin, TX | Internship | 2026-11-08 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6aad592e6956574eac8b512b) |
 | **New York Power Authority** | Transmission Engineering Intern | Gilboa, NY | Internship | 2026-11-08 ~8:30 AM | [Apply](https://jobright.ai/jobs/info/6af0590240b5de2d2b313d14) |
-| **HDR** | Power Delivery Intern - Fall 2026 | Las Vegas, NV | Internship | 2026-11-08 ~7:23 AM | [Apply](https://jobright.ai/jobs/info/6ab6f87e81e327c4bf2020c4) |
 | **Schweitzer Engineering Laboratories (SEL)** | Power Systems Protection Engineer | Wesley Chapel, FL | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af2a3df6d2bd34f89adbbb4) |
 | **National Grid** | Summer 2027 Internship Program: Distribution Planning & Asset Management - NY | Buffalo, NY | Internship | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af16b23457d636c09131247) |
 | ↳ | Summer 2027 Internship Program: Distribution Planning & Asset Management - North Andover, MA | North Andover, MA | Internship | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af16b18457d636c09131244) |
@@ -801,7 +801,6 @@
 | ↳ | Intern - Power Generation Civil Engineering Job Details / Career finder | Milwaukee, WI | Internship | 2026-11-03 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aea7fe1913589212b1f7518) |
 | ↳ | Intern - Power Generation Engineering Job Details / Career finder | Oak Creek, WI | Internship | 2026-11-03 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aea7fe14f991d64376ce75c) |
 | ↳ | Intern - Power Generation Engineering Job Details / Career finder | Union Grove, WI | Internship | 2026-11-03 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aea7fde440b469a1c0ae775) |
-| **Entergy** | Student Intern, Power Delivery, Summer 2026 | Jefferson, Louisiana | Internship | 2026-11-03 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6aea4d8e440b469a1c0acc36) |
 | **Military Spouse Jobs** | Substation Designer - Pittsburgh, PA | Pittsburgh, PA | Entry-level job | 2026-11-03 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6aea59f3440b469a1c0ad2ed) |
 | **Scientific Applications & Research Associates (SARA), Inc.** | Research Engineer (Electrical / Power Systems) - 1704 | Colorado Springs, CO | Research | 2026-11-03 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6aea4975897466e69e31d9c1) |
 | **Enercon Services, Inc.** | New Graduate- Associate Distribution Engineer - Power Delivery Team | Kennesaw, GA | Entry-level job | 2026-11-03 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ae9fec5897466e69e319f79) |

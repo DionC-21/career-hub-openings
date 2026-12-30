@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
+| **Boehringer Ingelheim** | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6af7ec4a35427cce9bb2ae6c) |
 | **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
 | **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
 | **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
@@ -128,7 +130,6 @@
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af7ec3242ae65e2c8f3a40e) |
 | ↳ | Biorelevant Testing and Predictive Modeling, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec3b4ddfc50167b950f8) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
-| ↳ | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6ab6a78e9d4843569fe4ea44) |
 | **Orvanta** | Materials Engineer Intern | El Segundo, CA | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b17e89ff28a70c90949437a) |
 | **Powders On Demand** | Materials And Process Engineer | Webster, MA | Entry-level job | 2026-12-07 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b17708bde7588c096cb2dee) |
 | **Intuitive Machines** | Intern, Composites Manufacturing Engineering | Mountain View, CA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173ee0b9f85466568f4df9) |
@@ -272,7 +273,6 @@
 | **Mayo Clinic Healthcare London** | Undergraduate Engineering Intern - Additive Manufacturing | Rochester, MN | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6ae8b740a2a252e21942885c) |
 | **Coca-Cola Consolidated** | Spring Additive Manufacturing 3d Printing Intern | Bishopville, SC | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6ae8b437a2a252e21942867d) |
 | **Mayo Clinic** | Undergraduate Engineering Intern - Additive Manufacturing | Rochester, MN | Internship | 2026-11-02 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6ae8a9126c51033758f415ed) |
-| **Lawrence Livermore National Laboratory** | Materials Science Division Graduate Intern - Fall 2026 | Livermore, CA | Internship | 2026-10-31 ~4:24 PM | [Apply](https://jobright.ai/jobs/info/6ae63ae1eab1f967309832dd) |
 | **Johnson & Johnson Innovative Medicine** | TDS Proteins Development Material Sciences Co-Op | Malvern, PA | Internship | 2026-10-31 ~12:58 PM | [Apply](https://jobright.ai/jobs/info/6ae602f7d45dc30fb7d3818c) |
 | **GM Performance Power Units** | Quality - Materials Engineer Intern (Summer 2027) | Concord, NC | Internship | 2026-10-31 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6ad03b0ac0dd9da253cf6b15) |
 | **Northrop Grumman** | 2027 Parts Materials and Process Engineering Intern- Roy UT | Roy, UT | Internship | 2026-10-30 ~10:03 PM | [Apply](https://jobright.ai/jobs/info/6ae351c677c09cb3bd4a4ddc) |

@@ -29,6 +29,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Illumina training](https://www.illumina.com/services/training.html) | Illumina | Free self-paced courses | DNA sequencing |
 | [Siemens Healthineers: IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Siemens Healthineers | Free account | Healthcare data exchange; needs 80% to earn the certificate |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [CITI Good Clinical Practice for Clinical Investigations of Devices](https://about.citiprogram.org/course/gcp-for-clinical-investigations-of-devices/) | Clinical research on devices | $129 on your own; often free through a university CITI subscription | About 3 hours; follows FDA rules and ISO 14155. Ask your research office before paying |
 | [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
@@ -38,7 +39,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-123 courses in 4 topics, collected from public lists. [See every course](courses.md).
+124 courses in 5 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
@@ -46,3 +47,4 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Computational Biology](courses.md#computational-biology) | 39 | 0 |
 | [Image Processing and Computer Vision](courses.md#image-processing-and-computer-vision) | 38 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |

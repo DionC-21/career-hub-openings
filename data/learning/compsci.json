@@ -825,6 +825,17 @@
    "checked": "2026-12-28"
   },
   {
+   "name": "Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate",
+   "area": "Break Through Tech (Cornell Tech)",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
+   "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "ISC2 Certified in Cybersecurity (CC)",
    "area": "Cybersecurity",
    "cost": "No longer free",
@@ -2232,6 +2243,39 @@
    "level": "Beginner",
    "hours": "35",
    "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "Google Cloud Skills Boost Badges",
+   "url": "https://www.cloudskillsboost.google/",
+   "provider": "Google Cloud",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Microsoft Applied Skills",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/",
+   "provider": "Microsoft",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "OCI Foundations Associate (1Z0-1085-26)",
+   "url": "https://mylearn.oracle.com/",
+   "provider": "Oracle",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "Cloud Essentials Knowledge",
@@ -4687,6 +4731,17 @@
    "source": "ossu/computer-science"
   },
   {
+   "name": "Developing Secure Software (LFD121)",
+   "url": "https://training.linuxfoundation.org/",
+   "provider": "Linux Foundation / OpenSSF",
+   "topic": "Cybersecurity",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
    "name": "Cypher Query Language",
    "url": "https://memgraph.com/learn-cypher-query-language",
    "provider": "Memgraph",
@@ -4828,6 +4883,28 @@
    "level": "Beginner",
    "hours": "3",
    "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "Databricks Fundamentals Badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "provider": "Databricks",
+   "topic": "Data Science & AI/ML",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "IBM SkillsBuild",
+   "url": "https://skillsbuild.org/",
+   "provider": "IBM",
+   "topic": "Data Science & AI/ML",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "Data Science Methodology",
@@ -6238,6 +6315,17 @@
    "source": "ossu/data-science"
   },
   {
+   "name": "CockroachDB University",
+   "url": "https://university.cockroachlabs.com/",
+   "provider": "Cockroach Labs",
+   "topic": "Databases",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
    "name": "Collaboration, Marketplace & Cost Estimation Workshop",
    "url": "https://learn.snowflake.com/en/courses/OD-ESS-CMCW/",
    "provider": "Snowflake",
@@ -6346,6 +6434,28 @@
    "level": "",
    "hours": "",
    "source": "ossu/data-science"
+  },
+  {
+   "name": "MongoDB University",
+   "url": "https://university.mongodb.com/",
+   "provider": "MongoDB",
+   "topic": "Databases",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Neo4j Certified Professional",
+   "url": "https://graphacademy.neo4j.com/",
+   "provider": "Neo4j",
+   "topic": "Databases",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "Relational Database Support for Data Warehouses",
@@ -14422,6 +14532,61 @@
    "source": "PanXProject/awesome-certificates"
   },
   {
+   "name": "Apache JMeter – Intro / Pro",
+   "url": "https://university.blazemeter.com/learn",
+   "provider": "BlazeMeter University",
+   "topic": "Performance Testing & Observability",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Datadog Learning Center Badges",
+   "url": "https://www.datadoghq.com/blog/datadog-learning-paths/",
+   "provider": "Datadog",
+   "topic": "Performance Testing & Observability",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Gremlin Certified Chaos Engineering Practitioner",
+   "url": "https://www.gremlin.com/certification",
+   "provider": "Gremlin",
+   "topic": "Performance Testing & Observability",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "GROT Academy Badges (6)",
+   "url": "https://learn.grafana.com/",
+   "provider": "Grafana",
+   "topic": "Performance Testing & Observability",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "New Relic Verified Foundation (NVF)",
+   "url": "https://learn.newrelic.com/page/new-relic-verified-foundation-nvf",
+   "provider": "New Relic University",
+   "topic": "Performance Testing & Observability",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
    "name": "high school math",
    "url": "https://ossu.dev/precollege-math",
    "provider": "ossu.dev",
@@ -14431,6 +14596,61 @@
    "level": "",
    "hours": "",
    "source": "ossu/computer-science"
+  },
+  {
+   "name": "Developer Certifications (10+)",
+   "url": "https://www.freecodecamp.org/learn",
+   "provider": "freeCodeCamp",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "HackerRank Skills Certification",
+   "url": "https://www.hackerrank.com/skills-verification",
+   "provider": "HackerRank",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Kaggle Learn Micro-courses",
+   "url": "https://www.kaggle.com/learn",
+   "provider": "Kaggle",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Python / JavaScript / Linux Essentials",
+   "url": "https://www.netacad.com/",
+   "provider": "Cisco Networking Academy",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Saylor Academy CS Courses",
+   "url": "https://www.saylor.org/",
+   "provider": "Saylor.org",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "6.945: Adventures in Advanced Symbolic Programming",
@@ -14695,6 +14915,17 @@
    "level": "Beginner",
    "hours": "5",
    "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "PMI Kickoff",
+   "url": "https://kickoff.pmi.org/",
+   "provider": "PMI",
+   "topic": "Project Management & Agile",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "Intro to Graph Analytics in Python free course",
@@ -18534,6 +18765,61 @@
    "level": "",
    "hours": "",
    "source": "Developer-Y/cs-video-courses"
+  },
+  {
+   "name": "BrowserStack Test University",
+   "url": "https://www.browserstack.com/test-university",
+   "provider": "BrowserStack",
+   "topic": "Testing & QA",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Katalon Certifications",
+   "url": "https://academy.katalon.com/certifications/practitioner/",
+   "provider": "Katalon",
+   "topic": "Testing & QA",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Test Automation University",
+   "url": "https://testautomationu.applitools.com/",
+   "provider": "Applitools",
+   "topic": "Testing & QA",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "TestMu AI Certifications",
+   "url": "https://lambdatest.com/certifications",
+   "provider": "TestMu AI (formerly LambdaTest)",
+   "topic": "Testing & QA",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Tricentis Tosca AS1 / AS2",
+   "url": "https://www.tricentis.com/",
+   "provider": "Tricentis",
+   "topic": "Testing & QA",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "2012 Lectures",

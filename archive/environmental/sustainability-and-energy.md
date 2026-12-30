@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-190 postings from 90 to 180 days ago. Many of these have closed.
+192 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |
+| **Xanterra Travel Collection** | *Summer 2026 Sustainability Intern - Oasis at Death Valley | Death Valley, CA | Internship | 2026-11-06 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aee2782c7498922fe0c8ef9) |
 | **Xcel Energy** | Commercial Energy Efficiency Engineering Intern- CO, MN | Denver, CO | Internship | 2026-09-28 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6a9e544149f4604c7894e913) |
 | **Willdan** | Energy Efficiency Auditor | Maspeth, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a60c1efe3f5ff347d7c57eb) |
 | **RoShay Services** | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-26 ~7:15 PM | [Apply](https://jobright.ai/jobs/info/6ab81f4e62bb1fbd451deaf9) |

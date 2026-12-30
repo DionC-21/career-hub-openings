@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-155 postings from the last 90 days, newest first. Updated 2026-12-29.
+156 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1) |
 | **Goldman Sachs** | The Core Engineering, New York, Associate, Quantitative Engineering | New York, NY | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32a0994eb7c84abddb192f) |
 | **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
 | **Brevan Howard** | 2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York | New York, NY | Internship | 2026-12-26 ~9:15 PM | [Apply](https://jobright.ai/jobs/info/6af63e938cc703bba47b13da) |

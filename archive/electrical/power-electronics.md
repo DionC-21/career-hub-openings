@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-51 postings from 90 to 180 days ago. Many of these have closed.
+52 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Astranis Space Technologies** | Power Electronics Intern (Fall 2026) | San Francisco, CA | Internship | 2026-10-05 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6a51bfac8d7d3e6cf1cc246e) |
 | **X, The Moonshot Factory** | PhD Residency, Utility-Scale Power Electronics (Winter 2026 / Summer 2027) , Tapestry | Mountain View, CA | Internship | 2026-09-22 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6aa036ec5b2d5633ef3bcf76) |
 | **Tesla** | Internship, Power Electronics Firmware Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-09-21 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6ab1dbefd2a93d5a97ebd105) |
 | ↳ | Internship, Power Electronics Electrical Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-09-21 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6ab1dbe623005eee3545ccd6) |

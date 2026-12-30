@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-728 postings from 90 to 180 days ago. Many of these have closed.
+732 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Architecture49 Inc.** | Traffic Engineering Co-op - Spring/Summer 2026 | Philadelphia, PA | Internship | 2026-12-13 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6ac90b6caf788e6ad3b5987d) |
+| **WSP** | Transportation Engineering Intern- Fall 2026 | Albuquerque, NM | Internship | 2026-11-29 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab69b074873fd3fd852df99) |
+| **WSP in the U.S.** | Transportation Planning Intern - Summer 2026 | Philadelphia, PA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ae50bf3fb2cd420ace5c5f0) |
+| ↳ | Traffic Engineering Co-op - Spring/Summer 2026 | Philadelphia, PA | Internship | 2026-10-09 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6ac9208fd4a5a03707410de7) |
+| **Gresham Smith** | Transportation Student Intern - Traffic (Fall 2026) | Tampa, FL | Internship | 2026-10-07 ~7:23 PM | [Apply](https://jobright.ai/jobs/info/6ac6b1598ff3fb9b3bc8e974) |
 | **Parsons Corporation** | Road and Highway Design Engineer | Pasadena, CA | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6ab6cef1d7fde2c08ec89917) |
 | **ICF** | 2027 Summer Intern, Transportation Planner (Arlington, VA) | Arlington, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abbf7b3d6acfd3dd29fb1ab) |
 | **State of Indiana** | Highway Engineering Assistant | Paoli, Indiana | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2311b23c6fb2b81a5628) |
@@ -729,7 +734,6 @@
 | **The Mannik & Smith Group, Inc.** | Entry Level Transportation Engineer | Columbus, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69b812f406c1ba00c549d9fd) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Poughkeepsie, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d545c1366bb95ba5543a56) |
 | ↳ | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Hudson, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d55431e63cea7a8b660617) |
-| **Michael Baker International** | Civil Intern, Surface Transportation | Columbia, SC | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/68bb420b8043103d4f2273ca) |
 | **Metropolitan Transportation Authority** | Transportation Operations Analysis & Development, Emerging Talent Intern (Fall) | Brooklyn, NY | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3c39d1d261407de97fcedd) |
 | **LaBella Associates** | Transportation Project Engineer | Albany, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d62de9cfdc6132f9468faf) |
 | **Horrocks** | Engineer-In-Training - Roadway | Reno, OH | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a294e9c1de59e0682a7e6f1) |

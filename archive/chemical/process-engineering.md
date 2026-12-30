@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-537 postings from 90 to 180 days ago. Many of these have closed.
+537 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dennis Group** | Entry Level Process Engineer (Start Summer 2026) | Austin, TX | Internship | 2026-11-02 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a6bcbcaca1f9338465fc6ed) |
 | **Vertex Pharmaceuticals** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc391c3217d1d13329de5a) |
 | **Helion** | Process Engineering Summer Intern | Everett, WA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc2643d6acfd3dd29fc6b6) |
 | **Harris Group** | Process Engineer Intern - Summer 2027 | Seattle, Washington | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3ea1d6acfd3dd29fce78) |
@@ -344,7 +345,6 @@
 | **Atkore** | Process Engineer | Pueblo, Colorado | Entry-level job | 2026-08-12 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a5236be8ef95364ead8d539) |
 | ↳ | Process Engineer | Pueblo, CO | Entry-level job | 2026-08-12 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a60a5f3a0dbef49469b874f) |
 | **Hitachi Rail** | Field Process Engineer I | Phoenix, AZ | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a5fa50eb0f20036bc632120) |
-| **Hitachi Energy** | Process Engineer I-V | Hillsboro, OR | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7e1247e2030208f2767747) |
 | **Solar Turbines** | 2026 Materials and Process Engineering, Entry Level Rotation Engineer | San Diego, CA | Entry-level job | 2026-08-11 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a7b86fc3b399d106e4d7228) |
 | **Sargent & Lundy** | Process Engineer Intern - Oil & Gas (Summer 2027) | Englewood, CO | Internship | 2026-08-11 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6a7b910d3b399d106e4d7813) |
 | **Amneal Pharmaceuticals** | Associate Process Engineer | Piscataway, NJ | Entry-level job | 2026-08-11 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a7b76d13b399d106e4d6a78) |

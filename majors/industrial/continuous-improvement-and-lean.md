@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-289 postings from the last 90 days, newest first. Updated 2026-12-29.
+290 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sterling Pharma Solutions** | Operational Excellence Intern | Germantown, WI | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b34122bcf95b79b8de64f9a) |
 | **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
 | **Forward** | Productivity Engineer | Santa Clara, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b206038e8907145b65b69fb) |
 | **Lincoln Industries** | Operational Excellence Intern | Lincoln, NE | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a4ef241a73c892d4c521) |

@@ -3,64 +3,64 @@
  "certificates_checked": "2026-12-26",
  "majors": {
   "aerospace": {
-   "certificates": 31,
-   "free_certificates": 22,
-   "courses": 109,
-   "courses_with_certificate": 4
+   "certificates": 32,
+   "free_certificates": 23,
+   "courses": 110,
+   "courses_with_certificate": 5
   },
   "biomedical": {
-   "certificates": 27,
-   "free_certificates": 21,
-   "courses": 123,
-   "courses_with_certificate": 4
+   "certificates": 28,
+   "free_certificates": 22,
+   "courses": 124,
+   "courses_with_certificate": 5
   },
   "chemical": {
-   "certificates": 16,
-   "free_certificates": 12,
-   "courses": 45,
-   "courses_with_certificate": 4
+   "certificates": 17,
+   "free_certificates": 13,
+   "courses": 46,
+   "courses_with_certificate": 5
   },
   "civil": {
-   "certificates": 28,
-   "free_certificates": 19,
-   "courses": 7,
-   "courses_with_certificate": 4
+   "certificates": 29,
+   "free_certificates": 20,
+   "courses": 8,
+   "courses_with_certificate": 5
   },
   "compsci": {
-   "certificates": 90,
-   "free_certificates": 76,
-   "courses": 1775,
-   "courses_with_certificate": 134
+   "certificates": 91,
+   "free_certificates": 77,
+   "courses": 1800,
+   "courses_with_certificate": 159
   },
   "computer": {
-   "certificates": 85,
-   "free_certificates": 75,
-   "courses": 315,
-   "courses_with_certificate": 15
+   "certificates": 86,
+   "free_certificates": 76,
+   "courses": 327,
+   "courses_with_certificate": 27
   },
   "electrical": {
-   "certificates": 51,
-   "free_certificates": 42,
-   "courses": 116,
-   "courses_with_certificate": 10
+   "certificates": 52,
+   "free_certificates": 43,
+   "courses": 117,
+   "courses_with_certificate": 11
   },
   "environmental": {
-   "certificates": 17,
-   "free_certificates": 10,
-   "courses": 7,
-   "courses_with_certificate": 4
+   "certificates": 18,
+   "free_certificates": 11,
+   "courses": 8,
+   "courses_with_certificate": 5
   },
   "industrial": {
-   "certificates": 39,
-   "free_certificates": 31,
-   "courses": 48,
-   "courses_with_certificate": 16
+   "certificates": 40,
+   "free_certificates": 32,
+   "courses": 49,
+   "courses_with_certificate": 17
   },
   "mechanical": {
-   "certificates": 40,
-   "free_certificates": 31,
-   "courses": 123,
-   "courses_with_certificate": 6
+   "certificates": 41,
+   "free_certificates": 32,
+   "courses": 124,
+   "courses_with_certificate": 7
   }
  },
  "lists": {
@@ -77,6 +77,7 @@
   "awelist/awesome-environmental-engineering": 3,
   "awelist/awesome-mechanical-engineering": 2,
   "awelist/awesome-aerospace-engineering": 2,
-  "ossu/bioinformatics": 42
+  "ossu/bioinformatics": 42,
+  "devarjun/Free-Certifications-2026": 42
  }
 }

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-573 postings from the last 90 days, newest first. Updated 2026-12-29.
+574 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Olsson** | Student Internship - Geotechnical | Fayetteville, AR | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b2190e17f1a1669054d0f70) |
+| **SOCOTEC** | Geotechnical Engineering Summer 2027 Intern | San Jose, CA | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b3446877705faf5cbe8dd55) |
+| **WSP** | Early Professional, Geotechnical Engineering | San Jose, CA | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b3400368c97ce6de2977a3e) |
+| **Skanska** | Heavy Civil Infrastructure Summer 2027 Intern (Geotechnical Construction) | Washington, DC | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6adf55589a8c91d5c35845f4) |
 | **Terracon** | Intern - Geotech Dept. | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e8917705faf5cbe8bd0d) |
 | **Novo Nordisk** | Geotechnical Internship- 2027 Job Details / Mott MacDonald | Tempe, AZ | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e2a49f42096f7bd8ff66) |
 | **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae) |
@@ -198,7 +202,6 @@
 | **Mott MacDonald** | Geotechnical Engineering Internship - 2027 Job Details / Mott MacDonald | Arlington, VA | Internship | 2026-12-16 ~10:01 AM | [Apply](https://jobright.ai/jobs/info/6b05c47e707ad7f35053a841) |
 | **EMC Engineering Services Inc** | Construction Materials Testing Intern I | Augusta, GA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6a7c7fcfa346cb6c8d5ede53) |
 | **CTL/Thompson** | Geotechnical Staff Engineer/Geologist | Silverthorne, CO | Entry-level job | 2026-12-15 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b21c6981622c669628fe5c8) |
-| **Olsson** | Student Internship - Geotechnical | Fayetteville, AR | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b2190e17f1a1669054d0f70) |
 | **Vast** | Materials Testing Technician | Long Beach, CA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b04e0f658147eafa2996d9f) |
 | **Tighe & Bond** | Entry Level Staff Engineer - Geotechnical Engineering | Westfield, MA | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b217cfd1622c669628fafcc) |
 | **Langan Engineering & Environmental Services** | Geotechnical Engineer | New York, NY | Entry-level job | 2026-12-15 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af8ecd6f015f35e7418c905) |
@@ -264,7 +267,6 @@
 | **S. W. Cole Engineering, Inc.** | Staff Geotechnical Engineer - Somersworth, NH | Somersworth, NH | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b186b63a54f2b9c74e6739b) |
 | **Haley & Aldrich** | Intern, Geotechnical Engineer | Portland, OR | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b186411125a56f8b6ca2bf4) |
 | ↳ | Intern, Geotechnical Engineer | Seattle, WA | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b18640f9ba6f7c1231d4c8d) |
-| **Skanska** | Heavy Civil Infrastructure Summer 2027 Intern (Geotechnical Construction) | Washington, DC | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6adf55589a8c91d5c35845f4) |
 | **CHA Consulting, Inc.** | Entry-level Geotechnical Engineer | Rochester, NY | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1815fbf28a70c909495147) |
 | **NV5** | Geotechnical Engineer I | San Diego, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a2e0f82dc2339512e3d03) |
 | ↳ | Geotechnical Engineer I | San Diego, CA 92128 | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1b950f389fd7684fb0b4e5) |
@@ -448,8 +450,7 @@
 | ↳ | Geotechnical Engineering Internship (Summer 2027) | Newtown, PA | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a962d313843db0159909e5b) |
 | ↳ | Geotechnical Engineering Internship (Summer 2027) | Bethlehem, PA | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a962d30cabc9f6703e1c8e9) |
 | **Atlas** | Field Geotechnical Engineer | Louisville, KY | Entry-level job | 2026-11-02 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ae8b68b6c51033758f41deb) |
-| **SOCOTEC** | Geotechnical Engineering Summer 2027 Intern | San Jose, CA | Internship | 2026-11-02 ~5:54 AM | [Apply](https://jobright.ai/jobs/info/6aa9c48f3387a3d9b67d6c0d) |
-| ↳ | Geotechnical Engineering Field and Lab Assistant Summer Intern | Austin, TX | Internship | 2026-11-01 ~11:48 AM | [Apply](https://jobright.ai/jobs/info/6aad93c72e757fcb5c8b943b) |
+| **SOCOTEC** | Geotechnical Engineering Field and Lab Assistant Summer Intern | Austin, TX | Internship | 2026-11-01 ~11:48 AM | [Apply](https://jobright.ai/jobs/info/6aad93c72e757fcb5c8b943b) |
 | **Terracon** | Geotechnical Intern - Summer 2027 | Lincoln, Nebraska | Internship | 2026-11-01 ~9:30 AM | [Apply](https://jobright.ai/jobs/info/6aaa0b1228e24cb38513e062) |
 | **Michels Corporation** | Geotechnical Engineer I | Renton, WA | Entry-level job | 2026-11-01 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ae7316bd45dc30fb7d3a872) |
 | **ECS Group of Companies** | Geotechnical Internship (Level 1) | Cranberry Township, PA | Internship | 2026-10-31 ~8:28 AM | [Apply](https://jobright.ai/jobs/info/6a9b28522cdc5958f53eb12d) |

@@ -27,6 +27,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Grundfos Ecademy](https://www.grundfos.com/solutions/learn/ecademy) | Grundfos | Free | Pumps and water systems; certificates per learning track |
 | [Simpson Strong-Tie: Free training for engineers](https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/) | Simpson Strong-Tie | Free | Connections, anchors and wood framing; continuing education hours |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
+| [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Civil 3D, Revit | Courses free; exams paid | Prepare for the Autodesk exams below |
 | [OSHA 10-Hour Construction](https://www.osha.gov/training/outreach) | Site safety | About $59–$89 | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [LEED Green Associate](https://umbrex.com/resources/professional-credentials-directory/leed-ga/) | Sustainable buildings | $100 for verified students ($250 standard) | A harder exam version replaced the old one in spring 2026 |
@@ -39,9 +40,10 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 
 ## Courses
 
-7 courses in 2 topics, collected from public lists. [See every course](courses.md).
+8 courses in 3 topics, collected from public lists. [See every course](courses.md).
 
 | Topic | Courses | With a certificate |
 | --- | --- | --- |
 | [General civil engineering](courses.md#general-civil-engineering) | 3 | 0 |
 | [Project Management](courses.md#project-management) | 4 | 4 |
+| [Project Management & Agile](courses.md#project-management--agile) | 1 | 1 |

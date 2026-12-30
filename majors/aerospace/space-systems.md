@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-307 postings from the last 90 days, newest first. Updated 2026-12-29.
+309 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **BAE Systems** | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33eb248a2fac6e2201bea7) |
+| **BAE Systems** | Engineer I – Payload Test | Broomfield, CO | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b21cfee1622c669628feaed) |
+| ↳ | Systems Engineer I – Spacecraft | Boulder, CO | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3437f4266ae79a6dd830a6) |
+| ↳ | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33eb248a2fac6e2201bea7) |
 | **Firefly Aerospace** | Internship - Launch Site - Summer 2027 | Vandenberg, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b172390bacfefb9f725ccc8) |
 | ↳ | Internship - Launch Site Development - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c3b0e5f00f17d06b52d) |
 | ↳ | Internship - Mission Operations (Spacecraft) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c5c846376c5e53c8704) |

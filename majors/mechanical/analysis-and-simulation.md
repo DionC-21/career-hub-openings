@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-176 postings from the last 90 days, newest first. Updated 2026-12-29.
+175 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vast** | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Sargent & Lundy** | Piping Stress Engineering Intern - Nuclear (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20a8a2fac6e2201b9ce) |
 | ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chattanooga, TN | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345e54bbabbab06f55b5) |
 | ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345a3dc655658d8e335a) |
@@ -13,7 +14,6 @@
 | **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
-| ↳ | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Bloom Energy** | Structural Analysis (FEA) Intern, Modeling | San Jose, CA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280ab0) |
 | **STMicroelectronics** | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Internship | 2026-12-26 11:16 AM | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) |
@@ -150,7 +150,6 @@
 | **United Launch Alliance (ULA)** | Structural Dynamics Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-10-28 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6ae29d36eb7e8f715a60f55c) |
 | **Sedaro** | Modeling & Simulation Engineer | Arlington, VA | Entry-level job | 2026-10-28 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6a51a914ae4052672fe98c0d) |
 | **AV** | Modeling and Simulation Engineer | Albuquerque, NM | Entry-level job | 2026-10-27 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ac83825fcdafb60c6a481ee) |
-| **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 30887 | Pocasset, MA | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0e94cde23f466ec8ba2ed) |
 | **HII** | Modeling & Simulation Engineer 1 | Pocasset, MA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae11f2c05a39c3e2c71039e) |
 | **Aurora** | Simulation Engineering Intern | Mountain View, CA | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfe177c5c64fa3d9cc0940) |

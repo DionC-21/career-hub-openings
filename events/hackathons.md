@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings by major](../README.md)
 
-164 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-29. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+165 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-29. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
 
 ## In person: United States
 
@@ -116,13 +116,14 @@
 | [FrostByte](https://frost-byte.devpost.com/) | Jan 2–17, 2027 | Online |  | $98,382 in prizes | Devpost |
 | [Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business](https://htcj-las-vegas.devpost.com/) | Jan 3–10, 2027 | Hybrid: Las Vegas + Online (TBC) |  |  | Devpost |
 | [checkpoint 1 — games for good](https://checkpoint-1.devpost.com/) | Jan 8–10, 2027 | Online |  | $18,221 in prizes | Devpost |
+| [LyfeHacks 2027](https://lyfehacks.devpost.com/) | Jan 8–10, 2027 | Online |  |  | Devpost |
 | [United Hacks V8](https://unitedhacksv8.devpost.com/) | Jan 8–10, 2027 | Online |  | $25,000+ in prizes (organizer advertised) | HackHQ |
 | [Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com/) | Jan 9 – Feb 1, 2027 | Online |  |  | Devpost |
 | [Innovation AI](https://innovation-ai.devpost.com/) | Jan 15–22, 2027 | Online |  |  | Devpost |
 | [Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/) | Jan 15–19, 2027 | Online |  | $67,391 in prizes | Devpost |
+| [Hack the Concrete Jungle: Detroit — Mobility + Manufacturing](https://htcj-detroit.devpost.com/) | Jan 18–24, 2027 | Hybrid: Detroit + Online (pending) |  |  | Devpost |
 | [CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com/) | Jan 20–24, 2027 | Online |  |  | Devpost |
 | [Women in Data](https://women-in-data-2026.devpost.com/) | Jan 20–23, 2027 | Online |  | €500 in prizes | Devpost |
-| [LyfeHacks 2027](https://lyfehacks.devpost.com/) | Jan 22–24, 2027 | Online |  |  | Devpost |
 | [BrewHacks 2027](https://brewhacks-2027.devpost.com/) | Jan 23, 2027 | Online |  |  | Devpost |
 | [JerseyJam](https://jerseyjam.devpost.com/) | Jan 23–30, 2027 | Online |  | $1,000 in prizes | Devpost |
 | [MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com/) | Jan 24–30, 2027 | Online |  |  | Devpost |
@@ -136,12 +137,11 @@
 | [Speed Demon II: Golden Gate Grand Prix](https://speeddemon.dev/2027/) | Jan 29 – Feb 1, 2027 | Global | Jan 30, 2027 | $2,000 | HackHQ |
 | [Haxiom Winter Hackathon](https://haxiom-winter-hackathon-32368.devpost.com/) | Jan 30–31, 2027 | DigiPen Redmond + Online (hybrid) |  |  | Devpost |
 | [HackTitan 2027](https://hacktitan.devpost.com/) | Feb 2–4, 2027 | Online |  | $10,000 in prizes | HackHQ |
-| [BurHacks - AI For The Little Things](https://burhacks.devpost.com/) | Feb 5–12, 2027 | Online |  |  | Devpost |
+| [BurHacks - AI For The Little Things](https://burhacks.devpost.com/) | Feb 5–12, 2027 | Online |  | $4,590 in prizes | Devpost |
 | [Global Hack Week: Agents](https://ghw.mlh.com/events/agents) | Feb 5–11, 2027 | Online |  | TBA | HackHQ |
 | [AI for Human Impact](https://aiforhumanimpact.devpost.com/) | Feb 6–13, 2027 | Online |  | $10,200 in prizes | Devpost |
 | [Devsprint](https://devsprint.devpost.com/) | Feb 7–27, 2027 | Online |  |  | Devpost |
 | [MEGA Hackathon 2027](https://megahackathon-27.devpost.com/) | Feb 14–21, 2027 | Online |  |  | Devpost |
-| [Hack the Concrete Jungle: Detroit — Mobility + Manufacturing](https://htcj-detroit.devpost.com/) | Feb 19–21, 2027 | Hybrid: Detroit + Online (pending) |  |  | Devpost |
 | [HackSaigon: Innovation Sprint 2027](https://hacksaigon.org) | Feb 19–21, 2027 | Online |  | — | HackHQ |
 | [CCSC Central Plains 2027 Student Hackathon (Finals Apr 3)](https://www.ccsc.org/centralplains/2027/students/hackathon.html) | Feb 26–28, 2027 | Maryville, MO; Online (hybrid) | Feb 5, 2027 | Cash prizes, amount TBA | HackHQ |
 | [WiCS Hackathon](https://wics-hackathon.devpost.com/) | Feb 28 – Mar 2, 2027 | Online |  |  | Devpost |
@@ -162,7 +162,7 @@
 
 ## Dates not set yet
 
-29 events, soonest first.
+30 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -182,6 +182,7 @@
 | [HackGT](https://hack.gt) | Dates not set | Atlanta, GA |  |  | student-opportunities |
 | [HackHarvard](https://hackharvard.io) | Dates not set | Cambridge, MA |  |  | student-opportunities |
 | [HackMIT](https://hackmit.org) | Dates not set | Cambridge, MA |  |  | student-opportunities |
+| [HackUTD 2027](https://hackutd.co) | Dates not set | Richardson, TX |  |  | HackUTD (UT Dallas) |
 | [Hardware contests on Hackster](https://www.hackster.io/contests) | Dates not set | Online |  |  | Infineon, Nordic, Arduino and others |
 | [Healthcare Design Competition 2027](https://cbid.bme.jhu.edu/news-events/design-competition/) | Dates not set | Online |  |  | Johns Hopkins with medtech judges |
 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) | Dates not set | Online |  |  | Microsoft |

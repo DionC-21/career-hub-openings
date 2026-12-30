@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-315 postings from 90 to 180 days ago. Many of these have closed.
+314 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
 | **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
 | ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
 | **TTX Company** | Maintenance Operations Intern - Jacksonville, FL | Jacksonville, FL | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc373692b2612ef0f8dae6) |
@@ -296,7 +297,6 @@
 | **Cumberland Electric Membership Corporation, Inc.** | Broadband Operations Intern | 1820 Old Ashland City Road, Clarksville, TN, USA | Internship | 2026-07-10 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a5101b457513b72e0c62f91) |
 | **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-10 ~8:57 AM | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
 | ↳ | Operations Engineer (Production) | Hawthorne, CA | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51b6f902522b5b722ea142) |
-| ↳ | Operations Engineer (Production) | Hawthorne, CA | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51c0af78e364789ca5c356) |
 | **MGM Resorts International** | Property Technology Operations Engineer | Las Vegas, NV | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51c52d02522b5b722eb34a) |
 | **Kiniksa Pharmaceuticals** | CMC Internal Operations Specialist | Lexington, MA | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/69fc33becbdf932e930a1a73) |
 | **American Electric Power** | Station Engineer/Engineering Technologist -Associate - Transmission System Operations Engineering (TSOE) | New Albany, OH of America | Entry-level job | 2026-07-09 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a4ff57c4649561ec08afae1) |
@@ -319,5 +319,4 @@
 | **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
 | **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
-| **Skild AI** | Simulation Engineer | San Mateo, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/699a167581476f6176b2b47b) |
 | **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |

@@ -2,14 +2,18 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,199 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,202 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Greenheck Group** | Automation Engineer Co-op | Schofield, WI | Internship | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b177eaed3076a5cf9a9ca25) |
+| **Progress Rail, A Caterpillar Company** | Summer 2027 Engine Controls Engineering Intern | LaGrange, IL | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6afcbaefd86c15318a38d933) |
+| **Gotion Inc.** | Junior Controls Engineer | Manteno, IL | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a42b448ff87fd527f98531c) |
 | **Intralox** | Automation Specialist & Controls Engineer opportunities | Baltimore, MD | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afb88cdc5917ce34b5dc078) |
 | **Sargent & Lundy** | Instrumentation & Controls Engineering Intern - Energy & Industrial (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2678c97ce6de2976d32) |
 | ↳ | Instrumentation & Controls Engineering Intern - Energy & Industrial (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1fe8a2fac6e2201b9c1) |
-| ↳ | Instrumentation & Controls Engineer 1 - Oil & Gas | Englewood, CO | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6a8e0032d34f700f87fd7561) |
+| **Sharp Electronics** | AI & Automation Intern | Montvale, NJ | Internship | 2026-12-29 2:02 PM | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 - Oil & Gas | Englewood, CO | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6a8e0032d34f700f87fd7561) |
 | ↳ | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6a974425b22f636c814170d3) |
 | ↳ | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Spring & Summer 2027) | Minneapolis, MN | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e20f266ae79a6dd81130) |
 | ↳ | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af73616e3d8d612bf420f14) |
@@ -457,7 +461,6 @@
 | ↳ | Automation Engineering Intern | Wrightstown, WI | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6abb189c3db4ca81fc7c68fb) |
 | **Lennox** | MES & Industrial Automation Intern | Richardson, TX | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b120c2fceef8eadd2d72977) |
 | **Pieper Automation** | Automation Engineering Intern | Wrightstown, WI | Internship | 2026-12-07 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6a5dc14663a8f619507d08e0) |
-| **Greenheck Group** | Automation Engineer Co-op | Schofield, WI | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b177eaed3076a5cf9a9ca25) |
 | **Constellation** | Engineer, Electrical I&C | Malta, Illinois | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179669d3076a5cf9a9d06e) |
 | ↳ | Automation & Controls Engineer | Cobb, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179688846376c5e53cc15c) |
 | ↳ | Automation & Controls Engineer | Saint Helena, CA | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17967fb9f85466568f6d1b) |

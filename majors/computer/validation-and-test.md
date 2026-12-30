@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-143 postings from the last 90 days, newest first. Updated 2026-12-29.
+142 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -37,7 +37,6 @@
 | **Apple** | Modem System Test Engineer - Wireless Technologies and Ecosystems | Sunnyvale, CA | Entry-level job | 2026-12-15 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b21f7c38e91da268da65290) |
 | **Tesla** | Electrical Hardware Validation Engineer, Optimus | Palo Alto, CA | Entry-level job | 2026-12-15 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b21a4e3232bf49fe2e74193) |
 | **Shield** | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, Washington | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b217638f16ddea9fb4bf150) |
-| **Shield AI** | Software Engineer Co-op - Hardware Test | Seattle, WA | Internship | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
 | **Skild AI** | Hardware Validation - Electrical Engineer | San Mateo, CA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ae260b1de23f466ec8c5eae) |
 | **SpaceX** | Electrical On-orbit Hardware Reliability Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1b8182fc693377edf146da) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain System Test Planning and Database Management Intern (Internship - Summer 2027) | Superior Charter Township, Michigan | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b107eb24cbc6d6832c0ca) |

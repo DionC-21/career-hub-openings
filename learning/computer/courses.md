@@ -2,7 +2,15 @@
 
 [All majors](../README.md) · [Computer engineering certificates](README.md)
 
-315 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
+327 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
+
+## Cloud
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Google Cloud Skills Boost Badges](https://www.cloudskillsboost.google/) | Google Cloud | Free | Yes |  |
+| [Microsoft Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Microsoft | Free | Yes |  |
+| [OCI Foundations Associate (1Z0-1085-26)](https://mylearn.oracle.com/) | Oracle | Free | Yes |  |
 
 ## Computer Networks
 
@@ -93,6 +101,19 @@
 | [Parallel Architectures 2012/13- University of Edinburgh](http://groups.inf.ed.ac.uk/vision/VIDEO/2012/pa.htm) | groups.inf.ed.ac.uk | Free |  |  |
 | [Parallel Computing - IIT Delhi](https://nptel.ac.in/courses/106102114/) | NPTEL | Free |  |  |
 | [System Validation, TU Delft](https://ocw.tudelft.nl/courses/system-validation/) | TU Delft OpenCourseWare | Free |  |  |
+
+## Cybersecurity
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Developing Secure Software (LFD121)](https://training.linuxfoundation.org/) | Linux Foundation / OpenSSF | Free | Yes |  |
+
+## Data Science & AI/ML
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Databricks Fundamentals Badge](https://www.databricks.com/learn/training/certification) | Databricks | Free | Yes |  |
+| [IBM SkillsBuild](https://skillsbuild.org/) | IBM | Free | Yes |  |
 
 ## Electrical Engineering
 
@@ -208,6 +229,16 @@
 | [NDG Linux Essentials](https://www.netacad.com/courses/os-it/ndg-linux-essentials) | Cisco Networking Academy | Free | Yes | 70 h |
 | [NDG Linux Unhatched](https://www.netacad.com/courses/os-it/ndg-linux-unhatched) | Cisco Networking Academy | Free | Yes | 8 h |
 
+## Programming & Development
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [Developer Certifications (10+)](https://www.freecodecamp.org/learn) | freeCodeCamp | Free | Yes |  |
+| [HackerRank Skills Certification](https://www.hackerrank.com/skills-verification) | HackerRank | Free | Yes |  |
+| [Kaggle Learn Micro-courses](https://www.kaggle.com/learn) | Kaggle | Free | Yes |  |
+| [Python / JavaScript / Linux Essentials](https://www.netacad.com/) | Cisco Networking Academy | Free | Yes |  |
+| [Saylor Academy CS Courses](https://www.saylor.org/) | Saylor.org | Free | Yes |  |
+
 ## Project Management
 
 | Course | Provider | Cost | Certificate | Length |
@@ -216,6 +247,12 @@
 | [KICKOFF](https://www.pmi.org/kickoff) | Project Management Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.msicertified.com/project-management/project-management-essentials-certified/) | Management and Strategy Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.disasterready.org/free-certificate-project-management) | Disaster Ready | Free | Yes | 5 h |
+
+## Project Management & Agile
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [PMI Kickoff](https://kickoff.pmi.org/) | PMI | Free | Yes |  |
 
 ## Real time system evaluation
 

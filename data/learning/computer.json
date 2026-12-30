@@ -823,6 +823,17 @@
    "checked": "2026-12-28"
   },
   {
+   "name": "Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate",
+   "area": "Break Through Tech (Cornell Tech)",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
+   "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "NVIDIA Deep Learning Institute CUDA courses",
    "area": "GPU and embedded AI",
    "cost": "Some free; CUDA C++ courses about $30–$90",
@@ -926,6 +937,39 @@
   }
  ],
  "courses": [
+  {
+   "name": "Google Cloud Skills Boost Badges",
+   "url": "https://www.cloudskillsboost.google/",
+   "provider": "Google Cloud",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Microsoft Applied Skills",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/",
+   "provider": "Microsoft",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "OCI Foundations Associate (1Z0-1085-26)",
+   "url": "https://mylearn.oracle.com/",
+   "provider": "Oracle",
+   "topic": "Cloud",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
   {
    "name": "14-740 Fundamentals of Computer Networks - CMU, Fall 2020",
    "url": "https://www.andrew.cmu.edu/course/14-740-s18/index/lecture_index.html",
@@ -1750,6 +1794,39 @@
    "level": "",
    "hours": "",
    "source": "Developer-Y/cs-video-courses"
+  },
+  {
+   "name": "Developing Secure Software (LFD121)",
+   "url": "https://training.linuxfoundation.org/",
+   "provider": "Linux Foundation / OpenSSF",
+   "topic": "Cybersecurity",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Databricks Fundamentals Badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "provider": "Databricks",
+   "topic": "Data Science & AI/ML",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "IBM SkillsBuild",
+   "url": "https://skillsbuild.org/",
+   "provider": "IBM",
+   "topic": "Data Science & AI/ML",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "Electronic Applications",
@@ -2621,6 +2698,61 @@
    "source": "PanXProject/awesome-certificates"
   },
   {
+   "name": "Developer Certifications (10+)",
+   "url": "https://www.freecodecamp.org/learn",
+   "provider": "freeCodeCamp",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "HackerRank Skills Certification",
+   "url": "https://www.hackerrank.com/skills-verification",
+   "provider": "HackerRank",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Kaggle Learn Micro-courses",
+   "url": "https://www.kaggle.com/learn",
+   "provider": "Kaggle",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Python / JavaScript / Linux Essentials",
+   "url": "https://www.netacad.com/",
+   "provider": "Cisco Networking Academy",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
+   "name": "Saylor Academy CS Courses",
+   "url": "https://www.saylor.org/",
+   "provider": "Saylor.org",
+   "topic": "Programming & Development",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
+  },
+  {
    "name": "Agile Project Management",
    "url": "https://www.life-global.org/course/380-agile-project-management",
    "provider": "HP / Life Global",
@@ -2652,6 +2784,17 @@
    "level": "Beginner",
    "hours": "5",
    "source": "PanXProject/awesome-certificates"
+  },
+  {
+   "name": "PMI Kickoff",
+   "url": "https://kickoff.pmi.org/",
+   "provider": "PMI",
+   "topic": "Project Management & Agile",
+   "kind": "certificate",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "devarjun/Free-Certifications-2026"
   },
   {
    "name": "2023 High Performance Computing Course Prof Dr - Ing Morris Riedel",

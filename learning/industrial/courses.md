@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Industrial engineering certificates](README.md)
 
-48 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
+49 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Business Analytics
 
@@ -98,6 +98,12 @@
 | [KICKOFF](https://www.pmi.org/kickoff) | Project Management Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.msicertified.com/project-management/project-management-essentials-certified/) | Management and Strategy Institute | Free | Yes | 0.75 h |
 | [Project Management Essentials](https://www.disasterready.org/free-certificate-project-management) | Disaster Ready | Free | Yes | 5 h |
+
+## Project Management & Agile
+
+| Course | Provider | Cost | Certificate | Length |
+| --- | --- | --- | --- | --- |
+| [PMI Kickoff](https://kickoff.pmi.org/) | PMI | Free | Yes |  |
 
 ## Single Variable Calculus
 

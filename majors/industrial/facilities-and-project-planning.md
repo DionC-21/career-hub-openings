@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-84 postings from the last 90 days, newest first. Updated 2026-12-29.
+85 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Project Controls Engineer | Washington, DC | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af202df1116f6f0a076463f) |
+| **CoreWeave** | Project Engineer - Project Controls, Self Development | Livingston, NJ / New York, NY | Entry-level job | 2026-12-29 7:10 PM | [Apply](https://coreweave.com/careers/job?4739151006&board=coreweave&gh_jid=4739151006) |
 | **Sargent & Lundy** | Project Controls Intern - Professional Services (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e22e7705faf5cbe8b9b6) |
 | ↳ | Project Controls Intern - Professional Services (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20c29124bfbce9bb70e) |
 | **SpaceX** | Material Flow Engineer | Hawthorne, CA | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6aa8a7d9f5332f8b86243cf7) |
@@ -18,7 +20,6 @@
 | ↳ | Project Controls Intern - Construction (Minneapolis) | Minneapolis, MN | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a81a1c613142a3b1990) |
 | ↳ | Project Controls Intern - Construction (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9f241a73c892d42da3) |
 | ↳ | Project Controls Intern - Construction (Vancouver) | Vancouver, WA | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab476ff64cd1eb47966) |
-| **Jacobs** | Project Controls Engineer | Washington, DC | Entry-level job | 2026-12-23 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af202df1116f6f0a076463f) |
 | **Tutor Perini Corporation** | Assistant Scheduling Engineer | Mt. Vernon, NY | Entry-level job | 2026-12-23 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6abad702be5f1e9325117b55) |
 | **HDR** | Facilities Design Intern | Los Angeles, CA | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b2ad5b990afa188b0bceb6d) |
 | **Graycor** | Project Engineer Internship, Commercial/Industrial Construction | Oakbrook Terrace, IL | Internship | 2026-12-22 ~5:04 PM | [Apply](https://jobright.ai/jobs/info/6b12f0a58871bada0e27db1f) |

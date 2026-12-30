@@ -8,7 +8,7 @@ Openings is how many postings from that company are in this repository now. A bl
 
 ## Certificates and badges
 
-113 from 68 companies and groups.
+114 from 69 companies and groups.
 
 | Company | Openings | Name | Cost | Majors | Note |
 | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Bentley Systems |  | [Bentley Education software courses](https://education.bentley.com/) | Free for students | Civil, Environmental | MicroStation, OpenRoads and STAAD, with certificates. The site hides its page from checks, so confirm the details there |
 | Bentley Systems |  | [STAAD.Pro Recognized Future Professional badge](https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-staad-pro) | Free | Civil | Needs 80% on the assessment |
 | BlueDot Impact |  | [Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) | Free | Computer science, Computer | Application rounds through March 2027; certificate not confirmed |
-| Cadence | 6 | [Digital badges for online courses](https://www.cadence.com/en_US/home/training/digital-badges.html) | Free badge exams; courses come through a university or company account | Electrical, Computer | Analog, digital and verification tracks |
+| Break Through Tech (Cornell Tech) |  | [AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Free | All | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| Cadence | 5 | [Digital badges for online courses](https://www.cadence.com/en_US/home/training/digital-badges.html) | Free badge exams; courses come through a university or company account | Electrical, Computer | Analog, digital and verification tracks |
 | CBRE | 4 | [Project Management job simulation](https://www.theforage.com/simulations/cbre/project-management-x2vz) | Free, 1-2 hours | Civil, Industrial | Building project management |
 | Cisco | 62 | [C++ Essentials 1](https://www.netacad.com/courses/c-plus-plus-essentials-1) | Free | Computer science, Computer, Electrical | Completion badge |
 | Cisco | 62 | [Ethical Hacker](https://www.netacad.com/courses/ethical-hacker) | Free | Computer science, Computer | Longer, hands-on security course |
@@ -70,8 +71,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Hugging Face |  | [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Free | Computer science, Computer | Final project scored on a benchmark |
 | Hugging Face |  | [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course/unit0/introduction) | Free | Computer science, Computer | Pass 80% of the assignments for the certificate |
 | Hugging Face |  | [Model Context Protocol Course](https://huggingface.co/learn/mcp-course/unit0/introduction) | Free | Computer science, Computer | Connecting models to tools |
-| IBM | 341 | [IBM Z Xplore Concepts badge](https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts) | Free | Computer science, Computer | Mainframe skills |
-| IBM | 341 | [SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | Free | Computer science, Computer, Industrial | IBM digital credentials; pick the course in the catalog |
+| IBM | 342 | [IBM Z Xplore Concepts badge](https://www.credly.com/org/ibm/badge/ibm-z-xplore-concepts) | Free | Computer science, Computer | Mainframe skills |
+| IBM | 342 | [SkillsBuild AI and cybersecurity fundamentals](https://skillsbuild.org/learning-catalog/university-catalog) | Free | Computer science, Computer, Industrial | IBM digital credentials; pick the course in the catalog |
 | Illumina | 4 | [Illumina training](https://www.illumina.com/services/training.html) | Free self-paced courses | Biomedical | DNA sequencing |
 | Infineon |  | [Infineon Academy](https://training.infineon.com/) | Free account | Electrical, Computer | More than 2,000 courses on power, sensors and microcontrollers |
 | Johnson & Johnson | 25 | [Robotics and Controls job simulation](https://www.theforage.com/simulations/johnson-and-johnson/robotics-controls-aozc) | Free, 3-4 hours | Biomedical, Mechanical, Electrical, Computer | Robotics and control tasks from J&J |
@@ -95,11 +96,11 @@ Openings is how many postings from that company are in this repository now. A bl
 | Neo4j |  | [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/) | Free exam | Computer science | Graph databases |
 | New Relic | 1 | [New Relic Verified Foundation](https://learn.newrelic.com/page/new-relic-verified-foundation-nvf) | Free exam | Computer science | Monitoring and observability |
 | NI (Emerson) | 55 | [LabVIEW Programming learning badges](https://education.ni.com/badges/resources/985/labview-programming) | Free badges | Electrical, Computer, Mechanical, Biomedical | Short learning badges |
-| Nordic Semiconductor | 1 | [Bluetooth Low Energy Fundamentals](https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/) | Free; needs a development kit | Computer, Electrical, Biomedical | For wearables and connected devices, with a certificate. The site hides its page from checks, so confirm the details there |
-| Nordic Semiconductor | 1 | [Designing Low-Power Bluetooth LE Products](https://academy.nordicsemi.com/courses/designing-low-power-bluetooth-le-products/) | Free; needs extra hardware | Computer, Electrical | Battery life measurement. The site hides its page from checks, so confirm the details there |
-| Nordic Semiconductor | 1 | [nRF Connect SDK Fundamentals](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/) | Free; needs a development kit | Computer, Electrical | Zephyr real-time firmware, with a certificate |
-| NVIDIA | 188 | [Accelerated Computing in Modern CUDA C++](https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-AC-04+V2) | $90 | Computer science, Computer | GPU programming with a certificate |
-| NVIDIA | 188 | [Getting Started with AI on Jetson Nano](https://www.nvidia.com/en-gb/training/online/) | Free, 8 hours; needs a Jetson Nano | Computer, Computer science, Electrical | On NVIDIA's self-paced course list |
+| Nordic Semiconductor | 2 | [Bluetooth Low Energy Fundamentals](https://academy.nordicsemi.com/courses/bluetooth-low-energy-fundamentals/) | Free; needs a development kit | Computer, Electrical, Biomedical | For wearables and connected devices, with a certificate. The site hides its page from checks, so confirm the details there |
+| Nordic Semiconductor | 2 | [Designing Low-Power Bluetooth LE Products](https://academy.nordicsemi.com/courses/designing-low-power-bluetooth-le-products/) | Free; needs extra hardware | Computer, Electrical | Battery life measurement. The site hides its page from checks, so confirm the details there |
+| Nordic Semiconductor | 2 | [nRF Connect SDK Fundamentals](https://academy.nordicsemi.com/courses/nrf-connect-sdk-fundamentals/) | Free; needs a development kit | Computer, Electrical | Zephyr real-time firmware, with a certificate |
+| NVIDIA | 186 | [Accelerated Computing in Modern CUDA C++](https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI+S-AC-04+V2) | $90 | Computer science, Computer | GPU programming with a certificate |
+| NVIDIA | 186 | [Getting Started with AI on Jetson Nano](https://www.nvidia.com/en-gb/training/online/) | Free, 8 hours; needs a Jetson Nano | Computer, Computer science, Electrical | On NVIDIA's self-paced course list |
 | OpenAI | 140 | [OpenAI Academy courses](https://academy.openai.com/) | Free | Computer science, Computer | Badges and completion certificates; OpenAI says these are not certifications |
 | OpenCV |  | [OpenCV Bootcamp](https://opencv.org/university/free-opencv-course/) | Free, about 3 hours | Computer science, Computer, Electrical | Computer vision basics |
 | OpenCV |  | [PyTorch Bootcamp](https://opencv.org/university/free-pytorch-course/) | Free, about 5 hours | Computer science, Computer | Deep learning basics |
@@ -111,10 +112,10 @@ Openings is how many postings from that company are in this repository now. A bl
 | Postman | 1 | [Postman Academy](https://academy.postman.com/) | Free | Computer science | API student expert badges |
 | Salesforce | 22 | [Trailhead Admin Beginner trail](https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner) | Free | Computer science | Hands-on badges |
 | Schneider Electric | 38 | [Schneider Electric University](https://www.se.com/us/en/about-us/university/) | Free courses; certification exams cost extra | Electrical, Mechanical, Environmental, Industrial, Computer | Energy efficiency, data centers and automation |
-| Siemens EDA | 91 | [Level 1 digital badges](https://www.siemens.com/en-us/training/eda/badging-certification/) | Free Level 1 badges | Electrical, Computer | Chip and board design tools |
-| Siemens Healthineers | 24 | [IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Free account | Biomedical, Computer science | Healthcare data exchange; needs 80% to earn the certificate |
-| Siemens Mobility | 91 | [Operations Industrial Engineering job simulation](https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22) | Free, 2-3 hours | Industrial, Mechanical | Process analysis for rail manufacturing |
-| Siemens Mobility | 91 | [Project Manager job simulation](https://www.theforage.com/simulations/siemens-mobility/project-management-qydx) | Free, 1-2 hours | Industrial, Mechanical, Civil | Rail project management |
+| Siemens EDA | 90 | [Level 1 digital badges](https://www.siemens.com/en-us/training/eda/badging-certification/) | Free Level 1 badges | Electrical, Computer | Chip and board design tools |
+| Siemens Healthineers | 23 | [IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Free account | Biomedical, Computer science | Healthcare data exchange; needs 80% to earn the certificate |
+| Siemens Mobility | 90 | [Operations Industrial Engineering job simulation](https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22) | Free, 2-3 hours | Industrial, Mechanical | Process analysis for rail manufacturing |
+| Siemens Mobility | 90 | [Project Manager job simulation](https://www.theforage.com/simulations/siemens-mobility/project-management-qydx) | Free, 1-2 hours | Industrial, Mechanical, Civil | Rail project management |
 | Simpson Strong-Tie | 1 | [Free training for engineers](https://seblog.strongtie.com/2019/11/why-simpson-strong-tie-offers-free-education-and-training/) | Free | Civil | Connections, anchors and wood framing; continuing education hours |
 | Skyscanner |  | [Front-End Software Engineering job simulation](https://www.theforage.com/simulations/skyscanner/front-end-software-engineering-cbwl) | Free, 1-2 hours | Computer science | React date picker task |
 | Snowflake | 10 | [Hands-On Essentials: Data Warehousing Workshop](https://learn.snowflake.com/en/courses/uni-essdww101/) | Free | Computer science, Industrial | Digital badge |
@@ -124,4 +125,4 @@ Openings is how many postings from that company are in this repository now. A bl
 | Tata |  | [GenAI-Powered Data Analytics job simulation](https://www.theforage.com/simulations/tata/data-analytics-t3zr) | Free | Computer science, Industrial | Data analysis with generative AI |
 | Universal Robots |  | [Universal Robots Academy](https://academy.universal-robots.com/) | Free online modules | Mechanical, Electrical, Computer, Industrial | Robot arm programming |
 | Vector |  | [Free automotive network courses](https://www.vector.com/en/business-unit/training-and-certification/elearning/) | Free starter courses | Computer, Electrical, Mechanical | CAN and vehicle networks; certificate not confirmed |
-| Walmart | 38 | [Advanced Software Engineering job simulation](https://www.theforage.com/simulations/walmart/software-engineering-fceb) | Free, 3-4 hours | Computer science, Computer | Self-paced tasks set by Walmart engineers |
+| Walmart | 39 | [Advanced Software Engineering job simulation](https://www.theforage.com/simulations/walmart/software-engineering-fceb) | Free, 3-4 hours | Computer science, Computer | Self-paced tasks set by Walmart engineers |

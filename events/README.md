@@ -6,7 +6,7 @@ Collected on 2026-12-29. Society conferences were checked by hand on 2026-12-26.
 
 ## Hackathons
 
-[164 upcoming hackathons](hackathons.md) for computer science and computer engineering: 68 in the United States, 20 in Canada, 76 online.
+[165 upcoming hackathons](hackathons.md) for computer science and computer engineering: 69 in the United States, 20 in Canada, 76 online.
 
 ## Conferences
 

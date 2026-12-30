@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ramboll** | Associate Geologist/Hydrogeologists | Syracuse, NY | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b34082b8c97ce6de2977d01) |
 | **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa46db4f7baf881567ceb06) |
 | **Trilon** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb678e484fef921e04b59d) |
 | **Oak Ridge Institute for Science and Education** | EPA: Research Opportunity on the Aquatic Toxicity, Uptake, and Partitioning of Per-and Polyfluoroalkyl Substances (PFAS) | Duluth, MN | Research | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3306ee4eb7c84abddb3ad2) |
@@ -90,7 +91,6 @@
 | **Terracon** | 2027 Summer Intern for Environmental Department - Site Investigation and Remediation | Raleigh, NC | Internship | 2026-10-10 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abff163372c01f6cd729a7e) |
 | **Jacobs** | Entry Level Environmental Remediation Professional -Central/Midwest United States- Hybrid | Central United States | Entry-level job | 2026-10-08 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6aaab7c5c85610f4a484120c) |
 | **Westinghouse Electric Company** | Summer Intern - Waste Management Engineering Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac876a56355f8776ff151e3) |
-| **Ramboll** | Associate Geologist/Hydrogeologists | Syracuse, NY | Entry-level job | 2026-10-07 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6ac64080d9621c5b283a7d9d) |
 | **Jacobs** | Entry Level Environmental Remediation Professional - Eastern United States | Raleigh, NC | Entry-level job | 2026-10-06 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6ac57c600e027c0f3b3af526) |
 | ↳ | Entry Level Environmental Remediation Professional - Eastern United States | Charlotte, NC | Entry-level job | 2026-10-06 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6ac57c560e027c0f3b3af523) |
 | **Westinghouse Electric Company** | Summer Intern - Waste Management Engineering | Cranberry Township, PA | Internship | 2026-10-06 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6ac5613a0e027c0f3b3aebfe) |

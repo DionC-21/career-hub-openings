@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-365 postings from 90 to 180 days ago. Many of these have closed.
+364 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -370,4 +370,3 @@
 | **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |
 | **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
 | **Carbon Valley Heating and Air** | HVAC Dispatcher | New Castle, Delaware | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a5b763dbab558e29aeeeb) |
-| **Brasfield & Gorrie, LLC** | MEP Co-op / Intern Positions - Fall 2026 | Greater Jacksonville, NC Area | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29c09fd3ec8317fe1402a1) |

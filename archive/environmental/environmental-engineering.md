@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-302 postings from 90 to 180 days ago. Many of these have closed.
+305 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kiewit** | Environmental Intern- KPC- Fall 2026 | Homer City, PA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b05fb5671c8f4e3660ea7ef) |
+| **Simon** | SIMON / Environmental Intern Summer 2025-Corporate 1 | Cheyenne, WY | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7ed8242ae65e2c8f3a4ae) |
+| **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
 | **Civil & Environmental Consultants, Inc.** | Environmental Intern - Summer 2027 | Mayfield Heights, OH | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6ab1e9cb191d8c340dbdd325) |
 | **SLAC National Accelerator Laboratory** | Intern - Environmental Geochemistry Research | Menlo Park, CA | Research | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc2297a9a644f96568a70d) |
 | **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |

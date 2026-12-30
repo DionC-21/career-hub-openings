@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-157 postings from 90 to 180 days ago. Many of these have closed.
+156 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -83,7 +83,6 @@
 | **LG&E and KU Energy LLC** | Spring 2027 Chemical Engineering Co-op - Multiple Positions Available! | Louisville, KY | Internship | 2026-08-27 ~8:03 PM | [Apply](https://jobright.ai/jobs/info/6a90c221a1988648667631d1) |
 | **General Matter** | Chemical Engineer (New Grad) | Los Angeles, CA | Entry-level job | 2026-08-27 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a7cabc5dc3dff2d1c0c84e5) |
 | **IMEG** | Chemical Engineering Intern / Utica, MI | Detroit, MI | Internship | 2026-08-27 ~12:02 PM | [Apply](https://jobright.ai/jobs/info/6a90445c0bd89e205d2494d6) |
-| **General Matter** | Summer 2027 Internship - Chemical Engineering | Los Angeles, CA | Internship | 2026-08-27 ~12:02 PM | [Apply](https://jobright.ai/jobs/info/6a87a52725fc4e7ae3dae785) |
 | **Lockheed Martin** | Chemical Engineer Asc - Early Career | Camden, NJ | Entry-level job | 2026-08-27 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a90356f7c32860d14cf8231) |
 | **The Lubrizol Corporation** | Chemical Regulatory Science Intern - Product Safety and Compliance Job Details / Lubrizol Corporation | Wickliffe, OH | Internship | 2026-08-27 ~7:01 AM | [Apply](https://jobright.ai/jobs/info/6a8ffc070bd89e205d248410) |
 | **LyondellBasell** | 2027 Chemical Engineer Intern/Co-op | Westlake, LA | Internship | 2026-08-27 ~7:01 AM | [Apply](https://jobright.ai/jobs/info/6a8ffc468ffa38557e6cacd8) |

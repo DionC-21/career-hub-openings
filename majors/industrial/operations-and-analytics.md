@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-579 postings from the last 90 days, newest first. Updated 2026-12-29.
+580 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Operations Engineer (Production) | Hawthorne, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6a51c0af78e364789ca5c356) |
+| **ERCOT** | Market Operations Engineer | Taylor, TX | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b33fc7c8a2fac6e2201c57a) |
+| **Synechron** | Junior Systems Operations Engineer | Charlotte, NC | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b34342e8a2fac6e2201d71d) |
+| **Monteith Construction Corp.** | Construction Operations Intern | Winston-Salem, NC | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b3400878c97ce6de2977a7b) |
+| **City of Philadelphia** | H.O.M.E Optimization Intern | Philadelphia, Pennsylvania | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33fa2529124bfbce9bc107) |
 | **Qube Research & Technologies** | Data Center Operations Engineer | New York, NY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a395d746484fb75f2b30e9b) |
 | **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tulsa, OK | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6af43958942df8dece52c4c4) |
 | **Integra** | Intern - Operations Engineering | Akron, OH | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dde4a1c613142a3bc69d) |
@@ -13,7 +18,6 @@
 | **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
 | **Interfor** | Operations Intern | Swainsboro, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa4d76a654b2a9424cf1871) |
 | **Yazaki North America** | Intern, Operations EAG | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e1870f91499900ee5c339) |
-| **ERCOT** | Market Operations Engineer | Taylor, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33fc7c8a2fac6e2201c57a) |
 | **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
 | ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
 | ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |
@@ -60,7 +64,6 @@
 | **Pierce Manufacturing** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c58cbc59bb841665fd61a) |
 | **Oshkosh Corporation** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c36e9c59bb841665fc818) |
 | **Crane Co.** | Operations Analyst Intern | Lynnwood, WA | Internship | 2026-12-22 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
-| **City of Philadelphia** | H.O.M.E Optimization Intern | Philadelphia, Pennsylvania | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b1b49a833da2cbc90ec716b) |
 | **Amazon** | Mission Operations Engineer I, Amazon Leo Government | Northridge, CA | Entry-level job | 2026-12-21 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b29db288adab3bec56190af) |
 | **Seagate Technology** | Recording Subsystem Modeling and Optimization Intern | United States | Internship | 2026-12-21 9:14 PM | [Apply](https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors) |
 | ↳ | NFT Optimization in Comsol Intern | United States | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors) |
@@ -177,8 +180,7 @@
 | **onsemi** | Facilities Chemical Operations Engineer | Hopewell Junction, NY | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afc88fd1e98d304ea7f1aed) |
 | **Takeda** | 2027 Summer Internship Program: PV Operations Intern | Cambridge, MA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b178929752291562189e503) |
 | **Packaging Corporation of America** | Plant Optimization Engineer INTERN (Cheswick, PA) | Cheswick, PA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b183c9ccba916cb1a63505c) |
-| **Monteith Construction Corp.** | Construction Operations Intern | Winston-Salem, NC | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b18199cf28a70c909495409) |
-| ↳ | Construction Operations Intern | Myrtle Beach, SC | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b18199f75229156218a109a) |
+| **Monteith Construction Corp.** | Construction Operations Intern | Myrtle Beach, SC | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b18199f75229156218a109a) |
 | **Southern States Cooperative** | Summer 2027 - Energy Operations Intern | Siler City, NC | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ad2598b5290d4375c452839) |
 | **Samsung Electronics** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a3394cb7d2a9b3f64e3af) |
 | **Cleveland Clinic** | Epic Access Optimization Analyst I/II - Capacity Management | Ohio | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a214a18e1c1bd2ce4b824) |
@@ -412,7 +414,6 @@
 | **Ascendria Consulting** | Launch Fluids & Operations Engineer Intern | Cape Canaveral, FL | Internship | 2026-10-28 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ae1c60e6679108488c44fe7) |
 | **Samsung Semiconductor** | Intern, Thermal Modeling & Simulation Engineer (AI Memory / HBM) | San Jose, CA | Internship | 2026-10-27 ~11:16 PM | [Apply](https://jobright.ai/jobs/info/6ae14295829a3bada15fbe39) |
 | **AV** | Modeling and Simulation Engineer | Albuquerque, NM | Entry-level job | 2026-10-27 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ac83825fcdafb60c6a481ee) |
-| **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
 | **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tampa, FL | Internship | 2026-10-27 ~4:17 PM | [Apply](https://jobright.ai/jobs/info/6ad7d0f167bec1d0d9c794f4) |
 | **Kenworth Truck Co.** | Summer Internship - Operations Support Engineering Job Details / PACCAR | Renton, WA | Internship | 2026-10-27 ~4:17 PM | [Apply](https://jobright.ai/jobs/info/6ac951fffcdafb60c6a4be66) |
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 30887 | Pocasset, MA | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0e94cde23f466ec8ba2ed) |

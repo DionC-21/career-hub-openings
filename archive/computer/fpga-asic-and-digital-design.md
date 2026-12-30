@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-412 postings from 90 to 180 days ago. Many of these have closed.
+411 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **pSemi, A Murata Company** | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2026 | Austin, TX | Internship | 2026-10-14 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6acfaba52cc4e9d17e909b83) |
+| **BAE Systems** | FAST Lab – Entry Level FPGA Engineer (Fall 2026 hire) | Merrimack, NH | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aad3d983dbb1f8967cec6fb) |
 | **Keysight Technologies** | EDA AI/ML Software Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c82d6acfd3dd29fd0ed) |
 | ↳ | EDA AI/ML Layout Engineering Intern | Calabasas, CA | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc4c7ca9a644f96568b3ed) |
 | **Apple** | Design Verification Engineer | Sunnyvale, CA | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc5821187b1378d873da7e) |
@@ -29,8 +31,7 @@
 | ↳ | Digital Design Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 ~7:48 AM | [Apply](https://jobright.ai/jobs/info/6a9e4e6c27c94c3d5a1cc2ed) |
 | ↳ | Digital Verification Intern - Summer 2027 | Austin, TX | Internship | 2026-09-28 ~7:48 AM | [Apply](https://jobright.ai/jobs/info/6a9e4e86dacf777321a91779) |
 | ↳ | Digital Design Intern - Spring 2027 | Austin, TX | Internship | 2026-09-28 ~7:48 AM | [Apply](https://jobright.ai/jobs/info/6a9e4e6e2c964816f65eca30) |
-| **NVIDIA** | ASIC Design Engineer | Canada; Santa Clara, CA; United States | Entry-level job | 2026-09-28 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2027_JR2026277) |
-| ↳ | ASIC Verification Engineer New Grad | Austin, TX; Santa Clara, CA | Entry-level job | 2026-09-28 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343) |
+| **NVIDIA** | ASIC Verification Engineer New Grad | Austin, TX; Santa Clara, CA | Entry-level job | 2026-09-28 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343) |
 | **Collins Aerospace** | FPGA/ASIC Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abd56544ac55253f5d5cdc2) |
 | **Intel** | Physical Design Engineer | Beaver Brook, Massachusetts | Entry-level job | 2026-09-27 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ab967fd81e327c4bf205ad9) |
 | **RTX** | FPGA Design Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6abad6fbd2914e9273eeda0a) |
@@ -395,8 +396,7 @@
 | **AMD** | Silicon Design Engineer | San Jose,California,United States | Entry-level job | 2026-07-09 ~10:02 PM | [Apply](https://jobright.ai/jobs/info/6a48bc353dbab558e29ad336) |
 | **Maximus** | Junior SOC Cybersecurity Incident Responder | Washington, DC | Entry-level job | 2026-07-09 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/69e1b4efd612782e6114a00d) |
 | **Intel** | DFT Design Engineer | US, Colorado, Fort Collins of America | Entry-level job | 2026-07-09 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/6a4fee24fc327f422fef71e0) |
-| **Altera Corporation** | Physical Design Engineer | San Jose, CA | Entry-level job | 2026-07-09 | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Physical-Design-Engineer_R02760) |
-| **Intel** | Physical Design Engineer | US, Massachusetts, Beaver Brook of America | Entry-level job | 2026-07-08 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a4eb48915b4965afd5845d4) |
+| ↳ | Physical Design Engineer | US, Massachusetts, Beaver Brook of America | Entry-level job | 2026-07-08 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a4eb48915b4965afd5845d4) |
 | **Raytheon** | Raytheon Full Time 2026 - Multi Product Power & Digital FPGA Engineer I | McKinney, TX | Entry-level job | 2026-07-07 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a4cc59e35e45603c4bb1c9c) |
 | **RTX** | Raytheon Full Time 2026 - Multi Product Power & Digital FPGA Engineer I | McKinney, TX | Entry-level job | 2026-07-07 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a4cbc7c99523700cbff38a7) |
 | **Intel** | Design Verification Engineer | US, California, Santa Clara of America | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a509880f08ee83207669e28) |
@@ -415,6 +415,5 @@
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |
 | ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |
 | ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
-| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
-| **Nokia** | ASIC CAD Coop/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4676903dbab558e29a7297) |
+| ↳ | ASIC Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29a7621de59e0682a80ab5) |
 | **Edgehog Trading** | Junior FPGA Developer | Chicago, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a455d0548d2f00f2a86d55e) |

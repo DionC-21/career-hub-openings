@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sandia National Laboratories** | Intern, R&D Undergraduate Year Round - Biotechnology and Bioengineering, Onsite | Livermore, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b17a607846376c5e53cc7ca) |
 | **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3272b92b2cc6cccfe78b30) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | Houston, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2994bb14df4cb6e63d25ce) |
 | ↳ | Biomedical Engineer (Clinical Specialist) | Port Jefferson, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aeb882e765815f7d746155a) |
@@ -33,7 +34,6 @@
 | ↳ | Biomedical Engineering Intern | Detroit, MI | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a34f9cb7d2a9b3f64e463) |
 | **Centinela Hospital Medical Center** | BioMed Engineer I | Denville, NJ | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2fce63a63eb5748ece31) |
 | **Mount Sinai Morningside** | Associate Researcher I - Biomedical Engineering & Imaging Institute | New York, NY | Research | 2026-12-07 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b16e1bf6bbb371406bab393) |
-| **Sandia National Laboratories** | Intern, R&D Undergraduate Year Round - Biotechnology and Bioengineering, Onsite | Livermore, CA | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b17a607846376c5e53cc7ca) |
 | **Medpace** | Spring 2027- Imaging Intern - Biomedical Engineering | Cincinnati, OH | Internship | 2026-12-03 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afabe591460f8021289ce2d) |
 | **Quest Diagnostics** | Summer Intern - Biomedical Engineering | Lenexa, KS | Internship | 2026-12-02 ~7:15 PM | [Apply](https://jobright.ai/jobs/info/6b109acfff5c11daedfe4694) |
 | **Analog Devices** | Analytical Chemistry & Biomedical Optical Sensing Intern | Boston, MA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f6bac3537ca63765f74ba) |

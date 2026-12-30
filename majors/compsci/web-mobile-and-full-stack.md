@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-981 postings from the last 90 days, newest first. Updated 2026-12-29.
+984 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3431977705faf5cbe8d70e) |
+| **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b) |
+| **BAE Systems** | Engineer I – iOS Test | Washington, Ohio | Entry-level job | 2026-12-29 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b218b213e9ec7da8310bb42) |
+| **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |
+| ↳ | Front-End Developer Summer 2027 Internship – Austin or Dallas, TX | Austin, TX | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b20129e999440b862fda626) |
 | **Current** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a5fde616e0c3c7c7d3d9a52) |
 | **SpaceX** | Full Stack Engineer, Employee Experience | Palo Alto, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a93cbf73603630099199105) |
 | ↳ | Full Stack Software Engineer, Internal Platforms | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303) |
@@ -25,14 +30,12 @@
 | ↳ | Junior Full Stack Developer | Chicago, IL | Entry-level job | 2026-12-28 6:05 PM | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | **Verkada** | Backend Engineer - Intercom | San Mateo, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b32a837241a73c892d4c6af) |
 | **Motorola Solutions** | Android Software Engineer | Plantation, FL | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b11cceb3e3468f6f3dbb4d9) |
-| **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |
-| ↳ | Front-End Developer Summer 2027 Internship – Austin or Dallas, TX | Austin, TX | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b20129e999440b862fda626) |
 | **EY** | Service Delivery Center, Workflow Platform Frontend Engineer - Analyst | Alpharetta, GA | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b160da9762b44279960fe5f) |
 | **BAE Systems** | Full-stack Software Engineer I | Nashua, NH | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b20018e0f54700d3388cd1f) |
 | **Ramp** | Software Engineer, iOS | New York City, NY | Entry-level job | 2026-12-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a50fcdc8d7d3e6cf1cbdd93) |
+| **PayPal** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34464a7705faf5cbe8dd25) |
 | **SpaceX** | Full Stack Software Engineer (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-27 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6af920d65c0a9086f3614611) |
 | **State Street** | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, MA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6b2c131ec59bb841665fb362) |
-| **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b30f12ca1c613142a3b4d44) |
 | **ByteDance** | Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b1aa6a033da2cbc90ec20ca) |
 | ↳ | Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-27 ~4:32 AM | [Apply](https://jobright.ai/jobs/info/6b30cf4d241a73c892d45e38) |
 | **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-340 postings from 90 to 180 days ago. Many of these have closed.
+342 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Contoro Robotics** | Robotics Engineer Intern - Test & Validation (Fall 2026) | Austin, TX | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6aaad5f7f6bd9d2d17c19d62) |
+| **ABB** | Physical AI Robotics Simulation Intern- Fall 2026 | Milpitas, CA | Internship | 2026-11-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6ae9043a061d6d7ff3d7f958) |
+| ↳ | AI Robotics Intern- Fall 2026 | Milpitas, CA | Internship | 2026-10-28 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6ae24d0beb7e8f715a60c6c0) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a8397f8b5a0ac0e84a26f12) |
 | **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |
 | **The Aerospace Corporation** | IC 2027 Launch Vehicle Mechanisms Engineer | El Segundo, CA | Entry-level job | 2026-09-28 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6ababeff1acb8fc6f09c14af) |
@@ -345,4 +348,3 @@
 | **Symbotic** | New Grad- Robotics Reliability Engineer | Wilmington, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0cf5e0538d03366dc92fae) |
 | ↳ | New Grad- Robotics Reliability Engineer | USA Wilmington,  MA - HQ, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0ca690963f7a67d95d9eb3) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | San Francisco, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f23b56f154d768fbaa5d26) |

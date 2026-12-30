@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-315 postings from the last 90 days, newest first. Updated 2026-12-29.
+314 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **We Energies** | IT Systems Administrator - Energy Management and Market Solutions | Green Bay, WI | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b341bb28c97ce6de2978347) |
 | **Gellert Global Group** | Sustainability Intern | Madison, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e6bacf95b79b8de63f7d) |
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
@@ -21,7 +22,6 @@
 | **Ball** | Sustainability Engineer Intern | Westminster, CO | Internship | 2026-12-28 5:54 AM | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | **SOCOTEC** | Sustainability and Energy Intern | New York, NY | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ac026138ff3fb9b3bc7b03f) |
 | **Sensience** | Sustainability Intern | Columbus, OH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b0bd862de8d0a95e27d9cda) |
-| **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |
 | **Michaels Energy- an Inc. 5000 Company** | Energy Efficiency Engineer (Virginia) | Glen Allen, VA | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6af4d41a9144106c56a21c5d) |
 | **Burns & McDonnell** | Sustainability Design Intern - Environmental Services, Sustainability (Denver) | Denver, CO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a7076ff64cd1eb478d8) |
 | **Linde** | Sustainability Intern- Sumer 2027 | Danbury, CT 06810 | Internship | 2026-12-24 ~8:14 PM | [Apply](https://jobright.ai/jobs/info/6b2d7539baa602310700cd85) |
@@ -224,7 +224,6 @@
 | **Volvo Group** | Intern: Environment & Sustainability (Spring 2027) | Dublin, Virginia | Internship | 2026-11-09 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6af23093905985ccaa40a691) |
 | **Westinghouse Electric Company** | Summer Intern - Environment & Sustainability | Cranberry Township, PA | Internship | 2026-11-08 ~7:23 AM | [Apply](https://jobright.ai/jobs/info/6a9af733d5ff1f3f1c39caaa) |
 | ↳ | Summer Intern - Environment & Sustainability Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-11-08 ~7:23 AM | [Apply](https://jobright.ai/jobs/info/6a9eb352dacf777321a93108) |
-| **Xanterra Travel Collection** | *Summer 2026 Sustainability Intern - Oasis at Death Valley | Death Valley, CA | Internship | 2026-11-06 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aee2782c7498922fe0c8ef9) |
 | **Massachusetts Municipal Wholesale Electric Company (MMWEC)** | Energy Efficiency Internship | Ludlow, MA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee0a7acaf8e660b87da0a0) |
 | **Arcwood Environmental** | Intern, Sustainability - Indianapolis, IN | Indianapolis, IN | Internship | 2026-11-06 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6aedf886caf8e660b87d8f8f) |
 | **S&C Electric Company** | Environmental and Sustainability Intern | Chicago, IL | Internship | 2026-11-06 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aecca46ab48a7079381e7af) |

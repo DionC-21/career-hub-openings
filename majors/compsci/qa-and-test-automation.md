@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **JBS USA** | 2ND SHIFT COLD SIDE QA | Worthington, MN | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3412eb8a2fac6e2201cc1d) |
 | **Pacific Cheese Co.** | QA Associate - 1st Shift | Reno, NV | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33fbc48a2fac6e2201c53a) |
 | **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
 | **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
@@ -312,7 +313,6 @@
 | **Ferrara** | QA Tech- PM | Forest Park, Illinois | Entry-level job | 2026-10-29 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6ae3668d77c09cb3bd4a5897) |
 | **Siemens** | SW QA Engineer | Wilsonville, OR | Entry-level job | 2026-10-29 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae341c3d7424a2a828de599) |
 | **Outlier** | Remote Content Qa Reviewer | Augusta, GA | Entry-level job | 2026-10-29 ~4:38 AM | [Apply](https://jobright.ai/jobs/info/6ae2f968684c93aab88cbabf) |
-| **JBS USA** | 2ND SHIFT COLD SIDE QA | Worthington, MN | Entry-level job | 2026-10-29 ~4:38 AM | [Apply](https://jobright.ai/jobs/info/6ae284b1829a3bada1605b0b) |
 | **Movement Mortgage** | QA Engineer | Indian Land, SC | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ad7e09267bec1d0d9c7a105) |
 | **S&S Activewear** | QA Auditor | Gaffney, SC | Entry-level job | 2026-10-28 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6ac762fc36c26b1c92cfff7b) |
 | **ITT Inc.** | QA Engineer | Lancaster, PA | Entry-level job | 2026-10-28 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6a5fde14f68dd368023e9452) |

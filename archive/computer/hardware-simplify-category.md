@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-185 postings from 90 to 180 days ago. Many of these have closed.
+185 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -45,6 +45,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Applications Engineer Intern | United States | Internship | 2026-09-21 10:15 AM | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431936000/?ats=successfactors) |
 | **SMS InfoComm** | Failure Analysis Engineer | Santa Clara, CA | Entry-level job | 2026-09-21 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/538651) |
 | **Micron Technology** | Design Engineer Intern - HBM | Richardson, TX | Internship | 2026-09-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111814) |
+| **DCA Design International** | Software Student Placement Intern | Warwick, UK | Internship | 2026-09-18 7:00 PM | [Apply](https://careers.dca-design.com/jobs/6441352-software-student-placement?ats=teamtailor) |
 | **Qualcomm** | Government Technologies Engineering Intern - Qgov | Boulder, CO; San Diego, CA | Internship | 2026-09-18 6:24 PM | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740540) |
 | ↳ | Automotive Engineer Intern | San Diego, CA | Internship | 2026-09-18 6:24 PM | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740553) |
 | **Illinois Tool Works** | Software Engineer Intern | Appleton, WI | Internship | 2026-09-18 6:20 PM | [Apply](https://careers.itw.com/global/en/job/JR10122) |
@@ -180,7 +181,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Muon Space** | Software Engineer - Entry-Level | San Jose, CA | Entry-level job | 2026-08-05 6:07 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007) |
 | **ByteDance** | XR Camera and Machine Vision Engineer New Grad | San Jose, CA | Entry-level job | 2026-08-03 5:16 AM | [Apply](https://jobs.bytedance.com/en/position/7665402536010680629/detail) |
 | **Foxconn Industrial Internet** | Electrical Engineer | Houston, TX | Entry-level job | 2026-08-03 2:11 AM | [Apply](https://foxconnassemblyllc.applytojob.com/apply/2xxaVBwO9b/Electrical-Engineer-HH) |
-| **Zipline** | Failure Analysis Engineer | San Bruno, CA | Entry-level job | 2026-07-27 6:15 PM | [Apply](https://www.zipline.com/open-roles?gh_jid=7817824003) |
 | **Astera Labs** | Performance Engineer | San Jose, CA | Entry-level job | 2026-07-24 6:23 PM | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005) |
 | **SpaceX** | Test Specialist - Hardware in the Loop - Satellites | Woodinville, WA | Entry-level job | 2026-07-23 6:23 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8639553002) |
 | **TAP Engineering** | CNO Analyst / Programmer Level 0 - TAP Engineering | Hanover, MD | Entry-level job | 2026-07-23 2:16 AM | [Apply](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/CNO-Analyst-Programmer-Level-0) |

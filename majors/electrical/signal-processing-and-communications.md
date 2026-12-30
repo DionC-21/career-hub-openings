@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-186 postings from the last 90 days, newest first. Updated 2026-12-29.
+187 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Northwell Health** | Enterprise Communications Engineer - IS Operation Center | Westbury, NY | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34541f29124bfbce9bdce5) |
+| **Tetra Tech** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b344d6b29124bfbce9bdb48) |
 | **InterDigital, Inc.** | Ph.D. Intern, 6G RAN Research | Melville, NY | Research | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b2975218c05d77f41271992) |
 | **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
@@ -117,7 +119,6 @@
 | **Meta** | Wireless Engineering Intern | Sunnyvale, CA | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae1040b05a39c3e2c70f223) |
 | **ThinkTek** | Telecommunications Engineer – Junior | Washington, DC | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b00121846419e65476b2566) |
 | ↳ | Telecommunications Engineer – Junior with Security Clearance | Washington, DC | Entry-level job | 2026-11-18 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6afd8afd59ad78b397578036) |
-| **Tetra Tech** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-11-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6aeb92c9fbe13dfb53df558d) |
 | **Spectrum** | 2027 Summer Intern: Wireless Engineer I | Greenwood Village, CO | Internship | 2026-11-16 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6afba311b2e06df25797648e) |
 | **Hewlett Packard Enterprise** | Wireless Networking Intern | San Jose, CA | Internship | 2026-11-16 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6adad183aa0961bcee9dcaee) |
 | **Salt River Project** | College Intern - Telecom Systems | Tempe, AZ | Internship | 2026-11-16 ~7:06 AM | [Apply](https://jobright.ai/jobs/info/6afac1bc1460f8021289ceab) |

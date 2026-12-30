@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-457 postings from the last 90 days, newest first. Updated 2026-12-29.
+455 postings from the last 90 days, newest first. Updated 2026-12-29.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tractian** | Tractian Robotics Engineering Intern | Atlanta, GA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b342f7fcf95b79b8de65960) |
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Komatsu** | Robotics Intern | Warrendale, Pennsylvania | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e20aa0ce988b34cf7a26) |
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
@@ -55,7 +56,6 @@
 | **Los Alamos National Laboratory** | Robotics & Automation Intern - Undergraduate | Los Alamos, New Mexico | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6ad676d454bbabbab06f85d4) |
 | **INNIO Group** | Maintenance Robotic & Automation Intern | Waukesha, WI | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6b2bf20c3e6a59afa76ca282) |
 | **Contoro Robotics** | Robotics Engineer Intern, Mechanical | Austin, TX | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6b1ae5f5e958dcd03488592c) |
-| ↳ | Robotics Engineer Intern - Test & Validation (Fall 2026) | Austin, TX | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6aaad5f7f6bd9d2d17c19d62) |
 | **Honda** | Mechatronics Test Engineer | Haw River, NC | Entry-level job | 2026-12-23 10:01 AM | [Apply](https://careers.honda.com/us/en/job/13419) |
 | **Neuralink** | Robot Optics Intern | Austin, TX | Internship | 2026-12-23 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a3dc1f9d261407de9801c90) |
 | **Amazon** | Mechatronic Apprentice I | Chesapeake, Virginia | Internship | 2026-12-22 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b2603618adab3bec560d14b) |
@@ -305,7 +305,6 @@
 | **Analog Devices** | Associate Field Robotics Systems Engineer | Wilmington, MA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aebe2b8765815f7d746449e) |
 | **American Honda Motor Company, Inc.** | Equipment Production Robotics Engineer | Marysville, OH | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeb5b81a0b134121d999a0c) |
 | **ASML** | Coop - Mechatronics Engineer (Internship) | Wilton Center, CT | Internship | 2026-11-02 ~10:18 PM | [Apply](https://jobright.ai/jobs/info/6ae932a66c51033758f46f03) |
-| **ABB** | Physical AI Robotics Simulation Intern- Fall 2026 | Milpitas, CA | Internship | 2026-11-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6ae9043a061d6d7ff3d7f958) |
 | **Premier Global Links LLC** | Robotics Simulation Engineer | San Francisco, CA | Entry-level job | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6ae90291777c336eb6d68b21) |
 | **Tesla** | Internship, Actuator Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-11-02 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6ae53b63d45dc30fb7d36070) |
 | **Amazon** | Mechatronic Apprentice, DAL3 RME | Dallas, TX | Internship | 2026-11-01 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6aad7e963d96632d741ae3a5) |
@@ -321,7 +320,6 @@
 | **Enervexa PowerLabs** | Intern, Vehicle Structures & Mechanisms Engineer | California | Internship | 2026-10-29 ~11:01 AM | [Apply](https://jobright.ai/jobs/info/6ae3463777c09cb3bd4a48f5) |
 | **Raydar** | Robotics Hardware Engineer | San Francisco, CA | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae4c70ceab1f9673097c88d) |
 | **Ascendria Consulting** | Remote Vehicle Structures & Mechanisms Engineer Intern | Oakland, CA | Internship | 2026-10-28 ~11:02 PM | [Apply](https://jobright.ai/jobs/info/6ae2920c05a39c3e2c71b582) |
-| **ABB** | AI Robotics Intern- Fall 2026 | Milpitas, CA | Internship | 2026-10-28 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6ae24d0beb7e8f715a60c6c0) |
 | **SKXYWTF** | World Trade Factory - The Future Belongs To You -Robotics Humanoid Research Intern | United States | Research | 2026-10-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6ae2605505a39c3e2c719bb9) |
 | **Skylark Labs** | Part-Time Hands-On Robotics Builder Internship (Paid) | Menlo Park, CA | Internship | 2026-10-28 ~6:08 PM | [Apply](https://jobright.ai/jobs/info/6ae25b936679108488c4a73d) |
 | **FieldAI** | Robotics Research, Embodied AI Intern (Spring & Summer 2027) | Irvine, CA | Research | 2026-10-28 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6acecfdd680c80c8753becac) |
