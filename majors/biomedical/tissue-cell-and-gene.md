@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-12 postings from the last 90 days, newest first. Updated 2026-12-29.
+11 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -17,4 +17,3 @@
 | **PAE** | Building Performance Regenerative Design Internship Summer 2027 - San Francisco, CA | San Francisco, CA | Internship | 2026-11-12 ~8:11 AM | [Apply](https://jobright.ai/jobs/info/6aab39584be87a72913a3df8) |
 | **Mount Sinai Morningside** | Associate Researcher I - Cell Developmental & Regenerative Biology | New York, NY | Research | 2026-10-29 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ad6819167bec1d0d9c6fbac) |
 | **Bristol Myers Squibb** | Cell Therapy Analytical Development Intern | Seattle, WA | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ae0cf721f9d9308370a4082) |
-| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - New York, NY | New York, NY | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aab39584be87a72913a3df8) |

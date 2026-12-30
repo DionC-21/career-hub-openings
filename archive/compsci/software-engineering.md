@@ -799,7 +799,6 @@
 | **Red Arch Solutions** | Junior Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-02 6:42 PM | [Apply](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) |
 | **Staples** | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Internship | 2026-12-02 6:36 PM | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | **Two Sigma** | Software Engineer, Modeling Engineering | New York | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/690e5b98221b890c2780d204) |
-| **JSL Technologies** | Entry Level Software Engineer | Port Hueneme, CA | Entry-level job | 2026-12-02 5:54 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662) |
 | **Podium** | Software Engineer Intern | Lehi, UT | Internship | 2026-12-02 5:47 PM | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
 | **Waséyabek** | Developer I (Software Developer) - Army Logistics | Warren, MI | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b107d85311724ec505f9da4) |
 | **Torentify** | Software Engineer Level 1 - Remote | United States | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b1072ec0e58d1ef57a42e57) |
@@ -3006,3 +3005,4 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Application Developer 1/2/3 (PCNs 114226, 116087) | Anchorage, AK | Entry-level job | 2026-10-26 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6adfb8649e3e874dbfbaf688) |
 | **Anduril Industries** | Early Career Software Engineer, Battlespace Awareness | Broomfield, CO | Entry-level job | 2026-10-26 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6adfabf90a4cc7090f981e5f) |
 | **State of Ohio** | Software Development Specialist 1 (PN 20013716) | Columbus, OH | Entry-level job | 2026-10-26 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6adbbd4a389e06bb41ad3927) |
+| **ICF** | 2027 Summer Intern, Software Developer (Reston, VA) | Reston, VA | Internship | 2026-10-26 ~4:27 PM | [Apply](https://jobright.ai/jobs/info/6adf8369c5c64fa3d9cbc572) |

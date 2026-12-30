@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-162 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+166 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chobani** | Intern - Performance Improvement and Engineering Job Details / Chobani | New Berlin, NY | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdafb04ac55253f5d5e9dd) |
+| **Johnson & Johnson MedTech** | OPEX Co-Op | Añasco, PR | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd82430e027c0f3b3962cd) |
+| **TTX Company** | Continuous Improvement Intern | Jacksonville, FL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd5e538ff3fb9b3bc703b9) |
+| **Catalent** | Continuous Improvement, Specialist | Harmans, MD | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa00d0fa2266b538d22dec8) |
+| **Textron** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb31c8ed473c5c761916) |
 | **Tetra Pak** | Manufacturing Process Improvement Intern | Vancouver, WA | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbefd0d6acfd3dd29fad90) |
 | **BorgWarner** | Continuous Improvement Intern | Arden, NC | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbeb79d6acfd3dd29fabb0) |
 | **Barnes** | Continuous Improvement Intern | Warren, MI | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbc9e492b2612ef0f8ac99) |
@@ -167,4 +172,3 @@
 | **Volvo Group** | Lean Business Developer (Fall 2026) Job Details / Volvo Group | Joliet, IL, US, 60431 | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afaaec2d11a6a466771ec) |
 | **MAHLE** | Operational Excellence (OPEX) Intern Job Details / MAHLE | Murfreesboro, TN, US, 37127 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa963dbab558e29af787) |
 | ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |
-| **Abbott** | Continuous Improvement Engineer, Distribution Center | United States - Indiana - Avon, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d88724d047136e093404f) |

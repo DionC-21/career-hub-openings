@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-140 postings from the last 90 days, newest first. Updated 2026-12-29.
+139 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
+| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
+| ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
 | ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
@@ -16,14 +18,12 @@
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |
-| **Anyware Robotics** | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-26 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c66ec3e6a59afa76cdcac) |
 | **Mitsubishi Electric Research Laboratories** | Multi-modal sensor fusion for predictive maintenance Intern | Cambridge, MA | Internship | 2026-12-26 10:17 AM | [Apply](https://merl.clearcompany.com/careers/jobs/e4fc5513-ad86-50d2-1e59-6d1521319b0f/apply) |
 | **The University of Texas at Austin** | Robotics Systems Engineering Scientist Associate | PICKLE RESEARCH CAMPUS | Entry-level job | 2026-12-26 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b107cbe9889c8801051a837) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Etna, OH | Internship | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b2f8d92a1c613142a3b3208) |
 | **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7b33a1c613142a3b1f0c) |
 | **Evolv Technology** | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Waltham, MA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b2d3d1201d02c0be7f11f1d) |
 | **Evolve Technology** | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Internship | 2026-12-24 10:31 AM | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
-| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-23 ~8:58 PM | [Apply](https://jobright.ai/jobs/info/6b2c66efa09435ffa5772903) |
 | **JOST International** | Mechatronics Engineering Intern MI | Grand Haven, MI | Internship | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b2c098a3e6a59afa76cae32) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Johnston, RI | Internship | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c01fe8933287d37336e4e) |
 | ↳ | Mechatronics & Robotics Apprentice | Fort Wayne, IN | Internship | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b21f931232bf49fe2e76d6a) |
@@ -145,4 +145,3 @@
 | ↳ | Robotics Systems Engineer I, Robotics Delivery and Packaging Innovation (RDPI) - Tech Deployment | Austin, Texas, USA | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/69ffccc274b5407dd46765c2) |
 | **TikTok** | Research Scientist Intern (Compute Platform - Database Acceleration) - 2026 Start (PhD) | San Jose, CA | Research | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a2f9f0c093df201d07ae2d3) |
 | **Ditch Witch** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb20f8ff3fb9b3bc78744) |
-| **Amazon** | Mechatronics Apprentice I, FTW1 - RME - Var | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7c34ac55253f5d5f4ad) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-574 postings from the last 90 days, newest first. Updated 2026-12-29.
+573 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -579,4 +579,3 @@
 | **ECS Group of Companies** | Geotechnical Internship (Level 2) | Carrollton, TX | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6a99c1a9ad752e2ad5501b29) |
 | **Maine Department of Transportation** | Assistant Transportation Engineer - Geotechnical | Augusta, ME | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac00de38ff3fb9b3bc7a63c) |
 | **ECS Group of Companies** | Geotechnical Internship (Level 2) | West Chester, OH | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a74d6bbb17cba5690357cc9) |
-| **Wagman** | Engineer Intern - Geotechnical | York, PA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd3c20064da25272dfc2ec) |

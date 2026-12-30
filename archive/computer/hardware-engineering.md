@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-395 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+398 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,15 @@
 | **Tacit** | RF Hardware Intern (Fall 2026) | San Francisco, CA | Internship | 2026-12-05 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6a727ed6cb96192a3684e4eb) |
 | **WD** | Fall 2026 PhD Intern - Hardware Development Engineering | Fremont, CA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a5946003ac7627fe9ffe819) |
 | **Astranis Space Technologies** | Power Electronics Intern (Fall 2026) | San Francisco, CA | Internship | 2026-10-05 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6a51bfac8d7d3e6cf1cc246e) |
+| **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
+| **Amazon** | Cloud Hardware Development Engineer 1 – Early Career | Austin, TX; Cupertino, CA | Entry-level job | 2026-09-30 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027) |
+| **Lindsay Corporation** | Hardware Engineering Intern | Omaha, Nebraska | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd795d372c01f6cd720af9) |
+| **Heron Power** | Intern, Electronics Design Engineer, Summer 2027 | Scotts Valley, CA | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd2c620e027c0f3b393cd5) |
+| **Emerson Electric** | Hardware Digital Engineer | Austin, TX | Entry-level job | 2026-09-30 6:08 PM | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011627) |
+| **Capgemini** | PCB Design Engineer | Milano, Texas | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf59e4ac55253f5d5ab48) |
+| **Moog Inc.** | Intern, Hardware Design Engineering | Mineral Wells, TX | Internship | 2026-09-30 ~7:47 AM | [Apply](https://jobright.ai/jobs/info/6aa0fc86dbc0e60e37e10117) |
+| **Northrop Grumman** | 2026 Associate/Electronics Engineer - Top Secret - Dulles VA | Dulles, VA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abc5144fbb3359bcc7d1596) |
+| **LifeLens Technologies, Inc.** | Electrical Engineer: Hardware Development | Ivyland, PA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aad871a0ebc8fb2313ea1b4) |
 | **Celestica** | Student Intern, Hardware Design | Austin, TX | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6ab19bb1d2a93d5a97ebbd73) |
 | **Skyworks Solutions, Inc.** | RF Circuit Design Winter/Spring Co-Op (Jan-June '27) | Andover, MA | Internship | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2ba8a9a644f96568ac6b) |
 | **NVIDIA** | Applied Machine Learning Engineer, Circuit Design - New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-09-29 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a51c14ebf63b66c7997c1dd) |
@@ -236,8 +245,8 @@
 | **Tactical Engineering and Analysis, Inc.** | Hardware Engineer | San Diego, CA | Entry-level job | 2026-08-14 | [Apply](https://jobright.ai/jobs/info/6a7f7aa3e2030208f276e792) |
 | **NVIDIA** | Applied Machine Learning Engineer, Circuit Design - New College Grad 2026 | California | Entry-level job | 2026-08-13 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a29afd8495d985b9942537d) |
 | **HRL Laboratories, LLC** | Analog and Power Electronics Hardware Engineer (High Voltage) | Lost Hills, CA | Entry-level job | 2026-08-13 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a0c98bda235d749afa8e61d) |
-| **SpaceX** | Software Engineer, Hardware-in-the-Loop (Starlink) | Redmond, WA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a29a71a1de59e0682a80a86) |
-| ↳ | Software Engineer, Hardware-in-the-Loop (Starlink) | Redmond, WA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a55e3ef72d7085271e6c216) |
+| **SpaceX** | Software Engineer, Hardware-in-the-Loop (Starlink) | Redmond, WA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a55e3ef72d7085271e6c216) |
+| ↳ | Software Engineer, Hardware-in-the-Loop (Starlink) | Redmond, WA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a29a71a1de59e0682a80a86) |
 | **Neros Technologies** | AI-Native Electrical Engineer - PCB Design | Torrance, CA | Entry-level job | 2026-08-12 4:11 PM | [Apply](https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007) |
 | **Business Integra Inc** | PCB Design & Test Engineer | Owego, NY | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7d5978dc3dff2d1c0cb255) |
 | **Hawk-Eye Innovations** | Hardware Operations Engineer – Baseball | Atlanta, GA | Entry-level job | 2026-08-11 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6a7b8059bc05d77f2bddf751) |
@@ -395,9 +404,3 @@
 | **Synopsys Inc** | Hardware Verification Engineer, Entry Level | Sunnyvale, CA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a479739c2d11a6a46672b3a) |
 | **Bio-Techne** | Hardware Engineer Intern | San Jose, CA | Internship | 2026-07-04 6:24 AM | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533) |
 | **NVIDIA** | Applied Machine Learning Engineer, Circuit Design - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/69f28b10ab4ec4779fff99e8) |
-| **X Development** | PhD Residency Intern - Physical ML & Hardware-in-the-Loop - Future of Compute | Mountain View, CA | Internship | 2026-07-02 6:30 PM | [Apply](https://x.company/careers/8616839002?gh_jid=8616839002) |
-| **Persistent Systems, LLC** | Intern - Hardware Engineer (Fall 2026) | New York, NY, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a395e86214ae004c7a1e0f9) |
-| **Northrop Grumman Australia** | 2026 Associate Electronics Engineer/Electronics Engineer | San Diego, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4684813dbab558e29a76d6) |
-| **Nokia** | Hardware Engineering Coop | 520 Almanor Avenue, Sunnyvale, California, 94085-3533, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3d2ca5882f121f56a364a9) |
-| **Amazon** | Hardware Development Engineer, Hardware Development, Amazon LEO | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a466cb2971cd25b06f8e99d) |
-| **Advanced Energy** | PCB Design Engineer I | Eden Prairie, MN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46d04a3dbab558e29a8bff) |

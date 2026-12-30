@@ -1,6 +1,6 @@
 # Entries to check by hand
 
-Written 2026-12-29 by `review.py`. Everything else refreshes by itself.
+Written 2026-12-30 by `review.py`. Everything else refreshes by itself.
 
 ## `learning_seed.json`
 

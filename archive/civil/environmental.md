@@ -2,13 +2,17 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-286 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+289 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Trinnex** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6b181ce5a9b2dca430aef569) |
 | **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ec575229156218a12cf) |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
+| **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
+| **Maul Foster & Alongi, Inc.** | Staff Civil or Environmental Engineer - Kellogg | Kellogg, Idaho | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd56b74ac55253f5d5cde3) |
+| **Fishbeck** | Environmental Engineering/Geology Intern - Summer 2027 | Kalamazoo, MI | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd22ed8ff3fb9b3bc6e7dc) |
+| **SCS Engineers** | Entry-level Civil or Environmental Engineer | Blacksburg, VA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a709a10e2b7476e7b209a70) |
 | **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
 | **Dakota Gasification Company** | STUDENT INTERN - ENVIRONMENTAL ENGINEERING (DGC) | Beulah, ND | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6a9f9b53a7ba386c5d6757cb) |
 | **Merck** | 2027 Future Talent Program - Environmental Compliance Millsboro, DE - Intern | Millsboro, DE | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b5cf6ea002358298046) |
@@ -249,9 +253,9 @@
 | **Roux** | Staff Environmental Engineer I | Islandia, NY DPC - Islandia, NY 11749 US (Primary) | Entry-level job | 2026-07-20 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6a55f035e9b77f668bd5f9cb) |
 | **NJ Department of Environmental Protection** | WLM-2026-25 Environmental Engineer Trainee | Trenton, NJ | Entry-level job | 2026-07-20 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a5e5e6ef3674a0545d288b2) |
 | **Mesabi Metallics** | Environmental Engineer/Scientist Intern | Nashwauk, MN | Internship | 2026-07-20 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a5e48f5050c423c792ee31c) |
-| **Roux** | Staff Environmental Engineer I | New York, NY | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/69db1a61869c7e25d85a5e9b) |
+| **Roux** | Staff Environmental Engineer I | New York City - New York, NY 10018 US (Primary) | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5eb816f29acc1a11749319) |
 | ↳ | Staff Environmental Engineer I | Islandia, NY | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a2f77b343732c05812def85) |
-| ↳ | Staff Environmental Engineer I | New York City - New York, NY 10018 US (Primary) | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5eb816f29acc1a11749319) |
+| ↳ | Staff Environmental Engineer I | New York, NY | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/69db1a61869c7e25d85a5e9b) |
 | **Primerica** | WLM-2026-24 Environmental Engineer Trainee | Trenton, NJ | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ed03327bf767ea68f8c0d) |
 | **PROtect LLC** | Environmental Engineer | Mont Belvieu, TX | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ea879f3674a0545d2a7b6) |
 | ↳ | Environmental Engineer | Whiting, IN | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a5ea871f29acc1a11749071) |
@@ -291,4 +295,3 @@
 | ↳ | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Dakota Department of Environmental Quality** | Environmental Engineer for Solid Waste | Bismarck, ND | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4bb54e971cd25b06f97f61) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
-| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |

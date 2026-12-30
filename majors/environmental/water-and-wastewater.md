@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-879 postings from the last 90 days, newest first. Updated 2026-12-29.
+878 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,11 @@
 | ↳ | Water Resources Engineering Intern | Bozeman, MT | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b17001cbacfefb9f725b4e3) |
 | ↳ | Water/Wastewater Designer/EIT | Glen Allen, VA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6abfcf8d8ff3fb9b3bc78dfb) |
 | ↳ | Water/Wastewater Designer/EIT | Cincinnati, OH | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b101fd99889c880105169c5) |
+| **DC Water** | 813000-358:Summer Intern, Water Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a33315592f2f616f6bfe) |
+| ↳ | 810600-052:Summer Intern, Wastewater Research | Washington, DC | Research | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32e15592f2f616f6bf9) |
+| ↳ | 803000-098:Summer Intern, Wastewater Engineering | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32d29124bfbce9be92d) |
+| ↳ | 813015-085:Summer Intern, Water Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32c7705faf5cbe8eccc) |
+| ↳ | 813000-359:Summer Intern, Water Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32929124bfbce9be927) |
 | **Clark Construction Group** | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Sterling, VA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c4e09c59bb841665fd211) |
 | ↳ | Engineer - Water/Wastewater (Winter 2026/Spring 2027 Graduates) | Louisa, VA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c4e1fc59bb841665fd22d) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240) |
@@ -879,9 +884,3 @@
 | **Garney** | Project Engineer - Water/Wastewater Job Details / Garney Construction | Denver, CO | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe59410e027c0f3b398580) |
 | **HDR** | Water Resources Management Intern (Summer 2027) | Des Moines, IA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ab611f9d85922de20ce445e) |
 | ↳ | Water Resources Intern | Dallas, TX | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bee5ef23570cae245ef2) |
-| **Baxter & Woodman** | Water Resources Engineer I | Crystal Lake, IL | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6aab17658e1bf0f764af86dd) |
-| **Bowman Consulting** | Water / Wastewater Intern - Summer 2027 | Pensacola, FL | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5a3a8ff3fb9b3bc702e5) |
-| **WSP in the U.S.** | Water Resources Engineering Intern- Summer 2027 | Sunrise, FL | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aada5716956574eac8b6edd) |
-| **WSP** | Water Resources Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd1a37064da25272dfb56b) |
-| **Ciorba Group, Inc.** | Water Resources Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef77f6bd9d2d17c1a791) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Water Engineering Internship | Billings, Montana | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6a95a7559fcec5442372e252) |

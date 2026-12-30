@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-39 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+40 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Micron Technology** | Intern - Process Development Engineer, Thin Films | Boise, ID | Internship | 2026-09-30 ~7:47 AM | [Apply](https://jobright.ai/jobs/info/6a8260dee2030208f277e952) |
 | **nLIGHT, Inc.** | Interim Wafer Fab Process Engineer | Vancouver, WA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1a3592b2612ef0f8cda4) |
 | **Micron Technology** | Intern - Wafer Bonding Process Development | Boise, ID | Internship | 2026-09-27 ~7:24 AM | [Apply](https://jobright.ai/jobs/info/6a7df892e2030208f2766c6c) |
 | **Skyworks Solutions, Inc.** | Semiconductor Process Engineering Winter/Spring Co-Op (Jan-June '27) | Thousand Oaks, CA | Internship | 2026-09-23 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6ab4437dd2f5fbd604be2837) |

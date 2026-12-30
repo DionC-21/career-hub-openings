@@ -7,6 +7,12 @@
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Intern (Global Engineering CDN) - 2026 Fall (BS/MS) | San Jose, CA | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6b1fc7edb85f755e2216c036) |
+| **Dow** | Data Engineer / Data Platform Engineer Internship Spring 2027 Semester at the Dow Delivery Center at UIUC (Champaign, IL) | Champaign, IL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd56c00e027c0f3b395192) |
+| **NISC** | Intern - Data Engineer | Lake Saint Louis, MO | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601edef18223c854f179) |
+| ↳ | Intern - Data Engineer | Cedar Rapids, IA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601add171c7285791e6f) |
+| **Summit Utilities** | Data Engineer I | Denver, CO | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd5111064da25272dfcf1b) |
+| **MFS Investment Management** | Spring 2027 Investment Data Engineer Co-op (January - June) | Boston, MA | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd175f0e027c0f3b393573) |
+| **OneImaging** | Associate Data Engineer (Miami Only) | Miami, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abb2283be5f1e9325119c00) |
 | **The Aerospace Corporation** | IC 2027 Data Engineer | El Segundo, CA | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abaf66b1acb8fc6f09c2783) |
 | **Women In Science** | Data Engineer (Specialist) | Baltimore, MD | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc56ab73339662c77238bc) |
 | **Cognizant** | Data Engineer | Plano, TX | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abab899be5f1e9325116fed) |
@@ -341,8 +347,8 @@
 | **Lincoln Financial** | Specialist, Actuarial Data Engineer | Charlotte, NC, US | Entry-level job | 2026-07-23 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a0cd5f04d9320363687c925) |
 | **Samara** | Data Engineer | Redwood City, CA | Entry-level job | 2026-07-23 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a58eb7ec8e3a473cb8a3d38) |
 | **KlariVis** | Junior Data Engineer | United States | Entry-level job | 2026-07-23 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a624446f805ef6ff4231ca1) |
-| **Phenom** | Associate Data Engineer | Ambler, Pennsylvania | Entry-level job | 2026-07-23 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a29abb2d3ec8317fe13fbdb) |
-| ↳ | Associate Data Engineer | Ambler, PA | Entry-level job | 2026-07-23 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a5ee45dd32b0656b39f63ef) |
+| **Phenom** | Associate Data Engineer | Ambler, PA | Entry-level job | 2026-07-23 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a5ee45dd32b0656b39f63ef) |
+| ↳ | Associate Data Engineer | Ambler, Pennsylvania | Entry-level job | 2026-07-23 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a29abb2d3ec8317fe13fbdb) |
 | **TekSynap** | Junior Database Administrator | Maryland | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a51c6cf02522b5b722eb569) |
 | **Red Alpha** | Data Engineer - Multiple Levels (TS/SCI with Poly Required) | Columbia, MD | Entry-level job | 2026-07-22 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6a550e0b268af95237be8e1c) |
 | **Google** | Data Engineer, gUP Engineering | Boulder, CO | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a60b801fc94743cc67aa03f) |
@@ -440,9 +446,3 @@
 | **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |
 | **Travelers** | Engineering Development Program (EDP) - Data Engineering | CT - Hartford of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a4734fe0dd56c76cc2fc44b) |
 | **Technology Resource Experts, LLC** | Database Engineer - L0 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4b4b394f64ba41dcb5c0a8) |
-| **TSMC** | Data Engineer (7747) Job Details / TSMC | San Jose, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4628104f64ba41dcb50dc4) |
-| **Phenom** | Associate Data Engineer | 300 Brookside Ave building 18 suite 200, Ambler, PA 19002, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29abb0d3ec8317fe13fbda) |
-| **Lincoln Financial** | Specialist, Actuarial Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d15c6538d03366dc93e41) |
-| **Intel** | DTCO Data Engineer Intern | Austin, TX | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a473e2b3dbab558e29aa189) |
-| **Booz Allen Hamilton** | Data Engineer | Honolulu, HI, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4526353dbab558e29a0517) |
-| **AssetMark** | Associate Data Engineer | Charlotte, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c2b9971cd25b06f90098) |

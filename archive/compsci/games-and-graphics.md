@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-32 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+33 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pro Integrate** | Game Designer / Gameplay Developer - Remote | New York, NY | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd62638ff3fb9b3bc7057b) |
 | **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
 | **2K** | 2k Games - Engineering Graduate Program - Novato | Novato, CA | Entry-level job | 2026-09-28 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6aa81e6b82e82a31997c3d78) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Software Developer Intern | San Diego, CA | Internship | 2026-09-19 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6a9096e50bd89e205d24b317) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@
 | **Aptiv** | Quality Engineering Intern | Troy, MI | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aa48bee1d92e2d05d11529f) |
 | **Eaton** | Validation Engineer | Youngsville, NC | Entry-level job | 2026-12-28 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6abedce14ac55253f5d633ec) |
 | ↳ | Co-op: Quality | Sherman, TX | Internship | 2026-12-28 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af797c9d0eefb7d11b8e4a7) |
+| **Project Farma (PF)** | Validation Engineers & Leads (cGMP) | Raleigh, NC | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6adccf5746a8cabdc1ff84ab) |
 | **Foster Farms** | EP Evergreen: Quality Assurance Representative (FSQA)--Multiple Openings, Day/Night Shifts | Livingston, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b2dca24c470f06583e49ad0) |
 | **CalPortland** | Reliability Engineer Intern | Rillito, AZ | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b3303c64eb7c84abddb39bc) |
 | **Astrix** | Quality Assurance Specialist | Dayton, OH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b13f46db9c61e97cf3d197c) |
@@ -790,7 +791,6 @@
 | **Ilitch Companies** | Research & Development/Quality Assurance Intern | Detroit, MI | Research | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6af87c5634e2d29dcb7556b0) |
 | **Lennox** | Quality Engineer | Marshalltown, IA | Entry-level job | 2026-12-07 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6b089e2803dd5bd15ba47ca9) |
 | **BMW Group** | Paint Shop Quality Intern Summer 2027 | Spartanburg, SC | Internship | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6b1697a26bbb371406ba958b) |
-| **Project Farma (PF)** | Validation Engineers & Leads (cGMP) | Raleigh, NC | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6adccf5746a8cabdc1ff84ab) |
 | **NYC Department of Health and Mental Hygiene** | Quality Assurance Auditor | Long Island City, NY | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1f7f3d22255db1d5b2880b) |
 | **Echo Electric** | Inventory Control Quality Assurance Job Details / Sonepar | Upper Marlboro, MD | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b186e7f6e492f1d10aa971a) |
 | **City of Austin** | Quality Specialist - Austin Fire Department | Austin, TX | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1869f66e492f1d10aa9271) |

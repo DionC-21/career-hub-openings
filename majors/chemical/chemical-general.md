@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-220 postings from the last 90 days, newest first. Updated 2026-12-29.
+217 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -223,6 +223,3 @@
 | **BWXT** | Engineer 1 -- Facilities Support Engineering (Chemical) | Erwin, Tennessee | Entry-level job | 2026-10-02 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd78ed4ac55253f5d5d9c7) |
 | **CVR Energy, Inc.** | Intern - Chemical, Electrical, Mechanical | Coffeyville, KS | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6a894ac55253f5d604d2) |
 | **Intel** | Bulk Chemical Delivery Engineer | Phoenix, AZ | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a69638ce2571a4e361abf1c) |
-| **Dyno Nobel** | Chemical Engineer Intern (Summer 2027) | Louisiana, MO | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd8f964ac55253f5d5e2eb) |
-| **Boston Materials** | Development Engineer Co-op — Chemical or Mechanical Engineering | Billerica, MA | Internship | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd5110d9621c5b2838b89a) |
-| **Olin** | Chemical Engineer Co-Op - Spring 2027 | Freeport, TX | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a988e8483fc6333576323c1) |

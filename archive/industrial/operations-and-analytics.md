@@ -2,11 +2,18 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-314 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+319 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
+| **Southwest Airline Career Page** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f38) |
+| ↳ | Summer 2027 Digital Testing & Optimization Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb2fd9621c5b2838d8c6) |
+| **AMERICAN SYSTEMS** | Junior Operations Research Analyst | Arlington County, Arlington, VA | Research | 2026-09-30 6:12 PM | [Apply](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false) |
+| **Xcel Energy** | Gas Operations Intern- CO | Denver, CO | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6aa03a9cea127c3794695ab5) |
+| **Midcontinent Independent System Operator (MISO)** | 2027 Spring Co-op - Operations Planning Engineer | Eagan, MN | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa01c3aa2266b538d22e3a1) |
+| **AeroNex Systems** | Launch Fluids & Operations Engineer Intern | Los Angeles, CA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcbd1d8ff3fb9b3bc6d85a) |
+| **Southwest Airlines** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdd3428ff3fb9b3bc72303) |
 | **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
 | ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
 | **TTX Company** | Maintenance Operations Intern - Jacksonville, FL | Jacksonville, FL | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc373692b2612ef0f8dae6) |
@@ -318,5 +325,3 @@
 | **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
 | **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
-| **SpaceX** | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
-| **Penn State University** | Undersea Systems Modeling and Simulation Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206a971cd25b06f8ba91) |

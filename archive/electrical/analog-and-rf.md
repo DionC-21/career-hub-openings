@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-360 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+366 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,13 @@
 | **pSemi, A Murata Company** | Intern, RFIC Design Validation and Characterization - Spring 2026 | Arlington Heights, IL | Internship | 2026-11-10 ~1:16 PM | [Apply](https://jobright.ai/jobs/info/6af343ba7c81de7a524bdaa4) |
 | ↳ | Intern, Analog Design, Technology Platforms - Spring 2026 | San Diego, CA | Internship | 2026-11-03 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6aea09464f991d64376c9796) |
 | ↳ | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2026 | Austin, TX | Internship | 2026-10-14 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6acfaba52cc4e9d17e909b83) |
+| **Skyworks Solutions, Inc.** | Analog/Mixed-Signal Intern | Nashua, NH | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb510064da25272dfee0d) |
+| **Impulse Space** | Antenna Engineering Intern (Spring 2027) | Redondo Beach, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6aab2022f6bd9d2d17c1ba17) |
+| ↳ | RF Engineering Intern (Spring 2027) | Redondo Beach, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6aab20034be87a72913a371c) |
+| **The Aerospace Corporation** | Electromagnetic Effects Engineer | El Segundo, CA | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abd89270e027c0f3b396476) |
+| **Skyworks Solutions, Inc.** | Analog/mixed-signal Design Intern | Nashua, NH | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6629372c01f6cd7204a0) |
+| **Keysight Technologies** | RF IC Designer Intern | Santa Rosa, CA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5696372c01f6cd71fef6) |
+| **Raytheon** | RF Electrical Engineer Intern (Summer 2027)(Onsite) | El Segundo, CA | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6ab32418326574570a004ffc) |
 | **Skyworks Solutions, Inc.** | RF Circuit Design Winter/Spring Co-Op (Jan-June '27) | Andover, MA | Internship | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abc2ba8a9a644f96568ac6b) |
 | **MACOM** | RF Product Modeling Intern | Morrisville, NC | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc1ab77119e56191ceb53e) |
 | ↳ | RF Power Product Engineering Intern | Mesa, AZ | Internship | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe2977119e56191ce9a29) |
@@ -353,7 +360,7 @@
 | **Quaise Energy** | Electromagnetics Engineer | Houston, TX | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a395d73214ae004c7a1e091) |
 | **Falcomm** | Undergraduate RFIC Engineering Intern | Atlanta, Georgia | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/69fa472d81706a5bd2174f47) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 Job Details / HII's Mission Technologies division | Annapolis Junction, MD | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a49025cc2d11a6a46675321) |
-| **RTX** | Radar Systems Engineer I (On-Site) | US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a47186b4f64ba41dcb55e4e) |
+| **RTX** | Radar Systems Engineer I (On-Site) | US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01 of America | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a47186b4f64ba41dcb55e4e) |
 | **Astrion** | Electromagnetics Laboratory Internship | Orlando, FL | Internship | 2026-07-03 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/69f2ccf18feca91f14927fa2) |
 | ↳ | Electromagnetics Laboratory Internship | Cape Canaveral, FL | Internship | 2026-07-03 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a3f153d78237a036d5e67c2) |
 | ↳ | Electromagnetics Laboratory Internship | Kennedy Space Center, Florida | Internship | 2026-07-03 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a3f153d78237a036d5e67c3) |
@@ -365,4 +372,3 @@
 | **NVIDIA** | Signal and Power Integrity Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d8) |
 | **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c47a0d3ec94183f4bc1da) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **MediaTek** | SerDes System & Applications Engineer | San Jose, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f8f75fdb88714bcdfbcc5a) |

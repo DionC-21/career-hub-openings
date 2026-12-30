@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-324 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+329 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -11,6 +11,15 @@ The title of these roles does not name the field, so read the posting before you
 | **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
 | **Varian** | Mechanical Engineering Co-op Fall 2026 | United States | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff49f672b9be36852904f5) |
 | **GE HealthCare** | Engineering Co-op/Intern - Spring 2026 | Florence, SC | Internship | 2026-10-15 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ad174f6a4f99fef8194482d) |
+| **Boston Scientific** | Research and Development Engineering Co-op | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abb0c9f7220f52e62ae95f5) |
+| ↳ | Research and Development Engineering Co-op Job Details / Boston Scientific | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abbb70da9a644f965687a64) |
+| ↳ | Mechanical Design Engineer I | Arden Hills, MN | Entry-level job | 2026-09-30 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a992a808a8b765bc55f1db5) |
+| **CONMED Corporation** | Quality Engineer I | Utica, NY | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0a388500b01124c77a2ea) |
+| **Stryker** | Quality Engineer | Kalamazoo, MI | Entry-level job | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6aa08850500b01124c779a4c) |
+| ↳ | Quality Engineer | Kalamazoo, MI 49002 | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa0961da2266b538d23148a) |
+| **Rose Medical** | Engineering Intern | Grand Rapids, MI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abde5114ac55253f5d5f1c0) |
+| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
+| **Abbott** | Quality Engineer | Pleasanton, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ab6c2bc9d4843569fe4f512) |
 | **Johnson & Johnson Innovative Medicine** | Systems Automation Co-op | Raritan, NJ | Internship | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6abc311dd6acfd3dd29fcb09) |
 | **Illumina** | Mfg/Ops Quality Engineer 1 | San Diego, CA | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6abbf1a9d6acfd3dd29fae50) |
 | **Philips** | Supplier Quality Engineer | Colorado Springs, CO | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a5e605427bf767ea68f64a3) |
@@ -328,7 +337,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **Medtronic** | Quality Engineer I | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cf4d0dd56c76cc2fb00d) |
-| **Johnson & Johnson** | Quality Engineering 1 | Irvine, California of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46690d971cd25b06f8e93a) |

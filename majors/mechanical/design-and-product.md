@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -25,8 +25,11 @@
 | **Orthofix** | Design Engineer | Carlsbad, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a51afd7bf63b66c7997af18) |
 | **HED** | Mechanical Designer - Science and Technology | Royal Oak, MI | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6ab2df4078c69ff506c40f88) |
 | **Booz Allen Hamilton** | Systems Design Engineer, Junior | North Charleston, SC | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b3385098c97ce6de2975a40) |
+| **Instrumental Inc.** | Mechanical Design Engineer | Palo Alto, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b04b9857bec27df08f93c12) |
+| **Harper** | Product Engineer | San Francisco, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34b6b17705faf5cbe8ee4a) |
 | **GlobalFoundries** | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Internship | 2026-12-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) |
 | ↳ | CPU IP Design Engineer New Grad | Santa Clara, CA | Entry-level job | 2026-12-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077) |
+| **Aptar** | Product Development Engineer Co-Op | Mukwonago, WI | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6a768158a26ccc369f83597f) |
 | **General Atomics Aeronautical Systems** | Mechanical Design Engineer | Poway, CA | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b207983e8907145b65b7197) |
 | **Solar Turbines** | Entry Level Controls Design Engineer | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e727253dbcd7bb02c3bb) |
 | **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d433a1c613142a3bc489) |
@@ -123,7 +126,6 @@
 | **Wallace Montgomery** | Design Engineer I | Richmond, Virginia | Entry-level job | 2026-12-24 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b2d330ac470f06583e48204) |
 | **SpaceX** | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae9765532411b3e5a2e1059) |
 | **Rivian** | Early Career - Mechanical Design Engineer, Structures | Irvine, CA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b10910b47161f4e18f5d29f) |
-| **Harper** | Product Engineer | San Francisco, CA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a62ad4df805ef6ff4234207) |
 | **SK hynix memory solutions America Inc.** | ECC Design Engineering Intern | San Jose, CA | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b10c0b754b2ba99e32ccfd2) |
 | **Greenheck Group** | Machine Design Engineering Co-op | Schofield, WI | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b1096f98ada6a6f3d8d9221) |
 | **Nowadays** | Winter Product Engineer Co-op | San Francisco, CA | Internship | 2026-12-23 ~10:06 PM | [Apply](https://jobright.ai/jobs/info/6b2c694ac59bb841665fdb79) |
@@ -378,7 +380,6 @@
 | **Anchor Harvey®** | Design Engineer | Freeport, IL | Entry-level job | 2026-12-15 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b215219f16ddea9fb4bd836) |
 | **L3Harris Technologies** | Intern, Tool Design Engineer | Huntsville, AL | Internship | 2026-12-15 ~11:24 AM | [Apply](https://jobright.ai/jobs/info/6b1fda64cc9b43b09beb2e96) |
 | **Coherent Corp.** | Product Engineer – Optical Fiber Manufacturing (Contract) | East Granby, CT | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae8bde2fb2cd420ace68346) |
-| **Instrumental Inc.** | Mechanical Design Engineer | Palo Alto, CA | Entry-level job | 2026-12-15 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b04b9857bec27df08f93c12) |
 | **Veolia / Water Tech** | Associate Mechanical Design Engineer | Norfolk, VA | Entry-level job | 2026-12-15 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b211f213e9ec7da83108154) |
 | **Veolia** | Associate Mechanical Design Engineer | Norfolk, VA | Entry-level job | 2026-12-15 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b211eed3313803f2057af41) |
 | **Eaton** | Product Development Engineering Co-op - Fall 2027 | Hodges, SC | Internship | 2026-12-15 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6aadbfa0de327d3e210d4418) |
@@ -1505,4 +1506,3 @@
 | **The Malwin Company** | CAD Engineering Internship | Enfield, CT | Internship | 2026-10-18 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6ac1c5154ac55253f5d6adbd) |
 | **Lockheed Martin** | Mechanical Design Engineering Intern | Grand Prairie, TX | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad15cbbe2d41540d4a70652) |
 | ↳ | Mechanical Design Engineering Intern | Orlando, FL | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad48861810010ec72f5e531) |
-| ↳ | Mechanical Design Engineer Asc - E1 | Orlando, FL | Entry-level job | 2026-10-18 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ad4885fc4290cef14131562) |

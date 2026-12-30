@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-424 postings from the last 90 days, newest first. Updated 2026-12-29.
+421 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -427,6 +427,3 @@
 | **Hitachi Vantara** | Quality Assurance (QA) Intern | Norman, OK | Internship | 2026-10-02 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6abf88790e027c0f3b39d487) |
 | **Nivagen Pharmaceuticals, Inc.** | In Process QA Specialist | Sacramento, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abedf6a0e027c0f3b39b86d) |
 | **Zachary Piper Solutions** | QA Specialist I - 174844 | Rockville, MD | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe8f96372c01f6cd724599) |
-| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd4855372c01f6cd71f98f) |
-| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
-| **BRIDOR** | Quality Assurance / Quality Control (QA/QC) Extern | Vineland, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf14d0e027c0f3b3977d8) |

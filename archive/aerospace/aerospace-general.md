@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Burns & McDonnell** | Civil Engineering Intern - Global Facilities, Aerospace & Industrial (Fort Worth) | Fort Worth, TX | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aa09100a2266b538d23127b) |
 | **Judd Wire, Inc.** | Application Engineer - Aerospace | Turners Falls, MA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1b033217d1d13329d1f5) |
 | **Textron** | 2027 Summer Intern - Aerospace Engineering – Fort Worth | Fort Worth, TX | Internship | 2026-09-25 ~4:47 AM | [Apply](https://jobright.ai/jobs/info/6ab6207bc6fe0dec811a44b2) |
 | **Bron Tapes** | Aerospace Project Coordinator (Estimator) | Magnolia, TX | Entry-level job | 2026-09-24 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6ab5a5a74873fd3fd852b4b8) |
@@ -125,4 +126,3 @@
 | **Northrop Grumman** | 2026 Associate Engineer Aeronautical/Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a509cf8f08ee8320766a1af) |
 | **Gulfstream Aerospace** | Completions Trainee Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a37375629c90c607e4e624e) |
 | ↳ | Aftermarket Expediter Assoc Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d25d7b097d2df3a39e) |
-| **Amentum** | Aerospace Intern – COSMOS Contract (Temporary Internship) | US-TX-Houston, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4696f30dd56c76cc2fa1b2) |

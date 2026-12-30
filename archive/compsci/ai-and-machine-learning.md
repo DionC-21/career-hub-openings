@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Research | 2026-12-11 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c78d575a7562d0085d083) |
+| **43North** | Valene Health - Software Engineer I (Full-Stack – Healthcare AI Automation - Web Platform & Backend) | Buffalo, New York | Entry-level job | 2026-12-11 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c748bf37a0e9d31bf78bf) |
+| **TikTok** | AI Product Manager Intern | San Jose, CA | Internship | 2026-12-11 6:26 PM | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
+| **Truveta** | ML PhD Intern - LLMs & Generative AI | United States | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5ad52e69ff207dfbb42d) |
 | **TikTok** | Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start | San Jose, CA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5cd4ca2a1f46a59446be) |
 | **SLAC National Accelerator Laboratory** | Intern - Research in Energy of Computing in AI & Scientific Applications | Menlo Park, CA | Research | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5d195ce7b69084d9d8fb) |
 | **Structure Health** | Data Scientist I - AI/ML | United States | Entry-level job | 2026-12-11 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c63875ce7b69084d9db45) |
@@ -142,7 +146,6 @@
 | **Genentech** | 2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling | South San Francisco, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b46c68a4d453428b01330) |
 | **Excellus BCBS** | College Intern - AI Engineering | Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY | Internship | 2026-12-10 | [Apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
 | **CDPHP** | College Intern - AI Engineering | Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY | Internship | 2026-12-10 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
-| **Brown University Health** | AI Analyst | Providence, RI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a1a68acbb325ef720786d) |
 | **Broadview Federal Credit Union** | AI Context Engineer | Albany, NY | Entry-level job | 2026-12-10 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
 | **Bristol Myers Squibb** | PhD Co-op, Spatial and Multimodal Biomarker AI | Cambridge, MA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b4852e958dcd034889059) |
 | **Brillient Corporation** | Software Engineer/AI Developer | Reston, VA | Entry-level job | 2026-12-10 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/80ef43593980fecedceb9296e2c34af5/jobs/396088) |
@@ -196,8 +199,7 @@
 | **S&P Global** | Associate, AI Solutions & Enablement | Dallas, TX | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afc7c8d755d7cdf65800d4f) |
 | **Amazon** | Software Development Engineer - Gen AI, Amazon Connect | Seattle, WA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6adf97e29a8c91d5c3586fff) |
 | **Meta** | Visiting Researcher, AI Mentorship Program (PhD) | Bellevue, WA | Research | 2026-12-09 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6afb6213484fef921e04b1e2) |
-| **ByteDance** | Software Engineer - AI Agent Infra Graduate (Security Engineering) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-09 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6b1298eecb4e76ecee640645) |
-| ↳ | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-09 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ac26597372c01f6cd72e5a4) |
+| **ByteDance** | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-09 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ac26597372c01f6cd72e5a4) |
 | **TikTok USDS Joint Venture** | Research Scientist Intern (Enterprise AI Agent) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ac48775064da25272e13136) |
 | **General Motors** | 2027 Summer Intern, AI/ML Engineer, Mapping (Masters) | Warren, MI | Internship | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ad1467218608b6f36f82ed3) |
 | ↳ | 2027 Summer Intern, AI/ML Engineer, Mapping (PhD) | Warren, MI | Internship | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ac51ec20e027c0f3b3acee9) |
@@ -1471,8 +1473,8 @@
 | **TikTok** | Machine Learning Engineer Graduate (Global E-commerce Recommendation/Search) - 2026 Start (PhD) | San Jose, CA | Entry-level job | 2026-11-12 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6a69ba7019d76667a2abbfa9) |
 | ↳ | Software Engineer Project Intern (Content AI Infrastructure) - 2026 Start (BS/MS) | San Jose, CA | Internship | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a3d04fe4d047136e093200a) |
 | ↳ | Machine Learning Engineer Intern (TikTok-Data-Search-Search Quality) - 2026 Start (PhD) | San Jose, CA | Internship | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a694a3eceb2691dfb208605) |
-| ↳ | Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD) | San Jose, CA | Research | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a312ec50ff23769fdb1c5ee) |
 | ↳ | Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD) | San Jose, CA | Research | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a51030078e364789ca57f82) |
+| ↳ | Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD) | San Jose, CA | Research | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6a312ec50ff23769fdb1c5ee) |
 | **ByteDance** | Machine Learning Engineer Intern (E-commerce Governance Algorithms) - 2026 Start (PhD) | Seattle, WA | Internship | 2026-11-12 ~7:04 AM | [Apply](https://jobright.ai/jobs/info/6addc0c35dc7953215a39d62) |
 | **TikTok** | Machine Learning Engineer Graduate (TikTok Trust and Safety-CV/NLP/Multimodal LLM) - 2026 Start (PhD) | Seattle, WA | Entry-level job | 2026-11-12 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6a2f9bd5afabbe533fb87b14) |
 | ↳ | Machine Learning Engineer Graduate (Data-Global E-Commerce-Search) - 2027 Start (PhD) | Seattle, WA | Entry-level job | 2026-11-12 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6a701a0bcd3bac13d3709849) |
@@ -3004,5 +3006,3 @@
 | **AMD** | Spring/Summer 2027 PhD AI Agentic/ML System Co-op | San Jose, CA | Internship | 2026-10-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ac3dedf4ac55253f5d6f8fb) |
 | **Dentite** | AI/Software Engineer | Buffalo, NY | Entry-level job | 2026-10-05 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a52dc68e726ec56126a4cb3) |
 | **New York Life** | 2027 Technology, Data, AI & Ventures Summer Internship Program - Data Engineer Intern | New York, NY | Internship | 2026-10-05 ~1:06 PM | [Apply](https://jobright.ai/jobs/info/6a6cd2ccacb0a61f9dbc744e) |
-| **Allianz** | Student Intern - AI Expert | New York, NY | Internship | 2026-10-05 ~1:06 PM | [Apply](https://jobright.ai/jobs/info/6ac3af59064da25272e0ec14) |
-| **Guardian Life** | 2027 Guardian Summer Intern, Digital & Technology – AI & Machine Learning | New York, NY | Internship | 2026-10-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6aa7c13b82e82a31997c27af) |

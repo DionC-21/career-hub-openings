@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-72 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+73 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Base Power Company** | Hardware Reliability & Test Engineering Intern | Austin, TX | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd98b6d9621c5b2838d28c) |
+| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
 | **IBM** | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, AR | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc29b292b2612ef0f8d715) |
 | **Wipro** | System Validation Engineer | Santa Clara, CA | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abccbca0e027c0f3b3929f7) |
 | **Ognibene Hidrostática Ltda** | System Testing Engineer | WV | Entry-level job | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abce70a064da25272dfacca) |
@@ -77,4 +79,3 @@
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Seattle, WA | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a2905fe883c0d3be6545636) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westborough, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f4ebf83d714428981e7f9) |
 | ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |
-| **Credo** | Hardware Validation Engineer | San Jose Office,United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2204f1902d19201c7bbb7f) |

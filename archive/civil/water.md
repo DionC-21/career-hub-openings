@@ -7,6 +7,12 @@
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Jacobs** | Water Engineering Intern - Fall 2026 | El Paso, TX | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6ab7946981e327c4bf2036b1) |
+| **Baxter & Woodman** | Water Resources Engineer I | Crystal Lake, IL | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6aab17658e1bf0f764af86dd) |
+| **Bowman Consulting** | Water / Wastewater Intern - Summer 2027 | Pensacola, FL | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5a3a8ff3fb9b3bc702e5) |
+| **WSP in the U.S.** | Water Resources Engineering Intern- Summer 2027 | Sunrise, FL | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aada5716956574eac8b6edd) |
+| **WSP** | Water Resources Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd1a37064da25272dfb56b) |
+| **Ciorba Group, Inc.** | Water Resources Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef77f6bd9d2d17c1a791) |
+| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Water Engineering Internship | Billings, Montana | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6a95a7559fcec5442372e252) |
 | **JMT** | Water/Wastewater Design Engineer | Denver Metropolitan Area | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc637973339662c7723c1a) |
 | **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
 | **Franz Witte Landscape Contracting** | Engineering Intern - Civil Water Resources | Kirkland, WA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc2e2ca9a644f96568ad34) |
@@ -495,9 +501,3 @@
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
 | **Mission Technologies, a division of HII** | Water Treatment Technician (Laboratory Technician 1) - 28684 | Greater Jackson, MI Area | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0fa19a83d7144289821d44) |
 | **Jacobs** | Entry Level CAD Technician - Water/Wastewater | Milwaukee, WI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69efe838fbe0994a40eb96ac) |
-| ↳ | Entry Level CAD Technician - Water/Wastewater | Madison, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69effc5016b2612c2a12d083) |
-| ↳ | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
-| **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
-| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
-| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |
-| **Apex Companies** | Landscape Technician (Stormwater) | West Des Moines, IA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69efad90e624fe645d532aa1) |

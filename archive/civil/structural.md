@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,219 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,210 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -228,6 +228,9 @@
 | **HDR** | Freight Rail Bridge Intern (Summer 2027) | Omaha, NE | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1866c500b01124c77d0e8) |
 | **RTX** | Structural Engineering Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef316d9621c5b28392626) |
 | **AECOM** | Entry-Level Structural Engineer - Bridge Design - Hiring Event with AECOM - New York City | Buffalo, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9a2dee8a8b765bc55f7c2b) |
+| **WSP in the U.S.** | Structural Engineering Intern - Summer 2026 | Boston, MA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afddb05758942b6422b4b91) |
+| **Kiewit** | Structural Engineer Intern - Kiewit Infrastructure Engineers (Fall 2026) | Lone Tree, CO | Internship | 2026-12-09 ~9:56 PM | [Apply](https://jobright.ai/jobs/info/6b19fe0f685272d144c2671c) |
+| **WSP** | Structural Engineering Intern - Summer 2026 | Boston, MA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aeb53dba0b134121d9994f2) |
 | **RoboNexis** | Civil Structural Engineer | Florida | Entry-level job | 2026-09-30 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abd2a1d372c01f6cd71e97e) |
 | **Structural Enginuity, Inc** | Structural Engineer | Naperville, IL | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abdb042064da25272dfed73) |
 | **HDR** | Structural Engineering Intern (Part Time) | Providence, RI | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6aa50bb4930bff471a29cc86) |
@@ -250,9 +253,6 @@
 | ↳ | Bridge EIT | Folsom, CA | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6abce11bd9621c5b2838962a) |
 | **State of Illinois** | CIVIL ENGINEER TRAINEE - BUREAU OF BRIDGES & STRUCTURES | Springfield, IL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe1d79064da25272dffcb1) |
 | **HGA** | Structural Co-Op | Milwaukee, WI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abddafa064da25272dff3f6) |
-| **WSP in the U.S.** | Structural Engineering Intern - Summer 2026 | Boston, MA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afddb05758942b6422b4b91) |
-| **Kiewit** | Structural Engineer Intern - Kiewit Infrastructure Engineers (Fall 2026) | Lone Tree, CO | Internship | 2026-12-09 ~9:56 PM | [Apply](https://jobright.ai/jobs/info/6b19fe0f685272d144c2671c) |
-| **WSP** | Structural Engineering Intern - Summer 2026 | Boston, MA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aeb53dba0b134121d9994f2) |
 | **The Aerospace Corporation** | 2027 Structural Mechanics Undergraduate Intern | El Segundo, CA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc310c3217d1d13329dc5f) |
 | **Shive-Hattery** | Internship - Structural | Bettendorf, IA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abbf263b23c6fb2b81a4005) |
 | **Collins Engineers, Inc.** | Entry-Level Bridge Inspection Engineer (51293) | Canton, Massachusetts | Entry-level job | 2026-09-29 ~10:43 PM | [Apply](https://jobright.ai/jobs/info/6abc5c56187b1378d873dbbd) |
@@ -594,8 +594,8 @@
 | ↳ | Project Engineer - Structural Job Details / marinesolu | Salt Lake City, UT | Entry-level job | 2026-09-06 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a8688b725fc4e7ae3da9a7f) |
 | **WSP in the U.S.** | Early Professional Structural Engineer-West Region | 71 Stevenson Street, San Francisco, CA, 94104, US | Entry-level job | 2026-09-06 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6a2996ae1de59e0682a8023a) |
 | **Michael Baker International** | Assistant Team Leader - Bridge Inspection | Rocky Hill, CT | Entry-level job | 2026-09-05 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a769c7fb17cba569035eabe) |
-| **Simpson Gumpertz & Heger (SGH)** | Structural Engineer, Advanced Analysis | Newport Beach, California | Entry-level job | 2026-09-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a52b08be726ec56126a41d0) |
-| ↳ | Structural Engineer, Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a513b8978e364789ca59f95) |
+| **Simpson Gumpertz & Heger (SGH)** | Structural Engineer, Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a513b8978e364789ca59f95) |
+| ↳ | Structural Engineer, Advanced Analysis | Newport Beach, California | Entry-level job | 2026-09-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6a52b08be726ec56126a41d0) |
 | **Garver** | Structural Engineering Intern | Greenville, SC | Internship | 2026-09-05 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6a63b33c8d53603449603c20) |
 | **US Army Corps of Engineers** | Civil Engineer (Structural). | St. Louis, MO | Entry-level job | 2026-09-05 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a9bff14c1d6f91bc3883b23) |
 | **GigFinder.ai** | Entry-Level Structural Engineer / Intern | Indiana | Internship | 2026-09-05 | [Apply](https://jobright.ai/jobs/info/6a9cf03cdacf777321a8f03c) |
@@ -767,9 +767,9 @@
 | **Barr Engineering Co.** | Structural Engineer – Entry Level (Hybrid) | Salt Lake City, UT | Entry-level job | 2026-08-24 | [Apply](https://jobright.ai/jobs/info/6a2c5e97fc0644749054997c) |
 | ↳ | Structural Engineer – Entry Level (Hybrid) | Salt Lake City, UT of America | Entry-level job | 2026-08-23 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a510facae4052672fe967e9) |
 | **Simpson Gumpertz & Heger (SGH)** | Internship, Structural Engineering (Fall 2026) | Oakland, CA | Internship | 2026-08-23 ~12:00 PM | [Apply](https://jobright.ai/jobs/info/69e003ee14bf245fc7a6f714) |
-| ↳ | Structural Engineer, Advanced Analysis | Atlanta, Georgia | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/69fa0147a3d34b4f76f636ea) |
-| ↳ | Structural Engineer, Advanced Analysis | Waltham, Massachusetts | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a45e2d2076271587529e397) |
 | ↳ | Engineer in Training (Entry-level), Structural Engineering | Waltham, Massachusetts | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a06fdf89f57175bd581ccb0) |
+| ↳ | Structural Engineer, Advanced Analysis | Waltham, Massachusetts | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a45e2d2076271587529e397) |
+| ↳ | Structural Engineer, Advanced Analysis | Atlanta, Georgia | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/69fa0147a3d34b4f76f636ea) |
 | ↳ | Engineer in Training (Entry Level), Structural Engineering, D.C | Waltham, MA | Entry-level job | 2026-08-23 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6a761f51a26ccc369f833d3d) |
 | ↳ | Internship, Structural Engineering (Fall 2026) | Oakland, California | Internship | 2026-08-23 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/6a50de152b161c524166288f) |
 | **BRPH** | Structural Engineer | Lynnwood, Washington | Entry-level job | 2026-08-23 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a51291aae4052672fe97807) |
@@ -845,8 +845,8 @@
 | **Thornton Tomasetti** | Structural Engineer Co-op | New York, NY | Internship | 2026-08-15 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/69f2cf86ecbc8c2f7320dc70) |
 | **Zachry Group** | Engineer I Civil/Structural | 1411 Opus Pl, Downers Grove, IL, 60515, US | Entry-level job | 2026-08-15 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6a297e66495d985b99423bfe) |
 | **WSP in the U.S.** | Associate Bridge Inspection, Structural Engineer | Providence, RI | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69d6c735366bb95ba554fe17) |
-| **Simpson Gumpertz & Heger (SGH)** | Structural Engineer, Advanced Analysis | Newport Beach, CA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69efe6f5e624fe645d5340d4) |
-| ↳ | Structural Engineer, Water Infrastructure | Waltham, MA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69d5307acdb525785fbced68) |
+| **Simpson Gumpertz & Heger (SGH)** | Structural Engineer, Water Infrastructure | Waltham, MA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69d5307acdb525785fbced68) |
+| ↳ | Structural Engineer, Advanced Analysis | Newport Beach, CA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69efe6f5e624fe645d5340d4) |
 | **RTX** | Mechanical Engineer I – Structural Analysis | Marlborough, MA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a8218f1e2030208f277d38a) |
 | **Louisiana Department Of Transportation and Development** | Bridge Inspector 1-4 | Bossier City, LA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a7ce2e7dc3dff2d1c0c9b14) |
 | **New York State Office of Mental Health** | Assistant Engineer (Civil/Structural) (NY HELPS) | New York, NY | Entry-level job | 2026-08-14 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a7f65c9e2030208f276dc09) |
@@ -913,9 +913,9 @@
 | **RRC Companies** | Structural Engineer I | Maple Grove, Minnesota - RRC Power and Energy - Maple Grove, MN 55369 | Entry-level job | 2026-08-06 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6a3c41eb982bb239f812f121) |
 | **MasTec Advanced Technologies** | Project Field Engineer (Structural & Architectural) | Edgerton, Kansas | Entry-level job | 2026-08-06 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6a738b791ce9647cdbca8cb9) |
 | **MasTec** | Project Field Engineer (Structural & Architectural) | Edgerton, Kansas | Entry-level job | 2026-08-06 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6a73884e6a034212ea0281f6) |
-| **KPFF Consulting Engineers** | Entry Level - Structural Designer | Irvine, CA, USA | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a46ef6e3dbab558e29a94cf) |
-| ↳ | Entry Level - Structural Designer | Los Angeles, CA, USA | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a5963dd4da96a42cfd910d5) |
+| **KPFF Consulting Engineers** | Entry Level - Structural Designer | Los Angeles, CA, USA | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a5963dd4da96a42cfd910d5) |
 | ↳ | Structural Designer - 1-4 Years | Irvine, CA, USA | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a59808b3ac7627fe9fffb25) |
+| ↳ | Entry Level - Structural Designer | Irvine, CA, USA | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a46ef6e3dbab558e29a94cf) |
 | **Daifuku** | 3rd Shift Structural Fabricator | Hobart, Indiana | Entry-level job | 2026-08-06 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a60cdbdc752926c226822f6) |
 | **Hanford Tank Waste Operations & Closure (H2C)** | Structural Engineer (Mid-Career) | Richland, WA | Entry-level job | 2026-08-06 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a74b3ebbb6ca93ae560b5a4) |
 | **WSP in the U.S.** | Early Professional, Structural Engineering | 1 Penn Plaza, New York, NY, 10119, US | Entry-level job | 2026-08-06 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a5244658ef95364ead8d9b0) |
@@ -1216,12 +1216,3 @@
 | **HII** | STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS Job Details / Huntington Ingalls | Newport News, Virginia | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b183c2d11a6a46672dea) |
 | **WSP in the U.S.** | Associate Bridge Inspection, Structural Engineer | Worcester, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d6c68448f0c8161d2fb079) |
 | **Skanska** | VDC Technician (Bridge Design) | Carteret, NJ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e13ef80bf0430c7628fa0) |
-| ↳ | Engineer (Bridge Design) | Carteret, NJ, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0dce5480bf0430c762648e) |
-| **Sargent & Lundy** | Structural Engineer 1 (Entry-Level) - Grid | Elkridge, MD, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a350d58f6b55d12c791e991) |
-| **STV** | Structural Designer | Boston, Massachusetts, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4682f48204a812e98c8ae9) |
-| **Jacobs** | Entry Level Structural Engineer | Morristown, NJ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299cc30c4972328e7e4a24) |
-| ↳ | Entry Level Structural Engineer | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b6aa0c4972328e7e553f) |
-| ↳ | Entry Level Structural Engineer | Boston, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299fd0d3ec8317fe13f654) |
-| **Hanson Professional Services Inc.** | Structural Engineer (EIT) | Chicago Downtown of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4d6c21d27b2c4dda9b7a0c) |
-| **Daifuku** | 2nd Shift Structural Fabricator | Hobart, IN, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465b1a4f64ba41dcb52281) |
-| **Benesch** | Structural Engineering Co-op 2026 | Boston, MA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a1f56e1c5277c00c6485653) |

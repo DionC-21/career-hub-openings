@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-187 postings from the last 90 days, newest first. Updated 2026-12-29.
+183 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | **Tetra Tech** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b344d6b29124bfbce9bdb48) |
 | **InterDigital, Inc.** | Ph.D. Intern, 6G RAN Research | Melville, NY | Research | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b2975218c05d77f41271992) |
 | **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
+| **NASA Jet Propulsion Laboratory** | Telecommunications Engineer I | Pasadena, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b24bf1b79cb96bfd8bf47fe) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |
 | **Babcock International Group** | Electronic and Communication Engineering Apprentice | Bristol, UK | Internship | 2026-12-26 5:20 AM | [Apply](https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors) |
@@ -29,7 +30,6 @@
 | **Michael Baker International** | Telecom Designer (Buildings Engineering) | United States | Entry-level job | 2026-12-18 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6af36fe2769e9374033c6590) |
 | **WD** | Summer 2027 Intern - Signal Processing Engineer | Rochester, MN | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b257aea8c05d77f412654c4) |
 | **RailWorks Corporation** | Jr Communications Systems Engineer | New York, NY | Entry-level job | 2026-12-18 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ac4027fd9621c5b2839f0d2) |
-| **NASA Jet Propulsion Laboratory** | Telecommunications Engineer I | Pasadena, CA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b24bf1b79cb96bfd8bf47fe) |
 | **Bose Corporation** | DSP/ML Research Engineer Intern / Summer 2027 | Framingham, MA | Research | 2026-12-17 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6aebb369fbe13dfb53df6910) |
 | **Meta** | Research Scientist Intern, Wireless Research (PhD) | Sunnyvale, CA | Research | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6acffcac78d51ae69ce0939c) |
 | **M.C. Dean, Inc.** | Telecommunications Engineer 1 2026 - 2027 - New College Grad (Tysons, VA) | Tysons, VA | Entry-level job | 2026-12-17 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b23d15979cb96bfd8bee535) |
@@ -189,7 +189,3 @@
 | **California Correctional Health Care Services** | ASSOCIATE TELECOMMUNICATIONS ENGINEER | Sacramento County | Entry-level job | 2026-10-05 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac42814372c01f6cd7344b8) |
 | **Keysight Technologies** | ASIC Digital / DSP Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec8e58ff3fb9b3bc75e89) |
 | ↳ | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 6:13 PM | [Apply](https://jobs.keysight.com/jobs/54744?icims=1) |
-| **American Electric Power** | Telecommunication Wireless & Infrastructure Engineering | Tulsa, OK | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ab44bd3ef911c35dffa47ce) |
-| **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
-| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
-| ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |

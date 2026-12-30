@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-564 postings from the last 90 days, newest first. Updated 2026-12-29.
+559 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -565,8 +565,3 @@
 | ↳ | Geologist Intern (Summer 2027!) | Denver, CO | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e440868f82b40367397ac) |
 | ↳ | Geologist Intern (Summer 2027!) | New York City, NY | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e447468f82b40367397f8) |
 | **AECOM** | Environmental Science Interns - Hiring Event with AECOM – Boston, MA | Boston, MA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd82038ff3fb9b3bc711fa) |
-| ↳ | Environmental Science Interns - Hiring Event with AECOM - New York City | New York, NY | Internship | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abb34af3db4ca81fc7c7239) |
-| **APTIM** | Environmental Scientist | Yakima, WA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abb39da1acb8fc6f09c42eb) |
-| ↳ | Environmental Scientist | Lenexa, KS | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a7cbe8f77d5f033c4b90602) |
-| **Trileaf Corporation** | Environmental Project Scientist | Orlando, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3a8b372c01f6cd71f07c) |
-| ↳ | Environmental Project Scientist | Maitland, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3685372c01f6cd71eedd) |

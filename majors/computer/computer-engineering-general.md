@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-71 postings from the last 90 days, newest first. Updated 2026-12-29.
+69 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
 | **TSC** | Computer Engineer Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
+| ↳ | Computer Engineering Spring Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34673929124bfbce9bdfe5) |
 | **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
 | **Yazaki North America** | Intern, Electrical or Computer Engineer, Ford Business Unit | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182b3b4fc075c775caf2) |
 | ↳ | Intern, Electrical or Computer Engineer, Test System Development | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182ac5b0bc48262413c9) |
@@ -74,6 +75,3 @@
 | ↳ | Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Summer 2027 - Returning Students | Dayton, OH | Internship | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf421002e496d4beefb81) |
 | ↳ | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Fall 2027 - Returning Students | Dayton, OH | Internship | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf426002e496d4beefb83) |
 | **Astera Labs** | Platform Solutions Engineer - Computer Engineering | Cary, NC | Entry-level job | 2026-10-06 2:17 AM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731637005) |
-| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
-| ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
-| **Pentair** | Engineering Leadership Development Program - Computer Science / Computer Engineering | Golden Valley, MN | Entry-level job | 2026-09-30 ~6:40 AM | [Apply](https://jobright.ai/jobs/info/6aa07a625b2d5633ef3bef14) |

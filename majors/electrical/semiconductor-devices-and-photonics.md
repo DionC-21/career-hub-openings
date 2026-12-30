@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-288 postings from the last 90 days, newest first. Updated 2026-12-29.
+287 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -293,4 +293,3 @@
 | **VIAVI Solutions** | Electrical & Optical Engineering Intern | Indianapolis, IN | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa9804509ae03adcacdd956) |
 | **Northrop Grumman** | 2027 Intern Optical Engineer - Redondo Beach CA | Redondo Beach, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abef8a0064da25272e03e11) |
 | **AMD** | Spring/Summer 2027 Masters Photonics Design Engineering Co-Op | San Jose, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac046ec372c01f6cd72b73a) |
-| **Raytheon** | Semiconductor Foundry Engineer I - Onsite | Andover, MA | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6ab323ec326574570a004ff7) |

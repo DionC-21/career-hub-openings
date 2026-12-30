@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-81 postings from the last 90 days, newest first. Updated 2026-12-29.
+79 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -85,5 +85,3 @@
 | **Maul Foster & Alongi, Inc.** | Early Career Air Quality Specialist | Portland, OR | Entry-level job | 2026-10-04 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac2b4104ac55253f5d6d0a9) |
 | **Landau Associates** | Early Career Air Quality Specialist | Baton Rouge, LA | Entry-level job | 2026-10-02 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6ac04403064da25272e0891e) |
 | **University of Arizona** | Climate Change Adaptation Graduate Student Specialist | Tucson, AZ | Entry-level job | 2026-10-02 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abffc70d9621c5b28395ae2) |
-| **Wildlife Conservation Society** | Emerging Leaders in Climate Solutions Internship | New York, NY | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd63c84ac55253f5d5d2a0) |
-| **New York State Office of Mental Health** | Air Pollution Meteorologist 1 / Trainee 1 / 2 - NY HELPS | Albany, NY | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd2411372c01f6cd71e66a) |

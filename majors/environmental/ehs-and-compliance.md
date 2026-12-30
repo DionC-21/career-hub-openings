@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,023 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,013 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,8 @@
 | ↳ | EHS Specialist | Salt Lake City, UT | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b328a02253dbcd7bb02843e) |
 | ↳ | EHS Specialist, ORD4 WHS | Monee, IL | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b3289cf241a73c892d49c1d) |
 | ↳ | EHS Specialist | Lexington, KY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b32fa302b2cc6cccfe7f204) |
+| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
+| **Amazon** | EHS Specialist | Rancho Cordova, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3483cc29124bfbce9be3b7) |
 | **Silver King Beverage Co** | Document Control / Environmental Health & Safety (EHS) Intern | Salt Lake City, UT | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32d4a02b2cc6cccfe7e7c1) |
 | **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |
 | **TerraForm Power** | Intern, Environmental Affairs | New York, NY | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6b328478241a73c892d48519) |
@@ -71,7 +73,6 @@
 | ↳ | EHS Specialist | Commerce City, Colorado | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b29bf588c05d77f412743f4) |
 | ↳ | EHS Specialist | Fremont, CA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6afc98f3d39be3a9f0be58a2) |
 | ↳ | EHS Specialist | Pooler, GA | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b105f0a9889c88010519757) |
-| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
 | **Hanford Tank Waste Operations & Closure (H2C)** | Environmental Specialist | Richland, WA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b219bc91622c669628fc776) |
 | **Koch Engineered Solutions** | Phillips Medisize Environmental Health & Safety Intern Summer 2027 | Eau Claire, WI | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a96030f3843db0159908ebc) |
 | **Diversified Energy Company** | 2027 Summer Intern- Environmental, Health, and Safety | Houston, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ad2db1cf04335fc70ed7e2d) |
@@ -1018,14 +1019,3 @@
 | **Savannah River Mission Completion** | Associate Industrial Hygienist or Industrial Hygienist | Aiken, SC | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe83b58ff3fb9b3bc742b0) |
 | **Amazon** | EHS Specialist | Levittown, PA | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a87969625fc4e7ae3daddc0) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Health Specialist 1, 2 or 3 | Hartwell, GA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2f42a1508734c1530cd2e) |
-| **Forensic Analytical Consulting Services, Inc.** | Environmental Health Specialist | Long Beach, CA | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abdad4e372c01f6cd721a86) |
-| **Amazon** | EHS Specialist | Plainfield, CT | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a5956bb3ac7627fe9ffec54) |
-| **Momentive** | Summer 2027 Intern-EHS Intern | Pearl River, NY | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6aa41654422289703bd65086) |
-| **RENK America** | Intern - Environmental, Health & Safety | Muskegon, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd36008ff3fb9b3bc6efa2) |
-| **Amazon** | EHS Specialist | Republic, MO | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1bcf90ffb3d4fea6b6bf5) |
-| **North Carolina Department of Agriculture and Consumer Services** | Environmental Health Specialist I | Highlands Ranch, CO | Entry-level job | 2026-09-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6abd00ee4ac55253f5d5ac21) |
-| **Maryland Department of Health** | ENVIRONMENTAL HEALTH SPECIALIST TRAINEE - #26-002428-0003 | Talbot County, Maryland | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf644064da25272dff7a6) |
-| **Hypertherm Associates** | Intern or Co-Op - Product Environmental Compliance | Hanover, NH | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd8e0fd9621c5b2838ceb3) |
-| **Forensic Analytical Consulting Services, Inc.** | Environmental Health Specialist | Bakersfield, CA 93309 | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa487e51d92e2d05d11519e) |
-| ↳ | Environmental Health Specialist | Citrus Heights, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aada38c3dbb1f8967ceebce) |
-| **CITGO** | LC HSE Intern - Environmental | Lake Charles, Louisiana | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aa18f68500b01124c77d5b5) |

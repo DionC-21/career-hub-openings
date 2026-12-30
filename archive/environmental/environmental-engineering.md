@@ -2,13 +2,18 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-305 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+308 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Kiewit** | Environmental Intern- KPC- Fall 2026 | Homer City, PA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b05fb5671c8f4e3660ea7ef) |
 | **Simon** | SIMON / Environmental Intern Summer 2025-Corporate 1 | Cheyenne, WY | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7ed8242ae65e2c8f3a4ae) |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
+| **HF Sinclair** | Intern Environmental Job Details / HF Sinclair | Petrolia, Pennsylvania | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb229064da25272dfedd6) |
+| **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
+| **Novonesis** | Process Engineer - Environmental Operations | Franklinton, NC | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5b710e027c0f3b39537f) |
+| **Fishbeck** | Environmental Engineering/Geology Intern - Summer 2027 | Kalamazoo, MI | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd22ed8ff3fb9b3bc6e7dc) |
+| **SCS Engineers** | Entry-level Civil or Environmental Engineer | Blacksburg, VA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a709a10e2b7476e7b209a70) |
 | **Civil & Environmental Consultants, Inc.** | Environmental Intern - Summer 2027 | Mayfield Heights, OH | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6ab1e9cb191d8c340dbdd325) |
 | **SLAC National Accelerator Laboratory** | Intern - Environmental Geochemistry Research | Menlo Park, CA | Research | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc2297a9a644f96568a70d) |
 | **Fishbeck** | Environmental Engineering Intern - Summer 2027 | Grand Rapids, MI | Internship | 2026-09-29 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6abc094cd6acfd3dd29fbb36) |
@@ -309,5 +314,3 @@
 | **CDM Smith** | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
 | **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |
-| **Raytheon** | Environmental Test Engineer I | Tucson, AZ | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462de04f64ba41dcb512fd) |
-| **Arcadis** | Mechanical or Environmental Engineer | 1:290 Broadhollow Rd, Suite 307E, Melville, NY, 11747, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29b1fa495d985b99425467) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-792 postings from the last 90 days, newest first. Updated 2026-12-29.
+789 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -21,13 +21,14 @@
 | **Ghost Robotics** | ENGINEER, EMBEDDED SYSTEMS (ELECTRONICS) | Philadelphia, PA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b329fdd76ff64cd1eb50f3a) |
 | **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61) |
 | **BAE Systems** | Engineering Leadership Development Program - Embedded Software | Sterling Heights, MI | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338fec8c97ce6de2975c4b) |
+| **TSC** | Embedded Software Engineer | Huntsville, AL | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a0758c97ce6de2979ef9) |
+| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34606d266ae79a6dd83940) |
 | **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5) |
 | ↳ | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
 | ↳ | Embedded Software Engineer - Wireless | Redmond, WA | Entry-level job | 2026-12-28 3:35 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9001002002) |
 | **Doosan** | Embedded Software Engineer Intern | Bismarck, ND; Fargo, ND | Internship | 2026-12-28 2:45 PM | [Apply](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) |
 | **Leonardo DRS** | Embedded Software Engineer Intern | Goleta, CA | Internship | 2026-12-28 2:20 PM | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Internship | 2026-12-28 10:39 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) |
-| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34606d266ae79a6dd83940) |
 | **BAE Systems** | Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa15bf92f936e4a53dab61d) |
 | **Samsung Semiconductor** | Intern, SSD Firmware Development | San Jose, CA | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af75ef7e3d8d612bf422c00) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Embedded Platforms (Summer 2027) | Palo Alto, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6ada8d65e4b94611ab85dcfe) |
@@ -775,6 +776,7 @@
 | **ITERRA** | Electrical Engineering & Embedded Systems Intern | Hatillo, PR | Internship | 2026-10-04 ~9:53 AM | [Apply](https://jobright.ai/jobs/info/6aafc30e2e757fcb5c8bcefd) |
 | **NeuroLeap Corp** | Electrical Hardware Engineer Intern to develop impactful embedded devices for children with special needs | Fullerton, CA | Internship | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac32e79064da25272e0defe) |
 | **John Deere** | Embedded Software Engineer Job Details / John Deere | Urbandale, IA | Entry-level job | 2026-10-02 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6ab39231c5639c061c450b3a) |
+| **Apptronik** | Firmware Engineer - Hands | Austin, TX | Entry-level job | 2026-10-02 6:16 PM | [Apply](https://boards.greenhouse.io/apptronik/jobs/6216205004) |
 | **Canon Medical Research USA, Inc. (CMRU)** | Embedded Software Engineer | Vernon Hills, IL | Entry-level job | 2026-10-02 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6abfde05d9621c5b28394d61) |
 | **Canon Healthcare USA, Inc.** | Embedded Software Engineer | Vernon Hills, IL | Entry-level job | 2026-10-02 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6abfdd784ac55253f5d66142) |
 | **Wabtec Corporation** | Firmware Engineering Co-Op (January-June 2027) | Waltham, MA | Internship | 2026-10-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6abfc3fa372c01f6cd728952) |
@@ -793,8 +795,3 @@
 | **Datavant** | Embedded ROI Processor | North Sioux City, SD | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf6691372c01f6cd727e56) |
 | ↳ | Embedded ROI Processor | Wisconsin Rapids, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf6578064da25272e0502a) |
 | ↳ | Embedded ROI Processor | Iowa Falls, IA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf660d8ff3fb9b3bc7801c) |
-| **Ford Pro** | Embedded Software Engineer | Sunrise, FL | Entry-level job | 2026-09-30 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6abd313d064da25272dfbd0b) |
-| **University of Washington** | Research Internship in Embedded Systems and Software Development | United States | Research | 2026-09-30 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6abd0a854ac55253f5d5aeea) |
-| **Marvell** | Firmware Engineer Intern | Santa Clara, CA; Westlake Village, CA | Internship | 2026-09-30 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1) |
-| **FAMU National Alumni Association** | Early Career R&D Mechanical Engineer - Firing & Embedded Systems, Onsite | Albuquerque, NM | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf4a80e027c0f3b397810) |
-| **CoStar Group** | Associate Embedded Software Engineer | Sunnyvale, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abec7c3064da25272e02ea6) |

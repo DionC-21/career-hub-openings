@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ciorba Group, Inc.** | Structures Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef01c85610f4a4842908) |
 | **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |
 | **LifePort** | Composite Manufacturing Engineer I | Woodland, WA | Entry-level job | 2026-09-18 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aadbf983dbb1f8967cef5e6) |
 | **Civil & Environmental Consultants, Inc.** | Architectural Structures Intern | Oklahoma City, OK | Internship | 2026-09-18 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6a9af8921388387060595a80) |
@@ -63,4 +64,3 @@
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, California | Entry-level job | 2026-07-08 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a32fe9a649fdf16292f0289) |
 | **Woolpert** | Transportation Structures Engineer in Training I (EIT) | Harrisburg, PA | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a303e35afabbe533fb89f46) |
 | **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
-| **CB&I** | Assoc Plate Structures Designer | Plainfield, IL | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a294b770c4972328e7e29d8) |

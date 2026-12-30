@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -60,6 +60,11 @@
 | ↳ | Graduate Structural Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4607d1820d918c25681) |
 | ↳ | Graduate Structural Engineer (Available 2027) | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf46104af1c9f075c2ebc) |
 | **IMEG** | Structural Engineering New Grad / Raleigh, NC | Raleigh, NC | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b16f36fb9f85466568f141b) |
+| **Walker Consultants** | Structural Engineering Intern - Summer 2027 | Minneapolis, MN | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6ab529d69d4843569fe48310) |
+| ↳ | Structural Engineer Internship - Summer 2027 | Ann Arbor, MI | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6ab51dd6b3db59402d0fafb8) |
+| ↳ | Structural Engineering Internship - Summer 2027 | Berwyn, PA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6abaac1ad2914e9273eec9e3) |
+| ↳ | Structural Engineering Internship - Summer 2027 | Tampa, FL | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6abd35db4ac55253f5d5bc85) |
+| ↳ | Structural Engineering Internship - Summer 2027 | Rockville, MD | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6abfcd91372c01f6cd728bf3) |
 | **Ragle Inc** | Field Engineer – Industrial & Bridge Painting | North Richland Hills, TX | Entry-level job | 2026-12-28 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6b32d544253dbcd7bb02bde0) |
 | **HDR** | Structural Engineering Intern (Summer 2027) | Virginia Beach, VA | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6aa1865eef23570cae2443e8) |
 | ↳ | Structural Engineering Intern | Brentwood, TN | Internship | 2026-12-28 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b294abcb389ac6326acbbed) |
@@ -122,12 +127,7 @@
 | ↳ | Summer 2027 Structural Intern | Bethesda, MD 20814 | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6aa03b67dbc0e60e37e0c27e) |
 | ↳ | Summer 2027 Structural Intern | Melbourne, FL | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6aa03b93a2266b538d22eee4) |
 | **GFT** | Entry Level Structural Engineer | Mechanicsburg, PA | Entry-level job | 2026-12-26 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af6331b79862a378dcf1bed) |
-| **Walker Consultants** | Structural Engineering Intern - Summer 2027 | Minneapolis, MN | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ab529d69d4843569fe48310) |
-| ↳ | Structural Engineer Internship - Summer 2027 | Ann Arbor, MI | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6ab51dd6b3db59402d0fafb8) |
-| ↳ | Structural Engineering Internship - Summer 2027 | Berwyn, PA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abaac1ad2914e9273eec9e3) |
-| ↳ | Structural Engineering Internship - Summer 2027 | Tampa, FL | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abd35db4ac55253f5d5bc85) |
-| ↳ | Structural Engineering Internship - January 2027 (6 months) | Waltham, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa9ccb028e24cb38513c544) |
-| ↳ | Structural Engineering Internship - Summer 2027 | Rockville, MD | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6abfcd91372c01f6cd728bf3) |
+| **Walker Consultants** | Structural Engineering Internship - January 2027 (6 months) | Waltham, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa9ccb028e24cb38513c544) |
 | **Burns & McDonnell** | Assistant Structural Engineer - Mission Critical (Conshohocken) | Conshohocken, PA | Entry-level job | 2026-12-25 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6abd191d8ff3fb9b3bc6e544) |
 | **STV** | Structural Engineering Intern - Summer 2027 | Oklahoma City, OK | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6abd39dfd9621c5b2838abcf) |
 | ↳ | Structural Engineering Intern - Summer 2027 | Frisco, TX | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6af4a9df3a9a26aee709f6f5) |

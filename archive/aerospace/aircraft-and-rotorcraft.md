@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-83 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+85 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Southwest Airline Career Page** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f37) |
+| **Swarm Aero** | Aircraft Engineering Intern (Summer 2027) | Oxnard, CA | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa0adb9a2266b538d231d9b) |
+| **Southwest Airlines** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdcf440e027c0f3b397374) |
 | **Enstrom Helicopter Corporation** | MRB ENGINEER - JOB # 1132 | Menominee, MI | Entry-level job | 2026-09-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a971f11b22f636c81415ff1) |
 | **Noblis** | Unmanned Systems - Operations Specialist (Multiple Levels) | Washington, DC | Entry-level job | 2026-09-28 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aa83cf0930bff471a2a5f0f) |
 | **Garver** | Aviation Site Civil Engineering Intern | Frisco, TX | Internship | 2026-09-27 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a7f62fe927c79391ad08756) |
@@ -88,4 +91,3 @@
 | **Boeing** | Entry-Level Product Review Engineer (Liaison Engineering) | North Charleston, SC | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d084835e45603c4bb23c2) |
 | **Seasats** | Unmanned Surface Vessel (USV) Field Service Representative | San Diego, CA | Entry-level job | 2026-07-07 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6a4d8c7dc643fd23fed3d68f) |
 | **Texas A&M University** | Undergraduate Research Assistant (UAV- Engineering) | Laredo, TX | Research | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a509e02f08ee8320766a50e) |
-| **Parsons Corporation** | C-UAS Test Analyst | US, WV - Summit Point, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f86d770b36ff0354759505) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-185 postings from the last 90 days, newest first. Updated 2026-12-29.
+184 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | **Astranis Space Technologies** | Propulsion Manufacturing Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6aadcd030ebc8fb2313eb847) |
 | **Vast** | Manufacturing Engineering, Propulsion | Long Beach, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6af9103248f3528e5a72ea91) |
 | **Solar Turbines** | 2027 Gas Turbine Product Engineering Internship | San Diego, CA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6a8fa1902e254e06fb9ede33) |
+| **TSC** | Propulsion Engineer | Washington, DC | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad7a9fe54bbabbab0700e69) |
 | **Lockheed Martin** | Propulsion Engineer | Littleton, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ab5a264634ec6aa7c0d092b) |
 | **Solar Turbines** | 2027 Internship Turbomachinery Operations | San Diego, CA | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6a8fa1977c32860d14cf6602) |
 | ↳ | 2027 Entry Level Gas Turbine Product Engineer (GTPE) | San Diego, CA | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a8f517ff841e649a7191d26) |
@@ -145,7 +146,6 @@
 | **Northrop Grumman** | Propulsion Engineer: Level 1 | Kennedy Space Center, Florida | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae2a8eb6679108488c4ce47) |
 | **Hermeus** | Propulsion Component Engineering Intern - Spring/Summer 2027 | Los Angeles, CA | Internship | 2026-10-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6a96f36bd13b4819f39dde4a) |
 | **Anduril Industries** | Winter 2027 Propulsion Engineer Co-op | Costa Mesa, CA | Internship | 2026-10-28 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6aa9921909ae03adcacdde77) |
-| **TSC** | Propulsion Engineer | Washington, DC | Entry-level job | 2026-10-27 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6ad7a9fe54bbabbab0700e69) |
 | **SpaceX** | Test Engineer - Electric Propulsion, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a3edae8ce7cce40b342213a) |
 | **Benchmark Space Systems** | Propellant Chemistry Intern | Pleasanton, CA | Internship | 2026-10-26 ~6:55 PM | [Apply](https://jobright.ai/jobs/info/6adfb9339a8c91d5c35887ec) |
 | ↳ | Propulsion Development Engineering Intern | Pleasanton, CA | Internship | 2026-10-26 ~6:55 PM | [Apply](https://jobright.ai/jobs/info/6adfb9305dc7953215a42218) |
@@ -190,4 +190,3 @@
 | **GigFinder.ai** | Systems & Propulsion Engineer | Indiana | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac1e061372c01f6cd72df4a) |
 | **StructaLink Group** | Propulsion Engineer Intern | Los Angeles, CA | Internship | 2026-10-02 ~3:05 PM | [Apply](https://jobright.ai/jobs/info/6abfde7f0e027c0f3b39e552) |
 | **RoboNexis** | Propulsion Engineer Intern | California | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe774c4ac55253f5d60ae3) |
-| **StructaLink Group** | Propulsion Engineering Intern | California, Maryland | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd7c844ac55253f5d5dbfc) |

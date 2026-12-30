@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-75 postings from the last 90 days, newest first. Updated 2026-12-29.
+74 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -80,4 +80,3 @@
 | **Allan Myers Inc.** | Survey CAD Technician | Williamsburg, VA | Entry-level job | 2026-10-07 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a79c962a26ccc369f83acd4) |
 | **Arcadis** | Survey CADD Technician | Chattanooga, TN | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a4e25631544d7246c0d1ee9) |
 | **Ayres Associates** | Intern - Land Survey | Green Bay, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea3cdd9621c5b28390705) |
-| **BGE, Inc.** | WEST PALM BEACH - Surveying, Internship | West Palm Beach, FL | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6abcec120e027c0f3b392e38) |

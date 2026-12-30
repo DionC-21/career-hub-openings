@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-156 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+159 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dyno Nobel** | Chemical Engineer Intern (Summer 2027) | Louisiana, MO | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd8f964ac55253f5d5e2eb) |
+| **Boston Materials** | Development Engineer Co-op — Chemical or Mechanical Engineering | Billerica, MA | Internship | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd5110d9621c5b2838b89a) |
+| **Olin** | Chemical Engineer Co-Op - Spring 2027 | Freeport, TX | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a988e8483fc6333576323c1) |
 | **Merck** | 2027 Future Talent Program - Chemical Biology - Intern | Cambridge, MA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af568f82b403673cdd8) |
 | **FAMU National Alumni Association** | Facilities Engineering Chemical Engineering Intern | Greeley, CO | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9f0aa50cad631fd81b34) |
 | **Mechvanta Engineering** | Chemical Engineer | Virginia | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6abad7ff7220f52e62ae897b) |

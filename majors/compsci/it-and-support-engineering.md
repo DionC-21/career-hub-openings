@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,399 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,378 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ReFiBuy.ai** | Solutions Engineer Intern | Raleigh, NC | Internship | 2026-12-29 ~10:53 PM | [Apply](https://jobright.ai/jobs/info/6b346b87266ae79a6dd83add) |
 | **BAE Systems** | ServiceNow Developer | Sterling, VA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b21d43ef16ddea9fb4c317c) |
 | **Minuteman Security & Life Safety** | Support Engineer I | Tinley Park, IL | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c37cda09435ffa5771601) |
 | **WGNSTAR** | Facilities SAP Clearinghouse Specialist | Boise, ID | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b2c217ec59bb841665fbf0f) |
@@ -27,6 +28,10 @@
 | **KLA** | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
 | **California State University, Bakersfield** | CFMS Process & Systems Analyst | Bakersfield, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b339b937705faf5cbe8ab1b) |
 | **McLane Company, Inc.** | IT&D Intern I (Summer 2027) | Temple, Texas | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1a1fc347779124769adb48) |
+| **DC Water** | 300018-017:Summer Intern, ERP Systems and Controls | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a338266ae79a6dd843dc) |
+| ↳ | 300018-012:Summer Intern, ERP Systems and Controls | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32b8c97ce6de2979fdf) |
+| ↳ | 601003-090:Summer Intern, IT-Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8) |
+| ↳ | 601003-087:Summer Intern, IT-Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a325cf95b79b8de66fdd) |
 | **Savannah River Nuclear Solutions** | Summer Intern - IT Enterprise Operations | Aiken, SC | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b3303fa241a73c892d4e406) |
 | **United States Steel** | IT / Software Intern | Fairfield, AL | Internship | 2026-12-28 8:45 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
 | **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a959728c8763a3a87ffacc4) |
@@ -1379,29 +1384,3 @@
 | **Tri-Cities IT Inc** | IT Support Engineer | Bluff City, TN | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac7034a8ff3fb9b3bc8fd70) |
 | **Sensiba LLP** | IT Risk Assurance Intern - Summer 2027 | California | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a978ca5e4e60e4b8da5e6d6) |
 | **Greystone Technology** | IT Support Engineer | Boulder, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb2d60e027c0f3b39d903) |
-| **SWBC** | IT Systems Intern | San Antonio, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abd8ac64ac55253f5d5e10f) |
-| **Keysight Technologies** | Custom Solutions Engineering Internship | Santa Clara, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdaff1064da25272dfed5f) |
-| **Swire Coca-Cola, USA** | Intern - Information Technology | Draper, UT | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd5ec38ff3fb9b3bc703d2) |
-| **Credence** | Junior SAP SME | McLean, VA | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6abc42c892b2612ef0f8de65) |
-| **CriticalSolutions, LLC** | Endpoint Systems Analyst - Junior (w/ active Secret) | Pearl Harbor, HI | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd3937d9621c5b2838ab5d) |
-| **California Correctional Health Care Services** | IT Associate – Telework Hybrid | Sacramento County | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5857372c01f6cd71ffdf) |
-| **Droisys** | Desktop Support Engineer | Scottsdale, AZ | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd51b0d9621c5b2838b8e3) |
-| **CACI International Inc** | JR. ServiceNow Developer | Chantilly, VA | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a72f9692ca98b04892e) |
-| **RapDev** | ServiceNow Engineering Co-op | Boston, MA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abbfafe92b2612ef0f8c17d) |
-| **Zachary Piper Solutions** | Junior Endpoint Systems Analyst | Pearl Harbor, HI | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abd46cbd9621c5b2838b429) |
-| ↳ | Integration Engineer | Columbia, MD | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abd46ca4ac55253f5d5c7a9) |
-| **Oracle** | Support Engineer 1 | Orlando, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3839372c01f6cd71ef66) |
-| **HRUCKUS** | Field Support Engineer | Landover, MD | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a959a2ef28891320e85cb28) |
-| **IBM** | Associate SAP Technology Specialist – 2027 | Baton Rouge, LA | Entry-level job | 2026-09-30 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a9e23d275edfa11b4710635) |
-| **Textron Aviation** | 2027 IT SAP Intern | Augusta, GA | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a97ec8cdef18223c854cf43) |
-| ↳ | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a97ec80d356304a02688723) |
-| **Textron Specialized Vehicles** | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eadcdef18223c854ced2) |
-| **Textron** | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb29d356304a026886d3) |
-| ↳ | 2027 IT SAP Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97ebef72b96b1c436f1af8) |
-| **Arvest Bank** | Intern - Arvest 2027 Internship - Information Technology | Lowell, Arkansas | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa096be3b5aa83237b0a15c) |
-| **NNE** | Engineering Internship (Process, Mechanical, Automation & IT) – Summer 2027 | Clayton, NC | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abddc794ac55253f5d5f062) |
-| **NASIC (National Air and Space Intelligence Center)** | Information Technology Specialist | Fairborn, OH | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a9730df455eaf6a08c1b217) |
-| **Greystone Technology** | IT Support Engineer | Denver, CO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac0927bd9621c5b28398050) |
-| **Crunchtime** | Associate Solutions Engineer New | Atlanta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe95c5d9621c5b2839036a) |
-| **COCC** | Integrations - Systems Analyst # 619 | Southington, CT | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abeab7bd9621c5b283909c9) |
-| **Albuquerque International Sunport** | IT Electronic Specialist | Albuquerque, NM | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac0900cd9621c5b28398021) |

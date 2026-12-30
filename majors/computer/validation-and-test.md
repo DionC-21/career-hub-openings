@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-142 postings from the last 90 days, newest first. Updated 2026-12-29.
+140 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -146,5 +146,3 @@
 | **Amperesand** | Hardware Reliability Engineer | Reno, Nevada | Entry-level job | 2026-10-02 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a3d1aa28bfad862bc99bce2) |
 | **Northrop Grumman** | Engineer Aeronautical - System Test | Melbourne, FL | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe5acad9621c5b2838eea9) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |
-| **Base Power Company** | Hardware Reliability & Test Engineering Intern | Austin, TX | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd98b6d9621c5b2838d28c) |
-| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |

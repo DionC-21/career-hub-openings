@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-62 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+61 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BGE, Inc.** | WEST PALM BEACH - Surveying, Internship | West Palm Beach, FL | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6abcec120e027c0f3b392e38) |
 | **Schneider Geomatics** | Geomatics Intern | West Lafayette, IN | Internship | 2026-09-29 ~8:21 AM | [Apply](https://jobright.ai/jobs/info/6a5cac6c686b4755d1e1c3f1) |
 | **DGL Consulting Engineers, LLC** | Student Co-Op - Land Survey - Spring 2027 | Ohio | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ab5910e9d4843569fe4ace9) |
 | ↳ | Student Co-Op - Land Survey - Summer 2027 | Ohio | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ab59108d85922de20ce2203) |
@@ -66,5 +67,3 @@
 | **Morrison-Maierle** | Land Survey Internship | Boise, ID | Internship | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a34f8187f3fdd180d4cc280) |
 | **FlatironDragados** | Survey Intern | Alpharetta, GA, US | Internship | 2026-07-08 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/69f947a2b1fc847fc1aeba09) |
 | **DOWL** | Survey Intern | Anchorage, AK | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/68bf98698e65e77df55bbaff) |
-| **Michael Baker International** | Survey Technician | Columbia, SC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f366ff461b9b613a6200c3) |
-| **MaxxSouth** | Business Survey Technician | Starkville,MS,US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46430d3dbab558e29a5946) |

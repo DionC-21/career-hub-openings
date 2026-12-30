@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,488 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mission Technologies, a division of HII** | Cyberspace Defensive Analyst 1 | Fort Meade, Maryland | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b1247c859467c9f3c09a3f1) |
 | **CrowdStrike** | Information Security Launch Intern (Summer 2027) | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b343f42cf95b79b8de65f19) |
 | **Wellmark Blue Cross and Blue Shield** | Security Analyst Internship | Des Moines, IA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3439568c97ce6de2978d9a) |
 | **AMH** | Identity and Access Management (IAM) Intern | Las Vegas, NV | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b34129fcf95b79b8de64fc5) |
@@ -165,7 +166,6 @@
 | **ENSCO, Inc.** | Information Security Intern | Melbourne, FL | Internship | 2026-12-21 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b29636b6b78cb6383711302) |
 | **Amentum** | Jr. Cyber Defense Analyst MDX - SSFB | Colorado Springs, CO | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2949fe095adb918529006b) |
 | ↳ | Jr. Cyber Defense Analyst MDX - HSV | Colorado Springs, CO | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2949f56b78cb638371030f) |
-| **Mission Technologies, a division of HII** | Cyberspace Defensive Analyst 1 | Fort Meade, Maryland | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b12483ecb4e76ecee63ee60) |
 | **CyberForce/Q** | Cyber Security Intern | Plymouth, MI | Internship | 2026-12-21 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6b294242095adb918528fd13) |
 | **Workers Credit Union** | IT Security Analyst I | Littleton, MA | Entry-level job | 2026-12-21 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b2946d58adab3bec56141e1) |
 | ↳ | IT Security Analyst I | Littleton, Massachusetts | Entry-level job | 2026-12-21 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b2946b58adab3bec56141d3) |
@@ -1494,15 +1494,3 @@
 | **Activision** | Activision 2027 Summer Internships - Information Security | Los Angeles, CA | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6aa5e274a77a53f5a1572569) |
 | **Master Electronics** | Junior SOC Analyst | Phoenix, AZ | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab43f3b0e0ae54eeea4772e) |
 | **COMPUTEK Dental Systems** | Cyber Security Analyst | Fort Collins, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf360e0e027c0f3b39cbcb) |
-| **Space Dynamics Laboratory** | Information Security Intern | North Logan, UT | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6aa1c3953272060a8e3f1f2d) |
-| **Bectran, Inc.** | Cyber Security Engineer | Schaumburg, IL | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6a832602b5a0ac0e84a23cb7) |
-| **Direct Companies** | Cyber Security Intern | Sioux Falls, SD | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd70608ff3fb9b3bc709df) |
-| **Tradition Capital Bank** | Security Analyst | Edina, MN | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abd76f1372c01f6cd7209f4) |
-| **MetLife** | METx Cybersecurity Intern | Cary, NC | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6829d9621c5b2838c0d7) |
-| **Grant Thornton Isle of Man** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5e508ff3fb9b3bc703b8) |
-| **Grant Thornton Ireland** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd62984ac55253f5d5d217) |
-| **Grant Thornton (US)** | Cybersecurity and Privacy Associate - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd57a84ac55253f5d5ce39) |
-| **CACI International Inc** | Junior Cyber Software Engineer | Aberdeen, MD | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a3dd2a93d5a97eb9a80) |
-| **RSM US LLP** | Cyber Testing Intern - Summer 2027 | Des Moines, IA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4620372c01f6cd71f85f) |
-| **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section East / Livonia CCU | Livonia, MI | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd397c372c01f6cd71eff6) |
-| **Hollstadt Consulting** | Junior Cybersecurity Analyst | Minneapolis, MN | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd2e38372c01f6cd71eaa6) |

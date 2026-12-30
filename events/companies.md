@@ -40,10 +40,10 @@ Openings is how many postings from that company are in this repository now. A bl
 | Hewlett Packard Enterprise | 156 | [HPE Discover 2027](https://www.hpe.com/us/en/discover.html) | 2027-06-21 to 2027-06-24 | Las Vegas, NV | Paid | Computer science, Computer | Servers, storage and networking |
 | KiCad |  | [KiCon North America 2027](https://kicon.kicad.org/na2027/) | 2027-06-09 to 2027-06-11 | San Jose, CA | Paid | Electrical, Computer | Open source circuit board design |
 | MathWorks | 0 | [MathWorks Automotive Conference 2027](https://www.mathworks.com/company/events/conferences/automotive-conference-michigan/2027.html) | 2027-05-04 | Plymouth, MI | Check the site | Mechanical, Electrical, Computer | Vehicle software and controls |
-| Microsoft | 165 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
-| Microsoft | 165 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
-| NVIDIA | 186 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
-| Oracle | 28 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
+| Microsoft | 163 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
+| Microsoft | 163 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
+| NVIDIA | 185 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
+| Oracle | 27 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
 | Procore |  | [Groundbreak 2027](https://www.procore.com/groundbreak) | 2027-09-15 to 2027-09-16 | Anaheim, CA | Paid | Civil, Industrial | Construction technology |
 | Red Hat | 4 | [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | 2027-05-24 to 2027-05-27 | Boston, MA | Paid | Computer science, Computer | Open source and Linux |
 | RISC-V International |  | [RISC-V Summit North America 2027](https://riscv.org/) | 2027-02-16 to 2027-02-18 | San Francisco, CA | Check the site | Electrical, Computer | Open processor architecture |
@@ -82,7 +82,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI labs |  | [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) |  |  | Free for most | Computer science, Computer | Usually announced a few weeks ahead |
 | AIAA with industry sponsors |  | [Design/Build/Fly 2027](https://www.aiaa.org/dbf) | 2027-04-15 to 2027-04-18 | Tucson, AZ | Team fee may apply | Aerospace, Mechanical, Electrical | Radio-controlled aircraft |
-| Amazon | 576 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
+| Amazon | 573 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
 | AMD | 28 | [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | 2027-03-15 to 2027-06-15 | Online | Free | Electrical, Computer, Computer science | FPGA and GPU projects; project due June 15, 2027. Apply by 2027-03-15 |
 | Apple | 88 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
 | AWS, Google Cloud, Microsoft and others |  | [Company hackathons on Devpost](https://devpost.com/hackathons) |  |  | Free | Computer science, Computer | Rolling; filter by online |
@@ -107,7 +107,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Johns Hopkins with medtech judges |  | [Healthcare Design Competition 2027](https://cbid.bme.jhu.edu/news-events/design-competition/) |  |  | Check the site | Biomedical, Mechanical, Electrical, Computer, Computer science | Past judges came from Medtronic and J&J |
 | JPMorganChase | 7 | [Code for Good](https://www.jpmorganchase.com/careers) |  |  | Free | Computer science, Computer | Applications usually open in early August; can lead to internship interviews |
 | Medtronic and BMES |  | [Student Design Competition](https://www.bmes.org/2026/student-design-competition) |  |  | Free to submit | Biomedical | The 2026 deadline was June 23; the 2027 page was not up yet |
-| Microsoft | 165 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) |  |  | Free | Computer science, Computer | For startups now, with a student category; listings give January 8 or February 28 as the deadline |
+| Microsoft | 163 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) |  |  | Free | Computer science, Computer | For startups now, with a student category; listings give January 8 or February 28 as the deadline |
 | NASA |  | [Gateways to Blue Skies](https://blueskies.nianet.org) | 2027-05-01 to 2027-05-31 | See the site | Free | Aerospace, Mechanical, Electrical, Environmental | Aviation systems; proposals due February 22. Apply by 2027-02-22 |
 | NASA |  | [Human Lander Challenge](https://hulc.nianet.org) | 2027-06-21 to 2027-06-24 | Huntsville, AL | Free | Aerospace, Mechanical, Chemical, Electrical | Proposals due March 4. Apply by 2027-03-04 |
 | NASA |  | [Moon Base Challenge](https://moonbasechallenge.org) | 2027-05-06 | See the site | Free | Aerospace, Mechanical, Civil, Electrical, Computer, Computer science | Registration closes January 25; papers due February 22. Apply by 2027-01-25 |

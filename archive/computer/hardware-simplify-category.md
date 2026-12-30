@@ -2,12 +2,18 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-185 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+191 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Beta Technologies** | Software – Controls & Autonomy Intern | South Burlington, VT | Internship | 2026-09-30 7:21 PM | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399941009) |
+| **Base Power** | Electrical Engineering Intern | Austin, TX; San Carlos, CA | Internship | 2026-09-30 6:24 PM | [Apply](https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97/application?embed=true) |
+| **Focused** | Prototype Engineer | Austin, TX | Entry-level job | 2026-09-30 6:21 PM | [Apply](https://jobs.ashbyhq.com/focused/dac4ee5b-0004-42d2-a6e2-0f1fffe60ce9/application?embed=true) |
+| **Anduril** | Electrical Engineer - Weapon Systems | Costa Mesa, CA | Entry-level job | 2026-09-30 6:20 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5253515007) |
+| **Muon Space** | Flight Software Engineer Intern | San Jose, CA | Internship | 2026-09-30 6:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |
+| **KLA** | Product Development Engineer Intern | Milpitas, CA; Ann Arbor, MI | Internship | 2026-09-30 | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Product-Development-Engineer-Intern_2641521-1) |
 | **Société Générale de Surveillance** | Project Engineer Intern | Suwanee, GA | Internship | 2026-09-29 6:09 PM | [Apply](https://jobs.smartrecruiters.com/SGS/744000152533359) |
 | **RTX** | Display Systems Engineering Co-op | Cedar Rapids, IA | Internship | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917) |
 | **Intel** | Foundry Advanced Device Development Engineer | Hillsboro, OR | Entry-level job | 2026-09-29 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Advanced--Device-Development-Engineer_JR0287391) |

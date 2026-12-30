@@ -2,16 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-175 postings from the last 90 days, newest first. Updated 2026-12-29.
+174 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-29 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Vast** | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Sargent & Lundy** | Piping Stress Engineering Intern - Nuclear (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20a8a2fac6e2201b9ce) |
 | ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chattanooga, TN | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345e54bbabbab06f55b5) |
 | ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ad6345a3dc655658d8e335a) |
 | ↳ | Piping Stress Engineer 1 (Entry-Level) - Nuclear | Wilmington, DE | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6adf502b065c4e77efaf6765) |
-| **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Vast** | Dynamics Engineer | Long Beach, California | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a06edb34b07a86277878137) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
@@ -180,4 +180,3 @@
 | **The Aerospace Corporation** | 2027 Flight Loads Structural Dynamics Graduate Intern | El Segundo, CA | Internship | 2026-10-02 ~11:49 PM | [Apply](https://jobright.ai/jobs/info/6ac03ba68ff3fb9b3bc7b6d9) |
 | **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
 | **Boeing** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Structural Analysis, Design, & Systems Engineering | Wichita, KS | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa13333ef23570cae242f96) |
-| **Enstrom Helicopter Corporation** | STRUCTURAL ANALYST - JOB #1143 | Menominee, MI | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6a983873def18223c854e139) |

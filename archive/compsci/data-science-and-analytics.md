@@ -2,11 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-357 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+361 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Allied HOA Partners** | Data Science/ Software Engineer Intern Fall 2026 Internship La Jolla, San Diego, CA | San Diego, CA | Internship | 2026-10-12 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6accfd70d113c967e3c7b83f) |
+| **IDeaS** | Data Science Research Intern | Bloomington, MN | Research | 2026-09-30 6:17 PM | [Apply](https://ideas-sas.icims.com/jobs/42645/job?mobile=true&needsRedirect=false) |
+| **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Entry-level job | 2026-09-30 6:07 PM | [Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false) |
+| **Atlassian** | Data Scientist Graduate | Seattle, WA | Entry-level job | 2026-09-30 6:06 PM | [Apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
+| **Valdosta State University** | Programmer Analyst I - IT Applications & Analytics ADMI | Valdosta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7557064da25272e00caa) |
+| **Motive** | Data Analytics Software Engineer | Santa Clarita, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7a25064da25272e00e6c) |
 | **Vertex Pharmaceuticals** | Vertex Spring Co-Op, Process Engineering Data Analytics | Boston, MA | Internship | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc391c3217d1d13329de5a) |
 | **ibotta** | Business Intelligence Intern | Denver, CO | Internship | 2026-09-29 6:23 PM | [Apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true) |
 | **KEEN** | Jr. Analytics Engineer | Portland, OR | Entry-level job | 2026-09-29 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6abbfefe7119e56191ceaa91) |
@@ -362,4 +367,3 @@
 | **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
 | **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |
-| **Langan Engineering & Environmental Services** | Environmental Data Analyst | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d99e483d714428981101d) |

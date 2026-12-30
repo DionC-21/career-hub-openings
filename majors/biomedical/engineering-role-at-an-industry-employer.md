@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-470 postings from the last 90 days, newest first. Updated 2026-12-29.
+461 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -469,12 +469,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Dexcom** | Process Engineer 1 | San Diego, CA | Entry-level job | 2026-10-01 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abed854d9621c5b28391dca) |
 | **Mevion Medical Systems** | Junior Electrical Engineer (4308) | Littleton, MA | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac199e636cddf7396f236c) |
 | **Johnson & Johnson MedTech** | Asset Management Engineer Co-Op | Anasco, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf282a064da25272e0480c) |
-| **Boston Scientific** | Research and Development Engineering Co-op | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abb0c9f7220f52e62ae95f5) |
-| ↳ | Research and Development Engineering Co-op Job Details / Boston Scientific | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abbb70da9a644f965687a64) |
-| ↳ | Mechanical Design Engineer I | Arden Hills, MN | Entry-level job | 2026-09-30 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a992a808a8b765bc55f1db5) |
-| **CONMED Corporation** | Quality Engineer I | Utica, NY | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0a388500b01124c77a2ea) |
-| **Stryker** | Quality Engineer | Kalamazoo, MI | Entry-level job | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6aa08850500b01124c779a4c) |
-| ↳ | Quality Engineer | Kalamazoo, MI 49002 | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa0961da2266b538d23148a) |
-| **Rose Medical** | Engineering Intern | Grand Rapids, MI | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abde5114ac55253f5d5f1c0) |
-| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
-| **Abbott** | Quality Engineer | Pleasanton, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ab6c2bc9d4843569fe4f512) |

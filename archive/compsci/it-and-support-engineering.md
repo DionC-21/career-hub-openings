@@ -2,11 +2,37 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,029 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,041 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **WD** | Summer 2026 Intern, IT Software Engineering | San Jose, CA | Internship | 2026-10-28 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ae1be851f9d9308370ab865) |
+| **SWBC** | IT Systems Intern | San Antonio, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abd8ac64ac55253f5d5e10f) |
+| **Keysight Technologies** | Custom Solutions Engineering Internship | Santa Clara, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdaff1064da25272dfed5f) |
+| **Swire Coca-Cola, USA** | Intern - Information Technology | Draper, UT | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd5ec38ff3fb9b3bc703d2) |
+| **Credence** | Junior SAP SME | McLean, VA | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6abc42c892b2612ef0f8de65) |
+| **CriticalSolutions, LLC** | Endpoint Systems Analyst - Junior (w/ active Secret) | Pearl Harbor, HI | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd3937d9621c5b2838ab5d) |
+| **California Correctional Health Care Services** | IT Associate – Telework Hybrid | Sacramento County | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5857372c01f6cd71ffdf) |
+| **Droisys** | Desktop Support Engineer | Scottsdale, AZ | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd51b0d9621c5b2838b8e3) |
+| **CACI International Inc** | JR. ServiceNow Developer | Chantilly, VA | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ab14a72f9692ca98b04892e) |
+| **RapDev** | ServiceNow Engineering Co-op | Boston, MA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abbfafe92b2612ef0f8c17d) |
+| **Zachary Piper Solutions** | Junior Endpoint Systems Analyst | Pearl Harbor, HI | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abd46cbd9621c5b2838b429) |
+| ↳ | Integration Engineer | Columbia, MD | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abd46ca4ac55253f5d5c7a9) |
+| **Oracle** | Support Engineer 1 | Orlando, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3839372c01f6cd71ef66) |
+| **HRUCKUS** | Field Support Engineer | Landover, MD | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a959a2ef28891320e85cb28) |
+| **IBM** | Associate SAP Technology Specialist – 2027 | Baton Rouge, LA | Entry-level job | 2026-09-30 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a9e23d275edfa11b4710635) |
+| **Textron Aviation** | 2027 IT SAP Intern | Augusta, GA | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a97ec8cdef18223c854cf43) |
+| ↳ | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a97ec80d356304a02688723) |
+| **Textron Specialized Vehicles** | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eadcdef18223c854ced2) |
+| **Textron** | 2027 IT PLM Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb29d356304a026886d3) |
+| ↳ | 2027 IT SAP Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97ebef72b96b1c436f1af8) |
+| **Arvest Bank** | Intern - Arvest 2027 Internship - Information Technology | Lowell, Arkansas | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa096be3b5aa83237b0a15c) |
+| **NNE** | Engineering Internship (Process, Mechanical, Automation & IT) – Summer 2027 | Clayton, NC | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abddc794ac55253f5d5f062) |
+| **NASIC (National Air and Space Intelligence Center)** | Information Technology Specialist | Fairborn, OH | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a9730df455eaf6a08c1b217) |
+| **Greystone Technology** | IT Support Engineer | Denver, CO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac0927bd9621c5b28398050) |
+| **Crunchtime** | Associate Solutions Engineer New | Atlanta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe95c5d9621c5b2839036a) |
+| **COCC** | Integrations - Systems Analyst # 619 | Southington, CT | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abeab7bd9621c5b283909c9) |
+| **Albuquerque International Sunport** | IT Electronic Specialist | Albuquerque, NM | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac0900cd9621c5b28398021) |
 | **Zachary Piper Solutions** | Junior Endpoint Systems Analyst | Honolulu, HI | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc6cdbfbb3359bcc7d1e1a) |
 | **WITRON Group** | Solutions Engineer | Arlington Heights, IL | Entry-level job | 2026-09-29 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6a7d9c2fad9ff00c26ba8430) |
 | **Fuel Cycle** | IT Systems Engineer - Tier 1 | Los Angeles, California | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab54e7bb3db59402d0fbe33) |
@@ -1001,14 +1027,14 @@
 | **Amazon** | IT Support Engineer I, Ops Tech Solutions (OTS) | Pembroke, NY | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6981727f49964d25b5e46c11) |
 | **ST Engineering MRAS** | Product Support Engineer (Entry-Level) | Baltimore, MD, US, 21220 | Entry-level job | 2026-07-04 ~10:57 PM | [Apply](https://jobright.ai/jobs/info/6a435840e09ecb4959644414) |
 | **Charles Schwab** | IT Support Engineer | Southlake, TX, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a42bd416a9c2774b3fa7282) |
-| **IDEXX** | Junior SAP SD Functional Analyst | Augusta, Maine | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4de11de59e0682a83f21) |
-| ↳ | Junior SAP SD Functional Analyst | Boston, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1d) |
+| **IDEXX** | Junior SAP SD Functional Analyst | Concord, New Hampshire | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1c) |
+| ↳ | Junior SAP SD Functional Analyst | US-ME-Virtual | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1b) |
 | ↳ | Junior SAP SD Functional Analyst | US-NH-Virtual | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a67061de59e0682a84459) |
 | ↳ | Junior SAP SD Functional Analyst | Westbrook, Maine | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4dde1de59e0682a83f1f) |
-| ↳ | Junior SAP SD Functional Analyst | US-ME-Virtual | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1b) |
-| ↳ | Junior SAP SD Functional Analyst | Worcester, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4dde1de59e0682a83f20) |
-| ↳ | Junior SAP SD Functional Analyst | Concord, New Hampshire | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1c) |
 | ↳ | Junior SAP SD Functional Analyst | US-MA-Virtual | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddc1de59e0682a83f19) |
+| ↳ | Junior SAP SD Functional Analyst | Boston, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4ddd1de59e0682a83f1d) |
+| ↳ | Junior SAP SD Functional Analyst | Augusta, Maine | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4de11de59e0682a83f21) |
+| ↳ | Junior SAP SD Functional Analyst | Worcester, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a2a4dde1de59e0682a83f20) |
 | **Getinge** | Systems Support Engineer I Job Details / Getinge | Streetsboro, OH, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a30d6cf093df201d07b2db0) |
 | **Securin** | IT Support Engineer | Albuquerque, New Mexico | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a43308d4461bf091787aab6) |
 | **IDEXX** | Junior SAP SD Functional Analyst | Worcester, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a014331c2ffb31f45365079) |
@@ -1021,17 +1047,3 @@
 | **Tampa Electric** | IT Enterprise Architecture Student Internship | Lutz, FL | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a26f67b2056260dd6e843f6) |
 | **Nanonets** | Forward Deployed Engineer | Palo Alto, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4885fa971cd25b06f944f6) |
 | **Brad Hall Companies** | IT Intern | HFIM HQ - Idaho Falls, ID 83404 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48acbe971cd25b06f948f5) |
-| **Trane Technologies** | Product Support Engineer | Columbia, South Carolina, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3b8f1dd261407de97faca0) |
-| **Tampa Electric** | IT Enterprise Architecture Student Internship | Tampa, Flor, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2701c74ec8d737d6dfd389) |
-| **Skydio** | Product Support Engineer | San Mateo, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69d681ef366bb95ba554cfe4) |
-| **Palantir Technologies** | Forward Deployed Software Engineer - Warp Speed | New York, NY | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3f4cc6ce7cce40b3423624) |
-| **Northrop Grumman Australia** | Computer Systems Analyst - Windows | United States-Maryland-Baltimore, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cf160dd56c76cc2faffe) |
-| ↳ | Computer Systems Analyst - Windows | United States-Maryland-Baltimore of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cf160dd56c76cc2faffe) |
-| **McWane** | M&H Valve - Information Technology (IT) Intern | Anniston, AL, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a386dc5649fdf16292fe5d1) |
-| **Kwik Trip, Inc.** | SAP Business Integrations Support Analyst | La Crosse, WI, US, 54603 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0ce778a235d749afa91ca5) |
-| **IQVIA** | Site Support Engineer 1 | Marietta, Georgia of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a467c69c2d11a6a4666f37c) |
-| **IDEXX** | Junior SAP SD Functional Analyst | Boston, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f24d69f154d768fbaa65c6) |
-| **GlobalFoundries** | Packaging Integration Engineer (2026 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a30b76feace377055eb7708) |
-| **Gila County** | SAP iXp Intern - SAP Research Operations Specialist Intern | Tempe, Arizona, USA | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cb560dd56c76cc2faebc) |
-| **Boeing** | Associate Business and Systems Analyst | USA - Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4663398204a812e98c838c) |
-| **A. O. Smith Corporation** | IT Intern, Digital Customer Experience Job Details / A. O. Smith Corporation | Nashville, TN, US, 37228 | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a465d74971cd25b06f8dd0b) |

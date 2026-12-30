@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,047 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,034 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | **Brilyon Ventures** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b33b4f38a2fac6e2201adcb) |
 | **HDR** | Transportation Intern - TN | Nashville, TN | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ac200b34ac55253f5d6b08d) |
 | ↳ | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
+| ↳ | Transportation Intern | Houston, TX | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a1ba29124bfbce9be8c6) |
 | **Dameron Hospital Association** | SUPPLY CHAIN DISTRIBUTION TECH (FT) | Stockton, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3303d2a1c613142a3bd0cd) |
 | **James Hardie** | Production Planner | Chicago, IL | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b32f8dba1c613142a3bce4d) |
 | **American Honda Motor Company, Inc.** | Procurement Sourcing Specialist | Raymond, OH | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b071e68b624dcc57de779a3) |
@@ -77,7 +78,6 @@
 | **LaBella Associates** | Entry Level Distribution Engineer | Rochester, NY | Entry-level job | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b13278f27e95e21ac717957) |
 | **HDR** | BIM Transportation Intern | United States-Nebraska-Omaha | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6a5b5dd14da96a42cfd9a2d1) |
 | ↳ | BIM Transportation Intern | Omaha, NE | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6a5f56848c7fd835513b8862) |
-| **Safari Circuits** | Web Application Developer 1 - Army Logistics | Huntsville, AL | Entry-level job | 2026-12-26 5:50 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112) |
 | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | Internship | 2026-12-26 5:13 AM | [Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | Internship | 2026-12-26 5:11 AM | [Apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | **Pacific Gas and Electric Company** | Electric Distribution Engineer, Associate | San Luis Obispo, CA | Entry-level job | 2026-12-25 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b2f19354eb7c84abdda91b6) |
@@ -1040,16 +1040,3 @@
 | **Pierce Manufacturing** | Category Associate — NPI & Sustaining Sourcing | Greenville, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf111a372c01f6cd7271eb) |
 | **Northrop Grumman** | 2026 Electronic Component Work Center Production Planner & Scheduler ( Level 1 or 2) - Dulles VA | Dulles, VA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abdab2e064da25272dfec45) |
 | **Johnson & Johnson** | Supply Chain Co-Op | New Brunswick, NJ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac0455f0e027c0f3b3a0a35) |
-| **Neogen Corporation** | Supply Chain QC Intern | Lansing, MI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abd8dd4064da25272dfe4fc) |
-| **Molson Coors Beverage Company** | Supply Chain Environmental & Sustainability Intern | Milwaukee, WI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb6c064da25272dfef53) |
-| **Verkada** | Global Sourcing Specialist (Winter C0-Op 2027) | San Mateo, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6a9a517e13883870605932ff) |
-| **Tesla** | Internship, Responsible Sourcing, Supply Chain (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd81934ac55253f5d5de7c) |
-| **New York Air Brake** | Material Planner 1 | Springfield, Missouri | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd82278ff3fb9b3bc71205) |
-| **Ryder System, Inc.** | Supply Chain Ops Associate | Parma, OH | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6aac645c3d96632d741aad0a) |
-| **RTX** | Logistics Engineer (Onsite) | San Diego, CA | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abd7516372c01f6cd720961) |
-| **Meijer** | Supply Chain MCQI Engineering Intern- Summer 2027 | Grand Rapids, MI | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6aa02609a2266b538d22e698) |
-| **L3Harris Technologies** | Production Planning Intern | Malabar, FL | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd583b0e027c0f3b395267) |
-| **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Wallingford, Conshohocken, Morristown or Newton) | Wallingford, CT | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa09103dbc0e60e37e0e78a) |
-| **Lenovo** | Global Supply Chain Rotational Program - Engineering | Whitsett, NC | Entry-level job | 2026-09-30 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6abd065a372c01f6cd71de9b) |
-| **Trane Technologies** | Material Planner | La Crosse, WI | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6ab6c0ed634ec6aa7c0d4696) |
-| **Northrop Grumman** | 2026 Associate Component Test Lab Production Planner & Scheduler or CTL Production Planner & Scheduler Dulles VA | Dulles, VA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abc68b7752643de1e5d8142) |

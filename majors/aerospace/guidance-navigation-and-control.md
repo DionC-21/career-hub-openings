@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-456 postings from the last 90 days, newest first. Updated 2026-12-29.
+456 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Atomics Aeronautical Systems** | Intern - Guidance, Navigation &amp; Controls | Huntsville, AL | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b21e69f1622c669628ff572) |
+| **General Atomics** | Intern - Guidance, Navigation &amp; Controls | Huntsville, AL | Internship | 2026-12-29 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/6afcd8dfe8a9612f4e0dc5e7) |
 | **Castelion** | Intern, Flight Operations | Torrance, CA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b218ae03313803f2057e85f) |
 | **SpaceX** | Avionics Test Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7dfd0419ce4e6e9d9308d7) |
 | ↳ | Avionics Test Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6aac36e695c707f49dff032b) |
@@ -13,6 +15,7 @@
 | **Firefly Aerospace** | Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027 | Cedar Park, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c51bacfefb9f725c7e1) |
 | **Astranis Space Technologies** | Flight Software Engineer | San Francisco, CA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aae10793d96632d741b05f0) |
 | **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
+| **Apex** | Avionics Engineer (Early) | Los Angeles, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6a56d3df21f64463ad357159) |
 | **SpaceX** | Launch Engineer, Control & Flight Operations (Falcon Launch Ops) | Vandenberg, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae267a405a39c3e2c71a242) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Stratolaunch** | Avionics Manufacturing Engineer | Mojave, CA | Entry-level job | 2026-12-28 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a51d0f1ae4052672fe9b665) |
@@ -459,6 +462,3 @@
 | **United Launch Alliance (ULA)** | Embedded Flight Software Engineer 1 | Centennial, CO | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abecbfe8ff3fb9b3bc76039) |
 | **Varda Space** | Flight Software Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) |
 | ↳ | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
-| **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
-| ↳ | GNC Software Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca52668e0eab35c1cff) |
-| ↳ | Flight Software Engineer Intern | San Jose, CA | Internship | 2026-09-30 6:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |

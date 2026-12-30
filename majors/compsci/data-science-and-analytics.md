@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-754 postings from the last 90 days, newest first. Updated 2026-12-29.
+747 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | **Vodafone** | Level 6 Data Scientist Apprentice | Newbury, UK | Internship | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698590887) |
 | ↳ | Graduate Finance Programme - Customer & Commercial Analytics | Newbury, UK | Entry-level job | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698281017) |
 | **KEYENCE CORPORATION** | Data Scientist | Itasca, IL | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6af861ddcb5a5d4a77fcbbf5) |
-| **Wash U** | Data Analyst - Nephrology | Remote in USA | Entry-level job | 2026-12-28 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270) |
 | **CareSource** | Workforce Analytics Intern | Dayton, OH; United States | Internship | 2026-12-28 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | **AriensCo** | Data Scientist Intern | United States | Internship | 2026-12-28 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) |
 | **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | Internship | 2026-12-27 7:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
@@ -728,7 +727,6 @@
 | **Boeing** | Boeing Summer 2027 Internship Program (Paid) – Data Analytics Intern | Everett, WA | Internship | 2026-10-06 ~12:21 PM | [Apply](https://jobright.ai/jobs/info/6a764aeb67a1ad0bc53c9c19) |
 | ↳ | Boeing - Wichita Summer 2027 Internship Program (Paid) - Fabrication Process Improvement & Analytics | Wichita, KS | Internship | 2026-10-06 ~12:21 PM | [Apply](https://jobright.ai/jobs/info/6aa139bd3272060a8e3eef08) |
 | **Astera Labs** | Data Analytics Intern | San Jose, CA | Internship | 2026-10-06 2:17 AM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731995005) |
-| **Security Benefit** | Associate Business Data Analyst | Topeka, KS | Entry-level job | 2026-10-06 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/hcmportal/CANDIDATEPORTAL/jobs/3088) |
 | **Hudson River Trading** | Data Scientist Intern | London, UK; NYC | Internship | 2026-10-05 6:35 PM | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) |
 | **Dayton Freight Lines** | Business Intelligence Intern | Dayton, OH | Internship | 2026-10-05 6:21 PM | [Apply](https://careers-daytonfreight.icims.com/jobs/18278/job?mobile=true&needsRedirect=false) |
 | **American Enterprise Institute** | Spring Data Analyst and Education Policy Intern | Washington, DC | Internship | 2026-10-05 6:17 PM | [Apply](https://internships-aei.icims.com/jobs/2699/job?mobile=true&needsRedirect=false) |
@@ -755,8 +753,3 @@
 | **The Federal Reserve System** | Data Science and Business Analytics Intern | Chicago, IL | Internship | 2026-10-01 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) |
 | ↳ | Data Science Intern | Chicago, IL | Internship | 2026-10-01 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern--PhD-Data-Science-or-Computer-Science_R-0000033634) |
 | **PPG Industries** | Operations Analytics Specialist | Delaware, OH | Entry-level job | 2026-10-01 | [Apply](https://ppg.wd5.myworkdayjobs.com/PPG_CAREERS/job/USA---Delaware-Plant/Manufacturing-Data-Analyst_JR2611628) |
-| **IDeaS** | Data Science Research Intern | Bloomington, MN | Research | 2026-09-30 6:17 PM | [Apply](https://ideas-sas.icims.com/jobs/42645/job?mobile=true&needsRedirect=false) |
-| **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Entry-level job | 2026-09-30 6:07 PM | [Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false) |
-| **Atlassian** | Data Scientist Graduate | Seattle, WA | Entry-level job | 2026-09-30 6:06 PM | [Apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
-| **Valdosta State University** | Programmer Analyst I - IT Applications & Analytics ADMI | Valdosta, GA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7557064da25272e00caa) |
-| **Motive** | Data Analytics Software Engineer | Santa Clarita, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe7a25064da25272e00e6c) |

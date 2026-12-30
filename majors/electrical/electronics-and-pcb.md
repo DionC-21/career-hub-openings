@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-771 postings from the last 90 days, newest first. Updated 2026-12-29.
+764 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@
 | **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84) |
 | **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1707f3de7588c096caeffd) |
 | **TSC** | Hardware Engineering Spring Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) |
+| ↳ | Hardware Engineering Spring Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b346739266ae79a6dd83a3a) |
+| **Apex** | Avionics Engineer (Early) | Los Angeles, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6a56d3df21f64463ad357159) |
 | **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH; Hudson, NH | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) | White Sands, NM | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) |
 | **Murata Americas** | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Internship | 2026-12-28 3:15 PM | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
@@ -768,12 +770,3 @@
 | **Varda Space** | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
 | **Northrop Grumman** | 2027 Hardware Electronics Engineer Intern – Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca2225c3c457517cc41ae) |
 | ↳ | 2027 Associate Hardware Electronics Engineer - Rolling Meadows IL | Rolling Meadows, IL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca21ba50cad631fd81b60) |
-| **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
-| **Amazon** | Cloud Hardware Development Engineer 1 – Early Career | Austin, TX; Cupertino, CA | Entry-level job | 2026-09-30 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027) |
-| **Lindsay Corporation** | Hardware Engineering Intern | Omaha, Nebraska | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd795d372c01f6cd720af9) |
-| **Heron Power** | Intern, Electronics Design Engineer, Summer 2027 | Scotts Valley, CA | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd2c620e027c0f3b393cd5) |
-| **Draper** | Integrated Circuits Intern | Cambridge, MA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd407c4ac55253f5d5c1ad) |
-| **Capgemini** | PCB Design Engineer | Milano, Texas | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf59e4ac55253f5d5ab48) |
-| **Moog Inc.** | Intern, Hardware Design Engineering | Mineral Wells, TX | Internship | 2026-09-30 ~7:47 AM | [Apply](https://jobright.ai/jobs/info/6aa0fc86dbc0e60e37e10117) |
-| **Northrop Grumman** | 2026 Associate/Electronics Engineer - Top Secret - Dulles VA | Dulles, VA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abc5144fbb3359bcc7d1596) |
-| **LifeLens Technologies, Inc.** | Electrical Engineer: Hardware Development | Ivyland, PA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aad871a0ebc8fb2313ea1b4) |

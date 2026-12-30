@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,380 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,374 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **TMG Construction Corporation** | Construction Intern | Leesburg, VA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad90700950ef68d5184cf04) |
+| **Sunpro Corporation** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91a9db0725dc268dd9c37) |
+| **Suncore** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad918e667bec1d0d9c83369) |
+| **Quanta Services, Inc.** | Construction Management Intern | Beaumont, TX | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad923d754bbabbab070d10f) |
 | **North Carolina Department of Agriculture and Consumer Services** | Construction Engineering Intern | Manchester, IA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad92110950ef68d5184e537) |
 | **Geneva Rock Products** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad918d354bbabbab070c900) |
 | **Clyde Companies, Inc.** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91dbc54bbabbab070cc5c) |
@@ -298,6 +302,18 @@
 | **Landmark Properties, Inc.** | Construction Intern - Summer 2027 (Midwest) | West Lafayette, IN | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa174b43272060a8e3efd70) |
 | **Zoria Construction NY, Inc.** | Construction Intern | New York City metropolitan area | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf25ddd9621c5b283930b8) |
 | **Virgina Dept Of Transporation** | 98017 - EDGE Construction Engineering | Staunton, VA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2ee251508734c1530c959) |
+| **Tepa Companies** | Construction Intern - Summer 2026 | Warner Robins, GA | Internship | 2026-12-19 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6a70251acd3bac13d3709ae5) |
+| **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 | Vancouver, WA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
+| **EMCOR Group, Inc.** | Construction Superintendent Intern (Summer 2026) | Raleigh, NC | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6a520db28a74e077472f2d73) |
+| **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
+| **WW Clyde** | Heavy Civil Construction Intern - Summer 2026 | Englewood, CO | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6afa56591465de0d45f85f61) |
+| **Suncore** | Heavy Civil Construction Intern - Summer 2026 | Englewood, CO | Internship | 2026-11-15 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6afa55df1465de0d45f85f4e) |
+| **WW Clyde** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af6577a80054650a5e7e46d) |
+| **Sunpro Corporation** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af655df79862a378dcf2faa) |
+| **Suncore** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af6588f323c531f31e32301) |
+| **Geneva Rock Products** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af657f780054650a5e7e4a3) |
+| **Clyde Companies, Inc.** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af655dd79862a378dcf2fa8) |
+| **Hoar Construction** | Construction Internship Fall 2026 | Tyler, TX | Internship | 2026-10-08 ~1:11 PM | [Apply](https://jobright.ai/jobs/info/6ac7b2e6fcdafb60c6a4546b) |
 | **AECOM** | Construction Safety Intern – AECOM Hunt | Cleveland, OH | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abda52b372c01f6cd7218f5) |
 | **Inland Group** | Construction Project Engineer Intern | Spokane, WA | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd94c0d9621c5b2838d1b6) |
 | **Baxter & Woodman** | Construction Engineer I | Crystal Lake, IL | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6aaafc2d40807b73bd3931f4) |
@@ -312,18 +328,6 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Construction Inspector I/II (Engineering) | Suffolk, VA | Entry-level job | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6abd1d268ff3fb9b3bc6e62c) |
 | **Jarbo Collection** | Project Engineer - HVAC and Plumbing Construction, Kansas City | Kansas City, MO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7a1d9621c5b2838e17f) |
 | **ArchKey Solutions** | Construction Management Intern – Service | Fenton, MO | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abd622d4ac55253f5d5d1ec) |
-| **Tepa Companies** | Construction Intern - Summer 2026 | Warner Robins, GA | Internship | 2026-12-19 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6a70251acd3bac13d3709ae5) |
-| **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 | Vancouver, WA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
-| **EMCOR Group, Inc.** | Construction Superintendent Intern (Summer 2026) | Raleigh, NC | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6a520db28a74e077472f2d73) |
-| **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
-| **WW Clyde** | Heavy Civil Construction Intern - Summer 2026 | Englewood, CO | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6afa56591465de0d45f85f61) |
-| **Suncore** | Heavy Civil Construction Intern - Summer 2026 | Englewood, CO | Internship | 2026-11-15 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6afa55df1465de0d45f85f4e) |
-| **WW Clyde** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af6577a80054650a5e7e46d) |
-| **Sunpro Corporation** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af655df79862a378dcf2faa) |
-| **Suncore** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af6588f323c531f31e32301) |
-| **Geneva Rock Products** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af657f780054650a5e7e4a3) |
-| **Clyde Companies, Inc.** | Heavy Civil Construction Intern - Summer 2026 | Apache Junction, AZ | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6af655dd79862a378dcf2fa8) |
-| **Hoar Construction** | Construction Internship Fall 2026 | Tyler, TX | Internship | 2026-10-08 ~1:11 PM | [Apply](https://jobright.ai/jobs/info/6ac7b2e6fcdafb60c6a4546b) |
 | **Granite Construction** | Intern – Construction/Engineering (Garland, TX) | Garland, TX | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc5ab3fbb3359bcc7d177b) |
 | **AECOM** | Graduate Construction Project Engineer – AECOM Hunt | Dallas, TX | Entry-level job | 2026-09-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6abc4369a9a644f96568b2f5) |
 | **Simon** | SIMON / Construction Intern Eastern CO | Sterling, CO | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc337c7119e56191cec115) |
@@ -359,8 +363,8 @@
 | **Jacobs** | Entry Level Construction Project Engineer | St. Louis, MO 63102 | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc3c6d92b2612ef0f8dc46) |
 | **AECOM Hunt** | Construction Intern – AECOM Hunt | Chicago, IL | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb2031ee0b348be729dc8c) |
 | **Gilbane Building** | Field Engineer I- Commercial Construction | Glen Oaks, New York | Entry-level job | 2026-09-27 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6ab9c5fc3a2ec87116e28c72) |
-| **Mortenson** | Quality Engineer I - Data Center Construction | Pampa, TX, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a3baddf982bb239f812d09c) |
-| ↳ | Quality Engineer I - Data Center Construction | TBD, Pampa, TX, 79065, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2a2706d3ec8317fe1420da) |
+| **Mortenson** | Quality Engineer I - Data Center Construction | TBD, Pampa, TX, 79065, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2a2706d3ec8317fe1420da) |
+| ↳ | Quality Engineer I - Data Center Construction | Pampa, TX, US | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a3baddf982bb239f812d09c) |
 | ↳ | Quality Engineer I - Data Center Construction | Pampa, Texas | Entry-level job | 2026-09-27 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a635f915c7e2d715ebabb65) |
 | **HNTB** | Construction Management Intern- Summer 2027 | Salt Lake City, UT | Internship | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab97d1cd7fde2c08ec8e170) |
 | **Gilbane Building** | Field Engineer I- Commercial Construction | New York, NY | Entry-level job | 2026-09-27 | [Apply](https://jobright.ai/jobs/info/6ab9e42039fd8792cb7416ab) |
@@ -1198,8 +1202,8 @@
 | ↳ | Construction Superintendent Intern (Summer 2027) | King of Prussia, Pennsylvania | Internship | 2026-07-24 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a52722c9fbdab22fe13b978) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Salt Lake City, Utah | Internship | 2026-07-24 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a53524a9fbdab22fe13f063) |
 | ↳ | Construction Superintendent Intern (Summer 2027) | Houston, Texas | Internship | 2026-07-24 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a4dfce69469c0662034a0f8) |
-| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | San Diego, CA | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a0e1b3147fea1610bca708c) |
-| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Vancouver, WA | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a0dfa48beb4d73cb622d920) |
+| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Vancouver, WA | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a0dfa48beb4d73cb622d920) |
+| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | San Diego, CA | Entry-level job | 2026-07-24 | [Apply](https://jobright.ai/jobs/info/6a0e1b3147fea1610bca708c) |
 | ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Poway, CA | Entry-level job | 2026-07-23 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/69f1041eecbc8c2f73203347) |
 | ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Tacoma, WA | Entry-level job | 2026-07-23 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/69f1419e8feca91f1491f642) |
 | **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | White Plains, NY | Internship | 2026-07-23 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6a456aed4f64ba41dcb4d519) |
@@ -1208,8 +1212,8 @@
 | **BlueLine Property Management Company** | Construction Field Engineer | Missoula, MT | Entry-level job | 2026-07-23 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6a620c59f3a0803d5a4341f2) |
 | **Flatiron Construction** | Preconstruction Intern | San Diego, CA | Internship | 2026-07-23 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a61f3c5d51f6101c8fbe391) |
 | **Kittle Property Group** | Construction Intern (Fall 2026 Semester) | San Antonio, TX | Internship | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a62ca19426d415f66360742) |
-| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Honolulu, HI | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/69f1419fb27fee43e8cd828d) |
-| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Anchorage, AK | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a0dd12083d7144289812b91) |
+| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Anchorage, AK | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a0dd12083d7144289812b91) |
+| ↳ | Field Engineer 1 - Northwest (Heavy Civil) | Honolulu, HI | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/69f1419fb27fee43e8cd828d) |
 | **JH Kelly, LLC** | Field Engineer - Mechanical Construction | Boise, ID | Entry-level job | 2026-07-23 | [Apply](https://jobright.ai/jobs/info/6a686b6bc1787161d14447e7) |
 | **Walbridge** | Construction Intern - Summer 2027 | Rhode Island | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a61392111edf44d7915f8bc) |
 | ↳ | Construction Intern - Summer 2027 | Vermont | Internship | 2026-07-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a6139207196365a6f0098dc) |
@@ -1374,15 +1378,5 @@
 | ↳ | Field Engineer Intern Job Details / PCL Construction | San Diego, CA, US | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b08b971cd25b06f92882) |
 | **HII** | CONSTRUCTION SUPERVISOR SKILLBRIDGE INTERN Job Details / Huntington Ingalls | Newport News, Virginia | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b17dc2d11a6a46672de6) |
 | **Engineering & Construction Innovations, Inc. (ECI)** | Construction Internship Application - Summer 2027 | Roberts, WI | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a32b29ece501060b5ce9cca) |
-| **Kleinfelder** | Construction Materials Technician Intern | US-UT-Taylorsville | Internship | 2026-07-03 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a0f8ff880bf0430c763518e) |
-| ↳ | Construction Materials Technician Intern | Taylorsville, UT, US | Internship | 2026-07-03 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a0f8ff480bf0430c7635182) |
-| **Wells** | JUNIOR PRECONSTRUCTION ENGINEER | Waukesha, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f10ded8feca91f1491e1fd) |
-| **Kiewit** | Field Engineer 1 - Northwest (Heavy Civil) | Federal Way, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/69f140d88d8d624381a9b3ea) |
-| **Keeley Construction Group** | Summer 2027 Construction Estimating Internship | Fargo, North Dakota | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c67c2d11a6a4666f6f9) |
-| ↳ | Summer 2027 Construction Management Internship | Charlotte, North Carolina | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c63c2d11a6a4666f6f6) |
-| ↳ | Summer 2027 Construction Management Internship | St. Louis, Missouri | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c62c2d11a6a4666f6f4) |
-| ↳ | Summer 2027 Construction Management Internship | New Braunfels, Texas | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c5e3dbab558e29a7881) |
-| ↳ | Summer 2027 Traveling Construction Management Internship | Canton, Ohio | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a468c5c8204a812e98c8d35) |
-| **Gannett Fleming** | Staff Engineer, Construction Services | Laredo, TX, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42c7731cc9cc2b12fecca6) |
-| **Eureka Casino Resort** | Construction Engineer | Seabrook, NH 03874, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a464394971cd25b06f8d082) |
-| **Austin Commercial** | Construction Engineering Internship (Texas/Arizona/Florida/California) - Austin Commercial | Phoenix, Arizona | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46e9adc2d11a6a466710eb) |
+| **Kleinfelder** | Construction Materials Technician Intern | US-UT-Taylorsville | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f8ff880bf0430c763518e) |
+| ↳ | Construction Materials Technician Intern | Taylorsville, UT, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f8ff480bf0430c7635182) |

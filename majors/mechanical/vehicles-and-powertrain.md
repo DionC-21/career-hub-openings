@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-146 postings from the last 90 days, newest first. Updated 2026-12-29.
+144 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -150,5 +150,3 @@
 | **AeroNex Systems** | Vehicle Integration & Test Engineer Intern | United States | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac46aad0e027c0f3b3aaab9) |
 | **Northrop Grumman** | 2027 Vehicle Engineer Intern | Iuka, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe9b378ff3fb9b3bc74b06) |
 | **RTX** | Engine Design & Systems Integration Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef3174ac55253f5d63ab2) |
-| **Rivian** | Early Career - Validation Engineer, Powertrain | Plymouth, MI | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a985f0dc8ed473c5c763b18) |
-| **Varda Space Industries** | Vehicle Integration & Test Internship - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |

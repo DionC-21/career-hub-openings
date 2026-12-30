@@ -2,12 +2,17 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-192 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+195 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |
 | **Xanterra Travel Collection** | *Summer 2026 Sustainability Intern - Oasis at Death Valley | Death Valley, CA | Internship | 2026-11-06 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aee2782c7498922fe0c8ef9) |
+| **Molson Coors Beverage Company** | Supply Chain Environmental & Sustainability Intern | Milwaukee, WI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb6c064da25272dfef53) |
+| **Kawi Energy Group Corp** | Energy Engineer 9.26 | New Brunswick, NJ | Entry-level job | 2026-09-30 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6a98998911f73b6462c8f991) |
+| **Trane Technologies** | Energy Engineer | Willowbrook, Illinois of America | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/69eb4b5016b2612c2a11aca1) |
+| ↳ | Energy Engineer | Willowbrook, IL | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6a6a48d48693c23e7fb79dc5) |
+| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - New York, NY | New York, NY | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6aab39584be87a72913a3df8) |
 | **Xcel Energy** | Commercial Energy Efficiency Engineering Intern- CO, MN | Denver, CO | Internship | 2026-09-28 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6a9e544149f4604c7894e913) |
 | **Willdan** | Energy Efficiency Auditor | Maspeth, NY | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6a60c1efe3f5ff347d7c57eb) |
 | **RoShay Services** | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-09-26 ~7:15 PM | [Apply](https://jobright.ai/jobs/info/6ab81f4e62bb1fbd451deaf9) |
@@ -195,6 +200,4 @@
 | ↳ | Energy Engineer I | Remote - Pennsylvania, US | Entry-level job | 2026-07-06 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a354255ce501060b5cf3885) |
 | ↳ | San Antonio Energy Engineer I | San Antonio, TX - East Ramsey, US | Entry-level job | 2026-07-06 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a21de41338c012305121554) |
 | ↳ | Energy Engineer I | Maryland | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a51146678e364789ca588db) |
-| **Tesla** | Internship, Modeling & Architecture Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-03 ~5:36 AM | [Apply](https://jobright.ai/jobs/info/6a47632e0dd56c76cc2fc9ba) |
-| **Nestlé Health Science** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a1af3dbab558e29a7ff3) |
-| **Nestlé** | R&D Sustainability Intern - Nestlé Health Science | Bridgewater, NJ, US, 08807 | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4698274f64ba41dcb54142) |
+| **Tesla** | Internship, Modeling & Architecture Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47632e0dd56c76cc2fc9ba) |

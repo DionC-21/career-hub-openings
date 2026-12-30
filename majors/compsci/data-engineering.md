@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-576 postings from the last 90 days, newest first. Updated 2026-12-29.
+570 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -576,9 +576,3 @@
 | **OpenAI** | Data Engineer, Hardware & Consumer Devices | San Francisco; United States | Entry-level job | 2026-10-01 10:49 AM | [Apply](https://jobs.ashbyhq.com/openai/c25fd30e-056e-4a26-af80-7ea1074fc56e) |
 | **Sentinel Technologies** | Junior Data Engineer | Wakefield, Massachusetts | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac09bc3064da25272e09859) |
 | **Peraton** | Junior Data Engineer / Active Secret | Beltsville, MD | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aac04103e3ce93970c7b245) |
-| **Dow** | Data Engineer / Data Platform Engineer Internship Spring 2027 Semester at the Dow Delivery Center at UIUC (Champaign, IL) | Champaign, IL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd56c00e027c0f3b395192) |
-| **NISC** | Intern - Data Engineer | Lake Saint Louis, MO | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601edef18223c854f179) |
-| ↳ | Intern - Data Engineer | Cedar Rapids, IA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601add171c7285791e6f) |
-| **Summit Utilities** | Data Engineer I | Denver, CO | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd5111064da25272dfcf1b) |
-| **MFS Investment Management** | Spring 2027 Investment Data Engineer Co-op (January - June) | Boston, MA | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6abd175f0e027c0f3b393573) |
-| **OneImaging** | Associate Data Engineer (Miami Only) | Miami, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abb2283be5f1e9325119c00) |

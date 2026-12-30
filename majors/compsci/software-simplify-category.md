@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-789 postings from the last 90 days, newest first. Updated 2026-12-29.
+784 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -191,6 +191,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Roche** | North America Data Support Intern | Branchburg, NJ | Internship | 2026-12-22 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
 | **National Laboratory of the Rockies** | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Internship | 2026-12-22 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
 | **Faith Technologies** | Digital Analyst Intern | Menasha, WI | Internship | 2026-12-22 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
+| **Copart** | Strategic Analyst Intern | Dallas, TX | Internship | 2026-12-22 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) |
 | **Seagate Technology** | Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling | United States | Internship | 2026-12-21 9:14 PM | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) |
 | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | Internship | 2026-12-21 9:14 PM | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) |
 | **Seagate Technology** | Manufacturing Execution Systems Intern | Londonderry, UK | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors) |
@@ -235,7 +236,6 @@ The title of these roles does not name the field, so read the posting before you
 | **WEG** | Application Engineer Intern | Duluth, GA | Internship | 2026-12-17 5:02 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
 | **Resources for the Future** | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | Research | 2026-12-17 2:49 PM | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | **TikTok** | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA | Research | 2026-12-17 6:06 AM | [Apply](https://lifeattiktok.com/search/7720069798315804933) |
-| **Gournay Consulting** | Systems Engineer 1 | New Hope, PA | Entry-level job | 2026-12-17 5:09 AM | [Apply](https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc) |
 | **VELCO** | GIS Intern | Rutland, VT | Internship | 2026-12-17 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | **Niantic Spatial** | PhD R&D Semantics Intern | London, UK | Internship | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c/application?embed=true) |
 | ↳ | PhD Reconstruction Research Intern | London, UK | Research | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d/application?embed=true) |
@@ -427,7 +427,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Tesla** | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Internship | 2026-11-25 6:19 PM | [Apply](https://www.tesla.com/careers/search/job/291227) |
 | **Veolia** | Energy Management Co-op | Boston, MA | Internship | 2026-11-25 2:10 PM | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559) |
 | **Wabash Valley Power Alliance** | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN | Internship | 2026-11-25 1:14 PM | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
-| **KLA** | Computational & Electromagnetics Intern | Ann Arbor, MI | Internship | 2026-11-25 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3) |
 | **Oracle** | Systems Engineer 1 | Kansas City, MO | Entry-level job | 2026-11-24 8:21 PM | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350415) |
 | **Microsoft** | Research Intern - Memory Pathfinding | Mountain View, CA | Research | 2026-11-24 8:21 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557079448) |
 | **SambaNova Systems** | Runtime Engineer Intern | Austin, TX; San Jose, CA | Internship | 2026-11-24 6:22 PM | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
@@ -584,7 +583,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Intercontinental Exchange** | Analyst – Market Data | Atlanta, GA | Entry-level job | 2026-11-10 | [Apply](https://careers-ice.icims.com/jobs/13944/job?mobile=true&needsRedirect=false) |
 | **Entegris** | Filtration Portfolio Automation Intern | Billerica, MA | Internship | 2026-11-10 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840) |
 | **Toyota Research Institute** | Robotics Intern - Teleoperation and Spatial Computing | Cambridge, MA | Internship | 2026-11-09 6:42 PM | [Apply](https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871/apply) |
-| **AO Globe Life** | Business Insights Assistant – Entry Level - Start Your Career | Remote in USA | Entry-level job | 2026-11-09 6:22 PM | [Apply](https://aoglobelifebrittmarieyarian.applytojob.com/apply/3xbEH2HrCY/---------------------------------Remote-Business-Insights-Assistant-Entry-Level-Start-Your-Career) |
 | **Aspect Capital** | Research Intern | London, UK | Research | 2026-11-09 12:47 PM | [Apply](https://aspectcapital-94a5ce.careers.hibob.com/jobs/4e8b6e36-a8e5-490d-ae8a-622f68c389f9) |
 | **Jane Street** | Formal Methods Research and Development Intern | London, UK | Research | 2026-11-09 11:45 AM | [Apply](https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002) |
 | **TikTok** | Research Engineer Intern | San Jose, CA | Research | 2026-11-09 5:13 AM | [Apply](https://lifeattiktok.com/search/7704986879082907909) |
@@ -794,6 +792,3 @@ The title of these roles does not name the field, so read the posting before you
 | **GHD** | Graduate Data Consultant | London, UK | Entry-level job | 2026-10-02 6:11 PM | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28880) |
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | Internship | 2026-10-02 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) |
 | **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
-| **Microsoft** | Research Intern - Quantum Algorithms | Redmond, WA | Research | 2026-09-30 9:09 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557021663) |
-| **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL; NYC | Entry-level job | 2026-09-30 4:36 PM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
-| **NVIDIA** | PhD Research Intern - Programming Systems | Santa Clara, CA | Research | 2026-09-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |

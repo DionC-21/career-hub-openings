@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **StructaLink Group** | Propulsion Engineering Intern | California, Maryland | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd7c844ac55253f5d5dbfc) |
 | **RTX** | Mechanical Engineer I – Energetics & Propulsion (Onsite) | Tucson, AZ | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbf606b23c6fb2b81a4200) |
 | **Sierra Space** | Propulsion Engineer I | Madison, WI | Entry-level job | 2026-09-26 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6a4fcd2f4649561ec08aeffd) |
 | **The Aerospace Corporation** | 2027 Propulsion Engineering Graduate Intern | El Segundo, CA | Internship | 2026-09-25 ~11:51 PM | [Apply](https://jobright.ai/jobs/info/6ab6e378ba1c25652c610820) |
@@ -113,4 +114,3 @@
 | **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
 | ↳ | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
-| **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |

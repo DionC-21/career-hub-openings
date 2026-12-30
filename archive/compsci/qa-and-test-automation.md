@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-423 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+421 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd4855372c01f6cd71f98f) |
+| **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
+| **BRIDOR** | Quality Assurance / Quality Control (QA/QC) Extern | Vineland, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf14d0e027c0f3b3977d8) |
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-09-29 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abc043592b2612ef0f8c66c) |
 | **Peraton** | Quality Assurance Automation Engineer | United States | Entry-level job | 2026-09-28 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6aac4145636cddf7396f31ff) |
 | **Pilgrim's** | QA Tech | Guntersville, Alabama | Entry-level job | 2026-09-28 ~5:46 PM | [Apply](https://jobright.ai/jobs/info/6abac8b77220f52e62ae82d6) |
@@ -424,8 +427,3 @@
 | **Tessera Data** | Income Verification QA Analyst, Truework | Nashville, TN | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47b14ff9cbb100d1ab0ca7) |
 | **Nokia** | Software/QA Development Coop | 1 Robbins Road, Westford, Massachusetts, 01886-4113, US | Internship | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/69f23de58feca91f14923d5a) |
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488ee54f64ba41dcb59223) |
-| **NJ Bio, Inc.** | QA/Manufacturing/Validation Support Intern | Princeton, NJ | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46961a0dd56c76cc2fa161) |
-| **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4692ed8204a812e98c8f42) |
-| **Melaleuca: The Wellness Company** | Internship 2027 - Quality Assurance Automation Engineer | Idaho Falls, ID, US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a342b9ff6b55d12c791b5f2) |
-| **Copper State Bolt & Nut Company** | QA Lab Tech | Phoenix, AZ 85017, USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4697b43dbab558e29a7daa) |
-| **Cisco** | Systems Quality Assurance Test Automation Engineer I (Full Time) - United States ENG/I&SG ETR | Maynard, Massachusetts, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46b6a40dd56c76cc2fa9ba) |

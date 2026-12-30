@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-342 postings from the last 90 days, newest first. Updated 2026-12-29.
+337 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -343,8 +343,3 @@
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Bellevue, WA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc1c2f936e4a53dadaf2) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Inland Empire, California | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc17500b01124c77e9ef) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | United States | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ab6def5d7fde2c08ec89e7f) |
-| **BKF** | Design Engineer - Land Development | San Francisco, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb372c01f6cd7213ac) |
-| ↳ | Design Engineer - Land Development | Redwood City, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb8ff3fb9b3bc715ea) |
-| ↳ | Design Engineer - Land Development | San Jose, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef9d9621c5b2838cf5a) |
-| ↳ | Design Engineer - Land Development | Pleasanton, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef9d9621c5b2838cf5b) |
-| ↳ | Design Engineer - Land Development | Walnut Creek, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef74ac55253f5d5e2b3) |

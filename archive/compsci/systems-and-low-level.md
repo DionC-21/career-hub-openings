@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-387 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+384 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,13 @@
 | **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 Job Details / Advanced Energy Industries, Inc | Fort Collins, CO | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6ae8fbad777c336eb6d687b6) |
 | **Seagate Technology** | Embedded Software Engineer (Bachelor's Level, Summer 2026 Intern) | Longmont, CO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ad28f54c4290cef1412b9e5) |
 | **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 | Fort Collins, CO | Internship | 2026-10-14 ~12:44 PM | [Apply](https://jobright.ai/jobs/info/6ac01c8e4ac55253f5d67ab7) |
+| **ArcBest** | Intern, Robotics Software Engineer - 2027 Vaux | Fort Smith, AR | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aa0be765b2d5633ef3c057c) |
+| **Ford Pro** | Embedded Software Engineer | Sunrise, FL | Entry-level job | 2026-09-30 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6abd313d064da25272dfbd0b) |
+| **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a86a1af4afae74a0834528b) |
+| **Raydar** | Robotics Software Engineer | Watertown, MA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe1afd4ac55253f5d5f876) |
+| **Marvell** | Firmware Engineer Intern | Santa Clara, CA; Westlake Village, CA | Internship | 2026-09-30 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1) |
+| **CoStar Group** | Associate Embedded Software Engineer | Sunnyvale, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abec7c3064da25272e02ea6) |
+| **CHEManager International** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf1c38ff3fb9b3bc72733) |
 | **Viasat** | Embedded Software Engineer | Duluth, GA | Entry-level job | 2026-09-29 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6a9e3b0749f4604c7894decc) |
 | **MAHLE** | Embedded Software Engineer Intern | Lockport, NY | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abbeb9ed6acfd3dd29fabc3) |
 | **Anthropic** | Research Engineer / Performance Engineer, RL Distributed Systems | San Francisco, CA / New York City, NY / Seattle, WA | Research | 2026-09-29 3:03 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5438030008) |
@@ -383,13 +390,3 @@
 | ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
 | **Northrop Grumman** | Associate Simulation Software Engineer / Simulation Software Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a46cb714f64ba41dcb54df9) |
 | **Maximus** | Junior BUR and Storage Engineer | Remote | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6a359b3929c90c607e4e2fc7) |
-| **Tesla** | Internship, Distributed Systems Software Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a458b4c971cd25b06f89272) |
-| **Schweitzer Engineering Laboratories (SEL)** | Firmware Engineer - Linux/C++ | Idaho - Boise, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461f663dbab558e29a41af) |
-| **Penn State University** | Embedded Software Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4620763dbab558e29a4279) |
-| ↳ | Simulation Software Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46200f3dbab558e29a421c) |
-| **Northrop Grumman Australia** | Associate Simulation Software Engineer / Simulation Software Engineer | Melbourne, Florida | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c6514f64ba41dcb54c72) |
-| **Nokia** | Firmware Engineer | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0d5d8d22d0d34036c9d755) |
-| **Noblis** | Control Systems Programmer | Philadelphia, PA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46dcda0dd56c76cc2fb399) |
-| **Blue Origin** | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Los Angeles, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a297e950c4972328e7e3bca) |
-| ↳ | Avionics / Embedded Software Engineer I - Early Career (2026 Starts) | Greater Seattle Area of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a35bd6cce501060b5cf55d6) |
-| **Baxter International Inc.** | Embedded Software Engineer | Skaneateles, NY, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45775948d2f00f2a86daa2) |

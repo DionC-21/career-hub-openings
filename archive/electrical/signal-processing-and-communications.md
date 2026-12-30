@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-111 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+112 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **American Electric Power** | Telecommunication Wireless & Infrastructure Engineering | Tulsa, OK | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ab44bd3ef911c35dffa47ce) |
+| **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
+| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
+| ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
 | **MIT Lincoln Laboratory** | Strategic & Long-Range Communications Intern (Summer 2027) - Group 61 | Lexington, MA | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc28dab23c6fb2b81a5998) |
 | **Merck** | 2027 Future Talent Program – Development of a Multiplex Antibody-Dependent Cellular Phagocytosis – Intern | Lower Gwynedd Township, PA | Internship | 2026-09-29 ~10:53 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b94352f093fc756e2ba) |
 | ↳ | 2027 Future Talent Program – Cellular Pharmacology – Intern | Boston, MA | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a9f5af9dacf777321a94b71) |
@@ -114,6 +118,3 @@
 | ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
 | **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |
 | **Zachary Piper Solutions** | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a509cc95165966a11619720) |
-| ↳ | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46ee42971cd25b06f90ce9) |
-| **Penn State University** | Signal Processing Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a462067c2d11a6a4666bff2) |
-| ↳ | Signal Processing Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fec07627158752a00aa) |

@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-943 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+944 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CarGurus** | Software Engineer Intern - Full Stack | Boston, MA | Internship | 2026-09-30 5:25 PM | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
+| **Dandy** | Summer 2027 Internship - Full Stack Software Engineering | New York, NY | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4111d9621c5b2838ae68) |
+| **Todd** | Fullstack Software Developer Intern (Winter '26) | United States | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcc9a10e027c0f3b3929cb) |
+| **Raydar** | Mobile Software Engineer | San Francisco, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abde2c14ac55253f5d5f16a) |
+| ↳ | iOS Software Engineer | New York, NY | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe3721d9621c5b2838e99d) |
+| **OneImaging** | Full Stack Associate Software Engineer (Miami Only) | Miami, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abb2285be5f1e9325119c02) |
 | **Safeway** | Front End Checker | Silverdale, WA | Entry-level job | 2026-09-29 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abc13a4a9a644f96568a025) |
 | **Todd** | Fullstack Software Developer Intern (Fall '26) | United States | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc46377119e56191cec601) |
 | ↳ | Frontend Software Developer Intern (Fall '26) | United States | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc32d5d6acfd3dd29fcb61) |
@@ -940,12 +946,7 @@
 | **GenPark** | Web Development Intern | San Jose, CA | Internship | 2026-07-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a47fe1af9cbb100d1ab1918) |
 | **Todd** | Fullstack Software Engineer Intern (Fall 26) | Los Angeles, CA | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a47d90d971cd25b06f92cb0) |
 | **Creatuity Corp.** | Web Development Intern - Summer 2012 | Richardson, Texas | Internship | 2026-07-03 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a3d1c64122f340d29cef3b1) |
-| **e.Republic** | Junior Full Stack Developer | Remote (United States) | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a2afef4d3ec8317fe14669c) |
+| **e.Republic** | Junior Full Stack Developer | Remote (United States) | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2afef4d3ec8317fe14669c) |
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **Todd** | Backend Software Engineer Intern (Fall 26) | Los Angeles, CA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4717ebc2d11a6a466717bc) |
-| **OPEN Healthcare** | Junior Full-Stack Web Developer | Gardena, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46958f971cd25b06f8f506) |
-| **MNJ SOFTWARE** | Python Developer - Intern | Remote (Work From Home) | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c71b0dd56c76cc2fad79) |
-| **David Joseph & Company** | Lane — Founding Full-Stack Engineer | San Francisco, California | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a45998ac2d11a6a46669b40) |
-| **CDM Smith** | Entry Full Stack Developer | Nationwide | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c37bc2d11a6a466705e8) |

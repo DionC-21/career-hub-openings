@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-90 postings from the last 90 days, newest first. Updated 2026-12-29.
+90 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -86,6 +86,7 @@
 | **Crystal Dynamics** | Gameplay Engineer Intern | Remote in USA | Internship | 2026-10-22 5:44 PM | [Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005) |
 | **Activision** | Activision 2027 Summer Internships - Game Engineering | Los Angeles, CA | Entry-level job | 2026-10-22 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6aa3c6625c11cce3603665ba) |
 | **Respawn Entertainment** | Gameplay Engineer Intern | Los Angeles metropolitan area | Internship | 2026-10-16 ~10:44 PM | [Apply](https://jobright.ai/jobs/info/6ab5db38634ec6aa7c0d15ab) |
+| **Apple** | Graphics Software Content Engineer | Orlando, FL | Entry-level job | 2026-10-15 6:33 PM | [Apply](https://jobs.apple.com/en-us/details/200689345) |
 | **Auria Space** | Unity Game Developer | Colorado Springs, CO | Entry-level job | 2026-10-08 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ac7e6b944d6e65604a0505d) |
 | **Epic Games** | Gameplay Programmer Intern | Cary, NC | Internship | 2026-10-08 ~8:09 AM | [Apply](https://jobright.ai/jobs/info/6a8e2ffa25fc4e7ae3dc0040) |
 | **Electronic Arts (EA)** | Gameplay Engineer Intern | Chatsworth, CA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ab5c3304873fd3fd852bbeb) |
@@ -95,4 +96,3 @@
 | ↳ | University - 2027 Summer Games Systems Engineer Intern - Rome, NY | Rome, NY | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a96fb7dd13b4819f39de17e) |
 | **Activision** | Activision 2027 Summer Internships - Graphics Engineering | Playa Vista, CA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5758c2ed333b4ea5c7051) |
 | ↳ | Activision 2027 Summer Internships - Graphics Engineering | Los Angeles, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa5519a930bff471a29e38e) |
-| **Pro Integrate** | Game Designer / Gameplay Developer - Remote | New York, NY | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd62638ff3fb9b3bc7057b) |

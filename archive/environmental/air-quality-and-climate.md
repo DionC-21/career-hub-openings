@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-59 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+60 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wildlife Conservation Society** | Emerging Leaders in Climate Solutions Internship | New York, NY | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd63c84ac55253f5d5d2a0) |
+| **New York State Office of Mental Health** | Air Pollution Meteorologist 1 / Trainee 1 / 2 - NY HELPS | Albany, NY | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd2411372c01f6cd71e66a) |
 | **Civil & Environmental Consultants, Inc.** | Air Quality Intern - Summer 2027 | Coraopolis, PA | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6abaefacbe5f1e93251183d7) |
 | **North Dakota Department of Environmental Quality** | Environmental Scientist for Air Quality | Bismarck, ND | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abbbee9d6acfd3dd29f9b09) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Chicago) | Chicago, IL | Internship | 2026-09-24 ~6:29 AM | [Apply](https://jobright.ai/jobs/info/6ab4e434998dd2bfaf853487) |
@@ -64,4 +66,3 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist (Air Quality) | Regional Maintenance Facility (RMF) - Eagan, MN | Entry-level job | 2026-07-20 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6a5e777727bf767ea68f6eab) |
 | **UChicago Committee on Environment, Geography and Urbanization (CEGU)** | Buro Happold – Advisory Intern: Climate Action and Resilience | Vigo County, IN | Internship | 2026-07-15 | [Apply](https://jobright.ai/jobs/info/6a58711072fe7a7b98dce674) |
 | **TPG** | Climate Impact, Intern / Fall Research Assistant | Remote United States of America | Research | 2026-07-05 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a4a7fe5971cd25b06f965ad) |
-| **TRC Companies, Inc.** | Environmental Scientist - Emissions Testing | Windsor,Connecticut,USA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a439522d820f8296e35c972) |

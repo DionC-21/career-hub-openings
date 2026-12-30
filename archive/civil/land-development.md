@@ -2,12 +2,17 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-210 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+214 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Kiewit** | Drainage Engineer Intern - Kiewit Infrastructure Engineers (Fall 2026) | Lone Tree, CO | Internship | 2026-11-19 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6aff3f2897dcc4fc8dcaa392) |
 | **VHB** | Land Development Intern - Summer 2026 | Atlanta, GA | Internship | 2026-11-10 ~2:24 PM | [Apply](https://jobright.ai/jobs/info/6ac3a8e5d9621c5b2839d1f9) |
+| **BKF** | Design Engineer - Land Development | San Francisco, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb372c01f6cd7213ac) |
+| ↳ | Design Engineer - Land Development | Redwood City, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb8ff3fb9b3bc715ea) |
+| ↳ | Design Engineer - Land Development | San Jose, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef9d9621c5b2838cf5a) |
+| ↳ | Design Engineer - Land Development | Pleasanton, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef9d9621c5b2838cf5b) |
+| ↳ | Design Engineer - Land Development | Walnut Creek, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef74ac55253f5d5e2b3) |
 | **LandDesign** | Civil Engineering Intern, Land Development | Alexandria, VA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abadc571acb8fc6f09c1fa5) |
 | ↳ | Civil Engineering Intern, Land Development | Charlotte, NC | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abadc543db4ca81fc7c4f76) |
 | ↳ | Civil Engineering Intern, Land Development | Orlando, FL | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abadc4f3db4ca81fc7c4f73) |
@@ -215,4 +220,3 @@
 | **Atwell, LLC** | Civil Engineer - Land Development | Shelby Township, Michigan | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a06fd329f57175bd581c871) |
 | **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
 | **Basis Partners** | Entry Level Drainage Engineer / Field Inspector | Colorado Springs, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32d12a910b734910711ea7) |
-| **Atwell, LLC** | Civil Engineer - Land Development (Entry) | Tampa, Florida | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a283bb9fd37e62bb47a7a6f) |

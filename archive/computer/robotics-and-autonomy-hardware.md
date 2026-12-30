@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-162 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+161 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Mechatronics Apprentice I, FTW1 - RME - Var | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7c34ac55253f5d5f4ad) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a8397f8b5a0ac0e84a26f12) |
 | **Loombotic** | Mechatronics Engineer | Austin, TX | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6ac2d300372c01f6cd7301d6) |
 | **Neuralink** | Manufacturing Intern, Surgery & Robot Hardware | South San Francisco, CA | Internship | 2026-09-27 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a0f4caa83d714428981e6ea) |
@@ -134,7 +135,7 @@
 | **SOLX** | 2027-Compute Hardware Engineer Intern | Aguadilla, PR | Internship | 2026-07-16 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6a593e62856af468ab002a9c) |
 | **Amazon** | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-16 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a5546aef2c46727285f102a) |
 | ↳ | Mechatronic Apprentice I | Waco, TX | Internship | 2026-07-16 | [Apply](https://jobright.ai/jobs/info/69cc14a68130af1ac8336647) |
-| **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - NY - Staten Island - 546 GULF AVE, US | Internship | 2026-07-15 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6a58045868d16a30e241123b) |
+| **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - NY - Staten Island - 546 GULF AVE of America | Internship | 2026-07-15 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6a58045868d16a30e241123b) |
 | **StubHub** | Software Engineer I - Core Compute Platform | New York, New York | Entry-level job | 2026-07-15 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6a4d3f21d27b2c4dda9b6c76) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Uxbridge, MA | Internship | 2026-07-15 ~8:23 AM | [Apply](https://jobright.ai/jobs/info/6a51c819ae4052672fe9ac1f) |
 | **Neuralink** | Manufacturing Intern, Surgery & Robot Hardware | South San Francisco, California | Internship | 2026-07-14 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a4048bc1afc66714d3c9d60) |
@@ -166,5 +167,3 @@
 | ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Seattle, WA | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a0fa85a80bf0430c763595f) |
 | **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
 | **Amazon** | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d3f427cdb525785fbc4c89) |
-| **TikTok** | Research Scientist Intern (Compute Platform - Database Acceleration) - 2026 Start (PhD) | San Jose, California | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2f9f0c093df201d07ae2d3) |
-| **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |

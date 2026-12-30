@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-342 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+341 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Contoro Robotics** | Robotics Engineer Intern - Test & Validation (Fall 2026) | Austin, TX | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6aaad5f7f6bd9d2d17c19d62) |
 | **ABB** | Physical AI Robotics Simulation Intern- Fall 2026 | Milpitas, CA | Internship | 2026-11-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6ae9043a061d6d7ff3d7f958) |
 | ↳ | AI Robotics Intern- Fall 2026 | Milpitas, CA | Internship | 2026-10-28 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6ae24d0beb7e8f715a60c6c0) |
+| **Abaka AI** | Robotics Research Engineer | Mountain View, CA | Research | 2026-09-30 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6aa104743b5aa83237b0b8d9) |
+| **Amazon** | Mechatronics Apprentice I, FTW1 - RME - Var | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7c34ac55253f5d5f4ad) |
 | **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a8397f8b5a0ac0e84a26f12) |
 | **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |
 | **The Aerospace Corporation** | IC 2027 Launch Vehicle Mechanisms Engineer | El Segundo, CA | Entry-level job | 2026-09-28 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6ababeff1acb8fc6f09c14af) |
@@ -285,7 +287,7 @@
 | **Kawasaki Robotics** | Robotics Test & Reliability Engineer | San Jose, CA | Entry-level job | 2026-07-16 | [Apply](https://jobright.ai/jobs/info/6a59b1fa856af468ab004f4e) |
 | **Amazon** | Mechatronic Apprentice I | Waco, TX | Internship | 2026-07-16 | [Apply](https://jobright.ai/jobs/info/69cc14a68130af1ac8336647) |
 | **Faraday Future** | Robotics Intern (Part Time) | El Segundo, California | Internship | 2026-07-15 ~10:45 PM | [Apply](https://jobright.ai/jobs/info/6a3e32d6122f340d29cf2cdc) |
-| **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - NY - Staten Island - 546 GULF AVE, US | Internship | 2026-07-15 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6a58045868d16a30e241123b) |
+| **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - NY - Staten Island - 546 GULF AVE of America | Internship | 2026-07-15 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6a58045868d16a30e241123b) |
 | **Faraday Future** | Robotics Operations & SW Test Engineer | Fremont, California | Entry-level job | 2026-07-15 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6a528279e726ec56126a35ab) |
 | **Symbotic** | New Grad- Robotics Reliability Engineer | Wilmington, MA | Entry-level job | 2026-07-15 ~12:24 PM | [Apply](https://jobright.ai/jobs/info/6a578edeefb06a45240db001) |
 | ↳ | New Grad- Robotics Reliability Engineer | USA Wilmington,  MA - HQ of America | Entry-level job | 2026-07-15 ~12:24 PM | [Apply](https://jobright.ai/jobs/info/6a578edeefb06a45240db001) |
@@ -345,6 +347,3 @@
 | **FieldAI** | Embedded Systems Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/689ac3b183d13d1f5b69c166) |
 | **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
 | **Amazon** | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d3f427cdb525785fbc4c89) |
-| **Symbotic** | New Grad- Robotics Reliability Engineer | Wilmington, MA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0cf5e0538d03366dc92fae) |
-| ↳ | New Grad- Robotics Reliability Engineer | USA Wilmington,  MA - HQ, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a0ca690963f7a67d95d9eb3) |
-| **FieldAI** | Mechanical Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/689ac3db83d13d1f5b69c196) |

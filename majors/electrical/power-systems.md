@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,206 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,193 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1199,16 +1199,3 @@
 | ↳ | Rotational Development Program Trainee (Electrical Power Systems) | San Luis Obispo, California | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa826f4654b2a9424cfb073) |
 | **BHMG Engineers, Inc.** | Associate Engineer - Transmission Line | Saint Louis, MO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf349bd9621c5b2839334a) |
 | ↳ | Associate Engineer - Substation | Saint Louis, MO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf4461d9621c5b283934e6) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Spring 2027 | Ann Arbor, MI | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6aab0b2876707040fb083d33) |
-| **Intel** | AI SOC Power Delivery Pathfinding PhD Intern | Hillsboro, OR | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd51ef4ac55253f5d5cc54) |
-| **Dominion Energy** | Engineer (Associate/Mid) - Planning Generation Interconnection | Glen Allen, VA | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6aba98d7ee0b348be729a5b1) |
-| **Pure Power Engineering** | Electrical/Solar Engineer - Utility Scale | Kansas City, KS | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6aa48c8cf7baf881567cf1db) |
-| ↳ | Electrical/Solar Engineer - Utility Scale | Denver, CO | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6aa81b133a9f0a4fe6f171dc) |
-| **WSP** | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6aa16be8ef23570cae243bb6) |
-| **Burns & McDonnell** | Assistant Substation Engineer, Transmission & Distribution (Brea) | Brea, CA | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a967686455eaf6a08c178db) |
-| **New York State Office of Mental Health** | Utility Engineering Specialist 1, Grade 18 (NY HELPS) | Syracuse, NY | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abd4041064da25272dfc47f) |
-| **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Wallingford) | Wallingford, CT | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6aa0592ddbc0e60e37e0d119) |
-| **Dominion Energy** | Associate Engineer/Engineer or Engineer Technical Specialist I/II - Substation Engineering | Glen Allen, VA | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab6dd4239fd8792cb73c756) |
-| **Burns & McDonnell** | Assistant Distribution Engineer- Distribution Modernization (Wallingford, Conshohocken, Morristown or Newton) | Wallingford, CT | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa09103dbc0e60e37e0e78a) |
-| ↳ | Assistant Substation Engineer, Electrical - Transmission & Distribution (San Diego) | San Diego, CA | Entry-level job | 2026-09-30 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6aa03d56a2266b538d22f0d1) |
-| **Southwire Company** | High Voltage Engineer Intern Job Details / Southwire Company LLC | Carrollton, GA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abccf418ff3fb9b3bc6d991) |

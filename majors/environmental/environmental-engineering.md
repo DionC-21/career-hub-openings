@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-598 postings from the last 90 days, newest first. Updated 2026-12-29.
+593 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -599,8 +599,3 @@
 | ↳ | Environmental Engineering Intern | Rockport, IN | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa48c8f8275e3a211760c12) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Omaha) | Omaha, NE | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa172a8dbc0e60e37e1151d) |
 | **WSP** | Early Professional, Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2b720e027c0f3b397ec5) |
-| **HF Sinclair** | Intern Environmental Job Details / HF Sinclair | Petrolia, Pennsylvania | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb229064da25272dfedd6) |
-| **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
-| **Novonesis** | Process Engineer - Environmental Operations | Franklinton, NC | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5b710e027c0f3b39537f) |
-| **Fishbeck** | Environmental Engineering/Geology Intern - Summer 2027 | Kalamazoo, MI | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd22ed8ff3fb9b3bc6e7dc) |
-| **SCS Engineers** | Entry-level Civil or Environmental Engineer | Blacksburg, VA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a709a10e2b7476e7b209a70) |

@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings by major](../README.md)
 
-165 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-29. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+165 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-30. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
 
 ## In person: United States
 

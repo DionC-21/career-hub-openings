@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-984 postings from the last 90 days, newest first. Updated 2026-12-29.
+977 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | **iCapital** | Python Engineer and Developer - Associate | Stamford, CT | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a88c600d34f700f87fca7d2) |
 | **Venmo** | Software Engineer - Android | New York, NY | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727) |
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1) |
+| **Techelix** | React JS internship | Palm Bay, FL | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a1c77705faf5cbe8ec5a) |
+| **Quest Analytics®,LLC** | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6afb613304af1c9f075c7654) |
 | **BAE Systems** | Web Developer | Maple Grove, MN | Entry-level job | 2026-12-28 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6b0e20fa3b4fc075c775cf1a) |
 | ↳ | Web Developer | Endicott, NY | Entry-level job | 2026-12-28 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6b0e3bbefdad843b97fdc4ac) |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | Entry-level job | 2026-12-28 8:46 PM | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
@@ -48,7 +50,6 @@
 | **Venmo** | Software Engineer, Backend Python | Austin, TX | Entry-level job | 2026-12-26 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b13675d77e3753873e1e584) |
 | **JPL** | Interactive / Web Development Intern | Harrisburg, PA | Internship | 2026-12-26 6:25 AM | [Apply](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) |
 | **Quevera** | Python API Developer - Software Engineer 0 | Annapolis Junction, MD | Entry-level job | 2026-12-26 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1) |
-| **Safari Circuits** | Web Application Developer 1 - Army Logistics | Huntsville, AL | Entry-level job | 2026-12-26 5:50 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112) |
 | **Fairwinds Technologies** | Entry Level Front End Software Engineer | Middletown, DE; Aberdeen Proving Ground, MD; United States | Entry-level job | 2026-12-26 5:41 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1) |
 | **BTI360** | UI React Engineer - Polygraph Required | Chantilly, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/69a7617176bbe83d3afac3d5) |
 | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Backend Software Engineer Intern – AutoDialer, API & Systems Integration | United States | Internship | 2026-12-25 ~7:12 PM | [Apply](https://jobright.ai/jobs/info/6b2ee82576ff64cd1eb48763) |
@@ -138,7 +139,6 @@
 | **Chewy** | Software Engineer I, Full Stack, Promotions | Boston, MA | Entry-level job | 2026-12-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aee2925c7498922fe0c90cc) |
 | **ByteDance** | Frontend Software Engineer (Multiple Positions) | Seattle, WA | Entry-level job | 2026-12-20 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf) |
 | **Notion** | Software Engineering Intern, iOS (Summer 2027) | New York, NY | Internship | 2026-12-20 ~9:24 AM | [Apply](https://jobright.ai/jobs/info/6aee20c4d20350c7a5078e44) |
-| **Techelix** | React JS internship | Palm Bay, FL | Internship | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b28c2d4095adb918528e671) |
 | **Park My Ride, LLC** | Frontend Web Developer (Astro/Javascript) - Internship (USA ONLY) | San Diego Metropolitan Area | Internship | 2026-12-19 ~6:07 PM | [Apply](https://jobright.ai/jobs/info/6b26f0988c05d77f4126a9e2) |
 | **EntropyDB** | Frontend Engineer (Intern) | United States | Internship | 2026-12-19 ~6:07 PM | [Apply](https://jobright.ai/jobs/info/6b26f9cf8adab3bec560eeb8) |
 | **IBM** | Back End Developer Intern - Poughkeepsie, NY - 2027 | Poughkeepsie, NY | Internship | 2026-12-19 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aea0f00913589212b1f2c67) |
@@ -357,7 +357,6 @@
 | ↳ | Backend Software Engineer Intern (TikTok- PGC-Digital Content Center) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a701a21160eda5948e8d48b) |
 | ↳ | Backend Software Engineer Intern (TikTok-Social-Friending) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a701a1ef5953013637f726e) |
 | ↳ | Backend Software Engineer Intern (TikTok-Search) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a701a0fc56c0956e8adda58) |
-| **Quest Analytics®,LLC** | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS | Internship | 2026-12-02 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6afb613304af1c9f075c7654) |
 | **Minnesota Timberwolves** | Junior Web Developer | Minneapolis, MN | Entry-level job | 2026-12-02 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b107d689889c8801051a88f) |
 | **Reddit** | Full-Stack Software Engineer, Signals | Remote - United States | Entry-level job | 2026-12-02 7:45 PM | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | **Cognizant** | .NET Full Stack Software Developer | United States | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b1086934594df9bdec1ed27) |
@@ -984,9 +983,3 @@
 | ↳ | Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, Washington | Entry-level job | 2026-10-01 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b) |
 | **Polimorphic** | Full Stack Engineer | New York, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac7088d8ff3fb9b3bc8fe6e) |
 | **Georgia Institute of Technology** | Web Developer | Atlanta metropolitan area | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab6a988b3db59402d101997) |
-| **CarGurus** | Software Engineer Intern - Full Stack | Boston, MA | Internship | 2026-09-30 5:25 PM | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
-| **Dandy** | Summer 2027 Internship - Full Stack Software Engineering | New York, NY | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4111d9621c5b2838ae68) |
-| **Todd** | Fullstack Software Developer Intern (Winter '26) | United States | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcc9a10e027c0f3b3929cb) |
-| **Raydar** | Mobile Software Engineer | San Francisco, CA | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abde2c14ac55253f5d5f16a) |
-| ↳ | iOS Software Engineer | New York, NY | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abe3721d9621c5b2838e99d) |
-| **OneImaging** | Full Stack Associate Software Engineer (Miami Only) | Miami, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abb2285be5f1e9325119c02) |

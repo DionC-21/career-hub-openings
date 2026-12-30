@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-872 postings from the last 90 days, newest first. Updated 2026-12-29.
+864 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -870,11 +870,3 @@
 | **Canon Information Technology Services, Inc.** | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6abe094e064da25272dffacb) |
 | **Tetra Pak** | Future Talent -Maintenance Engineer Trainee | East Coast | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf5d9f064da25272e04e3d) |
 | **Kuka Systems GMBH Branch Office Paris** | Field Service Engineer - Tampa, Florida, US | Tampa, FL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf1e18064da25272e04718) |
-| **Bureau Veritas** | Electrical Commissioning Engineer I | Mclean, Virginia | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6a32818d649fdf16292ed830) |
-| **Benefis Health System** | Maintenance Engineer I (Full Time) | Great Falls, MT | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a73679032ebbc14ffb4eb27) |
-| **WGNSTAR** | Field Service Engineer Level 1 - Wet Tools | Boise, ID | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a85d70d74e02153f1458aa0) |
-| **Mortenson** | Commissioning Engineer I | Omaha, NE | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a5de05e27bf767ea68f369c) |
-| **Gridvanta PowerTech** | Field Service Engineering Intern – Motions & Controls | St. Louis, MO | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6abce6450e027c0f3b392d7b) |
-| **Swisslog Healthcare** | Field Service Engineer - Tampa, Florida, US | Tampa, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6ac08547d9621c5b28397eab) |
-| **Swisslog** | Field Service Engineer - Tampa, Florida, US | Denver, CO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abec653372c01f6cd725a1d) |
-| **Revvity** | Field Service Engineer - NJ/NYC & Eastern PA | New Jersey | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a970ac0e4e60e4b8da5bba5) |

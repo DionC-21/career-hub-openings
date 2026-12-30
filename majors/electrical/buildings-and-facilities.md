@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-229 postings from the last 90 days, newest first. Updated 2026-12-29.
+229 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HDR** | Electrical EIT/Designer | Arlington, VA | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6aecbfcca9ea762a04091b0f) |
+| ↳ | Electrical EIT/Designer | New York, NY | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b0da78339539c788e6daaaf) |
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
 | **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Warrenville, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6aa726ac42411952ff9acb80) |
 | ↳ | Electrical Designer 1 - Nuclear Power | Chicago, IL | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abda77c064da25272dfeb93) |
@@ -48,7 +50,6 @@
 | **Stantec** | Electrical Designer - EIT | Irvine, CA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2af01082ee6486b0b54b5e) |
 | **ATS Automation, Inc** | Critical Facilities Field Service Engineer | Atlanta, GA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2af9b4fa9450e2fd07d973) |
 | ↳ | Critical Facilities Field Service Engineer | San Jose, CA | Entry-level job | 2026-12-22 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ac28890afa188b0bcdfe7) |
-| **HDR** | Electrical EIT/Designer | New York, NY | Entry-level job | 2026-12-22 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a6794fa9450e2fd0797d2) |
 | **Interface Engineering, Inc.** | Electrical Designer I (MEP) | Oakland, CA | Entry-level job | 2026-12-21 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b29c9ec8c05d77f41274980) |
 | ↳ | Electrical Designer I (MEP) | San Francisco, CA | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b29add9095adb9185293e72) |
 | **WSP in the U.S.** | Data Center Electrical Engineer, Assistant Consultant | Herndon, VA | Entry-level job | 2026-12-21 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ab6b4c29d4843569fe4ef4f) |
@@ -58,7 +59,6 @@
 | **RK Industries** | Electrical Project Engineer | Denver, CO | Entry-level job | 2026-12-18 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b25cb0c095adb9185287f9e) |
 | **McCarthy Building Companies, Inc.** | Intern Advantage Program - Nevada - Mechanical Electrical Plumbing Internship (MEP) | Reno, NV | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a9633b2cabc9f6703e1caf4) |
 | **HDR** | Electrical EIT/Designer (Movable Bridges) | Virginia Beach, VA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aeb639d65311d97105b7ff8) |
-| ↳ | Electrical EIT/Designer | Arlington, VA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aecbfcca9ea762a04091b0f) |
 | **TruNorth Automation** | Electrical Designer | White Bear Lake, MN | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6afe19520324c008a17e44cd) |
 | **ArchKey Solutions** | Electrical Design Intern | San Jose, CA | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b242e1e79cb96bfd8bf108c) |
 | **Jacobs** | Entry Level Lighting Designer | Seattle, WA | Entry-level job | 2026-12-17 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6ace51ba4391691a335abdce) |

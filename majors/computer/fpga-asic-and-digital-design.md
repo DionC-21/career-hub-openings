@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-668 postings from the last 90 days, newest first. Updated 2026-12-29.
+658 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -494,7 +494,6 @@
 | **Cirrus Logic** | Formal Verification Engineer Intern | Austin, TX | Internship | 2026-10-27 6:19 PM | [Apply](https://jobs.eu.lever.co/cirrus/533c9938-3d35-48a6-b08b-1dd1675d2bdf/apply) |
 | **SambaNova Systems** | Physical Design Engineer New Grad | San Jose, CA | Entry-level job | 2026-10-27 5:59 PM | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236609004) |
 | ↳ | Post-Silicon Validation Engineer New Grad | San Jose, CA | Entry-level job | 2026-10-27 5:59 PM | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004) |
-| ↳ | Design Verification Engineer New Grad | San Jose, CA | Entry-level job | 2026-10-27 5:58 PM | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004) |
 | **Cirrus Logic** | 2027 Internship - Formal Verification Engineer | Austin, TX | Internship | 2026-10-27 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6ae0f9e6de23f466ec8baeeb) |
 | **NVIDIA** | ASIC Physical Design Engineer, Netlisting - New College Grad 2026 | US, CA, Santa Clara, US | Entry-level job | 2026-10-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/69fd01f3432a3c4da8e00dbd) |
 | **Apple** | SoC Design Verification Engineer | Austin, TX | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0edc567c31ab34899e9cd) |
@@ -665,12 +664,3 @@
 | **Google** | Silicon Engineering Intern, BS/MS, Summer 2027 | Sunnyvale, CA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6aa7f63fa77a53f5a15768c8) |
 | **Booz Allen Hamilton** | University - Summer 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe7d1b372c01f6cd723d05) |
 | **Keysight Technologies** | Radio Frequency IC Designer Intern | Santa Rosa, CA | Internship | 2026-10-01 2:10 AM | [Apply](https://jobs.keysight.com/jobs/54210?icims=1) |
-| **Intel** | AI SOC Power Delivery Pathfinding PhD Intern | Hillsboro, OR | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd51ef4ac55253f5d5cc54) |
-| **Rivian** | Engineering Intern/Co-op - Design Verification - Neural Engine | Palo Alto, CA | Internship | 2026-09-30 6:15 PM | [Apply](https://careers.rivian.com/jobs/33833?icims=1) |
-| **Amazon Web Services (AWS)** | DFT Design Engineer I, AWS Machine Learning Acceleration | Austin, TX | Entry-level job | 2026-09-30 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ab83f44ba1c25652c612ed1) |
-| **Keysight Technologies** | RF IC Designer Intern | Santa Rosa, CA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5696372c01f6cd71fef6) |
-| **Tenstorrent** | Physical Design Engineer | Austin, Texas | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a06f2eb24dcb03739f1a7a0) |
-| **Leonardo DRS** | 2027 Summer - Digital Design / Design Verification Engineer Intern - Dallas TX | Dallas, TX | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb003b7220f52e62ae93aa) |
-| **Qualcomm** | Digital ASIC Design Engineer | San Diego, CA | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a8367491081a745e970ef66) |
-| **Positron AI** | ASIC Physical Design Engineer | United States | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf1d9064da25272dfadd3) |
-| ↳ | ASIC Design Engineer | United States | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6abcf1d60e027c0f3b392ea2) |

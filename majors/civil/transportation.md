@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,239 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,237 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@
 | ↳ | Summer 2027 Transportation Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa4654c1d92e2d05d1149df) |
 | ↳ | Traffic Engineering Intern | Irvine, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ab68a71634ec6aa7c0d2fe8) |
 | ↳ | Traffic Engineering Intern | Boise, ID | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6abab538be5f1e9325116eb5) |
+| ↳ | Transportation Intern | Houston, TX | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a1ba29124bfbce9be8c6) |
 | **Horrocks** | Engineer-In-Training - Roadway | Phoenix, AZ | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b3329a34eb7c84abddb413b) |
 | **Trilon** | Transportation Planning Intern | Houston, TX | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b2069abb60c288f0739cde2) |
 | ↳ | Transportation Engineering Intern | Houston, TX | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b2069ade336e7f922a2cf30) |
@@ -1242,6 +1243,3 @@
 | **State of Indiana** | Highway Engineering Assistant | West Lafayette, IN | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6abb1d2a3db4ca81fc7c6cdf) |
 | **HDR** | Traffic Engineering/Planning Intern (Summer 2027) | Omaha, NE | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa186903272060a8e3f02d8) |
 | **AECOM** | Transportation Engineer (EIT) | Middleton, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd638b4ac55253f5d5d275) |
-| **California Correctional Health Care Services** | Transportation Engineer | Crescent City, CA | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abdaccc4ac55253f5d5e935) |
-| **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
-| **Ciorba Group, Inc.** | Roadway Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef584be87a72913a2412) |

@@ -2,13 +2,19 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-531 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+533 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Trinnex** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6b181ce5a9b2dca430aef569) |
 | **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ec575229156218a12cf) |
 | **Jacobs** | Water Engineering Intern - Fall 2026 | El Paso, TX | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6ab7946981e327c4bf2036b1) |
+| **Baxter & Woodman** | Water Resources Engineer I | Crystal Lake, IL | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6aab17658e1bf0f764af86dd) |
+| **Bowman Consulting** | Water / Wastewater Intern - Summer 2027 | Pensacola, FL | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5a3a8ff3fb9b3bc702e5) |
+| **WSP in the U.S.** | Water Resources Engineering Intern- Summer 2027 | Sunrise, FL | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aada5716956574eac8b6edd) |
+| **WSP** | Water Resources Engineering Intern- Summer 2027 | Dallas, TX | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd1a37064da25272dfb56b) |
+| **Ciorba Group, Inc.** | Water Resources Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef77f6bd9d2d17c1a791) |
+| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Water Engineering Internship | Billings, Montana | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6a95a7559fcec5442372e252) |
 | **JMT** | Water/Wastewater Design Engineer | Denver Metropolitan Area | Entry-level job | 2026-09-29 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6abc637973339662c7723c1a) |
 | **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
 | **Franz Witte Landscape Contracting** | Engineering Intern - Civil Water Resources | Kirkland, WA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc2e2ca9a644f96568ad34) |
@@ -533,7 +539,3 @@
 | **Bowman Consulting** | Environmental & Water Intern | Davis,California,United States | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a303cf8093df201d07b049e) |
 | **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
-| **Jacobs** | Entry Level Water/Wastewater Engineer | Cary, NC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a299e260c4972328e7e4afb) |
-| **HDR** | Water Resources Designer / EIT | City of Washington County, DC | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a29af51c07d4b6ae1c4239d) |
-| **Carollo Engineers** | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2294c4757ade085b6ac642) |
-| **Arcadis** | Water Engineer | 333 South Hope Street Suite C-200 Los Angeles, CA - Bank of America Plaza, Los Angeles, CA, 90071, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46c6294f64ba41dcb54c5e) |

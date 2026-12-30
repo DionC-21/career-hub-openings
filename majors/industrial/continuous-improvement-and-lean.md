@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-290 postings from the last 90 days, newest first. Updated 2026-12-29.
+286 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pompeian** | Continuous Improvement Intern | Baltimore, Maryland | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b3471eb7705faf5cbe8e51c) |
 | **Sterling Pharma Solutions** | Operational Excellence Intern | Germantown, WI | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b34122bcf95b79b8de64f9a) |
 | **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
 | **Forward** | Productivity Engineer | Santa Clara, CA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b206038e8907145b65b69fb) |
@@ -291,8 +292,3 @@
 | ↳ | Continuous Improvement Manufacturing Internship | Milwaukee, WI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa5ecca930bff471a2a0793) |
 | **Mortenson** | Lean Engineer I | Minneapolis, MN | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeaa05372c01f6cd724d82) |
 | **Kroger** | Spring 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6fff4ac55253f5d606e4) |
-| **Chobani** | Intern - Performance Improvement and Engineering Job Details / Chobani | New Berlin, NY | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdafb04ac55253f5d5e9dd) |
-| **Johnson & Johnson MedTech** | OPEX Co-Op | Añasco, PR | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd82430e027c0f3b3962cd) |
-| **TTX Company** | Continuous Improvement Intern | Jacksonville, FL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd5e538ff3fb9b3bc703b9) |
-| **Catalent** | Continuous Improvement, Specialist | Harmans, MD | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa00d0fa2266b538d22dec8) |
-| **Textron** | 2027 Operational Excellence Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb31c8ed473c5c761916) |

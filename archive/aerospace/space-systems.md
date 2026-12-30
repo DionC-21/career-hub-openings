@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-146 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+143 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Spacecraft Systems Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6437d9621c5b2838bf7e) |
 | **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
 | ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
 | **Boeing** | Entry Level Spacecraft Integration and Test Engineer - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-09-29 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abac7927220f52e62ae827b) |
@@ -148,7 +149,3 @@
 | **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
 | **SpaceX** | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
 | ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
-| ↳ | Mechanical Engineer - Satellite Solar Array, (Starlink) | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a2997d5d3ec8317fe13f07d) |
-| ↳ | Operations Engineer, Starlink Satellites | Redmond, WA | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a3fd7df9dd7f954cafe7316) |
-| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| ↳ | Structural Repair Engineer (Struct & Payload Design Engr-General) | USA - Seal Beach, CA of America | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |

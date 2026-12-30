@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-81 postings from the last 90 days, newest first. Updated 2026-12-29.
+80 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -86,4 +86,3 @@
 | **Micron Technology** | Intern - ADV DRAM Process Integration Engineer | Boise, ID | Internship | 2026-10-09 ~8:11 AM | [Apply](https://jobright.ai/jobs/info/6a8fcf2f0bd89e205d247c53) |
 | **Intel** | Back End( BE) Process Integration Engineer | Hillsboro, OR | Entry-level job | 2026-10-08 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6aaad3ac4be87a72913a19ec) |
 | **GlobalFoundries** | Process Integration Intern, ULP CMOS Technology Development (Summer 2027) | Malta, NY | Internship | 2026-10-06 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6aba61b51acb8fc6f09bf660) |
-| **Micron Technology** | Intern - Process Development Engineer, Thin Films | Boise, ID | Internship | 2026-09-30 ~7:47 AM | [Apply](https://jobright.ai/jobs/info/6a8260dee2030208f277e952) |

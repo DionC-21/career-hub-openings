@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-391 postings from the last 90 days, newest first. Updated 2026-12-29.
+389 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
 | **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |
 | **Constellium** | Intern / Metallurgical Engineering Job Details / constellium | Ravenswood, WV | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad87e9a950ef68d518487da) |
+| **Aptar** | Material Science Lab Intern | Auburn, AL | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b0f384aadb1c9c7ace6b446) |
 | **SpaceX** | Materials Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3300e72b2cc6cccfe7f370) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6) |
 | **Charter Steel** | Materials Engineering Rotational Program - Casting | Woodstock, IL | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a905001a198864866760570) |
@@ -394,6 +395,3 @@
 | **Urschel** | Materials & Manufacturing Engineering Intern | Chesterton, IN | Internship | 2026-10-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6abfc0738ff3fb9b3bc78a02) |
 | **Swarm Aero** | Composite Engineering (M&P) Intern (Summer 2027) | Oxnard, CA | Internship | 2026-10-02 ~10:06 AM | [Apply](https://jobright.ai/jobs/info/6aa3bdb5959a10d7230d3a69) |
 | **Wagstaff, Inc.** | Metallurgical Engineer 1 TS | Spokane, WA, US | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a123bb49fdbf21f36cb5aad) |
-| **Lawrence Livermore National Laboratory** | Materials Science Division Undergraduate Intern - Winter/Spring 2027 | Livermore, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbc77d9621c5b2838d8d3) |
-| **RHI Magnesita** | Materials Science & Engineering Intern - Summer 2027 | York, PA | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd79dfd9621c5b2838c728) |
-| **Coeur Mining, Inc.** | Co-Op Student - Metallurgy | Juneau, AK | Internship | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd2b64064da25272dfbbcc) |

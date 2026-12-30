@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-236 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+238 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems, Inc.** | Engineer I - Industrial Engineer | Westminster, CO | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6abd8fc3372c01f6cd7213ff) |
+| **DENSO** | Industrial Engineer 1 (TIE) | Battle Creek, MI | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0e7ffa2266b538d2328c4) |
+| **Leonardo DRS** | 2027 Summer - Industrial Engineering Intern - Dallas TX | Dallas, TX | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb003eee0b348be729c77f) |
+| **Textron Specialized Vehicles** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97ebf872b96b1c436f1afb) |
+| **Textron** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb2ad356304a026886d4) |
+| **Southwire Company** | Industrial Engineer Intern Job Details / Southwire Company LLC | Starkville, MS | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abccf31064da25272dfa946) |
 | **Arcadis** | Industrial Water/Wastewater Intern | Raleigh, NC | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc39fe3217d1d13329dea4) |
 | **Textron Aviation** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6a974380d13b4819f39e0409) |
 | **Jensen Infrastructure** | Intern - Industrial Engineering | Fontana, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad2c27220f52e62ae8725) |
@@ -238,7 +244,3 @@
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (AZ) | Tucson, AZ | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a4cfd22d27b2c4dda9b5aaf) |
 | **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |
 | **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a47800bc2d11a6a466728be) |
-| **Teleflex** | Industrial Engineer Intern | Olive Branch, MS, USA | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46cde24f64ba41dcb54ee0) |
-| ↳ | Industrial Engineer Intern | Olive Branch, MS | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46950b4f64ba41dcb53f40) |
-| **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4917325d7b097d2df3ac2d) |
-| **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | US-MA-ANDOVER-AN1 ~ 350 Lowell St ~ AN1 ESSEX BLDG, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4673444f64ba41dcb535cb) |

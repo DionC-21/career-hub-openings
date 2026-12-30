@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2026-12-29 against 9,203 companies with an open posting.
+Checked 2026-12-30 against 9,144 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
@@ -37,7 +37,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Industrial, logistics and manufacturing
 
-4 of 50 missing: American Airlines, Adidas, Lululemon, [Milwaukee Tool](https://www.milwaukeetool.jobs/GradsAndInterns/Internships).
+5 of 50 missing: American Airlines, Adidas, Lululemon, Flexport, [Milwaukee Tool](https://www.milwaukeetool.jobs/GradsAndInterns/Internships).
 
 ## Software and tech
 

@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Environmental engineering certificates](README.md)
 
-8 courses collected on 2026-12-29. The links come from public lists and were not opened one by one, so a few may be dead.
+8 courses collected on 2026-12-30. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## General environmental engineering
 

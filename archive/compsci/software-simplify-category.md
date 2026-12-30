@@ -2,12 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-200 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+203 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Microsoft** | Research Intern - Quantum Algorithms | Redmond, WA | Research | 2026-09-30 9:09 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557021663) |
+| **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL; NYC | Entry-level job | 2026-09-30 4:36 PM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
+| **NVIDIA** | PhD Research Intern - Programming Systems | Santa Clara, CA | Research | 2026-09-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |
 | **Amazon** | Applied Science Intern - Information & Knowledge Management | Seattle, WA | Internship | 2026-09-29 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting) |
 | **Anthropic** | Claude Corps | United States | Entry-level job | 2026-09-29 6:28 PM | [Apply](https://job-boards.greenhouse.io/claudecorps/jobs/4402649009) |
 | **SOCOTEC UK & Ireland** | Survey Data Processor and Analyst | Burton upon Trent, Burton-on-Trent, UK | Entry-level job | 2026-09-29 6:07 PM | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000152460059) |

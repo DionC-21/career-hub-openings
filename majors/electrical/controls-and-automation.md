@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,202 postings from the last 90 days, newest first. Updated 2026-12-29.
+1,194 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | **Pieper Automation** | Automation Engineering Intern | New Berlin, WI | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ae5408bfb2cd420ace5dc72) |
 | **GenScript** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a8c95a3581f2d7bfdfe4950) |
 | **HealthFitness** | Process Innovation & Automation Intern | Lake Forest, IL | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201) |
+| **DC Water** | 815009-027:Summer Intern, SCADA and Process Control | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a33115592f2f616f6bfb) |
+| **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
 | **Tolunay-Wong Engineers, Inc.** | Instrumentation and Deep Foundation Testing Field Engineer | Houston, TX | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b332f578e18639b54389262) |
 | **Nestlé** | Electrical & Automation Engineer | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6ad63301950ef68d51837066) |
 | ↳ | Electrical & Automation Engineer Job Details / Nestle Operational Services Worldwide SA | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6afd696ac287c018be3aab80) |
@@ -60,7 +62,6 @@
 | **Bloom Energy** | Controls Engineering Intern | San Jose, CA | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b13382127e95e21ac71829d) |
 | **Amneal Pharmaceuticals** | Associate Automation Engineer | Branchburg Township, NJ | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af623be79862a378dcf1177) |
 | ↳ | Associate Automation Engineer | Branchburg, NJ | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af61e5aa4a5218a07e83547) |
-| **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-26 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
 | **Valorantum** | Mechanical Automation Intern | Boston, MA | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b2fcbcba1c613142a3b3785) |
 | **Blue Ventis** | Mechanical Automation Intern | Boston, MA | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b2fd29476ff64cd1eb49843) |
 | **GE Vernova** | GE Vernova Controls Engineer | Greenville, South Carolina | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a79f7a69ee17f276dbf06bf) |
@@ -1199,12 +1200,3 @@
 | **LG Energy Solution Michigan** | Controls Systems Engineer | Westborough, MA | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebea8d9621c5b283910e5) |
 | **Cortex EPCM LLC** | Controls Engineer | Saint Louis, MO, US | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a5da71ac8e3a473cb8b5068) |
 | **Baxter - Made in Italy** | Controls Engineer I | Marion, NC 28752 | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac05b190e027c0f3b3a1009) |
-| **Marotta Controls** | Spring 2027 Control Systems Engineering Internship/Co-Op | Parsippany, NJ | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6a99a6e1040e5c3d07597dea) |
-| **NEI Electric Power Engineering, Inc.** | SCADA Designer (63215) | Lakewood, CO | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6aab007b4be87a72913a2a4a) |
-| **Quartz Health Solutions** | Data Automation Engineer Intern | Madison, WI | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aaad2d2c85610f4a4841e28) |
-| **Xcel Energy** | Gas Control Intern- MN, CO | St. Paul, MN | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6aa03b17ea127c3794695ae4) |
-| **Flexport** | Automation Engineer I | Atlanta, Georgia | Entry-level job | 2026-09-30 ~8:41 AM | [Apply](https://jobright.ai/jobs/info/6a46fcc6c2d11a6a466713c3) |
-| **Johnsonville** | Electrical Controls Engineering Co-op - 2027 | Sheboygan Falls, WI | Internship | 2026-09-30 ~7:47 AM | [Apply](https://jobright.ai/jobs/info/6aa03ed43b5aa83237b07d69) |
-| **HDR** | Instrumentation & Controls Intern | Kansas City, MO | Internship | 2026-09-30 ~5:07 AM | [Apply](https://jobright.ai/jobs/info/6abcbaa34ac55253f5d5a49c) |
-| **Nexus Engineering Group** | Chemical Process and Instrumentation/Controls Engineering Internship or Co-Op (Summer 2027) | Maumee, OH | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a958e1ff28891320e85c5f2) |
-| ↳ | Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027) | Cleveland, OH | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6a958a69c8763a3a87ffa7a0) |

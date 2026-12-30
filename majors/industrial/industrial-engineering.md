@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-465 postings from the last 90 days, newest first. Updated 2026-12-29.
+459 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -465,9 +465,3 @@
 | **Pursuit Aerospace** | Industrial Engineer Co-Op For 2027 | Malden, MA | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa193032f936e4a53dac969) |
 | **Horizon Lane** | Industrial Engineering Intern | Austin, TX | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6abe391e0e027c0f3b398167) |
 | **RTX** | Industrial Engineer I (Onsite) | Manchester, IA | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6ab6de6f81e327c4bf20197c) |
-| **BAE Systems, Inc.** | Engineer I - Industrial Engineer | Westminster, CO | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6abd8fc3372c01f6cd7213ff) |
-| **DENSO** | Industrial Engineer 1 (TIE) | Battle Creek, MI | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0e7ffa2266b538d2328c4) |
-| **Leonardo DRS** | 2027 Summer - Industrial Engineering Intern - Dallas TX | Dallas, TX | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb003eee0b348be729c77f) |
-| **Textron Specialized Vehicles** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97ebf872b96b1c436f1afb) |
-| **Textron** | 2027 Industrial Engineer Intern | Augusta, Georgia | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a97eb2ad356304a026886d4) |
-| **Southwire Company** | Industrial Engineer Intern Job Details / Southwire Company LLC | Starkville, MS | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abccf31064da25272dfa946) |

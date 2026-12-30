@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-103 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+105 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MKS Inc.** | 2027 Spring Reliability Engineering Co-op (R20162) | Rochester, NY | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aa19d072f936e4a53dacf6c) |
+| **Leonardo DRS** | 2027 Summer - Safety & Reliability Engineering Intern - Melbourne FL | Melbourne, FL | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb0057be5f1e932511862d) |
 | **MACOM** | Product Reliability Engineering Intern | Lowell, MA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc36efa9a644f96568af3e) |
 | **VertoTech** | Reliability Engineering Intern | Massachusetts | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc242292b2612ef0f8d3ba) |
 | **StructaLink Group** | Reliability Engineering Intern | New York, NY | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abc9ccffe3d1e10c0200ee6) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-580 postings from the last 90 days, newest first. Updated 2026-12-29.
+574 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | **Monteith Construction Corp.** | Construction Operations Intern | Winston-Salem, NC | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b3400878c97ce6de2977a7b) |
 | **City of Philadelphia** | H.O.M.E Optimization Intern | Philadelphia, Pennsylvania | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33fa2529124bfbce9bc107) |
 | **Qube Research & Technologies** | Data Center Operations Engineer | New York, NY | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a395d746484fb75f2b30e9b) |
+| **DC Water** | 813000-362:Summer Intern, Operations Asset Management | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32b266ae79a6dd843d2) |
 | **Reworld Waste** | 2027 Summer Intern, Operations/Engineering | Tulsa, OK | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6af43958942df8dece52c4c4) |
 | **Integra** | Intern - Operations Engineering | Akron, OH | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dde4a1c613142a3bc69d) |
 | **The Waldinger Corporation** | Construction Operations Intern | Wichita, KS | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6aa3ea09c1928370a285b44d) |
@@ -579,10 +580,3 @@
 | **AJM Packaging Corporation** | Operations Intern | El Cajon, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce84ac55253f5d60553) |
 | ↳ | Operations Intern | Vineland, NJ | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce4d9621c5b2838f1aa) |
 | **Dow** | 2026-2027 U.S. Operations Intern/Co-op – Fall Posting | Freeport, TX | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa84a7ba77a53f5a15787b4) |
-| **Southwest Airline Career Page** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f38) |
-| ↳ | Summer 2027 Digital Testing & Optimization Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb2fd9621c5b2838d8c6) |
-| **AMERICAN SYSTEMS** | Junior Operations Research Analyst | Arlington County, Arlington, VA | Research | 2026-09-30 6:12 PM | [Apply](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false) |
-| **Xcel Energy** | Gas Operations Intern- CO | Denver, CO | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6aa03a9cea127c3794695ab5) |
-| **Midcontinent Independent System Operator (MISO)** | 2027 Spring Co-op - Operations Planning Engineer | Eagan, MN | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa01c3aa2266b538d22e3a1) |
-| **AeroNex Systems** | Launch Fluids & Operations Engineer Intern | Los Angeles, CA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcbd1d8ff3fb9b3bc6d85a) |
-| **Southwest Airlines** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdd3428ff3fb9b3bc72303) |

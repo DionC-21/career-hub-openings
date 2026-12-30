@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Woodward, Inc.** | Mechanical Engineer | Loves Park, IL | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b00c6b989d8ca1e84959710) |
+| **TAIT** | Mechanical Integration Intern | Lititz, PA | Internship | 2026-11-20 ~9:18 PM | [Apply](https://jobright.ai/jobs/info/6b00626de0dc96195928073f) |
+| **WSP** | Mechanical Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-11-20 ~7:07 PM | [Apply](https://jobright.ai/jobs/info/6b00c34e0f536e0ba7277085) |
+| **S&S Worldwide, Inc.** | Mechanical Engineering Intern | North Logan, UT | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6afc815b755d7cdf65800f69) |
 | **Mom's Meals / A Purfoods Company** | Production Intern (Mechanical Engineering) | Oklahoma City, OK | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b00a0db89d8ca1e84957f02) |
 | **CesiumAstro** | Summer 2027 - Mechanical Engineering Internship | El Segundo, CA | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b00a47489d8ca1e849580fc) |
 | **L3Harris Technologies** | Associate, Mechanical Engineer | Amityville, NY | Entry-level job | 2026-11-20 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afee4da72b9be368528d190) |
@@ -273,8 +277,6 @@
 | **Salas O'Brien** | Mechanical Engineering Intern - Summer 2027 | Raleigh, NC | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abbe90092b2612ef0f8b8a9) |
 | ↳ | Mechanical Engineer Internship (Summer 2027) | Bloomfield, CT | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa185d1500b01124c77d08a) |
 | ↳ | Mechanical Engineering Intern (Summer 2027) | Chicago, IL | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1a801500b01124c77e3b3) |
-| ↳ | Mechanical Engineering Intern (Summer 2027) | Greenwood Village, CO 80112 | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1a8002f936e4a53dad498) |
-| ↳ | Mechanical Engineering Intern (Summer 2027) | Madison, WI 53717 | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa185d1ef23570cae2443b3) |
 | ↳ | Mechanical Engineering Intern (Summer 2027) | Newton, MA | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1a7f9ef23570cae2456b1) |
 | **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern | Nashville, TN | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6af73226e3d8d612bf420c71) |
 | **Farnsworth Group, Inc.** | Mechanical Engineering Intern - Summer 2027 | Colorado Springs, CO | Internship | 2026-11-13 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd490c0e027c0f3b394c59) |
@@ -1676,6 +1678,17 @@
 | **GITAI** | Mechanical Engineering Intern / Co-op, Satellite Bus | Los Angeles, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa263dbb1f8967ceb444) |
 | ↳ | Mechanical Engineering Intern / Co-op, Rocket Motors | Torrance, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa653e3ce93970c7e20e) |
 | **BAE Systems, Inc.** | Supplier Quality Engineer I - Mechanical Commodity | Westminster, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac030c6372c01f6cd72b1a5) |
+| **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern - Fall 2026 | Merritt Island, FL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a875c23d34f700f87fc4f93) |
+| **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
+| **Varian** | Mechanical Engineering Co-op Fall 2026 | United States | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff49f672b9be36852904f5) |
+| **LZ Technology, Inc.** | NASA, ME Major, Mechanical Engineering Support-Fall 2026/Spring | Houston, TX | Internship | 2026-11-10 ~5:48 PM | [Apply](https://jobright.ai/jobs/info/6af387bc80020ca3a8976b01) |
+| **Jacobs** | Process Mechanical Intern - Summer 2026 | Irvine, CA | Internship | 2026-11-09 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6af203cb1aaffa49f737fcd6) |
+| ↳ | Process Mechanical Intern - Summer 2026 | Redding, CA | Internship | 2026-10-30 ~5:27 PM | [Apply](https://jobright.ai/jobs/info/6ae4e8bcd7424a2a828e9eef) |
+| **Roush** | Mechanical Engineering Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a70d9dbcb96192a36845ee2) |
+| **Impulse Space** | Opto-mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad663b7950ef68d51839592) |
+| **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern (Fall 2026) | Corona, CA | Internship | 2026-10-16 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ad2959df04335fc70ed6570) |
+| **North Atlantic Industries** | Intern - Mechanical Engineer – Qualification Test (Part-Time Fall 2026) | Bohemia, NY | Internship | 2026-10-15 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac7f54fa444ac5d36f86cbf) |
+| **Voyager Technologies** | Fall 2026 Mechanical Engineering Internship | Reno, NV | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abe93f08ff3fb9b3bc74956) |
 | **SmithGroup** | Mechanical Engineering Co-op | Pittsburgh, PA | Internship | 2026-09-30 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abdbcc0d9621c5b2838d8df) |
 | **Terex Corporation** | ME Intern, Training, Part-time | Watertown, SD | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6abd8cb9d9621c5b2838ce2a) |
 | **Volvo Group** | Intern: Product Mechanical Engineer (Spring 2027) | Salem, VA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd74c5372c01f6cd720930) |
@@ -1710,17 +1723,6 @@
 | ↳ | Entry-Level Mechanical Engineer - Semiconductor - Summer 2027 | Pittsburgh, PA 15275 | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abddad9064da25272dff3f5) |
 | **FAMU National Alumni Association** | Early Career R&D Mechanical Engineer - Firing & Embedded Systems, Onsite | Albuquerque, NM | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf4a80e027c0f3b397810) |
 | **Dominion Energy** | Intern Mechanical Engineering - Millstone Nuclear | Waterford, CT | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abad1297220f52e62ae862b) |
-| **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern - Fall 2026 | Merritt Island, FL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a875c23d34f700f87fc4f93) |
-| **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
-| **Varian** | Mechanical Engineering Co-op Fall 2026 | United States | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff49f672b9be36852904f5) |
-| **LZ Technology, Inc.** | NASA, ME Major, Mechanical Engineering Support-Fall 2026/Spring | Houston, TX | Internship | 2026-11-10 ~5:48 PM | [Apply](https://jobright.ai/jobs/info/6af387bc80020ca3a8976b01) |
-| **Jacobs** | Process Mechanical Intern - Summer 2026 | Irvine, CA | Internship | 2026-11-09 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6af203cb1aaffa49f737fcd6) |
-| ↳ | Process Mechanical Intern - Summer 2026 | Redding, CA | Internship | 2026-10-30 ~5:27 PM | [Apply](https://jobright.ai/jobs/info/6ae4e8bcd7424a2a828e9eef) |
-| **Roush** | Mechanical Engineering Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a70d9dbcb96192a36845ee2) |
-| **Impulse Space** | Opto-mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad663b7950ef68d51839592) |
-| **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern (Fall 2026) | Corona, CA | Internship | 2026-10-16 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ad2959df04335fc70ed6570) |
-| **North Atlantic Industries** | Intern - Mechanical Engineer – Qualification Test (Part-Time Fall 2026) | Bohemia, NY | Internship | 2026-10-15 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac7f54fa444ac5d36f86cbf) |
-| **Voyager Technologies** | Fall 2026 Mechanical Engineering Internship | Reno, NV | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abe93f08ff3fb9b3bc74956) |
 | **Amrize** | Mechanical Engineer Intern (Summer 2027) Job Details / Amrize | Alpena, MI | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc5d71fbb3359bcc7d182e) |
 | **Schweitzer Engineering Laboratories (SEL)** | Mechanical Engineer | Pullman, WA | Entry-level job | 2026-09-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a96137ac8763a3a87ffe349) |
 | **RTX** | Mechanical Engineering Co-op (Winter/Spring 2027) | Richardson, TX | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abbcbc192b2612ef0f8ad09) |
@@ -3004,5 +3006,3 @@
 | **Seres Smith Consulting** | Mechanical Engineer | Tulsa, OK | Entry-level job | 2026-07-31 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a6ce5ecba7efe79c2f67412) |
 | **Danfoss** | Mechanical Engineering Internship, Product Development, Summer 2027 | Loves Park, IL | Internship | 2026-07-31 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a6cc7fc32f9300c3a3e50aa) |
 | **U.S. Upfitters - A Division of Driverge Vehicle Innovations** | Mechanical Assembly Fabricator | Chico, CA | Entry-level job | 2026-07-31 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a6c9ff132f9300c3a3e4308) |
-| **Raytheon** | Mechanical Engineer I | McKinney, TX | Entry-level job | 2026-07-31 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a6c697232f9300c3a3e3b82) |
-| **Craig Technologies** | Mechanical Fire Protection Engineer | Ogden, UT | Entry-level job | 2026-07-31 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a6cb778acb0a61f9dbc69bf) |

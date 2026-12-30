@@ -8,6 +8,8 @@
 | --- | --- | --- | --- | --- | --- |
 | **Roush** | Electrified Powertrain Calibration Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a5794d6a791c6211befee2a) |
 | ↳ | Electrified Powertrain Calibration Internship - Fall 2026 | Livonia, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a579448f7517b519ad5af85) |
+| **Rivian** | Early Career - Validation Engineer, Powertrain | Plymouth, MI | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a985f0dc8ed473c5c763b18) |
+| **Varda Space Industries** | Vehicle Integration & Test Internship - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
 | **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-09-28 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a8ca8062f736c304f2a7110) |
 | **MechNova** | Vehicle Integration & Test Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abb20d5ee0b348be729dcb8) |
 | **Constellium** | Automotive Packaging Engineer Intern - FALL 2026 Job Details / constellium | Van Buren Township, Michigan | Internship | 2026-09-25 ~3:09 PM | [Apply](https://jobright.ai/jobs/info/6ab6a75ad85922de20ce5fc4) |
@@ -57,8 +59,8 @@
 | **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-07-28 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a303f0e524fd5657fe0fc7b) |
 | **Clayton** | Chassis | Sacramento, CA of America | Entry-level job | 2026-07-25 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6a4729bcc2d11a6a46671a08) |
 | **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6a0e71db80bf0430c762cd6f) |
-| **Hyundai America Technical Center, Inc. (HATCI)** | Proving Ground Vehicle Test Development Engineer I Job Details / Hyundai Motor Company | California City, CA, US, 93505 | Entry-level job | 2026-07-24 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a4624fb0dd56c76cc2f6aa9) |
-| ↳ | Proving Ground Vehicle Test Development Engineer I | California City, CA, US, 93505 | Entry-level job | 2026-07-24 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a44d428bc200d552870ffd1) |
+| **Hyundai America Technical Center, Inc. (HATCI)** | Proving Ground Vehicle Test Development Engineer I | California City, CA, US, 93505 | Entry-level job | 2026-07-24 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a44d428bc200d552870ffd1) |
+| ↳ | Proving Ground Vehicle Test Development Engineer I Job Details / Hyundai Motor Company | California City, CA, US, 93505 | Entry-level job | 2026-07-24 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a4624fb0dd56c76cc2f6aa9) |
 | **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office) of America | Internship | 2026-07-24 ~8:43 AM | [Apply](https://jobright.ai/jobs/info/6a5b2a7fc8e3a473cb8af561) |
 | **Bosch** | Chassis Control Intern - Kettering University Co-Op Section A | Plymouth, MI | Internship | 2026-07-23 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6a627867c28982326de96d3c) |
 | **FEV North America, Inc.** | Engineering Assistant (Fall/Winter Intern) Engine & Hybrid Powertrain Development | Auburn Hills, MI | Internship | 2026-07-23 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a62633dc28982326de966e9) |
@@ -70,5 +72,3 @@
 | **Ford Pro** | Vehicle Dynamics Test Engineer (Motorsports) | 7295 Westwinds Blvd NW, Concord, NC 28027 | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4e531e1544d7246c0d24bc) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain Performance Test Engineer Job Details / Hyundai Motor Company | Chino, CA, US, 91710 | Entry-level job | 2026-07-05 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a4625834f64ba41dcb50ba6) |
 | **Harbinger** | Intern, Powertrain Manufacturing | Garden Grove, CA | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2cbb55f1751b183c819b99) |
-| **NXP Semiconductors** | Automotive Microprocessor Test Engineer Intern - Fall 2026 | Austin (Oakhill, Office), US | Internship | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46bc0c8204a812e98c9b72) |
-| **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Test and Development Engineer I Job Details / Hyundai Motor Company | Irvine, CA, US, 92618 | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46250707627158752a06c9) |

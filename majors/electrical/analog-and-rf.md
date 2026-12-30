@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-654 postings from the last 90 days, newest first. Updated 2026-12-29.
+646 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -324,7 +324,6 @@
 | **Mayo Clinic** | Embedded Analog Electrical Engineer | Rochester, MN | Entry-level job | 2026-11-25 6:20 PM | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396397) |
 | **Mayo Clinic Healthcare London** | Embedded Analog Electrical Engineer - Limited Tenure | Rochester, MN | Entry-level job | 2026-11-25 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b07501e2c2b1d2eebe140c7) |
 | **Mayo Clinic** | Embedded Analog Electrical Engineer - Limited Tenure | Rochester, MN | Entry-level job | 2026-11-25 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b0753cdb624dcc57de796a7) |
-| **KLA** | Computational & Electromagnetics Intern | Ann Arbor, MI | Internship | 2026-11-25 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3) |
 | **Tesla** | Internship, SI Hardware Signal & Power Integrity Engineer, SI Hardware (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-24 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6b062d240e7eacd1ea646a70) |
 | **TetraMem - Accelerate The World** | US 2026 Hardware - Analog Intern | San Jose, CA | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6ae15bd705a39c3e2c71222f) |
 | **Rocket Lab** | RF Design Engineer I | Long Beach, CA | Entry-level job | 2026-11-24 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b0612890e7eacd1ea645c71) |
@@ -653,10 +652,3 @@
 | **Apple** | Signal and Power Integrity Engineer (SI/PI) | Cupertino, CA | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abea6cb4ac55253f5d61c2e) |
 | **Infineon Technologies** | Internship - IC Analog Design | Andover, MA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe91e08ff3fb9b3bc74871) |
 | **GlobalFoundries** | RFIC GaN Power Amplifier Engineer | Essex Junction, Vermont | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6ab3f1157bd0813713314972) |
-| **Skyworks Solutions, Inc.** | Analog/Mixed-Signal Intern | Nashua, NH | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb510064da25272dfee0d) |
-| **Impulse Space** | Antenna Engineering Intern (Spring 2027) | Redondo Beach, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6aab2022f6bd9d2d17c1ba17) |
-| ↳ | RF Engineering Intern (Spring 2027) | Redondo Beach, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6aab20034be87a72913a371c) |
-| **The Aerospace Corporation** | Electromagnetic Effects Engineer | El Segundo, CA | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abd89270e027c0f3b396476) |
-| **Skyworks Solutions, Inc.** | Analog/mixed-signal Design Intern | Nashua, NH | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6629372c01f6cd7204a0) |
-| **Keysight Technologies** | RF IC Designer Intern | Santa Rosa, CA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6abd5696372c01f6cd71fef6) |
-| **Raytheon** | RF Electrical Engineer Intern (Summer 2027)(Onsite) | El Segundo, CA | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6ab32418326574570a004ffc) |

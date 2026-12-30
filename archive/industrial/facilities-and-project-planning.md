@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-68 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+67 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -73,4 +73,3 @@
 | **WSP** | Project Controls Engineer | 888 South Figueroa Street, Los Angeles, CA, 90017, US | Entry-level job | 2026-07-11 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6a3079a9093df201d07b1aad) |
 | **FlatironDragados** | Cost Engineer | Renton, WA, US | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6a2098adca8f0b365d7a238c) |
 | **PACCAR** | Material Handling Intern Fall 2026 | Columbus, MS, US, 39701 | Internship | 2026-07-03 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a478139971cd25b06f923e3) |
-| **Bechtel Corporation** | 2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer | United States | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4b693b6189f64e437eedde) |

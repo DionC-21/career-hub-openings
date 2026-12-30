@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-364 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+367 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GE Vernova** | Value Engineering Combustion - Intern | Greenville, South Carolina | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6aa01d81ea127c3794695003) |
+| **AeroNex Systems** | Launch Fluids & Operations Engineer Intern | Los Angeles, CA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcbd1d8ff3fb9b3bc6d85a) |
+| **Jarbo Collection** | Project Engineer - HVAC and Plumbing Construction, Kansas City | Kansas City, MO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7a1d9621c5b2838e17f) |
+| **Horizon Services, LLC.** | Permit Specialist (Residential HVAC & Plumbing) | Bradenton, FL | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abf33a64ac55253f5d647a9) |
+| **FAMU National Alumni Association** | Intern , R&D Graduate Year-Round - Solar Thermal Test & Demonstration, Onsite | Albuquerque, NM | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf4a3d9621c5b2838e0d3) |
 | **MAHLE** | HVAC Engineering Intern - Validation Test Support | Lockport, NY | Internship | 2026-09-29 ~10:24 PM | [Apply](https://jobright.ai/jobs/info/6abc5185fbb3359bcc7d15aa) |
 | **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Houston, TX | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6abc249592b2612ef0f8d3f4) |
 | **MAHLE** | HVAC Design & Product Engineering Intern | Farmington Hills, MI | Internship | 2026-09-29 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6abbfe177119e56191cea9db) |
@@ -368,5 +373,3 @@
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
 | **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |
-| **Rolls-Royce** | Component Design Engineer: Turbomachinery - Cold End Design (Fans, Compressors, and Rotatives) | Indianapolis, IN | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a42dd281cc9cc2b12fed2a2) |
-| **Carbon Valley Heating and Air** | HVAC Dispatcher | New Castle, Delaware | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a4a5b763dbab558e29aeeeb) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-104 postings from the last 90 days, newest first. Updated 2026-12-29.
+101 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,3 @@
 | **Siemens** | Software Engineer - C++ / Compiler | Burlington, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac5c2484ac55253f5d7815b) |
 | **Raydar** | Systems Software Engineer | San Francisco, CA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac55b3d064da25272e1678d) |
 | **Hewlett Packard Enterprise** | Systems Software Engineer Intern | Bloomington, MN | Internship | 2026-10-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401) |
-| **Rivian** | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Internship | 2026-09-30 9:14 PM | [Apply](https://careers.rivian.com/jobs/33829?icims=1) |
-| **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a86a1af4afae74a0834528b) |
-| **CHEManager International** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf1c38ff3fb9b3bc72733) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-52 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+50 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -56,5 +56,3 @@
 | ↳ | Electrical Engineer Intern, Power Electronics Job Details / Ametek, Inc. | San Diego, CA | Internship | 2026-07-16 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6a4627fe0dd56c76cc2f6d19) |
 | **Wright Electric** | Intern - Power Electronics | Ballston Spa, NY | Internship | 2026-07-14 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a55f3f1e9b77f668bd5fd15) |
 | **Starcloud** | Power Electronics Engineer | Redmond, WA | Entry-level job | 2026-07-12 ~8:07 AM | [Apply](https://jobright.ai/jobs/info/6a4226839dd7f954cafe9aa3) |
-| **Triton Systems, Inc.** | Electrical Engineer – Power Electronics, Ocean Products | Chelmsford,MA,US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a463ec1c2d11a6a4666d49a) |
-| **Penn State University** | Battery Systems Research and Development Engineer | Penn State University Park, US | Research | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a461fbf0dd56c76cc2f6459) |

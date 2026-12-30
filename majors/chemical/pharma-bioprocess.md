@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-98 postings from the last 90 days, newest first. Updated 2026-12-29.
+98 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Regeneron** | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6abfc3cf8ff3fb9b3bc78b07) |
+| **Regeneron** | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
+| ↳ | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6abfc3cf8ff3fb9b3bc78b07) |
 | **Panther Life Sciences** | Formulation Engineer | Pittsburgh, PA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b309982253dbcd7bb024221) |
 | **National Laboratory of the Rockies** | Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation | Golden, CO | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6af72fad3ba46d7b6c163e93) |
 | **Regeneron** | Process Development Associate, Purification Development | Tarrytown, NY | Entry-level job | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e6000241a73c892d42f86) |
@@ -36,7 +37,6 @@
 | **Wacker Chemical Corporation USA** | BioProcess Development Intern | San Diego, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18a0856e492f1d10aab22b) |
 | **Regeneron** | Process Development Associate - Downstream Purification | Tarrytown, NY | Entry-level job | 2026-12-08 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b180c6737079c74d5589b8b) |
 | ↳ | Process Development Engineer - Downstream Purification | Tarrytown, NY | Entry-level job | 2026-12-08 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b17f400f28a70c9094947a7) |
-| ↳ | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
 | **Avid Bioservices** | Research Associate, Formulation Development | Tustin, CA | Research | 2026-12-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ac0478c0e027c0f3b3a0a99) |
 | **Regeneron** | Process Development Engineer - Downstream Purification | Tarrytown, New York | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1ae19749662caa721ae2c9) |
 | ↳ | Process Development Associate - Downstream Purification | Tarrytown, New York | Entry-level job | 2026-12-06 | [Apply](https://jobright.ai/jobs/info/6b1a245b82dc2339512e38a0) |

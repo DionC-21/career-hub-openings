@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-58 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+60 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
+| ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Chicago) | Chicago, IL | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0591aea127c37946968ae) |
+| **Pentair** | Engineering Leadership Development Program - Computer Science / Computer Engineering | Golden Valley, MN | Entry-level job | 2026-09-30 ~6:40 AM | [Apply](https://jobright.ai/jobs/info/6aa07a625b2d5633ef3bef14) |
 | **Georgia Tech Research Institute** | Electrical and Computer Engineering Intern - Spring 2027 - ICL | Atlanta, GA | Internship | 2026-09-29 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6abbce7dd6acfd3dd29f9fc2) |
 | **General Dynamics Mission Systems** | EE /Computer Engineer internship | Manassas, VA | Internship | 2026-09-28 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6abacdbc7220f52e62ae84cf) |
 | **Barrios** | Data and Computer Engineering/Computer Science Intern | Houston, TX | Internship | 2026-09-25 10:02 AM | [Apply](https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false) |
@@ -63,4 +66,3 @@
 | **Florida Polytechnic University** | Student Worker - Computer Engineering | JD Alexander Florida Polytechnic Main Campus of America | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a50eeaa02522b5b722e6024) |
 | **Penn State University** | Computer Engineer | Penn State University Park of America | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
 | **Pennsylvania State University** | Computer Engineer | State College, PA | Entry-level job | 2026-07-04 7:04 AM | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Computer-Engineer_REQ_0000077378-2) |
-| **Penn State University** | Computer Engineer | Penn State University Park, US | Entry-level job | 2026-07-02 | [Apply](https://jobright.ai/jobs/info/6a46206c0dd56c76cc2f64e6) |
