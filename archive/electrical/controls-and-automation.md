@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-645 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+644 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -644,10 +644,9 @@
 | **HDR** | Control Systems EIT/Designer | Butte, MT | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f405391f90bd6ae23d341a) |
 | **Amazon** | Automation Engineer Apprentice | Arlington, WA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d7b45ff4ea471a51fdff36) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
-| **Samsung Semiconductor** | Automation Engineer - AMHS | Taylor, TX | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a2b3b499bf7365df089d00c) |
-| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
-| **M4 Control Systems** | Automation & Controls Intern | Sha-Get Acres, IN | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a47dc085d7b097d2df388b2) |
-| **Howmet Aerospace** | Intern - Automation Engineer - Whitehall, MI (Summer 2026) | Whitehall, MI | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a2c1846a1d15e3c552f9fd4) |
-| **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
-| **HDR** | Controls Systems Designer/EIT | United States-New York-New York | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a1e84f6dce5db1256d0f034) |
-| **Samsung Semiconductor** | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |
+| **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
+| **Samsung Semiconductor** | Automation Engineer - AMHS | Taylor, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3b499bf7365df089d00c) |
+| ↳ | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |
+| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
+| **Howmet Aerospace** | Intern - Automation Engineer - Whitehall, MI (Summer 2026) | Whitehall, MI | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c1846a1d15e3c552f9fd4) |
+| **HDR** | Controls Systems Designer/EIT | United States-New York-New York | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1e84f6dce5db1256d0f034) |

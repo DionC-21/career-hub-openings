@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-191 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+189 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -161,7 +161,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Pennsylvania State University** | Engineering Support Specialist Intern - Electronic Materials and Devices Department - Applied Research Laboratory | State College, PA | Research | 2026-08-24 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Support-Specialist-Intern_REQ_0000081764-2) |
 | **Micron Technology** | Design for Test Engineer New Grad - HBM | Richardson, TX | Entry-level job | 2026-08-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Engineer---HBM-Design-for-Test--DFT-_JR109696) |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA; Durham, NC | Internship | 2026-08-21 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Analog-Design-Engineer-Intern_R265297) |
-| ↳ | Mixed Signal Engineer Intern | Wilmington, MA; Durham, NC | Internship | 2026-08-20 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mixed-Signal-Engineer-Intern_R265299) |
 | **Qorvo** | Semiconductor Modeling, ESD, and Characterization Engineer - Modeling and ESD | Hillsboro, OR; Greensboro, NC | Entry-level job | 2026-08-19 8:44 PM | [Apply](https://careers.qorvo.com/job/Greensboro-Staff-Engineer,-Modeling-and-ESD-NC-27409/1421354000/?ats=successfactors) |
 | **Normal Computing** | Thermodynamic Hardware Resident | Palo Alto, CA; Silicon Valley, CA; NYC | Internship | 2026-08-19 4:24 AM | [Apply](https://jobs.ashbyhq.com/normalcomputing/5d57d8b1-612d-4ee0-941e-78a032a1ada2/application?embed=true) |
 | **NVIDIA** | Mixed Signal Design Intern | Santa Clara, CA | Internship | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502) |
@@ -188,7 +187,6 @@ The title of these roles does not name the field, so read the posting before you
 | **ByteDance** | XR Camera and Machine Vision Engineer New Grad | San Jose, CA | Entry-level job | 2026-08-03 5:16 AM | [Apply](https://jobs.bytedance.com/en/position/7665402536010680629/detail) |
 | **Foxconn Industrial Internet** | Electrical Engineer | Houston, TX | Entry-level job | 2026-08-03 2:11 AM | [Apply](https://foxconnassemblyllc.applytojob.com/apply/2xxaVBwO9b/Electrical-Engineer-HH) |
 | **Astera Labs** | Performance Engineer | San Jose, CA | Entry-level job | 2026-07-24 6:23 PM | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005) |
-| **SpaceX** | Test Specialist - Hardware in the Loop - Satellites | Woodinville, WA | Entry-level job | 2026-07-23 6:23 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8639553002) |
 | **TAP Engineering** | CNO Analyst / Programmer Level 0 - TAP Engineering | Hanover, MD | Entry-level job | 2026-07-23 2:16 AM | [Apply](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/CNO-Analyst-Programmer-Level-0) |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Entry-level job | 2026-07-22 6:08 PM | [Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false) |
 | **L3Harris Technologies** | Software Engineering Associate | Melbourne, FL | Entry-level job | 2026-07-21 2:04 AM | [Apply](https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors) |

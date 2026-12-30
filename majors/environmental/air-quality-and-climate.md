@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **TRC Companies, Inc.** | Environmental – Air Quality Intern | Houston, TX | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b34f0f82b2e0b30a52478d5) |
 | **Ramboll** | Intern, Air Quality | San Francisco, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b32a54b253dbcd7bb02ac19) |
 | **Arup** | Resilience Engineer Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44004af1c9f075c2e3e) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Raleigh) | Raleigh, NC | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab6253dbcd7bb0213ca) |
@@ -33,7 +34,6 @@
 | **RTX** | Application Resiliency & Governance Intern (Summer 2027) | Farmington, CT | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2d80b93830dd54935ee7) |
 | **GE Vernova** | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC; Cambridge, UK | Internship | 2026-12-09 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
 | ↳ | Supplier Sustainability & Supply Chain Decarbonization Analyst | Washington, DC | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1f1018e1c1bd2ce4b773) |
-| **TRC Companies, Inc.** | Environmental – Air Quality Intern | Houston, TX | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184736cba916cb1a635657) |
 | **Kimley-Horn** | Environmental Planning Intern - Air Quality & Noise | Los Angeles, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184bd22577beec1bc1578c) |
 | **Cboe Global Markets** | Operational Resilience & Technical Content Intern | Kansas City, MO | Internship | 2026-12-06 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aee103fe0c9de7b05f89a88) |
 | **Hatch** | Junior Climate Change Analyst | Brooklyn, NY | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af82bd042ae65e2c8f3b49a) |

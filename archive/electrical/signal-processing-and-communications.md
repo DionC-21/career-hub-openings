@@ -114,7 +114,7 @@
 | **RTX** | 2026 Signal Processing Engineer I - Onsite | US-AZ-TUCSON-849 ~ 1151 E Hermans Rd ~ BLDG 849 (External Site) of America | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a4bf107c2d11a6a4667955a) |
 | **Mazzetti** | Information Communications Technology Systems Designer | San Francisco, CA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b45e34f64ba41dcb5bf91) |
 | **Boeing** | DSP Algorithms Engineer (Entry-Level) | El Segundo, California | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a47ccfb4f64ba41dcb57747) |
-| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
-| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
-| **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |
 | **Zachary Piper Solutions** | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a509cc95165966a11619720) |
+| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
+| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
+| **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |

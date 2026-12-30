@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,049 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,047 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1049,9 +1049,7 @@
 | **Tevora** | Cybersecurity Internship Fall 2026 - Payments | Fairfax, VA | Internship | 2026-07-03 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6a35d967f6b55d12c792136b) |
 | **NHS Ayrshire & Arran** | Infrastructure Engineer - Cyber & Information Security - Armed Forces Internship | Headquarters, KY | Internship | 2026-07-03 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6a486a764f64ba41dcb58e93) |
 | **American Heart Association** | Intern, BT Cybersecurity Operations-Dallas, TX | Dallas, TX, US | Internship | 2026-07-03 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a485c705d7b097d2df39f22) |
-| **Bloom Energy** | Security Engineer | San Jose, California, US | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/69f430ed58b23a2329da9e1c) |
-| **Virtual IP** | Cyber Security Engineer intern | Texas | Internship | 2026-07-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a47fa684f64ba41dcb57fd6) |
-| **Serco** | Security Engineer I | Orlando, Florida | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a47eea8c2d11a6a46673792) |
-| **Oracle** | GDI Information Security Analyst Intern - OVIP | Austin, TX | Internship | 2026-07-03 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a0ea2b383d714428981a434) |
+| **Serco** | Security Engineer I | Orlando, Florida | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47eea8c2d11a6a46673792) |
 | **Google** | Security Engineer, Access Security Team | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f3423a58b23a2329da34f6) |
 | ↳ | Security Engineer, Access Security Team | New York, NY, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f3241ec78b9e45189537ed) |
+| **Bloom Energy** | Security Engineer | San Jose, California, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f430ed58b23a2329da9e1c) |

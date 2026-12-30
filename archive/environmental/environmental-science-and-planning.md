@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-421 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+420 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -423,7 +423,6 @@
 | **Trilon** | Environmental Scientist Intern | Orlando, FL | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a491bb94f64ba41dcb59b9f) |
 | **Bowman Consulting** | Environmental Scientist I | San Marcos,Texas,United States | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a3ae592797099171917c31b) |
 | ↳ | Environmental Scientist I | San Marcos, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1a6371547e292ae13988e3) |
-| **Apex Companies** | Environmental Scientist | Bloomington, MN | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a47fa595d7b097d2df3909a) |
-| **Bering Straits Native Corporation (BSNC)** | Jr. Geologist / Jr. Engineer | Seattle, WA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3915c07d4b6ae1c49e23) |
-| ↳ | Jr. Geologist / Jr. Engineer | Folsom, CA, USA | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b3914c07d4b6ae1c49e22) |
-| **NJ Department of Environmental Protection** | WRM-2026-6i Environmental Services Intern | Trenton, NJ | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47ab82f9cbb100d1ab0bb4) |
+| **Bering Straits Native Corporation (BSNC)** | Jr. Geologist / Jr. Engineer | Seattle, WA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3915c07d4b6ae1c49e23) |
+| ↳ | Jr. Geologist / Jr. Engineer | Folsom, CA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3914c07d4b6ae1c49e22) |
+| **Apex Companies** | Environmental Scientist | Bloomington, MN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47fa595d7b097d2df3909a) |

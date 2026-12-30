@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,501 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+2,506 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Entegris** | Quality Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa406b2422289703bd64b7e) |
+| ↳ | Material Quality Engineering Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5fd7f654b2a9424cf6a86) |
+| **The Toro Company** | Quality Engineer Intern - Ditch Witch | Perry, OK | Internship | 2026-11-05 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6ab17b8ef9692ca98b049ec5) |
+| **Tesla** | Cabin Validation Engineer, Supplier Industrialization | Fremont, CA | Entry-level job | 2026-11-05 ~4:49 AM | [Apply](https://jobright.ai/jobs/info/6aec3e838d18f1312e9272e2) |
+| **Wells Fargo** | Workflow & Quality Assurance Associate | Charlotte, NC | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aed1b42a2661405dc2c9274) |
+| **Volunteers of America Los Angeles** | Quality Assurance Reviewer | Los Angeles, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6af0ffcb7bf8e8b9eaf842e2) |
 | **Raytheon** | Metrology Database Support Engineer | Tucson, AZ | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee7bd95c81f621d3116dc4) |
 | ↳ | Quality Engineer (onsite) | Forest, MS | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aee7bc6caf8e660b87e00ba) |
 | **Metalenz** | Optical Metrology Intern | Boston, MA | Internship | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application?embed=true) |
@@ -2498,12 +2504,11 @@
 | **Pentagon Technologies** | Quality Engineer (30224) | Hayward, CA 94545 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3d5ad2882f121f56a370a5) |
 | **Inotiv** | Quality Assurance Auditor I | Gaithersburg, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a10f43b9fdbf21f36cb1c75) |
 | **Amazon** | Field Quality Assurance | Hawthorne, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f5cc480bf0430c763305a) |
-| **Hexcel Corporation** | Quality Engineering Intern | USA - WA - Kent of America | Internship | 2026-07-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a462ae5971cd25b06f8c52e) |
-| **CIRCOR International, Inc.** | Intern Mfg - Quality Engineer | Tampa, Florida | Internship | 2026-07-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a0f8a0483d714428982142e) |
-| **BAE Systems, Inc.** | Quality Engineering Intern - Summer 2026 | Manassas, Virginia | Internship | 2026-07-03 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/69f80037582f810f9c8cc78f) |
-| **Boston Scientific** | Quality Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a47ea005d7b097d2df38a85) |
-| **Ametros** | Associate, Quality Assurance | MA Wilmington, US | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46df3dc2d11a6a46670d40) |
-| **iCapital** | Quality Assurance Engineer - Analyst | Salt Lake City, Utah | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a3c54aa882f121f56a345fa) |
-| **Collins Aerospace** | Product Quality Engineer (Onsite 2nd Shift) | Melbourne, FL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6a45301f971cd25b06f87fc6) |
-| **Hexcel Corporation** | Quality Engineering Intern | Kent, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c4344f1751b183c817a60) |
+| **iCapital** | Quality Assurance Engineer - Analyst | Salt Lake City, Utah | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3c54aa882f121f56a345fa) |
+| **Hexcel Corporation** | Quality Engineering Intern | USA - WA - Kent of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a462ae5971cd25b06f8c52e) |
+| ↳ | Quality Engineering Intern | Kent, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c4344f1751b183c817a60) |
 | **California Correctional Health Care Services** | Enterprise Quality Assurance Analyst Assistant | Sacramento County, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4fec4af57ed168c3417543) |
+| **CIRCOR International, Inc.** | Intern Mfg - Quality Engineer | Tampa, Florida | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f8a0483d714428982142e) |
+| **Boston Scientific** | Quality Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ea005d7b097d2df38a85) |
+| **BAE Systems, Inc.** | Quality Engineering Intern - Summer 2026 | Manassas, Virginia | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f80037582f810f9c8cc78f) |
+| **Ametros** | Associate, Quality Assurance | MA Wilmington, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46df3dc2d11a6a46670d40) |

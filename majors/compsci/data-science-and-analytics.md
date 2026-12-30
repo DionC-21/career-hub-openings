@@ -2,10 +2,19 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-747 postings from the last 90 days, newest first. Updated 2026-12-30.
+748 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **JB Harris Group** | Junior Business & Data Analyst | Newnan, GA | Entry-level job | 2026-12-30 3:20 PM | [Apply](https://jbh.bamboohr.com/careers/265/) |
+| **Astera Labs** | MRP Data Analyst Intern | San Jose, CA | Internship | 2026-12-30 1:40 PM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
+| **Green Bay Packaging** | Data Analytics Intern | Green Bay, WI | Internship | 2026-12-30 11:08 AM | [Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) |
+| **Fanatics** | Summer 2027 Internship - Manufacturing Planning & Analytics Intern | Sunnyvale, TX | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6af9ae5df015f35e7418dc13) |
+| **DC Water** | Summer Intern - IT-Data and Analytics | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) |
+| ↳ | Summer Intern - Pumping Data Analytics | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
+| ↳ | Facilities Asset Data Analytics Intern | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) |
+| **Lansing Board of Water & Light** | Data Analyst 1 - Strategic Planning | Lansing, MI | Entry-level job | 2026-12-30 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591) |
+| **Haemonetics** | Service Org Analytics Intern | Boston, MA | Internship | 2026-12-30 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
 | **We Energies** | Intern - Energy Analytics | Milwaukee, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291ffa1c613142a3ba9ea) |
 | **SWD INC** | Data Analytics/Business Intelligence Intern | Addison, IL | Internship | 2026-12-29 6:33 PM | [Apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | **SAP** | SAP iXp- Analytics Engineering iXp Intern | Houston, TX | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b2c160a7906d2159fe48a2a) |
@@ -91,13 +100,11 @@
 | **iA** | Data Analyst Intern | Binghamton, NY | Internship | 2026-12-25 10:29 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) |
 | **LG Energy Solution Vertech** | Data Science Co-op | Westborough, MA | Internship | 2026-12-25 10:18 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1) |
 | **Halff** | GIS Intern - Infrastructure Management & Data Analytics | Austin, TX | Internship | 2026-12-25 10:13 AM | [Apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) |
-| **Genuine Parts Company** | PIM Data Analyst | Birmingham, AL | Entry-level job | 2026-12-25 10:06 AM | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892) |
 | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota | Internship | 2026-12-25 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b11ec7acb4e76ecee63c540) |
 | **Meta** | Data Engineer Intern, Product Analytics (Summer 2027) | Menlo Park, CA | Internship | 2026-12-25 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6abaac6cee0b348be729ad33) |
 | **Stanford University** | Research Data Analyst | Washington, DC; Stanford, CA | Research | 2026-12-25 6:16 AM | [Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819) |
 | **University of Redlands** | Data Analyst - Inland Empire Mental Health Training & Integration Center | Redlands, CA | Entry-level job | 2026-12-25 6:01 AM | [Apply](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c) |
 | **Metropolitan Family Services** | Business Intelligence Intern - Information Systems Department | Chicago, IL | Internship | 2026-12-25 5:57 AM | [Apply](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) |
-| **Kaiser Permanente** | Data Analytics Intern | Tustin, CA | Internship | 2026-12-24 2:57 PM | [Apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
 | **SpaceX** | Software Engineer, Propulsion Simulation & Data Analysis | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a51cb5502522b5b722eb9ff) |
 | **Los Alamos National Laboratory** | Earth System Modeling and Data Analyst Intern | Los Alamos, NM | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b112f837b95ec2d6bf97bd1) |
 | **Avista** | Fleet Operations Data Intern (Data Analytics/Science, Acturial Science, Business Majors) | Spokane, WA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6afb2312317abe715a260e2a) |
@@ -177,7 +184,6 @@
 | ↳ | HR Data Analytics Intern | Milpitas, CA | Internship | 2026-12-18 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | ↳ | E-commerce Data Analytics Intern | Milpitas, CA | Internship | 2026-12-18 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
 | **Sunoco** | Data Analytics Intern | Dallas, TX | Internship | 2026-12-18 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
-| **Rosendin** | Pursuits Data Analyst | Pflugerville, TX; Sterling, VA; Anaheim, CA | Entry-level job | 2026-12-18 | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621) |
 | **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Internship | 2026-12-18 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | **EPRI** | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | Internship | 2026-12-18 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
 | **Biogen** | Real World Data Analytics Intern | Remote in USA | Internship | 2026-12-18 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
@@ -212,7 +218,6 @@
 | **Amazon** | System Development Engineer I, Central Infrastructure Analytics Team (CIAT) | Seattle, WA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b29a2598adab3bec56175c2) |
 | **Alexion** | Statistical Programming Intern | Boston, MA | Internship | 2026-12-16 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | **Airbus** | Data Analyst Intern - Support & Services | Grand Prairie, TX | Internship | 2026-12-16 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) |
-| **WPS Health Solutions** | Data Analyst Intern | Madison, WI | Internship | 2026-12-15 7:01 PM | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | **National Laboratory of the Rockies** | Graduate Student Intern (Spring Semester) – Commercial Vehicle Logistics and Data Science | Golden, CO | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b04d29d13646880439e5b68) |
 | **S&B USA Construction & Fay** | Sustainability and Business Analytics Intern- Heavy Civil Infrastructure Summer 2027 - PA | Pittsburgh, PA | Internship | 2026-12-15 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b0497097bec27df08f92497) |
 | **Federal Express Corporation** | Global Security Intern - Analytics (Summer 2027) Memphis, TN | Memphis, TN | Internship | 2026-12-15 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aece063ab48a7079381f3ec) |
@@ -293,7 +298,6 @@
 | **TikTok** | Data Scientist Intern - PhD | San Jose, CA | Internship | 2026-12-08 7:11 PM | [Apply](https://lifeattiktok.com/search/7714184011961010437) |
 | **Viking Forest Products** | Business Analytics Intern - Trading Operations | Eden Prairie, MN | Internship | 2026-12-08 6:39 PM | [Apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
 | **Virginia Green** | Applications & Analytics Intern | Richmond, VA | Internship | 2026-12-08 6:23 PM | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
-| **Fanatics** | Summer 2027 Internship - Manufacturing Planning & Analytics Intern | Sunnyvale, TX | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6af9ae5df015f35e7418dc13) |
 | **Decagon** | Data Scientist, Analytics | San Francisco; United States | Entry-level job | 2026-12-08 3:53 PM | [Apply](https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec) |
 | **IQVIA** | Analyst, Emerging BioPharma Analytics | Boston, MA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b11ede0cb4e76ecee63c6d4) |
 | **Thorlabs** | Analytics Engineer 1 | Lafayette, CO; Newton, NJ | Entry-level job | 2026-12-08 12:32 PM | [Apply](https://apply.workable.com/thorlabs/j/40BC2A67B2/apply) |
@@ -345,7 +349,6 @@
 | **RaceTrac** | Operation Data and Analytics Intern | Atlanta, GA | Internship | 2026-12-02 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | **Granite Construction** | People Analytics Intern - Data Engineering | Watsonville, CA | Internship | 2026-12-02 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
 | **JSL Technologies** | Sustainment Data Science & Analysis Support | San Diego, CA | Entry-level job | 2026-12-01 9:43 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232) |
-| **W.W. Grainger** | Data Science Intern | Lake Forest, IL | Internship | 2026-12-01 6:24 PM | [Apply](https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors) |
 | **Shamrock Foods Company** | Data Analytics Engineer Intern | Phoenix, AZ | Internship | 2026-12-01 6:11 PM | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | ↳ | Produce Analytics Intern | Phoenix, AZ | Internship | 2026-12-01 6:11 PM | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
 | **DC Public Charter School Board** | Junior Data Analytics Engineer | United States | Entry-level job | 2026-12-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b0f1e67b92357529f921110) |
@@ -360,7 +363,6 @@
 | **Avis Budget Group** | Commercial Data Analyst | Bracknell, UK | Entry-level job | 2026-12-01 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/Avis-Budget-House-HQ/Commercial-Data-Analyst_R0192098) |
 | **Zoox** | Data Scientist Intern | Boston, MA; Foster City, CA | Internship | 2026-11-30 9:31 PM | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply) |
 | **MarshBerry** | Data Analyst Intern | Beachwood, OH | Internship | 2026-11-30 6:58 PM | [Apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |
-| **JANSON** | Junior Data Analyst/Developer | Killeen, TX | Entry-level job | 2026-11-30 6:21 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699) |
 | **S&T Bank** | Analytics Intern - Commercial Banking | United States | Internship | 2026-11-30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | ↳ | Analytics Intern - Consumer Banking | United States | Internship | 2026-11-30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
 | **RaceTrac** | Payment Analytics Intern | Atlanta, GA | Internship | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
@@ -691,7 +693,6 @@
 | **Leidos** | Data Engineering & Analytics Intern | Scott Air Force Base, IL | Internship | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad137cdae21edea94fd47f6) |
 | **ZS** | Decision Analytics Associate | Bethesda, MD | Entry-level job | 2026-10-14 9:02 PM | [Apply](https://jobs.zs.com/jobs/63654?icims=1) |
 | **i360technologies** | Oracle Analytics FDI Developer | Washington, DC | Entry-level job | 2026-10-14 7:04 PM | [Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) |
-| **General Dynamics Information Technology** | Data Scientist | Hurlburt Field, FL | Entry-level job | 2026-10-14 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1) |
 | **National Security Agency** | Applied Research Mathematician / Mathematical Statistician - Entry to Experienced Level (Maryland) | Fort Meade, MD | Research | 2026-10-13 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ac61f64064da25272e191c7) |
 | **The Buckle, Inc.** | Business Intelligence Internship (Summer 2027) | Kearney, NE | Internship | 2026-10-13 ~6:26 PM | [Apply](https://jobright.ai/jobs/info/6ace951e680c80c8753bda93) |
 | **Medpace** | Junior Business Intelligence Analyst | Cincinnati, OH | Entry-level job | 2026-10-13 6:14 PM | [Apply](https://careers.medpace.com/jobs/13058?icims=1) |

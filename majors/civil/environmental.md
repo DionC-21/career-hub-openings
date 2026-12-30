@@ -6,13 +6,14 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
+| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | **Stantec** | Environmental Engineer In Training (EIT) | Fort Collins, CO | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b3457e37705faf5cbe8e0d9) |
 | **Mead & Hunt** | Civil/Environmental Engineering Summer Intern | Daytona Beach, FL | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6ad5dbdf950ef68d51832c94) |
 | **Skanska** | New Grad Environmental Engineer | Washington, DC | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8879bf680f314a29d3c161) |
 | **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | Entry-level job | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b204476cc9b43b09beb49a8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
-| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | **ERM** | Consulting Associate, Environmental Engineer | Walnut Creek, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ada24483a69033df2255e8e) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3) |
 | ↳ | Environmental Engineering Intern | Duncombe, IA | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa70248930bff471a2a2cdd) |
@@ -132,7 +133,6 @@
 | **Cornell University** | CALS- Research Technician- Department of Biological and Environmental Engineering (BEE) | Ithaca, NY | Research | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1d942dca2a1f46a5946ee6) |
 | **Packaging Corporation of America** | Environmental Engineer - All Mills | Texas | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3e4810010ec72f59a2b) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | Pittsburgh, PA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |
-| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Weber State University Department of Automotive Technology** | Environmental Compliance Intern | Ogden, UT | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18a19c6e492f1d10aab2d7) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Environmental Engineering | New York, NY | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b189b7da54f2b9c74e68d6e) |
 | **General Motors** | 2027 Summer Intern - Environmental Engineer | Warren, MI | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18808a6e492f1d10aaa172) |

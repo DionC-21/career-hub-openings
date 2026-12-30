@@ -2,16 +2,18 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-453 postings from the last 90 days, newest first. Updated 2026-12-30.
+454 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ginkgo Bioworks** | Mechatronics Engineer I | Boston, Massachusetts | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae9243f061d6d7ff3d80ba9) |
+| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Tractian** | Tractian Robotics Engineering Intern | Atlanta, GA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b342f7fcf95b79b8de65960) |
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Komatsu** | Robotics Intern | Warrendale, Pennsylvania | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b16e20aa0ce988b34cf7a26) |
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
-| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
+| **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
 | **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
 | ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
@@ -21,7 +23,6 @@
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |
-| **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32d6614eb7c84abddb2d66) |
 | **Lockheed Martin** | Manufacturing Robotics Engineer Associate | Camden, AR | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad63b72e4b94611ab83c24a) |
 | **Brewer Science** | Electro-Mechanical Systems Intern | Strafford, MO | Internship | 2026-12-26 6:03 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) |
 | **STMicroelectronics** | Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling | Edinburgh, UK | Internship | 2026-12-26 11:16 AM | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173820832) |

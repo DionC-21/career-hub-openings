@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-286 postings from the last 90 days, newest first. Updated 2026-12-30.
+289 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vishay Intertechnology, Inc.** | Lean Intern | Yankton, SD | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6afb317704af1c9f075c4f4e) |
+| **Bildt** | Production Engineer - Lean Construction / EPC Projects | United States | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b352c6754de026ba79fa397) |
+| **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b1aa4c08bc4b81ca059bda9) |
+| **Michael Foods** | Continuous Improvement Engineer Internship | Gaylord, MN | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34e1f62b2e0b30a524773a) |
+| **JBT Marel** | Continuous Improvement Engineering Intern | Sandusky, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b1872dd2577beec1bc1769d) |
 | **Pompeian** | Continuous Improvement Intern | Baltimore, Maryland | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b3471eb7705faf5cbe8e51c) |
 | **Sterling Pharma Solutions** | Operational Excellence Intern | Germantown, WI | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b34122bcf95b79b8de64f9a) |
 | **GE Vernova** | GE Vernova Materials Lean Internship – Summer 2027 | Schenectady, NY | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b173d16de7588c096cb164a) |
@@ -108,10 +113,8 @@
 | **Martin Marietta** | Intern, Continuous Improvement/Industrial Engineering (Summer 2027) | Salisbury, NC | Internship | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae255f3829a3bada1603b26) |
 | **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
 | **Magna** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-09 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) |
-| **JBT Marel** | Continuous Improvement Engineering Intern | Sandusky, OH | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b1872dd2577beec1bc1769d) |
 | **Post Holdings** | Continuous Improvement Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b18807c9ba6f7c1231d5e4d) |
 | **Sara Lee Frozen Bakery** | Engineering/Continuous Improvement Intern (Plant) | Tarboro, NC | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6ae24ddb6679108488c49cd8) |
-| **Vishay Intertechnology, Inc.** | Lean Intern | Yankton, SD | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6afb317704af1c9f075c4f4e) |
 | **Urenco Global** | 2027 UUSA Operational Excellence Intern | Eunice, NM | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17554937079c74d55867bd) |
 | **Coastal Elite Pro** | Continuous Improvement Engineering Intern – Manufacturing | Westfield, MA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b17541fd3076a5cf9a9bd29) |
 | **KLN Family Brands** | Continuous Improvement Internship | Delano, MN | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b1741d1de7588c096cb19dd) |

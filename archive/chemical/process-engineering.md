@@ -555,5 +555,5 @@
 | ↳ | Process Engineer, Iowa City Oral Care | Iowa City, Iowa of America | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a3d6377882f121f56a3733d) |
 | **Phoenix Tailings** | 3.5.Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a1d93a66b135014dbc96d47) |
 | ↳ | Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-03 ~11:54 PM | [Apply](https://jobright.ai/jobs/info/69f423dd1f90bd6ae23d3a81) |
-| **Packaging Corporation of America** | Engineer Process I | Filer City, MI 49634, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/69f8f2e6b1fc847fc1ae9c9d) |
-| **IKO North America** | Chemical Process Engineer Co-Op - Fall 2026 | Seville, OH | Internship | 2026-07-03 ~12:57 PM | [Apply](https://jobright.ai/jobs/info/6a0e4338beb4d73cb6230cb2) |
+| **Packaging Corporation of America** | Engineer Process I | Filer City, MI 49634, USA | Entry-level job | 2026-07-03 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/69f8f2e6b1fc847fc1ae9c9d) |
+| **IKO North America** | Chemical Process Engineer Co-Op - Fall 2026 | Seville, OH | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e4338beb4d73cb6230cb2) |

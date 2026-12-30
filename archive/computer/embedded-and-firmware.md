@@ -105,7 +105,6 @@
 | **ELDAEON INC.** | Embedded Systems Firmware Engineering Intern (Graduates & U.S. Persons Only) | Azusa, CA | Internship | 2026-09-15 ~3:03 PM | [Apply](https://jobright.ai/jobs/info/6aa970393387a3d9b67d52a0) |
 | **Lockheed Martin** | Embedded Software Engineer Asc - Level 1 | Grand Prairie, TX | Entry-level job | 2026-09-15 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6aa387f74233a2201a2b1e0d) |
 | **Bracco** | Firmware Engineer Co-op | Eden Prairie, MN | Internship | 2026-09-15 | [Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Firmware-Engineering-Co-op_JR100324) |
-| **Analog Devices** | Embedded Software Engineer Intern | San Jose, CA; Wilmington, MA; Durham, NC | Internship | 2026-09-15 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132) |
 | **Tesla** | Internship, Software Integration Engineer, Factory Firmware (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-09-14 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6aa8a09af5332f8b86243594) |
 | **Base Power Company** | Firmware Engineering Intern | Austin, TX | Internship | 2026-09-14 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6aa8349b82e82a31997c46e5) |
 | **The Aerospace Corporation** | Small Satellite Embedded Software Engineer | El Segundo, CA | Entry-level job | 2026-09-14 | [Apply](https://jobright.ai/jobs/info/6aa92ed56d0edc2d91b08711) |
@@ -207,6 +206,7 @@
 | **Panasonic Avionics Corporation** | Software Engineer I – Embedded Systems | Irvine, CA | Entry-level job | 2026-08-26 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a8ec5113ac3a34f92d7e18f) |
 | **Persistent Systems, LLC** | Intern - Embedded Software Engineer (Fall 2026) | New York, NY, US | Internship | 2026-08-26 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6a3991f1214ae004c7a1f55d) |
 | **Tesla** | Internship, Embedded Software Engineer, Firmware Platforms (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-08-26 | [Apply](https://jobright.ai/jobs/info/6a8fc32c7c32860d14cf6a04) |
+| **TSC** | Embedded Software Engineer - Product Solutions | Huntsville, AL | Entry-level job | 2026-08-26 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Junior-Embedded-Software-Engineer_JR2741) |
 | **Honeywell** | Embedded Engineer Intern | United States | Internship | 2026-08-25 5:04 PM | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155562) |
 | **RFA Engineering** | Embedded Software Test Engineer | Dubuque, IA | Entry-level job | 2026-08-25 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a8deb2bd34f700f87fd6d4b) |
 | **Verkada** | Embedded Software Engineer Intern | San Mateo, CA | Internship | 2026-08-25 2:14 PM | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007) |
@@ -396,10 +396,10 @@
 | **Rockwell Automation** | Associate Software Engineer-Embedded | Mayfield Heights, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2c8cdac260bb1b8ae17083) |
 | **Rehlko** | Project Engineer – Embedded Software | Kohler, WI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d6e542706f771673baebbd) |
 | **Neuralink** | Embedded Software Engineer Intern, Implant Embedded Systems | Austin, TX | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f53b880bf0430c7632a5c) |
-| ↳ | Embedded Software Engineer Intern, Implant Embedded Systems | San Francisco, CA | Internship | 2026-07-03 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a2bf0b2fc064474905479d1) |
-| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
-| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
-| **Neuralink** | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
-| **FieldAI** | Embedded Systems Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/689ac3b183d13d1f5b69c166) |
-| **Neuralink** | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
+| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
+| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
+| **Neuralink** | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
+| ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
+| ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
+| ↳ | Embedded Software Engineer Intern, Implant Embedded Systems | San Francisco, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2bf0b2fc064474905479d1) |
+| **FieldAI** | Embedded Systems Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/689ac3b183d13d1f5b69c166) |

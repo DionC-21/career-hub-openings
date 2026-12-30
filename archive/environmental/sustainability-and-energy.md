@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-195 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+194 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -200,4 +200,3 @@
 | ↳ | Energy Engineer I | Remote - Pennsylvania, US | Entry-level job | 2026-07-06 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a354255ce501060b5cf3885) |
 | ↳ | San Antonio Energy Engineer I | San Antonio, TX - East Ramsey, US | Entry-level job | 2026-07-06 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6a21de41338c012305121554) |
 | ↳ | Energy Engineer I | Maryland | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a51146678e364789ca588db) |
-| **Tesla** | Internship, Modeling & Architecture Engineer, Energy Engineering (Fall 2026) | Palo Alto, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47632e0dd56c76cc2fc9ba) |

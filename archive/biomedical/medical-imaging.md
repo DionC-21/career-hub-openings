@@ -18,4 +18,4 @@
 | **Siemens Healthineers** | Medical Imaging Field Engineer 1 - Louisville/Lexington, KY | Louisville, KY | Entry-level job | 2026-07-06 ~11:56 PM | [Apply](https://jobright.ai/jobs/info/6a37cb23ce501060b5cf8d6a) |
 | ↳ | Medical Imaging Field Engineer 1 - Louisville/Lexington, KY | Louisville, KY | Entry-level job | 2026-07-06 ~11:56 PM | [Apply](https://jobright.ai/jobs/info/6a37cb23ce501060b5cf8d6a) |
 | **SLAC National Accelerator Laboratory** | Intern - Transmission X-ray Microscopy, SSRL | Menlo Park, CA | Internship | 2026-07-06 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a4c46e95d7b097d2df4005a) |
-| **Siemens Healthineers** | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote of America | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |
+| **Siemens Healthineers** | Medical Imaging Field Engineer- Eastern, KY | United States, KY, Paducah - Remote of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46a9480dd56c76cc2fa5b8) |

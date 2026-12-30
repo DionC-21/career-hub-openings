@@ -332,8 +332,8 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Manufacturing Engineer I | Maple Grove, MN | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a43bc15b156014e414b8abf) |
 | **Abbott** | Manufacturing Engineer I | United States - Minnesota - Plymouth of America | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4d4094c643fd23fed3c441) |
 | **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
-| **Boston Scientific** | Quality Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a47ea005d7b097d2df38a85) |
-| **Neuralink** | Mechanical Engineering Intern, Brain Interfaces | San Francisco, CA | Internship | 2026-07-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a0f53bf80bf0430c7632a68) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
+| **Neuralink** | Mechanical Engineering Intern, Brain Interfaces | San Francisco, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f53bf80bf0430c7632a68) |
+| ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
+| ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
 | ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
+| **Boston Scientific** | Quality Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ea005d7b097d2df38a85) |

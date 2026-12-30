@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-950 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+948 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -947,12 +947,10 @@
 | **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
 | **SynergisticIT** | Junior Java developer/DevOps Developer - Remote | Raleigh, NC | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49c5d34f64ba41dcb5aa67) |
-| **Get Hire Technologies Inc.** | Entry-Level DevOps Engineer | Jersey City, NJ | Entry-level job | 2026-07-03 ~6:55 PM | [Apply](https://jobright.ai/jobs/info/6a48291a5d7b097d2df39724) |
-| **THOR Solutions, LLC** | NMCI/NET System Administrator, Junior | Middletown, RI | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6a281fbb883c0d3be653fa02) |
-| **Spee Dee Delivery Service, Inc.** | Junior System Administrator | St Cloud, MN | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6a481630971cd25b06f93677) |
-| **Mission Technologies, a division of HII** | Systems Administrator 1 Job Details / HII's Mission Technologies division | Virginia Beach, VA, Virginia | Entry-level job | 2026-07-03 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6a28c19f40ac8e32932a36ff) |
-| **Neuralink** | IT Systems Administrator Intern | San Francisco, CA | Internship | 2026-07-03 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a0f5cc79f654b3359ce4eb2) |
-| **ByteDance** | Network Engineer Graduate (Physical Network Infra) - 2026 Start (BS/ MS) | San Jose, California of America | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47ae004f64ba41dcb573c0) |
-| **Neuralink** | IT Systems Administrator Intern | Fremont, California | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a07b5be939a5f01db952f58) |
-| ↳ | IT Systems Administrator Intern | South San Francisco, California | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a12cd93619335383fb3b5cf) |
 | **Toyota Material Handling** | Production Engineer | Columbus, IN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2f7491afabbe533fb875ce) |
+| **THOR Solutions, LLC** | NMCI/NET System Administrator, Junior | Middletown, RI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a281fbb883c0d3be653fa02) |
+| **Neuralink** | IT Systems Administrator Intern | Fremont, California | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a07b5be939a5f01db952f58) |
+| ↳ | IT Systems Administrator Intern | South San Francisco, California | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a12cd93619335383fb3b5cf) |
+| **Mission Technologies, a division of HII** | Systems Administrator 1 Job Details / HII's Mission Technologies division | Virginia Beach, VA, Virginia | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a28c19f40ac8e32932a36ff) |
+| **Get Hire Technologies Inc.** | Entry-Level DevOps Engineer | Jersey City, NJ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48291a5d7b097d2df39724) |
+| **ByteDance** | Network Engineer Graduate (Physical Network Infra) - 2026 Start (BS/ MS) | San Jose, California of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ae004f64ba41dcb573c0) |

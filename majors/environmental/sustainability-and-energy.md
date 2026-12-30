@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bloom Energy** | Energy Transition Solutions Intern (MBA) | San Jose, CA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b184720cba916cb1a635639) |
 | **We Energies** | IT Systems Administrator - Energy Management and Market Solutions | Green Bay, WI | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b341bb28c97ce6de2978347) |
 | **Gellert Global Group** | Sustainability Intern | Madison, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e6bacf95b79b8de63f7d) |
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
@@ -101,7 +102,6 @@
 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-09 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b073a6120135524ca72b0ff) |
 | **Jacobs** | Building Energy Modeling Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6afc86fc93c0a36328a8c3db) |
 | **National Laboratory of the Rockies** | California Based Graduate Intern - Building Energy Modeling and Analysis | Los Angeles, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a511d578d7d3e6cf1cbf0db) |
-| **Bloom Energy** | Energy Transition Solutions Intern (MBA) | San Jose, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184720cba916cb1a635639) |
 | **U-Haul** | Sustainability Intern | Phoenix, AZ | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6b183441cba916cb1a63484f) |
 | **James Madison University** | Sustainability Intern - IE | Harrisonburg, VA | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1732cd0e5f00f17d06c3a6) |
 | **PEG, LLC Careers** | Energy Analyst | Fairfax, VA | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171bfa846376c5e53c86ce) |

@@ -171,4 +171,4 @@
 | **Magna International** | Manufacturing Process Improvement Intern- Summer 2026 | Plymouth, MI | Internship | 2026-07-06 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/69871e078ca8121a3a69ac84) |
 | **Volvo Group** | Lean Business Developer (Fall 2026) Job Details / Volvo Group | Joliet, IL, US, 60431 | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afaaec2d11a6a466771ec) |
 | **MAHLE** | Operational Excellence (OPEX) Intern Job Details / MAHLE | Murfreesboro, TN, US, 37127 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa963dbab558e29af787) |
-| ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |
+| ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |

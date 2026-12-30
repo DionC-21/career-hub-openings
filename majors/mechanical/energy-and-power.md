@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hatch** | Mechanical/Piping Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aecb808465e3d2371380f4f) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **Sargent & Lundy** | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1f98a2fac6e2201b9be) |
 | **Pacific Fusion** | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afb5c745305ed998d91ccf6) |
@@ -41,7 +42,6 @@
 | **Hatch** | Mechanical/Piping Engineering Intern | Tampa, FL | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aa83d9b82e82a31997c49c7) |
 | ↳ | Mechanical/Piping Engineering Intern | Pittsburgh, PA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aa85a252ed333b4ea5ced5c) |
 | ↳ | Mechanical/Piping Engineering Intern Job Details / Hatch | Tampa, FL | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aecb814465e3d2371380f63) |
-| ↳ | Mechanical/Piping Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aecb808465e3d2371380f4f) |
 | **Westinghouse Electric Company** | Summer Intern - Piping Mechanical Engineering | Cranberry Township, PA | Internship | 2026-12-10 ~7:46 AM | [Apply](https://jobright.ai/jobs/info/6afdd8980cde47528ec0f06a) |
 | ↳ | Summer Intern - Nuclear Engineering Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6af8233e35427cce9bb2bc60) |
 | **The Nuclear Company** | Nuclear Engineer I | Columbia, SC | Entry-level job | 2026-12-09 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6adf88aec5c64fa3d9cbca4d) |

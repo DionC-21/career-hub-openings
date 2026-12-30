@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
+| ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
 | **Boehringer Ingelheim** | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6af7ec4a35427cce9bb2ae6c) |
 | **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
@@ -128,8 +130,7 @@
 | **Lake Superior Consulting** | Corrosion Engineer I | Minneapolis, MN | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2eabacbb325ef72082d5) |
 | **Formlabs** | Materials Scientist - June 2027 Grads | Somerville, MA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6abc38efb23c6fb2b81a5e4f) |
 | **Impulse Space** | Materials Engineering Internship (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b130e397a4d7d5d6e91bfea) |
-| **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af7ec3242ae65e2c8f3a40e) |
-| ↳ | Biorelevant Testing and Predictive Modeling, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec3b4ddfc50167b950f8) |
+| **Boehringer Ingelheim** | Biorelevant Testing and Predictive Modeling, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec3b4ddfc50167b950f8) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | **Orvanta** | Materials Engineer Intern | El Segundo, CA | Internship | 2026-12-08 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b17e89ff28a70c90949437a) |
 | **Powders On Demand** | Materials And Process Engineer | Webster, MA | Entry-level job | 2026-12-07 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b17708bde7588c096cb2dee) |
@@ -215,7 +216,6 @@
 | **Bechtel Plant Machinery, Inc. (BPMI)** | Welding Engineer | Monroeville, PA | Entry-level job | 2026-11-17 | [Apply](https://jobright.ai/jobs/info/6afd511522d5c881bd1c08d7) |
 | **Pacific Fusion** | Summer 2027 Materials Science Internship | San Leandro, CA | Internship | 2026-11-16 ~5:06 PM | [Apply](https://jobright.ai/jobs/info/6afb5b6404af1c9f075c6e28) |
 | **Rocketdyne** | Materials and Process Engineering Intern (Summer 2027) | Redmond, WA | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6afb44cf5305ed998d91bbdf) |
-| **Boehringer Ingelheim** | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | **GlobalFoundries** | AI-Enabled Computational Materials & Device Engineering PhD Intern | Malta, NY | Internship | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435) |
 | **Hyperion Materials & Technologies** | AI Intern Job Details / Hyperion Materials & Technologies | Dublin, OH | Internship | 2026-11-15 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6af7e8a442ae65e2c8f39fd0) |
 | **RTX** | Composite Engineering Intern (Summer 2027)(Onsite) | Middletown, CT | Internship | 2026-11-14 ~8:28 PM | [Apply](https://jobright.ai/jobs/info/6af8c641a68705504beb8873) |

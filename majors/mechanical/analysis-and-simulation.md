@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **K2 Space Corporation** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a8dfbfb25fc4e7ae3dbf02b) |
+| **Brunswick Corporation** | Vibration Test Engineer | Fond du Lac, WI | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afca6fad163750294925534) |
+| **PACCAR** | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b184f276e492f1d10aa8130) |
+| **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Tampa, FL | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6adf79d2c5c64fa3d9cbbe3e) |
 | **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-29 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **Vast** | Dynamics Engineer | Long Beach, CA | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a1e8e59dce5db1256d0f168) |
 | **Sargent & Lundy** | Piping Stress Engineering Intern - Nuclear (Summer 2027) | Chattanooga, TN | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e20a8a2fac6e2201b9ce) |
@@ -32,7 +36,6 @@
 | **Pierce Manufacturing** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c58cbc59bb841665fd61a) |
 | **Oshkosh Corporation** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c36e9c59bb841665fc818) |
 | **WD** | Mechanical Simulation Engineer | San Jose, CA | Entry-level job | 2026-12-20 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ab6ecb981e327c4bf201da2) |
-| **K2 Space Corporation** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-12-20 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a8dfbfb25fc4e7ae3dbf02b) |
 | **Lawrence Livermore National Laboratory** | Mechanical - Structural Analyst | Livermore, CA | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b27c17914df4cb6e63cb634) |
 | **ST Engineering MRAS** | Stress Analysis Engineer | Baltimore, MD | Entry-level job | 2026-12-19 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6afc50d707bef169f500058f) |
 | ↳ | Stress Analysis Engineer Job Details / STENA | Baltimore, MD | Entry-level job | 2026-12-19 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ad3aa59ebd52f378af8c06c) |
@@ -69,10 +72,7 @@
 | **Noise Control Engineering, LLC** | Entry Level Marine Sound & Vibration/Acoustical Engineer | Billerica, MA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b171717cdbb1ec8fa4ab6a2) |
 | **The Aerospace Corporation** | Space Network Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a22c74d6c2f815f48ad35) |
 | **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
-| **Brunswick Corporation** | Vibration Test Engineer | Fond du Lac, WI | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afca6fad163750294925534) |
-| **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Tampa, FL | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6adf79d2c5c64fa3d9cbbe3e) |
 | **The Aerospace Corporation** | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
-| **PACCAR** | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184f276e492f1d10aa8130) |
 | **Lockheed Martin** | Stress Analysis Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f485846376c5e53c681d) |
 | **Applied Engineering, Inc.** | Mechanical Design Engineer - NVH (Noise, Vibration, Harshness) | Fargo, ND | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b04bff9b4933fb9f4361024) |
 | **Kimley-Horn** | Structural Analyst | Eden Prairie, MN | Entry-level job | 2026-12-05 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b0620c93e56157448ed3ac4) |

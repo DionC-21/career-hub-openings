@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pacific Fusion** | Summer 2027 Experimental Physics, X-Ray Diagnostics Internship | San Leandro, CA | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6afb5c7e484fef921e04a9ea) |
 | **United Imaging Intelligence** | Research Intern, Medical Imaging and AI | Boston, MA | Research | 2026-12-22 ~8:26 PM | [Apply](https://jobright.ai/jobs/info/6b2b03b30f76006e96e0e967) |
 | **Philips** | Electrical Engineer-Ultrasound | Reedsville, Pennsylvania | Entry-level job | 2026-12-17 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b248100426e365208327204) |
 | **Varian** | Medical Imaging Field Engineer - AX/XP - Albany, GA OR Columbus, GA | Albany, GA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0e4a45a5afc94bd2c880b) |
@@ -16,7 +17,6 @@
 | **Siemens Healthineers** | Medical Imaging Field Engineer - AX/XP - Albany, GA OR Columbus, GA | Columbus, GA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6ae0d510829a3bada15f77be) |
 | ↳ | Medical Imaging Field Engineer - Louisville, KY | Louisville, KY | Entry-level job | 2026-11-24 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b0589e7d43f730eab59433e) |
 | **Varian** | Medical Imaging Field Engineer - Louisville, KY | Louisville, KY | Entry-level job | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b048ed358147eafa2993a7e) |
-| **Pacific Fusion** | Summer 2027 Experimental Physics, X-Ray Diagnostics Internship | San Leandro, CA | Internship | 2026-11-16 ~5:06 PM | [Apply](https://jobright.ai/jobs/info/6afb5c7e484fef921e04a9ea) |
 | **Origin Medical** | AI Research Intern (Deep Learning & Medical Imaging) | Oklahoma City, OK | Research | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6afa9f94948d1faa554e065a) |
 | **Varian** | Medical Imaging Field Engineer - AX/XP - Albany, GA | Albany, GA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae0e4a45a5afc94bd2c880b) |
 | **Siemens Healthineers** | Medical Imaging Field Engineer - AX/XP - Albany, GA | Albany, GA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae0d510829a3bada15f77be) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-144 postings from the last 90 days, newest first. Updated 2026-12-30.
+145 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Novus Labs** | Bilingual Automotive Infotainment HW/SW Integration Engineer | San Jose, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b3557e223c9935090aec64a) |
 | **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
 | **Hatch** | Rail Vehicle Engineering Intern Job Details / Hatch | Brooklyn, NY | Internship | 2026-12-24 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b15238e741fcdbeaa4729eb) |
 | **Varda Space Industries** | Vehicle Integration & Test Internship - Spring 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6a760cd37b3417772ade666d) |

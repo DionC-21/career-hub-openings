@@ -422,5 +422,5 @@
 | ↳ | Physical Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac7) |
 | ↳ | Physical Design Engineer | Santa Clara, California | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a06f2e924dcb03739f1a791) |
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |
-| ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |
 | ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
+| ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Terracon** | 2027 Summer Intern for Environmental Department - Site Investigation and Remediation | Raleigh, NC | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b3526c94aff1da020ca372b) |
 | **Ramboll** | Associate Geologist/Hydrogeologists | Syracuse, NY | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b34082b8c97ce6de2977d01) |
 | **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa46db4f7baf881567ceb06) |
 | **Trilon** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb678e484fef921e04b59d) |
@@ -88,7 +89,6 @@
 | **SGS** | Lab Analyst I - PFAS Lab | Dayton, NJ | Entry-level job | 2026-10-16 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a555cc1ae07d60a8d010d2b) |
 | **Sanborn, Head & Associates, Inc.** | Solid Waste Internship | Burlington, VT | Internship | 2026-10-16 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6abfd8aa8ff3fb9b3bc7910b) |
 | **North Carolina Department of Agriculture and Consumer Services** | Solid Waste Addendum Only - Environmental Specialist I | Snohomish, WA | Entry-level job | 2026-10-15 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6ad08f22c8ae22bb47ef6fee) |
-| **Terracon** | 2027 Summer Intern for Environmental Department - Site Investigation and Remediation | Raleigh, NC | Internship | 2026-10-10 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abff163372c01f6cd729a7e) |
 | **Jacobs** | Entry Level Environmental Remediation Professional -Central/Midwest United States- Hybrid | Central United States | Entry-level job | 2026-10-08 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6aaab7c5c85610f4a484120c) |
 | **Westinghouse Electric Company** | Summer Intern - Waste Management Engineering Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac876a56355f8776ff151e3) |
 | **Jacobs** | Entry Level Environmental Remediation Professional - Eastern United States | Raleigh, NC | Entry-level job | 2026-10-06 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6ac57c600e027c0f3b3af526) |

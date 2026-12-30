@@ -798,7 +798,7 @@
 | **Videojet Technologies** | Field Service Engineer - Columbus, OH | Columbus, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f9ecb83d7144289821bc5) |
 | **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a6cba1de59e0682a847dd) |
 | **Corning Incorporated** | Equipment Engineer I | Phoenix, AZ, US, 85353 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49e4f7971cd25b06f95f51) |
-| **KLA** | Field Service Engineer-Semi conductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/6a2bb8922cde2824469c723a) |
-| ↳ | Field Service Engineer - Semiconductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 ~9:57 AM | [Apply](https://jobright.ai/jobs/info/6a2bb8bc1de59e0682a89fdd) |
-| **Beckman Coulter Diagnostics** | Associate Field Service Engineer (Territory: New England States) | Marlborough, MA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2aa7271de59e0682a85547) |
-| ↳ | Field Service Engineer - Wichita, KS | Wichita, KS | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b5f2f2cde2824469c65f5) |
+| **KLA** | Field Service Engineer - Semiconductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6a2bb8bc1de59e0682a89fdd) |
+| ↳ | Field Service Engineer-Semi conductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2bb8922cde2824469c723a) |
+| **Beckman Coulter Diagnostics** | Associate Field Service Engineer (Territory: New England States) | Marlborough, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2aa7271de59e0682a85547) |
+| ↳ | Field Service Engineer - Wichita, KS | Wichita, KS | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b5f2f2cde2824469c65f5) |

@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-638 postings from the last 90 days, newest first. Updated 2026-12-30.
+639 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Teradyne** | Design and Verification Engineer Co-op | North Reading, MA | Internship | 2026-12-30 3:09 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800/?ats=successfactors) |
+| **SIG SAUER** | Electrical Engineering Intern | Exeter, NH | Internship | 2026-12-30 2:45 PM | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1) |
+| **Hyve Solutions** | System Engineer | Fremont, CA | Entry-level job | 2026-12-30 | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408) |
+| ↳ | System Engineer | Oregon; Fremont, CA | Entry-level job | 2026-12-30 | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1) |
 | **Qualis** | Early Career Electrical Design Engineer | Huntsville, AL | Entry-level job | 2026-12-29 9:43 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98) |
 | **L3Harris Technologies** | Software Engineering Intern | Lynchburg, VA | Internship | 2026-12-29 6:59 PM | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
 | **Redwire** | Simulation Software Engineer Intern | Denver, CO | Internship | 2026-12-29 2:07 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
@@ -168,7 +172,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Vicor** | Associate Electrical Design Product Engineer | Andover, MA | Entry-level job | 2026-12-21 6:19 PM | [Apply](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors) |
 | **General Motors** | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Research | 2026-12-21 2:13 PM | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | **Westinghouse Electric Company** | Summer Intern - Advanced Sensors | Churchill, PA | Internship | 2026-12-21 11:01 AM | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
-| **Symbotic** | Software Engineer New Grad - Platform | Wilmington, MA | Entry-level job | 2026-12-21 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826) |
 | **Plexus** | Digital Engineer Intern | Neenah, WI | Internship | 2026-12-21 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
 | **Microchip Technology** | Engineering Intern - Product Validation | Chandler, AZ | Internship | 2026-12-21 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | **Intel** | TD Memory Quality and Reliability Engineer | Santa Clara, CA; Hillsboro, OR; Folsom, CA | Entry-level job | 2026-12-21 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
@@ -313,7 +316,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Formlabs** | R&D Reliability/Test Engineer – Entry Level | Somerville, MA | Entry-level job | 2026-12-07 2:09 PM | [Apply](https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136) |
 | **Astera Labs** | Platform Software Diagnostics Engineer | San Jose, CA | Entry-level job | 2026-12-07 1:10 PM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |
 | **SpaceX** | Electrical Engineer New Grad - Starlink - Starmind | Bastrop, TX | Entry-level job | 2026-12-07 11:27 AM | [Apply](https://boards.greenhouse.io/spacex/jobs/8930370002) |
-| **TTM Technologies** | Electrical Engineer 1 | Syracuse, NY | Entry-level job | 2026-12-07 | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineer-I_R19469) |
 | **Micron Technology** | Product Architecture Engineer New Grad | San Jose, CA; Boise, ID | Entry-level job | 2026-12-07 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Product-Architecture_JR117939) |
 | **Marvell** | Synthesis and STA Intern | Santa Clara, CA | Internship | 2026-12-07 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005) |
 | **KLA** | Electrical Engineer Intern | Milpitas, CA | Internship | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) |
@@ -490,6 +492,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Zeiss** | Associate Test Engineer 1 | Dublin, CA | Entry-level job | 2026-11-06 | [Apply](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Dublin-CA/Associate-Test-Engineer-Lvl-1-CW_JR_1054482) |
 | **Rhoda AI** | Optical Sensing Intern - Robot Perception | Mountain View, CA | Internship | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4/application?embed=true) |
 | **REGENT** | Energy Storage System Intern | North Kingstown, RI | Internship | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/regent/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3/application?embed=true) |
+| **Moog** | Electrical Engineering Intern | Torrance, CA | Internship | 2026-11-06 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824) |
 | **DwyerOmega** | Sensors Engineer Intern | Westerville, OH | Internship | 2026-11-05 6:15 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640964) |
 | **SpaceX** | Electrical Engineer New Grad - Multiple Teams | Redmond, WA | Entry-level job | 2026-11-05 2:10 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8931507002) |
 | **General Dynamics Mission Systems** | Systems Engineer Intern | Bloomington, MN | Internship | 2026-11-05 2:48 AM | [Apply](https://careers-gdms.icims.com/jobs/75108/job?mobile=true&needsRedirect=false) |
@@ -522,13 +525,11 @@ The title of these roles does not name the field, so read the posting before you
 | **Analogue Insight** | Graduate Analog Design Engineer | Remote in UK | Entry-level job | 2026-11-01 9:53 AM | [Apply](https://analogueinsight.careers.hibob.com/jobs/17a0dcbf-8b0f-4db4-b61d-eb6a5657ac67) |
 | ↳ | Custom Layout Engineer Graduate | Remote in UK | Entry-level job | 2026-11-01 9:46 AM | [Apply](https://analogueinsight.careers.hibob.com/jobs/37087e78-8866-45b4-b36e-8c24290b9ec2) |
 | **Pennsylvania State University** | Materials Research and Development Engineer | State College, PA | Research | 2026-10-30 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Materials-Research-and-Development-Engineer_REQ_0000083663-2) |
-| **Analog Devices** | Associate Design Evaluation Engineer | Wilmington, MA | Entry-level job | 2026-10-30 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Design-Evaluation-Engineer_R268367) |
 | **Toyota Research Institute** | Human Interactive Driving Intern - Platform Research Systems Integration | Los Altos, CA | Research | 2026-10-29 6:51 PM | [Apply](https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3/apply) |
 | **TSC** | Junior Software Engineer | Arlington County, Arlington, VA | Entry-level job | 2026-10-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896) |
 | **RTX** | Electrical Engineer 1 - Parts, Libraries, and Obsolescence - Components Engineering | McKinney, TX | Entry-level job | 2026-10-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Component-Electrical-Engineer-I--Hybrid-_01884915) |
 | ↳ | Electrical Engineer 1 | Fort Wayne, IN | Entry-level job | 2026-10-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Electrical-Engineer-I_01884551) |
 | **Carrier Global** | Lab Assistant Engineer Co-op | Fort Wayne, IN | Internship | 2026-10-29 | [Apply](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677) |
-| **Analog Devices** | Associate Test Engineer | Austin, TX; San Jose, CA; Canada; United States | Entry-level job | 2026-10-29 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Associate-Test-Engineer_R268237) |
 | **Texas Instruments** | Product Engineer | Dallas, TX | Entry-level job | 2026-10-28 6:45 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015861) |
 | ↳ | Test Engineer - TMG | Dallas, TX | Entry-level job | 2026-10-28 6:45 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019458) |
 | **L3Harris Technologies** | Software Engineer Intern | Carlsbad, CA | Internship | 2026-10-28 6:42 PM | [Apply](https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-(Carlsbad,-CA)-CA-92009/1444689600/?ats=successfactors) |

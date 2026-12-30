@@ -2,16 +2,18 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-421 postings from the last 90 days, newest first. Updated 2026-12-30.
+422 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Topstep** | Junior Software Development Engineer in Test (SDET) | United States | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309) |
 | **JBS USA** | 2ND SHIFT COLD SIDE QA | Worthington, MN | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3412eb8a2fac6e2201cc1d) |
 | **Pacific Cheese Co.** | QA Associate - 1st Shift | Reno, NV | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33fbc48a2fac6e2201c53a) |
 | **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
 | **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
 | **StructaLink Group** | Firmware & Software Test Intern | Mequon, WI | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a1cecf95b79b8de62e1a) |
 | **My-Take** | QA Support Engineer | Westborough, MA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b33a1a129124bfbce9ba88a) |
+| **PCI Pharma Services** | QA Specialist I -Aseptic Core Monitor 2nd Shift | San Diego, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355890dc2f7ffbf87d4fb7) |
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563) |
 | **Lagunitas Brewing Company** | QA Analyst | Petaluma, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333c7376ff64cd1eb53a16) |
 | **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
@@ -36,7 +38,6 @@
 | **West Pharmaceutical Services** | QA Document Control Internship Job Details / West Pharmaceutical Services | Exton, Pennsylvania | Internship | 2026-12-23 ~3:23 PM | [Apply](https://jobright.ai/jobs/info/6b1b816962673928271be45c) |
 | **North Atlantic Industries** | Intern - Test Automation Engineer (Summer 2027) | Bohemia, NY | Internship | 2026-12-23 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b2be160a09435ffa576e783) |
 | **Pace® Analytical Services** | PLS QA Document Control Specialist | Oakdale, MN | Entry-level job | 2026-12-23 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b2bf7c4c59bb841665fa53c) |
-| **Topstep** | Junior Software Development Engineer in Test (SDET) | United States | Entry-level job | 2026-12-23 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309) |
 | **Shield** | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA | Entry-level job | 2026-12-23 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b2ad71c82ee6486b0b53c9a) |
 | **International Paper** | Production and QA - Heavy Industrial Labor | Huntsville, AL | Entry-level job | 2026-12-23 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6b2a88cc2c400b47be4a107d) |
 | **BAE Systems** | Engineer I - Software Quality Assurance | Broomfield, CO | Entry-level job | 2026-12-22 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b18a237125a56f8b6ca5100) |

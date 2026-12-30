@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-85 postings from the last 90 days, newest first. Updated 2026-12-30.
+86 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rivian** | Early Career - Material Flow Engineer | Normal, IL | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b34e689cf95b79b8de67764) |
 | **Jacobs** | Project Controls Engineer | Washington, DC | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af202df1116f6f0a076463f) |
 | **CoreWeave** | Project Engineer - Project Controls, Self Development | Livingston, NJ / New York, NY | Entry-level job | 2026-12-29 7:10 PM | [Apply](https://coreweave.com/careers/job?4739151006&board=coreweave&gh_jid=4739151006) |
 | **Sargent & Lundy** | Project Controls Intern - Professional Services (Summer 2027) | Wilmington, DE | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e22e7705faf5cbe8b9b6) |

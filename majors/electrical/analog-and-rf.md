@@ -2,10 +2,22 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-646 postings from the last 90 days, newest first. Updated 2026-12-30.
+648 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
+| **Skyworks Solutions, Inc.** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b04c45c7bec27df08f944eb) |
+| **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
+| ↳ | Analog Design Engineer Intern | San Jose, CA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6afe056a8cffea7c97c8f61d) |
+| ↳ | Analog Design Engineer Intern | Chandler, AZ | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b2c217b3e6a59afa76cbfa5) |
+| **Ambiq** | Analog Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b184ec42577beec1bc15b9e) |
+| **NVIDIA** | High Speed SerDes Validation Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1d29f7be37db81c2bc9db1) |
+| **Spectrum Control** | RF Engineer | Marlborough, MA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afb715ac96cba79575bf03a) |
+| **RTX** | Antenna Range Engineer I - 2nd Shift | McKinney, TX | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b1a4ae2acbb325ef7208a3b) |
+| **Metrea** | RF Engineer | Huntsville, AL | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b184723a54f2b9c74e658d0) |
+| **RTX** | Antenna Range Engineer I - Third Shift | McKinney, TX | Entry-level job | 2026-12-30 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b1ac712e958dcd0348849f1) |
+| **Viasat** | Systems Integration Engineer - Antenna Systems, Early Career | Duluth, GA | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b18681a9ba6f7c1231d4ed5) |
 | **Rocket Lab** | RF Phased Array Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6ae28278eb7e8f715a60eb35) |
 | **SpaceX** | Electromagnetic Effects Test Engineer (Space Environments) | Hawthorne, CA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b219bd01622c669628fc793) |
 | **Commonwealth Fusion Systems** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f16b29124bfbce9bbda5) |
@@ -28,9 +40,6 @@
 | **Elevate Semiconductor** | Analog Design Engineer | San Diego, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34298929124bfbce9bd158) |
 | **Communication Technology Services (CTS)** | RF Designer (Entry Level)- AZ | Phoenix, AZ | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae143d505a39c3e2c7115cf) |
 | **BAE Systems** | Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid) | Nashua, NH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) |
-| **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
-| ↳ | Analog Design Engineer Intern | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afe056a8cffea7c97c8f61d) |
-| ↳ | Analog Design Engineer Intern | Chandler, AZ | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c217b3e6a59afa76cbfa5) |
 | **Raytheon** | Antenna and Microwave Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-12-27 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6abe1f918ff3fb9b3bc72ce8) |
 | **Analog Devices** | Mixed Signal Engineer Intern | Wilmington, MA | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6a878e34d34f700f87fc5ff9) |
 | ↳ | Associate Manufacturing Engineer (RF, Microwave) | Chelmsford, MA | Entry-level job | 2026-12-27 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6af5bd1380054650a5e78788) |
@@ -63,8 +72,7 @@
 | **Mission Technologies, a division of HII** | RF Engineer - 30280 | Annapolis Junction, MD | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af860f2cb5a5d4a77fcbb09) |
 | **SpaceX** | Electromagnetic Effects Test Engineer (Automotive/Satellite EMC) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a875f18e8b6601d12903335) |
 | **Koch Engineered Solutions** | Optical Transceiver Test Engineer | Fremont, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6af5c50e80054650a5e78c30) |
-| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a7245f2cb96192a3684d0dd) |
-| ↳ | Electromagnetic Effects Test Engineer | Hawthorne, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a3513c67f3fdd180d4cc4fb) |
+| **SpaceX** | Electromagnetic Effects Test Engineer | Hawthorne, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a3513c67f3fdd180d4cc4fb) |
 | **RTX** | RF Systems Engineer I (Onsite) | El Segundo, CA | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b2cdac9a4f4b6d2639c10ba) |
 | ↳ | RF Systems Engineer I - Onsite | Fort Wayne, IN | Entry-level job | 2026-12-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b2cdb2ac470f06583e47416) |
 | **Inversion** | RF Engineer - Summer Internship 2027 | Playa Vista, CA | Internship | 2026-12-24 ~4:51 AM | [Apply](https://jobright.ai/jobs/info/6acebd35680c80c8753be894) |
@@ -205,7 +213,6 @@
 | **RTX** | RF Systems Engineer I (Onsite) | McKinney, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b4a695eb9f35750a9ae8c) |
 | **Amazon** | Electromagnetic Effects (EMI/EMC) Test Engineer, Amazon Leo | Redmond, WA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac7f8ae51a1b3e4219ef9a5) |
 | ↳ | Security Clearance Processing Administrator, US ADC Security | Jessup, MD | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6af2991441f4504a0888cd9c) |
-| **NVIDIA** | High Speed SerDes Validation Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b0763746c5083822fdc9272) |
 | **Amazon Web Services (AWS)** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Arlington, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad939a4b0725dc268ddb218) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9384167bec1d0d9c8489c) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Herndon, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9deff4c3adc437cec7c57) |
@@ -219,14 +226,9 @@
 | **RTX** | Analog & Power Design Electrical Engineer I - Onsite | Marlborough, MA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b08d633da2cbc90ec4f12) |
 | **Draper** | Analog Hardware Design Engineer 1 | Cambridge, MA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1af40d1cfd1407e7fdf5b0) |
 | **Amazon** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ad91c2467bec1d0d9c83544) |
-| **Skyworks Solutions, Inc.** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-08 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b04c45c7bec27df08f944eb) |
 | **MACOM** | RF Power Amplifier Designer 5G | Northampton, MA | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1042c56aaa284d4e1ffb95) |
 | **Anthropic** | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | Entry-level job | 2026-12-08 7:01 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
-| **Viasat** | Systems Integration Engineer - Antenna Systems, Early Career | Duluth, GA | Entry-level job | 2026-12-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b18681a9ba6f7c1231d4ed5) |
 | **Keysight Technologies** | Radar Test Innovation Intern | Santa Rosa, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18540acba916cb1a6362d0) |
-| **Ambiq** | Analog Summer Intern | Austin, TX | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b184ec42577beec1bc15b9e) |
-| **RTX** | Antenna Range Engineer I - Third Shift | McKinney, TX | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b1834682577beec1bc145a7) |
-| **Metrea** | RF Engineer | Huntsville, AL | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b184723a54f2b9c74e658d0) |
 | **pSemi, A Murata Company** | Intern, RFIC Design Validation and Characterization - Spring 2027 | Arlington Heights, IL | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6b18308ef28a70c9094960ce) |
 | **Ambiq** | Analog Engineer Intern | Austin, TX | Internship | 2026-12-08 1:21 PM | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) |
 | **Renesas Electronics** | Mixed-Signal System Design Intern | Austin, TX | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b18267da9b2dca430aefa7c) |

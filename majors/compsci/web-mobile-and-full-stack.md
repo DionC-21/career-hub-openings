@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-977 postings from the last 90 days, newest first. Updated 2026-12-30.
+982 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3575c9dc2f7ffbf87d592c) |
+| **Netrolynx AI** | Backend Developer Intern | Poughkeepsie, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35222823c9935090aeb15f) |
+| **Roblox** | Software Engineer, Frontend - Economy | San Mateo, CA | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adf7d1ac5c64fa3d9cbc07a) |
+| **Verkada** | Backend Engineer - Connectivity | San Mateo, CA | Entry-level job | 2026-12-30 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afb687a317abe715a26455f) |
+| **Qualcomm** | #Engineer, Full-Stack Platform Development | San Diego, CA | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1763b5d3076a5cf9a9c1a3) |
+| **Venmo** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b34324b8c97ce6de2978aeb) |
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3431977705faf5cbe8d70e) |
 | **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b) |
 | **BAE Systems** | Engineer I – iOS Test | Washington, Ohio | Entry-level job | 2026-12-29 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b218b213e9ec7da8310bb42) |
@@ -22,6 +28,8 @@
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1) |
 | **Techelix** | React JS internship | Palm Bay, FL | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a1c77705faf5cbe8ec5a) |
 | **Quest Analytics®,LLC** | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6afb613304af1c9f075c7654) |
+| **Pioneer Telephone** | Internship - System Integrator/Full Stack Developer | Kingfisher, OK | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3530c74aff1da020ca3a35) |
+| **Advanced Facility Solutions** | Web Developer | San Jose, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b351a5d4aff1da020ca343f) |
 | **BAE Systems** | Web Developer | Maple Grove, MN | Entry-level job | 2026-12-28 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6b0e20fa3b4fc075c775cf1a) |
 | ↳ | Web Developer | Endicott, NY | Entry-level job | 2026-12-28 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6b0e3bbefdad843b97fdc4ac) |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | Entry-level job | 2026-12-28 8:46 PM | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
@@ -123,7 +131,6 @@
 | **NVIDIA** | Software Engineer, Full Stack - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b1d510f76006e96e0f102) |
 | **Amazon** | Front-End Engineer – 2027 (US) | Seattle, WA | Entry-level job | 2026-12-21 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b060baa45a65b5da366dc2a) |
 | **Infosys** | Java Backend Developer | Salt Lake City, UT | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b17cdd2752291562189f8be) |
-| **Roblox** | Software Engineer, Frontend - Economy | San Mateo, CA | Entry-level job | 2026-12-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6adf7d1ac5c64fa3d9cbc07a) |
 | **Polaris Wireless** | Full-Stack Software Engineering Intern | Santa Clara, CA | Internship | 2026-12-21 ~3:21 PM | [Apply](https://jobright.ai/jobs/info/6b296611095adb9185291206) |
 | **Infosys** | Java full stack developer | Jersey City, NJ | Entry-level job | 2026-12-21 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b17d2a5b9f85466568f7ccd) |
 | **General Dynamics Information Technology** | Full-Stack Software Developer, TS/SCI with Polygraph | Herndon, VA | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b2947aa6b78cb638371014e) |
@@ -292,8 +299,6 @@
 | **Aurex** | Software Engineer I — Game UI and Backend Development | Huntsville, AL | Entry-level job | 2026-12-08 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b1880d06e492f1d10aaa1a2) |
 | **Williams International** | Full Stack Developer Intern | Pontiac, MI | Internship | 2026-12-08 6:25 PM | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5) |
 | ↳ | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b1870b4a54f2b9c74e6795c) |
-| **Qualcomm** | #Engineer, Full-Stack Platform Development | San Diego, CA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6b1763b5d3076a5cf9a9c1a3) |
-| **Verkada** | Backend Engineer - Connectivity | San Mateo, CA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6afb687a317abe715a26455f) |
 | **University of Nevada, Reno** | Junior Web Developer Intern - Student Worker | Reno, NV | Internship | 2026-12-08 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
 | **Philo Homes** | Full-Stack Engineer Intern | United States | Internship | 2026-12-07 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b17751837079c74d55872e7) |
 | **Orabase Solutions** | Consultant Web Developer | McKinney, TX | Entry-level job | 2026-12-07 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b176b99846376c5e53cb539) |

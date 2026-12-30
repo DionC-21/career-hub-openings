@@ -536,6 +536,6 @@
 | ↳ | Water/Wastewater EIT/Coordinator | Grand Junction, CO | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f48618a3d34b4f76f4f687) |
 | **Citrus County Government** | Engineer Intern (Stormwater) | Lecanto, FL | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b6d044eb370649b27a1ea) |
 | **Apex Companies** | Water/Wastewater Engineering Intern | Fort Myers, FL | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c6839a1d15e3c552fb9d5) |
-| **Bowman Consulting** | Environmental & Water Intern | Davis,California,United States | Internship | 2026-07-03 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a303cf8093df201d07b049e) |
-| **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
+| **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
+| **Bowman Consulting** | Environmental & Water Intern | Davis,California,United States | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a303cf8093df201d07b049e) |

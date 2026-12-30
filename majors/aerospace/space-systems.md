@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-308 postings from the last 90 days, newest first. Updated 2026-12-30.
+310 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
+| **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Littleton, CO | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b355640dc2f7ffbf87d4e58) |
+| **Varda Space Industries** | Spacecraft Systems Engineer, Flight Safety for Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b35532554de026ba79fb24b) |
+| **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b0f0e0dbfbd3c7230fb5c4c) |
 | **BAE Systems** | Engineer I – Payload Test | Broomfield, CO | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b21cfee1622c669628feaed) |
 | ↳ | Systems Engineer I – Spacecraft | Boulder, CO | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3437f4266ae79a6dd830a6) |
 | ↳ | Space Vehicle Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33eb248a2fac6e2201bea7) |
@@ -46,8 +50,6 @@
 | **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aecd4eea2661405dc2c6bb0) |
 | ↳ | Harness Design Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae9765532411b3e5a2e1059) |
 | ↳ | Mechanical Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae97c4243826864b0fb9b76) |
-| ↳ | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a7245f2cb96192a3684d0dd) |
-| **Booz Allen Hamilton** | AFSIM Mission Analyst | Beavercreek, OH | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b0f0e0dbfbd3c7230fb5c4c) |
 | **BAE Systems** | Space Vehicle Simulators Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b08f8684a2300cd85fbce2b) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-23 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Applied Space Systems (Group 09-97) | Lexington, MA | Research | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b25927b14df4cb6e63c585b) |

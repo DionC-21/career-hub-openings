@@ -6,6 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sierra Space** | Software Engineer I - Flight Software | Centennial, CO | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6afb8681c5917ce34b5dbe09) |
+| **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
+| **Rocket Lab** | Flight Software Engineer I | Littleton, CO | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b) |
+| **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1a2fa882dc2339512e3d71) |
+| ↳ | GNC Embedded Software Engineer - Co-Op | Malibu, CA | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540) |
+| **Icarus** | GNC Engineer | El Segundo, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afc895c93c0a36328a8c67d) |
 | **General Atomics Aeronautical Systems** | Intern - Guidance, Navigation &amp; Controls | Huntsville, AL | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b21e69f1622c669628ff572) |
 | **General Atomics** | Intern - Guidance, Navigation &amp; Controls | Huntsville, AL | Internship | 2026-12-29 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/6afcd8dfe8a9612f4e0dc5e7) |
 | **Castelion** | Intern, Flight Operations | Torrance, CA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b218ae03313803f2057e85f) |
@@ -76,7 +82,6 @@
 | **Astranis Space Technologies** | Avionics Intern (Spring 2027) | San Francisco, CA | Internship | 2026-12-22 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6b2b12972c400b47be4a5304) |
 | ↳ | Avionics Associate Engineer (Spring 2027) | San Francisco, CA | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2b128f0f76006e96e0ecdf) |
 | **Rocket Lab** | Flight Software Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b1c2e77c556152b40920f9e) |
-| **HRL Laboratories, LLC** | GNC Embedded Software Engineer - Co-Op | Malibu, CA | Internship | 2026-12-22 ~3:59 PM | [Apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540) |
 | **General Atomics Aeronautical Systems** | Systems Integration &amp; Test Support Specialist – Avionics SIL | Poway, CA | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9ba0f76006e96e0c040) |
 | **Stratolaunch** | Avionics Design Engineer | Mojave, CA | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a529db58a74e077472f5517) |
 | **Parker Hannifin** | Quality Intern - Military Flight Controls Division: Irvine, CA | Irvine, CA | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b0e003539539c788e6de326) |
@@ -113,7 +118,6 @@
 | **RTX** | Avionics Computer Systems Engineering Co-op (Summer/Fall 2027) - Onsite | Cedar Rapids, IA | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ab34def762be1c53fc35a3d) |
 | **Anduril Industries** | 2027 Early Career Flight Test Engineer | Costa Mesa, CA | Entry-level job | 2026-12-16 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6ab2d45e8254c44790e579c5) |
 | **Astranis Space Technologies** | Avionics Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6ab3523d16511e254891bd82) |
-| **Icarus** | GNC Engineer | El Segundo, CA | Entry-level job | 2026-12-16 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6afc895c93c0a36328a8c67d) |
 | **Sandia National Laboratories** | Intern, R&D Graduate Summer - Pathfinder Navigation, Pointing, and Control (NPC), Onsite | Albuquerque, NM | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22d79a93b485be5434183f) |
 | **Anduril Industries** | 2027 New Grad GNC Engineer | Costa Mesa, CA | Entry-level job | 2026-12-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ae26ea0eb7e8f715a60e04b) |
 | **The Aerospace Corporation** | 2027 Trajectory Optimization Engineer | El Segundo, CA | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b22b826d650a1260a425f55) |
@@ -174,9 +178,6 @@
 | **CACI International Inc** | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX | Entry-level job | 2026-12-08 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b13406764a918e3999f9dbb) |
 | **Northrop Grumman** | Systems Engineer - Flight Operations/Flight Controller Level 1/2 | Burlington, MA | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b18a178cba916cb1a639183) |
 | **HRL Laboratories** | GNC Embedded Software Engineer Intern Co-op | Malibu, CA | Internship | 2026-12-08 6:36 PM | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |
-| **Rocket Lab** | Flight Software Engineer I | Littleton, CO | Entry-level job | 2026-12-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b) |
-| **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540) |
-| **Sierra Space** | Software Engineer I - Flight Software | Centennial, CO | Entry-level job | 2026-12-08 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6afb8681c5917ce34b5dbe09) |
 | **Climactic** | GNC Hardware Engineer | Mountain View, CA | Entry-level job | 2026-12-08 ~4:41 AM | [Apply](https://jobright.ai/jobs/info/6b17ba69f28a70c9094937b6) |
 | **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
 | **Echodyne** | Radar Verification & Flight Test Intern | Kirkland, WA | Internship | 2026-12-07 9:34 PM | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
@@ -187,7 +188,6 @@
 | **Vast** | Electrical Engineer - Crew Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a95af51cabc9f6703e192b9) |
 | ↳ | Electrical Design Engineer, Avionics | Long Beach, CA | Entry-level job | 2026-12-06 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a3f12f878237a036d5e66ef) |
 | **The Aerospace Corporation** | 2027 Trajectory Optimization Engineer | Colorado Springs, CO | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b1481b5762b44279960d6dd) |
-| **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
 | **Starfish Space** | Guidance, Navigation and Control (GNC) Engineering Intern | Tukwila, WA | Internship | 2026-12-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6b11d3f6ceef8eadd2d702d9) |
 | **Hermeus** | Flight Software & GNC Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-03 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a99ca108a8b765bc55f581c) |
 | **SpaceX** | Avionics Manufacturing Engineer (PCBA) | Hawthorne, CA | Entry-level job | 2026-12-03 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a9b4aae1388387060597aab) |

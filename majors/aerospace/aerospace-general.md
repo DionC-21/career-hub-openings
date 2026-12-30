@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-183 postings from the last 90 days, newest first. Updated 2026-12-30.
+184 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lockheed Martin** | Aerospace/Project Engineer - Intern | Stratford, CT | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b34a2be266ae79a6dd843b6) |
+| **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
 | **Curtiss-Wright Corporation** | Manufacturing Engineer - Aerospace | Farmingdale, NY | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a8873e225fc4e7ae3db0725) |
 | **Northrop Grumman** | 2027 Associate Engineer Aeronautical / Engineer Aeronautical | Palmdale, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b33492576ff64cd1eb53bd7) |
-| **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
 | **General Atomics Aeronautical Systems** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b202c43a3e8a71b2c7deeaf) |
 | **Vast** | Emerging Talent - Mechanical/Aerospace Engineering Internship | Long Beach, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa3d75bf7baf881567cb953) |
 | **Lockheed Martin** | Aeronautical Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b2351e721619f0a4a42925c) |

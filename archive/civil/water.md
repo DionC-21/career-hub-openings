@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-495 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+494 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -321,7 +321,6 @@
 | **Cintas** | Warehouse Associate - Wastewater Technician - 2nd Shift - $18.00+/Hour | Bossier City, LA | Entry-level job | 2026-08-19 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a85b9dc4afae74a08340c31) |
 | **Wilson & Company, Inc., Engineers and Architects** | Water Resources Engineer in Training | Kansas City, MO | Entry-level job | 2026-08-19 | [Apply](https://jobright.ai/jobs/info/6a868c6374e02153f145c06f) |
 | **Hanson Professional Services Inc.** | 2027 Water Resources Internship (Civil Engineering) | Springfield, IL | Internship | 2026-08-18 ~5:57 PM | [Apply](https://jobright.ai/jobs/info/6a8473de2f4f0014cae20979) |
-| **Souder, Miller & Associates** | Staff Engineer Water Resources | Las Cruces, NM | Entry-level job | 2026-08-18 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a84ac787b33d722762577cd) |
 | **Wilson & Company, Inc., Engineers and Architects** | Water / Wastewater Engineer in Training | Springfield, Missouri, US | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a037ed37c753c287f6e7834) |
 | ↳ | Water/Wastewater Engineer in Training | Salina, KS | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a5107e9ae4052672fe9640e) |
 | ↳ | Water / Wastewater Engineer in Training | Springfield, MO | Entry-level job | 2026-08-18 | [Apply](https://jobright.ai/jobs/info/6a54d40b3cd1632418bebc55) |
@@ -497,7 +496,7 @@
 | ↳ | Water/Wastewater EIT/Coordinator | Grand Junction, CO | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f48618a3d34b4f76f4f687) |
 | **Citrus County Government** | Engineer Intern (Stormwater) | Lecanto, FL | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b6d044eb370649b27a1ea) |
 | **Apex Companies** | Water/Wastewater Engineering Intern | Fort Myers, FL | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c6839a1d15e3c552fb9d5) |
-| **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |
 | **SGM Inc.** | Scientist I/II Water Resources | Durango, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48a1dc3dbab558e29ad1b6) |
 | **Mission Technologies, a division of HII** | Water Treatment Technician (Laboratory Technician 1) - 28684 | Greater Jackson, MI Area | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0fa19a83d7144289821d44) |
 | **Jacobs** | Entry Level CAD Technician - Water/Wastewater | Milwaukee, WI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69efe838fbe0994a40eb96ac) |
+| **DRMP** | Project Engineer I/II - Water/Wastewater | Belleville, IL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3523e9649fdf16292f7ef5) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,433 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,435 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dynamic Engineering Consultants, PC** | Civil Engineering Internship (Summer 2027) | Marlton, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc4dc8763a3a87ffc9de) |
+| ↳ | Civil Engineering Internship (Summer 2027) | Lake Como, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc50f28891320e85e766) |
+| **Maggart & Associates Inc.** | Entry-Level Civil Engineer | Tucker, GA | Entry-level job | 2026-11-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6ae8ac14061d6d7ff3d7bc9f) |
+| **AECOM** | Civil Engineering Transit Intern | Chicago, IL | Internship | 2026-11-02 ~10:31 AM | [Apply](https://jobright.ai/jobs/info/6ae88e9877c09cb3bd4bbdd1) |
 | **Virgina Dept Of Transporation** | 99066 - EDGE Civil Engineering | Salem, VA | Entry-level job | 2026-11-02 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ad8bf38950ef68d51849d88) |
 | **United Grid Solutions** | Engineer I - Civil | Greenwood Village, CO | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6aeaa97ffc85f3a3943352bb) |
 | **HBK Engineering, LLC** | Associate Graduate Engineer - Civil | Chicago, IL | Entry-level job | 2026-11-01 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aca85bb002e496d4beec2eb) |
@@ -19,7 +23,6 @@
 | **HDR** | Civil EIT/Coordinator | Honolulu, HI | Entry-level job | 2026-10-31 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6a90aba47c32860d14cfada3) |
 | **Schaumburg & Polk, Inc.** | Civil Engineering Intern - Summer 2027 | Beaumont, TX 77707 | Internship | 2026-10-30 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6a7360c58cd88e7ccbf57ff5) |
 | **Capital Tower & Communications, Inc** | Telecom Civil Foreman / Workers | Bismarck, ND | Entry-level job | 2026-10-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6ae531d8c3139b475b5b9782) |
-| **KPFF Consulting Engineers** | CAD Drafter (Civil 3D) | Long Beach, CA, USA | Entry-level job | 2026-10-30 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/69d968ce5356a60f40fd97f0) |
 | **Kimley-Horn** | Civil Engineering Intern | Long Beach, CA | Internship | 2026-10-30 ~7:43 PM | [Apply](https://jobright.ai/jobs/info/6ae513abc3139b475b5b89b9) |
 | **AECOM** | Civil Engineering Intern III | Minneapolis, MN | Internship | 2026-10-30 ~7:43 PM | [Apply](https://jobright.ai/jobs/info/6ae50d9cc3139b475b5b8778) |
 | **GEI Consultants, Inc.** | Civil Engineering Intern | Mount Laurel, NJ | Internship | 2026-10-30 ~5:27 PM | [Apply](https://jobright.ai/jobs/info/6ae4e3b1fb2cd420ace5ad34) |
@@ -605,7 +608,6 @@
 | **Front Range Civil Engineering** | Civil Design Engineer | Colorado | Entry-level job | 2026-09-21 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6ab151c832552369083e140c) |
 | **Schnabel Engineering** | Civil Engineering Intern – Tunnels | Austin, TX | Internship | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a957915f974437994c31969) |
 | **Nederveld, Inc.** | Civil Engineering Internship | Grand Rapids, MI | Internship | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab137a6f9692ca98b0482f1) |
-| ↳ | Civil Engineering Internship | Ann Arbor, MI | Internship | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab137a6f9692ca98b0482f0) |
 | ↳ | Civil Engineering Internship | Holland, MI | Internship | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab1378dd43eb922ca0bd733) |
 | **McPherson Concrete Companies** | Civil Engineering Intern | McPherson, KS | Internship | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab1427cd43eb922ca0bdad0) |
 | **City of Oklahoma City** | Civil Engineer I - City | Oklahoma City, OK | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab212d5191d8c340dbdda6f) |
@@ -1435,7 +1437,7 @@
 | **DB Sterlin Consultants, Inc.** | Civil Engineer Associate I | DBS Headquarters - Chicago, IL 60606 | Entry-level job | 2026-07-05 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a394a326484fb75f2b30817) |
 | **Jacobs** | Entry Level Civil Engineer - FED/ARL | Arlington, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a110c5412f8b43cf3988e9c) |
 | **Laveer Engineering** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a48d8a15d7b097d2df3a887) |
-| **Knight Piesold** | Civil Engineer - Junior | Denver, CO | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a480772971cd25b06f93555) |
-| **HBK Engineering, LLC** | Graduate Engineer - Civil | Greenwood Village, CO | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6a2af457d3ec8317fe14617a) |
 | **Westwood Professional Services** | Civil Staff Engineer, Renewables | Englewood, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0ef69c80bf0430c7630078) |
 | **Langan Engineering & Environmental Services** | Civil Engineer - Entry Level | Princeton, NJ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/68d755fc7a37c712687c8c78) |
+| **Knight Piesold** | Civil Engineer - Junior | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a480772971cd25b06f93555) |
+| **HBK Engineering, LLC** | Graduate Engineer - Civil | Greenwood Village, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2af457d3ec8317fe14617a) |

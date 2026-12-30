@@ -2,16 +2,18 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-183 postings from the last 90 days, newest first. Updated 2026-12-30.
+185 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pierce Manufacturing** | Electronic Communications Engineer | Clearwater, FL | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b353eea4c09c305ccd91e0f) |
+| **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Northwell Health** | Enterprise Communications Engineer - IS Operation Center | Westbury, NY | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34541f29124bfbce9bdce5) |
 | **Tetra Tech** | Junior Electrical and Telecommunications Engineer | Ann Arbor, MI | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b344d6b29124bfbce9bdb48) |
 | **InterDigital, Inc.** | Ph.D. Intern, 6G RAN Research | Melville, NY | Research | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b2975218c05d77f41271992) |
 | **STR** | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) | Woburn, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7) |
+| **Oshkosh Corporation** | Electronic Communications Engineer | Clearwater, FL | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35564dd57a28677af878b9) |
 | **NASA Jet Propulsion Laboratory** | Telecommunications Engineer I | Pasadena, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b24bf1b79cb96bfd8bf47fe) |
-| **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | Cambridge, MA | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |
 | **Babcock International Group** | Electronic and Communication Engineering Apprentice | Bristol, UK | Internship | 2026-12-26 5:20 AM | [Apply](https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |

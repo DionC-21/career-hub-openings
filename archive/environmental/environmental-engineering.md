@@ -313,4 +313,4 @@
 | **Guadalupe-Blanco River Authority** | ENVIRONMENTAL INTERN | Seguin,TX,US | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4698ae971cd25b06f8f69f) |
 | **CDM Smith** | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
-| **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |
+| **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |

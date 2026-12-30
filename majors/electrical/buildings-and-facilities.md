@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **EXP** | Electrical EIT / Engineering Trainee (Mining) | Coral Gables, FL | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afca2c8d86c15318a38cb4b) |
 | **HDR** | Electrical EIT/Designer | Arlington, VA | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6aecbfcca9ea762a04091b0f) |
 | ↳ | Electrical EIT/Designer | New York, NY | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b0da78339539c788e6daaaf) |
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
@@ -94,7 +95,6 @@
 | **Kiewit** | Electrical Designer - Kiewit Industrial & Water Engineering Job Details / Kiewit | Lone Tree, CO | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a74133bb17cba5690354cd7) |
 | **PS&S** | Electrical Designer | Warren, NJ | Entry-level job | 2026-12-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1adfb21cfd1407e7fdea95) |
 | **Ace Electric, Inc** | Project Engineer I - Electrical Construction | Plain City, OH | Entry-level job | 2026-12-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1ad6cee958dcd034885290) |
-| **EXP** | Electrical EIT / Engineering Trainee (Mining) | Coral Gables, FL | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afca2c8d86c15318a38cb4b) |
 | **General Matter** | Electrical Engineer - Buildings (New Grad) | Los Angeles, CA | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b18902ccba916cb1a638a10) |
 | **Kimley-Horn** | Electrical Engineering Intern -MEP | St. Louis Park, MN | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b186c97125a56f8b6ca31aa) |
 | **Haag, a Salas O'Brien Company** | Electrical Designer | Irvine, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b17e98fb018f2dbc2169bf5) |

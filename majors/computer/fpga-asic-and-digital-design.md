@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-658 postings from the last 90 days, newest first. Updated 2026-12-30.
+660 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
+| **Qualcomm** | SoC Power Design Engineer | San Diego, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b34b6bf8c97ce6de297a137) |
+| ↳ | SoC Power Design Engineer - ASICS Engineering | San Diego, CA | Entry-level job | 2026-12-30 5:56 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721658131) |
 | **SambaNova** | Physical Design Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1abb913589212b1f3822) |
 | ↳ | Post-Silicon Validation Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab8fc85f3a39433059f) |
 | ↳ | Design Verification Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab54f991d64376cab28) |
@@ -219,7 +222,6 @@
 | **MediaTek** | 2027 Intern-DFT Engineer | Austin, TX | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18a0e2125a56f8b6ca5033) |
 | **Skyworks Solutions, Inc.** | Power Amplifier IC Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aff1e751c42ea8f6b9fd406) |
 | **Hewlett Packard Enterprise** | Early Carrer ASIC Design Verfication Engineer | Chippewa Falls, WI | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b17373f846376c5e53c9b30) |
-| **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
 | **Amazon** | ASIC Engineer Intern | Cupertino, CA | Internship | 2026-12-08 6:06 PM | [Apply](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
 | ↳ | ASIC Engineer | Cupertino, CA | Entry-level job | 2026-12-08 6:06 PM | [Apply](https://amazon.jobs/en/jobs/10613806/asic-engineer) |
 | **Ambiq** | Physical Design Intern | Austin, TX | Internship | 2026-12-08 4:53 PM | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-143 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+142 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -114,7 +114,6 @@
 | ↳ | Mechanical Engineer, Satellite Bus (Starlink) | Redmond, WA | Entry-level job | 2026-07-25 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a40b8e016b1493953283994) |
 | **Omitron Inc.** | Spacecraft CA Operations Engineer | Greenbelt, MD | Entry-level job | 2026-07-25 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a5d8360c8e3a473cb8b45a8) |
 | **Boeing** | Entry Level Environmental Test Engineer - 2nd Shift - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-07-24 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a580dff9838a11e5d836a3b) |
-| **SpaceX** | Test Specialist - Hardware in the Loop - Satellites | Woodinville, WA | Entry-level job | 2026-07-23 6:23 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8639553002) |
 | **Northrop Grumman Australia** | RF Payload Mechanical Engineer - Level 1/2 - Dulles | Dulles, VA | Entry-level job | 2026-07-23 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6a624a16f805ef6ff4231fac) |
 | **Blue Origin** | Structural Designer I - Lunar Permanence | Space Coast, Florida | Entry-level job | 2026-07-22 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a614b2fab14335fc0f17959) |
 | **Boeing** | Entry Level Satellite Systems Engineer | El Segundo, CA | Entry-level job | 2026-07-22 ~10:47 AM | [Apply](https://jobright.ai/jobs/info/6a60bd60193c4d692385f4be) |
@@ -146,6 +145,6 @@
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
 | ↳ | Mechanical Engineer - Manufacturing Machinery, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-05 ~1:53 PM | [Apply](https://jobright.ai/jobs/info/69f4d5270b36ff035474f5db) |
 | ↳ | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
-| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a46a49d4f64ba41dcb543b9) |
-| **SpaceX** | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~11:56 AM | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
-| ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
+| ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
+| ↳ | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d54d26366bb95ba5543f0d) |
+| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46a49b8204a812e98c94e7) |

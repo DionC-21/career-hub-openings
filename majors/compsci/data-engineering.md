@@ -2,15 +2,18 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-570 postings from the last 90 days, newest first. Updated 2026-12-30.
+568 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
+| **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
+| **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
+| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-30 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1b1a50e958dcd034887692) |
 | **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **TAIRC** | Data Engineer | Indiana | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b342b318a2fac6e2201d434) |
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Amazon** | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, TN | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b334ecdc9f6180057495c47) |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b33aa9b8c97ce6de2975f40) |
 | **Google** | Data Engineer, Users and Products Engineering | Boulder, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338bc4cf95b79b8de62b63) |
 | **Toccata Data Solutions** | Junior Database Developer | Boca Raton, FL | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e3ed241a73c892d4dc2f) |
 | **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
@@ -62,7 +65,6 @@
 | **Medpace** | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a7a7e3967a1ad0bc53d3979) |
 | ↳ | Data Engineer Intern - Summer 2027 | Cincinnati, OH | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2002898c0267a49446210d) |
 | **Tesla** | Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027) | Palo Alto, CA | Internship | 2026-12-21 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b260ede6b78cb63837091e1) |
-| **CapTech Consulting** | Data Engineering Associate Consultant | Philadelphia, PA; Richmond, VA; Charlotte, NC; Columbus, OH; Denver, CO; Atlanta, GA | Entry-level job | 2026-12-21 2:54 PM | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) |
 | **The Delaney at The Vale** | Data Engineering Associate | Des Moines, IA | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b295ed98adab3bec56151eb) |
 | **StoneRidge Senior Living Community** | Data Engineering Associate | Des Moines, IA | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b295e126b78cb6383711044) |
 | **South Port Square** | Data Engineering Associate | Des Moines, IA | Entry-level job | 2026-12-21 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b295e268adab3bec56151a5) |
@@ -192,12 +194,9 @@
 | **UnitedHealth Group** | Associate Data Engineer | United States | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b0f16e4b92357529f920d76) |
 | **Infinitive** | Consultant, Data Engineer | McLean, VA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1ac0cb8bc4b81ca059c68f) |
 | **Carolina Population Center** | Data Engineer | North Carolina | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b2a3d8bc4b81ca059f97d) |
-| **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Crew** | Data Engineer | Frisco, TX | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b18a0c42577beec1bc18cb8) |
 | **Accenture Federal Services** | Data Engineer | Crystal City, VA | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b18909a9ba6f7c1231d68da) |
 | **Summit Utilities, Inc.** | Data Engineer I | Denver, CO | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b184d89cba916cb1a635ccc) |
-| **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
-| **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
 | **Blizzard Entertainment** | Blizzard 2027 Summer Internships - Data Platform Engineering | Irvine, California | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6afb4612317abe715a26293f) |
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer | Mason, OH | Entry-level job | 2026-12-08 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Hair-Care-Technical-Methods-Data-Engineer--PhD_R000162440) |
 | **Leidos** | Data Engineer Intern | Fort Belvoir, VA | Internship | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b186bf5cba916cb1a6372ca) |
@@ -326,7 +325,6 @@
 | **Le'Fant LLC** | Junior Oracle Database Administrator (BES) | Continental United States | Entry-level job | 2026-11-13 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6af77db1d0eefb7d11b8d24b) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Data Engineer) | Vienna, VA | Internship | 2026-11-13 ~4:03 PM | [Apply](https://jobright.ai/jobs/info/6aa1682c3272060a8e3ef935) |
 | **The Brandit Agency** | Junior Data Engineer | Vero Beach, FL 32960 | Entry-level job | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af7390f8242286400642d8f) |
-| **Procter & Gamble** | Data Engineer | London, UK; Weybridge, UK | Entry-level job | 2026-11-13 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/Weybridge/Data-Engineer_R000162789) |
 | **Nexus Cognitive Technologies** | Data Engineer Intern | Atlanta, GA | Internship | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true) |
 | **Kenworth Truck Co.** | Purchasing Data Engineer | Bellevue, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7e6f135427cce9bb2a7e1) |
 | **CJE SeniorLife** | Data Engineer | Chicago, IL | Entry-level job | 2026-11-12 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6af67ef2af034cc4ddad1480) |

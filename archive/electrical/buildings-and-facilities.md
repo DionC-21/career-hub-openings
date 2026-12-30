@@ -134,6 +134,6 @@
 | **Knobelsdorff** | Electrical Designer | Oglesby, IL | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c703f35e45603c4bb147b) |
 | **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Warrenville, IL, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a29ee9f1de59e0682a825e4) |
 | **Roeslein & Associates** | Electrical Designer/Drafter | Louisville, CO, US | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a42e2146faf75606096863d) |
-| **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
+| **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
 | **HDR** | Electrical EIT/Designer | Billings, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f407186942c746fa6967ab) |
 | ↳ | Electrical EIT/Designer | Missoula, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f420376942c746fa696b22) |

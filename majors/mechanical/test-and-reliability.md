@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-245 postings from the last 90 days, newest first. Updated 2026-12-30.
+247 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hydromenta Systems** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35401523c9935090aebcdb) |
+| **Vast** | Build Reliability Engineer (Machine Shop) | Long Beach, CA | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a4bedaf6189f64e437f05fd) |
+| **Torani (R. Torre & Co.)** | Reliability Engineer | San Leandro, CA | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1837302577beec1bc148da) |
+| **Michael Foods** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b34ee2f15592f2f616f74eb) |
+| **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
+| **Amca** | Mechanical Test Engineer I | El Segundo, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b1a56cdb93830dd549369a3) |
 | **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Andover, MA | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
 | **SpaceX** | Build Reliability Engineer (Starship Valves & Components) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a5ad5fa63a8f619507c855e) |
 | ↳ | Flight Reliability Engineer, System Safety (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b070018b624dcc57de768a6) |
@@ -21,7 +27,6 @@
 | **Shield** | Structures / Mechanical Test Co-op - January 2027 Co-op | Dallas, TX | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6afa63d41465de0d45f86183) |
 | **Lockheed Martin** | Reliability Engineer - E2 | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b036be8f8aac3fb5bbe4512) |
 | **Koch** | Reliability Engineer Intern | Enid, OK | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6a86040c74e02153f1459df0) |
-| **Vast** | Build Reliability Engineer (Machine Shop) | Long Beach, CA | Entry-level job | 2026-12-26 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a4bedaf6189f64e437f05fd) |
 | **MACOM** | Reliability Engineering Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) |
 | **Advanced Technology Services (ATS)** | Reliability Engineer | Glendale Heights, IL | Entry-level job | 2026-12-25 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6af72c54c7349029d7092d35) |
 | **General Atomics Aeronautical Systems** | Mechanical Test Engineer | Poway, CA | Entry-level job | 2026-12-25 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9a50ca95bbbff87cc25) |
@@ -86,11 +91,8 @@
 | **SpaceX** | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08e035e133e07b9c0343) |
 | **Ingredion Incorporated** | Reliability Engineering Intern | Winston-Salem, NC | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ac819ee0e573df8adc7613b) |
 | **Amazon** | System Development Engineer, Region Reliability Engineering | Denver, CO | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aab2ff24be87a72913a3a3d) |
-| **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-09 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
 | **Intel** | Advanced Packaging Quality and Reliability Engineer | Albuquerque, NM | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a277d63a63eb5748eca8a) |
 | **Post Holdings** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b18807f2577beec1bc17b48) |
-| **Michael Foods** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b186abb6e492f1d10aa9338) |
-| **Torani (R. Torre & Co.)** | Reliability Engineer | San Leandro, CA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1837302577beec1bc148da) |
 | **Lockheed Martin** | Mechanical Test Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f475de7588c096cae02c) |
 | **Semtech** | Junior Reliability Engineer - Semiconductors | Bristol, UK | Entry-level job | 2026-12-08 | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Junior-Reliability-Engineer--Semiconductors_REQ3755) |
 | **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20096) | Andover, MA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173d59846376c5e53ca010) |

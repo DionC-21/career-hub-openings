@@ -113,4 +113,4 @@
 | **SpaceX** | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-07-08 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6978149ffdeb8243a27b0ae4) |
 | **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
-| ↳ | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
+| ↳ | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |

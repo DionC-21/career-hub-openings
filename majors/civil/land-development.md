@@ -6,9 +6,15 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6addd5f546a8cabdc1ffa58c) |
-| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
-| ↳ | Intern/Co-op - Site/Civil Engineering | Richmond, VA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa4ea5e654b2a9424cf1d38) |
+| **VHB** | Land Development Engineer | Virginia Beach, VA | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a84b0c358ded76ad8fe8cde) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Cincinnati, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34d5dc15592f2f616f7105) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Columbus, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34d5e22b2e0b30a52474f6) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Phoenix, AZ | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34df5ecf95b79b8de6762c) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Detroit, MI | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34df612509c7c268dd6e85) |
+| ↳ | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6addd5f546a8cabdc1ffa58c) |
+| **GFT** | Designer, Drainage | Fort Worth, TX | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35743d54de026ba79fbe50) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering | Richmond, VA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa4ea5e654b2a9424cf1d38) |
 | **BKF Engineers** | Design Engineer - Land Development | Walnut Creek, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6abd7af58ff3fb9b3bc70e9e) |
 | ↳ | Design Engineer - Land Development | Redwood City, CA | Entry-level job | 2026-12-26 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6abd7d74064da25272dfdfa4) |
 | **Benesch** | Municipal Engineering Internship | Detroit, MI | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aa1a1c13272060a8e3f1251) |
@@ -25,7 +31,6 @@
 | **Trilon** | Internship - Land Development | Hartford, CT | Internship | 2026-12-24 ~5:58 AM | [Apply](https://jobright.ai/jobs/info/6a98757faf954907d65737e1) |
 | ↳ | Internship - Land Development | Springfield, MA | Internship | 2026-12-24 ~5:58 AM | [Apply](https://jobright.ai/jobs/info/6a98757add171c7285792607) |
 | **AtkinsRéalis** | Land Development Engineer | Austin, TX | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c0ebac59bb841665fb0e7) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Phoenix, AZ | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b186709a54f2b9c74e670a3) |
 | **RINA** | Drainage Engineer Job Details / RINA | Chicago, IL | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2aa95c82ee6486b0b524a4) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Irvine, CA | Internship | 2026-12-21 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6b29b737b389ac6326acfe23) |
 | **David Evans and Associates, Inc.** | Internship: Land Development | Everett, WA | Internship | 2026-12-21 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6ab472f3d2f5fbd604be3811) |
@@ -89,7 +94,6 @@
 | **Atwell, LLC** | Civil Engineer – Land Development | Lincolnshire, Illinois | Entry-level job | 2026-12-12 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae48ba0d7424a2a828e6949) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineer (Spring 2027) | Cleveland, OH | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac79ee10e573df8adc733c3) |
 | **David Evans and Associates, Inc.** | Engineer-in-Training: Drainage | Boise, ID | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae2d6cce37c39926d3b3f57) |
-| **VHB** | Land Development Engineer | Virginia Beach, VA | Entry-level job | 2026-12-11 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6a84b0c358ded76ad8fe8cde) |
 | **Toll Brothers** | 2027 Internship Program: Land Development Intern | Reston, VA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6af60cffa4a5218a07e82c81) |
 | **Pape-Dawson** | Summer 2027 Internship - Land Development | Orlando, FL | Internship | 2026-12-10 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a975357d13b4819f39e0928) |
 | **VHB** | Land Development Intern- Winter 2027 | Bedford, NH | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b21204bab701e690cbd67) |
@@ -123,11 +127,8 @@
 | **KCI** | Site/Civil Engineer-in-Training (Summer 2027) | Sparks, MD | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a3b7147779124769ae770) |
 | ↳ | Site/Civil Engineering Intern (Summer 2027) | Woodcliff Lake, NJ | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b06f9812662686ad8e05abd) |
 | **Kimley-Horn** | Civil Engineering Intern - Land Development | Coral Gables, FL | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6b12ec131d0a5ca530b3eb1c) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Detroit, MI | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b187ffccba916cb1a637f47) |
-| **Kimley-Horn** | Civil Engineering Intern - Land Development | Apple Valley, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b1881a0125a56f8b6ca3e5c) |
+| ↳ | Civil Engineering Intern - Land Development | Apple Valley, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b1881a0125a56f8b6ca3e5c) |
 | **VHB** | Entry Level Site Civil Engineer - 2027 Graduate | Tampa, FL | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ae0eddd05a39c3e2c70e246) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Cincinnati, OH | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b181c76b018f2dbc216ad0c) |
-| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Columbus, OH | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6b181c6ff28a70c90949558a) |
 | **Core States Group** | Civil Engineering Intern (Land Development) - Summer 2027 | Bentonville, AR | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6b126b66d9699dd7c0d9380c) |
 | **HDR** | Site Civil EIT/Designer | New York, NY | Entry-level job | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a7b514ebc05d77f2bdde2f2) |
 | ↳ | Site Civil EIT/Coordinator | Chicago, IL | Entry-level job | 2026-12-07 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6a6885e599b26f0159ee4b4b) |
@@ -146,7 +147,6 @@
 | **Dewberry** | Entry Level Site/Civil Engineer | Frederick, MD | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6aa4ed11930bff471a29c240) |
 | **BKF** | Design Engineer - Land Development | Santa Rosa, CA | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f86875f38f8f66eaa19fb) |
 | **Gannett Fleming** | Designer, Drainage | Fort Worth, TX | Entry-level job | 2026-12-01 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f680631395938f8c40e68) |
-| **GFT** | Designer, Drainage | Fort Worth, TX | Entry-level job | 2026-12-01 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f67fce67c242f779417f5) |
 | **VHB** | Land Development Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6ac530644ac55253f5d751a0) |
 | ↳ | Land Development Intern- Summer 2027 | Winooski, VT | Internship | 2026-12-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6ad7bb9467bec1d0d9c78706) |
 | **Kimley-Horn** | Civil Engineering Intern - Land Development | Weatherford, TX | Internship | 2026-12-01 ~11:02 AM | [Apply](https://jobright.ai/jobs/info/6b06210645a65b5da366e964) |

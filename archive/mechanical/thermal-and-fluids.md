@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-367 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+365 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -63,8 +63,7 @@
 | **Blach Construction Company** | MEP Engineer | San Jose, California | Entry-level job | 2026-09-18 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6971cde0b707bf728a4b5ad6) |
 | ↳ | MEP Engineer | San Jose, CA | Entry-level job | 2026-09-18 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a55cc4c05c65f7c8f4c7b2c) |
 | **Johnson Controls** | HVAC Controls Systems Engineer 1 | Calumet City, Illinois | Entry-level job | 2026-09-18 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6aac83593dbb1f8967ceaeab) |
-| **Cushing Terrell** | Refrigeration Engineer in Training | Boise, ID | Entry-level job | 2026-09-17 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aac107d2e757fcb5c8b382b) |
-| ↳ | Refrigeration Engineer in Training | Missoula, MT | Entry-level job | 2026-09-17 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a552a60ae07d60a8d00f5ca) |
+| **Cushing Terrell** | Refrigeration Engineer in Training | Missoula, MT | Entry-level job | 2026-09-17 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a552a60ae07d60a8d00f5ca) |
 | **S+B James Construction** | MEP Engineer | Sacramento, CA | Entry-level job | 2026-09-17 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6aac30a4636cddf7396f2c1b) |
 | **Bernhard** | HVAC Controls Analyst I | Westmont, IL | Entry-level job | 2026-09-17 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6aac1e0a3e3ce93970c7bca9) |
 | **Black & Veatch** | Mechanical Engineer Intern - HVAC/Plumbing (Water) | Overland Park, KS | Internship | 2026-09-17 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6aac0f8b3e3ce93970c7b6c3) |
@@ -114,7 +113,6 @@
 | ↳ | Plumbing Engineering Summer Intern | Chicago, IL | Internship | 2026-09-08 ~2:17 PM | [Apply](https://jobright.ai/jobs/info/6aa0364bea127c379469583d) |
 | ↳ | Plumbing Engineer I | New York, NY | Entry-level job | 2026-09-08 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6aa0365c5b2d5633ef3bcf2d) |
 | ↳ | Plumbing Engineer I | Los Angeles, CA | Entry-level job | 2026-09-08 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6aa03651ea127c3794695844) |
-| ↳ | Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-09-08 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6aa0364b500b01124c7775b6) |
 | ↳ | Plumbing Engineer I | San Diego, CA | Entry-level job | 2026-09-08 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6aa03434500b01124c7774bd) |
 | **Haag, a Salas O'Brien Company** | HVAC Mechanical Engineer | Philadelphia, PA | Entry-level job | 2026-09-08 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a836b789b859b227766ea8d) |
 | **Metallus Inc.** | Thermal Treat Operations Engineering Intern Job Details / Metallus | Canton, OH | Internship | 2026-09-05 ~6:15 PM | [Apply](https://jobright.ai/jobs/info/6a9c7eff68f82b403673668e) |
@@ -369,7 +367,7 @@
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
 | **SpaceX** | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
 | **Mitsubishi Electric Trane US** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-07-03 ~11:54 PM | [Apply](https://jobright.ai/jobs/info/6a4299f5a5e15b10683797cd) |
-| **MAHLE** | Production Assembly Internship (HVAC Area) | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a47e668971cd25b06f92e32) |
-| **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
+| **MAHLE** | Production Assembly Internship (HVAC Area) | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e668971cd25b06f92e32) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
+| **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
 | **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |

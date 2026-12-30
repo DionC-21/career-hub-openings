@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-203 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+201 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -168,8 +168,6 @@ The title of these roles does not name the field, so read the posting before you
 | **ByteDance** | Research Intern - SDN Traffic Intelligence & Control | San Jose, CA | Research | 2026-08-05 9:14 PM | [Apply](https://jobs.bytedance.com/en/position/7668118098724079877/detail) |
 | **Faraday Future** | Robotics Data Operator Intern | El Segundo, CA | Internship | 2026-08-05 6:14 PM | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828531003) |
 | ↳ | Robotics Data Operator | El Segundo, CA | Entry-level job | 2026-08-05 6:14 PM | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828491003) |
-| **ByteDance** | Student Researcher - Multiple Teams | San Jose, CA | Research | 2026-08-05 5:14 AM | [Apply](https://jobs.bytedance.com/en/position/7670323135220959493/detail) |
-| ↳ | Student Researcher - Seed Vision - Long-Range Video Generation | San Jose, CA | Research | 2026-08-05 5:14 AM | [Apply](https://jobs.bytedance.com/en/position/7670326702018906421/detail) |
 | **1X** | Operator – Data Collection | San Carlos, CA | Entry-level job | 2026-08-04 6:16 PM | [Apply](https://jobs.ashbyhq.com/1x/84efa580-016a-431c-aaa3-1a744bdef6d7/application?embed=true) |
 | **Intercontinental Exchange** | Analyst – Infrastructure Development & Automation | Atlanta, GA | Entry-level job | 2026-08-04 6:13 PM | [Apply](https://careers-ice.icims.com/jobs/13384/job?mobile=true&needsRedirect=false) |
 | **TikTok** | Research Engineer Graduate - Agentic Arch - PhD | San Jose, CA | Research | 2026-08-04 5:20 AM | [Apply](https://lifeattiktok.com/search/7669824354636613941) |

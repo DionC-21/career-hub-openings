@@ -163,7 +163,7 @@
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - CA - Rialto - 1568 N LINDEN AVE of America | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a527b418576ec69c014c266) |
 | **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |
 | ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |
-| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | North Reading, MA | Entry-level job | 2026-07-03 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a2c1ce5d3ec94183f4bb48a) |
-| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Seattle, WA | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a0fa85a80bf0430c763595f) |
-| **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
-| **Amazon** | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d3f427cdb525785fbc4c89) |
+| **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
+| **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Seattle, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0fa85a80bf0430c763595f) |
+| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | North Reading, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c1ce5d3ec94183f4bb48a) |
+| ↳ | Mechatronic Apprentice I | Arlington, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d3f427cdb525785fbc4c89) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Takeda** | 2027 U.S Summer Internship Program: Assay Development & High-Throughput Screening Intern | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893ede7588c096cb32eb) |
 | **Bristol Myers Squibb** | Neuroscience Co-op: Assay Development (Microfluidics) | Cambridge, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b175df9de7588c096cb2763) |
 | **Roche** | 2027 Summer Intern - PHCS Assay Development | Tucson, AZ | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32e8cb76ff64cd1eb52a5a) |
 | **General Proximity** | Research Associate Intern, Assay Development & Cell Biology | San Francisco, CA | Research | 2026-12-26 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6b1c8d0d90b92e4d0cd57eac) |
@@ -16,7 +17,6 @@
 | **Brady Corporation** | Materials Science Engineering Intern (Microfluidics & MEMS) | Lexington, KY | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6af4ee9e1b2c5dcbbcd6596c) |
 | **Genentech** | 2027 Summer Intern - Multimodal AI - Lab Automation | South San Francisco, CA | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1af26c5eb9f35750a98804) |
 | **Omicsveu** | Research Associate – Spatial Biology & Assay Development | Fremont, CA | Research | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b189e3f125a56f8b6ca4dd3) |
-| **Takeda** | 2027 U.S Summer Internship Program: Assay Development & High-Throughput Screening Intern | Boston, MA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b17893ede7588c096cb32eb) |
 | **Hologic, Inc.** | Research Associate, Diagnostic Assay Development | San Diego, CA | Research | 2026-11-21 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae53593c3139b475b5b991e) |
 | **Roche** | 2027 Summer Intern - Microfluidic Systems Integration Research | Santa Clara, CA | Research | 2026-11-18 ~8:51 PM | [Apply](https://jobright.ai/jobs/info/6afde5b70cde47528ec0fbbf) |
 | **X, The Moonshot Factory** | 2027 PhD Resident - AI for Science (Lab Automation) | Mountain View, CA | Internship | 2026-11-17 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6ad932acb0725dc268ddadc9) |

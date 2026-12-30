@@ -2,10 +2,18 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-593 postings from the last 90 days, newest first. Updated 2026-12-30.
+595 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **New York State Parks, Recreation & Historic Preservation** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b3549df4aff1da020ca44e4) |
+| **Ascot Group** | Environmental Underwriting Intern | Houston, TX | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35452c4c09c305ccd92075) |
+| **New York State Office of Mental Health** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35239854de026ba79fa11a) |
+| **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
+| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
+| **Saputo Inc.** | Environmental Intern | Milwaukee, WI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6ac52713372c01f6cd737e2c) |
+| **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
+| ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
 | **Stantec** | Environmental Engineer In Training (EIT) | Fort Collins, CO | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b3457e37705faf5cbe8e0d9) |
 | **WWF Mesoamérica** | Agri-Environmental Indicators Research Intern | Washington, DC | Research | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341d3b29124bfbce9bcd1c) |
 | **Mead & Hunt** | Civil/Environmental Engineering Summer Intern | Daytona Beach, FL | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6ad5dbdf950ef68d51832c94) |
@@ -14,11 +22,8 @@
 | **New York State Office of Mental Health** | Environmental Stewardship Intern (SUNY Climate Corps/Park & Recreation Aide 4-6) | Niagara Falls, NY | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e7288a2fac6e2201bca2) |
 | **Haag, a Salas O'Brien Company** | Civil / Environmental Engineering Intern | Merritt Island, FL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6a87632ecde3717f9e9b1c87) |
 | **Valeo** | Health Safety Environmental Intern | Reno, NV | Internship | 2026-12-29 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6ac066a0064da25272e091e1) |
-| **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
 | **Garver** | Transportation Intern - Environmental | Tulsa, OK | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa4389d8275e3a21175f784) |
 | ↳ | Transportation Intern - Environmental | Oklahoma City, Oklahoma | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aa44386c1928370a285d50a) |
-| **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
-| ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Environmental & Occupational Health | Jersey City, NJ | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32dd6d253dbcd7bb02bfbe) |
 | **HF Sinclair** | Intern Environmental | Petrolia, Pennsylvania | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6afef498b88323bd981ba7d8) |
 | **HydroGeoLogic, Inc.** | Environmental Engineer I | Overland Park, KS | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326d20253dbcd7bb025ff6) |
@@ -95,7 +100,6 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Intern- Environmental Lab | Rochester, MN | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b2a9838fa9450e2fd07a579) |
 | **D&B Engineers and Architects** | Entry Level Civil/Environmental Engineer | Woodbury, NY | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a2afeccc07d4b6ae1c48909) |
 | **Wright-Pierce** | Environmental Engineer Internship | Providence, RI | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6a99d3b390a313642c65305f) |
-| **Ascot Group** | Environmental Underwriting Intern | Houston, TX | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b2a7fd3fa9450e2fd079d08) |
 | **TRC Companies, Inc.** | Environmental Intern | Irvine, CA | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6abacfbc3db4ca81fc7c49e0) |
 | **Nucor Corporation** | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN | Internship | 2026-12-22 ~7:18 AM | [Apply](https://jobright.ai/jobs/info/6b0e1c63c5b0bc4826241632) |
 | **Micron Technology** | New College Grad - Environmental Engineer - Permitting and Compliance | Syracuse, NY | Entry-level job | 2026-12-22 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6abe91db4ac55253f5d6162d) |
@@ -282,10 +286,8 @@
 | **Tucson Electric Power** | Student Intern, Environmental Energy Resources | Tucson, AZ | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b907da4269d0b6f88398f) |
 | **City and County of San Francisco** | Junior Engineer (Environmental) [5201] - Citywide (Eligible List ID # C00498) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1c16b93830dd54935596) |
 | **Packaging Corporation of America** | Environmental Engineer - All Mills | Texas | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3e4810010ec72f59a2b) |
-| **Saputo Inc.** | Environmental Intern | Milwaukee, WI | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6ac52713372c01f6cd737e2c) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | Pittsburgh, PA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |
 | **HDR** | Environmental Intern-SA | San Antonio, TX | Internship | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ad70ebf52aa6152bb699df0) |
-| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Environmental Engineering | New York, NY | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b189b7da54f2b9c74e68d6e) |
 | **General Motors** | 2027 Summer Intern - Environmental Engineer | Warren, MI | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18808a6e492f1d10aaa172) |
 | **Arcadis** | Environmental Risk Assessment Intern | Knoxville, TN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b187e9e2577beec1bc17a8b) |

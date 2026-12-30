@@ -2,10 +2,20 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,374 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,376 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MG2 Design** | Construction Inspection Intern | Brunswick, ME | Internship | 2026-10-22 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6ada1d7603d2da7528911d0d) |
+| **Ankura** | University Intern, Construction, Disputes & Advisory | New York, NY | Internship | 2026-10-22 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6aa1beeb0ffb3d4fea6b6d24) |
+| **Consor** | Construction Engineering Inspector | Eugene, OR | Entry-level job | 2026-10-22 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6aa1863ddbc0e60e37e11af5) |
+| ↳ | Construction Engineering Inspector | Pendleton, OR | Entry-level job | 2026-10-22 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6acd15e03c831dc4086c0723) |
+| **OSF HealthCare** | Construction Management Internship | Peoria, IL | Internship | 2026-10-22 | [Apply](https://jobright.ai/jobs/info/6ada26b1e4b94611ab85979d) |
+| **Wight & Company** | Construction Project Engineer | Darien, IL | Entry-level job | 2026-10-21 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6acf7c862cc4e9d17e908b18) |
+| **North Carolina Department of Agriculture and Consumer Services** | Construction and Materials Engineering Intern | Ames, IA | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad8f6c639284cd5242820b7) |
+| **Article Student Living** | Construction & Development Intern | Chicago, IL | Internship | 2026-10-21 ~10:04 PM | [Apply](https://jobright.ai/jobs/info/6ad9302f950ef68d5184f055) |
+| **MG2 Design** | Rail Construction Engineer | Buffalo, NY | Entry-level job | 2026-10-21 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6ad934fae4b94611ab8542da) |
+| **WW Clyde** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91b1b54bbabbab070ca3a) |
 | **TMG Construction Corporation** | Construction Intern | Leesburg, VA | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad90700950ef68d5184cf04) |
 | **Sunpro Corporation** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91a9db0725dc268dd9c37) |
 | **Suncore** | Construction Materials Intern | Caldwell, ID | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad918e667bec1d0d9c83369) |
@@ -182,7 +192,6 @@
 | **North Coast Design Build, LLC** | Construction Coordinator/Project Engineer | Sheffield Lake, OH 44054 | Entry-level job | 2026-10-09 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/68ec87841eecd439f43f9841) |
 | ↳ | Construction Coordinator/Project Engineer | Sheffield Lake, OH | Entry-level job | 2026-10-09 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6a5ba8cf63a8f619507cbaf2) |
 | **Kennedy Jenks** | 2027 Construction Management Intern - Seattle | Seattle, WA | Internship | 2026-10-09 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6a9834ba83fc63335763007a) |
-| **HITT Contracting Inc.** | Commercial Construction Project Engineer- 2027 | Santa Clara, CA | Entry-level job | 2026-10-09 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6aa1c6fb3272060a8e3f2179) |
 | **GFT** | Intern - Construction Management | Woodbury, NY | Internship | 2026-10-09 ~8:11 AM | [Apply](https://jobright.ai/jobs/info/6aac25533e3ce93970c7be6a) |
 | **Fluor Corporation** | Infrastructure Construction Engineer Job Details / Fluor Careers | College Station, TX | Entry-level job | 2026-10-09 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6ac6b567d9621c5b283aa5de) |
 | **North Carolina Department of Agriculture and Consumer Services** | Engineer Intern Applicant, Engineer Intern 1, or Engineer Intern 2 (Sulphur Construction ) | Sulphur, LA | Internship | 2026-10-09 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6ac88a1d6355f8776ff1563f) |
@@ -880,7 +889,6 @@
 | **Fluor Corporation** | Infrastructure Construction Engineer Job Details / Fluor Careers | Buda, TX | Entry-level job | 2026-08-25 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a3f1efd78237a036d5e6950) |
 | **ECS Group of Companies** | Construction Materials Internship (Level 2) | Chantilly, VA | Internship | 2026-08-25 ~4:02 PM | [Apply](https://jobright.ai/jobs/info/6a7216c4ee751e0c79346bbe) |
 | **Baxter & Woodman** | Construction Engineering Intern | Mokena, IL | Internship | 2026-08-25 ~4:02 PM | [Apply](https://jobright.ai/jobs/info/6a8ddc65cc0cf27068525b15) |
-| **Orion (Formerly Orion Marine Group)** | Field Engineer - Marine Construction | Honolulu, HI | Entry-level job | 2026-08-25 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a8dbd1147679c68bf5e4342) |
 | **Next Phase Construction, Inc.** | Multifamily Construction Project Engineer - Alameda, CA | Alameda, CA | Entry-level job | 2026-08-25 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6a8db4c5cc0cf27068524973) |
 | **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | Savannah, GA | Internship | 2026-08-25 ~7:01 AM | [Apply](https://jobright.ai/jobs/info/6a8d61d7581f2d7bfdfe7359) |
 | **MYR Group** | Electrical Construction Project Engineer | San Jose, CA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/693c8c0049a7695fbd034846) |
@@ -1372,11 +1380,5 @@
 | **Delve Underground** | Construction Inspector/Field Engineer | New York,NY,US | Entry-level job | 2026-07-06 ~5:56 AM | [Apply](https://jobright.ai/jobs/info/69fe4eb67714cd50b910047d) |
 | **Interlaken, Inc. PDX** | Heavy Civil Construction Project Engineer | Gresham,OR,US | Entry-level job | 2026-07-04 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a48fdc4971cd25b06f94d41) |
 | **FlatironDragados** | Preconstruction Intern | San Diego, CA, US | Internship | 2026-07-04 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/699fce51ce78e77b4fe5b902) |
-| **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
-| ↳ | Project Engineer - Water Projects Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a47b0824f64ba41dcb57421) |
-| ↳ | Estimating Intern Job Details / PCL Construction | Tempe, AZ, US | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b0a83dbab558e29ab049) |
-| ↳ | Field Engineer Intern Job Details / PCL Construction | San Diego, CA, US | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b08b971cd25b06f92882) |
-| **HII** | CONSTRUCTION SUPERVISOR SKILLBRIDGE INTERN Job Details / Huntington Ingalls | Newport News, Virginia | Internship | 2026-07-03 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a47b17dc2d11a6a46672de6) |
-| **Engineering & Construction Innovations, Inc. (ECI)** | Construction Internship Application - Summer 2027 | Roberts, WI | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a32b29ece501060b5ce9cca) |
-| **Kleinfelder** | Construction Materials Technician Intern | US-UT-Taylorsville | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f8ff880bf0430c763518e) |
-| ↳ | Construction Materials Technician Intern | Taylorsville, UT, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f8ff480bf0430c7635182) |
+| **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
+| ↳ | Project Engineer - Water Projects Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b0824f64ba41dcb57421) |

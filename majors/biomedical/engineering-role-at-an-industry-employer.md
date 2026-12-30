@@ -2,16 +2,21 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-461 postings from the last 90 days, newest first. Updated 2026-12-30.
+463 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Haemonetics** | Internship - Mechanical Engineering (Hybrid, Boston) | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b353c5b23c9935090aebaf7) |
+| ↳ | R&D Engineering – Disposables Intern (Hybrid, Boston) | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b353c71d57a28677af86ed7) |
+| **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Broadview Heights, OH | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
+| **Penumbra, Inc.** | Quality Engineer I | Alameda, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a62c547779124769aef10) |
+| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
+| **ZOLL Medical Corporation** | Test Development Engineering Co-Op | Chelmsford, MA | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b18577d9ba6f7c1231d4431) |
 | **Forj Medical** | Electrical Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b33ed2a29124bfbce9bbc35) |
 | ↳ | Design Mechanical Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b34048d8a2fac6e2201c8b4) |
 | ↳ | Manufacturing Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b34268b8a2fac6e2201d2fc) |
-| **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Intuitive** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32cfbc241a73c892d4d50e) |
 | **Johnson & Johnson MedTech** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, GA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a32c76ff64cd1eb51097) |
 | **Intuitive Surgical** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Internship | 2026-12-28 2:41 PM | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
@@ -111,15 +116,12 @@ The title of these roles does not name the field, so read the posting before you
 | **Baxter International** | Digital Applications SW-Systems Intern | Raleigh, NC | Internship | 2026-12-09 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | **B. Braun Medical Inc. (US)** | B Braun CA Intern II - R&D Engineering Intern (Summer 2027 Internship Program) | Irvine, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18a1a49ba6f7c1231d708f) |
 | **Philips** | Manufacturing Engineer | Reedsville, Pennsylvania | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1872c5cba916cb1a6379f5) |
-| **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Broadview Heights, OH | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
-| **ZOLL Medical Corporation** | Test Development Engineering Co-Op | Chelmsford, MA | Internship | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b18577d9ba6f7c1231d4431) |
 | **MP Biomedicals** | Quality Assurance Engineer | Solon, Ohio | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b1878d4125a56f8b6ca3bb9) |
 | **Philips** | Quality Engineer 1 | Colorado Springs, CO | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2535fc4290cef1412a275) |
 | **Intuitive** | Manufacturing Engineering Intern | Blacksburg, VA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1847412577beec1bc152f3) |
 | ↳ | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18472f9ba6f7c1231d35c0) |
 | **Applied Medical** | Quality Engineer I/II - DCRM | Rancho Santa Margarita, CA | Entry-level job | 2026-12-08 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afb5daa484fef921e04acd7) |
 | **ZOLL Medical** | Test Development Engineering Co-op | Chelmsford, MA | Internship | 2026-12-08 | [Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) |
-| **Penumbra, Inc.** | Quality Engineer I | Alameda, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a62c547779124769aef10) |
 | **Boston Scientific** | Manufacturing Engineer I Job Details / Boston Scientific | Maple Grove, MN | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1bf056ca2a1f46a594294c) |
 | **Intuitive** | Computer Vision Engineering Intern | Sunnyvale, CA | Internship | 2026-12-07 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b171554b9f85466568f2e9e) |
 | **Neuralink** | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Internship | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6a50fd30ae4052672fe95cdf) |

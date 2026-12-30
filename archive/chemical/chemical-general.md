@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-159 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+158 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -163,5 +163,4 @@
 | ↳ | 2.6. Chemical Development Engineer I | Burlington, MA, US | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a04931f6c07461fe170e988) |
 | **Booz Allen Hamilton** | Chemist and Chemical Engineer | Indian Head, MD, US | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a2c243af1751b183c817028) |
 | **Phoenix Tailings** | Chemical Development Engineer I | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f423b9c78b9e45189595f1) |
-| **Greif** | 2026 Fall Chemical Engineering Co-Op | Baltimore, OH | Internship | 2026-07-03 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a2b38529bf7365df089cf05) |
-| **The Chemours Company** | Chemical Engineer Fall Intern | US - DE - Newark, US | Internship | 2026-07-03 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2ae07ad3ec8317fe145968) |
+| **Greif** | 2026 Fall Chemical Engineering Co-Op | Baltimore, OH | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b38529bf7365df089cf05) |

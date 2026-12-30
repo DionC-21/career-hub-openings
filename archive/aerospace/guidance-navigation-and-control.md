@@ -245,8 +245,8 @@
 | **Impulse Space** | Avionics Mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-06 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a4c3409c2d11a6a4667a602) |
 | **Boeing** | Entry-Level Avionics Systems Service Engineer | Seal Beach, CA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4b3174971cd25b06f9704b) |
 | **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |
-| **Bombardier** | Flight Test Projects Intern | Wichita, KS | Internship | 2026-07-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6a2b572f0ad4053b108cbef6) |
-| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
 | **Zipline** | Autonomy Flight Test Specialist | Half Moon Bay, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f458d12f8b43cf397d0cc) |
 | **SpaceX** | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4199f6b526a24fc3131b4e) |
+| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
 | **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
+| **Bombardier** | Flight Test Projects Intern | Wichita, KS | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b572f0ad4053b108cbef6) |

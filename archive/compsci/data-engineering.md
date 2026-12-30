@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-440 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+439 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,6 @@
 | **Canaria** | Python Data Engineer Intern | United States | Internship | 2026-09-21 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6ab15157d2a93d5a97eb9c9d) |
 | **Amoha Recruitment Services LLC** | Data Engineer | San Francisco, CA | Entry-level job | 2026-09-21 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ab145e6d43eb922ca0bdc09) |
 | **Lazard** | 2027 Data Engineer Summer Internship | New York, NY | Internship | 2026-09-21 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6ab13538191d8c340dbd93c0) |
-| **Symbotic** | Data Engineer | Wilmington, MA | Internship | 2026-09-21 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967) |
 | **Moda Health** | Data Engineer I, II | Portland, OR | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab4994bef911c35dffa5b59) |
 | **CyberProof** | Data Engineer | Sunnyvale, CA | Entry-level job | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6a9f5f1da7ba386c5d674f02) |
 | **CCI Systems** | MTU Career Fair-Database Administrator Internship-Remote | Houghton, MI | Internship | 2026-09-21 | [Apply](https://jobright.ai/jobs/info/6ab2082cf9692ca98b04c884) |
@@ -444,5 +443,5 @@
 | **Power3 Solutions** | Database Engineer L0 | Annapolis Junction, MD | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b4d325d7b097d2df3d0f2) |
 | **Tata Consultancy Services** | Junior Data Engineer | Plano, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a414b51d528ac2915f97465) |
 | **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |
-| **Travelers** | Engineering Development Program (EDP) - Data Engineering | CT - Hartford of America | Entry-level job | 2026-07-03 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6a4734fe0dd56c76cc2fc44b) |
+| **Travelers** | Engineering Development Program (EDP) - Data Engineering | CT - Hartford of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4734fe0dd56c76cc2fc44b) |
 | **Technology Resource Experts, LLC** | Database Engineer - L0 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4b4b394f64ba41dcb5c0a8) |

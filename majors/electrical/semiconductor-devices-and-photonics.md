@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **K2 Space Corporation** | Optical Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6ab2d1b330340229a322fecb) |
+| **ASML** | Internship - Optical Engineer (Co-op) | Wilton, CT | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6afe5a9ff170d82b3967366e) |
 | **KLA** | Semiconductor Field Service Engineer | Hillsboro, OR | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ae8b735777c336eb6d654e5) |
 | ↳ | Semiconductor Field Service Engineer | Chandler, AZ | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6abd922d372c01f6cd72158b) |
 | ↳ | Semiconductor Field Service Engineer | Rio Rancho, NM | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ab5be60b3db59402d0fed4f) |
@@ -55,11 +57,9 @@
 | **Meta** | Research Scientist Intern, Optical Design and Fabrication (PhD) | Redmond, WA | Research | 2026-12-20 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6b1b497e33da2cbc90ec715d) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | Santa Clara, CA | Research | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2559fc6b78cb6383704418) |
 | **FormFactor Inc.** | Semiconductor Engineering Intern | Farmers Branch, TX | Internship | 2026-12-18 ~9:19 PM | [Apply](https://jobright.ai/jobs/info/6b1aed7bc431073053252df2) |
-| **ASML** | Internship - Optical Engineer (Co-op) | Wilton, CT | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6afe5a9ff170d82b3967366e) |
 | **Alarm.com** | Device Engineer I | Tysons, VA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b258100095adb91852859a7) |
 | **Micron Technology** | Intern - ID1 ATE PI Engineer | Boise, ID | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6acd5e77002e496d4bef207d) |
 | **ASML** | Optical Engineer Co-op Intern | Wilton, CT | Internship | 2026-12-18 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
-| **K2 Space Corporation** | Optical Engineer | Los Angeles, CA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ab2d1b330340229a322fecb) |
 | **Ephemeris Net** | 2027 Summer Optical Engineering Internship | Oakland, CA | Internship | 2026-12-16 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b0e17b4ec821a4c6c714aa9) |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | Entry-level job | 2026-12-16 6:27 PM | [Apply](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply) |
 | **Anduril Industries** | 2027 Optical Engineer Intern | Boulder, CO | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6b0f256eadb1c9c7ace6a04b) |

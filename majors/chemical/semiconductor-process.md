@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intel** | Process Integration Development Engineer | Hillsboro, OR | Entry-level job | 2026-12-30 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afbe58a40b855eb290c88ea) |
 | **Chromalloy** | EB PVD Process Engineer | Oldsmar, FL | Internship | 2026-12-28 ~5:40 AM | [Apply](https://jobright.ai/jobs/info/6b322414253dbcd7bb025a54) |
 | **Micron Technology** | Intern - Advanced DRAM Process Integration | Boise, ID | Internship | 2026-12-27 ~5:56 AM | [Apply](https://jobright.ai/jobs/info/6a84f94ee12474455273d43e) |
 | **MACOM** | Semiconductor Process & Device Failure Analysis Intern | Durham, NC | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) |
@@ -21,7 +22,6 @@
 | **Jacobs** | Entry Level Chemical/Process Engineer -Semiconductor- Summer 2027 | Portland, OR | Internship | 2026-12-19 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6adfca485dc7953215a42fb1) |
 | **Micron Technology** | Intern - DRAM Process Integration | Boise, ID | Internship | 2026-12-19 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6a961359f28891320e860019) |
 | ↳ | Intern - Process Integration – Advanced Packaging | Boise, ID | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aea63071ba298c777772641) |
-| **Intel** | Process Integration Development Engineer | Hillsboro, OR | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6afbe58a40b855eb290c88ea) |
 | **Tesla** | Internship, Process Engineer, Dry Etch, Terafab (Summer 2027) | Austin, TX | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22cf20714c4b0694cee8ac) |
 | **Intel** | Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 7 | Hillsboro, OR | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b231dfb1088b4cc18e47579) |
 | ↳ | Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 5 | Hillsboro, OR | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b231e191088b4cc18e47592) |

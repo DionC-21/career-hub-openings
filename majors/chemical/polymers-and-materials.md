@@ -7,13 +7,13 @@
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Stanley Black & Decker, Inc.** | Plastics Engineer- Color Management | Towson, MD | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b1af5c1e958dcd034886393) |
+| **Brunswick Corporation** | Coatings Engineer | Fond du Lac, WI | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35298bdc2f7ffbf87d3c53) |
 | **Procter & Gamble** | R&D PhD Summer Intern – Polymer Synthesis | Mason, OH | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6ac65ed2d9621c5b283a87db) |
 | **Lockheed Martin** | Photolithography/Thin Film Coating Manufacturing Engineer/ Entry-Level | Orlando, FL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6a82bdf79b859b227766ada5) |
 | **SpaceX** | Materials Engineer, Polymers (Dragon) | Hawthorne, CA | Entry-level job | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aecbd003967d67f6359f32b) |
 | **CACI International Inc** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b2c2c087906d2159fe4969b) |
 | **B. Braun Medical Inc. (US)** | B Braun CA Intern - Plastic Engineering (Summer 2027) | Irvine, CA | Internship | 2026-12-23 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b2bffedb9c5ea21ace0a482) |
 | **Molex** | PhD Polymer Scientist - Optical Solutions | Fremont, CA | Entry-level job | 2026-12-21 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b29c7928c05d77f412747bc) |
-| **Brunswick Corporation** | Coatings Engineer | Fond du Lac, WI | Entry-level job | 2026-12-18 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6aed49ffc3da5933b813673c) |
 | **Boehringer Ingelheim** | Photoredox Catalysis - Intern | Ridgefield, CT | Internship | 2026-12-15 ~9:25 PM | [Apply](https://jobright.ai/jobs/info/6b21d5933313803f205817ec) |
 | **ITT Inc.** | Polymer Engineering Intern (Summer 2027) | Lancaster, PA | Internship | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f462ef9455b0083ac085e) |
 | **3D Architech** | Coordination Polymer and Composites Materials Engineer Intern | Cambridge, MA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2239bc665b591caac39367) |

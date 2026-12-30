@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-32 postings from the last 90 days, newest first. Updated 2026-12-30.
+33 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AbbVie** | 2027 Medical Device & Combination Product Quality Intern | North Chicago, IL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1845d12577beec1bc1523c) |
 | **Vantage MedTech** | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b216547f16ddea9fb4be109) |
 | **Nonin Medical, Inc.** | Design Assurance Engineer | Plymouth, MN | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a8ec80ca95bbbff87b7f1) |
 | **SetPoint Medical** | Quality, Design Assurance Internship/Co-Op | Valencia, CA | Internship | 2026-12-19 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6b26d6f68adab3bec560eb2e) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-319 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+318 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@
 | **ISO New England Inc.** | Student Internship - Operations Process Automation Developer | Holyoke, MA | Internship | 2026-09-25 ~8:04 PM | [Apply](https://jobright.ai/jobs/info/6ab6eceb39fd8792cb73cc51) |
 | **Rivian** | Durability Modeling & Simulation Engineer | Irvine, CA | Entry-level job | 2026-09-25 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ab6d6f881e327c4bf2016f2) |
 | **Perdue Farms** | Crush Operations Intern | Bainbridge, PA | Internship | 2026-09-25 ~3:09 PM | [Apply](https://jobright.ai/jobs/info/6ab6a99fd85922de20ce60fa) |
-| ↳ | Live Operations Intern | Salisbury, DE | Internship | 2026-09-25 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6ab5c6e6c6fe0dec811a35c8) |
 | ↳ | Live Operations Intern Job Details / Perdue Farms | Forsyth, GA | Internship | 2026-09-25 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6ab63738634ec6aa7c0d23fd) |
 | **Textron** | 2027 Internship - Operations Engineer (Independence, KS) | Independence, KS | Internship | 2026-09-25 ~4:47 AM | [Apply](https://jobright.ai/jobs/info/6ab6207c9d4843569fe4d04d) |
 | **Louis Dreyfus Company** | Industrial Operations Intern | Claypool, IN | Internship | 2026-09-24 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6aa3b3a7959a10d7230d35d0) |
@@ -322,6 +321,6 @@
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 Job Details / HII's Mission Technologies division | Pocasset, MA, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a49023d3dbab558e29ad7a5) |
 | **CEVA Logistics** | Systems Operations Analyst Job Details / CMA CGM | Mt. Juliet, TN, US | Entry-level job | 2026-07-04 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a48cbc4c2d11a6a46675011) |
 | **State of Florida** | OPS OPERATIONS ANALYST I - 37937028 Job Details / State of Florida | WEST PALM BEACH, FL, US, 33406 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a509cb45165966a11619668) |
-| **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 ~6:56 AM | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
+| **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
 | **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
