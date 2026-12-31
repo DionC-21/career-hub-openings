@@ -22,6 +22,8 @@ from urllib.parse import urlparse
 
 HERE = pathlib.Path(__file__).parent
 AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# sites that answer scripts with 404 although the page opens in a browser (checked by hand)
+HIDES_FROM_SCRIPTS = ("fda.gov",)
 GONE_TITLE = re.compile(r"\b(404|page not found|not found|page unavailable|no longer available)\b", re.I)
 
 
@@ -32,7 +34,8 @@ def look(url):
             body = answer.read(400_000).decode("utf-8", "replace")
             final, status = answer.geturl(), answer.status
     except urllib.error.HTTPError as err:
-        return {"result": "dead" if err.code in (404, 410) else "blocked", "status": err.code}
+        hides = any(h in url.split("/")[2] for h in HIDES_FROM_SCRIPTS)
+        return {"result": "dead" if err.code in (404, 410) and not hides else "blocked", "status": err.code}
     except urllib.error.URLError as err:
         gone = isinstance(err.reason, socket.gaierror)
         return {"result": "dead" if gone else "blocked", "status": str(err.reason)[:80]}

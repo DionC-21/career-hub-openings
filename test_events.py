@@ -3,6 +3,8 @@ import datetime as dt
 import json
 import pathlib
 
+import events
+import programs
 from events import NAMES, field, month_span, name_key, region_of, span, yaml_items, SCHOOL_AGE
 
 HERE = pathlib.Path(__file__).parent
@@ -52,6 +54,18 @@ def test_seed():
         assert c["majors"] == ["all"] or set(c["majors"]) <= set(NAMES), c["name"]
     covered = {m for c in seed["conferences"] for m in (NAMES if c["majors"] == ["all"] else c["majors"])}
     assert covered == set(NAMES)
+
+
+def test_top_hackathons():
+    row = lambda name, start, **k: {"name": name, "url": "https://x.org/" + name.replace(" ", ""), "start": start, "end": start, "location": "", "format": "In-Person",
+                                    "region": "US", "apply_by": "", "prize": "", "source": "MLH", **k}
+    rows = events.one_each([row("SpartaHack", "2027-02-06", prize="$5"), row("SpartaHack 12", "2027-02-06", top=True), row("HackDuke", "2027-02-06"), row("SpartaHack 13", "2028-02-06")])
+    assert sorted(r["name"] for r in rows) == ["HackDuke", "SpartaHack 12", "SpartaHack 13"]
+    assert next(r for r in rows if r.get("top"))["prize"] == "$5"
+    page = events.hackathon_page(rows, "2027-01-01")
+    assert page.index("Top college hackathons") < page.index("In person: United States") and page.count("SpartaHack 12]") == 1
+    listed = {r["name"]: r for r in programs.read("company_programs.json")["programs"] if r.get("top")}
+    assert "TreeHacks 2027" in listed and all(r["type"] == "hackathon" and r["note"] for r in listed.values())
 
 
 if __name__ == "__main__":

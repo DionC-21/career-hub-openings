@@ -171,6 +171,21 @@ def student_hackathons(folder):
                "source": {"mlh": "MLH", "devpost": "Devpost"}.get(x.get("source"), "student-opportunities")}
 
 
+def one_each(rows):
+    """Drop a second listing of one event: same start date, and one name begins with the other ('SpartaHack', 'SpartaHack 12')."""
+    kept = []
+    for r in sorted(rows, key=lambda r: (not r.get("top"), -len(r["name"]))):
+        mine = name_key(r["name"])
+        twin = next((k for k in kept if r["start"] and k["start"] == r["start"] and k["region"] == r["region"] and len(mine) > 5
+                     and (name_key(k["name"]).startswith(mine) or (len(name_key(k["name"])) > 5 and mine.startswith(name_key(k["name"]))))), None)
+        if twin:
+            for field in ("end", "apply_by", "prize", "location"):
+                twin[field] = twin[field] or r[field]
+        else:
+            kept.append(r)
+    return kept
+
+
 def hackathons(offline, today, stats):
     rows, seen = [], {}
     for key, reader in (("hackhq", hackhq), ("student", student_hackathons)):
@@ -201,8 +216,12 @@ def hackathons(offline, today, stats):
         stats[REPOS[key]] = n
     for r in programs.hackathons(HACKATHON_MAJORS, today):               # run by companies
         r.pop("full")
-        if name_key(r["name"]) not in seen and url_key(r["url"]) not in seen:
+        old = seen.get(name_key(r["name"])) or seen.get(url_key(r["url"]))
+        if not old:
             rows.append(r)
+        elif r.get("top"):                                             # hand-checked details win over the lists
+            old.update({k: v for k, v in r.items() if v and k != "source"})
+    rows = one_each(rows)
     rows.sort(key=lambda r: (r["start"] or "9999", r["name"].lower()))
     return rows
 
@@ -342,6 +361,16 @@ def hackathon_page(rows, today):
     lines = ["# Hackathons", "", "[All events](README.md) · [Openings by major](../README.md)", "",
              f"{sum(1 for r in rows if r['region'] != 'Other'):,} upcoming hackathons for computer science and computer engineering students, collected on {today}. "
              "A hackathon leaves this page the day after it ends. Events for high school students only are left out.", ""]
+    top = [r for r in rows if r.get("top")]
+    if top:
+        lines += ["## Top college hackathons", "",
+                  "Large or well-known ones that take students from other schools, plus the ones in Florida. Most are free with food included, and some help pay for travel. "
+                  "Many fill up or admit in rounds, so apply weeks ahead. Those with no dates yet are at the end.", "",
+                  "| Hackathon | Dates | Where | Apply by | Travel help | Good to know |", "| --- | --- | --- | --- | --- | --- |"]
+        lines += [f"| [{cell(r['name'])}]({r['url']}) | {span(r['start'], r['end']) if r['start'] else 'Not posted yet'} | {cell(r['location'])} | "
+                  f"{short(r['apply_by']) or 'See the site'} | {cell(r.get('travel', ''))} | {cell(r.get('note', ''))} |" for r in top]
+        lines.append("")
+        rows = [r for r in rows if not r.get("top")]
     groups = [("In person: United States", lambda r: r["region"] == "US" and r["start"]),
               ("In person: Canada", lambda r: r["region"] == "Canada" and r["start"]),
               ("Online", lambda r: r["region"] == "Online" and r["start"]),

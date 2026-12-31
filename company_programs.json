@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read).",
+ "note": "Certificates, webinars, conferences and competitions run by, or tied to, employers. type: certificate, webinar, conference or hackathon. majors: hub major keys. Dates are ISO. Every link is opened by check_programs.py, which fills program_links.json. checked_how: opened (the link opened in the automatic check), read (the site blocks scripts; its page was read another way) or listed (taken from a recently checked list; the page itself could not be read). sector: the watchlist.json field a find belongs to (newer rows only). New finds go in through add_programs.py.",
  "programs": [
   {
    "company": "JPMorganChase",
@@ -281,7 +281,9 @@
    ],
    "note": "Certificate on completion, no exam",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -299,7 +301,9 @@
    ],
    "note": "Certificate on completion, no exam",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -316,7 +320,9 @@
    ],
    "note": "PID tuning and feedback control",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -332,7 +338,9 @@
    ],
    "note": "Filtering and spectral analysis",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -349,7 +357,9 @@
    ],
    "note": "Useful for medical imaging and vision",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -367,7 +377,9 @@
    ],
    "note": "Classification from start to finish",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -384,7 +396,9 @@
    ],
    "note": "Image classification with pretrained networks",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -399,7 +413,9 @@
    ],
    "note": "Simscape circuits",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -413,7 +429,9 @@
    ],
    "note": "Converters and motor drives",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "MathWorks",
@@ -428,7 +446,9 @@
    ],
    "note": "Digital communication links",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "Ansys",
@@ -630,7 +650,9 @@
    ],
    "note": "Short learning badges",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "NI Learning",
+   "level": "Beginner"
   },
   {
    "company": "Siemens EDA",
@@ -705,7 +727,9 @@
    ],
    "note": "Course material only; no certificate stated",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "STM32 Education",
+   "level": "Beginner"
   },
   {
    "company": "Nordic Semiconductor",
@@ -783,7 +807,9 @@
    ],
    "note": "On NVIDIA's self-paced course list",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "NVIDIA",
@@ -798,7 +824,9 @@
    ],
    "note": "GPU programming with a certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Certificate"
   },
   {
    "company": "OpenCV",
@@ -889,7 +917,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "Anthropic",
@@ -904,7 +934,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "Anthropic",
@@ -919,7 +951,9 @@
    ],
    "note": "Course certificate",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
   },
   {
    "company": "OpenAI",
@@ -932,7 +966,7 @@
     "compsci",
     "computer"
    ],
-   "note": "Badges and completion certificates; OpenAI says these are not certifications",
+   "note": "The whole academy. Single courses are listed under OpenAI Academy",
    "checked_how": "opened",
    "checked": "2026-12-28"
   },
@@ -1178,7 +1212,9 @@
    ],
    "note": "Digital badge",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Databricks",
@@ -1193,7 +1229,9 @@
    ],
    "note": "Digital badge",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Snowflake",
@@ -1714,7 +1752,9 @@
    ],
    "note": "CSWA and CSWP",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam"
   },
   {
    "company": "BlueDot Impact",
@@ -1940,7 +1980,9 @@
    "end": "2027-03-18",
    "location": "San Jose, CA and online",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Intermediate",
+   "certificate": "Certificate"
   },
   {
    "company": "Google",
@@ -2031,7 +2073,9 @@
    "end": "2027-06-24",
    "location": "San Francisco, CA and online",
    "checked_how": "opened",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Badge"
   },
   {
    "company": "Datadog",
@@ -2375,7 +2419,9 @@
    "end": "2027-05-04",
    "location": "Plymouth, MI",
    "checked_how": "read",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "level": "Beginner",
+   "certificate": "Certificate"
   },
   {
    "company": "Dassault Systemes",
@@ -3346,7 +3392,9 @@
    "note": "24 hours, in person, open to students from any school. 2027 dates not posted yet; the 2026 one was November 7-8 with a priority deadline of October 3",
    "location": "Richardson, TX",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "top": true,
+   "travel": "First come, first served in past years"
   },
   {
    "company": "Break Through Tech (Cornell Tech)",
@@ -3371,6 +3419,3171 @@
    "deadline": "2027-03-01",
    "checked": "2026-12-29",
    "checked_how": "opened"
+  },
+  {
+   "company": "Microsoft",
+   "type": "program",
+   "name": "Explore Microsoft internship for first- and second-year students",
+   "url": "https://careers.microsoft.com/v2/global/en/universityinternship",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "12 weeks trying different software roles. A guide checked in December said the first-year posting stays open into February 2027",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Citadel",
+   "type": "program",
+   "name": "Discover Citadel and Citadel Securities",
+   "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
+   "cost": "Free; travel and hotel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Two days in New York in early April 2027 for students graduating December 2028 to June 2030",
+   "sector": "Software and tech",
+   "deadline": "2027-03-05",
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Citadel",
+   "type": "program",
+   "name": "The Software Engineering Forum",
+   "url": "https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/",
+   "cost": "Free; travel and hotel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Two days in New York in mid-April 2027 with Citadel engineers",
+   "sector": "Software and tech",
+   "deadline": "2027-03-05",
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Jane Street",
+   "type": "program",
+   "name": "First-Year Trading and Technology Program",
+   "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "For first-year students. One tracker lists January 3, 2027 as the deadline; confirm on the page",
+   "sector": "Software and tech",
+   "deadline": "2027-01-03",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Goldman Sachs",
+   "type": "program",
+   "name": "Possibilities Series and Virtual Insight Series",
+   "url": "https://www.goldmansachs.com/careers/students/programs-and-internships",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "industrial"
+   ],
+   "note": "Short virtual programs for first-year students and other undergraduates. They ran in spring last cycle; 2027 dates were not posted when checked",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "D. E. Shaw",
+   "type": "program",
+   "name": "Fellowships for first- and second-year students",
+   "url": "https://www.deshaw.com/careers",
+   "cost": "Free; travel covered",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Short programs in New York such as Nexus, Discovery and Latitude. Applications usually open in the fall",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "program",
+   "name": "Ignite internship for first- and second-year students",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Applications usually open between August and October",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "opened",
+   "level": "Intermediate",
+   "certificate": "Certificate"
+  },
+  {
+   "company": "Duolingo",
+   "type": "program",
+   "name": "Thrive internship for second-year students",
+   "url": "https://careers.duolingo.com/",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Ten weeks in Pittsburgh. The summer 2027 round closed September 30, 2026; watch for the next one in September",
+   "sector": "Software and tech",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "MATS, with mentors from Anthropic, OpenAI and Google DeepMind",
+   "type": "program",
+   "name": "MATS summer 2027 research program",
+   "url": "https://www.matsprogram.org/",
+   "cost": "Paid stipend",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "About three months of AI safety research in Berkeley or London. One tracker lists January 10, 2027; confirm on the site",
+   "sector": "AI labs and companies",
+   "deadline": "2027-01-10",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "program",
+   "name": "Anthropic Fellows Program",
+   "url": "https://www.anthropic.com/careers",
+   "cost": "Paid, four months",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Funded AI safety research with Anthropic mentors. The January 2027 group is closed and the next round is not announced",
+   "sector": "AI labs and companies",
+   "checked": "2026-12-29",
+   "checked_how": "opened",
+   "level": "Intermediate",
+   "certificate": "Completion certificate"
+  },
+  {
+   "company": "Oak Ridge National Laboratory",
+   "type": "program",
+   "name": "Pathways to Computing Internship Program",
+   "url": "https://www.ornl.gov/internships/undergraduates/",
+   "cost": "Paid, 10 weeks",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "For computing majors with a 3.0 GPA and no earlier Oak Ridge internship",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-01-29",
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "Oak Ridge National Laboratory",
+   "type": "program",
+   "name": "Research Student Internships, summer 2027",
+   "url": "https://www.ornl.gov/internships/undergraduates/",
+   "cost": "Paid, 10 weeks",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Work with Oak Ridge researchers for the summer",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-02-25",
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "NASA",
+   "type": "program",
+   "name": "NASA internships, summer 2027",
+   "url": "https://intern.nasa.gov/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Needs a 3.0 GPA and US citizenship. The fall 2027 deadline is May 21",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-02-26",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Brooke Owens Fellowship, with hosts such as SpaceX and Blue Origin",
+   "type": "program",
+   "name": "Brooke Owens Fellowship",
+   "url": "https://www.brookeowensfellowship.org/",
+   "cost": "Paid internship and mentors",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "For undergraduate women and gender-minority students in aerospace. The class of 2027 closed October 4, 2026; it opens again each fall",
+   "sector": "Aerospace and defense",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Patti Grace Smith Fellowship, with aerospace host companies",
+   "type": "program",
+   "name": "Patti Grace Smith Fellowship",
+   "url": "https://www.pgsfellowship.org/",
+   "cost": "Paid internship, scholarship and mentors",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "A first aerospace internship for Black undergraduates. The class of 2027 closed in October 2026; it opens again each August",
+   "sector": "Aerospace and defense",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Intel and Central State University",
+   "type": "program",
+   "name": "Intel-sponsored summer internship in semiconductors",
+   "url": "https://www.centralstate.edu/semiconductors/Intel",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer",
+    "chemical"
+   ],
+   "note": "Hands-on chip design and fabrication training in Ohio, June 1 to July 23, 2027",
+   "sector": "Semiconductors and computer hardware",
+   "deadline": "2027-03-31",
+   "start": "2027-06-01",
+   "end": "2027-07-23",
+   "location": "Wilberforce, OH",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Amgen",
+   "type": "program",
+   "name": "Amgen Scholars Program",
+   "url": "https://amgenscholars.com/",
+   "cost": "Paid, 8 to 10 weeks",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "chemical"
+   ],
+   "note": "Summer research at one of 14 US universities for sophomores, juniors and non-graduating seniors who are US citizens or permanent residents",
+   "sector": "Chemical, materials and consumer goods",
+   "deadline": "2027-02-01",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Medtronic",
+   "type": "scholarship",
+   "name": "Medtronic Spark Scholarship",
+   "url": "https://www.iie.org/programs/medtronicsparkscholarship/scholarship/",
+   "cost": "Up to $15,000 a year",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "electrical",
+    "computer",
+    "compsci"
+   ],
+   "note": "For students in health technology fields such as biomedical engineering, mechatronics and data science. Renewable, with Medtronic mentors",
+   "sector": "Medical devices",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NOAA",
+   "type": "scholarship",
+   "name": "Hollings Undergraduate Scholarship",
+   "url": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+   "cost": "Up to $9,500 a year for two years, plus a paid internship",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For sophomores graduating December 2028 to August 2029 in engineering, computing or science",
+   "sector": "Public agencies and utilities",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NOAA",
+   "type": "scholarship",
+   "name": "EPP/MSI Undergraduate Scholarship",
+   "url": "https://www.noaa.gov/office-education/epp-msi/undergraduate-scholarship/prospective",
+   "cost": "Up to $45,000 in total",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For rising juniors at minority serving institutions. It shares one application with the Hollings scholarship",
+   "sector": "Public agencies and utilities",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "AIAA Foundation, with Lockheed Martin and other sponsors",
+   "type": "scholarship",
+   "name": "AIAA undergraduate scholarships",
+   "url": "https://www.aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
+   "cost": "$500 to $10,000",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "For sophomores, juniors and seniors who are AIAA student members. One application covers every award",
+   "sector": "Aerospace and defense",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-29",
+   "checked_how": "read"
+  },
+  {
+   "company": "ACEC Research Institute, with Kimley-Horn and other firms",
+   "type": "scholarship",
+   "name": "ACEC national scholarships",
+   "url": "https://www.acec.org/research-institute/scholarships/",
+   "cost": "Varies",
+   "free": false,
+   "majors": [
+    "civil",
+    "environmental",
+    "mechanical",
+    "electrical",
+    "chemical"
+   ],
+   "note": "For engineering students, paid for by consulting engineering firms. Applications for 2027-28 are open",
+   "sector": "Civil, construction and environmental",
+   "deadline": "2027-03-12",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "AWWA, with AECOM and Brown and Caldwell",
+   "type": "scholarship",
+   "name": "AWWA water scholarships",
+   "url": "https://www.awwa.org/water-equation/awwa-scholarship-program/",
+   "cost": "$5,000 for the Dave Caldwell award",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "For students interested in drinking water and water infrastructure. Some awards are for graduate students only",
+   "sector": "Civil, construction and environmental",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Society of Women Engineers, with Chevron and other sponsors",
+   "type": "scholarship",
+   "name": "SWE collegiate scholarships",
+   "url": "https://swe.org/apply-for-a-swe-scholarship/",
+   "cost": "Varies",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "For women entering their sophomore, junior or senior year in an ABET program with a 3.0 GPA. One application covers every award",
+   "sector": "Industrial, logistics and manufacturing",
+   "deadline": "2027-02-01",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Florida Power & Light (NextEra Energy)",
+   "type": "scholarship",
+   "name": "FPL workforce development scholarships",
+   "url": "https://www.fpl.com/community/education-funding.html",
+   "cost": "See the page",
+   "free": false,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "environmental",
+    "computer",
+    "industrial"
+   ],
+   "note": "New this year. FPL says applications open at the beginning of 2027",
+   "sector": "Automotive and energy",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "SAE International",
+   "type": "scholarship",
+   "name": "SAE SmartMobility Evolution Scholarship",
+   "url": "https://www.scholarships.com/scholarships/sae-smartmobility-evolution-scholarship",
+   "cost": "$5,000",
+   "free": false,
+   "majors": [
+    "electrical",
+    "computer",
+    "compsci",
+    "mechanical"
+   ],
+   "note": "For software, electronics, electrical and mechatronics students in ABET programs. This link is a listing; the award comes from SAE",
+   "sector": "Automotive and energy",
+   "deadline": "2027-02-28",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Emerson",
+   "type": "scholarship",
+   "name": "Emerson Discrete Automation Scholarship",
+   "url": "https://www.scholarships.com/scholarships/emerson-discrete-automation-scholarship",
+   "cost": "$5,000",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "computer"
+   ],
+   "note": "Two awards for US students in engineering and science. This link is a listing; the award comes from Emerson",
+   "sector": "Industrial, logistics and manufacturing",
+   "deadline": "2027-04-18",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "L'Oréal",
+   "type": "hackathon",
+   "name": "L'Oréal Brandstorm 2027",
+   "url": "https://www.loreal.com/en/brandstorm/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "chemical",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Teams of three, ages 18 to 30, invent a product or service using science and technology. Registration is open",
+   "sector": "Chemical, materials and consumer goods",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Dyson",
+   "type": "hackathon",
+   "name": "James Dyson Award",
+   "url": "https://www.jamesdysonaward.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "biomedical",
+    "aerospace",
+    "computer"
+   ],
+   "note": "Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15",
+   "sector": "Wearables and consumer hardware",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Procter & Gamble",
+   "type": "hackathon",
+   "name": "P&G CEO Challenge",
+   "url": "https://www.pg-ceochallenge.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "chemical"
+   ],
+   "note": "Teams solve a real business case for a P&G brand. 2027 dates were not posted when checked",
+   "sector": "Chemical, materials and consumer goods",
+   "checked": "2026-12-29",
+   "checked_how": "listed"
+  },
+  {
+   "company": "Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction",
+   "type": "hackathon",
+   "name": "ASC Regions 6 and 7 Student Competition 2027",
+   "url": "https://www.asc67.org/competition.html",
+   "cost": "Entry is through a school team",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "Construction companies set the problems and recruit at the job fair",
+   "sector": "Civil, construction and environmental",
+   "end": "2027-02-06",
+   "location": "Sparks, NV",
+   "checked": "2026-12-29",
+   "checked_how": "opened",
+   "start": "2027-02-03"
+  },
+  {
+   "company": "Design-Build Institute of America",
+   "type": "hackathon",
+   "name": "National Design-Build Student Competition",
+   "url": "https://dbia.org/student-engagement/student-competition/",
+   "cost": "See the page",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "School teams answer a design-build project brief. Details for the 2027 round come in spring 2027",
+   "sector": "Civil, construction and environmental",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "MD&M West 2027",
+   "url": "https://www.mdmwest.com",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Medical design and manufacturing show with about 1,500 exhibitors",
+   "sector": "Medical devices",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "location": "Anaheim, CA",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "DeviceTalks Boston 2027",
+   "url": "https://boston.devicetalks.com",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "Medical device engineering talks",
+   "sector": "Medical devices",
+   "start": "2027-06-02",
+   "end": "2027-06-03",
+   "location": "Boston, MA",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Medical device industry",
+   "type": "conference",
+   "name": "MD&M Midwest 2027",
+   "url": "https://www.mdmmidwest.com",
+   "cost": "Check the site",
+   "free": false,
+   "majors": [
+    "biomedical",
+    "mechanical"
+   ],
+   "note": "Medical design and manufacturing show. Dates come from an event calendar; confirm on the site",
+   "sector": "Medical devices",
+   "start": "2027-10-26",
+   "end": "2027-10-28",
+   "location": "Minneapolis, MN",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Water industry (AWWA)",
+   "type": "conference",
+   "name": "AWWA ACE27",
+   "url": "https://ace.awwa.org/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "The main drinking water conference; many water firms exhibit. Registration is open",
+   "sector": "Civil, construction and environmental",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "location": "San Diego, CA",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Water industry (WEF)",
+   "type": "conference",
+   "name": "WEFTEC 2027",
+   "url": "https://www.weftec.org/",
+   "cost": "Paid; ask about student rates",
+   "free": false,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "The largest water quality show in North America",
+   "sector": "Civil, construction and environmental",
+   "start": "2027-09-25",
+   "end": "2027-09-29",
+   "location": "Chicago, IL",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Electric utility industry",
+   "type": "conference",
+   "name": "DTECH 2027",
+   "url": "https://www.distributech.com/",
+   "cost": "Paid",
+   "free": false,
+   "majors": [
+    "electrical"
+   ],
+   "note": "Grid and electric utility technology. Dates come from an event calendar; confirm on the site",
+   "sector": "Automotive and energy",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "location": "Atlanta, GA",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Caterpillar",
+   "type": "certificate",
+   "name": "Technicians for the World",
+   "url": "https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "industrial"
+   ],
+   "note": "Self-paced online courses on equipment systems: engines, hydraulics and electrical",
+   "sector": "Industrial, logistics and manufacturing",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude 101",
+   "url": "https://academy.claude.com/courses/claude-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Everyday work with Claude and its main features",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude Code 101",
+   "url": "https://academy.claude.com/courses/claude-code-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude Code in a daily development workflow",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude Platform 101",
+   "url": "https://academy.claude.com/courses/claude-platform-101",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "First steps building on the Claude API",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Claude Cowork",
+   "url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Working with Claude on real files and projects",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "2.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency: Framework and Foundations",
+   "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "How to work with AI well, safely and ethically",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "4 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Capabilities and Limitations",
+   "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "An introduction to how AI works and where it fails",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "3.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Students",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "AI for learning, career planning and coursework",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Builders",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Taking a project from problem to shipped solution with AI",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI Fluency for Scientists (beta)",
+   "url": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "AI in research work",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "3 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Building Effective Human-Agent Teams (beta)",
+   "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Sharing work between people and AI agents",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Beginner",
+   "length": "45 minutes",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Agent Skills",
+   "url": "https://academy.claude.com/courses/introduction-to-agent-skills",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build, set up and share reusable skills in Claude Code",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1 hour",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Subagents",
+   "url": "https://academy.claude.com/courses/introduction-to-subagents",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Create and use subagents in Claude Code",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "30 minutes",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Build an MCP Server",
+   "url": "https://academy.claude.com/courses/build-an-mcp-server",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Connect Claude to your own tools and data",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "2.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Model Context Protocol: Advanced Topics",
+   "url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Production patterns for MCP servers",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Advanced",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "AI-Native SDLC Playbook",
+   "url": "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Running a software team's development cycle with AI",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Tool Use with the Messages API",
+   "url": "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Letting Claude call your functions",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Give Claude the Right Context",
+   "url": "https://academy.claude.com/courses/give-claude-the-right-context",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Choosing what a model needs to see",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "2 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Introduction to Evals",
+   "url": "https://academy.claude.com/courses/introduction-to-evals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Testing an AI application",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "1 hour",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude with Amazon Bedrock",
+   "url": "https://academy.claude.com/courses/claude-with-amazon-bedrock",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude through AWS",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "8 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Anthropic",
+   "type": "certificate",
+   "name": "Claude with Google Cloud's Vertex AI",
+   "url": "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Using Claude through Google Cloud",
+   "sector": "AI labs and companies",
+   "academy": "Anthropic Academy",
+   "level": "Intermediate",
+   "length": "8.5 hours",
+   "certificate": "Completion certificate",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI Foundations",
+   "url": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "How language models work, prompting basics and safe use",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 40 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Applied AI Foundations",
+   "url": "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Turn prompting skills into a repeatable workflow",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 50 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Agents and Workflows",
+   "url": "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Direct an agent and refine what it produces",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "2 hours",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI for College Students",
+   "url": "https://academy.openai.com/public/courses/ai-for-college-students-gxgmr",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Study planning, group projects and job search preparation",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Beginner",
+   "length": "1 hour 5 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Scope AI Solutions",
+   "url": "https://academy.openai.com/public/courses/scope-ai-solutions-kjplw",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Find where AI helps and plan a solution",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 15 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Evaluate AI Applications",
+   "url": "https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build test cases and measure changes to an app",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 40 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Design and Build Agentic Systems",
+   "url": "https://academy.openai.com/public/courses/design-and-build-agentic-systems-k5uke",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Agent roles, tool limits and handoffs between agents",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours 20 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Build with Retrieval-Augmented Generation",
+   "url": "https://academy.openai.com/public/courses/build-with-retrieval-augmented-generation-2v6xg",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Build a retrieval pipeline over your own data",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours 10 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Optimize AI Application Performance",
+   "url": "https://academy.openai.com/public/courses/optimize-ai-application-performance-1k50h",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Compare versions on quality, speed, reliability and cost",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 15 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Get Started with Codex",
+   "url": "https://academy.openai.com/public/courses/get-started-with-codex-jkhsq",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Give Codex a task in a code repository and check its work",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "1 hour 50 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Extend Codex Workflows",
+   "url": "https://academy.openai.com/public/courses/extend-codex-workflows-4e61p",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Turn recurring coding tasks into shared skills",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "2 hours",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "Scale Codex Across Teams and Systems",
+   "url": "https://academy.openai.com/public/courses/scale-codex-across-teams-and-systems-jr83a",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Split large changes into parallel, checked tasks",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Advanced",
+   "length": "2 hours 10 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "OpenAI",
+   "type": "certificate",
+   "name": "AI Leadership",
+   "url": "https://academy.openai.com/public/courses/ai-leadership-kaf7k",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Draft an AI strategy tied to goals and governance",
+   "sector": "AI labs and companies",
+   "academy": "OpenAI Academy",
+   "level": "Intermediate",
+   "length": "3 hours 30 minutes",
+   "certificate": "Badge; OpenAI says these are not certifications",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI LLMs, Associate (NCA-GENL)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on building with large language models",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI Multimodal, Associate (NCA-GENM)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on models that mix text, images and audio",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Accelerated Data Science, Associate (NCA-ADS)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on GPU data science",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Infrastructure and Operations, Associate (NCA-AIIO)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
+   "cost": "$125",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Entry-level exam on AI computing hardware and operations",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "1 hour",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Generative AI LLMs, Professional (NCP-GENL)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Designing, training and fine-tuning large language models",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Agentic AI, Professional (NCP-AAI)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Building AI agent systems",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Accelerated Data Science, Professional (NCP-ADS)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Advanced GPU data science",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "OpenUSD Development, Professional (NCP-OUSD)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
+   "cost": "$200",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "3D scene and simulation pipelines",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Infrastructure, Professional (NCP-AII)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Deploying and validating AI data center hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Networking, Professional (NCP-AIN)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Networks for AI data centers",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Rack and Interconnect, Professional (NCP-ARI)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+   "cost": "$400",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Rack-level AI hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "AI Operations, Professional (NCP-AIO)",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+   "cost": "$500",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Monitoring and tuning AI infrastructure",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA certification",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "NVIDIA",
+   "type": "certificate",
+   "name": "Free self-paced courses",
+   "url": "https://www.nvidia.com/en-us/training/find-training/?Free+Courses=Free",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "NVIDIA's current list of free courses. Paid ones start at $30, and joining the free Developer Program gives one paid course at no cost",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NVIDIA Deep Learning Institute",
+   "level": "Beginner",
+   "length": "2 to 8 hours each",
+   "certificate": "Certificate on select courses",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "AI Agent Fundamentals badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "How AI agents and multi-agent systems work",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Beginner",
+   "length": "About 1 hour",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Analytics Fundamentals badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Dashboards and the modern analytics stack",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Beginner",
+   "length": "About 1 hour",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Platform Administrator badge",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Administration, governance and security",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Intermediate",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Platform Architect badges for AWS, Azure and Google Cloud",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Setting Databricks up on each cloud",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Intermediate",
+   "certificate": "Badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Databricks",
+   "type": "certificate",
+   "name": "Databricks certification exams",
+   "url": "https://www.databricks.com/learn/training/certification",
+   "cost": "$200 each",
+   "free": false,
+   "majors": [
+    "compsci",
+    "industrial"
+   ],
+   "note": "Proctored exams for data engineer, machine learning and other roles. The training is free",
+   "sector": "Software and tech",
+   "academy": "Databricks Academy",
+   "level": "Exam",
+   "certificate": "Certification exam",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Qualcomm",
+   "type": "certificate",
+   "name": "AI Upskilling Certificate: Technical Foundations",
+   "url": "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Technical-Foundations",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "note": "Five short courses on AI, generative AI and AI on devices",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Qualcomm Academy",
+   "level": "Beginner",
+   "length": "5 hours",
+   "certificate": "Certificate and badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Qualcomm",
+   "type": "certificate",
+   "name": "AI Upskilling Certificate: Hands-On Development from Model to App",
+   "url": "https://academy.qualcomm.com/course-catalog/AI-Upskilling-Certificate-Development-from-Model-to-App",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "note": "Three projects from collecting data to running a model on a device",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Qualcomm Academy",
+   "level": "Intermediate",
+   "certificate": "Certificate and badge",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Siemens",
+   "type": "certificate",
+   "name": "Xcelerator Academy for students",
+   "url": "https://www.siemens.com/en-us/products/designcenter/cad-software/academic/student-software/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Free for students who verify their status; courses on NX, Solid Edge and Simcenter with free student software",
+   "sector": "Automotive and energy",
+   "academy": "Siemens Xcelerator Academy",
+   "level": "Beginner",
+   "certificate": "Course badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Siemens",
+   "type": "certificate",
+   "name": "NX CAD certification for students",
+   "url": "https://www.siemens.com/en-us/products/designcenter/cad-software/academic/student-software/",
+   "cost": "Ask your school about vouchers",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Exams that prove NX design skills. Take the free Academy courses first",
+   "sector": "Automotive and energy",
+   "academy": "Siemens Xcelerator Academy",
+   "level": "Exam",
+   "certificate": "Course badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Arm",
+   "type": "certificate",
+   "name": "Arm Education courses on edX",
+   "url": "https://www.edx.org/school/armeducation",
+   "cost": "Free to audit; small fee for the certificate",
+   "free": true,
+   "majors": [
+    "computer",
+    "electrical"
+   ],
+   "note": "Embedded systems, Internet of Things and machine learning on Arm chips",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "Arm Education",
+   "level": "Beginner",
+   "certificate": "Paid certificate optional",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Google",
+   "type": "certificate",
+   "name": "Google Skills learning paths and skill badges",
+   "url": "https://www.skills.google/paths",
+   "cost": "Free tier with 35 credits a month",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "note": "Hands-on labs in cloud and AI. Paths lead to exams such as Cloud Digital Leader and Associate Cloud Engineer, which are paid",
+   "sector": "Software and tech",
+   "academy": "Google Skills",
+   "level": "Beginner",
+   "certificate": "Skill badges; certification exams cost extra",
+   "catalog": true,
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 1: STK Certification",
+   "url": "https://help.agi.com/stk/Content/training/Certification.htm",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Test on orbit and mission modeling in the free version of STK. Ansys also lists a $250 version for STK Pro, so confirm the price when you register",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Beginner",
+   "length": "4-6 hours",
+   "certificate": "Certificate and pin",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 2: STK Master Integration Certification",
+   "url": "https://innovationspace.ansys.com/?p=48133",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Building and automating an STK scenario with Python. Needs Level 1 first",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Intermediate",
+   "length": "6+ hours",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Ansys",
+   "type": "certificate",
+   "name": "Level 1: ODTK Certification",
+   "url": "https://innovationspace.ansys.com/product/level-1-odtk-certification/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace"
+   ],
+   "note": "Orbit determination basics: scenarios, reports and videos in ODTK",
+   "sector": "Aerospace and defense",
+   "academy": "Ansys Innovation Courses",
+   "level": "Beginner",
+   "length": "4-6 hours",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA - Academic: CAD Design Associate",
+   "url": "https://www.solidworks.com/certifications/solidworks-cad-design-academic",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "length": "3 hours",
+   "certificate": "Certificate with ID employers can verify",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-S: Simulation Associate",
+   "url": "https://www.solidworks.com/sw/education/cad-certification-student-program.htm",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Stress analysis basics in SOLIDWORKS Simulation",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-AM: Additive Manufacturing Associate",
+   "url": "https://www.solidworks.com/certifications/additive-manufacturing-cswa-additive-manufacturing",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Basic knowledge of the 3D printing market, materials and design rules",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWP - Academic: CAD Design Professional",
+   "url": "https://www.solidworks.com/certifications/taking-certified-solidworks-associate-cswp-academic-exam",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Advanced part and assembly modeling in three segments. You must hold the CSWA for 30 days first",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "type": "certificate",
+   "name": "CSWA-E: Electrical Design Associate",
+   "url": "https://www.solidworks.com/certifications/electrical-cswa-electrical",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Schematics and electrical design basics in SOLIDWORKS Electrical",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SOLIDWORKS Certification",
+   "level": "Exam",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "PTC (Onshape)",
+   "type": "certificate",
+   "name": "Onshape Learning Center: CAD Basics pathway",
+   "url": "https://www.onshape.com/en/education/student-resources",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Onshape Learning Center",
+   "level": "Beginner",
+   "certificate": "Certificate of completion",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "PTC (Onshape)",
+   "type": "certificate",
+   "name": "Certified Onshape Associate exam",
+   "url": "https://www.onshape.com/en/blog/onshape-certified-associate-cad-exam",
+   "cost": "$50 exam",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Timed test on part modeling, assemblies, drawings and collaboration. A free practice exam is in the Learning Center",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Onshape Learning Center",
+   "level": "Exam",
+   "length": "3 hours",
+   "certificate": "Certificate and digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Autodesk Certified Associate in CAD for Mechanical Design",
+   "url": "https://www.autodesk.com/certification/all-certifications/cad-mechanical-design-associate",
+   "cost": "$200 exam",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Proctored exam on parametric design, drawings and direct modeling in Fusion. A free prep course comes with it",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Autodesk Learn",
+   "level": "Exam",
+   "length": "2 hours",
+   "certificate": "Autodesk certification",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "Design for Manufacturing with Fusion: certification prep",
+   "url": "https://www.autodesk.com/certification/learn/course/fusion360-design-for-manufacturing-cert-prep/6T5V2JIOMyyzjYeqdRFwVU",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "aerospace",
+    "industrial"
+   ],
+   "note": "Prep course for the Autodesk Certified Professional exam in design for manufacturing. The exam itself is paid",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Autodesk Learn",
+   "level": "Advanced",
+   "length": "5-15 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Autodesk",
+   "type": "certificate",
+   "name": "AutoCAD for Design and Drafting: certification prep",
+   "url": "https://www.autodesk.com/certification/learn/course/autocad-design-drafting-cert-prep/2oqqxc8O1EHIfKRbJvW1Ae",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "mechanical",
+    "environmental"
+   ],
+   "note": "Prep course with practice tests for the Autodesk Certified Professional exam in AutoCAD. The exam itself is paid",
+   "sector": "Civil, construction and environmental",
+   "academy": "Autodesk Learn",
+   "level": "Intermediate",
+   "length": "5-15 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Engineer",
+   "url": "https://support.procore.com/certification/courses",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "How an engineer on a project answers RFIs, reviews submittals and tracks documents in Procore",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Project Manager (Core Tools)",
+   "url": "https://www.procore.com/certification",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "The core Procore tools a project manager at a general contractor uses",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "length": "1-2 hours",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Procore",
+   "type": "certificate",
+   "name": "Procore Certified: Superintendent",
+   "url": "https://learn.procore.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "industrial",
+    "environmental"
+   ],
+   "note": "Field tools for running a job site: daily logs, punch lists, inspections and schedules",
+   "sector": "Civil, construction and environmental",
+   "academy": "Procore Learning",
+   "level": "Beginner",
+   "length": "3.5 hours",
+   "certificate": "Procore certificate for LinkedIn",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "OpenRoads Designer Recognized Future Professional badge",
+   "url": "https://www.credly.com/org/bentley-systems/badge/bentley-education-recognized-future-professional-openroads-designer.1",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "For enrolled students who finish the guided learning paths and pass an assessment in road design software",
+   "sector": "Civil, construction and environmental",
+   "academy": "Bentley Education",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Bentley Systems",
+   "type": "certificate",
+   "name": "Bentley student software courses",
+   "url": "https://www.bentley.com/education/edu-learn",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental"
+   ],
+   "note": "More than 50 courses on MicroStation, OpenRoads, STAAD and iTwin, most at the fundamental level, with free student software",
+   "sector": "Civil, construction and environmental",
+   "academy": "Bentley Education",
+   "level": "Beginner",
+   "certificate": "Certificate of completion",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Esri",
+   "type": "certificate",
+   "name": "Esri MOOCs",
+   "url": "https://www.esri.com/training/mooc",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "Mapping and spatial analysis courses on set dates, with free ArcGIS software while the course is open. Finish before it closes to get the certificate",
+   "sector": "Civil, construction and environmental",
+   "academy": "Esri Academy",
+   "level": "Beginner",
+   "length": "4 to 6 weeks, 2-3 hours a week",
+   "certificate": "Certificate of completion",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "IS-100.c: Introduction to the Incident Command System",
+   "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "How emergency response is organized. Often asked of people who work on public infrastructure. Needs a free FEMA student ID for the exam",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Beginner",
+   "length": "2 hours",
+   "certificate": "Certificate of achievement",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "FEMA Professional Development Series",
+   "url": "https://training.fema.gov/programs/independent-study/pds.aspx",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "Seven independent study courses on the basics of emergency management",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Intermediate",
+   "length": "7 courses",
+   "certificate": "Series certificate",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FEMA",
+   "type": "certificate",
+   "name": "FEMA Independent Study course list",
+   "url": "https://training.fema.gov/is/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "civil",
+    "environmental",
+    "industrial"
+   ],
+   "note": "About 200 self-paced courses, each with a final exam, on hazards, mitigation and disaster response",
+   "sector": "Public agencies and utilities",
+   "academy": "FEMA Independent Study",
+   "level": "Beginner",
+   "certificate": "Certificate of achievement",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "EPA",
+   "type": "certificate",
+   "name": "Watershed Academy Web Training Certificate",
+   "url": "https://www.epa.gov/watershedacademy",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "environmental",
+    "civil",
+    "chemical"
+   ],
+   "note": "Self-paced modules on watershed management, water quality and the Clean Water Act",
+   "sector": "Public agencies and utilities",
+   "academy": "EPA Watershed Academy",
+   "level": "Beginner",
+   "length": "15 modules",
+   "certificate": "Training certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FDA",
+   "type": "certificate",
+   "name": "CDRH Learn: how FDA regulates medical devices",
+   "url": "https://www.fda.gov/training-and-continuing-education/cdrh-learn",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "biomedical"
+   ],
+   "note": "Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework",
+   "sector": "Medical devices",
+   "academy": "FDA CDRH Learn",
+   "level": "Beginner",
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: An Introduction to Process Safety",
+   "url": "https://www.aiche.org/ili/academy/courses/ela950/sacher-introduction-process-safety",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "What process safety is and how it differs from workplace safety",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: Identifying and Minimizing Process Safety Hazards",
+   "url": "https://www.aiche.org/ili/academy/courses/ela952/sacher-identifying-minimizing-process-safety-hazards",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Hazards, what sets off an accident, and a case study",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: An Introduction to Managing Process Safety Hazards",
+   "url": "https://www.aiche.org/academy/courses/ela953/sacher-certificate-program-introduction-managing-process-safety-hazards",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Safeguards and how safety systems are used in a plant",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Beginner",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AIChE",
+   "type": "certificate",
+   "name": "SAChE: Process Safety Lessons Taught from Experience",
+   "url": "https://www.aiche.org/ili/academy/courses/ela908/sacher-process-safety-lessons-taught-experience",
+   "cost": "Free for AIChE student members",
+   "free": true,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Lessons from past incidents in chemical plants",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AIChE SAChE",
+   "level": "Intermediate",
+   "certificate": "Course certificate",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "AspenTech",
+   "type": "certificate",
+   "name": "Aspen Plus and Aspen HYSYS User Certification",
+   "url": "https://www.aspentech.com/en/knowledge/aspen-user-certification-program",
+   "cost": "Price on the page",
+   "free": false,
+   "majors": [
+    "chemical"
+   ],
+   "note": "Online exam on building process models. AspenTech posts free promo codes at times; check before you pay",
+   "sector": "Chemical, materials and consumer goods",
+   "academy": "AspenTech University",
+   "level": "Exam",
+   "certificate": "Certificate and digital badge",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Environment badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-environment",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Finding your way around LabVIEW, running a VI and testing connected hardware",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Programming Fundamentals badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-programming-fundamentals",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Simple VIs with loops, arrays and SubVIs",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Syntax badge",
+   "url": "https://credly.com/org/ni/badge/labview-syntax",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Reading LabVIEW code and predicting how it runs",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Beginner",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "NI (Emerson)",
+   "type": "certificate",
+   "name": "LabVIEW Diagnostics badge",
+   "url": "https://www.credly.com/org/ni/badge/labview-diagnostics",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer",
+    "mechanical",
+    "biomedical",
+    "aerospace"
+   ],
+   "note": "Running and troubleshooting LabVIEW applications. Earned from a set of other badges",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "NI Learning",
+   "level": "Intermediate",
+   "certificate": "Digital badge",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "STMicroelectronics",
+   "type": "certificate",
+   "name": "STM32Cube basics MOOC with hands-on exercises",
+   "url": "https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "First microcontroller project with STM32Cube tools. Needs an STM32 Discovery board. No certificate confirmed",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "STM32 Education",
+   "level": "Beginner",
+   "length": "8 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "STMicroelectronics",
+   "type": "certificate",
+   "name": "FreeRTOS on STM32 MOOC",
+   "url": "https://www.st.com/content/st_com/en/support/learning/stm32-moocs.html",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "electrical",
+    "computer"
+   ],
+   "note": "Tasks, queues and timing with a real-time operating system on STM32. No certificate confirmed",
+   "sector": "Semiconductors and computer hardware",
+   "academy": "STM32 Education",
+   "level": "Intermediate",
+   "length": "10 hours",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Schneider Electric",
+   "type": "certificate",
+   "name": "Data Center Certified Associate (DCCA) courses",
+   "url": "https://www.se.com/ww/en/about-us/university/",
+   "cost": "Free courses, exam price on the page",
+   "free": true,
+   "majors": [
+    "electrical",
+    "mechanical",
+    "environmental",
+    "computer"
+   ],
+   "note": "Power, cooling, racks and physical security for data centers, leading to the DCCA exam",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "Schneider Electric University",
+   "level": "Intermediate",
+   "certificate": "DCCA certification",
+   "catalog": true,
+   "checked_how": "read",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "e-Series Core Track e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Programming a collaborative robot in a simulator: tools, safety settings and a first application",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Beginner",
+   "length": "14 short modules",
+   "certificate": "Certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "e-Series Pro Track e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/e-series-pro-track/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "Program flow, feature coordinates and force control",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Intermediate",
+   "length": "3 modules",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "Universal Robots",
+   "type": "certificate",
+   "name": "Risk Assessment e-Learning",
+   "url": "https://academy.universal-robots.com/free-e-learning/risk-assessment-e-learning",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "mechanical",
+    "electrical",
+    "computer"
+   ],
+   "note": "How to assess and reduce the risks in a robot application",
+   "sector": "Robotics and autonomy",
+   "academy": "Universal Robots Academy",
+   "level": "Intermediate",
+   "certificate": "Certificate",
+   "catalog": true,
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "SAP",
+   "type": "certificate",
+   "name": "SAP Learning Hub, student edition",
+   "url": "https://learning.sap.com/jumpstart-your-career-as-a-student",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "industrial",
+    "compsci"
+   ],
+   "note": "Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts",
+   "sector": "Industrial, logistics and manufacturing",
+   "academy": "SAP Learning",
+   "level": "Beginner",
+   "certificate": "SAP certification",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "FAA",
+   "type": "certificate",
+   "name": "Part 107 Remote Pilot Certificate",
+   "url": "https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate",
+   "cost": "About $175 test fee",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "civil",
+    "environmental"
+   ],
+   "note": "The license for flying drones for work, such as survey, inspection or research flights. A knowledge test at a testing center",
+   "sector": "Public agencies and utilities",
+   "academy": "FAA",
+   "level": "Exam",
+   "certificate": "FAA remote pilot certificate",
+   "checked_how": "opened",
+   "checked": "2026-12-29"
+  },
+  {
+   "company": "TreeHacks (Stanford)",
+   "type": "hackathon",
+   "name": "TreeHacks 2027",
+   "url": "https://treehacks.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours. Any enrolled college student, undergraduate or graduate, from any school. Eight tracks including AI, edge AI, healthcare and sustainability, with more than $1M in prizes listed. No closing date is posted, so apply early",
+   "top": true,
+   "travel": "Flights covered up to a cap for your region, plus food and a place to sleep",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "location": "Stanford, CA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "read"
+  },
+  {
+   "company": "FSU Innovation Hub",
+   "type": "hackathon",
+   "name": "Stop the Stroke Hackathon",
+   "url": "https://www.innovation.fsu.edu/stopstroke",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "biomedical",
+    "industrial"
+   ],
+   "note": "One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals",
+   "top": true,
+   "travel": "On campus",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "location": "Tallahassee, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "PennApps (Penn)",
+   "type": "hackathon",
+   "name": "PennApps XXVII",
+   "url": "https://pennapps.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "College students from any school; the application asks for a resume. The January 6 deadline comes from hackathon listings, so confirm it on the site",
+   "top": true,
+   "travel": "Some travel reimbursement",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "deadline": "2027-01-06",
+   "location": "Philadelphia, PA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Hacktech (Caltech)",
+   "type": "hackathon",
+   "name": "Hacktech by Caltech",
+   "url": "https://hack.caltech.edu/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Admission, meals and workshops are free. Applications close January 9 at 11:59 PM Pacific",
+   "top": true,
+   "travel": "Not stated on the site",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "deadline": "2027-01-09",
+   "location": "Pasadena, CA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "read"
+  },
+  {
+   "company": "HackIllinois (UIUC)",
+   "type": "hackathon",
+   "name": "HackIllinois 2027: Forge Your Frontier",
+   "url": "https://www.hackillinois.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Current college students and recent graduates, 18 or older. Listings give January 15 as the priority deadline and January 29 as the regular one, so confirm on the site. The Pro track needs a coding challenge",
+   "top": true,
+   "travel": "Only for qualifying projects",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "deadline": "2027-01-29",
+   "location": "Urbana, IL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "SpartaHack (Michigan State)",
+   "type": "hackathon",
+   "name": "SpartaHack 12",
+   "url": "https://www.spartahack.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "24 hours, every major and experience level. Regular applications are open; no closing date is posted",
+   "top": true,
+   "travel": "Very limited, by request",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "East Lansing, MI",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "read"
+  },
+  {
+   "company": "YHack (Yale)",
+   "type": "hackathon",
+   "name": "YHack 2027",
+   "url": "https://www.yhack.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "College students of every skill level, no hackathon experience needed. $150K in prizes",
+   "top": true,
+   "travel": "Can be requested once accepted; East Coast travelers first",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "location": "New Haven, CT",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "read"
+  },
+  {
+   "company": "Bitcamp (Maryland)",
+   "type": "hackathon",
+   "name": "Bitcamp 2027",
+   "url": "https://bit.camp/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours with about 1,400 students, one of the largest on the East Coast. Beginners and every major welcome",
+   "top": true,
+   "travel": "Check the site",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "location": "College Park, MD",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "LA Hacks (UCLA)",
+   "type": "hackathon",
+   "name": "LA Hacks 2027",
+   "url": "https://lahacks.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours at Pauley Pavilion. The site says mid-April; the April 16 to 18 dates come from the MLH calendar",
+   "top": true,
+   "travel": "Limited",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "location": "Los Angeles, CA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "StarkHacks (Purdue)",
+   "type": "hackathon",
+   "name": "StarkHacks",
+   "url": "https://www.starkhacks.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "Hardware, robotics and AI, 36 hours, billed as the largest hardware hackathon. 2027 dates not posted yet; the 2026 one was April 17 to 19 with applications due January 30",
+   "top": true,
+   "travel": "Check the site",
+   "location": "West Lafayette, IN",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "HackFSU (Florida State)",
+   "type": "hackathon",
+   "name": "HackFSU",
+   "url": "https://hackfsu.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Florida State's own student hackathon. 2027 dates not posted yet; it usually runs in the spring",
+   "top": true,
+   "travel": "On campus",
+   "location": "Tallahassee, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "SwampHacks (Florida)",
+   "type": "hackathon",
+   "name": "SwampHacks",
+   "url": "https://swamphacks.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours, every experience level. 2027 dates not posted yet; the 2026 one was October 16 to 18",
+   "top": true,
+   "travel": "Check the site",
+   "location": "Gainesville, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Knight Hacks (UCF)",
+   "type": "hackathon",
+   "name": "Knight Hacks",
+   "url": "https://knighthacks.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours. 2027 dates not posted yet; the 2026 one was October 9 to 11",
+   "top": true,
+   "travel": "Check the site",
+   "location": "Orlando, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "ShellHacks (FIU)",
+   "type": "hackathon",
+   "name": "ShellHacks",
+   "url": "https://shellhacks.net/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36 hours, the largest hackathon in Florida, with a career fair. 2027 dates not posted yet; the 2026 one was September 25 to 27",
+   "top": true,
+   "travel": "Check the site",
+   "location": "Miami, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "HackMIT (MIT)",
+   "type": "hackathon",
+   "name": "HackMIT",
+   "url": "https://hackmit.org",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "More than 1,000 students. The site says mid-September 2027, exact dates not posted yet; the 2026 one was September 19 to 20 with applications due in early July",
+   "top": true,
+   "travel": "Partial to full in past years",
+   "location": "Cambridge, MA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
+  },
+  {
+   "company": "MIT iQuHACK",
+   "type": "hackathon",
+   "name": "iQuHACK",
+   "url": "https://iquhack.mit.edu",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "MIT's quantum computing hackathon, in person or online. 2027 dates not posted yet; the 2026 one was January 30 to February 1",
+   "top": true,
+   "travel": "Has a remote option",
+   "location": "Cambridge, MA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "read"
+  },
+  {
+   "company": "Hacklytics (Georgia Tech)",
+   "type": "hackathon",
+   "name": "Hacklytics 2027: Digital Bloom",
+   "url": "https://hacklytics.io/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "36-hour data science hackathon, the closest of the big dated ones to Tallahassee. The January 20 deadline comes from a hackathon list, so confirm it on the site",
+   "top": true,
+   "travel": "Check the site",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "location": "Atlanta, GA",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened",
+   "deadline": "2027-01-20"
   }
  ]
 }

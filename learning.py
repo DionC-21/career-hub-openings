@@ -287,6 +287,8 @@ def write_pages(certs, courses, checked, today):
     shutil.rmtree(root, ignore_errors=True)
     index = ["# Certificates and courses by major", "", "[Openings by major](../README.md)", "",
              f"Certificates were checked by hand on {checked}. Course lists were collected on {today}.", "",
+             f"> **Before you start:** {programs.CAUTION}", "",
+             "[Company academies](academies.md) lists whole catalogs from Anthropic, OpenAI, NVIDIA and others, easiest course first.", "",
              "| Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |",
              "| --- | --- | --- | --- | --- |"]
     for m in sorted(NAMES, key=lambda k: NAMES[k]):
@@ -296,7 +298,8 @@ def write_pages(certs, courses, checked, today):
         with_cert = [r for r in rows if r["kind"] == "certificate"]
         plain = [r for r in rows if r["kind"] != "certificate"]
         index.append(f"| [{NAMES[m]}]({m}/README.md) | {len(cs)} | {sum(1 for c in cs if c['free'])} | {len(with_cert):,} | {len(plain):,} |")
-        page = [f"# {NAMES[m]}: certificates and courses", "", "[All majors](../README.md) · [Openings](../../majors/" + m + "/README.md)", "",
+        page = [f"# {NAMES[m]}: certificates and courses", "", "[All majors](../README.md) · [Openings](../../majors/" + m + "/README.md) · "
+                "[Company academies](../academies.md)", "", f"> **Before you start:** {programs.CAUTION}", "",
                 "## Certificates", "",
                 f"Prices are what a student pays, checked on {checked}. Free ones come first; the row marked best paid is the one employers ask for most.", "",
                 "| Certificate | Area | Cost for a student | Notes |", "| --- | --- | --- | --- |"]
@@ -328,6 +331,7 @@ def write_pages(certs, courses, checked, today):
         (folder / "README.md").write_text("\n".join(page) + "\n")
     sources = json.loads((HERE / "learning_sources.json").read_text())["lists"]
     index += ["", "[Every company certificate in one table](companies.md)", "", "## Where the courses come from", ""]
+    (root / "academies.md").write_text(programs.academies_page(today))
     (root / "companies.md").write_text(programs.page((("certificate", "Certificates and badges"),), "Certificates from companies",
         "Certificates, badges and job simulations that companies run themselves."))
     index += [f"- [{s['repo']}](https://github.com/{s['repo']})" for s in sources]
@@ -340,13 +344,18 @@ def write_data(certs, courses, checked, today, stats):
     shutil.rmtree(folder, ignore_errors=True)
     folder.mkdir(parents=True)
     counts = {}
+    groups = programs.academies(today)
+    (folder / "academies.json").write_text(json.dumps({"updated": today, "caution": programs.CAUTION, "levels": list(programs.LEVELS),
+                                                       "academies": groups}, separators=(",", ":"), ensure_ascii=False))
     for m in NAMES:
+        mine = [{"academy": g["academy"], "company": g["company"], "courses": len(g["courses"]), "free": g["free"]} for g in groups if m in g["majors"]]
         (folder / f"{m}.json").write_text(json.dumps(
-            {"updated": today, "certificates_checked": checked, "major": NAMES[m],
+            {"updated": today, "certificates_checked": checked, "major": NAMES[m], "caution": programs.CAUTION, "academies": mine,
              "certificates": certs[m], "courses": courses[m]}, separators=(",", ":"), ensure_ascii=False))
         counts[m] = {"certificates": len(certs[m]), "free_certificates": sum(1 for c in certs[m] if c["free"]),
                      "courses": len(courses[m]), "courses_with_certificate": sum(1 for r in courses[m] if r["kind"] == "certificate")}
-    (folder / "index.json").write_text(json.dumps({"updated": today, "certificates_checked": checked,
+    (folder / "index.json").write_text(json.dumps({"updated": today, "certificates_checked": checked, "caution": programs.CAUTION,
+                                                   "academies": len(groups), "academy_courses": sum(len(g["courses"]) for g in groups),
                                                    "majors": counts, "lists": stats}, indent=1))
     return counts
 
