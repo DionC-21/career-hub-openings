@@ -44,10 +44,12 @@ def main():
                 "| Program | Apply by | Dates | Pay | Where | Note |", "| --- | --- | --- | --- | --- | --- |"]
         page += [f"| [{cell(p['name'])}]({p['url']}) | {short(p['deadline']) or 'See page'} | {cell(p['dates'])} | {cell(p['pay'])} | "
                  f"{cell(p['where'])} | {cell(p['note'])} |" for p in mine]
-        for kind, title in (("program", "Company programs, fellowships and lab internships"), ("scholarship", "Scholarships from companies and agencies")):
-            part = [p for p in extra if p["kind"] == kind and m in p["majors"]]
+        for kind, title in (("cohort", "Cohorts and fellowships"), ("program", "Company programs and lab internships"),
+                            ("scholarship", "Scholarships from companies and agencies")):
+            part = [p for p in extra if m in p["majors"] and
+                    (p["kind"] == "program" and bool(p.get("cohort")) == (kind == "cohort") if kind != "scholarship" else p["kind"] == kind)]
             if part:
-                page += ["", f"## {title}", "", "| Name | From | Apply by | Pay or award | Note |", "| --- | --- | --- | --- | --- |"]
+                page += ["", f"## {title}", "", *([programs.COHORTS, ""] if kind == "cohort" else []), "| Name | From | Apply by | Pay or award | Note |", "| --- | --- | --- | --- | --- |"]
                 page += [f"| [{cell(p['name'])}]({p['url']}) | {cell(p['org'])} | {short(p['deadline']) or 'See page'} | {cell(p['pay'])} | {cell(p['note'])} |"
                          for p in part]
             mine = mine + part
@@ -58,8 +60,8 @@ def main():
         index.append(f"| [{NAMES[m]}]({m}.md) | {counts[m]} | {company} | {first} |")
     index += ["", "More programs: [Pathways to Science](https://www.pathwaystoscience.org/programs.aspx) searches summer research across the country.", ""]
     (root / "README.md").write_text("\n".join(index))
-    (root / "companies.md").write_text(programs.page((("program", "Programs, fellowships and lab internships"), ("scholarship", "Scholarships")),
-        "Company programs and scholarships", "Early-career programs, fellowships, lab internships and scholarships run or paid for by employers. "
+    (root / "companies.md").write_text(programs.page((("cohort", "Cohorts and fellowships"), ("program", "Programs and lab internships"), ("scholarship", "Scholarships")),
+        "Company programs and scholarships", "Cohorts, early-career programs, fellowships, lab internships and scholarships run or paid for by employers and nonprofits. "
         "Each leaves the day after its deadline.", today))
     (data / "index.json").write_text(json.dumps({"updated": today, "checked": seed["checked"], "programs": len(rows), "majors": counts}, indent=1))
     print(json.dumps(counts))

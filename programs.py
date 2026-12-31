@@ -12,6 +12,9 @@ hackathon     data/events/hackathons.json for compsci and computer; the conferen
 program       early-career programs, fellowships and lab internships: data/research/<major>.json and research/companies.md
 scholarship   the same two places, marked as a scholarship
 
+A program row with cohort: true is a cohort (Claude Corps, CodePath courses, the MLH Fellowship): it gets its own first section,
+"Cohorts and fellowships", on those pages, and cohort: true in the data files.
+
 A certificate row can also carry academy (such as "Anthropic Academy"), level (Beginner, Intermediate, Advanced or Exam), length,
 certificate (what you get) and catalog. catalog: true keeps a course out of the per-major lists, so a whole academy catalog does not
 bury them; it shows in learning/academies.md and data/learning/academies.json. CAUTION below goes on every page that lists certificates.
@@ -38,6 +41,8 @@ POSTED_AS = {"google (kaggle)": "google", "siemens eda": "siemens", "siemens mob
 
 CAUTION = ("A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. "
            "Pick two or three that match the company or role you want, and list them below your projects.")
+COHORTS = ("A cohort is a group that starts and finishes together: a paid fellowship, a free course taught live, or a mentored program. "
+           "Most take applications for a few weeks once or twice a year, so the date matters more than for a job posting.")
 LEVELS = ("Beginner", "Intermediate", "Advanced", "Exam")
 # rows added before academies were named: the academy each company's certificates belong to
 ACADEMY = {"Anthropic": "Anthropic Academy", "OpenAI": "OpenAI Academy", "NVIDIA": "NVIDIA Deep Learning Institute", "MathWorks": "MATLAB Academy",
@@ -137,7 +142,8 @@ def research_rows(today=None):
             dates = f"{r['start']} to {r['end']}" if r.get("start") and r.get("end") else ""
             yield {"name": r["name"] + (" (scholarship)" if r["type"] == "scholarship" and "scholarship" not in r["name"].lower() else ""),
                    "org": r["company"], "where": r.get("location", ""), "majors": r["majors"], "deadline": r.get("deadline", ""), "dates": dates,
-                   "pay": r["cost"], "url": r["url"], "note": r["note"], "checked": r["checked"], "kind": r["type"]}
+                   "pay": r["cost"], "url": r["url"], "note": r["note"], "checked": r["checked"], "kind": r["type"],
+                   **({"cohort": True} if r.get("cohort") else {})}
 
 
 def academies(today=None):
@@ -190,11 +196,12 @@ def page(kinds, title, lead, today=None):
              *([f"> **Before you start:** {CAUTION}", ""] if any(k == "certificate" for k, _ in kinds) else []),
              "Openings is how many postings from that company are in this repository now. A blank means no match by name.", ""]
     for kind, heading in kinds:
-        part = sorted((r for r in rows if r["type"] == kind and not r.get("top")), key=lambda r: (r["company"].lower(), r["name"].lower()))
+        part = sorted((r for r in rows if (r["type"] == "program" and bool(r.get("cohort")) == (kind == "cohort") if kind in ("cohort", "program")
+                                   else r["type"] == kind) and not r.get("top")), key=lambda r: (r["company"].lower(), r["name"].lower()))
         if not part:
             continue
         dated = kind in ("conference", "hackathon")
-        lines += [f"## {heading}", "", f"{len(part)} from {len({r['company'] for r in part})} companies and groups.", "",
+        lines += [f"## {heading}", "", *([COHORTS, ""] if kind == "cohort" else []), f"{len(part)} from {len({r['company'] for r in part})} companies and groups.", "",
                   "| Company | Openings | Name | " + ("Dates | Where | " if dated else "") + "Cost | Majors | Note |",
                   "| --- | --- | --- | " + ("--- | --- | " if dated else "") + "--- | --- | --- |"]
         for r in part:

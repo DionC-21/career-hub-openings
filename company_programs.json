@@ -3518,7 +3518,8 @@
    "note": "Short programs in New York such as Nexus, Discovery and Latitude. Applications usually open in the fall",
    "sector": "Software and tech",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "cohort": true
   },
   {
    "company": "NVIDIA",
@@ -3588,7 +3589,8 @@
    "checked": "2026-12-29",
    "checked_how": "opened",
    "level": "Intermediate",
-   "certificate": "Completion certificate"
+   "certificate": "Completion certificate",
+   "cohort": true
   },
   {
    "company": "Oak Ridge National Laboratory",
@@ -3673,7 +3675,8 @@
    "note": "For undergraduate women and gender-minority students in aerospace. The class of 2027 closed October 4, 2026; it opens again each fall",
    "sector": "Aerospace and defense",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "cohort": true
   },
   {
    "company": "Patti Grace Smith Fellowship, with aerospace host companies",
@@ -3691,7 +3694,8 @@
    "note": "A first aerospace internship for Black undergraduates. The class of 2027 closed in October 2026; it opens again each August",
    "sector": "Aerospace and defense",
    "checked": "2026-12-29",
-   "checked_how": "opened"
+   "checked_how": "opened",
+   "cohort": true
   },
   {
    "company": "Intel and Central State University",
@@ -6584,6 +6588,197 @@
    "checked": "2026-12-31",
    "checked_how": "opened",
    "deadline": "2027-01-20"
+  },
+  {
+   "company": "Anthropic and CodePath",
+   "type": "program",
+   "name": "Claude Corps fellowship (Cohort 3)",
+   "url": "https://www.codepath.org/claude-corps",
+   "cost": "$85,000 salary and benefits",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Twelve months, full time, building AI tools inside a nonprofit, starting August 2027. Age 18 or older, allowed to work in the US, early in your career; no degree or coding background needed. Students can apply only if they would not have to pause their studies. Finish the free AI Fluency and Claude 101 courses first. Some listings give January 31 as the deadline, so apply early",
+   "cohort": true,
+   "sector": "AI labs and companies",
+   "checked_how": "read",
+   "deadline": "2027-02-28",
+   "location": "US nonprofits, in person or hybrid",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "CodePath",
+   "type": "program",
+   "name": "Spring 2027 courses: Applied AI Engineering, Technical Interview Prep, Cybersecurity, Web Development",
+   "url": "https://www.codepath.org/courses",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Ten-week live online courses, starting the week of February 22, 2027, about 4 to 10 hours a week in the evening. For students and graduates of computer science or software-related degrees in the US; intro web and cybersecurity take any major. Needs a timed placement test. The AI course includes free Claude Code access, and you get a certificate",
+   "cohort": true,
+   "sector": "Software and tech",
+   "checked_how": "read",
+   "deadline": "2027-01-31",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Major League Hacking",
+   "type": "program",
+   "name": "MLH Fellowship (Spring 2027)",
+   "url": "https://fellowship.mlh.com/",
+   "cost": "Stipend",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Twelve weeks, remote, about 20 hours a week on a real software project in a small group with a mentor. Listings give January 25 to April 16, 2027 and say you need one MLH hackathon first. Summer and fall cohorts follow, so check the site for the next deadline",
+   "cohort": true,
+   "sector": "Software and tech",
+   "checked_how": "opened",
+   "deadline": "2027-01-04",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "SPAR (Kairos)",
+   "type": "program",
+   "name": "SPAR research fellowship (Spring 2027)",
+   "url": "https://sparai.org/",
+   "cost": "Unpaid; project costs covered",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Three months, remote and part time, February 8 to May 10, 2027: a research project on AI safety or policy with a mentor. Students and professionals can apply to several projects",
+   "cohort": true,
+   "sector": "AI labs and companies",
+   "checked_how": "opened",
+   "deadline": "2027-01-13",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Kleiner Perkins",
+   "type": "program",
+   "name": "KP Engineering Fellow, Physical AI (Summer 2027)",
+   "url": "https://jobs.ashbyhq.com/kleinerperkinsfellows/4508eeaa-b957-444a-826c-1babcd979143",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "computer",
+    "aerospace"
+   ],
+   "note": "A summer internship at a hardware startup Kleiner Perkins has invested in, in the Bay Area, with a group of fellows and events. The online test is a mechanical engineering assessment. Kleiner Perkins also runs a software Engineering Fellow track",
+   "cohort": true,
+   "sector": "Robotics and autonomy",
+   "checked_how": "opened",
+   "deadline": "2027-01-31",
+   "location": "San Francisco Bay Area, CA",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "8VC",
+   "type": "program",
+   "name": "8VC Engineering Fellowship (Summer 2027)",
+   "url": "https://www.8vc.com/fellowships",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "Three months in the summer at a startup 8VC has invested in; one application reaches several companies. For undergraduates. Applications are read as they arrive and have closed in late January in past years",
+   "cohort": true,
+   "sector": "Software and tech",
+   "checked_how": "opened",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "SEO (Sponsors for Educational Opportunity)",
+   "type": "program",
+   "name": "SEO Tech Developer and First-Year Academy",
+   "url": "https://tech.seo-usa.org/",
+   "cost": "$5,000 stipend",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Tech Developer is for sophomores who are US citizens: free online training, coaching and a six-week summer residency; apply January 12 to March 1, 2027. The First-Year Academy for first-year students takes applications until February 7, 2027",
+   "cohort": true,
+   "sector": "Software and tech",
+   "checked_how": "read",
+   "deadline": "2027-03-01",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Code2040",
+   "type": "program",
+   "name": "Code2040 Fellows Program",
+   "url": "https://www.code2040.org/programs",
+   "cost": "Free; helps you land a paid internship",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "Ten months, mostly online, for Black and Latinx students at US colleges who code: workshops, a mentor and help getting a paid tech internship. The last posted application ran May 15 to June 28; the next dates are not posted yet",
+   "cohort": true,
+   "sector": "Software and tech",
+   "checked_how": "read",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Anthropic",
+   "type": "program",
+   "name": "Claude Campus: Builder Club leads and Campus Ambassadors",
+   "url": "https://claude.com/programs/campus",
+   "cost": "$3,600 stipend",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Lead a Claude Builder Club on your campus for a school year, with API credits for members. The 2026 to 2027 group is closed; applications were open September 1 to 12, so look again in late summer. Any student can join a club that already exists",
+   "cohort": true,
+   "sector": "AI labs and companies",
+   "checked_how": "read",
+   "checked": "2026-12-31"
   }
  ]
 }

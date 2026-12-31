@@ -365,6 +365,12 @@
    "title": "AI Events – Cerebral Valley",
    "final": ""
   },
+  "https://claude.com/programs/campus": {
+   "result": "ok",
+   "status": 200,
+   "title": "Claude Campus program | Claude by Anthropic",
+   "final": ""
+  },
   "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open": {
    "result": "ok",
    "status": 200,
@@ -585,6 +591,12 @@
    "result": "ok",
    "status": 200,
    "title": "iQuHACK – MIT's Annual Quantum Hackathon",
+   "final": ""
+  },
+  "https://jobs.ashbyhq.com/kleinerperkinsfellows/4508eeaa-b957-444a-826c-1babcd979143": {
+   "result": "ok",
+   "status": 200,
+   "title": "2027 Kleiner Perkins Engineering Fellow (Physical AI) @ Kleiner Perkins",
    "final": ""
   },
   "https://kicon.kicad.org/na2027/": {
@@ -829,6 +841,12 @@
    "title": "Deloitte National Undergraduate Case Competition Guide | Soreno",
    "final": ""
   },
+  "https://sparai.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "SPAR - Flexible fellowship on AI risk",
+   "final": ""
+  },
   "https://summerofcode.withgoogle.com": {
    "result": "ok",
    "status": 200,
@@ -851,6 +869,12 @@
    "result": "ok",
    "status": 200,
    "title": "Apply for a SWE Scholarship - Society of Women Engineers",
+   "final": ""
+  },
+  "https://tech.seo-usa.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "SEO Tech Developer | SEO Tech Developer",
    "final": ""
   },
   "https://techtrain.microchip.com/mu": {
@@ -946,10 +970,8 @@
    "final": ""
   },
   "https://www.agi.com/events": {
-   "result": "ok",
-   "status": 200,
-   "title": "AGI: Events",
-   "final": ""
+   "result": "blocked",
+   "status": "timed out"
   },
   "https://www.agilent.com/en/training-events": {
    "result": "blocked",
@@ -1140,6 +1162,24 @@
   "https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/": {
    "result": "blocked",
    "status": 403
+  },
+  "https://www.code2040.org/programs": {
+   "result": "ok",
+   "status": 200,
+   "title": "Student Programs Overview — Code2040",
+   "final": ""
+  },
+  "https://www.codepath.org/claude-corps": {
+   "result": "ok",
+   "status": 200,
+   "title": "CodePath Claude Corps",
+   "final": ""
+  },
+  "https://www.codepath.org/courses": {
+   "result": "ok",
+   "status": 200,
+   "title": "CodePath | Career-Ready courses, developed by software engineers",
+   "final": ""
   },
   "https://www.comsol.com/conference/boston": {
    "result": "ok",
@@ -1776,8 +1816,10 @@
    "status": "The read operation timed out"
   },
   "https://www.solidworks.com/certifications/electrical-cswa-electrical": {
-   "result": "blocked",
-   "status": "The read operation timed out"
+   "result": "ok",
+   "status": 200,
+   "title": "Electrical (CSWA-Electrical) | SOLIDWORKS",
+   "final": ""
   },
   "https://www.solidworks.com/certifications/solidworks-cad-design-academic": {
    "result": "blocked",
@@ -1788,10 +1830,8 @@
    "status": "The read operation timed out"
   },
   "https://www.solidworks.com/solidworks-certification-program": {
-   "result": "ok",
-   "status": 200,
-   "title": "SOLIDWORKS Certification Program | SOLIDWORKS",
-   "final": ""
+   "result": "blocked",
+   "status": "The read operation timed out"
   },
   "https://www.solidworks.com/sw/education/cad-certification-student-program.htm": {
    "result": "blocked",
@@ -1808,10 +1848,8 @@
    "final": ""
   },
   "https://www.splunk.com/en_us/resources/splunk-academic-alliance.html": {
-   "result": "ok",
-   "status": 200,
-   "title": "Splunk Academic Alliance: Free Training & Certifications for Students and Faculty | Splunk",
-   "final": ""
+   "result": "blocked",
+   "status": 403
   },
   "https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html": {
    "result": "blocked",
@@ -1979,6 +2017,18 @@
    "result": "ok",
    "status": 200,
    "title": "YHack 2027 · Yale's Largest Hackathon",
+   "final": ""
+  },
+  "https://fellowship.mlh.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Learn by Doing | MLH Fellowship",
+   "final": ""
+  },
+  "https://www.8vc.com/fellowships": {
+   "result": "ok",
+   "status": 200,
+   "title": "Fellowship | 8VC | A different kind of VC firm.",
    "final": ""
   }
  }
