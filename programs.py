@@ -126,7 +126,8 @@ def hackathons(hackathon_majors, today=None):
         online = r.get("location", "Online") == "Online"
         yield {"name": r["name"], "full": r["name"], "url": r["url"], "start": r.get("start", ""), "end": r.get("end", ""),
                "location": r.get("location", ""), "format": "Online" if online else "In-Person", "region": "Online" if online else "US",
-               "apply_by": r.get("deadline", ""), "prize": "", "source": r["company"]}
+               "apply_by": r.get("deadline", ""), "prize": "", "source": r["company"],
+               **({"top": True, "travel": r.get("travel", ""), "note": r["note"]} if r.get("top") else {})}
 
 
 def research_rows(today=None):
@@ -189,7 +190,7 @@ def page(kinds, title, lead, today=None):
              *([f"> **Before you start:** {CAUTION}", ""] if any(k == "certificate" for k, _ in kinds) else []),
              "Openings is how many postings from that company are in this repository now. A blank means no match by name.", ""]
     for kind, heading in kinds:
-        part = sorted((r for r in rows if r["type"] == kind), key=lambda r: (r["company"].lower(), r["name"].lower()))
+        part = sorted((r for r in rows if r["type"] == kind and not r.get("top")), key=lambda r: (r["company"].lower(), r["name"].lower()))
         if not part:
             continue
         dated = kind in ("conference", "hackathon")

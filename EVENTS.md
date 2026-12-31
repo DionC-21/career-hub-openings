@@ -15,6 +15,12 @@ public lists that already gather MLH, Devpost and organizer sites: `Hack-HQ/hack
 school students only are dropped. `events/hackathons.md` shows the United States, Canada
 and online; other countries stay in `data/events/hackathons.json`.
 
+**Top college hackathons** are the first table on that page. They are the rows of
+`company_programs.json` with `"top": true`: checked by hand, with `travel` (help paying for
+travel) and `note` (who can go, how to apply). Their details are laid over the automatic row
+for the same event, so it is listed once. Those with no `start` have not posted dates yet:
+add `start`, `end` and `deadline` when the organizer does.
+
 **Conferences** are sorted by major, in three groups:
 
 | Group | From | Majors |
@@ -34,7 +40,8 @@ Use the organizer's own page for the date: listing sites are sometimes wrong
 ## What a hub page can read
 
 `data/events/hackathons.json`, `data/events/<major>.json` and `data/events/index.json`.
-Every row has `name`, `url`, `start`, `end`, `location` and `region`.
+Every row has `name`, `url`, `start`, `end`, `location` and `region`. Rows with `top: true` in
+`hackathons.json` also have `travel` and `note`; a page can show those first.
 
 ## Limits
 
