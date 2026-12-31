@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-806 postings from the last 90 days, newest first. Updated 2026-12-30.
+800 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, WA | Research | 2026-12-30 9:46 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) |
 | **WK Kellogg Co** | Temporary Student Support - Retail Strategy | Battle Creek, MI | Entry-level job | 2026-12-30 7:16 PM | [Apply](https://jobs.wkkellogg.com/us/en/job/18406) |
 | **Sungrow** | Service Innovation & Development Intern | Houston, TX | Internship | 2026-12-30 6:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
 | **Idaho National Laboratory** | NRIC SI Solutions Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
@@ -404,7 +405,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA; Remote in USA | Internship | 2026-12-03 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | **Twin Labs** | Research Engineer Intern - Core Platform | Remote in Finland; Remote in Poland; Remote in Portugal; Remote in Russia; Remote in Czechia; Remote in Slovenia; Remote in Germany; Remote in Belgium; Remote in North Macedonia; Paris, France; Remote in Norway; Remote in Slovakia; Remote in Belarus; Remote in Iceland; Remote in Monaco; Remote in Guernsey; Remote in Jersey; Remote in UK; Remote in Ireland; Remote in Ukraine; Remote in Greece; Remote in Faroe Islands; Remote in Andorra; Remote in Netherlands; Remote in Svalbard and Jan Mayen; Remote in Liechtenstein; Remote in Hungary; Remote in San Marino; Remote in Holy See (Vatican City State); Remote in Bulgaria; Remote in Denmark; Remote in Malta; Remote in Albania; Remote in Serbia; Remote in Moldova; Remote in Isle of Man; Remote in Spain; Remote in Luxembourg; Remote in Sweden; Remote in Switzerland; Remote in Åland Islands; Remote in Gibraltar; Remote in Croatia; Remote in Montenegro; Remote in Romania; Remote in Latvia; Remote in Bosnia and Herzegovina; Remote in Austria; Remote in Italy; Remote in Lithuania; Remote in Estonia; Remote in France | Research | 2026-12-02 6:55 PM | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
 | **Hyundai Motor Company** | UX Prototype Intern | Irvine, CA | Internship | 2026-12-02 6:49 PM | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors) |
-| **Synopsys** | Computational Mechanics & Meshing Intern | Sunnyvale, CA | Internship | 2026-12-02 6:18 PM | [Apply](https://synopsys.avature.net/careers/JobDetail/19909) |
 | **Tesla** | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Internship | 2026-12-02 6:06 PM | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | **Langan Engineering & Environmental Services** | GIS Intern Co-op - GIS | Philadelphia, PA | Internship | 2026-12-02 11:47 AM | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | ↳ | GIS Intern Co-op - GIS | Denver, CO | Internship | 2026-12-02 11:47 AM | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
@@ -418,7 +418,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Formlabs** | Business Systems Engineer Intern | Somerville, MA | Internship | 2026-12-01 3:59 PM | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | **Microsoft** | UX Engineer Intern | Redmond, WA | Internship | 2026-12-01 6:01 AM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | **Wayve** | Intern | Sunnyvale, CA | Internship | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
-| **The Federal Reserve System** | Associate Data and Information Specialist | Atlanta, GA | Entry-level job | 2026-12-01 | [Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1) |
 | **S&P Global** | Summer Intern - Index Design | Dallas, TX | Internship | 2026-12-01 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
 | **Renishaw** | Work Experience Intern | New Mills, High Peak, UK; Miskin, Pontyclun, UK | Internship | 2026-12-01 | [Apply](https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513) |
 | **RaceTrac** | Retail Technologies Intern | Atlanta, GA | Internship | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
@@ -428,7 +427,6 @@ The title of these roles does not name the field, so read the posting before you
 | **GE Aerospace** | Enterprise Optimization Intern | Niskayuna, NY | Internship | 2026-12-01 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) |
 | **Constellation Brands** | Data Governance Intern | Rochester, NY; Chicago, IL | Internship | 2026-12-01 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
 | **Caterpillar** | Digital Test Systems Apprentice | Peterborough, UK | Internship | 2026-12-01 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Digital-Test-Systems-Apprentice--Level-6_R0000401096) |
-| **ASML** | Operational Efficiency Engineer Intern | San Diego, CA | Internship | 2026-12-01 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) |
 | **Washington Nationals** | Major League Operations Intern | Washington, DC | Internship | 2026-11-30 6:38 PM | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | **Citco** | Analyst – Technology Solutions - Financial Statement & Regulatory Reporting | Malvern, PA | Entry-level job | 2026-11-30 6:20 PM | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22240) |
 | **Toyota Research Institute** | Robotics Intern - Mobile Manipulation | Los Altos, CA | Internship | 2026-11-30 6:16 PM | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) |
@@ -455,7 +453,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Medpace** | Clinical Intelligence Intern | Cincinnati, OH | Internship | 2026-11-24 12:50 PM | [Apply](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us) |
 | **Tesco** | Graduate Associate - Customer & Commercial Leadership Programme | London, UK; Welwyn Garden City, UK | Entry-level job | 2026-11-24 10:37 AM | [Apply](https://tesco.avature.net/en_GB/careers/JobDetail/221542) |
 | **Proton** | Mobile Product Engineer | London, UK | Entry-level job | 2026-11-24 8:55 AM | [Apply](https://job-boards.eu.greenhouse.io/proton/jobs/5047490101) |
-| **Synopsys** | Materials Data Intern | Cambridge, UK | Internship | 2026-11-24 6:30 AM | [Apply](https://synopsys.avature.net/careers/JobDetail/19801) |
 | **Accenture** | Technology Apprentice | Leeds, UK | Internship | 2026-11-24 6:28 AM | [Apply](https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq) |
 | **HighTower Advisors** | Enterprise Data Governance and Operations Intern | Chicago, IL | Internship | 2026-11-24 1:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
 | **Fairfax Water** | Technical Services Aide Intern | Fairfax, VA | Internship | 2026-11-24 12:00 AM | [Apply](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) |
@@ -520,7 +517,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Zeit AI (YC S24)** | Forward-Deployed Engineer | London, UK; Munich, Germany | Entry-level job | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/zeit-ai/66203527-9373-4664-93d0-fa3078d7ca92/application?embed=true) |
 | **Toyota Research Institute** | Robotics Intern - Generalist Robot Learning | Los Altos, CA | Internship | 2026-11-18 9:27 PM | [Apply](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply) |
 | **Altamira Technologies** | Entry Level Intelligence Analyst | Aurora, CO | Entry-level job | 2026-11-18 6:34 PM | [Apply](https://jobs.jobvite.com/altamiracorps/job/o0p7AfwQ?nl=1&nl=1&fr=false) |
-| **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | Albany, NY | Internship | 2026-11-18 6:25 PM | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | **EBQ** | Data Management Specialist | Austin, TX | Entry-level job | 2026-11-18 6:09 PM | [Apply](https://ebq.bamboohr.com/careers/164/) |
 | **Samsung** | Architecture Research Engineer Intern - MoE Placement for Serving at Scale | San Jose, CA | Research | 2026-11-18 2:42 PM | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) |
 | **Andersen** | PhD Summer Intern | Remote in USA | Internship | 2026-11-18 2:05 PM | [Apply](https://careers.andersen.com/jobs/8348?icims=1&lang=en-us) |
@@ -799,7 +795,6 @@ The title of these roles does not name the field, so read the posting before you
 | **The Aerospace Corporation** | Network Systems Graduate Intern | El Segundo, CA | Internship | 2026-10-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Network-Systems-Grad-Intern_R016836) |
 | **Salesforce** | Tableau Research Intern | Palo Alto, CA; Seattle, WA | Research | 2026-10-07 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1) |
 | **Nissan Global** | Systems Engineer Intern - Summer 2027 | Canton, MS | Internship | 2026-10-07 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882) |
-| **JP Morgan Chase** | Consumer & Community Banking Internship - Risk Modeling Associate Program | Palo Alto, CA; Plano, TX; Jersey City, NJ; Columbus, OH; Wilmington, DE | Internship | 2026-10-06 6:10 PM | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061) |
 | **Axos Bank** | Data Intern | Omaha, NE | Internship | 2026-10-06 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642) |
 | **Noblis** | Data Quality Assurance Analyst | McLean, VA | Entry-level job | 2026-10-05 6:25 PM | [Apply](https://careers.noblis.org/jobs/27961?icims=1) |
 | **Medpace** | Entry Clinical Intelligence Analyst | Cincinnati, OH | Entry-level job | 2026-10-05 6:23 PM | [Apply](https://careers.medpace.com/jobs/13040?icims=1) |
@@ -813,4 +808,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Groundswell** | Technical Consultant Entry Level | McLean, VA | Entry-level job | 2026-10-05 | [Apply](https://groundswell.wd12.myworkdayjobs.com/groundswell/job/McLean-VA/Technical-Consultant--Campus-Recruiting---Entry-Level-_JR101106) |
 | **GHD** | Graduate Data Consultant | London, UK | Entry-level job | 2026-10-02 6:11 PM | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28880) |
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | Internship | 2026-10-02 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) |
-| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |

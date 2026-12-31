@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-460 postings from the last 90 days, newest first. Updated 2026-12-30.
+456 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -462,7 +462,3 @@
 | **Urschel** | Industrial Engineering Intern | Chesterton, IN | Internship | 2026-10-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6abfc06b372c01f6cd72883f) |
 | **Amway** | Industrial Engineering Intern, Summer 2027 (REQ#43458) | Ada, MI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa3c70f4238ea18d430e25e) |
 | **Aeravox Dynamics** | Industrial Engineering Intern | Texas City, TX | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac0a0d34ac55253f5d6959e) |
-| **Innovative Defense Technologies (IDT)** | Industrial Security Facilities Intern - JobID-0319 | Arlington, VA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec96d4ac55253f5d62d73) |
-| **Pursuit Aerospace** | Industrial Engineer Co-Op For 2027 | Malden, MA | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa193032f936e4a53dac969) |
-| **Horizon Lane** | Industrial Engineering Intern | Austin, TX | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6abe391e0e027c0f3b398167) |
-| **RTX** | Industrial Engineer I (Onsite) | Manchester, IA | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6ab6de6f81e327c4bf20197c) |

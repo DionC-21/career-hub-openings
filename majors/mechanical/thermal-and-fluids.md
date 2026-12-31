@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-583 postings from the last 90 days, newest first. Updated 2026-12-30.
+577 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -583,9 +583,3 @@
 | **John Deere** | Product Design Engineer - Hydraulic Systems | Dubuque, IA | Entry-level job | 2026-10-02 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6aa5f0af930bff471a2a0982) |
 | ↳ | Product Design Engineer - Hydraulic Systems Job Details / John Deere | Iowa | Entry-level job | 2026-10-02 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6aa6386b930bff471a2a1fa8) |
 | **Siemens** | Building Automation Systems HVAC Specialist - Entry level | New York, NY | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac07c138ff3fb9b3bc7c371) |
-| **EMCOR Group, Inc.** | HVAC Controls Design Drafter | New York, NY | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a99d3218a8b765bc55f5b74) |
-| **Quest Defense** | Thermal Analysis Engineer | Cincinnati, OH | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6aac71fe3dbb1f8967ceab7d) |
-| **Chick-fil-A Western Center Blvd** | Intern - Mechanical/HVAC Engineering | Johnstown, PA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abecf13d9621c5b28391b29) |
-| **Bernhard** | HVAC Controls Analyst I | United States | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac1e453d96632d741a94e5) |
-| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe8b778ff3fb9b3bc745e4) |
-| **Aeravox Dynamics** | Thermal Engineer Intern | El Segundo, CA | Internship | 2026-10-01 ~4:52 AM | [Apply](https://jobright.ai/jobs/info/6abe0a9b064da25272dffaec) |

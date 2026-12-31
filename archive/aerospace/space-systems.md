@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Blue Canyon Technologies** | Mission Operations Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee2900e027c0f3b39baf6) |
+| **AstroForge** | R&D Engineering Resident — Mining & Payloads | Seal Beach, CA | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a976958f5337b2cf7321dc0) |
+| **GITAI** | Mechanical Engineering Intern / Co-op, Satellite Bus | Los Angeles, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa263dbb1f8967ceb444) |
 | **BAE Systems** | Spacecraft Systems Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd6437d9621c5b2838bf7e) |
 | **Iridium** | Iridium Systems & Mission Operations Internship – Summer 2027 | McLean, VA | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3faf7119e56191cec4b6) |
 | ↳ | Iridium Systems & Mission Operations Internship – Summer 2027 | Tempe, AZ | Internship | 2026-09-29 ~9:01 PM | [Apply](https://jobright.ai/jobs/info/6abc3a12a9a644f96568b033) |
@@ -145,6 +148,3 @@
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
 | ↳ | Mechanical Engineer - Manufacturing Machinery, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-05 ~1:53 PM | [Apply](https://jobright.ai/jobs/info/69f4d5270b36ff035474f5db) |
 | ↳ | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
-| ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
-| ↳ | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
-| **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46a49b8204a812e98c94e7) |

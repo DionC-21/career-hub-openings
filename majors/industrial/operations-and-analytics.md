@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-581 postings from the last 90 days, newest first. Updated 2026-12-30.
+569 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35c16023c9935090aee217) |
 | **MITRE** | Associate Modeling and Simulation / Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Fairborn, OH; Bellevue, NE | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117949) |
 | ↳ | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
 | ↳ | Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Huntsville, AL | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117763) |
@@ -574,16 +575,3 @@
 | **Garmin** | Automation Engineering Intern - Operations | Olathe, KS | Internship | 2026-10-02 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6aa5504b930bff471a29e357) |
 | **AIRSPACE** | Operations Specialist I, Aerospace & Defense (US) | Reno, NV | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac546280e027c0f3b3ade8d) |
 | ↳ | Operations Specialist I, Aerospace & Defense (US) | Minneapolis, MN | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac545ec372c01f6cd738a03) |
-| **Blue Canyon Technologies** | Mission Operations Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee2900e027c0f3b39baf6) |
-| **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
-| **TTX Company** | Maintenance Operations Intern - Chicago, IL | Hodgkins, IL | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abc373a7119e56191cec1f0) |
-| **Molson Coors Beverage Company** | Brewery Operations Intern - Packaging | Trenton, OH | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b4b372c01f6cd7248ed) |
-| ↳ | Brewery Operations Intern - Technical Services | Trenton, OH | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b384ac55253f5d618b7) |
-| ↳ | Brewery Operations Intern - Tech Services | Albany, GA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b370e027c0f3b399c39) |
-| ↳ | Brewery Operations Intern - Packaging | Shenandoah, VA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b2f4ac55253f5d618b0) |
-| ↳ | Brewery Operations Intern - Packaging | Milwaukee, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b1d4ac55253f5d618a4) |
-| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe8b778ff3fb9b3bc745e4) |
-| **Glenn O. Hawbaker, Inc.** | Construction Operations Intern | Montoursville, Pennsylvania | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe73fe4ac55253f5d6095f) |
-| **AJM Packaging Corporation** | Operations Intern | El Cajon, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce84ac55253f5d60553) |
-| ↳ | Operations Intern | Vineland, NJ | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce4d9621c5b2838f1aa) |
-| **Dow** | 2026-2027 U.S. Operations Intern/Co-op – Fall Posting | Freeport, TX | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa84a7ba77a53f5a15787b4) |

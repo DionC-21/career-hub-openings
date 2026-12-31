@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-120 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+121 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Re:Build Manufacturing** | Aerospace Engineer - Level 1 | Englewood, CO | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe8158d9621c5b2838fbc2) |
+| **Aerodyne Industries LLC** | Aerospace Systems Engineer (R0171391) (A) | Huntsville, AL | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6ab5608db3db59402d0fc56d) |
 | **Burns & McDonnell** | Civil Engineering Intern - Global Facilities, Aerospace & Industrial (Fort Worth) | Fort Worth, TX | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aa09100a2266b538d23127b) |
 | **Judd Wire, Inc.** | Application Engineer - Aerospace | Turners Falls, MA | Entry-level job | 2026-09-28 | [Apply](https://jobright.ai/jobs/info/6abc1b033217d1d13329d1f5) |
 | **Textron** | 2027 Summer Intern - Aerospace Engineering – Fort Worth | Fort Worth, TX | Internship | 2026-09-25 ~4:47 AM | [Apply](https://jobright.ai/jobs/info/6ab6207bc6fe0dec811a44b2) |
@@ -125,4 +127,3 @@
 | **Leonardo DRS** | Thermo-Aero Engineer | Fitchburg, MA | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a29694b2cde2824469bbebf) |
 | **Northrop Grumman** | 2026 Associate Engineer Aeronautical/Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a509cf8f08ee8320766a1af) |
 | **Gulfstream Aerospace** | Completions Trainee Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/6a37375629c90c607e4e624e) |
-| ↳ | Aftermarket Expediter Assoc Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d25d7b097d2df3a39e) |

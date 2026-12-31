@@ -2,11 +2,19 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-361 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+365 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Allied HOA Partners** | Data Science/ Software Engineer Intern Fall 2026 Internship La Jolla, San Diego, CA | San Diego, CA | Internship | 2026-10-12 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6accfd70d113c967e3c7b83f) |
+| **GEICO** | Contact Center Data Analytics Engineer I | Richardson, TX | Entry-level job | 2026-10-01 ~10:42 PM | [Apply](https://jobright.ai/jobs/info/6abeb053d9621c5b28390b1c) |
+| **Datacor** | Data Science Intern - Summer 2027 - Program | Remote in USA | Internship | 2026-10-01 6:43 PM | [Apply](https://job-boards.greenhouse.io/datacor/jobs/5242412007) |
+| **Pinterest** | Data Science Intern | Palo Alto, CA; Seattle, WA; SF; NYC | Internship | 2026-10-01 6:19 PM | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
+| **Novelis** | Analytics & Data Consumption Co-op | Kennesaw, GA | Internship | 2026-10-01 6:17 PM | [Apply](https://careers-novelis.icims.com/jobs/54350/job?mobile=true&needsRedirect=false) |
+| **FM Global** | Underwriting Systems & Analytics Intern | Johnston, RI | Internship | 2026-10-01 10:40 AM | [Apply](https://careers.fm.com/jobs/2143?icims=1&lang=en-us) |
+| **The Federal Reserve System** | Data Science and Business Analytics Intern | Chicago, IL | Internship | 2026-10-01 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) |
+| ↳ | Data Science Intern | Chicago, IL | Internship | 2026-10-01 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern--PhD-Data-Science-or-Computer-Science_R-0000033634) |
+| **PPG Industries** | Operations Analytics Specialist | Delaware, OH | Entry-level job | 2026-10-01 | [Apply](https://ppg.wd5.myworkdayjobs.com/PPG_CAREERS/job/USA---Delaware-Plant/Manufacturing-Data-Analyst_JR2611628) |
 | **IDeaS** | Data Science Research Intern | Bloomington, MN | Research | 2026-09-30 6:17 PM | [Apply](https://ideas-sas.icims.com/jobs/42645/job?mobile=true&needsRedirect=false) |
 | **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Entry-level job | 2026-09-30 6:07 PM | [Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false) |
 | **Atlassian** | Data Scientist Graduate | Seattle, WA | Entry-level job | 2026-09-30 6:06 PM | [Apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
@@ -137,7 +145,6 @@
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a85127fc1a3fd7120f74699) |
 | **Zions Bank** | Quantitative Modeling Analyst Intern - Corporate Quantitative Analytics | United States | Internship | 2026-09-09 11:21 AM | [Apply](https://zionsbancorp.taleo.net/careersection/joinexternalmobile/jobdetail.ftl?job=071620) |
 | **Navy Federal** | Summer Associate Intern - Business Intelligence & Data Analytics | Winchester, VA; Pensacola, FL; Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107) |
-| ↳ | Business Intelligence Analyst Intern | Pensacola, FL; Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32262) |
 | ↳ | Data Scientist Intern | Winchester, VA; Pensacola, FL; Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32081) |
 | ↳ | Data Scientist Intern | Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079) |
 | ↳ | Business Intelligence Analyst Summer Associate Intern | Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32330) |
@@ -261,7 +268,6 @@
 | **Google** | Data Engineer, GCS Data Science | New York, NY | Entry-level job | 2026-08-16 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a61338dab9bd46763249e74) |
 | **PerkinElmer** | Associate Scientist, HTP Aerosol and Flavor Analytics | Richmond, VA | Entry-level job | 2026-08-15 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6a7ddc9719ce4e6e9d92febe) |
 | **TikTok** | Data Scientist Graduate - Multimedia | San Jose, CA | Entry-level job | 2026-08-14 8:47 PM | [Apply](https://lifeattiktok.com/search/7673672141010815237) |
-| **Crowe** | Data Analytics Developer Intern - Consulting Practice | Chicago, IL | Internship | 2026-08-14 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041) |
 | **PACCAR Parts** | Supply Chain BI Analyst | Renton, WA | Entry-level job | 2026-08-13 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6a7e1df7ad9ff00c26ba9e82) |
 | **PACCAR** | Supply Chain BI Analyst | Renton, WA | Entry-level job | 2026-08-13 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a7df17ab56bea5779c0281a) |
 | **Prometheus Computing** | Data Scientist | Gaithersburg, MD | Entry-level job | 2026-08-13 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a76598ea26ccc369f834f63) |
@@ -365,5 +371,3 @@
 | **AgileGrid Solutions** | Data Scientist | United States | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a4baebf5d7b097d2df3dc0a) |
 | **HavocAI** | Software Engineer - Business Analytics | San Diego, CA | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c6564971cd25b06f9a716) |
 | **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
-| **Together AI** | Analytics Engineer — Data Warehouse | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5b62a706f771673ba4fc7) |
-| **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b4c7e9bf7365df089d3a3) |

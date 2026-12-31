@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-131 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+129 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MERIT ELECTRICAL GROUP, INC.** | Electrical Project Engineer Internship - Summer 2027 | Oakmont, Pennsylvania | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeb7b5064da25272e02423) |
 | **Ford Pro** | Exterior Lighting Engineer | Dearborn, MI | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbe97fa9a644f965688d17) |
 | **WSP** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-09-29 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abbd0b6b23c6fb2b81a3223) |
 | **Galloway & Company, LLC** | Electrical Design Intern | Greenwood Village, CO | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6aa871f1a77a53f5a15797fc) |
@@ -134,6 +135,3 @@
 | **Knobelsdorff** | Electrical Designer | Oglesby, IL | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c703f35e45603c4bb147b) |
 | **Sargent & Lundy** | Electrical Designer 1 - Nuclear Power | Warrenville, IL, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a29ee9f1de59e0682a825e4) |
 | **Roeslein & Associates** | Electrical Designer/Drafter | Louisville, CO, US | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a42e2146faf75606096863d) |
-| **PCL Construction** | Electrical Project Engineer Job Details / PCL Construction | San Diego, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b08a3dbab558e29ab046) |
-| **HDR** | Electrical EIT/Designer | Billings, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f407186942c746fa6967ab) |
-| ↳ | Electrical EIT/Designer | Missoula, MT | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f420376942c746fa696b22) |

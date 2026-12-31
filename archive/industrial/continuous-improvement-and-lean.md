@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-166 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+167 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mortenson** | Lean Engineer I | Minneapolis, MN | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeaa05372c01f6cd724d82) |
+| **Kroger** | Spring 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6fff4ac55253f5d606e4) |
 | **Chobani** | Intern - Performance Improvement and Engineering Job Details / Chobani | New Berlin, NY | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdafb04ac55253f5d5e9dd) |
 | **Johnson & Johnson MedTech** | OPEX Co-Op | Añasco, PR | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd82430e027c0f3b3962cd) |
 | **TTX Company** | Continuous Improvement Intern | Jacksonville, FL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd5e538ff3fb9b3bc703b9) |
@@ -171,4 +173,3 @@
 | **Magna International** | Manufacturing Process Improvement Intern- Summer 2026 | Plymouth, MI | Internship | 2026-07-06 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/69871e078ca8121a3a69ac84) |
 | **Volvo Group** | Lean Business Developer (Fall 2026) Job Details / Volvo Group | Joliet, IL, US, 60431 | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afaaec2d11a6a466771ec) |
 | **MAHLE** | Operational Excellence (OPEX) Intern Job Details / MAHLE | Murfreesboro, TN, US, 37127 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa963dbab558e29af787) |
-| ↳ | Operational Excellence (OPEX) Intern | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e6685d7b097d2df38a0f) |

@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+67 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Roush** | Electrified Powertrain Calibration Internship - Fall 2026 | Allen Park, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a5794d6a791c6211befee2a) |
 | ↳ | Electrified Powertrain Calibration Internship - Fall 2026 | Livonia, MI | Internship | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6a579448f7517b519ad5af85) |
+| **RTX** | Engine Design & Systems Integration Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef3174ac55253f5d63ab2) |
 | **Rivian** | Early Career - Validation Engineer, Powertrain | Plymouth, MI | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a985f0dc8ed473c5c763b18) |
 | **Varda Space Industries** | Vehicle Integration & Test Internship - Summer 2027 | Los Angeles, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7da0e027c0f3b3978ed) |
 | **SpaceX** | ML Engineer, Surrogate Modeling (Vehicle Engineering) | Hawthorne, CA | Entry-level job | 2026-09-28 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a8ca8062f736c304f2a7110) |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Computer science",
  "certificates": [
@@ -12770,6 +12770,17 @@
    "level": "",
    "hours": "",
    "source": "prakhar1989/awesome-courses"
+  },
+  {
+   "name": "UVic Math 428 / 529 Discrete Optimization fall 2025, by Jonathan A. Noel",
+   "url": "https://extremalcombinatorics.com/optimization/notes/sec_optimizationIntro.html",
+   "provider": "extremalcombinatorics.com",
+   "topic": "Machine Learning",
+   "kind": "course",
+   "cost": "Free",
+   "level": "",
+   "hours": "",
+   "source": "Developer-Y/cs-video-courses"
   },
   {
    "name": "UW Madison CS 320 Data Programming II spring 2021, by Tyler R. Caraza-Harter",

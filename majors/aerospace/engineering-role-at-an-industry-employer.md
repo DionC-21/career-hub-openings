@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Impulse Space** | Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6aa3c9714233a2201a2b3a7c) |
 | **SpaceX** | Mechanical Engineer, Precision Machining (Starlink) | Woodinville, WA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aebc670f40efa43f4a1a89a) |
 | **Karman Space & Defense** | Electrical Engineer I | Seattle, WA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6afe1ca9f3e7976cc610c04a) |
 | **Moog Inc.** | Intern, Electrical Engineering | Buffalo, NY | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b33e64a7705faf5cbe8bbd1) |
@@ -50,6 +51,7 @@ The title of these roles does not name the field, so read the posting before you
 | **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
 | **RTX** | Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite | Cedar Rapids, IA | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb5a1c7f9ead6668ea1300) |
 | **Moog Inc.** | Intern, Product Engineering | Buffalo, NY | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6b183e369ba6f7c1231d3123) |
+| **Rocket Lab** | Information Systems Intern Summer 2027 | Albuquerque, NM | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f29523c9935090aee758) |
 | **L3Harris Technologies** | Integration/Test Engineering Intern | Carlsbad, CA | Internship | 2026-12-29 ~10:53 PM | [Apply](https://jobright.ai/jobs/info/6ac14c4d064da25272e0a6b2) |
 | **Impulse Space** | Development Test Engineer (All Levels) | Redondo Beach, CA | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b04cf5513646880439e5ab3) |
 | **BAE Systems** | Electronics Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6afcf4df94232f5ac42d39c0) |
@@ -284,7 +286,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN | Research | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
 | ↳ | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Internship | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
 | ↳ | FPGA Design or Verification Intern | Sunnyvale, CA | Internship | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478698431) |
-| ↳ | Systems Engineer Intern - Integration & Test, RMS Core | Moorestown, NJ | Internship | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257452) |
 | ↳ | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | Internship | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980) |
 | ↳ | Artificial Intelligence Machine Learning Engineering – Early Career - Space | Littleton, CO | Entry-level job | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304747) |
 | ↳ | Machine Learning Engineer Associate – Early Career - Space | Littleton, CO | Entry-level job | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627) |
@@ -686,7 +687,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Northrop Grumman** | Associate Mechanical Engineer | Annapolis, MD | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b22b115665b591caac3b305) |
 | ↳ | Systems Engineer - Level 1 or 2 | Aurora, CO | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b22d45c714c4b0694ceead5) |
 | **L3Harris Technologies** | Associate, Systems Engineering | Forest, VA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b06fc1ab624dcc57de766d2) |
-| **Impulse Space** | Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6aa3c9714233a2201a2b3a7c) |
 | **General Atomics Aeronautical Systems** | Electrical Engineer - Test | Poway, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24a739e9b6ffdcf7686cdb) |
 | **BAE Systems** | System Modeling Engineer Intern, Summer 2027 | Rockville, MD | Internship | 2026-12-16 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6afe2e1b8cffea7c97c91140) |
 | **Anduril Industries** | Radar Systems Engineer, Early Career | Costa Mesa, CA | Entry-level job | 2026-12-16 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b0079c589d8ca1e84956724) |

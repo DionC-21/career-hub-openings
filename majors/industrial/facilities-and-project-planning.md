@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-86 postings from the last 90 days, newest first. Updated 2026-12-30.
+85 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -91,4 +91,3 @@
 | **Bechtel Corporation** | 2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer | Houston, TX | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6aa822e1654b2a9424cfae0c) |
 | ↳ | 27 New Grad / US / Project Controls Engr | United States | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ab55271b3db59402d0fbfe8) |
 | **AZCO** | Project Controls Intern - AZCO (Appleton) | Appleton, WI | Internship | 2026-10-02 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa38b7b4233a2201a2b1fc4) |
-| **Burns & McDonnell** | Project Controls Intern - Construction (Dallas) | Dallas, TX | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6aa1726a0ffb3d4fea6b4c41) |

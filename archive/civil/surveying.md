@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-61 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+63 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Arcadis** | Survey CADD Technician | Chattanooga, TN | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a4e25631544d7246c0d1ee9) |
+| **Ayres Associates** | Intern - Land Survey | Green Bay, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea3cdd9621c5b28390705) |
 | **BGE, Inc.** | WEST PALM BEACH - Surveying, Internship | West Palm Beach, FL | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6abcec120e027c0f3b392e38) |
 | **Schneider Geomatics** | Geomatics Intern | West Lafayette, IN | Internship | 2026-09-29 ~8:21 AM | [Apply](https://jobright.ai/jobs/info/6a5cac6c686b4755d1e1c3f1) |
 | **DGL Consulting Engineers, LLC** | Student Co-Op - Land Survey - Spring 2027 | Ohio | Internship | 2026-09-24 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ab5910e9d4843569fe4ace9) |

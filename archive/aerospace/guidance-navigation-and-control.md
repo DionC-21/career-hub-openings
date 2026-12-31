@@ -8,6 +8,11 @@
 | --- | --- | --- | --- | --- | --- |
 | **Castelion** | Embedded Software Engineer Intern - Summer 2026 (Avionics) | Torrance, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/69b102c474950064509836a5) |
 | **Georgia Tech Research Institute** | Electronic Warfare and Avionics Graduate Intern – Fall 2026 - Warner Robins, GA - ELSYS | Warner Robins, GA | Internship | 2026-11-11 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6af49e023a9a26aee709efa2) |
+| **Blue Canyon Technologies** | Guidance Navigation & Control Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee29e064da25272e03a27) |
+| **RTX** | Flight Control Software Engineering Intern (Summer 2027) (Open) | Cedar Rapids, IA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abeb9add9621c5b28390d35) |
+| **United Launch Alliance (ULA)** | Embedded Flight Software Engineer 1 | Centennial, CO | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abecbfe8ff3fb9b3bc76039) |
+| **Varda Space** | Flight Software Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) |
+| ↳ | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
 | **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
 | ↳ | GNC Software Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca52668e0eab35c1cff) |
 | ↳ | Flight Software Engineer Intern | San Jose, CA | Internship | 2026-09-30 6:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |
@@ -245,8 +250,3 @@
 | **Impulse Space** | Avionics Mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-06 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a4c3409c2d11a6a4667a602) |
 | **Boeing** | Entry-Level Avionics Systems Service Engineer | Seal Beach, CA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4b3174971cd25b06f9704b) |
 | **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |
-| **Zipline** | Autonomy Flight Test Specialist | Half Moon Bay, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f458d12f8b43cf397d0cc) |
-| **SpaceX** | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4199f6b526a24fc3131b4e) |
-| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
-| **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
-| **Bombardier** | Flight Test Projects Intern | Wichita, KS | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b572f0ad4053b108cbef6) |

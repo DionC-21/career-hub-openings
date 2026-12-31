@@ -2,12 +2,17 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-796 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+797 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Kiewit** | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 | Vancouver, WA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
 | ↳ | Construction Equipment Engineer - Kiewit Equipment Services - Fall 2026 Job Details / Kiewit | Vancouver, WA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6af8222535427cce9bb2ba40) |
+| **Barry-Wehmiller** | Entry-Level Field Service Engineer - January 2027 Start | United States | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abea727d9621c5b28390819) |
+| **Siemens Energy** | Field Service Engineer - Early Career Engineering Training Program (P) | Chattanooga, TN | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6abe73384ac55253f5d60921) |
+| **Canon Information Technology Services, Inc.** | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6abe094e064da25272dffacb) |
+| **Tetra Pak** | Future Talent -Maintenance Engineer Trainee | East Coast | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf5d9f064da25272e04e3d) |
+| **Kuka Systems GMBH Branch Office Paris** | Field Service Engineer - Tampa, Florida, US | Tampa, FL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf1e18064da25272e04718) |
 | **Bureau Veritas** | Electrical Commissioning Engineer I | Mclean, Virginia | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6a32818d649fdf16292ed830) |
 | **Benefis Health System** | Maintenance Engineer I (Full Time) | Great Falls, MT | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a73679032ebbc14ffb4eb27) |
 | **WGNSTAR** | Field Service Engineer Level 1 - Wet Tools | Boise, ID | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a85d70d74e02153f1458aa0) |
@@ -798,7 +803,3 @@
 | **Videojet Technologies** | Field Service Engineer - Columbus, OH | Columbus, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f9ecb83d7144289821bc5) |
 | **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a6cba1de59e0682a847dd) |
 | **Corning Incorporated** | Equipment Engineer I | Phoenix, AZ, US, 85353 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49e4f7971cd25b06f95f51) |
-| **KLA** | Field Service Engineer-Semi conductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2bb8922cde2824469c723a) |
-| ↳ | Field Service Engineer - Semiconductor Equipment | Chandler, AZ, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46291807627158752a09f0) |
-| **Beckman Coulter Diagnostics** | Associate Field Service Engineer (Territory: New England States) | Marlborough, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2aa7271de59e0682a85547) |
-| ↳ | Field Service Engineer - Wichita, KS | Wichita, KS | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b5f2f2cde2824469c65f5) |

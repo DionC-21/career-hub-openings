@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-61 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tetra Tech** | Entry Level Civil/Environmental Engineer (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (June 2027 Start) – Goshen, Rochester or NY office | Goshen, NY | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ab2c6598254c44790e57484) |
+| **Pace® Analytical Services** | Entry Level PFAS Scientist 1 | Mansfield, MA | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebe70d9621c5b283910ba) |
+| **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a6da286ca1f933846604706) |
+| **Rio Tinto** | Intern - Hydrogeologist | Salt Lake City, UT | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6abe287f0e027c0f3b397e69) |
+| **Tetra Tech** | Entry Level Environmental Scientist (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (Late Fall Start) – Goshen, NY or Woodbridge, NJ | Goshen, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2c63b8254c44790e57467) |
 | **Waste Connections** | Landfill Operations / Engineering Intern Summer 2027 | MidSouth Region | Internship | 2026-09-29 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6abb9bbda647d611012c3b78) |
 | **Jacobs** | Entry Level Environmental Remediation Professional (Kansas City) | Kansas City, MO | Entry-level job | 2026-09-26 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6ab7c0fd81e327c4bf203934) |
 | **AECOM** | Intern – Remediation - Hiring Event with AECOM - Boston, MA | Boston, MA | Internship | 2026-09-22 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6aac336395c707f49dff01ac) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-595 postings from the last 90 days, newest first. Updated 2026-12-30.
+593 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -599,5 +599,3 @@
 | **New York State Office of Mental Health** | Assistant Engineer (Environmental) / Engineer Trainee - NY HELPS (3 positions) | Albany, NY | Entry-level job | 2026-10-02 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6ac00d65372c01f6cd72a4c9) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Columbus, OH | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa39b69959a10d7230d2b45) |
 | ↳ | Environmental Engineering Intern | Rockport, IN | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa48c8f8275e3a211760c12) |
-| **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Omaha) | Omaha, NE | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa172a8dbc0e60e37e1151d) |
-| **WSP** | Early Professional, Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2b720e027c0f3b397ec5) |

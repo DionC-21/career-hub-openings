@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-662 postings from the last 90 days, newest first. Updated 2026-12-30.
+655 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
 | **Qualcomm** | SoC Power Design Engineer | San Diego, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b34b6bf8c97ce6de297a137) |
 | ↳ | SoC Power Design Engineer - ASICS Engineering | San Diego, CA | Entry-level job | 2026-12-30 5:56 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721658131) |
+| **Skyworks Solutions, Inc.** | Power Amplifier IC Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6aff1e751c42ea8f6b9fd406) |
 | **SambaNova** | Physical Design Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1abb913589212b1f3822) |
 | ↳ | Post-Silicon Validation Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab8fc85f3a39433059f) |
 | ↳ | Design Verification Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab54f991d64376cab28) |
@@ -222,7 +223,6 @@
 | **MatX** | Design Verification Engineer - SoC | Mountain View, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2d943f510bd6ac4e8918) |
 | **Amazon** | Junior ASIC Design Verification Engineer, Amazon Leo | San Diego, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a204e4d6c2f815f48ab84) |
 | **MediaTek** | 2027 Intern-DFT Engineer | Austin, TX | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b18a0e2125a56f8b6ca5033) |
-| **Skyworks Solutions, Inc.** | Power Amplifier IC Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6aff1e751c42ea8f6b9fd406) |
 | **Hewlett Packard Enterprise** | Early Carrer ASIC Design Verfication Engineer | Chippewa Falls, WI | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b17373f846376c5e53c9b30) |
 | **Amazon** | ASIC Engineer Intern | Cupertino, CA | Internship | 2026-12-08 6:06 PM | [Apply](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
 | ↳ | ASIC Engineer | Cupertino, CA | Entry-level job | 2026-12-08 6:06 PM | [Apply](https://amazon.jobs/en/jobs/10613806/asic-engineer) |
@@ -434,9 +434,7 @@
 | **Apple** | Silicon Validation Engineer | Cupertino, CA | Entry-level job | 2026-11-05 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aec9303a2661405dc2c436d) |
 | ↳ | Design Verification | Cupertino, CA | Entry-level job | 2026-11-05 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aec92ff3a3fa7f03ea87263) |
 | **Meta** | ASIC Engineering Intern, Design Verification (Silicon Engineering) | Sunnyvale, CA | Internship | 2026-11-05 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6acfe0902cc4e9d17e90ad96) |
-| **Ultra Intelligence and Communications** | FPGA/Firmware Engineer New Grad | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-2) |
-| **Ultra** | FPGA/Firmware Engineer New Grad | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/ultra-careers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-3) |
-| **Meta** | ASIC EDA Infrastructure Engineer Intern | Sunnyvale, CA | Internship | 2026-11-04 9:28 PM | [Apply](https://www.metacareers.com/jobs/1883872846321140) |
+| ↳ | ASIC EDA Infrastructure Engineer Intern | Sunnyvale, CA | Internship | 2026-11-04 9:28 PM | [Apply](https://www.metacareers.com/jobs/1883872846321140) |
 | **Texas Instruments** | Digital Design Verification Engineering Intern | Santa Clara, CA | Internship | 2026-11-04 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6aeb9dd7765815f7d74623c3) |
 | ↳ | Analog Design Verification Eng Intern | Santa Clara, CA | Internship | 2026-11-04 ~6:58 PM | [Apply](https://jobright.ai/jobs/info/6aeb9dcb82f0ac077443b93f) |
 | **Apple** | Pre-Silicon Digital Verification Engineer | Sunnyvale, CA | Entry-level job | 2026-11-04 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6aeb95e765311d97105ba143) |
@@ -546,8 +544,8 @@
 | **Qube Research & Technologies** | FPGA Engineer | New York, NY | Entry-level job | 2026-10-21 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6a51cfc9bf63b66c7997d1fd) |
 | **Meta** | ASIC Design Engineer Intern | Sunnyvale, CA | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6acfa84dc9f40bec907fd51c) |
 | **Leonardo** | Detector IC Design Intern | Southampton, UK | Internship | 2026-10-21 | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Southampton/Industrial-Placement-Detector-IC-Design_R0034267) |
-| **NVIDIA** | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | US, CA, Santa Clara | Research | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6977e9be52f3c27ec64415b9) |
-| ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a58be34856af468abfff8ff) |
+| **NVIDIA** | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a58be34856af468abfff8ff) |
+| ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | US, CA, Santa Clara | Research | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6977e9be52f3c27ec64415b9) |
 | **Apple** | GPU Design Verification Engineer | Santa Clara, CA | Entry-level job | 2026-10-20 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a58b32ac8e3a473cb8a1dcc) |
 | ↳ | GPU Design Verification Engineer | Santa Clara, California | Entry-level job | 2026-10-20 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/69c681aeaa3c2c1995e10219) |
 | **Google** | ISP Silicon Validation Engineer | Mountain View, CA | Entry-level job | 2026-10-20 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6aba7a371acb8fc6f09bfc62) |
@@ -663,8 +661,3 @@
 | **Apple** | Design Verification Engineer - Cellular SoC | Sunnyvale, CA | Entry-level job | 2026-10-02 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6abfdc1e064da25272e063a1) |
 | **RTX** | Digital Hardware Design Engineer (2027 New College Graduate) | El Segundo, CA | Entry-level job | 2026-10-02 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa3843f5c11cce360364740) |
 | **Hewlett Packard Enterprise** | ASIC Engineer Intern | Durham, NC | Internship | 2026-10-02 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Durham-North-Carolina-United-States-of-America/ASIC-Engineering-Intern_1214213) |
-| **Keysight Technologies** | ASIC Digital / DSP Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec8e58ff3fb9b3bc75e89) |
-| ↳ | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 6:13 PM | [Apply](https://jobs.keysight.com/jobs/54744?icims=1) |
-| **Google** | Silicon Engineering Intern, BS/MS, Summer 2027 | Sunnyvale, CA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6aa7f63fa77a53f5a15768c8) |
-| **Booz Allen Hamilton** | University - Summer 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe7d1b372c01f6cd723d05) |
-| **Keysight Technologies** | Radio Frequency IC Designer Intern | Santa Rosa, CA | Internship | 2026-10-01 2:10 AM | [Apply](https://jobs.keysight.com/jobs/54210?icims=1) |

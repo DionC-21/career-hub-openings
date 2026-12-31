@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-104 postings from the last 90 days, newest first. Updated 2026-12-30.
+99 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -105,8 +105,3 @@
 | **Jacobs** | Radiation Health Physicist - Environmental Remediation | Greenville, SC | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a6cba0f57120971bf3acbbf) |
 | ↳ | Radiation Health Physicist - Environmental Remediation | Salt Lake City, UT | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a6cb94057120971bf3acb85) |
 | ↳ | Radiation Health Physicist - Environmental Remediation | Redding, CA | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a6cc0565c54bc4752cef0b2) |
-| **Tetra Tech** | Entry Level Civil/Environmental Engineer (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (June 2027 Start) – Goshen, Rochester or NY office | Goshen, NY | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ab2c6598254c44790e57484) |
-| **Pace® Analytical Services** | Entry Level PFAS Scientist 1 | Mansfield, MA | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebe70d9621c5b283910ba) |
-| **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a6da286ca1f933846604706) |
-| **Rio Tinto** | Intern - Hydrogeologist | Salt Lake City, UT | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6abe287f0e027c0f3b397e69) |
-| **Tetra Tech** | Entry Level Environmental Scientist (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (Late Fall Start) – Goshen, NY or Woodbridge, NJ | Goshen, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2c63b8254c44790e57467) |

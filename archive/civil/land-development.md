@@ -2,12 +2,18 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-214 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+220 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Kiewit** | Drainage Engineer Intern - Kiewit Infrastructure Engineers (Fall 2026) | Lone Tree, CO | Internship | 2026-11-19 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6aff3f2897dcc4fc8dcaa392) |
 | **VHB** | Land Development Intern - Summer 2026 | Atlanta, GA | Internship | 2026-11-10 ~2:24 PM | [Apply](https://jobright.ai/jobs/info/6ac3a8e5d9621c5b2839d1f9) |
+| **North Carolina Department of Agriculture and Consumer Services** | Land Development Inspector I | Caldwell, ID | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed1278ff3fb9b3bc76245) |
+| **Scout & Co.** | Civil Engineering Land Development Intern or Co-op (Summer 2027) | Charlotte, NC | Internship | 2026-10-01 ~10:05 AM | [Apply](https://jobright.ai/jobs/info/6a993140f6de551aa0aaea5a) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | San Francisco, CA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc233272060a8e3f1bcf) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Bellevue, WA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc1c2f936e4a53dadaf2) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Inland Empire, California | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc17500b01124c77e9ef) |
+| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | United States | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ab6def5d7fde2c08ec89e7f) |
 | **BKF** | Design Engineer - Land Development | San Francisco, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb372c01f6cd7213ac) |
 | ↳ | Design Engineer - Land Development | Redwood City, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8efb8ff3fb9b3bc715ea) |
 | ↳ | Design Engineer - Land Development | San Jose, CA | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6abd8ef9d9621c5b2838cf5a) |

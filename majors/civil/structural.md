@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zachry Group** | Engineer I Civil/Structural | Downers Grove, IL | Entry-level job | 2026-12-30 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6af4f1d5cd7be4db20d8a006) |
 | **State of South Dakota** | Intern - DOT Bridge Design Engineering (Summer) | Pierre, SD | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3578454aff1da020ca5544) |
 | **WSP in the U.S.** | Structural Engineering Intern- Summer 2027 | Lawrenceville, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6aa47088f7baf881567cebdf) |
 | ↳ | Structural Engineering Intern- Summer 2027 | Worcester, MA | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6ab6b469d85922de20ce64fd) |
@@ -157,6 +158,7 @@
 | ↳ | Summer 2027 Structural Intern | Melbourne, FL | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6aa03b93a2266b538d22eee4) |
 | **GFT** | Entry Level Structural Engineer | Mechanicsburg, PA | Entry-level job | 2026-12-26 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af6331b79862a378dcf1bed) |
 | **Walker Consultants** | Structural Engineering Internship - January 2027 (6 months) | Waltham, MA | Internship | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6aa9ccb028e24cb38513c544) |
+| **Liebherr USA** | Mechanical Structural Engineer | Newport News, VA | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6b12220cceef8eadd2d732b4) |
 | **Burns & McDonnell** | Assistant Structural Engineer - Mission Critical (Conshohocken) | Conshohocken, PA | Entry-level job | 2026-12-25 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6abd191d8ff3fb9b3bc6e544) |
 | **STV** | Structural Engineering Intern - Summer 2027 | Oklahoma City, OK | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6abd39dfd9621c5b2838abcf) |
 | ↳ | Structural Engineering Intern - Summer 2027 | Frisco, TX | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6af4a9df3a9a26aee709f6f5) |
@@ -386,7 +388,6 @@
 | ↳ | Bridge Inspection Engineering Intern- Summer 2027 | Newark, NJ | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b0a2e885f0c27a3a3cedfeb) |
 | **Kimley-Horn** | Structural Intern | Reno, NV | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b207ebfe8907145b65b72e3) |
 | **Colliers Engineering & Design** | Structural Engineering Intern | Holmdel, NJ | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b23e9e0d32cd76f641e462e) |
-| **Zachry Group** | Engineer I Civil/Structural | Downers Grove, IL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6af4f1d5cd7be4db20d8a006) |
 | **STV** | Structural Engineering Specialist | Philadelphia, PA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae92d9afb2cd420ace6caff) |
 | **Mott MacDonald** | Graduate Structural Engineer - 2027 Job Details / Mott MacDonald | Westwood, MA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6af7eef635427cce9bb2b053) |
 | **Kimley-Horn** | Structural Analyst | Seattle, Washington | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b0620dcdbad4c4bd25048d9) |
@@ -735,7 +736,6 @@
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Duluth, Georgia | Internship | 2026-12-04 ~11:49 AM | [Apply](https://jobright.ai/jobs/info/6afd11e94fb2164595cc8034) |
 | ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Freeport, ME | Internship | 2026-12-04 ~11:49 AM | [Apply](https://jobright.ai/jobs/info/6acff232c9f40bec907ff0a6) |
 | **Thornton Tomasetti** | Bridge Engineer Intern | New York, NY | Internship | 2026-12-04 ~11:49 AM | [Apply](https://jobright.ai/jobs/info/6ad9222c54bbabbab070cfa6) |
-| **Liebherr USA** | Mechanical Structural Engineer | Newport News, VA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6b12220cceef8eadd2d732b4) |
 | **IMEG** | Structural Engineering New Graduate / San Francisco, CA | San Francisco, CA | Entry-level job | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6ae830e277c09cb3bd4ba235) |
 | **DCI Engineers** | Structural Intern - Summer 2027 | Austin, TX | Internship | 2026-12-04 | [Apply](https://jobright.ai/jobs/info/6aa1ab4aef23570cae24587d) |
 | **AHBL Inc.** | Structural Project Engineer - Entry Level | Tacoma, WA | Entry-level job | 2026-12-03 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6adaaac8950ef68d51859910) |
@@ -1497,8 +1497,8 @@
 | **Garver** | Structural Engineering Intern | Fayetteville, AR | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6a63b34287cef057612ca130) |
 | ↳ | Structural Engineering Intern | College Station, TX | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6a7cc00583621355407abb30) |
 | ↳ | Transportation Intern - Bridge | Del City, OK | Internship | 2026-10-18 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6ad4c586ebd52f378af8e788) |
-| **HDR** | Structural EIT / Designer | United States-New Jersey-Pennington | Entry-level job | 2026-10-18 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ae8b6856af468ab00ad3f) |
-| ↳ | Structural EIT / Designer | Pennington, NJ | Entry-level job | 2026-10-18 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6a967d63b22f636c81412f18) |
+| **HDR** | Structural EIT / Designer | Pennington, NJ | Entry-level job | 2026-10-18 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6a967d63b22f636c81412f18) |
+| ↳ | Structural EIT / Designer | United States-New Jersey-Pennington | Entry-level job | 2026-10-18 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6a5ae8b6856af468ab00ad3f) |
 | ↳ | Structural Intern/Co-Op (Raleigh) | Raleigh, NC | Internship | 2026-10-18 ~4:59 AM | [Apply](https://jobright.ai/jobs/info/6ad4791f25289a0b3bf5d00d) |
 | **Kiewit** | Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027) | New Orleans, LA | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a9b38a12cdc5958f53eb7c5) |
 | ↳ | Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027) | Clackamas, OR | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6a9b56052cdc5958f53ec11d) |

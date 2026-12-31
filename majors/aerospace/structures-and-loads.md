@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-133 postings from the last 90 days, newest first. Updated 2026-12-30.
+132 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -138,4 +138,3 @@
 | **The Aerospace Corporation** | 2027 Flight Loads Structural Dynamics Graduate Intern | El Segundo, CA | Internship | 2026-10-02 ~11:49 PM | [Apply](https://jobright.ai/jobs/info/6ac03ba68ff3fb9b3bc7b6d9) |
 | **Swarm Aero** | Composite Engineering (M&P) Intern (Summer 2027) | Oxnard, CA | Internship | 2026-10-02 ~10:06 AM | [Apply](https://jobright.ai/jobs/info/6aa3bdb5959a10d7230d3a69) |
 | **AeroNex Systems** | Vehicle Structures and Mechanisms Engineer Intern | Detroit, MI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6abf6b3a064da25272e050fe) |
-| **Amentum** | Intern - Damage Tolerance Intern | Huntsville, AL | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abedca2064da25272e03632) |

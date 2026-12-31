@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-454 postings from the last 90 days, newest first. Updated 2026-12-30.
+445 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -451,12 +451,3 @@
 | **Pro Integrate** | Mechatronics Engineer - Remote | New York, NY | Entry-level job | 2026-10-02 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6ac013034ac55253f5d67686) |
 | **Rocket Lab** | Ground Systems Engineer I - Structures and Mechanisms | Wallops Island, VA | Entry-level job | 2026-10-02 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a3dc1c18bfad862bc99e6a5) |
 | **AeroNex Systems** | Vehicle Structures and Mechanisms Engineer Intern | Detroit, MI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6abf6b3a064da25272e050fe) |
-| **RoboForce** | Robotics Mechanical Engineering Intern (Fall/Winter 2026) | Milpitas, CA | Internship | 2026-10-01 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6abf07f44ac55253f5d64183) |
-| **Ricoh USA, Inc.** | Robotics Engineer Intern | Boulder, CO | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec90e372c01f6cd725cda) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |
-| ↳ | Mechatronic Apprentice I | Appling, GA | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a57e9078f51964c0404587a) |
-| ↳ | Mechatronic Apprentice I | Greenwood, Indiana | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6258b71e089c0cc884be32) |
-| ↳ | Mechatronic Apprentice I | Greenwood, IN | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a84f442e12474455273d399) |
-| ↳ | Mechatronic Apprentice I | Wilmington, OH | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ab5bbefb3db59402d0fecc0) |
-| ↳ | Mechatronic Apprentice I | Texas | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a925b38d18f75674827bc0f) |
-| **Ditch Witch** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb20f8ff3fb9b3bc78744) |

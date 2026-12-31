@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-43 postings from the last 90 days, newest first. Updated 2026-12-30.
+41 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -47,5 +47,3 @@
 | **AeroVironment** | Hypersonic RF Software Engineer Intern | Germantown, MD | Internship | 2026-10-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993) |
 | **Analytical Mechanics Associates** | Associate Wind Tunnel Model Design Engineer | Hampton, VA | Entry-level job | 2026-10-05 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac3f801064da25272e105f0) |
 | **Zipline** | Aerodynamics Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6a88b98f680f314a29d3d886) |
-| **Tesla** | Internship, Aerodynamics Engineering, New Programs Engineering (Winter/Spring 2027) | Hawthorne, CA | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee0f80e027c0f3b39b97d) |
-| **RTX** | Aerothermal Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef31c064da25272e03d3b) |

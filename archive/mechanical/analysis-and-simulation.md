@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-102 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+103 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
+| **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
+| **Boeing** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Structural Analysis, Design, & Systems Engineering | Wichita, KS | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa13333ef23570cae242f96) |
 | **Enstrom Helicopter Corporation** | STRUCTURAL ANALYST - JOB #1143 | Menominee, MI | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6a983873def18223c854e139) |
 | **Quest Global** | Engineer - Finite Element Analysis (FEA) | Windsor, CT | Entry-level job | 2026-09-29 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6abbcf92a9a644f965688251) |
 | **Bechtel Plant Machinery, Inc. (BPMI)** | Structural Analysis Engineer Intern (Summer 2027) | Monroeville, PA | Internship | 2026-09-29 | [Apply](https://jobright.ai/jobs/info/6abcc1f90e027c0f3b392969) |
@@ -107,4 +109,3 @@
 | **John Deere** | Structural Analysis Engineer Job Details / John Deere | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a33e9147f3fdd180d4c7d05) |
 | ↳ | Structural Analysis Engineer | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a2bfffbfc06447490547c12) |
 | **Inversion** | Simulation Engineer I, Arc Vehicle | Los Angeles, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2ca2717cd40a338fae7429) |
-| **F.tech R&D North America, Inc.** | CAE Engineer | Troy, OH | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a355bbbf6b55d12c791f78d) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-22 postings from the last 90 days, newest first. Updated 2026-12-30.
+21 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -27,4 +27,3 @@
 | **Mount Sinai Health System** | Associate Researcher - ISM, Orthopedics | New York, NY | Research | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ac59ed3064da25272e17b1a) |
 | **Life Fitness  / Hammer Strength** | Biomechanical Engineering Intern | Rosemont, IL | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acd7007e7a1d93332111a65) |
 | **Mount Sinai Morningside** | Associate Researcher - ISM, Orthopedics | New York, NY | Research | 2026-10-06 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6ac5a9a38ff3fb9b3bc8ae01) |
-| **Chenega Professional Services Strategic  Business Unit** | Biomechanical Engineer I | Fort Rucker, AL | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6a81cf6ce2030208f277bf7e) |

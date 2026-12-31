@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-112 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+110 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Keysight Technologies** | ASIC Digital / DSP Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec8e58ff3fb9b3bc75e89) |
+| ↳ | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 6:13 PM | [Apply](https://jobs.keysight.com/jobs/54744?icims=1) |
 | **American Electric Power** | Telecommunication Wireless & Infrastructure Engineering | Tulsa, OK | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ab44bd3ef911c35dffa47ce) |
 | **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa05a08dbc0e60e37e0d18e) |
@@ -114,7 +116,3 @@
 | **RTX** | 2026 Signal Processing Engineer I - Onsite | US-AZ-TUCSON-849 ~ 1151 E Hermans Rd ~ BLDG 849 (External Site) of America | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a4bf107c2d11a6a4667955a) |
 | **Mazzetti** | Information Communications Technology Systems Designer | San Francisco, CA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b45e34f64ba41dcb5bf91) |
 | **Boeing** | DSP Algorithms Engineer (Entry-Level) | El Segundo, California | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a47ccfb4f64ba41dcb57747) |
-| **Zachary Piper Solutions** | Telecommunications Field Engineer | Ashburn, VA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a509cc95165966a11619720) |
-| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
-| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
-| **Boeing** | Systems Engineer - Digital Signal Processing (Entry-Level) | USA - El Segundo, CA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46ad9cc2d11a6a466700e1) |

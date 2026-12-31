@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-329 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+327 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -11,6 +11,9 @@ The title of these roles does not name the field, so read the posting before you
 | **Siemens Healthineers** | Mechanical Engineering Co-op Fall 2026 | Walpole, MA | Internship | 2026-11-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6aff5ec2c1c02a9acd80b486) |
 | **Varian** | Mechanical Engineering Co-op Fall 2026 | United States | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff49f672b9be36852904f5) |
 | **GE HealthCare** | Engineering Co-op/Intern - Spring 2026 | Florence, SC | Internship | 2026-10-15 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ad174f6a4f99fef8194482d) |
+| **Dexcom** | Process Engineer 1 | San Diego, CA | Entry-level job | 2026-10-01 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abed854d9621c5b28391dca) |
+| **Mevion Medical Systems** | Junior Electrical Engineer (4308) | Littleton, MA | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac199e636cddf7396f236c) |
+| **Johnson & Johnson MedTech** | Asset Management Engineer Co-Op | Anasco, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf282a064da25272e0480c) |
 | **Boston Scientific** | Research and Development Engineering Co-op | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abb0c9f7220f52e62ae95f5) |
 | ↳ | Research and Development Engineering Co-op Job Details / Boston Scientific | Maple Grove, MN | Research | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abbb70da9a644f965687a64) |
 | ↳ | Mechanical Design Engineer I | Arden Hills, MN | Entry-level job | 2026-09-30 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a992a808a8b765bc55f1db5) |
@@ -328,12 +331,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Nova Biomedical** | Strip Manufacturing Engineer I | Billerica, MA | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a31b44035e80310003a8ce3) |
 | **Abbott** | Manufacturing Engineer I | Minnetonka, MN | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a558616377f983ce8a9aa4f) |
 | **Integra LifeSciences** | Manufacturing Process Engineer | Anasco, Puerto Rico of America | Entry-level job | 2026-07-06 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6a4c43604eb370649b27ccb2) |
-| **Boston Scientific** | Manufacturing Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a47e9bc5d7b097d2df38a67) |
-| ↳ | Manufacturing Engineer I | Maple Grove, MN | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a43bc15b156014e414b8abf) |
+| **Boston Scientific** | Manufacturing Engineer I | Maple Grove, MN | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a43bc15b156014e414b8abf) |
+| ↳ | Manufacturing Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a47e9bc5d7b097d2df38a67) |
 | **Abbott** | Manufacturing Engineer I | United States - Minnesota - Plymouth of America | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4d4094c643fd23fed3c441) |
 | **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
-| **Neuralink** | Mechanical Engineering Intern, Brain Interfaces | San Francisco, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f53bf80bf0430c7632a68) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | South San Francisco, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a125d9783d714428982da9a) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | Fremont, California | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a07042b4a0a6a7e7d82074f) |
-| ↳ | Electrical Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f5ce972b52f7225f3d3e5) |
-| **Boston Scientific** | Quality Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ea005d7b097d2df38a85) |

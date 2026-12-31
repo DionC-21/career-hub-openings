@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-175 postings from the last 90 days, newest first. Updated 2026-12-30.
+173 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -179,5 +179,3 @@
 | **Northrop Grumman** | Modeling and Simulation Engineer (1/2) | El Segundo, CA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4b9fa8ff3fb9b3bc86424) |
 | **SpaceX** | Loads & Dynamics Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-10-03 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a281d797061b51a3a5f34c5) |
 | **The Aerospace Corporation** | 2027 Flight Loads Structural Dynamics Graduate Intern | El Segundo, CA | Internship | 2026-10-02 ~11:49 PM | [Apply](https://jobright.ai/jobs/info/6ac03ba68ff3fb9b3bc7b6d9) |
-| **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
-| **Boeing** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Structural Analysis, Design, & Systems Engineering | Wichita, KS | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa13333ef23570cae242f96) |

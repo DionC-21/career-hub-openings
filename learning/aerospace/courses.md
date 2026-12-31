@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Aerospace engineering certificates](README.md)
 
-110 courses collected on 2026-12-30. The links come from public lists and were not opened one by one, so a few may be dead.
+110 courses collected on 2026-12-31. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Aerodynamics
 

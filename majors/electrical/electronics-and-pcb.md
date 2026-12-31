@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-762 postings from the last 90 days, newest first. Updated 2026-12-30.
+754 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -104,7 +104,6 @@
 | **SmartMove Solutions** | Hardware Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-22 ~7:17 PM | [Apply](https://jobright.ai/jobs/info/6b2aed29fa9450e2fd07d332) |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Sensor Performance Engineer | Mountain View, CA | Internship | 2026-12-22 ~3:59 PM | [Apply](https://jobright.ai/jobs/info/6ae0d050de23f466ec8b8bdd) |
 | **General Atomics Aeronautical Systems** | Systems Integration &amp; Test Support Specialist – Avionics SIL | Poway, CA | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9ba0f76006e96e0c040) |
-| **Eaton** | Electronics Hardware Engineer Intern - Research & Development Engineering | Moon Twp, PA | Research | 2026-12-22 2:11 PM | [Apply](https://eaton.eightfold.ai/careers/job/687240985494) |
 | **Yazaki North America** | Intern, Electric Engineer, Electronic Hardware Job Details / Yazaki International Corporation | Canton, MI | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b0de085c5b0bc482623f841) |
 | **Stratolaunch** | Avionics Design Engineer | Mojave, CA | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a529db58a74e077472f5517) |
 | **Westinghouse Electric Company** | I&C Hardware Engineer - New Grad | New Stanton, PA | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2c44d7c59bb841665fcbf4) |
@@ -517,7 +516,6 @@
 | **SpaceX** | Avionics Test Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-11-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a604b7c2a30b856378738c1) |
 | **Honeywell** | Electronics Engineer Intern | Poole, UK | Internship | 2026-11-05 10:41 AM | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159036) |
 | **Geosyntec Consultants** | PCB Design Engineer | Albuquerque, NM | Entry-level job | 2026-11-05 2:20 AM | [Apply](https://careers.geosyntec.com/jobs/4712?icims=1&lang=en-us) |
-| **Ultra Intelligence and Communications** | Graduate Hardware Engineer | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-Hardware-Engineer_REQ-12491-1) |
 | **Northrop Grumman** | 2027 Associate H/W Electronics Engineer – Sykesville MD | Sykesville, MD | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aeabd6d1ba298c777774abb) |
 | **KUKA** | Controls Hardware Intern | Clinton Township, MI | Internship | 2026-11-04 ~5:48 PM | [Apply](https://jobright.ai/jobs/info/6aeb988f765815f7d7461f6a) |
 | **Syncere** | Robotics Hardware Engineer Internship | Palo Alto, CA | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb88d1f40efa43f4a1861d) |
@@ -762,9 +760,3 @@
 | ↳ | Electronics Engineer Asc - Early Career | Englewood, CO | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6abf2202064da25272e04760) |
 | **RTX** | Digital Hardware Design Engineer (2027 New College Graduate) | El Segundo, CA | Entry-level job | 2026-10-02 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa3843f5c11cce360364740) |
 | **Current Lighting** | Hardware Engineer | Round Rock, TX | Entry-level job | 2026-10-02 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a96ed2af5337b2cf731eb61) |
-| **Mission Technologies, a division of HII** | Hardware Engineer 1 - 23830 (FS Poly Required) Job Details / HII's Mission Technologies division | Fort Meade, MD | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a94d1fe360363009919a41a) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |
-| **Capgemini** | Hardware Engineer | Milano, Texas | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6abe4752064da25272e0027e) |
-| **Varda Space** | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
-| **Northrop Grumman** | 2027 Hardware Electronics Engineer Intern – Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca2225c3c457517cc41ae) |
-| ↳ | 2027 Associate Hardware Electronics Engineer - Rolling Meadows IL | Rolling Meadows, IL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca21ba50cad631fd81b60) |

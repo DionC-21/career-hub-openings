@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-573 postings from the last 90 days, newest first. Updated 2026-12-30.
+569 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -575,7 +575,3 @@
 | **Terracon** | Geotechnical Field Engineer Spring 2027 | Plymouth, MN | Entry-level job | 2026-10-04 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6abff1760e027c0f3b39ee07) |
 | **WSP in the U.S.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6aa4e45ba77a53f5a156e82e) |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | San Francisco, CA | Entry-level job | 2026-10-03 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc2d2f936e4a53dadaff) |
-| **WSP** | Early Career Geotechnical Engineer | Las Cruces, NM | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abef5b08ff3fb9b3bc76ceb) |
-| **ECS Group of Companies** | Geotechnical Internship (Level 2) | Carrollton, TX | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6a99c1a9ad752e2ad5501b29) |
-| **Maine Department of Transportation** | Assistant Transportation Engineer - Geotechnical | Augusta, ME | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac00de38ff3fb9b3bc7a63c) |
-| **ECS Group of Companies** | Geotechnical Internship (Level 2) | West Chester, OH | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a74d6bbb17cba5690357cc9) |

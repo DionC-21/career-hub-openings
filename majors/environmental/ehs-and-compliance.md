@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,017 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,011 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -46,6 +46,8 @@
 | ↳ | EHS Specialist, ORD4 WHS | Monee, IL | Entry-level job | 2026-12-30 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b3289cf241a73c892d49c1d) |
 | ↳ | EHS Specialist | Lexington, KY | Entry-level job | 2026-12-30 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b32fa302b2cc6cccfe7f204) |
 | **The Toro Company** | EHS Intern - BOSS Snowplow | Iron Mountain, MI | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6aa3d3003a768473c9369a4f) |
+| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
+| **DSV - Global Transport and Logistics** | Coordinator, HSE- LBJ FWY | Lancaster | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35a6cd4aff1da020ca613b) |
 | **JLL** | Environmental Health and Safety Specialist | Thousand Oaks, CA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b299bea14df4cb6e63d2999) |
 | **Forensic Analytical Consulting Services, Inc.** | Environmental Health Specialist | Modesto, CA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b04de4813646880439e606f) |
 | **Microbiologics** | Environmental Health and Safety (EHS)/Evironmental Social and Governance (ESG) Intern | Saint Cloud, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b343b977705faf5cbe8dac3) |
@@ -70,8 +72,6 @@
 | ↳ | Environmental Specialist | Ashland, VA | Entry-level job | 2026-12-29 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b2bd0098933287d373358ea) |
 | **Progress Rail, A Caterpillar Company** | Environmental, Health &amp; Safety (EHS) Intern | Mayfield, KY | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aee030bcaf8e660b87d971e) |
 | **Veolia / North America** | Environmental Specialist I - Special Services | Flanders, NJ | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b17401137079c74d5585c49) |
-| **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
-| **DSV - Global Transport and Logistics** | Coordinator, HSE- LBJ FWY | Lancaster | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35a6cd4aff1da020ca613b) |
 | **Amazon** | EHS Specialist | Rancho Cordova, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3483cc29124bfbce9be3b7) |
 | **Silver King Beverage Co** | Document Control / Environmental Health & Safety (EHS) Intern | Salt Lake City, UT | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32d4a02b2cc6cccfe7e7c1) |
 | **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |
@@ -1017,9 +1017,3 @@
 | ↳ | EHS Specialist | East Norriton Township, PA | Entry-level job | 2026-10-02 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6a763bd067a1ad0bc53c95e7) |
 | ↳ | EHS Specialist | New Castle, DE | Entry-level job | 2026-10-02 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6aa016bca2266b538d22e1e5) |
 | ↳ | EHS Specialist | New Albany, OH | Entry-level job | 2026-10-02 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6abac9ae7220f52e62ae833b) |
-| **Koch** | Phillips Medisize Environmental Health & Safety Intern Summer 2027 | Menomonie, WI | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6a9603e0c8763a3a87ffde08) |
-| **Amazon** | EHS Specialist, RDU9 Safety | Mebane, NC | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6aa1d989500b01124c77f56c) |
-| **Veolia** | Environmental Specialist - On Call Emergency Response (Inc. Nights & Wkds) | Flanders, NJ | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebc07064da25272e024f7) |
-| **Savannah River Mission Completion** | Associate Industrial Hygienist or Industrial Hygienist | Aiken, SC | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe83b58ff3fb9b3bc742b0) |
-| **Amazon** | EHS Specialist | Levittown, PA | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a87969625fc4e7ae3daddc0) |
-| **North Carolina Department of Agriculture and Consumer Services** | Environmental Health Specialist 1, 2 or 3 | Hartwell, GA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab2f42a1508734c1530cd2e) |

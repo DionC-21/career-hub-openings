@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-184 postings from the last 90 days, newest first. Updated 2026-12-30.
+182 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -188,5 +188,3 @@
 | **Northrop Grumman** | Engineer Aeronautical - System Test | Melbourne, FL | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe5acad9621c5b2838eea9) |
 | **AIRSPACE** | Operations Specialist I, Aerospace & Defense (US) | Reno, NV | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac546280e027c0f3b3ade8d) |
 | ↳ | Operations Specialist I, Aerospace & Defense (US) | Minneapolis, MN | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac545ec372c01f6cd738a03) |
-| **Re:Build Manufacturing** | Aerospace Engineer - Level 1 | Englewood, CO | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe8158d9621c5b2838fbc2) |
-| **Aerodyne Industries LLC** | Aerospace Systems Engineer (R0171391) (A) | Huntsville, AL | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6ab5608db3db59402d0fc56d) |

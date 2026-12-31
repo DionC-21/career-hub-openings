@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-16 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+15 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -21,4 +21,3 @@
 | **Memorial Sloan Kettering Cancer Center** | Biomedical Engineer I, Biomed/Clinical Engineering | New York, NY of America | Entry-level job | 2026-07-15 ~8:23 AM | [Apply](https://jobright.ai/jobs/info/6a5715d021f64463ad357dd8) |
 | ↳ | Biomedical Engineer I, Biomed/Clinical Engineering | New York, NY | Entry-level job | 2026-07-15 ~8:23 AM | [Apply](https://jobright.ai/jobs/info/6a5715d021f64463ad357dd8) |
 | **AdventHealth** | Clinical Engineer | Calhoun, GA | Entry-level job | 2026-07-07 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a4d20bbc643fd23fed3bc42) |
-| ↳ | Clinical Engineer | Calhoun, GA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a483df34f64ba41dcb58b99) |

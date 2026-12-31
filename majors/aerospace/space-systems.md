@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-310 postings from the last 90 days, newest first. Updated 2026-12-30.
+308 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35c16023c9935090aee217) |
 | **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Littleton, CO | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b355640dc2f7ffbf87d4e58) |
@@ -313,6 +314,3 @@
 | **SpaceX** | Mission Integration Engineer, C3 - Top Secret Clearance | Hawthorne, CA | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a3d895d122f340d29cf1123) |
 | **Amazon** | Satellite Test Engineer, Amazon Leo | Redmond, WA | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6abff38d064da25272e06e33) |
 | **Rocket Lab** | Ground Systems Engineer I - Structures and Mechanisms | Wallops Island, VA | Entry-level job | 2026-10-02 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a3dc1c18bfad862bc99e6a5) |
-| **Blue Canyon Technologies** | Mission Operations Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee2900e027c0f3b39baf6) |
-| **AstroForge** | R&D Engineering Resident — Mining & Payloads | Seal Beach, CA | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a976958f5337b2cf7321dc0) |
-| **GITAI** | Mechanical Engineering Intern / Co-op, Satellite Bus | Los Angeles, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aacaa263dbb1f8967ceb444) |

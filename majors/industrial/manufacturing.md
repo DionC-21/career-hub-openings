@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vortexion Labs** | Manufacturing Engineering Intern | Broomfield, CO | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b88a4c09c305ccd9420d) |
+| **Crane Company** | Manufacturing Engineering Co-op | Spartanburg, SC | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Chobani** | Intern: Process Engineering | Twin Falls, ID | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a65f4aff1da020ca612c) |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
 | ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
@@ -61,6 +63,7 @@
 | ↳ | Summer 2027 Internship - Manufacturing Automation & Controls Intern | Sunnyvale, TX | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6af9ae57a68705504beba39d) |
 | **Johnson Controls** | Manufacturing Engineer | San Antonio, Texas | Entry-level job | 2026-12-30 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6af88e014ddfc50167b986dc) |
 | ↳ | Manufacturing Engineer | York, Pennsylvania | Entry-level job | 2026-12-30 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6afb7904be8589f0b74be3db) |
+| **AAF International (American Air Filter)** | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6a96de8d246d697dcee01a84) |
 | **Lilac** | Process Engineer Intern – Separation Technologies, Summer 2027 | Berkeley, CA | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b347b05cf95b79b8de669db) |
 | **Wacker Chemical Corporation USA** | Plant Engineering Intern | Eddyville, IA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b34506e8a2fac6e2201def1) |
 | **CSL** | Production Engineering Intern | Kankakee, IL | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b3422077705faf5cbe8d28f) |
@@ -135,7 +138,6 @@
 | **IFAB Engineering Partners Ltd.** | Entry Level Process Engineer (Start Summer 2027) | Duluth, GA | Internship | 2026-12-28 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b32c1d5a1c613142a3bbd54) |
 | **Johnson & Johnson MedTech** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, GA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32a32c76ff64cd1eb51097) |
 | **Blue Ventis** | Advanced Manufacturing Engineering Intern | Decatur, AL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b3294d1a1c613142a3bad45) |
-| **AAF International (American Air Filter)** | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6a96de8d246d697dcee01a84) |
 | **Lockheed Martin** | Manufacturing Engineer - E2 | Archbald, PA | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a99dc68551435518ebf1b2f) |
 | **Hubbell Incorporated** | 2027 Summer Intern: Operations - Manufacturing | Corona, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aedfb68bd2f33eea72d5993) |
 | **Graco** | Manufacturing Engineering Intern | Dayton, Minnesota | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6aa17abadbc0e60e37e11757) |
@@ -1504,5 +1506,3 @@
 | ↳ | Junior Manufacturing Engineer - NV | North Las Vegas, NV | Entry-level job | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ad24be0f04335fc70ed468b) |
 | ↳ | Manufacturing Engineer | North Las Vegas, NV | Entry-level job | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aea6bb0913589212b1f6c42) |
 | **Philips** | Co-op – Mechanical/Process Engineer – Reedsville, PA – 2027 | Reedsville, Pennsylvania | Internship | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aea462c897466e69e31d6e9) |
-| **Garney** | Project Engineer- Plant Operations Job Details / Garney Construction | Edwards, CO | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6af9024748f3528e5a72e936) |
-| **Reyco Granning Suspensions** | Manufacturing Engineering Co-op Spring | North Canton, OH | Internship | 2026-11-24 ~8:54 PM | [Apply](https://jobright.ai/jobs/info/6b061a103e56157448ed37e8) |

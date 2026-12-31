@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Crane Company** | Design Engineer Co-op | Spartanburg, SC | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab654de026ba79fc5e4) |
 | **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
 | ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |
 | **Windsor Engineers** | Process Mechanical Designer | Portland, OR | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35912a4c09c305ccd93b35) |
@@ -1505,4 +1506,3 @@
 | **Electric Machinery Company - WEG Group** | Design Drafter | Minneapolis, MN | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a6b625fca1f9338465fa035) |
 | **Leidos** | Electrical Hardware Design Engineering Intern | Huntsville, AL | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad62d80950ef68d51836da6) |
 | **Irwin** | Design Engineer Intern (Summer 2027) | Grand Rapids, MI | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad630ad67bec1d0d9c6bf3d) |
-| **Vestacy** | Jr. Packaging Engineer | New York City metropolitan area | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad633f53dc655658d8e332e) |

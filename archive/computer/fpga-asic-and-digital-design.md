@@ -2,11 +2,16 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-418 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+421 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **pSemi, A Murata Company** | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2026 | Austin, TX | Internship | 2026-10-14 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6acfaba52cc4e9d17e909b83) |
+| **Keysight Technologies** | ASIC Digital / DSP Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec8e58ff3fb9b3bc75e89) |
+| ↳ | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 6:13 PM | [Apply](https://jobs.keysight.com/jobs/54744?icims=1) |
+| **Google** | Silicon Engineering Intern, BS/MS, Summer 2027 | Sunnyvale, CA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6aa7f63fa77a53f5a15768c8) |
+| **Booz Allen Hamilton** | University - Summer 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe7d1b372c01f6cd723d05) |
+| **Keysight Technologies** | Radio Frequency IC Designer Intern | Santa Rosa, CA | Internship | 2026-10-01 2:10 AM | [Apply](https://jobs.keysight.com/jobs/54210?icims=1) |
 | **BAE Systems** | FAST Lab – Entry Level FPGA Engineer (Fall 2026 hire) | Merrimack, NH | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aad3d983dbb1f8967cec6fb) |
 | **Intel** | AI SOC Power Delivery Pathfinding PhD Intern | Hillsboro, OR | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd51ef4ac55253f5d5cc54) |
 | **Rivian** | Engineering Intern/Co-op - Design Verification - Neural Engine | Palo Alto, CA | Internship | 2026-09-30 6:15 PM | [Apply](https://careers.rivian.com/jobs/33833?icims=1) |
@@ -139,8 +144,8 @@
 | **Hewlett Packard Enterprise** | ASIC Firmware and Diagnostic Intern | Chippewa Falls, WI | Internship | 2026-09-07 | [Apply](https://jobright.ai/jobs/info/6a9a1cffad752e2ad5503ccd) |
 | **NVIDIA** | SoC ASIC Verification Engineer – New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-09-06 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/69c2f3c394007a2195df0f11) |
 | ↳ | SoC ASIC Verification Engineer – New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-09-06 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6a58d258c8e3a473cb8a31c2) |
-| ↳ | ASIC Clocks Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-09-06 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/698eb55578b4502f12a5948b) |
 | ↳ | ASIC Clocks Verification Engineer - New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-09-06 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a5ce708686b4755d1e1caeb) |
+| ↳ | ASIC Clocks Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-09-06 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/698eb55578b4502f12a5948b) |
 | **Fab2** | Rust Software Engineer Intern - Chip Design Tools - Multiple Teams | SF; Austin, TX | Internship | 2026-09-05 6:34 PM | [Apply](https://jobs.ashbyhq.com/fab2/2b0ab443-c7d8-4547-9766-111747f0b361/application?embed=true) |
 | ↳ | Rust Software Engineering Intern (Chip Design Tools) - Winter | Austin, TX | Internship | 2026-09-05 ~6:15 PM | [Apply](https://jobright.ai/jobs/info/6a90d59fa1988648667634e2) |
 | **SpaceX** | RTL Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-09-05 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/69b9bca356973837413f4a59) |
@@ -235,8 +240,8 @@
 | ↳ | ASIC Hardware Design Engineer - New College Grad 2026 | US, TX, Austin of America | Entry-level job | 2026-08-15 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6a56562be9b77f668bd62abf) |
 | **National Security Agency** | Hardware Engineer (High Performance Computing Digital Design Engineering) - Entry Level (Maryland) | Fort Meade, MD | Entry-level job | 2026-08-15 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6a799220a26ccc369f83a216) |
 | **NVIDIA AI** | ASIC Physical Design Engineer, Netlisting - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a81582ce2030208f2779c44) |
-| **NVIDIA** | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Austin, TX | Research | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69d55d04cfdc6132f94618e8) |
-| ↳ | ASIC Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a298a64495d985b99423fba) |
+| **NVIDIA** | ASIC Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a298a64495d985b99423fba) |
+| ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Austin, TX | Research | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/69d55d04cfdc6132f94618e8) |
 | ↳ | AI Chip Design Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-08-14 ~9:45 PM | [Apply](https://jobright.ai/jobs/info/69d55cc9e63cea7a8b6608b9) |
 | ↳ | ASIC Design Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-08-14 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/69ea51124b0fa35a707735ee) |
 | ↳ | AI Chip Design Engineer - New College Grad 2026 | US, CA, Santa Clara of America | Entry-level job | 2026-08-14 ~2:41 PM | [Apply](https://jobright.ai/jobs/info/6a58bff3686b4755d1e0c262) |
@@ -422,5 +427,3 @@
 | ↳ | Physical Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac7) |
 | ↳ | Physical Design Engineer | Santa Clara, California | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a06f2e924dcb03739f1a791) |
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |
-| ↳ | Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 | Santa Clara, CA | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d56412891d7b11cfd018d4) |
-| ↳ | Formal Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6999c09c81476f6176b283db) |

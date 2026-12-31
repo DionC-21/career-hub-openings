@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-184 postings from the last 90 days, newest first. Updated 2026-12-30.
+183 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -189,4 +189,3 @@
 | **Robynex Automation** | Propulsion Engineer Intern | California | Internship | 2026-10-03 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6ac11d55372c01f6cd72cff1) |
 | **GigFinder.ai** | Systems & Propulsion Engineer | Indiana | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac1e061372c01f6cd72df4a) |
 | **StructaLink Group** | Propulsion Engineer Intern | Los Angeles, CA | Internship | 2026-10-02 ~3:05 PM | [Apply](https://jobright.ai/jobs/info/6abfde7f0e027c0f3b39e552) |
-| **RoboNexis** | Propulsion Engineer Intern | California | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe774c4ac55253f5d60ae3) |

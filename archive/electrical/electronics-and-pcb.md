@@ -2,13 +2,19 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-366 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+368 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Cadence** | Product Engineering Internship, Electronics Hardware Design (Fall 2026) | Burlington, MA | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a8d4a87a5639a4810325876) |
 | **WD** | Fall 2026 PhD Intern - Hardware Development Engineering | Fremont, CA | Internship | 2026-11-26 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6a5946003ac7627fe9ffe819) |
 | **Georgia Tech Research Institute** | Electronic Warfare and Avionics Graduate Intern – Fall 2026 - Warner Robins, GA - ELSYS | Warner Robins, GA | Internship | 2026-11-11 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6af49e023a9a26aee709efa2) |
+| **Mission Technologies, a division of HII** | Hardware Engineer 1 - 23830 (FS Poly Required) Job Details / HII's Mission Technologies division | Fort Meade, MD | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a94d1fe360363009919a41a) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |
+| **Capgemini** | Hardware Engineer | Milano, Texas | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6abe4752064da25272e0027e) |
+| **Varda Space** | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
+| **Northrop Grumman** | 2027 Hardware Electronics Engineer Intern – Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca2225c3c457517cc41ae) |
+| ↳ | 2027 Associate Hardware Electronics Engineer - Rolling Meadows IL | Rolling Meadows, IL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca21ba50cad631fd81b60) |
 | **Muon Space** | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abc5ca0fbb3359bcc7d1805) |
 | **Amazon** | Cloud Hardware Development Engineer 1 – Early Career | Austin, TX; Cupertino, CA | Entry-level job | 2026-09-30 9:09 PM | [Apply](https://amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027) |
 | **Lindsay Corporation** | Hardware Engineering Intern | Omaha, Nebraska | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd795d372c01f6cd720af9) |
@@ -302,8 +308,8 @@
 | **SpaceX** | PCB Reliability Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-07-21 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6a3d5128d261407de97ffb60) |
 | **Lockheed Martin** | Electronics Engineer I, Electrical Ground Support Equipment | Sunnyvale, CA | Entry-level job | 2026-07-21 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6a4bf7204f64ba41dcb5df14) |
 | **BAE Systems** | Engineer 1 - Space Vehicle Avionics | Boulder, CO | Entry-level job | 2026-07-21 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6a5f529e33ef5c58b4ffd5e1) |
-| **SpaceX** | Hardware Development Engineer, PCBA Manufacturing (Starlink) | Redmond, WA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6944b12aa7227b3ece665cae) |
-| ↳ | Supplier Industrialization Engineer, PCB/PCBA (Starshield) | Hawthorne, CA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a526c978ef95364ead8e462) |
+| **SpaceX** | Supplier Industrialization Engineer, PCB/PCBA (Starshield) | Hawthorne, CA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a526c978ef95364ead8e462) |
+| ↳ | Hardware Development Engineer, PCBA Manufacturing (Starlink) | Redmond, WA | Entry-level job | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6944b12aa7227b3ece665cae) |
 | **Lockheed Martin** | Circuit Card Design Engineer - Grand Prairie, TX | Grand Prairie, TX | Entry-level job | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a55cf792ce8bf79a13a131c) |
 | **Amazon** | Robotics - Hardware Development Engineer Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a52f78c8ef95364ead90830) |
 | ↳ | Robotics - Hardware Development Engineer Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, Wisconsin, USA | Internship | 2026-07-20 | [Apply](https://jobright.ai/jobs/info/6a29705c2cde2824469bc166) |
@@ -368,7 +374,3 @@
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |
 | **Bio-Techne** | Hardware Engineer Intern | San Jose, CA | Internship | 2026-07-04 6:24 AM | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533) |
-| **Gulfstream Aerospace** | RS Avionics Installer I Job Details / Gulfstream Aerospace Corporation | St. Louis, MO, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4891d34f64ba41dcb592a5) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Seattle, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2905fe883c0d3be6545636) |
-| ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westborough, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f4ebf83d714428981e7f9) |
-| ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f239928d8d624381a9fb8c) |

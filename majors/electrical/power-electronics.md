@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-110 postings from the last 90 days, newest first. Updated 2026-12-30.
+108 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -114,5 +114,3 @@
 | **Amperesand** | Power Electronics Design Intern | San Francisco, CA | Internship | 2026-10-05 ~1:06 PM | [Apply](https://jobright.ai/jobs/info/6abc3329b23c6fb2b81a5d00) |
 | **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Spring 2027 | Findlay, PA | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6ac10d3d372c01f6cd72cf0a) |
 | **Amperesand** | Power Electronics Control Intern | Reno, NV | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aaf501b0ebc8fb2313ed9fa) |
-| **Apex** | Early Power Electronics Engineer | Los Angeles | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed3c64ac55253f5d63152) |
-| **GE Vernova** | GE Vernova Gas Power Supply Chain Sourcing Intern - Summer 2027 | Atlanta, GA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9bcc0e027c0f3b399c7c) |

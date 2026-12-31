@@ -2,11 +2,21 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-439 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+447 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Intern (Global Engineering CDN) - 2026 Fall (BS/MS) | San Jose, CA | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6b1fc7edb85f755e2216c036) |
+| **TikTok** | Data Engineer, PDPO - Offense & Defense | San Jose, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a7608cf4817aa43070464d8) |
+| **Booz Allen Hamilton** | Data Engineer | Norfolk, VA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abedf3d064da25272e03746) |
+| **Navatech** | Jr Data Engineer | Austin, TX | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6abe9caa8ff3fb9b3bc74b75) |
+| **UniFirst Corporation** | Junior Azure Data Engineer - UniFirst | Wilmington, MA | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe8762372c01f6cd72429d) |
+| **M Science** | Data Engineer Intern | New York City, New York | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe7046d9621c5b2838f337) |
+| **PrizePicks** | Data Engineering Internship - Spring 2027 | Atlanta, GA | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6abe5a8e8ff3fb9b3bc734d7) |
+| **American Equity** | IT Intern, Data Engineer | Des Moines, IA | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa1b0543272060a8e3f18a6) |
+| **OpenAI** | Data Engineer, Hardware & Consumer Devices | San Francisco; United States | Entry-level job | 2026-10-01 10:49 AM | [Apply](https://jobs.ashbyhq.com/openai/c25fd30e-056e-4a26-af80-7ea1074fc56e) |
+| **Sentinel Technologies** | Junior Data Engineer | Wakefield, Massachusetts | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac09bc3064da25272e09859) |
+| **Peraton** | Junior Data Engineer / Active Secret | Beltsville, MD | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aac04103e3ce93970c7b245) |
 | **Dow** | Data Engineer / Data Platform Engineer Internship Spring 2027 Semester at the Dow Delivery Center at UIUC (Champaign, IL) | Champaign, IL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abd56c00e027c0f3b395192) |
 | **NISC** | Intern - Data Engineer | Lake Saint Louis, MO | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601edef18223c854f179) |
 | ↳ | Intern - Data Engineer | Cedar Rapids, IA | Internship | 2026-09-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a98601add171c7285791e6f) |
@@ -443,5 +453,3 @@
 | **Power3 Solutions** | Database Engineer L0 | Annapolis Junction, MD | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b4d325d7b097d2df3d0f2) |
 | **Tata Consultancy Services** | Junior Data Engineer | Plano, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a414b51d528ac2915f97465) |
 | **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |
-| **Travelers** | Engineering Development Program (EDP) - Data Engineering | CT - Hartford of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4734fe0dd56c76cc2fc44b) |
-| **Technology Resource Experts, LLC** | Database Engineer - L0 | Annapolis Junction, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4b4b394f64ba41dcb5c0a8) |

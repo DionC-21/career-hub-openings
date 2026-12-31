@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-140 postings from the last 90 days, newest first. Updated 2026-12-30.
+132 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -138,11 +138,3 @@
 | **Amazon** | Mechatronic Apprentice I, RME | Coppell, TX | Internship | 2026-10-03 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aa49cdac1928370a285eaf4) |
 | **Stridar** | Robotics Hardware Engineer | Denver, CO | Entry-level job | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6a5cc376856af468ab00fae6) |
 | **Pro Integrate** | Mechatronics Engineer - Remote | New York, NY | Entry-level job | 2026-10-02 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6ac013034ac55253f5d67686) |
-| **Amazon** | Mechatronic Apprentice I | Appling, GA | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a57e9078f51964c0404587a) |
-| ↳ | Mechatronic Apprentice I | Greenwood, Indiana | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a6258b71e089c0cc884be32) |
-| ↳ | Mechatronic Apprentice I | Greenwood, IN | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a84f442e12474455273d399) |
-| ↳ | Mechatronic Apprentice I | Wilmington, OH | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ab5bbefb3db59402d0fecc0) |
-| ↳ | Mechatronic Apprentice I | Texas | Internship | 2026-10-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a925b38d18f75674827bc0f) |
-| ↳ | Robotics Systems Engineer I, Robotics Delivery and Packaging Innovation (RDPI) - Tech Deployment | Austin, Texas, USA | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/69ffccc274b5407dd46765c2) |
-| **TikTok** | Research Scientist Intern (Compute Platform - Database Acceleration) - 2026 Start (PhD) | San Jose, CA | Research | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a2f9f0c093df201d07ae2d3) |
-| **Ditch Witch** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb20f8ff3fb9b3bc78744) |

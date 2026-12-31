@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-193 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+194 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Lawrence Livermore National Laboratory** | Materials Science Division Graduate Intern - Fall 2026 | Livermore, CA | Internship | 2026-10-31 ~4:24 PM | [Apply](https://jobright.ai/jobs/info/6ae63ae1eab1f967309832dd) |
-| ↳ | Materials Science Division Undergraduate Intern - Winter/Spring 2027 | Livermore, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbc77d9621c5b2838d8d3) |
+| **Wagstaff, Inc.** | Metallurgical Engineer 1 TS | Spokane, WA, US | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a123bb49fdbf21f36cb5aad) |
+| **Lawrence Livermore National Laboratory** | Materials Science Division Undergraduate Intern - Winter/Spring 2027 | Livermore, CA | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbc77d9621c5b2838d8d3) |
 | **RHI Magnesita** | Materials Science & Engineering Intern - Summer 2027 | York, PA | Internship | 2026-09-30 ~6:57 PM | [Apply](https://jobright.ai/jobs/info/6abd79dfd9621c5b2838c728) |
 | **Coeur Mining, Inc.** | Co-Op Student - Metallurgy | Juneau, AK | Internship | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abd2b64064da25272dfbbcc) |
 | **State of South Dakota** | Intern - Materials and Surfacing Engineering (Summer) | Pierre, SD | Internship | 2026-09-29 ~11:45 PM | [Apply](https://jobright.ai/jobs/info/6abc26e63217d1d13329d867) |

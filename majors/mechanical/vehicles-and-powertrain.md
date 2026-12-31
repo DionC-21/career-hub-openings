@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-145 postings from the last 90 days, newest first. Updated 2026-12-30.
+144 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -150,4 +150,3 @@
 | ↳ | Mechanical Engineering Intern - Powertrain | Torrance, CA | Internship | 2026-10-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ac3d80e064da25272e0fb8a) |
 | **AeroNex Systems** | Vehicle Integration & Test Engineer Intern | United States | Internship | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac46aad0e027c0f3b3aaab9) |
 | **Northrop Grumman** | 2027 Vehicle Engineer Intern | Iuka, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe9b378ff3fb9b3bc74b06) |
-| **RTX** | Engine Design & Systems Integration Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef3174ac55253f5d63ab2) |

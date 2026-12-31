@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-185 postings from the last 90 days, newest first. Updated 2026-12-30.
+183 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -189,5 +189,3 @@
 | **Boeing** | Entry Level Systems Engineer-Digital Signal Processing | El Segundo, CA | Entry-level job | 2026-10-06 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6abf15118ff3fb9b3bc77506) |
 | **Hawaiian Electric** | Summer Intern - Telecommunications Engineering - Oahu | Honolulu, HI | Internship | 2026-10-05 ~11:21 PM | [Apply](https://jobright.ai/jobs/info/6ac411104ac55253f5d70bf3) |
 | **California Correctional Health Care Services** | ASSOCIATE TELECOMMUNICATIONS ENGINEER | Sacramento County | Entry-level job | 2026-10-05 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac42814372c01f6cd7344b8) |
-| **Keysight Technologies** | ASIC Digital / DSP Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec8e58ff3fb9b3bc75e89) |
-| ↳ | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Entry-level job | 2026-10-01 6:13 PM | [Apply](https://jobs.keysight.com/jobs/54744?icims=1) |

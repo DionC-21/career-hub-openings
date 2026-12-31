@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Mechanical engineering certificates](README.md)
 
-124 courses collected on 2026-12-30. The links come from public lists and were not opened one by one, so a few may be dead.
+124 courses collected on 2026-12-31. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Calculus and Linear Algebra
 

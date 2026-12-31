@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-365 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+366 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **EMCOR Group, Inc.** | HVAC Controls Design Drafter | New York, NY | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a99d3218a8b765bc55f5b74) |
+| **Quest Defense** | Thermal Analysis Engineer | Cincinnati, OH | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6aac71fe3dbb1f8967ceab7d) |
+| **Chick-fil-A Western Center Blvd** | Intern - Mechanical/HVAC Engineering | Johnstown, PA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abecf13d9621c5b28391b29) |
+| **Bernhard** | HVAC Controls Analyst I | United States | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac1e453d96632d741a94e5) |
+| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe8b778ff3fb9b3bc745e4) |
+| **Aeravox Dynamics** | Thermal Engineer Intern | El Segundo, CA | Internship | 2026-10-01 ~4:52 AM | [Apply](https://jobright.ai/jobs/info/6abe0a9b064da25272dffaec) |
 | **GE Vernova** | Value Engineering Combustion - Intern | Greenville, South Carolina | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6aa01d81ea127c3794695003) |
 | **AeroNex Systems** | Launch Fluids & Operations Engineer Intern | Los Angeles, CA | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcbd1d8ff3fb9b3bc6d85a) |
 | **Jarbo Collection** | Project Engineer - HVAC and Plumbing Construction, Kansas City | Kansas City, MO | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf7a1d9621c5b2838e17f) |
@@ -366,8 +372,3 @@
 | **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
 | **SpaceX** | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
-| **Mitsubishi Electric Trane US** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4299f5a5e15b10683797cd) |
-| **MAHLE** | Production Assembly Internship (HVAC Area) | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e668971cd25b06f92e32) |
-| **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
-| **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |
-| **American Residential Services** | Part/time Dispatcher Weekends HVAC Industry - Provo, UT | Provo, UT, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a487d34c2d11a6a4667498b) |

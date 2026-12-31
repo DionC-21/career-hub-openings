@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,194 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,179 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-30 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
 | **Haag, a Salas O'Brien Company** | Electrical Power and Transmission Engineer Co-op / Intern – (Hybrid) | Dublin, OH | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6afb7795c2bd7db01b881db4) |
@@ -49,7 +50,6 @@
 | **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Houston, TX | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b33861d29124bfbce9ba4ed) |
 | **California ISO** | Transmission Assets Engineer (Local Hybrid) | Folsom, CA | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b176dac752291562189df70) |
 | **Stantec** | Power Delivery Engineering Intern | Salt Lake City, UT | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32a960a1c613142a3bb581) |
-| **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **City of Loveland** | Electric Distribution Project Engineer I | Loveland, CO | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32ea3676ff64cd1eb52aaa) |
 | **BAE Systems** | Space Vehicle Power Systems Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b0de989621caf01dbd9fcfc) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f) |
@@ -1185,18 +1185,3 @@
 | ↳ | Student, Intern Power Delivery Spring 2027 Job Details / Entergy | Pearl, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08dd8372c01f6cd72c46d) |
 | ↳ | Co-op Intern Power Delivery Spring 2027 Job Details / Entergy | Jackson, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08dd4d9621c5b28397fe0) |
 | ↳ | Co-op Intern Power Delivery Spring 2027 Job Details / Entergy | Little Rock, AR | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08dd38ff3fb9b3bc7c597) |
-| ↳ | Student, Intern, Power Delivery, Summer 2027 | Little Rock, AR | Internship | 2026-10-01 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6abecbf98ff3fb9b3bc76036) |
-| **PS&S** | Natural Gas Utility Engineer- Entry Level | Warren, NJ | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a5de43df3674a0545d25eb7) |
-| **Mortenson** | Energy Storage-Quality Engineer | Minneapolis, MN | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec4a80e027c0f3b39ac29) |
-| **PS&S** | Natural Gas Utility Engineer-Entry Level | Cherry Hill, NJ | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeafa4372c01f6cd724f2d) |
-| **Mortenson** | PV Engineer I | Minneapolis, MN | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeaa054ac55253f5d61da5) |
-| **Evergy** | Distribution Design Analyst | Kansas City, Missouri | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeac4b0e027c0f3b39a1aa) |
-| **United Grid Solutions** | Transmission Line Student Intern | Fort Mill, SC | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe74734ac55253f5d60994) |
-| **ALLETE** | Distribution Engineer I | Eveleth, MN | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aabfcaa636cddf7396f190b) |
-| **HDR** | Power Generation Intern (Summer 2027) | Omaha, NE | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1866cef23570cae2443eb) |
-| **BHMG Engineers, Inc.** | Associate Engineer - Transmission Line | Bettendorf, IA | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2223d9621c5b2838e6ae) |
-| ↳ | Associate Engineer - Substation | Bettendorf, IA | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe221f4ac55253f5d5f9cc) |
-| **Pacific Gas and Electric Company** | Rotational Development Program Trainee (Electrical Power Systems) CHILD to 168066 | West Sacramento, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa826fe82e82a31997c42d0) |
-| ↳ | Rotational Development Program Trainee (Electrical Power Systems) | San Luis Obispo, California | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa826f4654b2a9424cfb073) |
-| **BHMG Engineers, Inc.** | Associate Engineer - Transmission Line | Saint Louis, MO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf349bd9621c5b2839334a) |
-| ↳ | Associate Engineer - Substation | Saint Louis, MO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf4461d9621c5b283934e6) |

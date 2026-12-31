@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-29 postings from the last 90 days, newest first. Updated 2026-12-30.
+28 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -34,4 +34,3 @@
 | **UPSIDE Foods** | Lab Automation AI Intern - Part-time, Immediate, Local | Emeryville, CA | Internship | 2026-10-12 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6abb0111be5f1e9325118641) |
 | **Labcorp** | Intern - Research & Development - Molecular Assay Development | San Francisco, CA | Research | 2026-10-04 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6aa495e88275e3a211760ee2) |
 | **Vertex Pharmaceuticals** | Lab Automation Engineer | Boston, MA | Entry-level job | 2026-10-03 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6a6cfeb2ba7efe79c2f67d07) |
-| **Mayo Clinic** | Research Fellow - Cellular Microsystems & Biosensors | Rochester, MN | Research | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9ec679352f093fc756cb76) |

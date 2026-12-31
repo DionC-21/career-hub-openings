@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-90 postings from the last 90 days, newest first. Updated 2026-12-30.
+86 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +92,3 @@
 | **Electronic Arts (EA)** | Gameplay Engineer Intern | Chatsworth, CA | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ab5c3304873fd3fd852bbeb) |
 | **Mob Entertainment** | Junior Gameplay Programmer | United States | Entry-level job | 2026-10-07 ~9:40 PM | [Apply](https://jobright.ai/jobs/info/6ac6e05cd9621c5b283ab17b) |
 | **Raven Software** | Activision 2027 Summer Internships - Game Engineering | Playa Vista, CA | Internship | 2026-10-04 | [Apply](https://jobright.ai/jobs/info/6ac33e86064da25272e0dfb9) |
-| **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Annapolis Junction, MD | Annapolis Junction, MD | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a96fb7df5337b2cf731f07e) |
-| ↳ | University - 2027 Summer Games Systems Engineer Intern - Rome, NY | Rome, NY | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a96fb7dd13b4819f39de17e) |
-| **Activision** | Activision 2027 Summer Internships - Graphics Engineering | Playa Vista, CA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5758c2ed333b4ea5c7051) |
-| ↳ | Activision 2027 Summer Internships - Graphics Engineering | Los Angeles, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa5519a930bff471a29e38e) |

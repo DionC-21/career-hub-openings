@@ -2,7 +2,7 @@
 
 [Openings by major](../README.md) · [Certificates and courses](../learning/README.md)
 
-Collected on 2026-12-30. Society conferences were checked by hand on 2026-12-26.
+Collected on 2026-12-31. Society conferences were checked by hand on 2026-12-26.
 
 ## Hackathons
 

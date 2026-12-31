@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-310 postings from the last 90 days, newest first. Updated 2026-12-30.
+307 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -313,6 +313,3 @@
 | **Tharp Consulting** | Environmental/Safety/Sustainability Co-op/Intern - Spring 2027 | Marysville, OH | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6ac1b247d9621c5b28399756) |
 | **Biotechnological Processes Unit from IMDEA Energy** | PREDOCTORAL RESEARCHER IN SIMULATION AND TECHNO-ECONOMIC AND ENVIRONMENTAL ANALYSIS OF PROCESSES FOR SUSTAINABLE AVIATION FUEL (SAF) PRODUCTION USING CONCENTRATED SOLAR ENERGY | Tippecanoe County, Indiana | Research | 2026-10-02 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ac01fa68ff3fb9b3bc7ada5) |
 | **Hubbell Incorporated** | 2027 Summer Intern: Sustainability | Shelton, CT | Internship | 2026-10-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6a875d24e8b6601d1290329a) |
-| **AMPS** | Energy Modeling Internship (Summer 2027) | Downers Grove, IL | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6e7cd9621c5b2838f20c) |
-| **Getinge** | Engineer I, Sustainability, Defined Term - Wayne, NJ Job Details / Getinge | Wayne, NJ | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe590dd9621c5b2838ee5b) |
-| **Olin** | Sustainability Intern - 2027 | Houston, TX | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1c55e0ffb3d4fea6b6ffc) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,386 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,376 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | **Micron Technology** | New College Grad - Fab Support Engineer | Manassas, VA | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b1701760e5f00f17d06a2da) |
 | **DC Water** | Summer Intern Project Management Information Systems Analyst | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
 | **Impulse Space** | Ground Support Engineer | Mojave, CA | Entry-level job | 2026-12-30 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6a5ea8d227bf767ea68f83e0) |
+| **Gesa Credit Union** | IT Core Systems Analyst I | Richland, WA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6afe490e758942b6422b90bb) |
 | **ReFiBuy.ai** | Solutions Engineer Intern | Raleigh, NC | Internship | 2026-12-29 ~10:53 PM | [Apply](https://jobright.ai/jobs/info/6b346b87266ae79a6dd83add) |
 | **BAE Systems** | ServiceNow Developer | Sterling, VA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b21d43ef16ddea9fb4c317c) |
 | **Minuteman Security & Life Safety** | Support Engineer I | Tinley Park, IL | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c37cda09435ffa5771601) |
@@ -1381,14 +1382,3 @@
 | **Vanguard** | College to Corporate IT Intern - Application Development | Malvern, PA | Internship | 2026-10-02 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757) |
 | **Nelnet** | Intern - IT Software Engineer .NET (Summer 2027) | Lincoln, NE | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac0229f372c01f6cd72ad98) |
 | **Entergy** | Student, Intern Information Technology Summer 2027 Job Details / Entergy | New Orleans, LA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08de78ff3fb9b3bc7c5ac) |
-| **Carolina Handling** | IT Systems Intern | Charlotte, NC | Internship | 2026-10-01 ~10:29 PM | [Apply](https://jobright.ai/jobs/info/6aac69f53e3ce93970c7d6a4) |
-| **Litify** | Support Engineer – Tier 1 (Salesforce Certified) | United States | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a8789dc4afae74a08349192) |
-| **Carolina Handling** | IT Database Intern | Charlotte, NC | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6aac51b92e757fcb5c8b4fe7) |
-| **Genworth** | Genworth IT Development Program Intern – Summer 2027 | Richmond, VA | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abebc914ac55253f5d623e9) |
-| **Boardwalk Pipelines** | Intern - Summer 2027 - IT | Houston, TX | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6aa1bbd0500b01124c77e9d1) |
-| **Amazon** | IT Support Engineer I, OTS | Tolleson, AZ | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a303fdeafabbe533fb8a020) |
-| **RS Medical** | IT Programming Intern I | Vancouver, WA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6aa88627a77a53f5a1579ead) |
-| **Getinge** | Systems Support Engineer I Job Details / Getinge | Richfield, OH | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe593f064da25272e004e1) |
-| **Tri-Cities IT Inc** | IT Support Engineer | Bluff City, TN | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac7034a8ff3fb9b3bc8fd70) |
-| **Sensiba LLP** | IT Risk Assurance Intern - Summer 2027 | California | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a978ca5e4e60e4b8da5e6d6) |
-| **Greystone Technology** | IT Support Engineer | Boulder, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abfb2d60e027c0f3b39d903) |

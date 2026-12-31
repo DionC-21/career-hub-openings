@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-58 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+59 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amentum** | Intern - Damage Tolerance Intern | Huntsville, AL | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abedca2064da25272e03632) |
 | **Ciorba Group, Inc.** | Structures Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef01c85610f4a4842908) |
 | **Gridvanta PowerTech** | Vehicle Structures & Mechanisms Engineer Intern | Los Angeles, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abad9d91acb8fc6f09c1eea) |
 | **LifePort** | Composite Manufacturing Engineer I | Woodland, WA | Entry-level job | 2026-09-18 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aadbf983dbb1f8967cef5e6) |

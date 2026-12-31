@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-112 postings from the last 90 days, newest first. Updated 2026-12-30.
+111 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -117,4 +117,3 @@
 | **Garmin** | Intern - Aviation Programs Engineering | Olathe, KS | Internship | 2026-10-05 ~11:21 PM | [Apply](https://jobright.ai/jobs/info/6ac3f8604ac55253f5d7016a) |
 | ↳ | Aircraft Performance Engineering Intern | Scottsdale, AZ | Internship | 2026-10-02 ~10:06 AM | [Apply](https://jobright.ai/jobs/info/6aa5c9f22ed333b4ea5c7d34) |
 | **Garver** | Aviation Electrical Engineering Intern | Fayetteville, AR | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac06c70372c01f6cd72c00f) |
-| **Parsons Corporation** | Drone Program Specialist | Westminster, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abc4cb0b23c6fb2b81a6241) |

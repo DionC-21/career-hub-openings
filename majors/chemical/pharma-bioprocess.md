@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-98 postings from the last 90 days, newest first. Updated 2026-12-30.
+96 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -102,5 +102,3 @@
 | **DMC Biotechnologies, Inc.** | Engineer I, Downstream Processing | Boulder, CO | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abc384eb23c6fb2b81a5e20) |
 | **Agilent Technologies** | Material Science & Technology (MSAT) Associate | Newport, DE | Entry-level job | 2026-10-05 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6ac405768ff3fb9b3bc8380b) |
 | **Travere Therapeutics** | Manufacturing Science and Technology (MSAT) Intern (Summer 2027) | San Diego Metropolitan Area | Internship | 2026-10-05 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6ac3f206372c01f6cd7330aa) |
-| **Bayer** | Formulation Development Spectroscopy Co-Op | Morristown, NJ | Internship | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe88dc8ff3fb9b3bc7451d) |
-| ↳ | Formulation Development Co-Op | Morristown, NJ | Internship | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe88bc4ac55253f5d612ca) |

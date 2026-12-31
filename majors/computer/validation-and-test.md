@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-142 postings from the last 90 days, newest first. Updated 2026-12-30.
+141 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -147,4 +147,3 @@
 | **The Toro Company** | Robotics System Test Intern - The Toro Company | Frederick, CO | Internship | 2026-10-03 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6aa37bd4e38fb65a7df5364e) |
 | **Amperesand** | Hardware Reliability Engineer | Reno, Nevada | Entry-level job | 2026-10-02 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a3d1aa28bfad862bc99bce2) |
 | **Northrop Grumman** | Engineer Aeronautical - System Test | Melbourne, FL | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe5acad9621c5b2838eea9) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Boston, Massachusetts, USA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a55625c2084cd792b47837f) |

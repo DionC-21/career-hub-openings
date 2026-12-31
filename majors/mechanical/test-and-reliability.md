@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-247 postings from the last 90 days, newest first. Updated 2026-12-30.
+245 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dynareon** | Reliability Engineering Intern | Andover, MA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35be77dc2f7ffbf87d69ad) |
 | **Hydromenta Systems** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35401523c9935090aebcdb) |
 | **Vast** | Build Reliability Engineer (Machine Shop) | Long Beach, CA | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a4bedaf6189f64e437f05fd) |
 | **Torani (R. Torre & Co.)** | Reliability Engineer | San Leandro, CA | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1837302577beec1bc148da) |
@@ -250,6 +251,3 @@
 | **MechNova** | Reliability Engineer | New York, NY | Entry-level job | 2026-10-02 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6ac0248e064da25272e080f8) |
 | **Amperesand** | Hardware Reliability Engineer | Reno, Nevada | Entry-level job | 2026-10-02 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a3d1aa28bfad862bc99bce2) |
 | **Northrop Grumman** | 2027 Associate Test Engineer / Test Engineer - Roy UT | Roy, UT | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6aa067c7a2266b538d2301d3) |
-| **Primient** | Reliability Engineer 1 | Lafayette, IN | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6aa183810ffb3d4fea6b508a) |
-| **Olin** | Maintenance & Reliability Engineer | Manitowoc, WI | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6ab43a6f55e9168cf5ea525e) |
-| **Winchester Ammunition** | Maintenance & Reliability Engineer | Manitowoc, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa1ae4b0ffb3d4fea6b67bb) |

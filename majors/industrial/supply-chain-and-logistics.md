@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,043 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,034 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027) | Palo Alto, CA | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b2274c09c305ccd9405d) |
 | **Relativity Space** | Production Planner | Stennis Space Center, MS | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359ed254de026ba79fc9a7) |
 | **Trinity Health** | Supply Chain Tech I | Columbus, OH | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3593dd23c9935090aeda78) |
 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA; Fremont, CA | Internship | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/292731) |
@@ -1039,13 +1040,3 @@
 | **Pacific Gas and Electric Company** | Electric Distribution Engineer, Associate | Rocklin, CA | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6abdb050372c01f6cd721b14) |
 | **Epicurean Butter** | Supply Chain Technical Specialist | Thornton, CO | Entry-level job | 2026-10-02 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abfc5000e027c0f3b39dd4e) |
 | **Entergy** | Student Intern, Distribution Engineering, Summer 2027 Job Details / Entergy | Hot Springs, AR | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08de2d9621c5b28397fed) |
-| **GE Vernova** | GE Vernova Gas Power Supply Chain Sourcing Intern - Summer 2027 | Atlanta, GA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9bcc0e027c0f3b399c7c) |
-| **CHS Inc.** | Supply Chain Planning & Execution Intern Job Details / CHS, Inc. | Inver Grove Heights, MN | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe9036372c01f6cd7245c9) |
-| **ALLETE** | Distribution Engineer I | Eveleth, MN | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aabfcaa636cddf7396f190b) |
-| **Sparx Hockey** | Buyer/Planner I | Acton, MA | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab6bd97b3db59402d1021c4) |
-| **Trexon** | Entry-Level Buyer/Planner | Chandler, AZ | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6aa203230ffb3d4fea6b83dc) |
-| **Baker Manufacturing Co., LLC** | Junior Production Planner | Evansville, WI | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6abe075f8ff3fb9b3bc72a8b) |
-| **Tallgrass** | Intern-Procurement | Houston, TX | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9a29718a8b765bc55f7b19) |
-| **Pierce Manufacturing** | Category Associate — NPI & Sustaining Sourcing | Greenville, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf111a372c01f6cd7271eb) |
-| **Northrop Grumman** | 2026 Electronic Component Work Center Production Planner & Scheduler ( Level 1 or 2) - Dulles VA | Dulles, VA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abdab2e064da25272dfec45) |
-| **Johnson & Johnson** | Supply Chain Co-Op | New Brunswick, NJ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac0455f0e027c0f3b3a0a35) |

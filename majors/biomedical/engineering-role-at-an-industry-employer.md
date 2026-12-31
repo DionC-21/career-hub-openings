@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-463 postings from the last 90 days, newest first. Updated 2026-12-30.
+460 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -468,6 +468,3 @@ The title of these roles does not name the field, so read the posting before you
 | **Stryker** | Quality Engineer, Master Data (Hybrid) | Fremont, CA | Entry-level job | 2026-10-02 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6aa5e835a77a53f5a1572895) |
 | **Johnson & Johnson MedTech** | Manufacturing Engineering Co-Op | Añasco, PR | Internship | 2026-10-02 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6ac026a08ff3fb9b3bc7b06d) |
 | **Insulet Corporation** | Graduate Co-op, Manufacturing Engineering: January - June 2027 (Onsite) | Acton, MA | Internship | 2026-10-02 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6ab5a936b3db59402d0fe955) |
-| **Dexcom** | Process Engineer 1 | San Diego, CA | Entry-level job | 2026-10-01 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abed854d9621c5b28391dca) |
-| **Mevion Medical Systems** | Junior Electrical Engineer (4308) | Littleton, MA | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aac199e636cddf7396f236c) |
-| **Johnson & Johnson MedTech** | Asset Management Engineer Co-Op | Anasco, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf282a064da25272e0480c) |

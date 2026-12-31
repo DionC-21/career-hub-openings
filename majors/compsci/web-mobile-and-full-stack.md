@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-983 postings from the last 90 days, newest first. Updated 2026-12-30.
+973 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -231,7 +231,6 @@
 | **IoT Venture GmbH** | Initiativbewerbung (all genders) – Praktikum & Abschlussarbeit Backend Development | United States | Internship | 2026-12-15 ~11:24 AM | [Apply](https://jobright.ai/jobs/info/6b214bbe232bf49fe2e7031e) |
 | **Verkada** | Backend Software Engineer - University Graduate 2027 | San Mateo, CA | Entry-level job | 2026-12-15 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ae8dc15061d6d7ff3d7ddd2) |
 | **Match** | Android Engineer Intern | Los Angeles, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6aedea71d20350c7a50761d8) |
-| **Oregon State University** | EECS Graduate Student Web Developer Intern | Corvallis, OR | Internship | 2026-12-15 | [Apply](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215) |
 | **Bytoa, LLC** | Full Stack Software Engineer (All Levels) | Annapolis Junction, MD | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b2333f6d650a1260a42ba73) |
 | ↳ | Mobile Software Engineer and Capability Integrator (All Levels) | Annapolis Junction, MD | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b22df7d714c4b0694cefe5b) |
 | **Bytoa** | Mobile Software Engineer and Capability Integrator (All Levels) | Annapolis Junction, MD | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6b22df7d714c4b0694cefe5b) |
@@ -501,7 +500,6 @@
 | **IBM** | Back End Developer Intern 2027 - Poughkeepsie | Poughkeepsie, NY | Internship | 2026-11-17 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6af2167b905985ccaa408262) |
 | **EY** | Project-Based Long Duration, Service Delivery Center, Java Developer - Analyst | Phoenix, AZ | Entry-level job | 2026-11-17 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6afc7a9e40b855eb290cb19f) |
 | **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Remote; Denmark; United Kingdom; Netherlands; France | Entry-level job | 2026-11-17 11:00 AM | [Apply](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
-| **State Street** | Full Stack Development Intern | Quincy, MA | Internship | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) |
 | **SBT Global** | Junior Full Stack Developer - Bilingual in Korean | Plano, TX | Entry-level job | 2026-11-16 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6afbabf8c5917ce34b5dd325) |
 | **Quest Analytics** | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | Internship | 2026-11-16 6:24 PM | [Apply](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply) |
 | **Lyft** | Software Engineer Intern, Backend (Summer 2027 - SF) | San Francisco County, CA | Internship | 2026-11-16 ~5:06 PM | [Apply](https://jobright.ai/jobs/info/6aa480ce422289703bd66d84) |
@@ -981,11 +979,3 @@
 | **Accenture Federal Services** | Backend Application Engineer | Washington, DC | Entry-level job | 2026-10-02 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aaaa0ae4be87a72913a05aa) |
 | **4G Clinical** | Full Stack Software Engineer - (On Site) | Wellesley, MA | Entry-level job | 2026-10-02 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6abfc71d0e027c0f3b39ddd9) |
 | **Broadridge** | Junior Full Stack Software Engineer | Newark, NJ | Entry-level job | 2026-10-02 | [Apply](https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388) |
-| **Booz Allen Hamilton** | Backend Node Developer | Alexandria, VA | Entry-level job | 2026-10-01 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6ab5ac139d4843569fe4bb90) |
-| **C&S Wholesale Grocers** | IS Internship - Web Applications | Houston, TX | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abea3614ac55253f5d61ae8) |
-| **SPIA Cycling Inc.** | Software Engineer—Product and IT Systems (Backend) | Boulder, CO | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe965f064da25272e01a79) |
-| **Lumion** | Junior Full Stack Software Engineer | United States | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab56d0c9d4843569fe499d2) |
-| **TikTok** | Backend Software Engineer - Global E-commerce, Supply Chain and Logistics | Seattle, WA | Entry-level job | 2026-10-01 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a37f5df649fdf16292fdd1b) |
-| ↳ | Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, Washington | Entry-level job | 2026-10-01 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b) |
-| **Polimorphic** | Full Stack Engineer | New York, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac7088d8ff3fb9b3bc8fe6e) |
-| **Georgia Institute of Technology** | Web Developer | Atlanta metropolitan area | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab6a988b3db59402d101997) |

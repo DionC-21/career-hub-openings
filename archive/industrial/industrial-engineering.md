@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-238 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+241 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Innovative Defense Technologies (IDT)** | Industrial Security Facilities Intern - JobID-0319 | Arlington, VA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec96d4ac55253f5d62d73) |
+| **Pursuit Aerospace** | Industrial Engineer Co-Op For 2027 | Malden, MA | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa193032f936e4a53dac969) |
+| **Horizon Lane** | Industrial Engineering Intern | Austin, TX | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6abe391e0e027c0f3b398167) |
+| **RTX** | Industrial Engineer I (Onsite) | Manchester, IA | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6ab6de6f81e327c4bf20197c) |
 | **BAE Systems, Inc.** | Engineer I - Industrial Engineer | Westminster, CO | Entry-level job | 2026-09-30 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6abd8fc3372c01f6cd7213ff) |
 | **DENSO** | Industrial Engineer 1 (TIE) | Battle Creek, MI | Entry-level job | 2026-09-30 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aa0e7ffa2266b538d2328c4) |
 | **Leonardo DRS** | 2027 Summer - Industrial Engineering Intern - Dallas TX | Dallas, TX | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb003eee0b348be729c77f) |
@@ -177,9 +181,9 @@
 | **Siemens** | Industrial Engineer | Memphis, TN | Entry-level job | 2026-07-28 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a68d2c0ceb2691dfb205625) |
 | **Revelyst** | Associate Industrial Engineer | Bozeman, MT of America | Entry-level job | 2026-07-28 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a57db6e72fe7a7b98dcb517) |
 | **ALTUS TECHNOLOGY SOLUTIONS** | Junior Mechanical/Industrial Engineer | Indian Head, MD | Entry-level job | 2026-07-28 | [Apply](https://jobright.ai/jobs/info/6a5ba64f3ac7627fe9008c8e) |
-| **Brose Group** | Industrial Engineer Intern Job Details / Brose | New Boston, MI, US | Internship | 2026-07-27 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a485abc4f64ba41dcb58de0) |
-| ↳ | Industrial Engineer Intern | New Boston, MI, US | Internship | 2026-07-27 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a25b495757ade085b6b20cb) |
+| **Brose Group** | Industrial Engineer Intern | New Boston, MI, US | Internship | 2026-07-27 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a25b495757ade085b6b20cb) |
 | ↳ | Industrial Engineer Intern | New Boston, MI | Internship | 2026-07-27 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a56038610c4d945d8646b96) |
+| ↳ | Industrial Engineer Intern Job Details / Brose | New Boston, MI, US | Internship | 2026-07-27 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a485abc4f64ba41dcb58de0) |
 | **DHL Supply Chain** | Industrial Engineer | Phoenix, Arizona | Entry-level job | 2026-07-27 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6a2ffc32093df201d07aedbe) |
 | **Douglas Machine Inc.** | Industrial Engineer (Entry or Advanced Level) | Alexandria, MN | Entry-level job | 2026-07-27 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6a548bf2e726ec56126aa9fe) |
 | **Quanta Manufacturing Nashville** | Industrial Engineer - Fremont, CA | Fremont, CA | Entry-level job | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a55ce83ef22935f2e3f75d4) |
@@ -243,4 +247,3 @@
 | **Ford Pro** | Industrial Engineer, BlueOval Battery Park Michigan | Marshall, MI | Entry-level job | 2026-07-07 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a4d274d3122a76a8fd54698) |
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (AZ) | Tucson, AZ | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a4cfd22d27b2c4dda9b5aaf) |
 | **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |
-| **Raytheon** | 2026 Full-time - Industrial Engineer I - Onsite (MA) | Andover, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47800bc2d11a6a466728be) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-128 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+132 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Alta Genetics** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeaa11d9621c5b28390952) |
+| **URUS Group** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea04b064da25272e01cc0) |
+| **Booz Allen Hamilton** | University - Summer 2027 - Quantum Research Intern | Washington, DC | Research | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab452380e0ae54eeea47f3e) |
+| **Old Mission** | Quantitative Trader - 2027 Micro-Internship Program (January Start) | Chicago, IL | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6e42372c01f6cd7235f0) |
 | **Quantinuum** | Quantum Compiler Intern - 992 | Broomfield, CO | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa4231a8275e3a21175f187) |
 | **IBM** | Quantum Information Software Intern 2027 | San Jose, CA | Internship | 2026-09-28 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6abadb751acb8fc6f09c1f56) |
 | **Wolverine Trading** | Quantitative Developer - Options Market Making | Chicago, IL | Entry-level job | 2026-09-28 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6aa843fd2ed333b4ea5ce55f) |
@@ -133,4 +137,4 @@
 | ↳ | Quantitative Developer Intern | Chicago, IL; NYC | Internship | 2026-07-05 6:34 PM | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
 | ↳ | Quantitative Trader | Chicago, IL; NYC | Entry-level job | 2026-07-05 6:34 PM | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142) |
 | **Amazon Web Services (AWS)** | Quantum Signal Train Engineer Internship, Amazon Center for Quantum Computing | Pasadena, CA | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/69d837779f97a42dc9c1b2ac) |
-| **Susquehanna International Group** | Trading System Engineering Internship: Summer 2027 | Bala-Cynwyd, PA | Internship | 2026-07-04 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a2a484b495d985b994285aa) |
+| **Susquehanna International Group** | Trading System Engineering Internship: Summer 2027 | Bala-Cynwyd, PA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a484b495d985b994285aa) |

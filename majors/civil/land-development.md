@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-337 postings from the last 90 days, newest first. Updated 2026-12-30.
+331 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -337,9 +337,3 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Land Use Technician- Land Development Engineering* | San Bernardino County, CA | Entry-level job | 2026-10-03 ~4:38 AM | [Apply](https://jobright.ai/jobs/info/6ac0af25064da25272e09925) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Tyler, TX | Internship | 2026-10-02 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6aa37d52b47caa3aec72c668) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Fort Worth, TX | Internship | 2026-10-02 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6aa38378c5a856ac7e339b03) |
-| **North Carolina Department of Agriculture and Consumer Services** | Land Development Inspector I | Caldwell, ID | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed1278ff3fb9b3bc76245) |
-| **Scout & Co.** | Civil Engineering Land Development Intern or Co-op (Summer 2027) | Charlotte, NC | Internship | 2026-10-01 ~10:05 AM | [Apply](https://jobright.ai/jobs/info/6a993140f6de551aa0aaea5a) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | San Francisco, CA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc233272060a8e3f1bcf) |
-| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Bellevue, WA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc1c2f936e4a53dadaf2) |
-| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Inland Empire, California | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc17500b01124c77e9ef) |
-| ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | United States | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ab6def5d7fde2c08ec89e7f) |

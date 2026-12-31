@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-217 postings from the last 90 days, newest first. Updated 2026-12-30.
+215 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -221,5 +221,3 @@
 | **AxoraQ** | Chemical Engineer | Virginia | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac5becbd9621c5b283a6bd5) |
 | **Arthrex** | Chemical Engineering Intern | Ave Maria, FL | Internship | 2026-10-04 ~11:19 PM | [Apply](https://jobright.ai/jobs/info/6ac2f85f372c01f6cd7306db) |
 | **BWXT** | Engineer 1 -- Facilities Support Engineering (Chemical) | Erwin, Tennessee | Entry-level job | 2026-10-02 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd78ed4ac55253f5d5d9c7) |
-| **CVR Energy, Inc.** | Intern - Chemical, Electrical, Mechanical | Coffeyville, KS | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6a894ac55253f5d604d2) |
-| **Intel** | Bulk Chemical Delivery Engineer | Phoenix, AZ | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a69638ce2571a4e361abf1c) |

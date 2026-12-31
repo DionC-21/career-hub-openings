@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2026-12-30.
+152 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -158,7 +158,3 @@
 | **Entergy** | Student Intern, Nuclear Engineering, Summer 2027 Job Details / Entergy | Port Gibson, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08e00064da25272e0972b) |
 | ↳ | Student Intern, Power Generation Engineering, Summer 2027 Job Details / Entergy | Kosciusko, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08dfb064da25272e09726) |
 | ↳ | Student Intern Nuclear Engineering Summer 2027 Job Details / Entergy | St. Francisville, Louisiana | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08de08ff3fb9b3bc7c5a5) |
-| **PPL Corporation** | Nuclear Engineering Intern | Johnston, RI | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee6784ac55253f5d6390b) |
-| **Dominion Energy** | Nuclear Intern - Engineering Mechanics | Glen Allen, VA | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abad1117220f52e62ae8611) |
-| **PPL Electric Utilities** | Nuclear Engineering Intern | Lexington, KY | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeaf14d9621c5b28390ae1) |
-| **PPL** | Nuclear Engineering Intern | Lexington, KY | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea4b3d9621c5b28390747) |

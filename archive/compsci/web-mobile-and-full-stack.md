@@ -6,6 +6,14 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Booz Allen Hamilton** | Backend Node Developer | Alexandria, VA | Entry-level job | 2026-10-01 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6ab5ac139d4843569fe4bb90) |
+| **C&S Wholesale Grocers** | IS Internship - Web Applications | Houston, TX | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abea3614ac55253f5d61ae8) |
+| **SPIA Cycling Inc.** | Software Engineer—Product and IT Systems (Backend) | Boulder, CO | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe965f064da25272e01a79) |
+| **Lumion** | Junior Full Stack Software Engineer | United States | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab56d0c9d4843569fe499d2) |
+| **TikTok** | Backend Software Engineer - Global E-commerce, Supply Chain and Logistics | Seattle, WA | Entry-level job | 2026-10-01 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6a37f5df649fdf16292fdd1b) |
+| ↳ | Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, Washington | Entry-level job | 2026-10-01 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b) |
+| **Polimorphic** | Full Stack Engineer | New York, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac7088d8ff3fb9b3bc8fe6e) |
+| **Georgia Institute of Technology** | Web Developer | Atlanta metropolitan area | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab6a988b3db59402d101997) |
 | **CarGurus** | Software Engineer Intern - Full Stack | Boston, MA | Internship | 2026-09-30 5:25 PM | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
 | **Dandy** | Summer 2027 Internship - Full Stack Software Engineering | New York, NY | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd4111d9621c5b2838ae68) |
 | **Todd** | Fullstack Software Developer Intern (Winter '26) | United States | Internship | 2026-09-30 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6abcc9a10e027c0f3b3929cb) |
@@ -824,8 +832,8 @@
 | **Codeage** | Web Developer Intern - WordPress and Woocommerce | 449 S Beverly Dr, Beverly Hills, CA 90212 | Internship | 2026-07-14 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6a566620e9b77f668bd63172) |
 | **VetsEZ** | Full Stack Developer Intern (Remote Opportunity) | Atlanta, GA | Internship | 2026-07-14 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a56468510c4d945d864873c) |
 | ↳ | Full Stack Developer Intern (Remote Opportunity) | Tampa, FL | Internship | 2026-07-14 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a56466f21f64463ad353641) |
-| **Berkshire Hathaway GUARD Insurance Companies** | Full Stack Developer | Wilkes Barre, PA, US | Entry-level job | 2026-07-14 ~12:23 PM | [Apply](https://jobright.ai/jobs/info/6a3f125d4d047136e0938b21) |
-| ↳ | Full Stack Developer | Conshohocken, PA, US | Entry-level job | 2026-07-14 ~12:23 PM | [Apply](https://jobright.ai/jobs/info/6a3f125d4d047136e0938b20) |
+| **Berkshire Hathaway GUARD Insurance Companies** | Full Stack Developer | Conshohocken, PA, US | Entry-level job | 2026-07-14 ~12:23 PM | [Apply](https://jobright.ai/jobs/info/6a3f125d4d047136e0938b20) |
+| ↳ | Full Stack Developer | Wilkes Barre, PA, US | Entry-level job | 2026-07-14 ~12:23 PM | [Apply](https://jobright.ai/jobs/info/6a3f125d4d047136e0938b21) |
 | **AppLovin** | Backend Engineer, New Grad | Palo Alto, CA | Entry-level job | 2026-07-14 ~10:22 AM | [Apply](https://jobright.ai/jobs/info/6a3c3981882f121f56a33eac) |
 | ↳ | Backend Engineer, New Grad | Palo Alto, CA | Entry-level job | 2026-07-14 ~10:22 AM | [Apply](https://jobright.ai/jobs/info/6897e5ed73b3a600fe8a112f) |
 | **Noblis** | UI/UX Developer & Front End Engineer (Multiple Levels) | Remote, USA | Entry-level job | 2026-07-14 ~9:18 AM | [Apply](https://jobright.ai/jobs/info/6a56104810c4d945d86477f8) |
@@ -939,11 +947,3 @@
 | **Publicis Sapient** | Android Mobile Developer (onsite in NYC) | New York, NY, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b24894f64ba41dcb5bc8e) |
 | **MAHLE** | Web Development Intern Job Details / MAHLE | Dayton, OH, US, 45404 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa984f64ba41dcb5b997) |
 | **Mission Technologies, a division of HII** | Front End Developer (Hybrid) - 28751 Job Details / HII's Mission Technologies division | Columbia, MD, Maryland | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a4902475d7b097d2df3aaeb) |
-| **e.Republic** | Junior Full Stack Developer | Remote (United States) | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2afef4d3ec8317fe14669c) |
-| **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
-| ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
-| **Nokia** | Web Developer Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b0758d8d624381aa2348) |
-| **LoVasco** | Software Engineer, Fullstack | Detroit, MI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4845def9cbb100d1ab2546) |
-| ↳ | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **GenPark** | Full Stack Developer Intern | Seattle, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a486b075d7b097d2df39fe2) |
-| **Creatuity Corp.** | Web Development Intern - Summer 2012 | Richardson, Texas | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3d1c64122f340d29cef3b1) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-649 postings from the last 90 days, newest first. Updated 2026-12-30.
+645 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -651,7 +651,3 @@
 | **Northwood** | RF Hardware Engineer | Torrance, CA | Entry-level job | 2026-10-04 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6a53d7638a74e077472f9c3f) |
 | **Infineon Technologies** | Graduate - Analog Mixed-Signal Design Engineer | El Segundo, California | Entry-level job | 2026-10-02 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6a7995e17b3417772aded22a) |
 | ↳ | Graduate – Analog Design Engineer | Morrisville, NC | Entry-level job | 2026-10-02 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6ab1631ed43eb922ca0be8a7) |
-| **Amazon** | Cloud Systems Engineer I, ADC System Security Engineering | Arlington, VA | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abebe3c0e027c0f3b39a8aa) |
-| **Apple** | Signal and Power Integrity Engineer (SI/PI) | Cupertino, CA | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abea6cb4ac55253f5d61c2e) |
-| **Infineon Technologies** | Internship - IC Analog Design | Andover, MA | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe91e08ff3fb9b3bc74871) |
-| **GlobalFoundries** | RFIC GaN Power Amplifier Engineer | Essex Junction, Vermont | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6ab3f1157bd0813713314972) |

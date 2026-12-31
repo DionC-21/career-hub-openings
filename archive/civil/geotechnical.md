@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-246 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+244 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP** | Early Career Geotechnical Engineer | Las Cruces, NM | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abef5b08ff3fb9b3bc76ceb) |
+| **ECS Group of Companies** | Geotechnical Internship (Level 2) | Carrollton, TX | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6a99c1a9ad752e2ad5501b29) |
+| **Maine Department of Transportation** | Assistant Transportation Engineer - Geotechnical | Augusta, ME | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac00de38ff3fb9b3bc7a63c) |
+| **ECS Group of Companies** | Geotechnical Internship (Level 2) | West Chester, OH | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a74d6bbb17cba5690357cc9) |
 | **Wagman** | Engineer Intern - Geotechnical | York, PA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abd3c20064da25272dfc2ec) |
 | **Barr Engineering Co.** | Geotechnical Engineer – Entry Level (Hybrid) | Bismarck, ND | Entry-level job | 2026-09-29 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6a675b11872eb74f9ead8b39) |
 | **Terracon** | Construction Materials Testing/Engineering Intern - Summer 2027 | Lincoln, Nebraska | Internship | 2026-09-29 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aaa078109ae03adcace0d19) |
@@ -242,13 +246,7 @@
 | **OWN, Inc.** | Civil/Geotechnical Engineering Intern | Columbia, MO, US | Internship | 2026-07-05 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6a38d86229c90c607e4e8414) |
 | **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level Job Details / langan | Parsippany, NJ, US, 07054-2172 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a42a328a5e15b1068379a2d) |
 | ↳ | Geotechnical Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a3eae4478237a036d5e4ea5) |
-| **Geo-Technology Associates, Inc. (GTA)** | Geotechnical Engineering Technician Internship | Georgetown, DE | Internship | 2026-07-04 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c35a27cd40a338fae531a) |
 | **WSP in the U.S.** | Associate Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1067f19fdbf21f36cae4b6) |
 | **Mott MacDonald** | Geotechnical Engineer | New York, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3ad72c78b9e4518956dd8) |
 | **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level | Melville, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0a8c423b54ed42d74e078f) |
-| **WSP in the U.S.** | Associate Civil/Geotechnical Engineer (Mine Waste) | St Louis, MO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/699cd997e0bddb6acacbe24e) |
-| **OWN, Inc.** | Civil/Geotechnical Engineering Intern | Columbia, MO, 66210, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a38d86229c90c607e4e8414) |
-| **Langan Engineering & Environmental Services** | Geotechnical and Modeling Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2ae9350ad4053b108c96e2) |
-| ↳ | Geotechnical and Modeling Engineer - Entry Level | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2ad1362cde2824469c3350) |
-| **LaBella Associates** | Geotechnical Project Engineer | New York, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d62dda52a5bf5800127cc1) |
-| **Braun Intertec Corporation** | Civil/Geotechnical Staff Engineer | Mankato, MN, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2a2bc4c07d4b6ae1c44c3a) |
+| **Geo-Technology Associates, Inc. (GTA)** | Geotechnical Engineering Technician Internship | Georgetown, DE | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2c35a27cd40a338fae531a) |

@@ -2,11 +2,24 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-318 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+328 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Siemens** | SSP: Simulation Engineering Co-op (Spring 2026, SIM STS) | Malvern, PA | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae10f8667c31ab3489a029b) |
+| **Blue Canyon Technologies** | Mission Operations Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee2900e027c0f3b39baf6) |
+| **Voyager Technologies** | Accelerated Physics Simulation Engineer – Agentic Computational Engineering (ACE) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abeddd9372c01f6cd7263d4) |
+| **TTX Company** | Maintenance Operations Intern - Chicago, IL | Hodgkins, IL | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abc373a7119e56191cec1f0) |
+| **Molson Coors Beverage Company** | Brewery Operations Intern - Packaging | Trenton, OH | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b4b372c01f6cd7248ed) |
+| ↳ | Brewery Operations Intern - Technical Services | Trenton, OH | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b384ac55253f5d618b7) |
+| ↳ | Brewery Operations Intern - Tech Services | Albany, GA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b370e027c0f3b399c39) |
+| ↳ | Brewery Operations Intern - Packaging | Shenandoah, VA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b2f4ac55253f5d618b0) |
+| ↳ | Brewery Operations Intern - Packaging | Milwaukee, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9b1d4ac55253f5d618a4) |
+| **AeroNex Systems** | Launch Fluids and Operations Engineer Intern | Florida | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe8b778ff3fb9b3bc745e4) |
+| **Glenn O. Hawbaker, Inc.** | Construction Operations Intern | Montoursville, Pennsylvania | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe73fe4ac55253f5d6095f) |
+| **AJM Packaging Corporation** | Operations Intern | El Cajon, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce84ac55253f5d60553) |
+| ↳ | Operations Intern | Vineland, NJ | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6ce4d9621c5b2838f1aa) |
+| **Dow** | 2026-2027 U.S. Operations Intern/Co-op – Fall Posting | Freeport, TX | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa84a7ba77a53f5a15787b4) |
 | **Southwest Airline Career Page** | Summer 2027 Operations Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f38) |
 | ↳ | Summer 2027 Digital Testing & Optimization Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb2fd9621c5b2838d8c6) |
 | **AMERICAN SYSTEMS** | Junior Operations Research Analyst | Arlington County, Arlington, VA | Research | 2026-09-30 6:12 PM | [Apply](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false) |
@@ -321,6 +334,3 @@
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 Job Details / HII's Mission Technologies division | Pocasset, MA, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a49023d3dbab558e29ad7a5) |
 | **CEVA Logistics** | Systems Operations Analyst Job Details / CMA CGM | Mt. Juliet, TN, US | Entry-level job | 2026-07-04 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a48cbc4c2d11a6a46675011) |
 | **State of Florida** | OPS OPERATIONS ANALYST I - 37937028 Job Details / State of Florida | WEST PALM BEACH, FL, US, 33406 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a509cb45165966a11619668) |
-| **Iridium** | Operations Engineer I (Overnight/3rd Shift) | Leesburg, VA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32fe72ce501060b5cebad4) |
-| **GE Vernova** | Research Engineer - Operations Research: GE Vernova Advanced Research | Niskayuna, NY | Research | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d42ddacfdc6132f9458625) |
-| **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |

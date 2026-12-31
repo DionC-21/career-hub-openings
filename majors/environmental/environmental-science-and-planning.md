@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-560 postings from the last 90 days, newest first. Updated 2026-12-30.
+552 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **HDR** | Wetland Scientist Intern | Woodcliff Lake, NJ | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afb182704af1c9f075c3cff) |
 | **Arcadis** | Environmental Geologist | Atlanta, GA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b33c2917705faf5cbe8b0cd) |
+| **Robert E. Lee & Associates, Inc.** | Restoration Ecologist Internship – LTE Position | Oneida, WI | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f1dc23c9935090aee73a) |
 | **Environment for the Americas** | Historically Black Colleges and Universities Internship Program / Forest Composition and Structure Intern / Caribbean Inventory and Monitoring Network | Palmetto Bay, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341747cf95b79b8de6518c) |
 | **Baxter & Woodman** | Restoration Ecologist - Stewardship Crew Intern | Naperville, IL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f9808a2fac6e2201c442) |
 | **State of Tennessee** | ENVIRONMENTAL SCIENTIST 1- 12292026-83885 | Knoxville, TN | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e884cf95b79b8de64036) |
@@ -557,12 +558,3 @@
 | **GFT** | Entry Level Environmental Planner | Mechanicsburg, PA | Entry-level job | 2026-10-02 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6abfed2dd9621c5b283954a9) |
 | **Groundwater & Environmental Services, Inc.** | Jr. Geologist or Environmental Scientist | Cromwell, CT | Entry-level job | 2026-10-02 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6abfd81d4ac55253f5d65f6d) |
 | **Gannett Fleming** | Entry Level Environmental Planner | Mechanicsburg, PA | Entry-level job | 2026-10-02 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6abfce31064da25272e05eac) |
-| **Rayonier** | Forestry Internship - Warren, AR | Warren, AR | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abed993372c01f6cd726259) |
-| **AECOM** | Environmental Science Intern - Hiring Event with AECOM - Atlanta, GA | Atlanta, GA | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeacf68ff3fb9b3bc7509b) |
-| **OESC (Oneida ESC Group)** | Geologist or Environmental Scientist | Walnut Creek, CA | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6abe9ede064da25272e01c82) |
-| **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Houston) | Houston, TX | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe7bfa064da25272e00f3e) |
-| **American Forest Management, Inc.** | 2027 Forestry Summer Internship - Spokane, WA | Spokane, WA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe726f0e027c0f3b398c6e) |
-| **CDM Smith** | Geologist Intern (Summer 2027!) | Concord, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e44102c964816f65ec863) |
-| ↳ | Geologist Intern (Summer 2027!) | Denver, CO | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e440868f82b40367397ac) |
-| ↳ | Geologist Intern (Summer 2027!) | New York City, NY | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e447468f82b40367397f8) |
-| **AECOM** | Environmental Science Interns - Hiring Event with AECOM – Boston, MA | Boston, MA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd82038ff3fb9b3bc711fa) |

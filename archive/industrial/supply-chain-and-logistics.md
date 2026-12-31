@@ -2,10 +2,20 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-643 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+632 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GE Vernova** | GE Vernova Gas Power Supply Chain Sourcing Intern - Summer 2027 | Atlanta, GA | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abe9bcc0e027c0f3b399c7c) |
+| **CHS Inc.** | Supply Chain Planning & Execution Intern Job Details / CHS, Inc. | Inver Grove Heights, MN | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe9036372c01f6cd7245c9) |
+| **ALLETE** | Distribution Engineer I | Eveleth, MN | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6aabfcaa636cddf7396f190b) |
+| **Sparx Hockey** | Buyer/Planner I | Acton, MA | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab6bd97b3db59402d1021c4) |
+| **Trexon** | Entry-Level Buyer/Planner | Chandler, AZ | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6aa203230ffb3d4fea6b83dc) |
+| **Baker Manufacturing Co., LLC** | Junior Production Planner | Evansville, WI | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6abe075f8ff3fb9b3bc72a8b) |
+| **Tallgrass** | Intern-Procurement | Houston, TX | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9a29718a8b765bc55f7b19) |
+| **Pierce Manufacturing** | Category Associate — NPI & Sustaining Sourcing | Greenville, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf111a372c01f6cd7271eb) |
+| **Northrop Grumman** | 2026 Electronic Component Work Center Production Planner & Scheduler ( Level 1 or 2) - Dulles VA | Dulles, VA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abdab2e064da25272dfec45) |
+| **Johnson & Johnson** | Supply Chain Co-Op | New Brunswick, NJ | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac0455f0e027c0f3b3a0a35) |
 | **Neogen Corporation** | Supply Chain QC Intern | Lansing, MI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abd8dd4064da25272dfe4fc) |
 | **Molson Coors Beverage Company** | Supply Chain Environmental & Sustainability Intern | Milwaukee, WI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb6c064da25272dfef53) |
 | **Verkada** | Global Sourcing Specialist (Winter C0-Op 2027) | San Mateo, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6a9a517e13883870605932ff) |
@@ -356,8 +366,8 @@
 | **Tesla** | Internship, Industrial Engineer, Supply Chain (Winter/Spring 2027) | Fremont, CA | Internship | 2026-08-17 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6a8354a02dbaf907b0767f83) |
 | **Super Micro Computer Spain, S.L.** | Buyer/Planner - Components | San Jose, CA | Entry-level job | 2026-08-17 | [Apply](https://jobright.ai/jobs/info/6a842be5d34f700f87fb76ef) |
 | **SpaceX** | Supply Chain Engineer, PCB/PCBA (Starshield) | Hawthorne, CA | Entry-level job | 2026-08-16 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a4982ea4f64ba41dcb5a585) |
-| **Bowman Consulting** | Traffic/Transportation Intern -Camp Hill, PA | Camp Hill, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f7fff619335383fb2d466) |
-| ↳ | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
+| **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
+| ↳ | Traffic/Transportation Intern -Camp Hill, PA | Camp Hill, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f7fff619335383fb2d466) |
 | ↳ | Traffic/Transportation Intern (Summer 2026) | Exton, PA | Internship | 2026-08-15 ~11:57 PM | [Apply](https://jobright.ai/jobs/info/6a1a63e6e24ef3652582b689) |
 | **TRC Companies, Inc.** | Distribution Engineer I | Ceredo, WV | Entry-level job | 2026-08-15 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a7fca48e2030208f2771779) |
 | **National Security Agency** | 2027 Summer Internship Program - Installation & Logistics / Data Center Facility Management Program - Entry - Maryland | Fort Meade, MD | Internship | 2026-08-15 ~6:57 AM | [Apply](https://jobright.ai/jobs/info/6a802b04e2030208f2773826) |
@@ -628,24 +638,3 @@
 | **Thomson Reuters** | Materials Management Associate | Eagan, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d72bfe950d1a0760b7bfd5) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Wilmington, DE, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3af871797099171917ca58) |
 | **Amazon** | Amazon Robotics - 2026 Supply Chain Intern/Co-op, Robotics Supply Chain | Westborough, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a77f6d3ec8317fe143d2d) |
-| **Sargent & Lundy** | Transmission & Distribution Engineer 1 (Entry-Level) - Grid | Lake Mary, FL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e5e7909ecfd704b3e88c1) |
-| **Leidos** | Distribution Engineer | 9701 Bristol RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b4) |
-| ↳ | Distribution Engineer | North Smithfield, RI, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b926554b0e12c05853c5) |
-| ↳ | Distribution Engineer | 3292 Coventry RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b922554b0e12c05853c0) |
-| ↳ | Distribution Engineer | 7715 Warwick RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b928554b0e12c05853c7) |
-| ↳ | Distribution Engineer | 9839 Portsmouth RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853ae) |
-| ↳ | Distribution Engineer | 3229 Middletown RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853b0) |
-| ↳ | Distribution Engineer | 9703 Jamestown RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91f554b0e12c05853b8) |
-| ↳ | Distribution Engineer | 4170 Barrington RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ad) |
-| ↳ | Distribution Engineer | Narragansett, RI, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b916554b0e12c05853aa) |
-| ↳ | Distribution Engineer | 9705 Providence RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b5) |
-| ↳ | Distribution Engineer | 9702 Cumberland RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91d554b0e12c05853af) |
-| ↳ | Distribution Engineer | 8299 Wakefield RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b917554b0e12c05853ac) |
-| ↳ | Distribution Engineer | 7855 Pawtucket RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b3) |
-| ↳ | Distribution Engineer | Hope Valley, RI, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b931554b0e12c05853cb) |
-| ↳ | Distribution Engineer | 9840 Tiverton RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b920554b0e12c05853b9) |
-| ↳ | Distribution Engineer | 5231 Cranston RI Home Office, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a15b91e554b0e12c05853b6) |
-| **JBS USA** | BEEF IMPORTS DEMAND PLANNER ANALYST | Greeley, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a29c96dc07d4b6ae1c42ddc) |
-| **Bowman Consulting** | Traffic/Transportation Intern -Burlington, NJ | Burlington, NJ | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f800b9f654b3359ce6552) |
-| ↳ | Traffic/Transportation Intern -Fort Washington, PA | Fort Washington, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a62259111f771d1a0c38c) |
-| ↳ | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |

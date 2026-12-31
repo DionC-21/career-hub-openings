@@ -2,10 +2,18 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-644 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+645 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **EMCOR Group, Inc.** | HVAC Controls Design Drafter | New York, NY | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a99d3218a8b765bc55f5b74) |
+| **HDR** | Instrumentation and Controls Engineering Intern | Bellevue, WA | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abedbc8064da25272e035fa) |
+| **Blue Canyon Technologies** | Guidance Navigation & Control Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee29e064da25272e03a27) |
+| **MACOM** | Embedded Hardware/Controls Intern | Morrisville, NC | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abebdb3372c01f6cd7254a3) |
+| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
+| **LG Energy Solution Michigan** | Controls Systems Engineer | Westborough, MA | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebea8d9621c5b283910e5) |
+| **Cortex EPCM LLC** | Controls Engineer | Saint Louis, MO, US | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a5da71ac8e3a473cb8b5068) |
+| **Baxter - Made in Italy** | Controls Engineer I | Marion, NC 28752 | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac05b190e027c0f3b3a1009) |
 | **Marotta Controls** | Spring 2027 Control Systems Engineering Internship/Co-Op | Parsippany, NJ | Internship | 2026-09-30 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6a99a6e1040e5c3d07597dea) |
 | **NEI Electric Power Engineering, Inc.** | SCADA Designer (63215) | Lakewood, CO | Entry-level job | 2026-09-30 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6aab007b4be87a72913a2a4a) |
 | **Quartz Health Solutions** | Data Automation Engineer Intern | Madison, WI | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aaad2d2c85610f4a4841e28) |
@@ -643,10 +651,3 @@
 | **STERIS** | Controls Engineer | St Louis, MO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f685c80bf0430c763374d) |
 | **HDR** | Control Systems EIT/Designer | Butte, MT | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f405391f90bd6ae23d341a) |
 | **Amazon** | Automation Engineer Apprentice | Arlington, WA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d7b45ff4ea471a51fdff36) |
-| **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
-| **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
-| **Samsung Semiconductor** | Automation Engineer - AMHS | Taylor, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3b499bf7365df089d00c) |
-| ↳ | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |
-| **Kratos Defense and Security Solutions** | Guidance, Navigation, and Control Engineer I | Roseville, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d877cdb861c42857c4ae10) |
-| **Howmet Aerospace** | Intern - Automation Engineer - Whitehall, MI (Summer 2026) | Whitehall, MI | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c1846a1d15e3c552f9fd4) |
-| **HDR** | Controls Systems Designer/EIT | United States-New York-New York | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1e84f6dce5db1256d0f034) |

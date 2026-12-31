@@ -2,13 +2,15 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-308 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+309 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Kiewit** | Environmental Intern- KPC- Fall 2026 | Homer City, PA | Internship | 2026-11-24 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6b05fb5671c8f4e3660ea7ef) |
 | **Simon** | SIMON / Environmental Intern Summer 2025-Corporate 1 | Cheyenne, WY | Internship | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7ed8242ae65e2c8f3a4ae) |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
+| **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Omaha) | Omaha, NE | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa172a8dbc0e60e37e1151d) |
+| **WSP** | Early Professional, Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2b720e027c0f3b397ec5) |
 | **HF Sinclair** | Intern Environmental Job Details / HF Sinclair | Petrolia, Pennsylvania | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb229064da25272dfedd6) |
 | **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
 | **Novonesis** | Process Engineer - Environmental Operations | Franklinton, NC | Entry-level job | 2026-09-30 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abd5b710e027c0f3b39537f) |
@@ -229,8 +231,8 @@
 | **WSP in the U.S.** | Site Civil Environmental Engineer | Richmond, VA | Entry-level job | 2026-08-07 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6a610af9ab14335fc0f16678) |
 | **Akkodis Group Nordics** | Environmental Engineer | Allen Park, MI | Entry-level job | 2026-08-06 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a74b0a720b26a6e93f48362) |
 | **ECS Group of Companies** | Environmental Internship (Level 1) | Morgantown, WV | Internship | 2026-08-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a74812fbb6ca93ae560a5c8) |
-| **Micron Technology** | Environmental Engineer | Syracuse, NY - Downtown Office, US | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a0ca85822d0d34036c96b66) |
-| ↳ | Environmental Engineer | Syracuse, NY - Downtown Office of America | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a52a89a8ef95364ead8f43f) |
+| **Micron Technology** | Environmental Engineer | Syracuse, NY - Downtown Office of America | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a52a89a8ef95364ead8f43f) |
+| ↳ | Environmental Engineer | Syracuse, NY - Downtown Office, US | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a0ca85822d0d34036c96b66) |
 | **Onterris** | Environmental Laboratory - Intern | USA-CO-Denver-West Elk Place of America | Internship | 2026-08-05 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a56a3a8efb06a45240d750d) |
 | **ECS Group of Companies** | Environmental Internship (Level 1) | Jacksonville, FL | Internship | 2026-08-04 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a70ce27cb96192a36845b2f) |
 | **Packaging Corporation of America** | ENVIRONMENTAL ENGINEER CO-OP (VALDOSTA MILL) | Valdosta, GA | Internship | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a426206ff87fd527f984287) |
@@ -313,4 +315,3 @@
 | **Guadalupe-Blanco River Authority** | ENVIRONMENTAL INTERN | Seguin,TX,US | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4698ae971cd25b06f8f69f) |
 | **CDM Smith** | Environmental Engineer 1 | Phoenix, Arizona | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a524dcb8ef95364ead8dbcd) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineering Trainee | Dauphin County, PA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b2f69971cd25b06f96ffe) |
-| **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32ba4e910b73491071156c) |

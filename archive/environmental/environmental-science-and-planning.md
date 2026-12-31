@@ -2,12 +2,21 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-420 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+426 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **WSP in the U.S.** | Environmental Science Intern - Fall 2026 | Sunrise, Florida | Internship | 2026-10-09 ~11:59 AM | [Apply](https://jobright.ai/jobs/info/6a906d5da1988648667610f1) |
-| **AECOM** | Environmental Science Interns - Hiring Event with AECOM - New York City | New York, NY | Internship | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abb34af3db4ca81fc7c7239) |
+| **Rayonier** | Forestry Internship - Warren, AR | Warren, AR | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abed993372c01f6cd726259) |
+| **AECOM** | Environmental Science Intern - Hiring Event with AECOM - Atlanta, GA | Atlanta, GA | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeacf68ff3fb9b3bc7509b) |
+| **OESC (Oneida ESC Group)** | Geologist or Environmental Scientist | Walnut Creek, CA | Entry-level job | 2026-10-01 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6abe9ede064da25272e01c82) |
+| **Burns & McDonnell** | Environmental Scientist Intern - Environmental Services, Environmental & Regulatory Compliance (Houston) | Houston, TX | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe7bfa064da25272e00f3e) |
+| **American Forest Management, Inc.** | 2027 Forestry Summer Internship - Spokane, WA | Spokane, WA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe726f0e027c0f3b398c6e) |
+| **CDM Smith** | Geologist Intern (Summer 2027!) | Concord, CA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e44102c964816f65ec863) |
+| ↳ | Geologist Intern (Summer 2027!) | Denver, CO | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e440868f82b40367397ac) |
+| ↳ | Geologist Intern (Summer 2027!) | New York City, NY | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a9e447468f82b40367397f8) |
+| **AECOM** | Environmental Science Interns - Hiring Event with AECOM – Boston, MA | Boston, MA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd82038ff3fb9b3bc711fa) |
+| ↳ | Environmental Science Interns - Hiring Event with AECOM - New York City | New York, NY | Internship | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abb34af3db4ca81fc7c7239) |
 | **APTIM** | Environmental Scientist | Yakima, WA | Internship | 2026-09-30 ~3:20 PM | [Apply](https://jobright.ai/jobs/info/6abb39da1acb8fc6f09c42eb) |
 | ↳ | Environmental Scientist | Lenexa, KS | Entry-level job | 2026-09-30 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a7cbe8f77d5f033c4b90602) |
 | **Trileaf Corporation** | Environmental Project Scientist | Orlando, FL | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abd3a8b372c01f6cd71f07c) |
@@ -423,6 +432,3 @@
 | **Trilon** | Environmental Scientist Intern | Orlando, FL | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a491bb94f64ba41dcb59b9f) |
 | **Bowman Consulting** | Environmental Scientist I | San Marcos,Texas,United States | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a3ae592797099171917c31b) |
 | ↳ | Environmental Scientist I | San Marcos, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1a6371547e292ae13988e3) |
-| **Bering Straits Native Corporation (BSNC)** | Jr. Geologist / Jr. Engineer | Seattle, WA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3915c07d4b6ae1c49e23) |
-| ↳ | Jr. Geologist / Jr. Engineer | Folsom, CA, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3914c07d4b6ae1c49e22) |
-| **Apex Companies** | Environmental Scientist | Bloomington, MN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47fa595d7b097d2df3909a) |

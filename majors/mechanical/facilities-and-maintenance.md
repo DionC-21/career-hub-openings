@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-866 postings from the last 90 days, newest first. Updated 2026-12-30.
+861 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -867,8 +867,3 @@
 | **Infineon Technologies** | Internship - Test and Finish Equipment Engineering | Leominster, MA | Internship | 2026-10-02 ~6:25 AM | [Apply](https://jobright.ai/jobs/info/6aab6a078e1bf0f764af97cf) |
 | **Grumman/Butkus Associates** | Commissioning Intern (Summer/Co-Op 2027) | Hoboken, NJ | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac06e74d9621c5b28397ba7) |
 | **CDM Smith** | Bachelors - Electrical/Commissioning Intern (Summer 2027!) | Florida | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac09dc3372c01f6cd72c5cb) |
-| **Barry-Wehmiller** | Entry-Level Field Service Engineer - January 2027 Start | United States | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abea727d9621c5b28390819) |
-| **Siemens Energy** | Field Service Engineer - Early Career Engineering Training Program (P) | Chattanooga, TN | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6abe73384ac55253f5d60921) |
-| **Canon Information Technology Services, Inc.** | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-10-01 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6abe094e064da25272dffacb) |
-| **Tetra Pak** | Future Talent -Maintenance Engineer Trainee | East Coast | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf5d9f064da25272e04e3d) |
-| **Kuka Systems GMBH Branch Office Paris** | Field Service Engineer - Tampa, Florida, US | Tampa, FL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf1e18064da25272e04718) |

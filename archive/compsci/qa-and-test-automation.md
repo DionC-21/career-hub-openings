@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-420 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+415 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nivagen Pharmaceuticals, Inc.** | In Process QA Specialist | Sacramento, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abedf6a0e027c0f3b39b86d) |
+| **Zachary Piper Solutions** | QA Specialist I - 174844 | Rockville, MD | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe8f96372c01f6cd724599) |
 | **Milwaukee Valve Company, LLC.** | QA Associate | Prairie du Sac, WI | Entry-level job | 2026-09-30 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6abd4855372c01f6cd71f98f) |
 | **Philips** | Intern - System Test Automation Engineer – San Diego, CA – Summer 2027 | San Diego, CA | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdbeffd9621c5b2838d916) |
 | **BRIDOR** | Quality Assurance / Quality Control (QA/QC) Extern | Vineland, NJ | Entry-level job | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdf14d0e027c0f3b3977d8) |
@@ -419,10 +421,3 @@
 | **ORC** | Right of Way QA/QC Specialist - Remote | Remote (Virtual) - US - US (Primary) | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4af4504f64ba41dcb5b922) |
 | **Barrett Petfood** | Brainerd Mill QA Tech Multiple shifts available | Brainerd, MN | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b7a79971cd25b06f978c1) |
 | **Impulse Space** | Test Automation Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b5c2d11a6a46675fe4) |
-| **Tessera Data** | Income Verification QA Analyst, Truework | Nashville, TN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b14ff9cbb100d1ab0ca7) |
-| **Plume** | System QA Intern | Union City, CA, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4855215d7b097d2df39e7a) |
-| **Nokia** | Test Automation Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1153bb69bd827926af3352) |
-| ↳ | Event-Driven Automation UI QA Student | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b0778d8d624381aa2356) |
-| ↳ | Deep Packet Inspection QA Student | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b05e34c4af7a79ab483a) |
-| ↳ | Software/QA Development Coop | 1 Robbins Road, Westford, Massachusetts, 01886-4113, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f23de58feca91f14923d5a) |
-| **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488ee54f64ba41dcb59223) |

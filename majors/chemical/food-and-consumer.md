@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-14 postings from the last 90 days, newest first. Updated 2026-12-30.
+13 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -19,4 +19,3 @@
 | **Ingredion Incorporated** | Sweetener Food Science Intern (Summer 2027) | Bedford Park, IL | Internship | 2026-10-25 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6aa47a6bf7baf881567cee15) |
 | **OSI Group** | Food Science/ Quality Assurance/ Food Science Summer Internship 2027- Riverside, CA | Riverside, CA | Internship | 2026-10-15 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6ab3e4377bd08137133145be) |
 | **nutpods** | Food Science Intern | Bellevue, WA | Internship | 2026-10-12 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6acd765b3c831dc4086c2504) |
-| **Ingredion Incorporated** | Customer Innovation Food Science Intern: Differentiated Services | Bridgewater, NJ | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abd34d4d9621c5b2838a7dd) |

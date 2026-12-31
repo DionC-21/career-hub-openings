@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-390 postings from the last 90 days, newest first. Updated 2026-12-30.
+390 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, AZ | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a04323c9935090aedcae) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
+| **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, Arizona | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35dfe923c9935090aee567) |
 | **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
 | **Boehringer Ingelheim** | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6af7ec4a35427cce9bb2ae6c) |
 | **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
@@ -395,4 +396,3 @@
 | **Cleveland-Cliffs** | Material Science/Metallurgical Engineering Intern | Rockport, IN | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa3ec38422289703bd641c3) |
 | **Urschel** | Materials & Manufacturing Engineering Intern | Chesterton, IN | Internship | 2026-10-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6abfc0738ff3fb9b3bc78a02) |
 | **Swarm Aero** | Composite Engineering (M&P) Intern (Summer 2027) | Oxnard, CA | Internship | 2026-10-02 ~10:06 AM | [Apply](https://jobright.ai/jobs/info/6aa3bdb5959a10d7230d3a69) |
-| **Wagstaff, Inc.** | Metallurgical Engineer 1 TS | Spokane, WA, US | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a123bb49fdbf21f36cb5aad) |

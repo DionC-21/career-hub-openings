@@ -2,12 +2,15 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-194 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+197 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **General Motors** | Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling | Warren, MI | Internship | 2026-12-26 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6a8330be379c304e892f5716) |
 | **Xanterra Travel Collection** | *Summer 2026 Sustainability Intern - Oasis at Death Valley | Death Valley, CA | Internship | 2026-11-06 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6aee2782c7498922fe0c8ef9) |
+| **AMPS** | Energy Modeling Internship (Summer 2027) | Downers Grove, IL | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6e7cd9621c5b2838f20c) |
+| **Getinge** | Engineer I, Sustainability, Defined Term - Wayne, NJ Job Details / Getinge | Wayne, NJ | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe590dd9621c5b2838ee5b) |
+| **Olin** | Sustainability Intern - 2027 | Houston, TX | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa1c55e0ffb3d4fea6b6ffc) |
 | **Molson Coors Beverage Company** | Supply Chain Environmental & Sustainability Intern | Milwaukee, WI | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb6c064da25272dfef53) |
 | **Kawi Energy Group Corp** | Energy Engineer 9.26 | New Brunswick, NJ | Entry-level job | 2026-09-30 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6a98998911f73b6462c8f991) |
 | **Trane Technologies** | Energy Engineer | Willowbrook, Illinois of America | Entry-level job | 2026-09-30 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/69eb4b5016b2612c2a11aca1) |

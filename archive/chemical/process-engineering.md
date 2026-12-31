@@ -2,11 +2,23 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-551 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+560 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Dennis Group** | Entry Level Process Engineer (Start Summer 2026) | Austin, TX | Internship | 2026-11-02 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a6bcbcaca1f9338465fc6ed) |
+| **Dexcom** | Process Engineer 1 | San Diego, CA | Entry-level job | 2026-10-01 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6abed854d9621c5b28391dca) |
+| **Lam Research** | Summer 2027 - Process Engineering Intern - PhD | Fremont, CA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec8dd4ac55253f5d62d0f) |
+| **Coherent Corp.** | Process Engineer - DMG (Diamond Material Growth) | Saxonburg, PA | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6aa977303387a3d9b67d53cf) |
+| **First Solar** | AI/ML Process Engineering Intern (Spring 2027) | Perrysburg, OH | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abe9406064da25272e019ea) |
+| **Teledyne Technologies Incorporated** | Process Development Engineer | US - Mountain View, CA of America | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6a5428dd8ef95364ead949c4) |
+| **KBI Biopharma** | Process Development Associate I/II | Durham, NC | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a722f08cb96192a3684c797) |
+| **Lockheed Martin** | Signal Image Process Engineer - E2 | Orlando, FL | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6abda66cd9621c5b2838d4d3) |
+| **Robynex Automation** | Process Engineering Intern | Ada, MI | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6774064da25272e006d3) |
+| **Olin** | Process Technology Engineer Intern - Summer 2027 | Russellville, Arkansas | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6ab4570b7bd0813713317425) |
+| **Freeform** | Process Engineer (Advanced R&D) | Los Angeles, CA | Entry-level job | 2026-10-01 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6a0704a09f57175bd581f0e8) |
+| **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - R&D Coffee Process Engineer | Burlington, MA | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abe815a064da25272e01290) |
+| **ALKEGEN** | Corporate Engineering - Process Engineer I | Buffalo, NY | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac1bcf78ff3fb9b3bc7dea2) |
 | **Vishay Intertechnology, Inc.** | Process Engineer Intern | Columbus, Nebraska | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdba668ff3fb9b3bc71f2f) |
 | **Chobani** | Intern - Process Engineering Job Details / Chobani | New Berlin, NY | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdb0518ff3fb9b3bc71d49) |
 | **1KOMMA5°** | Internship Process & Operations - Energy (m/f/d) | United States | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6aaafb32f6bd9d2d17c1ab3b) |
@@ -554,6 +566,3 @@
 | ↳ | Process Engineer, Iowa City Beauty Care Plant | IOWA CITY, Iowa of America | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a3f2545ce7cce40b3423195) |
 | ↳ | Process Engineer, Iowa City Oral Care | Iowa City, Iowa of America | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a3d6377882f121f56a3733d) |
 | **Phoenix Tailings** | 3.5.Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a1d93a66b135014dbc96d47) |
-| ↳ | Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f423dd1f90bd6ae23d3a81) |
-| **Packaging Corporation of America** | Engineer Process I | Filer City, MI 49634, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1ba55d547e292ae139e487) |
-| **IKO North America** | Chemical Process Engineer Co-Op - Fall 2026 | Seville, OH | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e4338beb4d73cb6230cb2) |

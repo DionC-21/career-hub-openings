@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,509 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,499 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vestacy** | Jr. Packaging Engineer | New York City metropolitan area | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad633f53dc655658d8e332e) |
 | **AjaxTocco Magnethermic** | Mechanical Designer | Warren, OH | Entry-level job | 2026-10-19 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ad627a5e4b94611ab83b6db) |
 | **Lockheed Martin** | Mechanical Design Engineer Asc -Level 1 | Grand Prairie, TX | Entry-level job | 2026-10-19 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6acff3e8c9f40bec907ff10d) |
 | **MechSpire** | Product Development Engineer | Ohio | Entry-level job | 2026-10-19 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6ad5c3b4950ef68d51830ef8) |
@@ -228,6 +229,9 @@
 | **Grumman/Butkus Associates** | Design Engineering Intern (Summer/Co-Op 2027) | Hoboken, NJ | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac081ea064da25272e0954b) |
 | **Entergy** | Student Intern, Nuclear Design Engineering, Summer 2027 Job Details / Entergy | Jackson, MS | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08de6372c01f6cd72c477) |
 | **AMD** | Spring/Summer 2027 Masters Photonics Design Engineering Co-Op | San Jose, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac046ec372c01f6cd72b73a) |
+| **Cadence** | Product Engineering Internship, Electronics Hardware Design (Fall 2026) | Burlington, MA | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a8d4a87a5639a4810325876) |
+| **Peak Energy** | Mechanical Design Intern (Fall 2026) | Burlingame, CA | Internship | 2026-12-03 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6a38d0301232144fb15691c3) |
+| **ATI** | Design Engineering Intern - Summer 2026 | Irvine, CA | Internship | 2026-11-30 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b0ddea6c5b0bc482623f68e) |
 | **Galloway & Company, LLC** | Mechanical Design Engineer | Johnstown, Colorado | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abd52ab4ac55253f5d5cc8b) |
 | **Dynareon** | Design Engineer | United States | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abecb4d372c01f6cd725df8) |
 | **Honeywell Technologies** | R&D Engineer/Scientist I | McCook, IL | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec548372c01f6cd7258c6) |
@@ -242,9 +246,6 @@
 | **RTX** | Aftermarket and Sustainment Engineering - CE Design Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abecd978ff3fb9b3bc760d4) |
 | ↳ | Aftermarket and Sustainment Engineering - Repair Design Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef316372c01f6cd726a75) |
 | **Northrop Grumman** | Sentinel - Mechanical Design Associate/Engineer - 19523 | Roy, UT | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abdab20d9621c5b2838d591) |
-| **Cadence** | Product Engineering Internship, Electronics Hardware Design (Fall 2026) | Burlington, MA | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a8d4a87a5639a4810325876) |
-| **Peak Energy** | Mechanical Design Intern (Fall 2026) | Burlingame, CA | Internship | 2026-12-03 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6a38d0301232144fb15691c3) |
-| **ATI** | Design Engineering Intern - Summer 2026 | Irvine, CA | Internship | 2026-11-30 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b0ddea6c5b0bc482623f68e) |
 | **Monolithic Power Systems, Inc.** | CAD intern | San Jose, CA | Internship | 2026-09-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6abd8bdf8ff3fb9b3bc71491) |
 | **Boston Scientific** | Mechanical Design Engineer I | Arden Hills, MN | Entry-level job | 2026-09-30 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6a992a808a8b765bc55f1db5) |
 | **Marvell Technology** | Product Engineer Intern, BS - Summer 2027 | Santa Clara, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd5b3b064da25272dfd291) |
@@ -1504,14 +1505,3 @@
 | **Sandisk** | System Product Engineer (New or Recent Graduate) | Milpitas, CA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a2c70c5f1751b183c818847) |
 | **Doble Engineering** | Mechanical Design Engineer I - Local candidates only | Accident, MD | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a263644757ade085b6b2d3e) |
 | **Teledyne Technologies Incorporated** | Product Engineer | US - Torrance, CA of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a51c0fd78e364789ca5c3e3) |
-| **SharkNinja** | Fall 2026: Product Design Engineering Co-op, Shark (July/August to December) | Needham, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a476c8a8204a812e98cbab3) |
-| **PACCAR** | Associate Mechanical Design Engineer - Hood Design | Kirkland, WA, US, 98033 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a485432c2d11a6a46674629) |
-| **MacLean-Fogg** | Tool Design Engineer | 1000 Allanson Rd, Mundelein, Fastener Solutions, 60060, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a478bd14f64ba41dcb5704b) |
-| **Kimley-Horn** | CAD Intern | Nashville, TN, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a30f4f7afabbe533fb8cd47) |
-| **KION North America** | Mechanical Design Engineer | Summerville, SC | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a42c08ca5e15b106837a101) |
-| **Hydro-Dyne Engineering, Inc.** | Mechanical Design Engineer I | CLEARWATER, FL 33762 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2c6f83f1751b183c8187d4) |
-| **Hubbell Incorporated** | Associate Design Engineer- LeRoy, NY Job Details / Hubbell Incorporated | LeRoy, NY, US, 14482 | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ea22c2d11a6a4667340c) |
-| **Framatome North America** | Early Career Mechanical Design Engineer | Richland, WA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4528f40dd56c76cc2f2812) |
-| **Dynamic Engineering Consultants, PC** | Design Engineer - Dynamic Traffic | Belmar, NJ, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a35ddf5ce501060b5cf59bd) |
-| **DKS Associates** | Traffic Design Engineering EIT | Seattle, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a39d79d214ae004c7a20c10) |
-| **Cervélo** | Design Engineer | Aliso Viejo, CA of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4705388204a812e98cad21) |

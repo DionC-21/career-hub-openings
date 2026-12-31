@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,490 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,469 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | **OCLC** | Security Engineer Intern | Dublin, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b1741f4de7588c096cb1a07) |
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op | Jackson, MS | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
 | **Mission Technologies, a division of HII** | Cyberspace Defensive Analyst 1 | Fort Meade, Maryland | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b1247c859467c9f3c09a3f1) |
+| **DENPRO** | IT Security Analyst | Bryans Road, MD | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f035dc2f7ffbf87d6e9b) |
 | **CrowdStrike** | Information Security Launch Intern (Summer 2027) | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b343f42cf95b79b8de65f19) |
 | **Wellmark Blue Cross and Blue Shield** | Security Analyst Internship | Des Moines, IA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3439568c97ce6de2978d9a) |
 | **AMH** | Identity and Access Management (IAM) Intern | Las Vegas, NV | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b34129fcf95b79b8de64fc5) |
@@ -643,7 +644,6 @@
 | ↳ | Intern, R&D Graduate Year-Round - Cyber Security Initiatives, Onsite | Albuquerque, NM | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6b058a7163d280053ef83048) |
 | **Servco Pacific Inc.** | 2027 Summer Intern - Cybersecurity Analyst | Honolulu, HI | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6b04efdbb4933fb9f43624a5) |
 | **Encompass Health** | IT Security Student Intern - Summer 2027 | Birmingham, AL | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6ab19bc9d2a93d5a97ebbd83) |
-| **DENPRO** | IT Security Analyst | Bryans Road, MD | Entry-level job | 2026-11-24 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b05995ad43f730eab594781) |
 | **Amazon** | Security Incident Response, Security Engineer, US Amazon Dedicated Cloud Security | Herndon, VA | Entry-level job | 2026-11-24 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae8b5f8777c336eb6d65415) |
 | **SAIC** | Junior Cybersecurity Specialist | Arizona | Entry-level job | 2026-11-24 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b0493962d88b678f117771a) |
 | ↳ | Junior Cybersecurity Specialist | United States | Entry-level job | 2026-11-24 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b0493a2b4933fb9f435f22d) |
@@ -1475,24 +1475,3 @@
 | **Northrop Grumman** | 2027 Associate Systems Security Engineer - Roy UT | Roy, UT | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abe9b370e027c0f3b399c3a) |
 | **North Carolina Department of Agriculture and Consumer Services** | Internship / SSB / IOD / Cyber Section North / Marquette/Sault Ste. Marie | Marquette, MI | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abd5575d9621c5b2838ba17) |
 | **Louisiana Economic Development** | Cyber Security Engineer – Entry Level | Lafayette, LA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a9e9a7bf6ea002358295ecd) |
-| **Sensiba LLP** | Cybersecurity Intern, Penetration Testing Services - Summer 2027 | United States | Internship | 2026-10-01 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6a97915f3dcc3366e3e53719) |
-| **Amazon** | Cloud Systems Engineer I, ADC System Security Engineering | Arlington, VA | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6abebe3c0e027c0f3b39a8aa) |
-| **Microsoft** | Research Intern - Security Research Group, Microsoft Research Redmond | Redmond, WA | Research | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abed9d5372c01f6cd72627e) |
-| **MITRE** | Cyber Defense Intern | Honolulu, HI | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abebc9a0e027c0f3b39a77c) |
-| **SeatGeek** | Security Engineer - Internship | New York, NY | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abecd4c372c01f6cd725eb9) |
-| **Innovative Defense Technologies (IDT)** | Industrial Security Operations Intern - JobID-0314 | Arlington, VA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec97a0e027c0f3b39b097) |
-| ↳ | Industrial Security Operations Intern | Mount Laurel, NJ | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec9758ff3fb9b3bc75ee7) |
-| ↳ | Industrial Security Operations Intern | San Diego, CA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abec965372c01f6cd725d08) |
-| **Strategic Growth Partners** | Entry-Level Cyber Exercise Planner | Doral, FL | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abed9ab4ac55253f5d632d0) |
-| **California Correctional Health Care Services** | Cybersecurity Assistant | Sacramento, CA | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6abec62ed9621c5b283915c9) |
-| **First Quality** | Cyber Security Analyst | Pennsylvania | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a9ad190fe45b8490f6047db) |
-| **Innovative Defense Technologies (IDT)** | Industrial Security Operations Intern | Arlington, VA | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeae6c064da25272e021db) |
-| **PPL Corporation** | Summer 2027 - Cybersecurity Intern | Louisville, KY | Internship | 2026-10-01 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6abe92558ff3fb9b3bc748b4) |
-| **PPL Electric Utilities** | Summer 2027 - Cybersecurity Intern | Allentown, PA | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6abe75ac0e027c0f3b398df1) |
-| **Booz Allen Hamilton** | Enterprise Cybersecurity Data Loss Prevention Intern | McLean, VA | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6aa393ad626f9945308b1a20) |
-| ↳ | Cybersecurity Engineer, Junior | El Segundo, CA | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6ab57246b3db59402d0fcb9d) |
-| **Arrowhead Pharmaceuticals** | Information Security Analyst I | Madison, Wisconsin | Entry-level job | 2026-10-01 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6a4d405a35e45603c4bb326d) |
-| **DCCA** | SME - Cybersecurity | Bethesda, MD | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe560f0e027c0f3b398514) |
-| **Activision** | Activision 2027 Summer Internships - Information Security | Los Angeles, CA | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6aa5e274a77a53f5a1572569) |
-| **Master Electronics** | Junior SOC Analyst | Phoenix, AZ | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ab43f3b0e0ae54eeea4772e) |
-| **COMPUTEK Dental Systems** | Cyber Security Analyst | Fort Collins, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf360e0e027c0f3b39cbcb) |

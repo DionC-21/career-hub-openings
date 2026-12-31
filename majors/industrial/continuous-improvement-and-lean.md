@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-289 postings from the last 90 days, newest first. Updated 2026-12-30.
+287 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -293,5 +293,3 @@
 | ↳ | Continuous Improvement Manufacturing Internship | Los Angeles, CA | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa3b080959a10d7230d3443) |
 | ↳ | Continuous Improvement Manufacturing Internship | Los Angeles, CA 90021 | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa5ef3d42411952ff9aa986) |
 | ↳ | Continuous Improvement Manufacturing Internship | Milwaukee, WI | Internship | 2026-10-02 ~7:38 AM | [Apply](https://jobright.ai/jobs/info/6aa5ecca930bff471a2a0793) |
-| **Mortenson** | Lean Engineer I | Minneapolis, MN | Entry-level job | 2026-10-01 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6abeaa05372c01f6cd724d82) |
-| **Kroger** | Spring 2027 Process Improvement Intern-Supply Chain | Riverside, CA | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6fff4ac55253f5d606e4) |

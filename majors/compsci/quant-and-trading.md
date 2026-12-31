@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2026-12-30.
+152 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -158,7 +158,3 @@
 | **GlobalFoundries** | Quantum Technology Services Intern (Summer 2027) | Malta, New York | Internship | 2026-10-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ab6f86e39fd8792cb73cf77) |
 | **IBM** | Quantum Characterization Engineer | Yorktown Heights, NY | Entry-level job | 2026-10-06 ~5:51 AM | [Apply](https://jobright.ai/jobs/info/6ab2b1dd8254c44790e56c5e) |
 | **Intropic** | Quantrepreneur Intern - Engineering | London, UK | Internship | 2026-10-02 5:07 AM | [Apply](https://jobs.lever.co/intropic/c31c65cc-178d-4a50-bc6a-4f4b057f4381/apply) |
-| **Alta Genetics** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abeaa11d9621c5b28390952) |
-| **URUS Group** | Quantitative Genetics Intern | Madison, WI | Internship | 2026-10-01 ~4:09 PM | [Apply](https://jobright.ai/jobs/info/6abea04b064da25272e01cc0) |
-| **Booz Allen Hamilton** | University - Summer 2027 - Quantum Research Intern | Washington, DC | Research | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab452380e0ae54eeea47f3e) |
-| **Old Mission** | Quantitative Trader - 2027 Micro-Internship Program (January Start) | Chicago, IL | Internship | 2026-10-01 ~12:29 PM | [Apply](https://jobright.ai/jobs/info/6abe6e42372c01f6cd7235f0) |

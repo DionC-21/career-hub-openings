@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
 | **Microsoft** | Research Intern - Quantum Algorithms | Redmond, WA | Research | 2026-09-30 9:09 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557021663) |
 | **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL; NYC | Entry-level job | 2026-09-30 4:36 PM | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
 | **NVIDIA** | PhD Research Intern - Programming Systems | Santa Clara, CA | Research | 2026-09-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |
@@ -81,7 +82,6 @@ The title of these roles does not name the field, so read the posting before you
 | **DTCC** | Data Solutions Analyst - EDGE Program | Boston, MA; Tampa, FL | Entry-level job | 2026-09-10 6:14 PM | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214477) |
 | **AllianceBernstein** | Derivative Valuation Analyst | Nashville, TN | Entry-level job | 2026-09-10 | [Apply](https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Derivative-Valuation-Analyst_R0019733-2) |
 | **Navy Federal** | Summer Associate Internship - Fraud Data Governance | Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32310) |
-| ↳ | Security Workflow Engineer Intern | Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382) |
 | **Aramco Americas** | Research and Development Intern - Boston Research Center - 2027 Summer Student Program | Cambridge, MA | Research | 2026-09-08 6:27 PM | [Apply](https://aramcoservices.applytojob.com/apply/rnpFdnTdYb/Research-And-Development-Boston-Research-Center-2027-Summer-Student-Program) |
 | **Medpace** | Clinical Informatics Intern | Cincinnati, OH | Internship | 2026-09-08 6:04 PM | [Apply](https://careers.medpace.com/jobs/12988?icims=1) |
 | **Capital One** | Applied Research Intern | San Jose, CA; McLean, VA; NYC | Research | 2026-09-08 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-PhD--Applied-Research-Internship-Program---Summer-2027_R244323-1) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-105 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+108 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Primient** | Reliability Engineer 1 | Lafayette, IN | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6aa183810ffb3d4fea6b508a) |
+| **Olin** | Maintenance & Reliability Engineer | Manitowoc, WI | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6ab43a6f55e9168cf5ea525e) |
+| **Winchester Ammunition** | Maintenance & Reliability Engineer | Manitowoc, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa1ae4b0ffb3d4fea6b67bb) |
 | **MKS Inc.** | 2027 Spring Reliability Engineering Co-op (R20162) | Rochester, NY | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6aa19d072f936e4a53dacf6c) |
 | **Leonardo DRS** | 2027 Summer - Safety & Reliability Engineering Intern - Melbourne FL | Melbourne, FL | Internship | 2026-09-30 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6abb0057be5f1e932511862d) |
 | **MACOM** | Product Reliability Engineering Intern | Lowell, MA | Internship | 2026-09-29 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abc36efa9a644f96568af3e) |

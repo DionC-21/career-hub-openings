@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/aerospace/README.md) · [Certificates and courses](../learning/aerospace/README.md)
 
-24 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-30.
+24 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
 
 ## Society, career and company conferences
 

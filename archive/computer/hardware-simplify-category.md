@@ -2,12 +2,21 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-189 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+196 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Muon Space** | Electrical Engineer Intern | San Jose, CA | Internship | 2026-10-01 9:09 PM | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
+| **General Dynamics Mission Systems** | Electrical Engineering Intern | Dedham, MA | Internship | 2026-10-01 6:15 PM | [Apply](https://careers-gdms.icims.com/jobs/75284/job?mobile=true&needsRedirect=false) |
+| ↳ | Electrical Engineering Co-op | Pittsfield, MA | Internship | 2026-10-01 6:15 PM | [Apply](https://careers-gdms.icims.com/jobs/74924/job?mobile=true&needsRedirect=false) |
+| ↳ | Integration and Test Engineer Intern | Canonsburg, PA | Internship | 2026-10-01 10:18 AM | [Apply](https://careers-gdms.icims.com/jobs/75271/job?mobile=true&needsRedirect=false) |
+| **Varda Space** | Flight Software Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) |
+| ↳ | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
+| **Keysight Technologies** | R&D Electrical Engineering Intern | Colorado Springs, CO | Internship | 2026-10-01 2:10 AM | [Apply](https://jobs.keysight.com/jobs/54664?icims=1) |
+| **Nordson** | Software Engineer Intern | East Providence, RI | Internship | 2026-10-01 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006) |
+| **Micron Technology** | DRAM Architecture Research Intern | San Jose, CA; Boise, ID | Research | 2026-10-01 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295) |
 | **Beta Technologies** | Software – Controls & Autonomy Intern | South Burlington, VT | Internship | 2026-09-30 7:21 PM | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399941009) |
 | **Base Power** | Electrical Engineering Intern | Austin, TX; San Carlos, CA | Internship | 2026-09-30 6:24 PM | [Apply](https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97/application?embed=true) |
 | **Focused** | Prototype Engineer | Austin, TX | Entry-level job | 2026-09-30 6:21 PM | [Apply](https://jobs.ashbyhq.com/focused/dac4ee5b-0004-42d2-a6e2-0f1fffe60ce9/application?embed=true) |
@@ -27,7 +36,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Skyworks** | Characterization Engineer Co-op | Thousand Oaks, CA | Internship | 2026-09-28 10:09 AM | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600/?ats=successfactors) |
 | **GlobalFoundries** | Device Engineer - ULP CMOS | Malta, NY | Entry-level job | 2026-09-27 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) |
 | **onsemi** | Test Engineer Intern - Intelligent Sensor Group - Test Engineering | Nampa, ID | Internship | 2026-09-25 6:08 PM | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506604) |
-| ↳ | Validation Engineer Intern | Nampa, ID | Internship | 2026-09-25 6:08 PM | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611) |
 | **Veranex** | Electrical Engineer Intern | Providence, RI | Internship | 2026-09-25 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/veranex/CANDIDATEPORTAL/jobs/4643) |
 | ↳ | Electrical Engineer Intern | Minneapolis, MN | Internship | 2026-09-25 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/veranex/CANDIDATEPORTAL/jobs/4636) |
 | **Mill** | Electrical Engineer Intern | San Bruno, CA | Internship | 2026-09-24 6:40 PM | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737766005) |
@@ -80,8 +88,6 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics Mission Systems** | Engineer Intern Co-op - Multiple Teams | Fort Wayne, IN | Internship | 2026-09-14 4:17 PM | [Apply](https://careers-gdms.icims.com/jobs/73842/job?mobile=true&needsRedirect=false) |
 | **Johns Hopkins Applied Physics Laboratory** | Engineer Graduate - Space Science Electronics | Laurel, MD | Entry-level job | 2026-09-14 1:39 PM | [Apply](https://careers.jhuapl.edu/jobs/60047?icims=1) |
 | **Viavi Solutions** | Software Engineer Co-op | Germantown, MD | Internship | 2026-09-14 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-Op_260005140-1) |
-| **Stanley Black & Decker** | Electrical Engineer 1 | Towson, MD | Entry-level job | 2026-09-14 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineer-1--Electrical_REQ-1000052382) |
-| ↳ | Software Engineer 1 - Motor Control | Towson, MD | Entry-level job | 2026-09-14 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineer-1--Software-Engineering---Motor-Control_REQ-1000052383) |
 | **Silicon Laboratories** | Software Engineer 1 - RAIL team | Austin, TX | Entry-level job | 2026-09-14 | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1) |
 | **Formlabs** | Electrical Engineer Intern | Somerville, MA | Internship | 2026-09-13 10:44 PM | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
 | **NVIDIA** | PhD Research Intern - Circuits | Santa Clara, CA; Durham, NC | Research | 2026-09-13 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174) |
@@ -140,6 +146,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Test Engineer Intern | Hillsboro, OR | Internship | 2026-08-31 1:25 AM | [Apply](https://careers.qorvo.com/job/Hillsboro-Test-Engineering-Intern-OR-97124/1421978100/?ats=successfactors) |
 | ↳ | SOI Design Engineer Intern | Greensboro, NC | Internship | 2026-08-31 1:25 AM | [Apply](https://careers.qorvo.com/job/Greensboro-SOI-Design-Intern-NC-27409/1421670100/?ats=successfactors) |
 | **Oshkosh** | Telematics Intern | Orlando, FL | Internship | 2026-08-31 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orlando-Florida-United-States/Telematics-Intern--Summer-2027-_R49827) |
+| **NXP Semiconductors** | Entry Level NVM Reliability Lab Engineer | Austin, TX | Entry-level job | 2026-08-31 | [Apply](https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302) |
 | **Moog** | Associate Design Engineer - PWB Design | Buffalo, NY | Entry-level job | 2026-08-31 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750) |
 | **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Internship | 2026-08-31 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884) |
 | **Schweitzer Engineering Laboratories** | Engineering Intern - Protection Systems Forensics | Pullman, WA | Internship | 2026-08-28 8:37 PM | [Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137) |

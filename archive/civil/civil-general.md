@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,435 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,431 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -432,6 +432,12 @@
 | ↳ | Civil Designer | 2250 Douglas Boulevard, Roseville, CA, 95661, US | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6a5a990a686b4755d1e16339) |
 | **Jefferson County Public Schools** | Associate Civil Engineer/ Civil Engineer | Golden, CO | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac4903e064da25272e131fe) |
 | **Entergy** | Student Intern Civil Engineering Summer 2027 Job Details / Entergy | Russellville, AR | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08dea8ff3fb9b3bc7c5ae) |
+| **WGI** | Intern - Civil Fall 2026 | San Antonio, TX, US | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6a3556e5649fdf16292f8904) |
+| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | San Jose, CA | Entry-level job | 2026-12-15 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/69e786aff8fa2f3ec32a8305) |
+| ↳ | 2025 Summer Civil Engineer Assistant | Santa Rosa, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a2924202d6c332ee52ea0ce) |
+| ↳ | 2025 Summer Civil Engineer Assistant | Walnut Creek, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/69ea2bc258811370cb131b0f) |
+| ↳ | 2025 Summer Civil Engineer Assistant | Redwood City, CA | Entry-level job | 2026-12-13 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/689498aa8c6d6b4426772d12) |
+| ↳ | 2025 Summer Civil Engineer Assistant | Pleasanton, CA | Entry-level job | 2026-12-12 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/69e3989e91e75b75f04efc0c) |
 | **Martin/Martin, Inc** | Seasonal Intern - Civil - Denver | Lakewood, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abeacb0d9621c5b28390a28) |
 | **DLR Group** | Civil Engineering Intern / Summer 2027 | Omaha, NE | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee7784ac55253f5d6393a) |
 | ↳ | Civil Engineering Intern / Summer 2027 | Orlando, FL | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abed285372c01f6cd726073) |
@@ -454,12 +460,6 @@
 | **North Carolina Department of Agriculture and Consumer Services** | Civil Engineer (PW) | Dothan, AL | Entry-level job | 2026-10-01 ~10:40 AM | [Apply](https://jobright.ai/jobs/info/6abe60990e027c0f3b39866c) |
 | **HDR** | Civil Designer / EIT | Pittsburgh, Pennsylvania | Entry-level job | 2026-10-01 ~7:39 AM | [Apply](https://jobright.ai/jobs/info/6a3623b6649fdf16292fb036) |
 | **McMillen** | Civil Design Tech I | Boise, ID | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abf63444ac55253f5d64c96) |
-| **WGI** | Intern - Civil Fall 2026 | San Antonio, TX, US | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6a3556e5649fdf16292f8904) |
-| **BKF Engineers** | 2025 Summer Civil Engineer Assistant | San Jose, CA | Entry-level job | 2026-12-15 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/69e786aff8fa2f3ec32a8305) |
-| ↳ | 2025 Summer Civil Engineer Assistant | Santa Rosa, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a2924202d6c332ee52ea0ce) |
-| ↳ | 2025 Summer Civil Engineer Assistant | Walnut Creek, CA | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/69ea2bc258811370cb131b0f) |
-| ↳ | 2025 Summer Civil Engineer Assistant | Redwood City, CA | Entry-level job | 2026-12-13 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/689498aa8c6d6b4426772d12) |
-| ↳ | 2025 Summer Civil Engineer Assistant | Pleasanton, CA | Entry-level job | 2026-12-12 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/69e3989e91e75b75f04efc0c) |
 | **North Carolina Department of Agriculture and Consumer Services** | CIVIL DESIGNER | Cary, NC | Entry-level job | 2026-09-30 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abd7fa3372c01f6cd720e9d) |
 | **Pinnacle Engineering Group** | Civil Engineer Intern | Milwaukee, WI | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abb0755be5f1e9325118727) |
 | ↳ | Civil Engineer Intern | Oak Brook, IL | Internship | 2026-09-30 ~5:44 PM | [Apply](https://jobright.ai/jobs/info/6abb074fbe5f1e9325118725) |
@@ -1437,7 +1437,3 @@
 | **DB Sterlin Consultants, Inc.** | Civil Engineer Associate I | DBS Headquarters - Chicago, IL 60606 | Entry-level job | 2026-07-05 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a394a326484fb75f2b30817) |
 | **Jacobs** | Entry Level Civil Engineer - FED/ARL | Arlington, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a110c5412f8b43cf3988e9c) |
 | **Laveer Engineering** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a48d8a15d7b097d2df3a887) |
-| **Westwood Professional Services** | Civil Staff Engineer, Renewables | Englewood, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0ef69c80bf0430c7630078) |
-| **Langan Engineering & Environmental Services** | Civil Engineer - Entry Level | Princeton, NJ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/68d755fc7a37c712687c8c78) |
-| **Knight Piesold** | Civil Engineer - Junior | Denver, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a480772971cd25b06f93555) |
-| **HBK Engineering, LLC** | Graduate Engineer - Civil | Greenwood Village, CO | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2af457d3ec8317fe14617a) |

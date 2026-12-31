@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+67 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Burns & McDonnell** | Project Controls Intern - Construction (Dallas) | Dallas, TX | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6aa1726a0ffb3d4fea6b4c41) |
 | **Kiewit** | Project Controls Intern - Kiewit Infrastructure Engineers (Summer 2027) | Lone Tree, CO | Internship | 2026-09-25 ~3:09 PM | [Apply](https://jobright.ai/jobs/info/6a9a664bfe45b8490f603a84) |
 | **Bechtel Corporation** | 27 Intern / US / Project Controls Engr | United States | Internship | 2026-09-25 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ab535ec9d4843569fe4869e) |
 | **Mott MacDonald** | Graduate Project Controls Specialist - 2027 | Boston, MA | Entry-level job | 2026-09-24 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6ab5b5d2b3db59402d0fec0c) |

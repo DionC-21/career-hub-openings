@@ -2,13 +2,17 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-289 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+293 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Trinnex** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6b181ce5a9b2dca430aef569) |
 | **CDM Smith** | Environmental Engineer - Water Services - (Fall 2026 Grads!) | Edison, NJ | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b181ec575229156218a12cf) |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Internship | 2026-10-05 ~8:46 PM | [Apply](https://jobright.ai/jobs/info/6ac41db28ff3fb9b3bc84225) |
+| **Tetra Tech** | Entry Level Civil/Environmental Engineer (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (June 2027 Start) – Goshen, Rochester or NY office | Goshen, NY | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ab2c6598254c44790e57484) |
+| **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Omaha) | Omaha, NE | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa172a8dbc0e60e37e1151d) |
+| **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a6da286ca1f933846604706) |
+| **WSP** | Early Professional, Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2b720e027c0f3b397ec5) |
 | **Geosyntec Consultants** | Intern/Co-Op-Civil/Environmental Engineer | Davis, CA | Internship | 2026-09-30 ~8:07 PM | [Apply](https://jobright.ai/jobs/info/6abd87be4ac55253f5d5dfda) |
 | **Maul Foster & Alongi, Inc.** | Staff Civil or Environmental Engineer - Kellogg | Kellogg, Idaho | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd56b74ac55253f5d5cde3) |
 | **Fishbeck** | Environmental Engineering/Geology Intern - Summer 2027 | Kalamazoo, MI | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6abd22ed8ff3fb9b3bc6e7dc) |
@@ -216,8 +220,8 @@
 | **Haley & Aldrich** | Staff Environmental Engineer, Environmental Scientist, or Geologist 1 | San Jose, CA | Entry-level job | 2026-08-09 | [Apply](https://jobright.ai/jobs/info/6a2706602056260dd6e84a6f) |
 | **WSP in the U.S.** | Site Civil Environmental Engineer | Richmond, VA | Entry-level job | 2026-08-07 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6a610af9ab14335fc0f16678) |
 | **Akkodis Group Nordics** | Environmental Engineer | Allen Park, MI | Entry-level job | 2026-08-06 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6a74b0a720b26a6e93f48362) |
-| **Micron Technology** | Environmental Engineer | Syracuse, NY - Downtown Office, US | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a0ca85822d0d34036c96b66) |
-| ↳ | Environmental Engineer | Syracuse, NY - Downtown Office of America | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a52a89a8ef95364ead8f43f) |
+| **Micron Technology** | Environmental Engineer | Syracuse, NY - Downtown Office of America | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a52a89a8ef95364ead8f43f) |
+| ↳ | Environmental Engineer | Syracuse, NY - Downtown Office, US | Entry-level job | 2026-08-06 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a0ca85822d0d34036c96b66) |
 | **Trinnex** | Junior Environmental Engineer - Water Services | Virginia Beach, VA | Entry-level job | 2026-08-05 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a73727a32ebbc14ffb4f077) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Engineer - Middle Cedar Watershed | Iowa | Entry-level job | 2026-08-04 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a724bfc02d93145bf893d0a) |
 | **Packaging Corporation of America** | ENVIRONMENTAL ENGINEER CO-OP (VALDOSTA MILL) | Valdosta, GA | Internship | 2026-08-04 | [Apply](https://jobright.ai/jobs/info/6a426206ff87fd527f984287) |

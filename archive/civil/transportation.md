@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-726 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+732 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,18 @@
 | **WSP in the U.S.** | Transportation Planning Intern - Summer 2026 | Philadelphia, PA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6ae50bf3fb2cd420ace5c5f0) |
 | ↳ | Traffic Engineering Co-op - Spring/Summer 2026 | Philadelphia, PA | Internship | 2026-10-09 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6ac9208fd4a5a03707410de7) |
 | **Gresham Smith** | Transportation Student Intern - Traffic (Fall 2026) | Tampa, FL | Internship | 2026-10-07 ~7:23 PM | [Apply](https://jobright.ai/jobs/info/6ac6b1598ff3fb9b3bc8e974) |
+| **Kimley-Horn** | Transportation Planning Intern | Tampa, FL | Internship | 2026-10-01 ~11:44 PM | [Apply](https://jobright.ai/jobs/info/6ab3ec2ad2f5fbd604be050d) |
+| **Commonwealth of Massachusetts** | Highway Engineering Co-op Spring 2027 | Boston, MA | Internship | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6aac5a623dbb1f8967cea4c9) |
+| **Bartlett & West** | Engineer Intern (Rail Design) | Overland Park, KS | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abed952064da25272e03514) |
+| **The Massachusetts Executive Office of Labor and Workforce Development (EOLWD)** | Highway Engineering Co-op Spring 2027 | Boston, MA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6aac58273dbb1f8967cea453) |
+| **Civil & Environmental Consultants, Inc.** | Transportation Civil Engineering Intern- Summer 2027 | Cleveland, OH | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abed079064da25272e0329f) |
+| **Kimley-Horn** | Roadway Engineer | San Jose, CA | Entry-level job | 2026-10-01 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6a59e4dac8e3a473cb8a8ae7) |
+| **Schemmer** | Intern - Transportation | Lincoln, NE | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abea9e4064da25272e0203e) |
+| ↳ | Intern - Transportation | Omaha, NE | Internship | 2026-10-01 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6abea9e1d9621c5b2839093e) |
+| **California Correctional Health Care Services** | Transportation Engineer (Civil) | Marysville, CA | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe8dd30e027c0f3b399842) |
+| **State of Indiana** | Highway Engineering Assistant | West Lafayette, IN | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6abb1d2a3db4ca81fc7c6cdf) |
+| **HDR** | Traffic Engineering/Planning Intern (Summer 2027) | Omaha, NE | Internship | 2026-10-01 ~8:50 AM | [Apply](https://jobright.ai/jobs/info/6aa186903272060a8e3f02d8) |
+| **AECOM** | Transportation Engineer (EIT) | Middleton, WI | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abd638b4ac55253f5d5d275) |
 | **California Correctional Health Care Services** | Transportation Engineer | Crescent City, CA | Entry-level job | 2026-09-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6abdaccc4ac55253f5d5e935) |
 | **Jacobs** | Intelligent Transportation Systems (ITS), Security, Communications Systems Entry-Level Engineer | Boston, MA | Entry-level job | 2026-09-30 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6ab38d7116511e254891c2c1) |
 | **Ciorba Group, Inc.** | Roadway Intern | Chicago, IL | Internship | 2026-09-30 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6aaaef584be87a72913a2412) |
@@ -445,10 +457,10 @@
 | **Arcadis** | Roadway Transportation Engineer | Jacksonville, FL | Entry-level job | 2026-08-16 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/69d5b62e366bb95ba5546e84) |
 | ↳ | Roadway Design Intern | 501 Union Street, Suite 700D, Nashville, TN, 37219, US | Internship | 2026-08-16 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6a0f8a4972b52f7225f3ed69) |
 | ↳ | Roadway Design Intern | Nashville, TN | Internship | 2026-08-16 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6a5c90db4da96a42cfd9cd23) |
-| ↳ | Roadway Transportation Engineer | 1200 Riverplace Blvd, 4th Floor, Suite 425, Jacksonville, FL, 32207, US | Entry-level job | 2026-08-16 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/69d408bae63cea7a8b655f0b) |
 | ↳ | Roadway Transportation Engineer | Jacksonville, FL | Entry-level job | 2026-08-16 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6a554c0a2084cd792b47784e) |
-| **Bowman Consulting** | Traffic/Transportation Intern -Camp Hill, PA | Camp Hill, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f7fff619335383fb2d466) |
-| ↳ | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
+| ↳ | Roadway Transportation Engineer | 1200 Riverplace Blvd, 4th Floor, Suite 425, Jacksonville, FL, 32207, US | Entry-level job | 2026-08-16 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/69d408bae63cea7a8b655f0b) |
+| **Bowman Consulting** | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |
+| ↳ | Traffic/Transportation Intern -Camp Hill, PA | Camp Hill, PA | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f7fff619335383fb2d466) |
 | ↳ | Transportation Engineer I | Camp Hill, PA | Entry-level job | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a1a63f4c2a87d6cd3dff580) |
 | ↳ | Traffic/Transportation Intern (Summer 2026) | Exton, PA | Internship | 2026-08-15 ~11:57 PM | [Apply](https://jobright.ai/jobs/info/6a1a63e6e24ef3652582b689) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS Reg 5 Design Const Planning Traffic | Buffalo, NY | Entry-level job | 2026-08-15 | [Apply](https://jobright.ai/jobs/info/6a0cabae4d9320363687aa8b) |
@@ -726,9 +738,3 @@
 | **BGE, Inc.** | ROUND ROCK - Transportation, Internship | Round Rock, TX | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a13f314619335383fb3ecf4) |
 | **HDR** | Highway Intern | United States-California-Riverside | Internship | 2026-07-04 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a0f05e372b52f7225f3a7d1) |
 | ↳ | Roadway EIT/Coordinator | Denver, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f1b8ea8feca91f14921fcc) |
-| **RS&H** | Airfield Engineering Associate I | Philadelphia, PA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a19c887c2a87d6cd3dfb7d0) |
-| **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Holmes, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d549cfcfdc6132f94610af) |
-| **DKS Associates** | Traffic Design Engineering EIT | Seattle, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a39d79d214ae004c7a20c10) |
-| **Bowman Consulting** | Traffic/Transportation Intern -Burlington, NJ | Burlington, NJ | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f800b9f654b3359ce6552) |
-| ↳ | Traffic/Transportation Intern -Fort Washington, PA | Fort Washington, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a62259111f771d1a0c38c) |
-| ↳ | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |

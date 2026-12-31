@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-85 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+86 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Parsons Corporation** | Drone Program Specialist | Westminster, CO | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abc4cb0b23c6fb2b81a6241) |
 | **Southwest Airline Career Page** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 ~11:50 PM | [Apply](https://jobright.ai/jobs/info/6abdbb308ff3fb9b3bc71f37) |
 | **Swarm Aero** | Aircraft Engineering Intern (Summer 2027) | Oxnard, CA | Internship | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aa0adb9a2266b538d231d9b) |
 | **Southwest Airlines** | Summer 2027 Aircraft Engineering Internship | Dallas, TX | Internship | 2026-09-30 | [Apply](https://jobright.ai/jobs/info/6abdcf440e027c0f3b397374) |

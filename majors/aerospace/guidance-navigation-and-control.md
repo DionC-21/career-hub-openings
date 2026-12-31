@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-456 postings from the last 90 days, newest first. Updated 2026-12-30.
+451 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -457,8 +457,3 @@
 | **Pivotal** | Internship, GNC Engineering (Fall) | Palo Alto, CA | Internship | 2026-10-02 ~6:47 PM | [Apply](https://jobright.ai/jobs/info/6a737b216a034212ea027c8f) |
 | **United Launch Alliance (ULA)** | Embedded Flight Software Engineer 1 Job Details / United Launch Alliance | Centennial, CO | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac08e25372c01f6cd72c49c) |
 | **Apex** | Early Flight Software Engineer | Los Angeles | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ab1a72932552369083e3944) |
-| **Blue Canyon Technologies** | Guidance Navigation & Control Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee29e064da25272e03a27) |
-| **RTX** | Flight Control Software Engineering Intern (Summer 2027) (Open) | Cedar Rapids, IA | Internship | 2026-10-01 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6abeb9add9621c5b28390d35) |
-| **United Launch Alliance (ULA)** | Embedded Flight Software Engineer 1 | Centennial, CO | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6abecbfe8ff3fb9b3bc76039) |
-| **Varda Space** | Flight Software Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) |
-| ↳ | Avionics Engineering Intern | El Segundo, CA | Internship | 2026-10-01 5:03 AM | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |

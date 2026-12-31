@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-38 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+40 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bayer** | Formulation Development Spectroscopy Co-Op | Morristown, NJ | Internship | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe88dc8ff3fb9b3bc7451d) |
+| ↳ | Formulation Development Co-Op | Morristown, NJ | Internship | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abe88bc4ac55253f5d612ca) |
 | **Nitto Avecia** | MSAT Engineer I | Milford, MA | Entry-level job | 2026-09-26 | [Apply](https://jobright.ai/jobs/info/6a9b36cd138838706059733b) |
 | **Lonza** | MSAT Development Services Scientist I | Vacaville, CA | Entry-level job | 2026-09-24 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ab582b4d85922de20ce177e) |
 | **Sanofi** | 2027 Spring Co op CMC Synthetics Platform Process and Pharmaceutical Engineering Scientist Cambridge MA | Cambridge, MA | Internship | 2026-09-24 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6ab3dc390e0ae54eeea45132) |

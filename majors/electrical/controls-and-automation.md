@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,200 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,194 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ImageSFX** | Controls Engineering Intern – CA | Valencia, CA | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b21a4c09c305ccd9405b) |
+| ↳ | Controls Engineering Intern | Baltimore, MD | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b213d57a28677af89109) |
 | **Jacobs** | Junior Instrument & Controls Engineer-Semiconductor | Portland, OR | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) |
 | **Idaho National Laboratory** | Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power | Idaho Falls, ID | Research | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551) |
 | **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
@@ -1198,11 +1200,3 @@
 | **Relling** | Controls Engineer - New Grad | San Francisco, CA | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac708994ac55253f5d7ceaf) |
 | **Applied Engineering** | PLC Engineer | Fargo, ND | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac079d2d9621c5b28397d34) |
 | ↳ | PLC Engineer | West Fargo, ND | Entry-level job | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac079c78ff3fb9b3bc7c2d1) |
-| **EMCOR Group, Inc.** | HVAC Controls Design Drafter | New York, NY | Entry-level job | 2026-10-01 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a99d3218a8b765bc55f5b74) |
-| **HDR** | Instrumentation and Controls Engineering Intern | Bellevue, WA | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abedbc8064da25272e035fa) |
-| **Blue Canyon Technologies** | Guidance Navigation & Control Engineer Intern | Lafayette, CO | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee29e064da25272e03a27) |
-| **MACOM** | Embedded Hardware/Controls Intern | Morrisville, NC | Internship | 2026-10-01 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6abebdb3372c01f6cd7254a3) |
-| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Entry-level job | 2026-10-01 6:30 PM | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008) |
-| **LG Energy Solution Michigan** | Controls Systems Engineer | Westborough, MA | Entry-level job | 2026-10-01 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6abebea8d9621c5b283910e5) |
-| **Cortex EPCM LLC** | Controls Engineer | Saint Louis, MO, US | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6a5da71ac8e3a473cb8b5068) |
-| **Baxter - Made in Italy** | Controls Engineer I | Marion, NC 28752 | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6ac05b190e027c0f3b3a1009) |

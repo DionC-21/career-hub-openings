@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-396 postings from the last 90 days, newest first. Updated 2026-12-30.
+392 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -398,7 +398,3 @@
 | **Tetra Tech** | Civil or Environmental Engineering Tech (Landfill Construction Quality) – Goshen, NY or Woodbridge, NJ | Goshen, NY | Entry-level job | 2026-10-02 ~11:40 PM | [Apply](https://jobright.ai/jobs/info/6ab3c3637bd0813713313d0d) |
 | **Cleveland-Cliffs** | Environmental Engineering Intern | Columbus, OH | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa39b69959a10d7230d2b45) |
 | ↳ | Environmental Engineering Intern | Rockport, IN | Internship | 2026-10-02 ~1:52 PM | [Apply](https://jobright.ai/jobs/info/6aa48c8f8275e3a211760c12) |
-| **Tetra Tech** | Entry Level Civil/Environmental Engineer (Environmental Consulting: Remediation, Solid Waste Design, Facilities and Permitting) – (June 2027 Start) – Goshen, Rochester or NY office | Goshen, NY | Entry-level job | 2026-10-01 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ab2c6598254c44790e57484) |
-| **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Omaha) | Omaha, NE | Internship | 2026-10-01 ~11:16 AM | [Apply](https://jobright.ai/jobs/info/6aa172a8dbc0e60e37e1151d) |
-| **SCS Engineers** | Entry-level Civil or Environmental Engineer - Solid Waste | Tampa, FL | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6a6da286ca1f933846604706) |
-| **WSP** | Early Professional, Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-10-01 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6abe2b720e027c0f3b397ec5) |

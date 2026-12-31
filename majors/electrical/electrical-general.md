@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,500 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Electrical Engineering Intern- Summer 2027 | Lexington, KY | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6aada59e0ebc8fb2313eac8f) |
+| ↳ | Electrical Engineering Intern- Summer 2027 | Madison, WI | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6acff227fe7a9bd5a6b9adf8) |
+| ↳ | Electrical Engineering Intern - Summer 2027 | Milwaukee, WI | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6ae50bf2c3139b475b5b86da) |
+| ↳ | Electrical Engineering Intern - Summer 2027 | Seattle, WA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b23f9874f423626a864b1c5) |
+| **Tesla** | Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027) | Palo Alto, CA | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b2274c09c305ccd9405d) |
 | **Karman Space & Defense** | Electrical Engineer I | Seattle, WA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6afe1ca9f3e7976cc610c04a) |
 | **Moog Inc.** | Intern, Electrical Engineering | Buffalo, NY | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b33e64a7705faf5cbe8bbd1) |
 | ↳ | Intern, Electrical Engineering | Torrance, CA | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b356441dc2f7ffbf87d531e) |
@@ -79,6 +84,13 @@
 | ↳ | Electrical Engineering Intern (Summer 2027) | Los Angeles, CA | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afaf452484fef921e0469d8) |
 | **TTM Technologies** | Electrical Engineer I | Syracuse, NY | Entry-level job | 2026-12-30 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6b16df490e5f00f17d06836d) |
 | **Constellium** | Intern / Electrical Engineering | Ravenswood, WV | Internship | 2026-12-30 ~5:17 AM | [Apply](https://jobright.ai/jobs/info/6b0a943162c6023db30245fd) |
+| **Tutor** | Electrical Engineer, Robotics (Early Career) | Watertown, MA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36083fdc2f7ffbf87d7184) |
+| **Schaeffler** | Associate Electrical Engineer (E-Mobility) | Deer Park, IL | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6afc7f2f29e5a8844e658baa) |
+| **Naval Nuclear Laboratory (FMP)** | Electrical Engineer, Associate (Entry Level) | West Mifflin, PA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b17501ed3076a5cf9a9b9dd) |
+| ↳ | Electrical Engineer, Associate (Entry Level) | West Milton, NY | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b185ccecba916cb1a636a7f) |
+| ↳ | Electrical Engineer, Associate (Entry Level) | Schenectady, NY | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b177ffb846376c5e53cba9c) |
+| **McKinstry** | Electrical Engineering Intern | Seattle, WA | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6afe20e90324c008a17e4804) |
+| **Franklin Electric** | Fall 2027 Lab Engineering Co-op (Mechanical/Electrical) | Fort Wayne, IN | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6ab3e9f7ef911c35dffa21a7) |
 | **Forj Medical** | Electrical Engineering Intern - Summer 2027 | Saint Paul, MN | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b33ed2a29124bfbce9bbc35) |
 | **Qualis** | Early Career Electrical Design Engineer | Huntsville, AL | Entry-level job | 2026-12-29 9:43 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98) |
 | **Tallgrass** | Electrical Engineer — Early Career Rotational Program | Lakewood, CO | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b2968598c05d77f4127123b) |
@@ -124,9 +136,6 @@
 | **The Amatriot Group** | Electrical Engineer | Crane, IN | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b172a3b0e5f00f17d06bda8) |
 | **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | Palmdale, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b33493b76ff64cd1eb53bdb) |
 | **Nidec Motor Corporation** | Associate Electrical Engineer | Mankato, MN | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b1037592359c0f0a54e8c92) |
-| **Naval Nuclear Laboratory (FMP)** | Electrical Engineer, Associate (Entry Level) | West Mifflin, PA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6af298166d2bd34f89adb948) |
-| ↳ | Electrical Engineer, Associate (Entry Level) | West Milton, NY | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b185ccecba916cb1a636a7f) |
-| ↳ | Electrical Engineer, Associate (Entry Level) | Schenectady, NY | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b177ffb846376c5e53cba9c) |
 | **DC Water** | 811003-134:Summer Intern, Electrical Maintenance Services | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32715592f2f616f6bf4) |
 | **SmithGroup** | Electrical Engineering Intern 1 | Los Angeles, CA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b32cac9a1c613142a3bc02d) |
 | **PAE** | Entry-Level Electrical Engineer | Seattle, WA | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6aab554af6bd9d2d17c1c452) |
@@ -503,7 +512,6 @@
 | **DoorDash** | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Internship | 2026-12-21 ~6:15 AM | [Apply](https://jobright.ai/jobs/info/6ad2733f5290d4375c45323c) |
 | **Trane** | Electrical Engineer-1st Shift | Columbia, SC | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2b3f1590afa188b0bd112d) |
 | **Pride Mobility Products Corporation** | Junior Electrical Engineer - Pride | Duryea, PA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6a88bf05d34f700f87fca5e2) |
-| **Franklin Electric** | Fall 2027 Lab Engineering Co-op (Mechanical/Electrical) | Fort Wayne, IN | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6ab3e9f7ef911c35dffa21a7) |
 | **Dyno Nobel** | Engineering Intern - Electrical or Mechanical (Summer 2027) | Cheyenne, WY | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b20715622255db1d5b2ba30) |
 | **Baxter International** | R&D Intern - Electrical Engineering | Round Lake, IL | Internship | 2026-12-21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | **BAE Systems, Inc.** | Engineer I - Electrical Design | Westminster, CO | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2af6722c400b47be4a48ce) |
@@ -529,7 +537,6 @@
 | **Westwood Professional Services** | Electrical Engineering Intern | Westminster, CO | Internship | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6a98944e11f73b6462c8f7e4) |
 | **The Toro Company** | Electrical Design Engineer - Ditch Witch | Perry, OK | Entry-level job | 2026-12-20 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6ad03d9bc0dd9da253cf6b59) |
 | **Bartell Machinery Systems** | Electrical Engineer 1 | Rome, NY | Entry-level job | 2026-12-20 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6a7def150cd4a0703257c977) |
-| **Tutor Intelligence** | Electrical Engineer – Early Career - Robotics | Watertown, MA | Entry-level job | 2026-12-20 | [Apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true) |
 | **Raytheon** | Product Development Electrical Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b2c60fa8933287d37339bf5) |
 | ↳ | Product Development Electrical Engineer I (Onsite) | Provo, UT | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b2d261fbaa602310700bb7b) |
 | ↳ | Product Development Electrical Engineer I (Onsite) | Phoenix, AZ | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b2d263301d02c0be7f11b69) |
@@ -576,11 +583,7 @@
 | **Energy Transfer** | Intern – Engineering (Electrical Eng. Gas Operations, Oklahoma City) | Oklahoma City, OK | Internship | 2026-12-18 ~8:11 PM | [Apply](https://jobright.ai/jobs/info/6b25c0766b78cb6383707e20) |
 | **Applied Technical Services, LLC** | Summer Internship - Electrical Engineering (58834) | Colorado Springs, CO | Internship | 2026-12-18 ~8:11 PM | [Apply](https://jobright.ai/jobs/info/6b25b91cb389ac6326ac3519) |
 | **General Atomics** | Electrical Engineer - Product Design | Poway, CA | Entry-level job | 2026-12-18 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b00c47f0f536e0ba7277100) |
-| **WSP in the U.S.** | Electrical Engineering Intern- Summer 2027 | Lexington, KY | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6b0a2e94b80cc2b409d86d56) |
-| ↳ | Electrical Engineering Intern- Summer 2027 | Madison, WI | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6acff227fe7a9bd5a6b9adf8) |
-| ↳ | Electrical Engineering Intern - Summer 2027 | Minneapolis, MN | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6ae0d6a705a39c3e2c70d226) |
-| ↳ | Electrical Engineering Intern - Summer 2027 | Milwaukee, WI | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6ae50bf2c3139b475b5b86da) |
-| ↳ | Electrical Engineering Intern - Summer 2027 | Seattle, WA | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6b23f9874f423626a864b1c5) |
+| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Minneapolis, MN | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6ae0d6a705a39c3e2c70d226) |
 | ↳ | Early Career Electrical Engineer- Summer 2027 | 330 St. Charles Way, York, PA 17402 | Internship | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa476fb8275e3a211760741) |
 | ↳ | Early Career Electrical Engineer- Summer 2027 | Hamilton, NJ | Internship | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6aa474a0c1928370a285e02c) |
 | **Systems, LLC - Poweramp / DLM** | Electrical Engineer 1 | Germantown, WI | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6ad780f93dc655658d8ece20) |
@@ -984,7 +987,6 @@
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies | Laurel, MD | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b28ab8a4d453428b00317) |
 | **RTX** | Electrical Engineer - Test Hardware | McKinney, TX | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b08d8cff1146cbfb4936b) |
 | **Hyundai Motor Company** | Network/Electrical Validation Engineer Intern | Superior Township, MI | Internship | 2026-12-10 6:52 PM | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
-| **McKinstry** | Electrical Engineering Intern | Seattle, WA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6afe20e90324c008a17e4804) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Network/Electrical Validation Engineering Intern (Internship - Summer 2027) | Superior, MI | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aed8a62673928271baf13) |
 | **Snap Inc.** | Electrical Engineer | Los Angeles, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6aa9e7eb3387a3d9b67d7d51) |
 | **Koch Engineered Solutions** | Electrical CAD Designer | Bedminster, NJ | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ae2df67a33a3dfa735936ce) |
@@ -1019,7 +1021,6 @@
 | **Eaton** | Electrical Engineer | Raleigh, NC | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a8cbcd1cde3717f9e9bf00b) |
 | **Westinghouse Electric Company** | Electrical Engineer | Rock Hill, SC | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6af8228442ae65e2c8f3b063) |
 | **Western Area Power Administration** | Electrical Engineer (Protection) | Phoenix, AZ | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c3da4959ce4f699bfa81e) |
-| **Schaeffler** | Associate Electrical Engineer (E-Mobility) | Deer Park, IL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6afc7f2f29e5a8844e658baa) |
 | **RTX** | Electrical Engineer - Test Hardware | McKinney, TX | Entry-level job | 2026-12-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Electrical-Engineer---Test-Hardware_01892728) |
 | **Mission Technologies, a division of HII** | Electrical Engineer (Field Engineer) - 31114 | Huntsville, AL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b124838085aa0770a933307) |
 | **L3Harris Technologies** | Associate, Electrical Engineer Job Details / L3HHCM20 | Canoga Park, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1f3fd62e69ff207dfbf56a) |
@@ -1505,4 +1506,3 @@
 | **Bandera Electric Cooperative** | Electrical Engineer | Boerne, TX | Entry-level job | 2026-11-21 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ad27e9183ada13a9da0632f) |
 | **SpaceX** | New Graduate Engineer - Electrical | Hawthorne, CA | Entry-level job | 2026-11-21 1:20 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8957873002) |
 | **Lockheed Martin** | Electrical Engineering Intern | Grand Prairie, TX | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6afe954b21364a3788bcf030) |
-| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Columbia, MD | Internship | 2026-11-21 ~12:14 PM | [Apply](https://jobright.ai/jobs/info/6aa1dd873272060a8e3f28a2) |

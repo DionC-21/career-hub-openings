@@ -2,18 +2,18 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-422 postings from the last 90 days, newest first. Updated 2026-12-30.
+420 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Topstep** | Junior Software Development Engineer in Test (SDET) | United States | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309) |
+| **PCI Pharma Services** | QA Specialist I -Aseptic Core Monitor 2nd Shift | San Diego, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b355890dc2f7ffbf87d4fb7) |
 | **JBS USA** | 2ND SHIFT COLD SIDE QA | Worthington, MN | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3412eb8a2fac6e2201cc1d) |
 | **Pacific Cheese Co.** | QA Associate - 1st Shift | Reno, NV | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33fbc48a2fac6e2201c53a) |
 | **apexanalytix** | QA Automation Intern | Greensboro, NC | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6afb2c3e484fef921e0484b8) |
 | **Thermo Fisher Scientific** | QA Auditor I | Richmond, VA | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b172296cdbb1ec8fa4abeb4) |
 | **StructaLink Group** | Firmware & Software Test Intern | Mequon, WI | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a1cecf95b79b8de62e1a) |
 | **My-Take** | QA Support Engineer | Westborough, MA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b33a1a129124bfbce9ba88a) |
-| **PCI Pharma Services** | QA Specialist I -Aseptic Core Monitor 2nd Shift | San Diego, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355890dc2f7ffbf87d4fb7) |
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563) |
 | **Lagunitas Brewing Company** | QA Analyst | Petaluma, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b333c7376ff64cd1eb53a16) |
 | **ASML** | Internship- Platform Software Engineer In Test | San Jose, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6adbf0829e3e874dbfba2be5) |
@@ -426,5 +426,3 @@
 | **NSP Quality Meats** | QA Tech - 1st shift | Owasso, OK | Entry-level job | 2026-10-02 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6ac034e68ff3fb9b3bc7b5cf) |
 | **Primex International Trading Corp.** | QA 1 | Wasco, CA | Entry-level job | 2026-10-02 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6ac021ed372c01f6cd72ad36) |
 | **Hitachi Vantara** | Quality Assurance (QA) Intern | Norman, OK | Internship | 2026-10-02 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6abf88790e027c0f3b39d487) |
-| **Nivagen Pharmaceuticals, Inc.** | In Process QA Specialist | Sacramento, CA | Entry-level job | 2026-10-01 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6abedf6a0e027c0f3b39b86d) |
-| **Zachary Piper Solutions** | QA Specialist I - 174844 | Rockville, MD | Entry-level job | 2026-10-01 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6abe8f96372c01f6cd724599) |

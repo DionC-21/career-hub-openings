@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-33 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+37 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Annapolis Junction, MD | Annapolis Junction, MD | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a96fb7df5337b2cf731f07e) |
+| ↳ | University - 2027 Summer Games Systems Engineer Intern - Rome, NY | Rome, NY | Internship | 2026-10-01 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a96fb7dd13b4819f39de17e) |
+| **Activision** | Activision 2027 Summer Internships - Graphics Engineering | Playa Vista, CA | Internship | 2026-10-01 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5758c2ed333b4ea5c7051) |
+| ↳ | Activision 2027 Summer Internships - Graphics Engineering | Los Angeles, CA | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6aa5519a930bff471a29e38e) |
 | **Pro Integrate** | Game Designer / Gameplay Developer - Remote | New York, NY | Entry-level job | 2026-09-30 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abd62638ff3fb9b3bc7057b) |
 | **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering | San Francisco, CA | Internship | 2026-09-28 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6abaf77dee0b348be729c68c) |
 | **2K** | 2k Games - Engineering Graduate Program - Novato | Novato, CA | Entry-level job | 2026-09-28 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6aa81e6b82e82a31997c3d78) |

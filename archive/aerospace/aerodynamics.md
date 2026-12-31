@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-22 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+24 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Internship, Aerodynamics Engineering, New Programs Engineering (Winter/Spring 2027) | Hawthorne, CA | Internship | 2026-10-01 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6abee0f80e027c0f3b39b97d) |
+| **RTX** | Aerothermal Engineer Co-Op (January 2027) (Hybrid) | Aguadilla, PR | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abef31c064da25272e03d3b) |
 | **CFD Research Corporation** | (University of Alabama) INTERN - Hypersonic Research Engineer – M&S Summer 2027 | Huntsville, AL | Research | 2026-09-29 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6abbe5c0b23c6fb2b81a37a5) |
 | **Tesla** | Internship, Thermal Engineering, Aerodynamics (Winter/Spring 2027) | Fremont, CA | Internship | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab49921d2f5fbd604be3e74) |
 | **Gulfstream Aerospace** | Summer 2027 - IEF - Flight Sciences / Thermofluid Analysis Collegiate Intern | Savannah, GA | Internship | 2026-09-13 ~11:49 PM | [Apply](https://jobright.ai/jobs/info/6aa39003959a10d7230d268a) |

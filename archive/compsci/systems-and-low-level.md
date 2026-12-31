@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-384 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+386 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,13 @@
 | **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 Job Details / Advanced Energy Industries, Inc | Fort Collins, CO | Internship | 2026-11-05 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6ae8fbad777c336eb6d687b6) |
 | **Seagate Technology** | Embedded Software Engineer (Bachelor's Level, Summer 2026 Intern) | Longmont, CO | Internship | 2026-10-20 ~7:59 PM | [Apply](https://jobright.ai/jobs/info/6ad28f54c4290cef1412b9e5) |
 | **Advanced Energy** | Intern - Firmware Engineer - Fall 2026 | Fort Collins, CO | Internship | 2026-10-14 ~12:44 PM | [Apply](https://jobright.ai/jobs/info/6ac01c8e4ac55253f5d67ab7) |
+| **Ford Motor Company** | Embedded Software Engineer | Sunrise, FL | Entry-level job | 2026-10-01 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6abd3737372c01f6cd71ef1a) |
+| **Zipline** | Long Range Platform Embedded Firmware Intern (Summer 2027) | South San Francisco, CA | Internship | 2026-10-01 ~12:30 PM | [Apply](https://jobright.ai/jobs/info/6a84811ce12474455273aab5) |
+| **Emerson** | Embedded Firmware Development Engineer | Eden Prairie, MN | Entry-level job | 2026-10-01 ~9:41 AM | [Apply](https://jobright.ai/jobs/info/6aa5c03e82e82a31997be6bb) |
+| ↳ | Supplier Performance Engineer | Shakopee, MN | Entry-level job | 2026-10-01 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6aa5292ca77a53f5a156fe84) |
+| **Northrop Grumman** | 2027 Embedded Software Engineer Intern – Rolling Meadows IL | Rolling Meadows, IL | Internship | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca21b62033c231d781308) |
+| ↳ | 2027 Associate Embedded Software Engineer | Rolling Meadows, IL | Entry-level job | 2026-10-01 | [Apply](https://jobright.ai/jobs/info/6abca235639bf40e93d36c0e) |
+| **Marvell** | Firmware Engineer Intern - MS - Summer 2027 | Santa Clara, CA | Internship | 2026-10-01 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1) |
 | **ArcBest** | Intern, Robotics Software Engineer - 2027 Vaux | Fort Smith, AR | Internship | 2026-09-30 ~2:09 PM | [Apply](https://jobright.ai/jobs/info/6aa0be765b2d5633ef3c057c) |
 | **Ford Pro** | Embedded Software Engineer | Sunrise, FL | Entry-level job | 2026-09-30 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6abd313d064da25272dfbd0b) |
 | **ByteDance** | Student Researcher - (Seed Infra-Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-09-30 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6a86a1af4afae74a0834528b) |
@@ -382,11 +389,6 @@
 | **Neuralink** | Embedded Software Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a0f500d83d714428981e885) |
 | ↳ | Embedded Software Engineer, Implant Embedded Systems | Austin, TX | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef) |
 | **Castelion** | Embedded Software Engineer Intern - Fall 2026 | Torrance, California | Internship | 2026-07-04 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a48f3a34f64ba41dcb598f4) |
-| **Bobcat Company** | Embedded Software Engineer (Level DOE) | Fargo, ND | Entry-level job | 2026-07-04 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a0c09a44d93203636875848) |
 | **Rehlko** | Project Engineer – Embedded Software | Kohler, WI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d6e542706f771673baebbd) |
 | **Neuralink** | Embedded Software Engineer Intern, Implant Embedded Systems | Austin, TX | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f53b880bf0430c7632a5c) |
-| **Northrop Grumman** | Associate Simulation Software Engineer / Simulation Software Engineer | United States-Florida-Melbourne | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46cb714f64ba41dcb54df9) |
-| **Nokia** | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69e2a41b3ce36005badbefe1) |
-| ↳ | DSP Firmware Engineering Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a18625354a441713ae83c2e) |
-| **Neuralink** | Embedded Software Engineer Intern, Implant Embedded Systems | San Francisco, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2bf0b2fc064474905479d1) |
-| **Maximus** | Junior BUR and Storage Engineer | Remote | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a359b3929c90c607e4e2fc7) |
+| **Bobcat Company** | Embedded Software Engineer (Level DOE) | Fargo, ND | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0c09a44d93203636875848) |
