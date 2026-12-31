@@ -85,6 +85,16 @@ def test_academies_and_caution():
     assert "https://academy.claude.com/courses/claude-code-in-action" in listed
 
 
+def test_cohorts_get_their_own_section():
+    rows = list(programs.research_rows("2026-12-31"))
+    cohorts = [r for r in rows if r.get("cohort")]
+    assert any("Claude Corps" in r["name"] for r in cohorts) and all(r["kind"] == "program" for r in cohorts)
+    page = programs.page((("cohort", "Cohorts and fellowships"), ("program", "Programs")), "T", "L", "2026-12-31")
+    first, second = page.split("## Programs")
+    assert "Claude Corps" in first and "Claude Corps" not in second and programs.COHORTS in first
+    assert "Claude Corps" not in programs.page((("program", "Programs"),), "T", "L", "2027-03-01")      # gone after its deadline
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

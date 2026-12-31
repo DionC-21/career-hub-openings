@@ -12,6 +12,7 @@ import re
 import shutil
 from zoneinfo import ZoneInfo
 
+import coops
 import years
 
 ET = ZoneInfo("America/New_York")
@@ -87,7 +88,7 @@ def main():
     shutil.rmtree(HERE / "majors", ignore_errors=True)
     for major in NAMES:                                  # archive/<year>/ stays
         shutil.rmtree(HERE / "archive" / major, ignore_errors=True)
-    summary = []
+    summary, showing = [], {}
     for major in sorted(NAMES, key=lambda m: NAMES[m]):
         f = HERE / "out" / f"{major}_listings.json"
         if not f.exists():
@@ -103,6 +104,7 @@ def main():
             is_open = lambda r: r["posted"] >= open_since and not years.season_over(r["title"], today)
             fresh = [r for r in items if is_open(r)]
             live, old = fresh[:PAGE_ROWS], (fresh[PAGE_ROWS:] + [r for r in items if not is_open(r)])[:PAGE_ROWS * 2]
+            showing.setdefault(major, []).extend(live)
             if live:
                 folder = HERE / "majors" / major
                 folder.mkdir(parents=True, exist_ok=True)
@@ -126,6 +128,7 @@ def main():
         if (HERE / "archive" / major).exists():
             (HERE / "archive" / major / "README.md").write_text(f"# {NAMES[major]} (archive)\n\n[Back to the open postings](../../majors/{major}/README.md)\n")
         summary.append((major, total_open, total_week, total_old, index))
+    extra = coops.write(showing, NAMES, today, cell, posted_text)
     lines = ["# Engineering openings by major", "",
              "Internships, entry-level jobs and research openings for engineering students, sorted by major and then by career type. "
              f"Updated {today.isoformat()}.", "",
@@ -135,7 +138,10 @@ def main():
     past = sorted((p.parent for p in (HERE / "archive").glob("20*/summary.json")), reverse=True)
     if past:
         lines += ["", "Past years: " + " · ".join(f"[{p.name}](archive/{p.name}/README.md)" for p in past)]
-    lines += ["", "## Certificates and courses", "",
+    lines += ["", "## Co-ops and cohorts", "",
+              f"[Co-ops and cohorts](majors/{coops.FOLDER}/README.md): {extra['coops']:,} open co-ops by major, and {extra['cohorts']} cohorts and fellowships "
+              "with their deadlines. Read the note there about enrollment and financial aid before you accept one.",
+              "", "## Certificates and courses", "",
               "[Certificates and free courses for each major](learning/README.md): what each certificate costs a student, "
               "free ones first, and course lists grouped by topic.",
               "", "## Summer research", "",
@@ -166,6 +172,7 @@ def main():
               "| `build_pages.py` | Writes `majors/`, `archive/` and this page. |",
               "| `build_feed.py` | Writes `data/` for the career hub. |",
               "| `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |",
+              "| `coops.py` | Writes `majors/co-ops-and-cohorts/` and `data/coops/`. `build_pages.py` runs it. |",
               "| `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |",
               "| `company_programs.json`, `programs.py` | Certificates, webinars, conferences and competitions that companies run. `learning.py` and `events.py` add them to every major. |",
               "| `add_programs.py` | Filters new finds against this repository and adds the ones that pass to `company_programs.json`. |",
