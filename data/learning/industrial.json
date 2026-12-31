@@ -2,6 +2,111 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Industrial engineering",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Databricks Academy",
+   "company": "Databricks",
+   "courses": 7,
+   "free": 6
+  },
+  {
+   "academy": "Autodesk Learn",
+   "company": "Autodesk",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "SOLIDWORKS Certification",
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "Cisco Networking Academy",
+   "company": "Cisco",
+   "courses": 5,
+   "free": 5
+  },
+  {
+   "academy": "Universal Robots Academy",
+   "company": "Universal Robots",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "FEMA Independent Study",
+   "company": "FEMA",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Kaggle Learn",
+   "company": "Google (Kaggle)",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Oracle University",
+   "company": "Oracle",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Procore Learning",
+   "company": "Procore",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "IBM SkillsBuild",
+   "company": "IBM",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Onshape Learning Center",
+   "company": "PTC (Onshape)",
+   "courses": 2,
+   "free": 1
+  },
+  {
+   "academy": "Schneider Electric University",
+   "company": "Schneider Electric",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Siemens Xcelerator Academy",
+   "company": "Siemens",
+   "courses": 2,
+   "free": 1
+  },
+  {
+   "academy": "Esri Academy",
+   "company": "Esri",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "SAP Learning",
+   "company": "SAP",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Snowflake University",
+   "company": "Snowflake",
+   "courses": 1,
+   "free": 1
+  }
+ ],
  "certificates": [
   {
    "name": "FEMA Independent Study certificates",
@@ -348,6 +453,83 @@
    "best_paid": false,
    "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
    "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Caterpillar: Technicians for the World",
+   "area": "Caterpillar",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced online courses on equipment systems: engines, hydraulics and electrical",
+   "url": "https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate",
+   "area": "SOLIDWORKS (Dassault Systemes)",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "best_paid": false,
+   "notes": "The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher",
+   "url": "https://www.solidworks.com/certifications/solidworks-cad-design-academic",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "PTC (Onshape): Onshape Learning Center: CAD Basics pathway",
+   "area": "PTC (Onshape)",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account",
+   "url": "https://www.onshape.com/en/education/student-resources",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Esri MOOCs",
+   "area": "Esri",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Mapping and spatial analysis courses on set dates, with free ArcGIS software while the course is open. Finish before it closes to get the certificate",
+   "url": "https://www.esri.com/training/mooc",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "FEMA: IS-100.c: Introduction to the Incident Command System",
+   "area": "FEMA",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "How emergency response is organized. Often asked of people who work on public infrastructure. Needs a free FEMA student ID for the exam",
+   "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Universal Robots: e-Series Core Track e-Learning",
+   "area": "Universal Robots",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Programming a collaborative robot in a simulator: tools, safety settings and a first application",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "SAP Learning Hub, student edition",
+   "area": "SAP",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts",
+   "url": "https://learning.sap.com/jumpstart-your-career-as-a-student",
    "cost_source": "",
    "checked": "2026-12-29"
   },

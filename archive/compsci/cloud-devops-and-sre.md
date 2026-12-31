@@ -952,6 +952,6 @@
 | ↳ | Software Engineer, PhD, Early Career, Infrastructure, 2026 Start | Madison, WI | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6973e844bc8e722e7b18c2c1) |
 | ↳ | Software Engineer, PhD, Early Career, Infrastructure, 2026 Start | Kirkland, WA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6973f65b37785856350dd4b8) |
 | **Amentum** | Cloud Developer – Junior (Team 04) | Washington, DC | Entry-level job | 2026-07-04 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/69bb8b7e5697383741419d94) |
-| **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
-| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
+| **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **SynergisticIT** | Junior Java developer/DevOps Developer - Remote | Raleigh, NC | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49c5d34f64ba41dcb5aa67) |
+| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |

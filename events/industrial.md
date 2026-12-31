@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/industrial/README.md) · [Certificates and courses](../learning/industrial/README.md)
 
-27 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
+29 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
 
 ## Society, career and company conferences
 
@@ -11,7 +11,9 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | Conference | Dates | Where | Run by | Note |
 | --- | --- | --- | --- | --- |
 | [Citadel Women's Datathon 2027 (student competition)](https://www.citadel.com/careers/programs-and-events/datathons/) | Feb 5–7, 2027 | Miami, FL | Citadel | Apply by 2027-01-11. Other datathons are announced on the same page. Free |
+| [MD&M West 2027](https://www.mdmwest.com) | Feb 9–11, 2027 | Anaheim, CA | Medical device industry | Medical design and manufacturing show with about 1,500 exhibitors. Check the site |
 | [3DEXPERIENCE World 2027](https://www.3dexperienceworld.com/) | Feb 14–17, 2027 | Nashville, TN | Dassault Systemes | SOLIDWORKS user conference. Paid; ask about student rates |
+| [Stop the Stroke Hackathon (student competition)](https://www.innovation.fsu.edu/stopstroke) | Feb 19, 2027 | Tallahassee, FL | FSU Innovation Hub | One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals. Free |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [AMUG Conference 2027](https://www.amug.com/) | Mar 14–18, 2027 | Atlantic City, NJ | Additive manufacturing industry | 3D printing users. Paid |
 | [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |

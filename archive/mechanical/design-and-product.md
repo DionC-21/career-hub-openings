@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,499 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,503 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Enercon** | Transmission Line Drafter/Designer | Tampa, FL | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6ad63def950ef68d51837642) |
+| **Electric Machinery Company - WEG Group** | Design Drafter | Minneapolis, MN | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a6b625fca1f9338465fa035) |
+| **Leidos** | Electrical Hardware Design Engineering Intern | Huntsville, AL | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad62d80950ef68d51836da6) |
+| **Irwin** | Design Engineer Intern (Summer 2027) | Grand Rapids, MI | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad630ad67bec1d0d9c6bf3d) |
 | **Vestacy** | Jr. Packaging Engineer | New York City metropolitan area | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad633f53dc655658d8e332e) |
 | **AjaxTocco Magnethermic** | Mechanical Designer | Warren, OH | Entry-level job | 2026-10-19 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ad627a5e4b94611ab83b6db) |
 | **Lockheed Martin** | Mechanical Design Engineer Asc -Level 1 | Grand Prairie, TX | Entry-level job | 2026-10-19 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6acff3e8c9f40bec907ff10d) |
@@ -1499,9 +1503,9 @@
 | **InstaLILY AI** | Design Engineer | New York, New York | Entry-level job | 2026-07-05 ~5:53 AM | [Apply](https://jobright.ai/jobs/info/6a2fb3c1093df201d07ae412) |
 | **Turner Industries** | CAD Engineering Draftsman - Port Allen, LA | Port Allen,LA,US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b4c966189f64e437eea8e) |
 | **Google** | Silicon CAD Engineer, University Graduate, PhD | Sunnyvale, CA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/697276fd9b83b424830e65de) |
-| **AMD** | Product Development Engineer | Austin, Texas | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6a4233dab526a24fc3132c3b) |
-| **Roeslein & Associates** | Electrical Designer/Drafter | Louisville, CO, US | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a42e2146faf75606096863d) |
-| **Muller Engineering Company** | Design Engineer - Traffic | Lakewood - Lakewood, CO 80226 US (Primary) | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a32e41c7f3fdd180d4c3f4d) |
-| **Sandisk** | System Product Engineer (New or Recent Graduate) | Milpitas, CA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a2c70c5f1751b183c818847) |
-| **Doble Engineering** | Mechanical Design Engineer I - Local candidates only | Accident, MD | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a263644757ade085b6b2d3e) |
 | **Teledyne Technologies Incorporated** | Product Engineer | US - Torrance, CA of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a51c0fd78e364789ca5c3e3) |
+| **Sandisk** | System Product Engineer (New or Recent Graduate) | Milpitas, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2c70c5f1751b183c818847) |
+| **Roeslein & Associates** | Electrical Designer/Drafter | Louisville, CO, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42e2146faf75606096863d) |
+| **Muller Engineering Company** | Design Engineer - Traffic | Lakewood - Lakewood, CO 80226 US (Primary) | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32e41c7f3fdd180d4c3f4d) |
+| **Doble Engineering** | Mechanical Design Engineer I - Local candidates only | Accident, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a263644757ade085b6b2d3e) |
+| **AMD** | Product Development Engineer | Austin, Texas | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a4233dab526a24fc3132c3b) |

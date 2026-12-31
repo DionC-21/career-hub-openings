@@ -2,12 +2,12 @@
 
 [All majors](../../README.md)
 
-680 open postings in 9 career types. Updated 2026-12-31.
+682 open postings in 9 career types. Updated 2026-12-31.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 460 | 23 | [327](../../archive/biomedical/engineering-role-at-an-industry-employer.md) |
-| [Biomedical (general)](biomedical-general.md) | 68 | 6 | [104](../../archive/biomedical/biomedical-general.md) |
+| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 461 | 26 | [327](../../archive/biomedical/engineering-role-at-an-industry-employer.md) |
+| [Biomedical (general)](biomedical-general.md) | 69 | 7 | [104](../../archive/biomedical/biomedical-general.md) |
 | [Medical devices](medical-devices.md) | 33 | 2 | [26](../../archive/biomedical/medical-devices.md) |
 | [Medical imaging](medical-imaging.md) | 37 | 1 | [12](../../archive/biomedical/medical-imaging.md) |
 | [Biomechanics and orthopedics](biomechanics-and-orthopedics.md) | 21 | 1 | [23](../../archive/biomedical/biomechanics-and-orthopedics.md) |

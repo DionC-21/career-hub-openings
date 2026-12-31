@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Teradyne** | Design Engineer Co-op | North Reading, MA | Internship | 2026-12-31 11:01 AM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | **Tesla** | Systems Engineer - Energy Service Tooling | Hayward, CA | Entry-level job | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/293904) |
 | **Idaho National Laboratory** | Radiation-Hardened Electronics Simulation Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528) |
 | ↳ | Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power | Idaho Falls, ID | Research | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551) |
@@ -73,6 +74,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Rocketdyne** | Electrical Engineer Intern | Mason, OH | Internship | 2026-12-26 10:11 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) |
 | ↳ | Associate Electrical Test Systems Engineer | Mason, OH | Entry-level job | 2026-12-26 10:11 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1) |
 | ↳ | Electrical Engineer | Mason, OH | Entry-level job | 2026-12-26 10:11 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_44&requisitionId=96807983_44) |
+| **Auria** | Junior-Mid Software Engineer - Sentinel | Ogden, UT | Entry-level job | 2026-12-26 6:31 AM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac) |
 | **Alstom** | Transit Tech | Atlanta, GA | Entry-level job | 2026-12-26 6:29 AM | [Apply](https://jobsearch.alstom.com/job/Atlanta-Transit-Tech-GA-30301/1460375333/?ats=successfactors) |
 | **Liebherr** | Software Development Intern | Newport News, VA | Internship | 2026-12-26 6:26 AM | [Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) |
 | **Ayar Labs** | Photonics Design Intern - Advanced Filter Design | San Jose, CA | Internship | 2026-12-26 6:25 AM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a) |
@@ -124,7 +126,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer Level 2 | Orlando, FL | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478263162) |
 | ↳ | Systems Integration/Test Engineer | Camden, AR | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478385026) |
 | ↳ | Software Engineer Intern - Space | Huntsville, AL | Internship | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
-| ↳ | Component Engineer Associate Early Career - Space | Littleton, CO | Entry-level job | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477853198) |
 | ↳ | Software Engineer – Early Career - Space | Huntsville, AL | Entry-level job | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
 | ↳ | Electrical Engineer Early Career - RMS Core | Owego, NY | Entry-level job | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477784508) |
 | ↳ | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN | Research | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
@@ -147,7 +148,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Inovonics** | Manufacturing Test Engineer | Westminster, CO | Entry-level job | 2026-12-24 9:13 PM | [Apply](https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23) |
 | **Dedicated Computing** | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI | Internship | 2026-12-24 6:35 PM | [Apply](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) |
 | **Cummins** | Electronic Systems Co-op | Columbus, IN | Internship | 2026-12-24 6:17 AM | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383) |
-| **SAIC** | Electrical Engineer | Middletown, RI | Entry-level job | 2026-12-23 7:08 PM | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291) |
 | **IST Precision** | Field-Programmable Gate Arrays Engineer | Mooresville, NC | Entry-level job | 2026-12-23 6:35 PM | [Apply](https://apply.workable.com/ist-precision/j/7A4819A2BD/apply) |
 | **Evolve Technology** | Electrical Engineer Intern | Waltham, MA | Internship | 2026-12-23 3:37 PM | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
 | **Overview Energy** | Electrical Engineering Intern | Ashburn, VA | Internship | 2026-12-23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
@@ -178,9 +178,10 @@ The title of these roles does not name the field, so read the posting before you
 | **Plexus** | Digital Engineer Intern | Neenah, WI | Internship | 2026-12-21 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
 | **Microchip Technology** | Engineering Intern - Product Validation | Chandler, AZ | Internship | 2026-12-21 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | **Intel** | TD Memory Quality and Reliability Engineer | Santa Clara, CA; Hillsboro, OR; Folsom, CA | Entry-level job | 2026-12-21 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
-| **Baxter International** | R&D Intern - Electrical Engineering | Round Lake, IL | Internship | 2026-12-21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | **Analog Devices** | Systems Integration Engineering Intern | Wilmington, MA | Internship | 2026-12-21 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
 | **ASML** | Software Engineer Intern | Wilton, CT | Internship | 2026-12-21 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
+| **SetPoint Medical** | Systems Engineering Intern | Valencia, Santa Clarita, CA | Internship | 2026-12-19 12:10 AM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293) |
+| ↳ | Electrical Engineering Intern/Co-op | Valencia, Santa Clarita, CA | Internship | 2026-12-19 12:10 AM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279) |
 | **Boeing** | Associate/Entry Level Design, Analysis and Test Engineer | St Charles, MO; Berkeley, MO; Mascoutah, IL; Hazelwood, MO | Entry-level job | 2026-12-19 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330) |
 | **Texas Instruments** | Career Accelerator Program - Systems Engineer, MS/PhD | Santa Clara, CA | Entry-level job | 2026-12-18 6:12 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020972) |
 | **Tesla** | Software Integration Engineer Intern | Palo Alto, CA | Internship | 2026-12-18 6:10 PM | [Apply](https://www.tesla.com/careers/search/job/292366) |
@@ -255,7 +256,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Sonova** | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | Entry-level job | 2026-12-11 5:27 AM | [Apply](https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors) |
 | **Analog Devices** | Design Evaluation Engineer Intern | Wilmington, MA | Internship | 2026-12-11 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Entry-level job | 2026-12-11 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1) |
-| **ASML** | EUV Software Engineer Intern | San Diego, CA | Internship | 2026-12-11 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
 | **Hologic** | Software Engineer Co-op | Marlborough, MA | Internship | 2026-12-10 9:04 PM | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | **Ralliant** | Silicon Photonics Engineer Intern | Beaverton, OR | Internship | 2026-12-10 7:05 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 | ↳ | Quantum Sensing Engineer Intern - Summer 2027 | Beaverton, OR; Boulder, CO | Internship | 2026-12-10 7:05 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) |
@@ -423,6 +423,7 @@ The title of these roles does not name the field, so read the posting before you
 | **PsiQuantum** | Quantum Architecture Intern | Palo Alto, CA; Brisbane QLD, Australia | Internship | 2026-11-18 6:07 PM | [Apply](https://www.psiquantum.com/apply?gh_jid=6536805003) |
 | **Samsung** | HBM Memory Architecture Intern | San Jose, CA | Internship | 2026-11-18 5:45 PM | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) |
 | ↳ | Architecture Research Engineer Intern - Agentic AI Workload Characterization | San Jose, CA | Research | 2026-11-18 5:44 PM | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) |
+| **Karman Space & Defense** | Electrical Engineer 1 | Seattle, WA | Entry-level job | 2026-11-18 4:44 PM | [Apply](https://job-boards.greenhouse.io/karmanspacedefense/jobs/4513581009) |
 | **L3Harris Technologies** | Associate, Integration and Test Engineering | Wilmington, MA | Entry-level job | 2026-11-18 10:48 AM | [Apply](https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1446383600/?ats=successfactors) |
 | **Cummins** | Electronic Systems Engineer - Software | Galesburg, MI | Entry-level job | 2026-11-18 10:30 AM | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440078) |
 | **Analog Devices** | Product Applications Engineer Intern | San Jose, CA; Canada; United States | Internship | 2026-11-18 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555) |
@@ -435,7 +436,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Inspired Flight Technologies** | Electrical Engineer 1 / 2 | San Luis Obispo, CA | Entry-level job | 2026-11-17 5:09 AM | [Apply](https://inspiredflight.bamboohr.com/careers/65/) |
 | **General Dynamics Mission Systems** | Systems Engineer Intern | Pittsfield, MA | Internship | 2026-11-17 | [Apply](https://careers-gdms.icims.com/jobs/80617/job?mobile=true&needsRedirect=false) |
 | **Analog Devices** | Analog Design Engineer | Chandler, AZ | Entry-level job | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer---Summer-2027-Start_R265973-1) |
-| **ASML** | Optical Engineering Intern - Non Product Metrology | San Diego, CA | Internship | 2026-11-17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) |
 | **Lightmatter** | Optical Packaging Integration Intern | Mountain View, CA | Internship | 2026-11-16 6:21 PM | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008) |
 | **Meta** | Research Scientist Intern - Perception - Displays and Graphics | Sunnyvale, CA | Research | 2026-11-16 6:17 PM | [Apply](https://www.metacareers.com/jobs/1500136678656794) |
 | **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-11-16 12:28 PM | [Apply](https://www.psiquantum.com/apply?gh_jid=8205589003) |

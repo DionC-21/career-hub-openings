@@ -618,6 +618,26 @@
    "note": "GM's virtual CivicProgress Challenge is April 16, 2027",
    "checked_how": "opened",
    "checked": "2026-12-28"
+  },
+  {
+   "company": "Dyson",
+   "type": "hackathon",
+   "name": "James Dyson Award",
+   "url": "https://www.jamesdysonaward.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "biomedical",
+    "aerospace",
+    "computer"
+   ],
+   "note": "Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15",
+   "sector": "Wearables and consumer hardware",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
   }
  ]
 }

@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Operations Engineering Field (Execution) Intern Spring and Summer 2027 (CA, CT, FL, TX) | Hesperia, CA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa0db46500b01124c77b189) |
+| **Intuitive Machines** | Satellite Mission Operations Intern – Altus | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b2412c6e1324869ae9fcd33) |
+| ↳ | Lunar Lander Mission Operations Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12727359467c9f3c09b4aa) |
+| **KLA** | Operations Research & Simulation Intern | Ann Arbor, MI | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b1a0ab23323ac5e829eb0f0) |
+| **Enbridge** | Junior Operations Engineer | Superior, WI | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b29891014df4cb6e63d1dfb) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35c16023c9935090aee217) |
 | **MITRE** | Associate Modeling and Simulation / Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Fairborn, OH; Bellevue, NE | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117949) |
 | ↳ | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
@@ -92,7 +97,6 @@
 | **The Wonderful Company** | Wonderful Scholar Summer Internship, Operations | Firebaugh, CA | Internship | 2026-12-20 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6a55cfd2fdf4fa71202b594d) |
 | **WD** | Mechanical Simulation Engineer | San Jose, CA | Entry-level job | 2026-12-20 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ab6ecb981e327c4bf201da2) |
 | **TikTok** | Search Security Strategy Operations Intern (TikTok-Platform Responsibility-Search) - 2027 Summer | San Jose, CA | Internship | 2026-12-20 ~9:24 AM | [Apply](https://jobright.ai/jobs/info/6a7adf349ee17f276dbf4361) |
-| **Enbridge** | Junior Operations Engineer | Superior, WI | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b29891014df4cb6e63d1dfb) |
 | **BAE Systems** | P&amp;S Operations Leadership Development Program - Industrial Engineering | York, PA | Entry-level job | 2026-12-19 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b26e1528c05d77f4126a7f4) |
 | **Rivian and Volkswagen Group Technologies** | Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027) | Champaign, IL | Research | 2026-12-19 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6ac90b90af788e6ad3b59893) |
 | **Leidos** | Aerospace Modeling and Simulation Engineer | Charlottesville, VA | Entry-level job | 2026-12-19 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b25b8ec095adb91852878c2) |
@@ -181,8 +185,6 @@
 | **Amazon Web Services (AWS)** | Operations Engineer I, AWS Managed Services (AMS) | Dallas, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1cc522be37db81c2bc9453) |
 | **Bunge** | Operations Engineering Trainee | Avondale, Iowa | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b089aff0bb3d71a6231b758) |
 | ↳ | Operations Engineering Trainee Job Details / Bunge | Avondale, Iowa | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6aff606a97dcc4fc8dcab761) |
-| **Intuitive Machines** | Satellite Mission Operations Intern – Altus | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6af746f38242286400643871) |
-| ↳ | Lunar Lander Mission Operations Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b12727359467c9f3c09b4aa) |
 | **The Aerospace Corporation** | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
 | **Packaging Corporation of America** | Plant Optimization Engineer (Wallula, WA) | Wallula, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1ae73ec4310730532529b4) |
 | ↳ | Plant Optimization Engineer (Wallula, WA) | Touchet, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a3cd0509662e9fafe11b0) |
@@ -205,7 +207,6 @@
 | **Pike Industries** | Intern: Operations Engineering (New Hampshire) | Hooksett, NH | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6b1559a7741fcdbeaa472cb2) |
 | ↳ | Intern: Operations Engineering (Vermont) | New Haven, VT | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6b1559a77a738ffbabad749f) |
 | ↳ | Intern: Operations Engineering (ME) | Poland, Maine | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/6b1559a6b9ba3f5e95300a00) |
-| **Amazon** | Operations Engineering Field (Execution) Intern Spring and Summer 2027 (CA, CT, FL, TX) | Hesperia, CA | Internship | 2026-12-05 ~11:08 AM | [Apply](https://jobright.ai/jobs/info/6aa0db46500b01124c77b189) |
 | **American Water** | Intern Operations | Davenport, IA | Internship | 2026-12-05 ~6:48 AM | [Apply](https://jobright.ai/jobs/info/6b13dcc7de6c72603b5139a3) |
 | **Iridium** | Operations Engineer I | Leesburg, VA | Entry-level job | 2026-12-04 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b132568593d8542eff54b07) |
 | **Leaseweb** | Data Center Operations Engineer | Los Angeles, CA | Entry-level job | 2026-12-04 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b131183593d8542eff53deb) |
@@ -240,7 +241,6 @@
 | **Sporting Kansas City** | Satellite Facility Operations Intern - Spring 2027 | Kansas City, MO | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0f67fbadb1c9c7ace6cef2) |
 | **Gemini** | Engineering and Operations Leadership Development Program | Taylor, TX | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b11203e21c4a2a667e958dd) |
 | **GE Aerospace** | Enterprise Optimization Intern | Niskayuna, NY | Internship | 2026-12-01 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) |
-| **ASML** | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA | Internship | 2026-12-01 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
 | **Redwood Materials** | Energy Optimization Engineering (Internship) | Berkeley, CA | Internship | 2026-11-30 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6b0e09b739539c788e6de747) |
 | **OpenAI** | Threat Operations Specialist | San Francisco; New York City; Seattle; Washington, DC; United States | Entry-level job | 2026-11-30 8:04 PM | [Apply](https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6) |
 | **Washington Nationals** | Major League Operations Intern | Washington, DC | Internship | 2026-11-30 6:38 PM | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |

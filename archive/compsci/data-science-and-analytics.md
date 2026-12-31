@@ -370,4 +370,4 @@
 | **Revenue Analytics** | Data Scientist | Atlanta, GA | Entry-level job | 2026-07-07 5:06 AM | [Apply](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply) |
 | **AgileGrid Solutions** | Data Scientist | United States | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a4baebf5d7b097d2df3dc0a) |
 | **HavocAI** | Software Engineer - Business Analytics | San Diego, CA | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c6564971cd25b06f9a716) |
-| **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |
+| **Meta** | Data Engineer, Product Analytics (University Grad) | Menlo Park, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a35e0d529c90c607e4e3d3e) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-111 postings from the last 90 days, newest first. Updated 2026-12-31.
+110 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kenworth Truck Co.** | Liaison Engineer | Renton, WA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ae10cdd6679108488c407b5) |
 | **Ameriflight, LLC** | Aircraft Records Analyst | Dallas, TX | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b340dadcf95b79b8de64ed5) |
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Internship | 2026-12-27 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5) |
@@ -17,11 +18,9 @@
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
 | **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time) | Fremont, CA | Internship | 2026-12-24 ~5:58 AM | [Apply](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60) |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6b299e3e8c05d77f41273053) |
-| **Kenworth Truck Co.** | Liaison Engineer | Renton, WA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6ae10cdd6679108488c407b5) |
 | **Garmin** | Aircraft Systems Intern | New Century, KS | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2ca886a09435ffa5773a95) |
 | **West Star Aviation Inc.** | Aircraft Records Analyst - 1815 | East Alton, IL | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2b15da90afa188b0bd0868) |
 | **Airbus** | Long-Term Internship - A320 Liaison Engineering | Mobile, AL | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b29bdbb14df4cb6e63d3e2c) |
-| **Mindy Support** | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | Entry-level job | 2026-12-22 10:53 AM | [Apply](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) |
 | **ITERRA** | Computer Engineer – Robotics & Drones | Hatillo, PR | Entry-level job | 2026-12-21 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b29e1f6b389ac6326ad0a71) |
 | **BAE Systems** | System Test Development Intern (Missile Focus), Summer 2027 | Rockville, MD | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b04a10458147eafa299466b) |
 | **General Atomics Aeronautical Systems** | Intern - Aircraft Design Engineer | Adelanto, CA | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2a0bb48adab3bec5619c2e) |

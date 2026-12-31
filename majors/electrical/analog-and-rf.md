@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f5c07705faf5cbe8c1ff) |
+| **RTX** | Radar Systems Engineer I | Marlborough, MA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ae1461805a39c3e2c7117aa) |
+| **Astranis Space Technologies** | RF Test Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afe4234f3e7976cc610d708) |
+| **Amazon** | Electromagnetic Effects (EMI/EMC) Test Engineer, Amazon Leo | Redmond, WA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ac7f8ae51a1b3e4219ef9a5) |
+| **NXP Semiconductors** | UWB Radar Signal Processing & Algorithms Intern - Summer 2027 | Irvine, CA | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6adfe05b5dc7953215a43d6a) |
 | **SpaceX** | RFIC Layout Designer (Starshield Silicon) | Irvine, CA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b35ac104c09c305ccd93fb3) |
 | **Intuitive Machines** | RF Communication Systems Engineer | Palo Alto, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff93a21126e09fee09174e) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
@@ -23,7 +28,6 @@
 | **Rocket Lab** | RF Phased Array Engineer I | Long Beach, CA | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6ae28278eb7e8f715a60eb35) |
 | **SpaceX** | Electromagnetic Effects Test Engineer (Space Environments) | Hawthorne, CA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b219bd01622c669628fc793) |
 | **Commonwealth Fusion Systems** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f16b29124bfbce9bbda5) |
-| **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f5c07705faf5cbe8c1ff) |
 | **Sigma Defense Systems LLC** | 1454 - RF Electrical Engineer | Huntsville, AL | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a737328e55c73319eb175cb) |
 | **Sierra Space** | RF Engineer I | Louisville, Colorado | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b17496f37079c74d5586074) |
 | **BAE Systems** | FAST Labs RF Scientist (Research Engineer) I or II | Merrimack, NH | Research | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b173c58b9f85466568f4c6f) |
@@ -161,7 +165,6 @@
 | **BAE Systems** | Microwave Industrial Engineer | Nashua, NH | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b104aa84594df9bdec1c060) |
 | **Leidos** | Electrical Engineer – Radar Systems Analysis Entry Level | Huntsville, AL | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6afe0fd40cde47528ec116aa) |
 | **Teradyne** | Signal/Power Integrity Intern, Summer 2027, (Teradyne, San Jose, CA) | San Jose, CA | Internship | 2026-12-16 ~1:27 PM | [Apply](https://jobright.ai/jobs/info/6b22b6fc714c4b0694ced41d) |
-| **Astranis Space Technologies** | RF Test Engineer | San Francisco, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6afe4234f3e7976cc610d708) |
 | **Inversion** | RF Engineer I (Entry-Level) | Playa Vista, California | Entry-level job | 2026-12-15 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b21d0ee7f1a1669054d38ed) |
 | **Powerus** | RF Engineering Intern | Rock Hill, SC | Internship | 2026-12-15 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b21b6831622c669628fd9c5) |
 | **Renesas Electronics** | Mixed-Signal System Design Intern | Morrisville, NC | Internship | 2026-12-15 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b215ed53313803f2057c4e0) |
@@ -208,12 +211,10 @@
 | **Texas Instruments** | Analog IC Design (AI/ML) Engineering Intern | Dallas, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acf468bc4b81ca059cbca) |
 | **CesiumAstro** | Summer 2027 - Electrical Engineering Internship, RF | Westminster, CO | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aa9e73eeff87f571fc9c6bc) |
 | **Analog Devices** | Analog Design Engineering Intern - Summer 2027 | Dallas, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6afcee9a94232f5ac42d3693) |
-| **RTX** | Radar Systems Engineer I | Marlborough, MA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ae1461805a39c3e2c7117aa) |
 | **LeoLabs** | RF Engineer | Menlo Park, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a50cacb7d2a9b3f64e8b9) |
 | **Semtech** | Signal Integrity Validation Intern | Stansted, Sevenoaks, UK | Internship | 2026-12-10 | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Signal-Integrity-Validation-Internship--University-Placement-Year-2027-_REQ3745) |
 | **RTX** | RF Systems Engineer I (Onsite) | McKinney, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b4a695eb9f35750a9ae8c) |
-| **Amazon** | Electromagnetic Effects (EMI/EMC) Test Engineer, Amazon Leo | Redmond, WA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac7f8ae51a1b3e4219ef9a5) |
-| ↳ | Security Clearance Processing Administrator, US ADC Security | Jessup, MD | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6af2991441f4504a0888cd9c) |
+| **Amazon** | Security Clearance Processing Administrator, US ADC Security | Jessup, MD | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6af2991441f4504a0888cd9c) |
 | **Amazon Web Services (AWS)** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Arlington, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad939a4b0725dc268ddb218) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9384167bec1d0d9c8489c) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Herndon, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9deff4c3adc437cec7c57) |
@@ -359,7 +360,6 @@
 | ↳ | Analog Design Engineer Intern | San Jose, CA | Internship | 2026-11-18 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549) |
 | **Motorola Solutions** | Summer 2027 Internship - RFIC Design Engineer | Plantation, FL | Internship | 2026-11-17 ~8:02 PM | [Apply](https://jobright.ai/jobs/info/6afcb6c1e8a9612f4e0dabbd) |
 | **Alarm.com** | Test Engineer I - RF/EMC | Tysons, VA | Entry-level job | 2026-11-17 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6adf8b319a8c91d5c358673b) |
-| **NXP Semiconductors** | UWB Radar Signal Processing & Algorithms Intern - Summer 2027 | Irvine, CA | Internship | 2026-11-17 ~6:43 AM | [Apply](https://jobright.ai/jobs/info/6adfe05b5dc7953215a43d6a) |
 | **Analog Devices** | Analog Design Engineer | Chandler, AZ | Entry-level job | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer---Summer-2027-Start_R265973-1) |
 | **SRI** | Radar Research Interns | Ann Arbor, MI | Research | 2026-11-16 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6aea68c94f991d64376cdd22) |
 | **Lockheed Martin** | RF Engineering Intern | Palmdale, CA | Internship | 2026-11-16 ~5:06 PM | [Apply](https://jobright.ai/jobs/info/6afb64fb7f9ead6668ea1df5) |

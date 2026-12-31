@@ -115,4 +115,4 @@
 | **Raytheon** | 2026 Signal Processing Engineer I - Onsite | Tucson, AZ | Entry-level job | 2026-07-07 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a4cc5b13122a76a8fd5369e) |
 | **RTX** | 2026 Signal Processing Engineer I - Onsite | US-AZ-TUCSON-849 ~ 1151 E Hermans Rd ~ BLDG 849 (External Site) of America | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a4bf107c2d11a6a4667955a) |
 | **Mazzetti** | Information Communications Technology Systems Designer | San Francisco, CA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b45e34f64ba41dcb5bf91) |
-| **Boeing** | DSP Algorithms Engineer (Entry-Level) | El Segundo, California | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a47ccfb4f64ba41dcb57747) |
+| **Boeing** | DSP Algorithms Engineer (Entry-Level) | El Segundo, California | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a47ccfb4f64ba41dcb57747) |

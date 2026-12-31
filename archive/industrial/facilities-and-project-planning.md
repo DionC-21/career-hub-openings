@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-67 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,6 @@
 | **Parsons Corporation** | Associate Project Controls Engineer Specialist (Remote) | United States | Entry-level job | 2026-08-12 | [Apply](https://jobright.ai/jobs/info/6a7d3c70a346cb6c8d5f1e0b) |
 | **BMW Group** | Material Flow/ Line Side Intern (Spring 2027) | Spartanburg, SC | Internship | 2026-08-11 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6a7b8af6ecf5194164fbedd8) |
 | **Northrop Grumman** | 2026 Associate Cost Engineer / Cost Engineer | El Segundo, CA | Entry-level job | 2026-08-05 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a72407be2b7476e7b212389) |
-| **Ryan Companies US, Inc.** | Scheduling Engineer Intern | Chicago, IL | Internship | 2026-08-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6a7362d08dc3d52d8ed9f0ad) |
 | **RTX** | Project Engineer I - Compression Systems Engineering, Engineering Support To Operations (Onsite) | East Hartford, CT | Entry-level job | 2026-08-05 | [Apply](https://jobright.ai/jobs/info/6a74e163b17cba5690358155) |
 | **Stryker** | Project Engineer, Advanced Operations | Fort Lauderdale, FL | Entry-level job | 2026-08-03 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6a70bde7cb96192a3684536d) |
 | **Accenture** | Infrastructure & Capital Projects –Cost Engineer , ANS | United States | Entry-level job | 2026-08-02 | [Apply](https://jobright.ai/jobs/info/6a19c295547e292ae13949a6) |

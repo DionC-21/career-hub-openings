@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/electrical/README.md) · [Certificates and courses](../learning/electrical/README.md)
 
-38 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
+49 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
 
 ## Society, career and company conferences
 
@@ -12,11 +12,21 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | --- | --- | --- | --- | --- |
 | [IEEE PES Electrical Energy Storage Applications and Technologies (EESAT)](https://ieee-pes.org/events/) | Jan 13–15, 2027 | St. Pete Beach, FL | IEEE Power & Energy Society | Energy storage and batteries on the grid. In Florida |
 | [DesignCon 2027](https://www.designcon.com/) | Feb 2–4, 2027 | Santa Clara, CA | Electronics industry | Chip, board and system design. Check the site |
+| [PennApps XXVII (student competition)](https://pennapps.com/) | Feb 5–7, 2027 | Philadelphia, PA | PennApps (Penn) | Apply by 2027-01-06. College students from any school; the application asks for a resume. The January 6 deadline comes from hackathon listings, so confirm it on the site. Free |
+| [SpartaHack 12 (student competition)](https://www.spartahack.com/) | Feb 6–7, 2027 | East Lansing, MI | SpartaHack (Michigan State) | 24 hours, every major and experience level. Regular applications are open; no closing date is posted. Free |
+| [TreeHacks 2027 (student competition)](https://treehacks.com/) | Feb 12–14, 2027 | Stanford, CA | TreeHacks (Stanford) | 36 hours. Any enrolled college student, undergraduate or graduate, from any school. Eight tracks including AI, edge AI, healthcare and sustainability, with more than $1M in prizes listed. No closing date is posted, so apply early. Free |
 | [RISC-V Summit North America 2027](https://riscv.org/) | Feb 16–18, 2027 | San Francisco, CA | RISC-V International | Open processor architecture. Check the site |
+| [Stop the Stroke Hackathon (student competition)](https://www.innovation.fsu.edu/stopstroke) | Feb 19, 2027 | Tallahassee, FL | FSU Innovation Hub | One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals. Free |
+| [HackIllinois 2027: Forge Your Frontier (student competition)](https://www.hackillinois.org/) | Feb 26–28, 2027 | Urbana, IL | HackIllinois (UIUC) | Apply by 2027-01-29. Current college students and recent graduates, 18 or older. Listings give January 15 as the priority deadline and January 29 as the regular one, so confirm on the site. The Pro track needs a coding challenge. Free |
+| [Hacklytics 2027: Digital Bloom (student competition)](https://hacklytics.io/) | Feb 26–28, 2027 | Atlanta, GA | Hacklytics (Georgia Tech) | Apply by 2027-01-20. 36-hour data science hackathon, the closest of the big dated ones to Tallahassee. The January 20 deadline comes from a hackathon list, so confirm it on the site. Free |
+| [Hacktech by Caltech (student competition)](https://hack.caltech.edu/) | Feb 26–28, 2027 | Pasadena, CA | Hacktech (Caltech) | Apply by 2027-01-09. Admission, meals and workshops are free. Applications close January 9 at 11:59 PM Pacific. Free |
+| [DTECH 2027](https://www.distributech.com/) | Mar 1–4, 2027 | Atlanta, GA | Electric utility industry | Grid and electric utility technology. Dates come from an event calendar; confirm on the site. Paid |
 | [Emerging Researchers National (ERN) Conference in STEM](https://emerging-researchers.org/) | Mar 4–6, 2027 | Atlanta, GA | AAAS and NSF | For undergraduates and graduate students. Registration was extended to January 8, 2027 |
 | [SNUG Silicon Valley 2027](https://www.synopsys.com/community/snug/snug-silicon-valley.html) | Mar 10–11, 2027 | Santa Clara, CA | Synopsys | Chip design users group. Dates come from an event calendar; confirm on the site. Check the site |
 | [AMD Open Hardware Design Competition 2027 (student competition)](https://openhw.eu/) | Mar 15 – Jun 15, 2027 | Online | AMD | Apply by 2027-03-15. FPGA and GPU projects; project due June 15, 2027. Free |
 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | Mar 15–18, 2027 | San Jose, CA and online | NVIDIA | AI, robotics and accelerated computing. Paid; check for student and virtual options |
+| [Bitcamp 2027 (student competition)](https://bit.camp/) | Mar 26–28, 2027 | College Park, MD | Bitcamp (Maryland) | 36 hours with about 1,400 students, one of the largest on the East Coast. Beginners and every major welcome. Free |
+| [YHack 2027 (student competition)](https://www.yhack.org/) | Mar 26–28, 2027 | New Haven, CT | YHack (Yale) | College students of every skill level, no hackathon experience needed. $150K in prizes. Free |
 | [NSBE Annual Convention 2027](https://convention.nsbe.org/home-copy/) | Mar 31 – Apr 4, 2027 | Boston, MA | National Society of Black Engineers | Career fair with 16,000+ attendees; open to every engineering major |
 | [APEX EXPO 2027](https://www.apexexpo.org/) | Apr 3–8, 2027 | Anaheim, CA | Electronics industry | Electronics manufacturing. Check the site |
 | [CadenceLIVE Silicon Valley 2027](https://events.cadence.com/CadenceLIVESV27) | Apr 6–7, 2027 | Santa Clara, CA | Cadence | Chip, board and system design. Check the site |
@@ -24,6 +34,7 @@ Checked by hand on 2026-12-26 or later. Society ones have career fairs and stude
 | [ANS Student Conference 2027](https://www.ans.org/meetings/student2027/) | Apr 8–10, 2027 | Berkeley, CA | American Nuclear Society | Run for students, with a career fair. The call for papers was open |
 | [National Conference on Undergraduate Research (NCUR) 2027](https://www.cur.org/events-services/ncur/) | Apr 12–14, 2027 | Grand Rapids, MI | Council on Undergraduate Research | Undergraduates from every field present here. Abstracts closed December 4, 2026; early-bird registration ends January 29, 2027 |
 | [Design/Build/Fly 2027 (student competition)](https://www.aiaa.org/dbf) | Apr 15–18, 2027 | Tucson, AZ | AIAA with industry sponsors | Radio-controlled aircraft. Team fee may apply |
+| [LA Hacks 2027 (student competition)](https://lahacks.com/) | Apr 16–18, 2027 | Los Angeles, CA | LA Hacks (UCLA) | 36 hours at Pauley Pavilion. The site says mid-April; the April 16 to 18 dates come from the MLH calendar. Free |
 | [IEEE PES Grid Edge Technologies Conference and Expo](https://ieee-pes.org/events/) | Apr 19–22, 2027 | Salt Lake City, UT | IEEE Power & Energy Society | Smart grid, distributed energy and grid software |
 | [Gateways to Blue Skies (student competition)](https://blueskies.nianet.org) | May 1–31, 2027 | See the site | NASA | Apply by 2027-02-22. Aviation systems; proposals due February 22. Free |
 | [AISTech 2027](https://www.aist.org/getmedia/61dcfb2f-64ff-4a8e-924a-9e6ec4e6df93/AISTech-2027-Call-for-Papers.pdf) | May 3–5, 2027 | Nashville, TN | Association for Iron & Steel Technology | Steelmaking, plant equipment and process automation |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-67 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+66 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -72,4 +72,3 @@
 | **Varda Space Industries** | Vehicle Integration and Test Internship - Fall 2026 | El Segundo, California | Internship | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51c3e057513b72e0c677e2) |
 | **Ford Pro** | Vehicle Dynamics Test Engineer (Motorsports) | 7295 Westwinds Blvd NW, Concord, NC 28027 | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4e531e1544d7246c0d24bc) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain Performance Test Engineer Job Details / Hyundai Motor Company | Chino, CA, US, 91710 | Entry-level job | 2026-07-05 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a4625834f64ba41dcb50ba6) |
-| **Harbinger** | Intern, Powertrain Manufacturing | Garden Grove, CA | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2cbb55f1751b183c819b99) |

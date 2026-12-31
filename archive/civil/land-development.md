@@ -224,5 +224,5 @@
 | ↳ | Site Design Engineering Intern, Wind | Plano, TX | Internship | 2026-07-07 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a4d2a293122a76a8fd54733) |
 | **DRMP** | Municipal Engineer | Howell, NJ | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a3ee9b4ce7cce40b3422746) |
 | **Atwell, LLC** | Civil Engineer - Land Development | Shelby Township, Michigan | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/6a06fd329f57175bd581c871) |
-| **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
+| **NV5** | Site Civil Assistant Engineer | New York, NY, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f279548d8d624381aa0fe5) |
 | **Basis Partners** | Entry Level Drainage Engineer / Field Inspector | Colorado Springs, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a32d12a910b734910711ea7) |

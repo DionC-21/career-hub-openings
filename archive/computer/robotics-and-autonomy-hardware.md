@@ -169,5 +169,5 @@
 | ↳ | Robotics Systems Engineer, Tech Deployment | Nashville, Tennessee, USA | Entry-level job | 2026-07-07 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/69f90429b1fc847fc1aea3d6) |
 | ↳ | Robotics Systems Engineer I, Tech Deployment | Bellevue, Washington, USA | Entry-level job | 2026-07-07 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6a34a531f6b55d12c791d9c2) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - CA - Rialto - 1568 N LINDEN AVE of America | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a527b418576ec69c014c266) |
-| **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |
-| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |
+| **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |
+| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SLR Consulting** | Air Quality Scientist | Denver, CO | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afcb988e0cdcfc91142ef42) |
 | **TRC Companies, Inc.** | Environmental – Air Quality Intern | Houston, TX | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b34f0f82b2e0b30a52478d5) |
 | **Ramboll** | Intern, Air Quality | San Francisco, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b32a54b253dbcd7bb02ac19) |
 | **Arup** | Resilience Engineer Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afaf44004af1c9f075c2e3e) |
@@ -30,7 +31,6 @@
 | **The Port Authority of New York & New Jersey** | Summer Intern, Climate Resilience & Sustainable Design | New York, NY | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1f88ca2a1f46a59431e3) |
 | **Austin EcoNetwork** | AIR QUALITY INTERN | Austin, TX | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1974c43107305325460d) |
 | **Hatch** | Junior Climate Change Analyst Job Details / Hatch | Brooklyn, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c9c51f37a0e9d31bf833e) |
-| **SLR Consulting** | Air Quality Scientist | Denver, CO | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afcb988e0cdcfc91142ef42) |
 | **RTX** | Application Resiliency & Governance Intern (Summer 2027) | Farmington, CT | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a2d80b93830dd54935ee7) |
 | **GE Vernova** | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC; Cambridge, UK | Internship | 2026-12-09 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
 | ↳ | Supplier Sustainability & Supply Chain Decarbonization Analyst | Washington, DC | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1f1018e1c1bd2ce4b773) |

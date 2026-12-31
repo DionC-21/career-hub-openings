@@ -6,14 +6,16 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
+| **GHD** | Environmental Professional Intern | Baton Rouge, LA | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afcc369d86c15318a38e014) |
+| ↳ | Environmental Professional Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afdc63af170d82b3966dd1e) |
+| **Arcadis** | Environmental Geologist | Atlanta, GA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6b33c2917705faf5cbe8b0cd) |
 | **Environment for the Americas** | Historically Black Colleges and Universities Internship Program / Natural Resource Assistant / Valley Forge National Historical Park | Phoenixville, Pennsylvania | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b35860edc2f7ffbf87d5ea8) |
 | **Terracon** | 2027 Summer Intern for Natural Resources-Environmental Department | Raleigh, NC | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b3526d823c9935090aeb215) |
 | **WSP in the U.S.** | Environmental Planning Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b18554fcba916cb1a63638d) |
-| **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | ↳ | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327) |
 | **HDR** | Wetland Scientist Intern | Woodcliff Lake, NJ | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afb182704af1c9f075c3cff) |
-| **Arcadis** | Environmental Geologist | Atlanta, GA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b33c2917705faf5cbe8b0cd) |
 | **Robert E. Lee & Associates, Inc.** | Restoration Ecologist Internship – LTE Position | Oneida, WI | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f1dc23c9935090aee73a) |
 | **Environment for the Americas** | Historically Black Colleges and Universities Internship Program / Forest Composition and Structure Intern / Caribbean Inventory and Monitoring Network | Palmetto Bay, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341747cf95b79b8de6518c) |
 | **Baxter & Woodman** | Restoration Ecologist - Stewardship Crew Intern | Naperville, IL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f9808a2fac6e2201c442) |
@@ -216,8 +218,6 @@
 | ↳ | Entry Level Geologist | Grand Rapids, MI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b8a99a4269d0b6f88382a) |
 | **HydroGeoLogic, Inc.** | Environmental Scientist I | Helena, MT | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afc645c40b855eb290ca6ce) |
 | **Arcadis** | Geologist | Highlands Ranch, CO | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aec90793967d67f6359d8a7) |
-| **GHD** | Environmental Professional Intern | Baton Rouge, LA | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6afcc369d86c15318a38e014) |
-| ↳ | Environmental Professional Intern | Houston, TX | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6afdc63af170d82b3966dd1e) |
 | **ICF** | 2027 Summer Intern, Natural Resources (Southern California) | Irvine, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1a33251d77672327db7e) |
 | **San Diego Zoo Wildlife Alliance** | Terns and Plovers Research Assistant I - Seasonal - San Diego Zoo Wildlife Alliance | Camp Pendleton North, CA | Research | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b189b60a54f2b9c74e68d64) |
 | **ICF** | Environmental Planner (Entry Level, Texas Remote) | Texas | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1705c7cdbb1ec8fa4aabdd) |

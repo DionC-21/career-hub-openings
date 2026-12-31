@@ -2,15 +2,15 @@
 
 [All majors](../../README.md)
 
-1,903 open postings in 12 career types. Updated 2026-12-31.
+1,908 open postings in 12 career types. Updated 2026-12-31.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Process engineering](process-engineering.md) | 985 | 86 | [560](../../archive/chemical/process-engineering.md) |
-| [Water and environmental](water-and-environmental.md) | 363 | 38 | [281](../../archive/chemical/water-and-environmental.md) |
-| [Chemical (general)](chemical-general.md) | 215 | 16 | [159](../../archive/chemical/chemical-general.md) |
+| [Process engineering](process-engineering.md) | 988 | 94 | [560](../../archive/chemical/process-engineering.md) |
+| [Water and environmental](water-and-environmental.md) | 363 | 39 | [281](../../archive/chemical/water-and-environmental.md) |
+| [Chemical (general)](chemical-general.md) | 217 | 19 | [159](../../archive/chemical/chemical-general.md) |
 | [Pharma / bioprocess](pharma-bioprocess.md) | 96 | 7 | [40](../../archive/chemical/pharma-bioprocess.md) |
-| [Semiconductor process](semiconductor-process.md) | 80 | 8 | [40](../../archive/chemical/semiconductor-process.md) |
+| [Semiconductor process](semiconductor-process.md) | 80 | 12 | [40](../../archive/chemical/semiconductor-process.md) |
 | [Oil, gas and refining](oil-gas-and-refining.md) | 38 | 5 | [46](../../archive/chemical/oil-gas-and-refining.md) |
 | [Polymers and materials](polymers-and-materials.md) | 44 | 6 | [24](../../archive/chemical/polymers-and-materials.md) |
 | [Process control](process-control.md) | 43 | 2 | [21](../../archive/chemical/process-control.md) |

@@ -1,6 +1,8 @@
 # Mechanical engineering: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/mechanical/README.md)
+[All majors](../README.md) · [Openings](../../majors/mechanical/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -40,6 +42,10 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Vector: Free automotive network courses](https://www.vector.com/en/business-unit/training-and-certification/elearning/) | Vector | Free starter courses | CAN and vehicle networks; certificate not confirmed |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [Caterpillar: Technicians for the World](https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html) | Caterpillar | Free | Self-paced online courses on equipment systems: engines, hydraulics and electrical |
+| [SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate](https://www.solidworks.com/certifications/solidworks-cad-design-academic) | SOLIDWORKS (Dassault Systemes) | Free through a school that is a SOLIDWORKS Academic Certification Provider | The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher |
+| [PTC (Onshape): Onshape Learning Center: CAD Basics pathway](https://www.onshape.com/en/education/student-resources) | PTC (Onshape) | Free | Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account |
+| [Universal Robots: e-Series Core Track e-Learning](https://academy.universal-robots.com/free-e-learning/e-series-e-learning/) | Universal Robots | Free | Programming a collaborative robot in a simulator: tools, safety settings and a first application |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Fusion, Inventor, CAM | Courses free; exams paid | Beta exams have sometimes given passers a free voucher |
 | [Autodesk Certified Professional in Design for Manufacturing (Fusion)](https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional) | CAD and manufacturing | $200 | Valid three years |
 | [Autodesk Certified Professional in CAM for 3-Axis Milling](https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional) | Machining | $200 | 120-minute exam |

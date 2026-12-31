@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,217 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,219 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Burns & McDonnell** | Structural Engineering Intern - Global Facilities, Mission Critical (Morristown, NJ) | Morristown, NJ | Internship | 2026-10-17 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6ab4e4af17d731fd2c0c606f) |
+| **Jacobs** | Transportation Intern - Highways/ Roadways/ Bridges - Summer 2027 | Virginia Beach, VA | Internship | 2026-10-17 ~2:26 PM | [Apply](https://jobright.ai/jobs/info/6ab6abf24873fd3fd852e8cc) |
+| **Burns & McDonnell** | Assistant Structural Engineer - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-10-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a99c1d28a8b765bc55f5408) |
+| ↳ | Structural Engineering Intern - Global Facilities, Mission Critical (Morristown, NJ) | Morristown, NJ | Internship | 2026-10-17 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6ab4e4af17d731fd2c0c606f) |
 | **RTX** | Mechanical Structural Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ad180fc09182f49edf4c15e) |
 | **Council on Vertical Urbanism (CVU) - Australia Chapter** | Assistant Structural Engineer | Upstate New York | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ad39260c4290cef1412f1af) |
 | **Benesch** | Structural Designer | Boston, MA | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a3925e406a4fd4b1fab89cb) |
@@ -1045,8 +1047,8 @@
 | ↳ | Structural Engineer Co-op | New York City, New York | Internship | 2026-07-25 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a56bdf7e9b77f668bd65916) |
 | **ADM** | Structural Engineer, Early Careers - Decatur IL or Champaign, IL | Decatur, IL | Entry-level job | 2026-07-25 ~10:42 AM | [Apply](https://jobright.ai/jobs/info/6a48e1553dbab558e29ad5db) |
 | **Weyerhaeuser** | Structural/Civil Engineer (Engineer-in-Training) | Federal Way, WA | Entry-level job | 2026-07-25 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a6490518d5360344960696f) |
-| **KPFF Consulting Engineers** | Engineering-Structural – 1-5 Yrs Experience | Austin, TX | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6982eb33348f733a5c360d32) |
-| ↳ | Structural Engineering Designer | Seattle, WA | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/69f3b390343eef4fb0a9d521) |
+| **KPFF Consulting Engineers** | Structural Engineering Designer | Seattle, WA | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/69f3b390343eef4fb0a9d521) |
+| ↳ | Engineering-Structural – 1-5 Yrs Experience | Austin, TX | Entry-level job | 2026-07-25 | [Apply](https://jobright.ai/jobs/info/6982eb33348f733a5c360d32) |
 | **EVAPCO, Inc.** | Junior Structural Engineer | Bridgewater, NJ | Entry-level job | 2026-07-24 ~9:42 PM | [Apply](https://jobright.ai/jobs/info/6a5a429d686b4755d1e1432c) |
 | **Trilon** | Entry Level Structural Engineer | Woburn, MA | Entry-level job | 2026-07-24 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6a5687b7efb06a45240d682e) |
 | **Skanska** | Engineer (Bridge Design) | US-NJ-Carteret | Entry-level job | 2026-07-24 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a0dce5480bf0430c7626492) |
@@ -1219,7 +1221,7 @@
 | **Daifuku** | 3rd Shift Structural Fabricator | Hobart, IN, US | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a4a4aaac2d11a6a466768b0) |
 | **WSP in the U.S.** | Associate Bridge Inspection, Structural Engineer | Boston, MA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69d6c681cfdc6132f946d3b5) |
 | **Kleinschmidt Associates** | Entry Level Structural Engineer | Madison, WI | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b6a765d7b097d2df3d46f) |
-| **ADM** | Structural Engineer, Early Careers - Decatur IL or Champaign, IL | United States | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a48e1553dbab558e29ad5db) |
-| **John Deere** | Structural Analysis Engineer Job Details / John Deere | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a33e9147f3fdd180d4c7d05) |
-| ↳ | Structural Analysis Engineer | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a2bfffbfc06447490547c12) |
 | **Smurfit Westrock** | Structural Designer I | West Chester, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a45786bc2d11a6a46669481) |
+| **John Deere** | Structural Analysis Engineer Job Details / John Deere | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a33e9147f3fdd180d4c7d05) |
+| ↳ | Structural Analysis Engineer | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2bfffbfc06447490547c12) |
+| **ADM** | Structural Engineer, Early Careers - Decatur IL or Champaign, IL | United States | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48e1553dbab558e29ad5db) |

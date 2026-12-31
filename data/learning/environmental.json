@@ -2,6 +2,69 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Environmental engineering",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Ansys Innovation Courses",
+   "company": "Ansys",
+   "courses": 9,
+   "free": 9
+  },
+  {
+   "academy": "Autodesk Learn",
+   "company": "Autodesk",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "Bentley Education",
+   "company": "Bentley Systems",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "FEMA Independent Study",
+   "company": "FEMA",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Procore Learning",
+   "company": "Procore",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Schneider Electric University",
+   "company": "Schneider Electric",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "EPA Watershed Academy",
+   "company": "EPA",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Esri Academy",
+   "company": "Esri",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "FAA",
+   "company": "FAA",
+   "courses": 1,
+   "free": 0
+  }
+ ],
  "certificates": [
   {
    "name": "FEMA Independent Study certificates",
@@ -124,6 +187,39 @@
    "checked": "2026-12-29"
   },
   {
+   "name": "Esri MOOCs",
+   "area": "Esri",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Mapping and spatial analysis courses on set dates, with free ArcGIS software while the course is open. Finish before it closes to get the certificate",
+   "url": "https://www.esri.com/training/mooc",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "FEMA: IS-100.c: Introduction to the Incident Command System",
+   "area": "FEMA",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "How emergency response is organized. Often asked of people who work on public infrastructure. Needs a free FEMA student ID for the exam",
+   "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "EPA: Watershed Academy Web Training Certificate",
+   "area": "EPA",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced modules on watershed management, water quality and the Clean Water Act",
+   "url": "https://www.epa.gov/watershedacademy",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "OSHA 10-Hour Construction",
    "area": "Site safety",
    "cost": "About $59–$89",
@@ -182,6 +278,17 @@
    "notes": "Green Belt is the version employers ask for most",
    "url": "https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ",
    "cost_source": ""
+  },
+  {
+   "name": "FAA: Part 107 Remote Pilot Certificate",
+   "area": "FAA",
+   "cost": "About $175 test fee",
+   "free": false,
+   "best_paid": false,
+   "notes": "The license for flying drones for work, such as survey, inspection or research flights. A knowledge test at a testing center",
+   "url": "https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate",
+   "cost_source": "",
+   "checked": "2026-12-29"
   },
   {
    "name": "FE exam",

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-495 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+494 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -500,4 +500,3 @@
 | **HDR** | Water/Wastewater EIT/Coordinator | Englewood, CO | Entry-level job | 2026-07-05 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/69f48f8e43a25828a8d12737) |
 | ↳ | Water/Wastewater EIT/Coordinator | Grand Junction, CO | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f48618a3d34b4f76f4f687) |
 | **Citrus County Government** | Engineer Intern (Stormwater) | Lecanto, FL | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b6d044eb370649b27a1ea) |
-| **Apex Companies** | Water/Wastewater Engineering Intern | Fort Myers, FL | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c6839a1d15e3c552fb9d5) |

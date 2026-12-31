@@ -799,7 +799,7 @@
 | **MasTec Utility Services** | Outside Plant Engineer | Denver, CO, US | Entry-level job | 2026-07-04 ~7:53 PM | [Apply](https://jobright.ai/jobs/info/6a3f1f9978237a036d5e696d) |
 | **GIRI Hotels** | Maintenance Engineer - Part Time (June-November) | Bow, NH 03304, USA | Entry-level job | 2026-07-04 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6a4956cc971cd25b06f953b7) |
 | **Alter Domus** | Field Service Engineer New York, United States Jul. 03, 2026 | New York, NY | Entry-level job | 2026-07-04 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6a495276c2d11a6a466758e0) |
-| **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, Pennsylvania, USA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a3ac2ffdd879c60912b03d9) |
 | **Videojet Technologies** | Field Service Engineer - Columbus, OH | Columbus, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f9ecb83d7144289821bc5) |
-| **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a6cba1de59e0682a847dd) |
+| **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, Pennsylvania, USA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3ac2ffdd879c60912b03d9) |
+| ↳ | Testing & Commissioning Engineer I | Lancaster, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a6cba1de59e0682a847dd) |
 | **Corning Incorporated** | Equipment Engineer I | Phoenix, AZ, US, 85353 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49e4f7971cd25b06f95f51) |

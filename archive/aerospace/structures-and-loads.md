@@ -64,4 +64,4 @@
 | **Woolpert** | Transportation Structures Engineer in Training I (EIT) | Harrisburg, PA | Entry-level job | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a51d99e02522b5b722ec7b1) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, California | Entry-level job | 2026-07-08 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a32fe9a649fdf16292f0289) |
 | **Woolpert** | Transportation Structures Engineer in Training I (EIT) | Harrisburg, PA | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a303e35afabbe533fb89f46) |
-| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
+| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-70 postings from the last 90 days, newest first. Updated 2026-12-31.
+69 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | **MITRE** | Internships in Electrical or Computer Engineering | McLean, VA | Internship | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6a88c1ab25fc4e7ae3db23e6) |
 | **Westinghouse Electric Company** | Summer Intern -Computer Engineering / Software Engineering Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6af8233acb5a5d4a77fca321) |
 | ↳ | Summer Intern -Computer Engineering / Software Engineering | Rock Hill, SC | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6b0b40912baa9fb07ea4afc4) |
-| **Parsons** | Computer Engineer Intern | Huntsville, AL | Internship | 2026-12-14 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) |
 | **General Atomics** | Intern - Software/ Computer Engineering, Computer Science | San Diego, CA | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a9b18e490a313642c658913) |
 | **Applied Optimization** | Computer Science/Computer Engineering Intern | Fairborn, OH | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1a63a447779124769aef36) |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies | Laurel, MD | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b28ab8a4d453428b00317) |

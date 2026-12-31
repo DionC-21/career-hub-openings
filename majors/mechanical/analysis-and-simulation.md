@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-173 postings from the last 90 days, newest first. Updated 2026-12-31.
+172 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **MITRE** | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
 | **K2 Space Corporation** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a8dfbfb25fc4e7ae3dbf02b) |
 | **Brunswick Corporation** | Vibration Test Engineer | Fond du Lac, WI | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afca6fad163750294925534) |
@@ -72,8 +73,7 @@
 | **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Noise Control Engineering, LLC** | Entry Level Marine Sound & Vibration/Acoustical Engineer | Billerica, MA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b171717cdbb1ec8fa4ab6a2) |
 | **The Aerospace Corporation** | Space Network Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a22c74d6c2f815f48ad35) |
-| **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
-| **The Aerospace Corporation** | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
+| ↳ | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
 | **Lockheed Martin** | Stress Analysis Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f485846376c5e53c681d) |
 | **Applied Engineering, Inc.** | Mechanical Design Engineer - NVH (Noise, Vibration, Harshness) | Fargo, ND | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b04bff9b4933fb9f4361024) |
 | **Kimley-Horn** | Structural Analyst | Eden Prairie, MN | Entry-level job | 2026-12-05 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b0620c93e56157448ed3ac4) |
@@ -89,7 +89,6 @@
 | **Siemens Digital Industries Software** | Strategic Student Program: Simulation Engineering Internship (Spring 2027, SIM) | United States | Internship | 2026-12-02 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b105bf62359c0f0a54eae1e) |
 | **Northrop Grumman** | Structural Analysis Engineer MRB (level 1/2) | Iuka, MS | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0f179f9494bbeafd9b06ae) |
 | **Aerodyne Industries LLC** | R0174105 - Structural Dynamics Engineer (A) | Houston, TX | Entry-level job | 2026-12-01 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b0ee19b8da39f9dd1b93b45) |
-| **ASML** | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA | Internship | 2026-12-01 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
 | **Marotta Controls** | Engineer I, Vibration - Environmental Testing | Parsippany, NJ | Entry-level job | 2026-11-30 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6aff0d0197dcc4fc8dca8252) |
 | **SharkNinja** | Spring 2027: Noise & Vibrations Engineering Co-op (January to June) | Needham, MA | Internship | 2026-11-28 ~1:30 PM | [Apply](https://jobright.ai/jobs/info/6acfd30278d51ae69ce0853b) |
 | **Kimley-Horn** | Structural Analyst | Saint Paul, MN | Entry-level job | 2026-11-28 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6aa38abb4233a2201a2b1f3d) |

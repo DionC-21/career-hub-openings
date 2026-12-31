@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intuitive Machines** | Loads and Dynamics Intern | Houston, TX | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6afc6cbd7df9c4ceafeb9fba) |
+| ↳ | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **DRMP** | Structures Intern | Orlando, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2ad3e30f76006e96e0cf8d) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
 | **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
@@ -35,8 +37,6 @@
 | **Janicki** | Stress Analyst | Sedro-Woolley, WA | Entry-level job | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c98ad75a7562d0085d93d) |
 | **Relativity Space** | Vehicle Structures Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-11 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6af766d7c7349029d709552e) |
 | **Boeing** | Next Generation Air Dominance Composite Industrial Engineer – Entry level/ Associate | Berkeley, MO | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a61a74d6c2f815f48bc78) |
-| **Intuitive Machines** | Loads and Dynamics Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6afc6cbd7df9c4ceafeb9fba) |
-| ↳ | Stress Analysis Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **Colliers Engineering & Design** | Waterway Structures Engineering Intern | Woodcliff Lake, NJ | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6adfc3149a8c91d5c3588f5b) |
 | ↳ | Waterway Structures Engineering Intern | Rochester, NY | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aebfbf3fc34fe5680abeb44) |
 | ↳ | Waterway Structures Engineering Intern | Albany, NY | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aebfbf2fc34fe5680abeb42) |

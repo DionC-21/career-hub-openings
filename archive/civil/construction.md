@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,376 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,382 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shirley Contracting Company, LLC** | Engineer (Civil Construction Management) | Chantilly, VA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ad91441950ef68d5184dcbb) |
+| **PCL Construction** | Field Engineer- Spring 2027 Grads Job Details / PCL Construction | Glendale, CA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ab40573d2f5fbd604be0fac) |
+| **Teklus Companies** | Field Engineer - Industrial Construction | Mesa, AZ | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada6f683a69033df2258eca) |
+| **Shirley Contracting Company, LLC** | Engineer (Civil Construction) | Richmond, VA | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ad9144de4b94611ab852ccd) |
+| **Bancroft** | Project Engineer - Construction (Land Development & Restoration) | Beaumont, CA | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ac286c14ac55253f5d6c975) |
+| **AECOM Hunt** | Graduate Construction Project Engineer – AECOM Hunt | Arlington, TX | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada6f603a69033df2258ec3) |
 | **Varda Space Industries** | Construction Management Internship – Spring 2027 | El Segundo, CA | Internship | 2026-10-22 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6ada5a0d3a69033df225813d) |
 | **Guarantee Electrical Company** | Electrical Construction Intern | Denver, CO | Internship | 2026-10-22 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6ada47c003d2da752891394f) |
 | **MG2 Design** | Construction Inspection Intern | Brunswick, ME | Internship | 2026-10-22 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6ada1d7603d2da7528911d0d) |
@@ -1381,4 +1387,4 @@
 | **CMTA, Inc.** | Construction Management Intern/Co-op Fall 2026 - Energy Solutions* | Louisville, KY | Internship | 2026-07-06 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a4b94645d7b097d2df3d929) |
 | **Delve Underground** | Construction Inspector/Field Engineer | New York,NY,US | Entry-level job | 2026-07-06 ~5:56 AM | [Apply](https://jobright.ai/jobs/info/69fe4eb67714cd50b910047d) |
 | **Interlaken, Inc. PDX** | Heavy Civil Construction Project Engineer | Gresham,OR,US | Entry-level job | 2026-07-04 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a48fdc4971cd25b06f94d41) |
-| **FlatironDragados** | Preconstruction Intern | San Diego, CA, US | Internship | 2026-07-04 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/699fce51ce78e77b4fe5b902) |
+| **FlatironDragados** | Preconstruction Intern | San Diego, CA, US | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/699fce51ce78e77b4fe5b902) |

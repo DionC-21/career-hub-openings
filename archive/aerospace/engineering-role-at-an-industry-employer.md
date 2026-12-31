@@ -131,6 +131,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Woodward, Inc.** | Manufacturing Engineer I | Fort Collins, CO | Entry-level job | 2026-11-18 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6afe0b0d758942b6422b6c6b) |
 | **Sierra Nevada Corporation** | Test Engineer Intern (Summer 2027) | Sparks, NV | Internship | 2026-11-18 ~7:44 PM | [Apply](https://jobright.ai/jobs/info/6afddc2f0324c008a17e1d9d) |
 | **HEICO** | Quality Engineering Intern, Summer 2027 | South Windsor, CT | Internship | 2026-11-18 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6afdfd36f170d82b396703d3) |
+| **Karman Space & Defense** | Electrical Engineer 1 | Seattle, WA | Entry-level job | 2026-11-18 4:44 PM | [Apply](https://job-boards.greenhouse.io/karmanspacedefense/jobs/4513581009) |
 | **Lockheed Martin** | Mechanical Engineer - E2 | Sunnyvale, CA | Entry-level job | 2026-11-18 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6afe046d758942b6422b6884) |
 | **RTX** | Mechanical Engineering I | McKinney, TX | Entry-level job | 2026-11-18 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6afdc4c0758942b6422b3bfb) |
 | **Raytheon** | DO Process Engineering Internship - Summer 2027 (Onsite) | Middletown, CT | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6abb0c93be5f1e932511885e) |
@@ -1744,8 +1745,7 @@ The title of these roles does not name the field, so read the posting before you
 | **General Dynamics** | Electrical Engineer – Entry Level | McLeansville, NC | Entry-level job | 2026-10-05 ~10:41 AM | [Apply](https://jobright.ai/jobs/info/6ac39f85372c01f6cd7314a9) |
 | **Astranis Space Technologies** | Mechanical Engineer | San Francisco, CA | Entry-level job | 2026-10-05 ~5:41 AM | [Apply](https://jobright.ai/jobs/info/6a552096f2c46727285eff59) |
 | **Raytheon** | FPGA/ Digital Design Engineer I - Onsite | Tewksbury, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4d5358ff3fb9b3bc867b4) |
-| **RTX** | Electrical Engineer 1 - Hardware Engineering | Tucson, AZ | Entry-level job | 2026-10-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465) |
-| ↳ | Life Cycle Systems Engineer I | Woburn, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4fcca064da25272e14130) |
+| **RTX** | Life Cycle Systems Engineer I | Woburn, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac4fcca064da25272e14130) |
 | **Collins Aerospace** | Electrical Engineer 1 (Onsite) | Marlborough, MA | Entry-level job | 2026-10-05 | [Apply](https://jobright.ai/jobs/info/6ac622420e027c0f3b3b1345) |
 | **Muon Space** | Environmental Test Engineering Intern (Summer 2027) | San Jose, CA | Internship | 2026-10-04 ~10:03 PM | [Apply](https://jobright.ai/jobs/info/6ac04940372c01f6cd72b7bd) |
 | ↳ | Industrial Engineering Intern (Summer 2027) | San Jose, CA | Internship | 2026-10-04 ~10:03 PM | [Apply](https://jobright.ai/jobs/info/6ac0482d4ac55253f5d68715) |
@@ -2898,7 +2898,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Test & Validation Engineer I - Onsite | Forest, Mississippi | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a97580ed13b4819f39e0b41) |
 | ↳ | Power & Analog Design Electrical Engineer I (Onsite) | McKinney, TX | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9792f63dcc3366e3e53773) |
 | **Moog** | Associate Design Engineer - PWB Design | Buffalo, NY | Entry-level job | 2026-08-31 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750) |
-| **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Internship | 2026-08-31 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884) |
 | **Blue Origin** | Test Engineer I - Early Career (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a96320d3843db0159909fdb) |
 | ↳ | Structural & Mechanical Engineer I - Early Career (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9631f84c22023a079388b1) |
 | ↳ | Manufacturing Engineer I - Early Career (2027 Starts) | Greater Seattle Area | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9631fe4c22023a079388b5) |
@@ -3008,3 +3007,4 @@ The title of these roles does not name the field, so read the posting before you
 | **RTX** | Mechanical Engineer I | Marlborough, MA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f07eca10ee661e24d6152) |
 | ↳ | Multi-Product Power & Digital Electrical Engineer I – Onsite | McKinney, TX | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f7be27c32860d14cf5f7f) |
 | **Lockheed Martin** | Chemical Engineer Asc - Early Career | Camden, AR | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a9038b62e254e06fb9efb14) |
+| ↳ | EMI/EMC Systems Engineer | Littleton, CO | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a909d97a19886486676225a) |

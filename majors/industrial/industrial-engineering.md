@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-456 postings from the last 90 days, newest first. Updated 2026-12-31.
+457 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Harris Teeter** | Industrial Engineering Intern | Matthews, NC | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b3674044d43cd23618cdfa6) |
+| **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
+| **Precision Custom Components, LLC** | Industrial Engineer | York, PA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aa824b4a77a53f5a1577946) |
+| **Intel** | Industrial Engineer | Hillsboro, OR | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a02198efeb8502719b623) |
 | **DHL Supply Chain** | Packaging Industrial Engineer | Peachtree City, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356ee84c09c305ccd93084) |
 | **Burlington Stores, Inc.** | Industrial Engineer | Redlands, CA 92374 | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6aa3962c959a10d7230d2906) |
 | **CVS Health** | Junior Industrial Engineer (Waverly, NY) | Waverly, NY | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b11f09259467c9f3c0982b0) |
@@ -144,9 +148,7 @@
 | **Northrop Grumman** | 2027 Facilities Industrial Engineer Intern - Baltimore MD | Baltimore, MD | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a8c1349662caa721ac359) |
 | **Nissan Motor Corporation** | Industrial Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6ae0ef015a5afc94bd2c8e14) |
 | **OPmobility** | VIE Toledo - Injection Industrial Engineer Job Details / OP Mobility | Toledo, OH | Internship | 2026-12-09 ~12:03 PM | [Apply](https://jobright.ai/jobs/info/6ae1bb03eb7e8f715a6077b6) |
-| **Precision Custom Components, LLC** | Industrial Engineer | York, PA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aa824b4a77a53f5a1577946) |
 | **Zurn Elkay Water Solutions** | Industrial Engineering Intern | Lanark, IL | Internship | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6aa878e882e82a31997c627b) |
-| **Intel** | Industrial Engineer | Hillsboro, OR | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a02198efeb8502719b623) |
 | **Imerys** | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA | Internship | 2026-12-09 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361) |
 | ↳ | Industrial Engineering Intern | Marble Hill, GA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0d3704b7a4c0cd6a235b) |
 | **HDR** | Industrial Engineering Intern | Charleston, SC | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a082ee7b99e06befc34c2) |
@@ -158,7 +160,6 @@
 | **Nokia** | Optics Mfg Industrial Engineering Intern | Allentown, PA | Internship | 2026-12-07 ~9:27 PM | [Apply](https://jobright.ai/jobs/info/6b1748a7b9f85466568f5264) |
 | **Lhoist** | Industrial Solutions Developer Intern | Calera, AL | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173624de7588c096cb0f96) |
 | **The Haskell Company** | Summer 2027 Industrial Water Design Intern | Salt Lake City, UT | Internship | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16dbeb9f42096f7bd8f7fd) |
-| **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-07 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
 | **Highway Transport Logistics, Inc.** | Industrial Engineer/Analyst Intern | United States | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b16a109a0ce988b34cf5d7e) |
 | **Philips** | Co-op-Industrial Engineering-Reedsville, PA-(January to June 2027) | Reedsville, Pennsylvania | Internship | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6abcfd89d9621c5b28389907) |
 | **Boeing** | Next Generation Air Dominance Composite Industrial Engineer – Entry level/ Associate | Berkeley, Missouri | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1b36f762673928271bceba) |

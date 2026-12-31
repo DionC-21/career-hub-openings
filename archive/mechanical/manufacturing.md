@@ -2,11 +2,18 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,943 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,949 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Northrop Grumman** | 2026 Quality Manufacturing Engineer (Level 1 or 2) - Promontory UT | Promontory, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea4aa91ba298c777771892) |
+| **Chromalloy** | Associate CNC Programming & Machining Engineer | San Antonio, TX | Entry-level job | 2026-11-04 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb5dc082f0ac0774438dd6) |
+| **GE Vernova** | GE Vernova Investment Casting Manufacturing Internship – 2027 | Schenectady, NY | Internship | 2026-11-04 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6acea7c64f3229123da3d7af) |
+| **Hadrian** | Manufacturing Engineer, Capabilities | Los Angeles, CA | Entry-level job | 2026-11-04 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6aced00d4391691a335aeaaa) |
+| **Ford Motor Company** | Launch Manufacturing Engineer | Dearborn, MI | Entry-level job | 2026-11-04 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ae90d33777c336eb6d69241) |
+| **WHOOP** | NPI Manufacturing Engineering Co-Op | Boston, MA | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6af2382d0cb834dad932524c) |
+| **Northrop Grumman** | Associate/Tooling Engineer Level 1/2 | Layton, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aecf4943967d67f635a14b3) |
+| ↳ | Manufacturing Engineer 1/2 | Rocket Center, WV | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea111e4f991d64376ca453) |
+| ↳ | 2026 Quality Manufacturing Engineer (Level 1 or 2) - Promontory UT | Promontory, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea4aa91ba298c777771892) |
 | **Niagara Bottling** | Manufacturing Intern - California | Ontario, CA | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aebac53765815f7d7462b24) |
 | **Trane Technologies** | Manufacturing Engineering MES Intern | Grand Rapids, MI | Internship | 2026-11-03 ~8:22 PM | [Apply](https://jobright.ai/jobs/info/6aea133f4f991d64376ca60e) |
 | **Gotion Inc.** | Manufacturing Process Engineer | Manteno, IL | Entry-level job | 2026-11-03 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6aea61e9913589212b1f6664) |
@@ -161,7 +168,6 @@
 | **Ultralife Corporation** | Manufacturing Engineer Co-Op | Newark, NY | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0b2ecde23f466ec8b7a51) |
 | **Prestige Consumer Healthcare** | Manufacturing Process Engineer | Lynchburg, VA | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a6b243cca1f9338465f8980) |
 | **Northmere Solutions** | Integrated Supply Chain & Manufacturing Intern | Richland Center, WI | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0a3131f9d9308370a29c4) |
-| **Milliken & Company** | Milliken Magnolia Plant - Manufacturing Intern - Summer 2027 Job Details / Milliken and Company | Blacksburg, South Carolina | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ab4af626ee03b57e1d43c12) |
 | **MechSpire** | Manufacturing Intern | New Windsor, NY | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0aed71f9d9308370a2e5e) |
 | **Graco** | Manufacturing Engineer I - Associate | Rogers, MN | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ac3d7c8d9621c5b2839e277) |
 | **International Paper** | Manufacturing Engineer I (Entry-Level) | Manson, NC | Entry-level job | 2026-10-27 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0a9c667c31ab34899bb45) |
@@ -1947,5 +1953,5 @@
 | **KCC Companies** | Manufacturing Engineering Intern - Technology Location | Louisville, KY | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a42db876faf7560609684ff) |
 | **Impulse Space** | Manufacturing Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b45d7b097d2df3b849) |
 | **BAE Systems, Inc.** | Manufacturing Engineer | Endicott, New York | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6a2213dd7c30cc2cc516d46c) |
-| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
-| **ReadyOne Industries** | Junior Manufacturing Engineer | ReadyOne Industries 1414 Ability Dr - El Paso, TX 79936 | Entry-level job | 2026-07-04 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a440f6a0153061b8b3df20b) |
+| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
+| **ReadyOne Industries** | Junior Manufacturing Engineer | ReadyOne Industries 1414 Ability Dr - El Paso, TX 79936 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a440f6a0153061b8b3df20b) |

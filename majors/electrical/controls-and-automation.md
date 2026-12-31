@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,194 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,197 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ACCIONA** | SCADA/Network Engineer Intern | Chicago, IL | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1b21428bc4b81ca059f37a) |
+| **GenScript** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6a8c952e581f2d7bfdfe491f) |
+| **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | Buffalo, NY | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
+| **UBS** | AI & Automation Intern | Birmingham, MI | Internship | 2026-12-31 10:57 AM | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
+| **Amazon** | Automation Engineer Intern, (Nationwide) - Summer 2027 | Dupont, Washington | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6a8ca4abcde3717f9e9be61a) |
+| ↳ | Automation Engineer Apprentice | Wilmington, North Carolina | Internship | 2026-12-31 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b186439125a56f8b6ca2c08) |
 | **ImageSFX** | Controls Engineering Intern – CA | Valencia, CA | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b21a4c09c305ccd9405b) |
 | ↳ | Controls Engineering Intern | Baltimore, MD | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b213d57a28677af89109) |
 | **Jacobs** | Junior Instrument & Controls Engineer-Semiconductor | Portland, OR | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) |
@@ -36,7 +42,6 @@
 | ↳ | Instrumentation & Controls Engineer 1 - Energy & Industrial | Casper, WY | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6aa9695d6d0edc2d91b098a4) |
 | ↳ | Instrumentation & Controls Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027) | Englewood, CO | Internship | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b33e2248a2fac6e2201b9f4) |
 | **Pieper Automation** | Automation Engineering Intern | New Berlin, WI | Internship | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ae5408bfb2cd420ace5dc72) |
-| **GenScript** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a8c95a3581f2d7bfdfe4950) |
 | **HealthFitness** | Process Innovation & Automation Intern | Lake Forest, IL | Internship | 2026-12-29 ~5:29 AM | [Apply](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
 | **Nidec Motor Corporation** | Associate Controls Engineer | Mankato, MN | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35286fdc2f7ffbf87d3c19) |
@@ -442,7 +447,6 @@
 | **GE Vernova** | GE Vernova Controls Engineer - Generator | Schenectady, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b69b0346b9f0a2b987cd7) |
 | **ASML** | Automation Engineer | Wilton, CT | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c11664818b9566e3184ed) |
 | **Beyond New Horizons** | Early Career Electrical Controls Engineer | Arnold Air Force Base, TN | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19fd80685272d144c26696) |
-| **Amazon** | Automation Engineer Apprentice | Wilmington, North Carolina | Internship | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b186439125a56f8b6ca2c08) |
 | **Parsons Corporation** | Missile Guidance & Control Systems Intern (Summer 2027) | Huntsville, AL | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b134ea994d171c12f0e1307) |
 | **Charter Steel** | Automation and Controls Engineer Intern - Year Round | Saukville, WI | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aa8641182e82a31997c5b22) |
 | ↳ | Electrical Controls Engineer Intern (Summer 2027) | Milwaukee, WI | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6ad0022bc9f40bec907ff5bc) |
@@ -666,7 +670,6 @@
 | **Idaho National Laboratory** | TREAT Instrument & Controls Engineering Intern - Fall 2027 | Idaho Falls, ID | Internship | 2026-11-20 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6b0067d089d8ca1e84955cf6) |
 | **Keenfinity Group** | Associate Automation Engineer | Fairport, NY | Entry-level job | 2026-11-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b006b50e0dc961959280a98) |
 | **Egan Company** | Controls Engineer Intern - Summer 2027 | Champlin, MN | Internship | 2026-11-20 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6ae3ab2dd45dc30fb7d2b83b) |
-| **Amazon** | Automation Engineer Intern, (Nationwide) - Summer 2027 | Dupont, Washington | Internship | 2026-11-20 ~10:26 AM | [Apply](https://jobright.ai/jobs/info/6a8ca4abcde3717f9e9be61a) |
 | **SLAS (Society for Laboratory Automation and Screening)** | Manufacturing Automation Engineer – Packaging Systems (Rockwell PLC / GMP) - (JP15435) | Thousand Oaks, CA | Entry-level job | 2026-11-20 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6b003c5246419e65476b2ced) |
 | **Deloitte** | Encore Finance Data, Reporting & Automation Engineer | Rosslyn, VA | Entry-level job | 2026-11-20 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ada35cf3a69033df2256839) |
 | **York Space Systems** | Space Vehicle Automation Engineer Intern | Greenwood Village, CO | Internship | 2026-11-20 ~5:24 AM | [Apply](https://jobright.ai/jobs/info/6b00093946419e65476b2314) |

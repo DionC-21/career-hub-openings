@@ -2,6 +2,63 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Biomedical engineering",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Ansys Innovation Courses",
+   "company": "Ansys",
+   "courses": 9,
+   "free": 9
+  },
+  {
+   "academy": "Autodesk Learn",
+   "company": "Autodesk",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "SOLIDWORKS Certification",
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "NI Learning",
+   "company": "NI (Emerson)",
+   "courses": 5,
+   "free": 5
+  },
+  {
+   "academy": "Nordic Developer Academy",
+   "company": "Nordic Semiconductor",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Onshape Learning Center",
+   "company": "PTC (Onshape)",
+   "courses": 2,
+   "free": 1
+  },
+  {
+   "academy": "FDA CDRH Learn",
+   "company": "FDA",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Siemens Healthineers Academy",
+   "company": "Siemens Healthineers",
+   "courses": 1,
+   "free": 1
+  }
+ ],
  "certificates": [
   {
    "name": "IHI Basic Certificate in Quality and Safety",
@@ -240,6 +297,39 @@
    "best_paid": false,
    "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
    "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate",
+   "area": "SOLIDWORKS (Dassault Systemes)",
+   "cost": "Free through a school that is a SOLIDWORKS Academic Certification Provider",
+   "free": true,
+   "best_paid": false,
+   "notes": "The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher",
+   "url": "https://www.solidworks.com/certifications/solidworks-cad-design-academic",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "PTC (Onshape): Onshape Learning Center: CAD Basics pathway",
+   "area": "PTC (Onshape)",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account",
+   "url": "https://www.onshape.com/en/education/student-resources",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "CDRH Learn: how FDA regulates medical devices",
+   "area": "FDA",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework",
+   "url": "https://www.fda.gov/training-and-continuing-education/cdrh-learn",
    "cost_source": "",
    "checked": "2026-12-29"
   },

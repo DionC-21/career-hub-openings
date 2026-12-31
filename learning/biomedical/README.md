@@ -1,6 +1,8 @@
 # Biomedical engineering: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/biomedical/README.md)
+[All majors](../README.md) · [Openings](../../majors/biomedical/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -30,6 +32,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Siemens Healthineers: IHE Basics Online Training](https://academy.siemens-healthineers.com/_/en-us/ihe-basics-online-training/) | Siemens Healthineers | Free account | Healthcare data exchange; needs 80% to earn the certificate |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate](https://www.solidworks.com/certifications/solidworks-cad-design-academic) | SOLIDWORKS (Dassault Systemes) | Free through a school that is a SOLIDWORKS Academic Certification Provider | The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher |
+| [PTC (Onshape): Onshape Learning Center: CAD Basics pathway](https://www.onshape.com/en/education/student-resources) | PTC (Onshape) | Free | Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account |
+| [CDRH Learn: how FDA regulates medical devices](https://www.fda.gov/training-and-continuing-education/cdrh-learn) | FDA | Free | Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework |
 | [CITI Good Clinical Practice for Clinical Investigations of Devices](https://about.citiprogram.org/course/gcp-for-clinical-investigations-of-devices/) | Clinical research on devices | $129 on your own; often free through a university CITI subscription | About 3 hours; follows FDA rules and ISO 14155. Ask your research office before paying |
 | [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |

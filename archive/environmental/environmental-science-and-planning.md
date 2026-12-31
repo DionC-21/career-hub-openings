@@ -429,6 +429,6 @@
 | **WSP in the U.S.** | Associate Geologist | Tigard, OR | Entry-level job | 2026-07-05 ~11:52 AM | [Apply](https://jobright.ai/jobs/info/69f5328b81706a5bd2165704) |
 | ↳ | Associate Geologist | 15862 SW 72nd Avenue, Portland, OR, 97224, US | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a463da1971cd25b06f8ce4a) |
 | **LaBella Associates** | Environmental Analyst, Scientist, or Engineer | Syracuse, NY | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/69f366aec78b9e451895489e) |
-| **Trilon** | Environmental Scientist Intern | Orlando, FL | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a491bb94f64ba41dcb59b9f) |
-| **Bowman Consulting** | Environmental Scientist I | San Marcos,Texas,United States | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a3ae592797099171917c31b) |
+| **Trilon** | Environmental Scientist Intern | Orlando, FL | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a491bb94f64ba41dcb59b9f) |
+| **Bowman Consulting** | Environmental Scientist I | San Marcos,Texas,United States | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3ae592797099171917c31b) |
 | ↳ | Environmental Scientist I | San Marcos, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1a6371547e292ae13988e3) |

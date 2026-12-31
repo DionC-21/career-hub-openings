@@ -249,4 +249,4 @@
 | ↳ | Electrical Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-07-07 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6a433fcde09ecb4959643b24) |
 | **Impulse Space** | Avionics Mechanical Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-06 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a4c3409c2d11a6a4667a602) |
 | **Boeing** | Entry-Level Avionics Systems Service Engineer | Seal Beach, CA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4b3174971cd25b06f9704b) |
-| **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |
+| **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |

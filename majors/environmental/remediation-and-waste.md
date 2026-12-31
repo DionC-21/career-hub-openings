@@ -2,12 +2,14 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-99 postings from the last 90 days, newest first. Updated 2026-12-31.
+100 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Hydrogeologist | Orlando, FL | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b367e9ed5e448a481eb7bbd) |
+| **Ramboll** | Associate Geologist/Hydrogeologists | Syracuse, NY | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6b34082b8c97ce6de2977d01) |
 | **Terracon** | 2027 Summer Intern for Environmental Department - Site Investigation and Remediation | Raleigh, NC | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b3526c94aff1da020ca372b) |
-| **Ramboll** | Associate Geologist/Hydrogeologists | Syracuse, NY | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b34082b8c97ce6de2977d01) |
+| **The Mannik & Smith Group, Inc.** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6afb55b47d1820d918c29142) |
 | **HDR** | Summer 2027 Solid Waste Intern | Tampa, FL | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa46db4f7baf881567ceb06) |
 | **Trilon** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6afb678e484fef921e04b59d) |
 | **Oak Ridge Institute for Science and Education** | EPA: Research Opportunity on the Aquatic Toxicity, Uptake, and Partitioning of Per-and Polyfluoroalkyl Substances (PFAS) | Duluth, MN | Research | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b3306ee4eb7c84abddb3ad2) |
@@ -26,7 +28,6 @@
 | ↳ | Radiation Health Physicist - Environmental Remediation | Boise, ID | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c401e2e69ff207dfbac4d) |
 | ↳ | Radiation Health Physicist - Environmental Remediation | West Des Moines, IA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c400b8765b02ed79b6743) |
 | ↳ | Radiation Health Physicist - Environmental Remediation | San Francisco, CA | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c063049b4975ff6bdce26) |
-| **The Mannik & Smith Group, Inc.** | Landfill Engineer | Maumee, OH | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6afb55b47d1820d918c29142) |
 | **Geosyntec Consultants** | Early-Career Geoenvironmental Engineer | Oakland, CA | Entry-level job | 2026-12-08 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6af648b379862a378dcf2b16) |
 | **N.C. Department of Information Technology** | Solid Waste and Coal Ash Management Intern | North Carolina | Internship | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16d4f71b008128d0cd2c47) |
 | ↳ | R&D Analytical Chemistry Intern – PFAS Research | North Carolina | Research | 2026-12-07 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b16d4f3a0ce988b34cf6f0d) |

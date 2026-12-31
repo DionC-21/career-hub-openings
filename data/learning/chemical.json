@@ -2,6 +2,39 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Chemical engineering",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Ansys Innovation Courses",
+   "company": "Ansys",
+   "courses": 9,
+   "free": 9
+  },
+  {
+   "academy": "AIChE SAChE",
+   "company": "AIChE",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "AspenTech University",
+   "company": "AspenTech",
+   "courses": 1,
+   "free": 0
+  },
+  {
+   "academy": "EPA Watershed Academy",
+   "company": "EPA",
+   "courses": 1,
+   "free": 1
+  }
+ ],
  "certificates": [
   {
    "name": "FEMA Independent Study certificates",
@@ -144,6 +177,17 @@
    "checked": "2026-12-29"
   },
   {
+   "name": "EPA: Watershed Academy Web Training Certificate",
+   "area": "EPA",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Self-paced modules on watershed management, water quality and the Clean Water Act",
+   "url": "https://www.epa.gov/watershedacademy",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "OSHA 10-Hour General Industry",
    "area": "Plant safety",
    "cost": "About $59–$89",
@@ -172,6 +216,17 @@
    "notes": "Entry step before the PMP, which needs work experience",
    "url": "https://www.nasdaq.com/articles/capm-certification-cost-and-requirements",
    "cost_source": "https://pmstudycircle.com/pmi-membership-fee/"
+  },
+  {
+   "name": "AspenTech: Aspen Plus and Aspen HYSYS User Certification",
+   "area": "AspenTech",
+   "cost": "Price on the page",
+   "free": false,
+   "best_paid": false,
+   "notes": "Online exam on building process models. AspenTech posts free promo codes at times; check before you pay",
+   "url": "https://www.aspentech.com/en/knowledge/aspen-user-certification-program",
+   "cost_source": "",
+   "checked": "2026-12-29"
   },
   {
    "name": "FE Chemical",

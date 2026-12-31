@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-732 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+730 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -733,8 +733,6 @@
 | **New York State Office of Mental Health** | Assistant Engineer (Civil/Transportation) / Engineer Trainee SG-NS/18 | Albany, NY | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a52145b8576ec69c014a4e5) |
 | **Wallace Group** | Associate Transportation Engineer I | San Luis Obispo, CA | Entry-level job | 2026-07-05 ~7:52 PM | [Apply](https://jobright.ai/jobs/info/6a3861f329c90c607e4e77a9) |
 | **Burns & McDonnell** | Assistant Civil Engineer - Transportation (Chicago) | Chicago, IL | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f5294e81706a5bd21650be) |
-| **Bowman Consulting** | Traffic/Transportation Intern (Summer 2026) | Allentown, PA | Internship | 2026-07-04 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a0f8d5d12f8b43cf3980275) |
-| **Dewberry** | Entry Level Transportation Engineer | Fairfax, VA, US | Entry-level job | 2026-07-04 ~9:54 AM | [Apply](https://jobright.ai/jobs/info/6a42b04f1cc9cc2b12fec6f8) |
-| **BGE, Inc.** | ROUND ROCK - Transportation, Internship | Round Rock, TX | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a13f314619335383fb3ecf4) |
-| **HDR** | Highway Intern | United States-California-Riverside | Internship | 2026-07-04 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a0f05e372b52f7225f3a7d1) |
-| ↳ | Roadway EIT/Coordinator | Denver, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f1b8ea8feca91f14921fcc) |
+| **HDR** | Roadway EIT/Coordinator | Denver, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f1b8ea8feca91f14921fcc) |
+| **Dewberry** | Entry Level Transportation Engineer | Fairfax, VA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42b04f1cc9cc2b12fec6f8) |
+| **Bowman Consulting** | Traffic/Transportation Intern (Summer 2026) | Allentown, PA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f8d5d12f8b43cf3980275) |

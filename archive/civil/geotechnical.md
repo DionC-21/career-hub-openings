@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-244 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+243 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -249,4 +249,3 @@
 | **WSP in the U.S.** | Associate Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1067f19fdbf21f36cae4b6) |
 | **Mott MacDonald** | Geotechnical Engineer | New York, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3ad72c78b9e4518956dd8) |
 | **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level | Melville, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0a8c423b54ed42d74e078f) |
-| **Geo-Technology Associates, Inc. (GTA)** | Geotechnical Engineering Technician Internship | Georgetown, DE | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2c35a27cd40a338fae531a) |

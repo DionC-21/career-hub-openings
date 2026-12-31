@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,431 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,432 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CME Associates, Inc.** | Civil Field Engineer EIT | Buffalo, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c6686c51033758f42ae1) |
+| **Schnabel Engineering** | Civil Engineering Intern – Tunnels | Chadds Ford, PA | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a9579170924ae4764cadaec) |
 | **Dynamic Engineering Consultants, PC** | Civil Engineering Internship (Summer 2027) | Marlton, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc4dc8763a3a87ffc9de) |
 | ↳ | Civil Engineering Internship (Summer 2027) | Lake Como, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc50f28891320e85e766) |
 | **Maggart & Associates Inc.** | Entry-Level Civil Engineer | Tucker, GA | Entry-level job | 2026-11-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6ae8ac14061d6d7ff3d7bc9f) |
@@ -1142,7 +1144,6 @@
 | **Lansing Engineering, PC** | Junior Civil Engineer | Malta, NY | Entry-level job | 2026-08-06 | [Apply](https://jobright.ai/jobs/info/6a756a76972ac843c6999de8) |
 | **Lansing Engineering** | Junior Civil Engineer | Malta, NY | Entry-level job | 2026-08-06 | [Apply](https://jobright.ai/jobs/info/6a756a76972ac843c6999de8) |
 | **Gray & Osborne** | Civil Engineer-in-Training | Yakima, WA | Entry-level job | 2026-08-05 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a73b2688cd88e7ccbf5a117) |
-| **D&B Engineers and Architects** | Entry Level Civil/Mechanical Engineer | White Plains, NY | Entry-level job | 2026-08-05 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a291e071dbd8437bebcf080) |
 | **HDR** | Civil Engineering Intern | Hagatna, Guam | Internship | 2026-08-05 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a73a0e11ce9647cdbca95e4) |
 | **Ontivity** | Civil - Technician | Three Forks, MT | Entry-level job | 2026-08-05 ~4:46 PM | [Apply](https://jobright.ai/jobs/info/6a738c978cd88e7ccbf591c5) |
 | ↳ | Civil - Technician | Edmond, OK | Entry-level job | 2026-08-05 ~4:46 PM | [Apply](https://jobright.ai/jobs/info/6a738c898cd88e7ccbf591bd) |
@@ -1436,4 +1437,4 @@
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Spring 2027) | La Palma, CA | Internship | 2026-07-05 ~7:32 PM | [Apply](https://jobright.ai/jobs/info/6966c98f5ad3a93f823226d3) |
 | **DB Sterlin Consultants, Inc.** | Civil Engineer Associate I | DBS Headquarters - Chicago, IL 60606 | Entry-level job | 2026-07-05 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a394a326484fb75f2b30817) |
 | **Jacobs** | Entry Level Civil Engineer - FED/ARL | Arlington, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a110c5412f8b43cf3988e9c) |
-| **Laveer Engineering** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a48d8a15d7b097d2df3a887) |
+| **Laveer Engineering** | Nuclear Analysis Tech C / Civil Engineering Techs | Cranberry Township, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48d8a15d7b097d2df3a887) |

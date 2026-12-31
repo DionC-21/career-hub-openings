@@ -369,6 +369,6 @@
 | **Leonardo DRS** | Thermo-Aero Engineer | Fitchburg, MA | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a29694b2cde2824469bbebf) |
 | **Dassault Systèmes** | INTERNSHIP: AI for CFD | Waltham, MA | Internship | 2026-07-06 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6a4be6fd6189f64e437f04c6) |
 | **MAHLE** | Production Assembly Internship (HVAC Area) Job Details / MAHLE | Murfreesboro, TN, US, 37127 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa9a5d7b097d2df3c9c7) |
-| **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
-| **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
+| **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **SpaceX** | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
+| **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |

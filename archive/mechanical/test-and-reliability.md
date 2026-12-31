@@ -113,4 +113,4 @@
 | **Reworld Waste** | Boiler Reliability Engineer | MA | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a522e25e726ec56126a1e34) |
 | **Fox Corporation** | Broadcast Reliability Engineer I | USA - AZ - Tempe - 2010 E Centennial Cir of America | Entry-level job | 2026-07-09 | [Apply](https://jobright.ai/jobs/info/6a51e37157513b72e0c69836) |
 | **GE Vernova** | Availability & Reliability Engineer | Greenville | Entry-level job | 2026-07-07 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a4d634d4c6c9f7a619f784c) |
-| **SpaceX** | Build Reliability Engineer (Starship) | Westminster, MD | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69fd2dba666f063d3d6d391e) |
+| **SpaceX** | Build Reliability Engineer (Starship) | Westminster, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69fd2dba666f063d3d6d391e) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SMC Ltd** | Quality Engineer I or II | Santa Rosa, CA | Entry-level job | 2026-11-05 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ad0042bc9f40bec907ff655) |
 | **Nestlé** | Quality Assurance Management Development Associate | Davenport, IA | Entry-level job | 2026-11-05 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a7a03caa26ccc369f83c0ea) |
 | **Apple** | Silicon Validation Engineer | Cupertino, CA | Entry-level job | 2026-11-05 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aec9303a2661405dc2c436d) |
 | **OSI Group** | Food Science/ Quality Assurance Summer Internship 2027 - Geneva, IL | Geneva, IL | Internship | 2026-11-05 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6ab3e4310e0ae54eeea45381) |
@@ -243,7 +244,6 @@
 | **Teradyne** | Quality Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) Job Details / Teradyne | North Reading, MA | Internship | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad8b87639284cd52427fc6b) |
 | **Krones** | Quality Engineering Intern Job Details / kronesinc | Franklin, WI | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ac088004ac55253f5d69322) |
 | **ST Engineering MRAS** | Assembly Quality Engineer Job Details / STENA | Baltimore, MD | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a7a73b867a1ad0bc53d37e1) |
-| ↳ | Assembly Quality Engineer | Baltimore, MD | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ace66baba99f15ef41249f2) |
 | **AeroFlow Technologies LLC** | Quality Specialist | Kirkland, WA | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0d347829a3bada15f744d) |
 | **Mayo Clinic Healthcare London** | Undergraduate Engineering Intern - Quality | Rochester, MN | Internship | 2026-10-27 ~12:49 PM | [Apply](https://jobright.ai/jobs/info/6ae0b76d05a39c3e2c70baca) |
 | ↳ | Graduate Engineering Intern - Quality | Rochester, MN | Internship | 2026-10-27 ~12:49 PM | [Apply](https://jobright.ai/jobs/info/6ae0b76d829a3bada15f6241) |
@@ -2502,10 +2502,10 @@
 | **Mortenson** | Quality Engineer I and II | Los Lunas, NM | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f52e16a3d34b4f76f54272) |
 | **Google** | Optical Validation Engineer, Google Cloud | Sunnyvale, CA, USA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a28783d1dbd8437bebcb6db) |
 | **Donaldson** | Quality Engineer I - Sign on Bonus | Dixon, IL | Entry-level job | 2026-07-04 ~4:53 PM | [Apply](https://jobright.ai/jobs/info/6a178a859005d858e94faf0a) |
-| **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
-| **Brunswick Corporation** | Mercury Marine - Quality Engineer, Assembly | Fond du Lac, WI | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a0f80a480bf0430c7634910) |
-| **SpaceX** | Build Reliability Engineer (Starship) | Westminster, MD | Entry-level job | 2026-07-04 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/69fd2dba666f063d3d6d391e) |
-| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
+| **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
+| **SpaceX** | Build Reliability Engineer (Starship) | Westminster, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69fd2dba666f063d3d6d391e) |
+| **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
 | **Pentagon Technologies** | Quality Engineer (30224) | Hayward, CA 94545 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3d5ad2882f121f56a370a5) |
 | **Inotiv** | Quality Assurance Auditor I | Gaithersburg, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a10f43b9fdbf21f36cb1c75) |
+| **Brunswick Corporation** | Mercury Marine - Quality Engineer, Assembly | Fond du Lac, WI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f80a480bf0430c7634910) |
 | **Amazon** | Field Quality Assurance | Hawthorne, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f5cc480bf0430c763305a) |

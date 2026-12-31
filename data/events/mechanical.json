@@ -18,6 +18,21 @@
    "deadline_label": ""
   },
   {
+   "name": "MD&M West 2027",
+   "org": "Medical device industry",
+   "url": "https://www.mdmwest.com",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "location": "Anaheim, CA",
+   "region": "US",
+   "kind": "society",
+   "topic": "Medical device industry",
+   "note": "Medical design and manufacturing show with about 1,500 exhibitors. Check the site",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "3DEXPERIENCE World 2027",
    "org": "Dassault Systemes",
    "url": "https://www.3dexperienceworld.com/",
@@ -442,6 +457,21 @@
    "deadline_label": ""
   },
   {
+   "name": "MD&M Midwest 2027",
+   "org": "Medical device industry",
+   "url": "https://www.mdmmidwest.com",
+   "start": "2027-10-26",
+   "end": "2027-10-28",
+   "location": "Minneapolis, MN",
+   "region": "US",
+   "kind": "society",
+   "topic": "Medical device industry",
+   "note": "Medical design and manufacturing show. Dates come from an event calendar; confirm on the site. Check the site",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "ASME IMECE 2027",
    "org": "ASME",
    "start": "2027-10-31",
@@ -754,6 +784,47 @@
    "note": "Past judges came from Medtronic and J&J",
    "checked_how": "read",
    "checked": "2026-12-28"
+  },
+  {
+   "company": "Dyson",
+   "type": "hackathon",
+   "name": "James Dyson Award",
+   "url": "https://www.jamesdysonaward.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "biomedical",
+    "aerospace",
+    "computer"
+   ],
+   "note": "Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15",
+   "sector": "Wearables and consumer hardware",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "StarkHacks (Purdue)",
+   "type": "hackathon",
+   "name": "StarkHacks",
+   "url": "https://www.starkhacks.com/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "mechanical"
+   ],
+   "note": "Hardware, robotics and AI, 36 hours, billed as the largest hardware hackathon. 2027 dates not posted yet; the 2026 one was April 17 to 19 with applications due January 30",
+   "top": true,
+   "travel": "Check the site",
+   "location": "West Lafayette, IN",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
   }
  ]
 }

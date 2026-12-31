@@ -2,10 +2,18 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-451 postings from the last 90 days, newest first. Updated 2026-12-31.
+452 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BETA TECHNOLOGIES** | Systems Engineer, Flight Controls | South Burlington, VT | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b367d114d43cd23618ce145) |
+| **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
+| **Intuitive Machines** | Guidance, Navigation & Controls (GNC) Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af730c5d0eefb7d11b89aa6) |
+| ↳ | Flight Software Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb24ce7d1820d918c26b1d) |
+| ↳ | Avionics Production/Project Engineer Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b127280085aa0770a93436d) |
+| ↳ | Avionics Engineer – EE Design Engineer Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb8919be8589f0b74bf038) |
+| ↳ | Intern, Flight Software Integrated Computer Unit (ICU) | Palo Alto, CA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b1a1a25cb7d2a9b3f64d7ae) |
+| ↳ | Avionics Engineer – Test Engineer Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afb891dc2bd7db01b882ab0) |
 | **Sierra Space** | Software Engineer I - Flight Software | Centennial, CO | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6afb8681c5917ce34b5dbe09) |
 | **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
 | **Rocket Lab** | Flight Software Engineer I | Littleton, CO | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b) |
@@ -164,22 +172,15 @@
 | ↳ | Electrical Engineer, Hardware Reliability (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08cca6d9897b41ee94fc) |
 | **Parsons Corporation** | Missile Guidance & Control Systems Intern (Summer 2027) | Huntsville, AL | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b134ea994d171c12f0e1307) |
 | ↳ | Guidance, Navigation, and Control (Summer 2027) | Huntsville, AL | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b134ea894d171c12f0e1306) |
-| **Intuitive Machines** | Guidance, Navigation & Controls (GNC) Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6af730c5d0eefb7d11b89aa6) |
-| ↳ | Flight Software Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6afb24ce7d1820d918c26b1d) |
-| ↳ | Avionics Engineer – Test Engineer Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6afb891dc2bd7db01b882ab0) |
-| ↳ | Avionics Production/Project Engineer Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b127280085aa0770a93436d) |
-| ↳ | Avionics Engineer – EE Design Engineer Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6afb8919be8589f0b74bf038) |
-| ↳ | Orbit Determination and Navigation Engineer I, II | Arizona | Entry-level job | 2026-12-09 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6aff0962aea17e3f50eaca9e) |
+| **Intuitive Machines** | Orbit Determination and Navigation Engineer I, II | Arizona | Entry-level job | 2026-12-09 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6aff0962aea17e3f50eaca9e) |
 | **Icarus** | GNC Engineer | El Segundo, California | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6afc895c93c0a36328a8c67d) |
 | **Lanteris Space Systems** | Flight Software Integrated Computer Unit Intern - ICU | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) |
 | **Intuitive Machines** | Intern, 300 Flight Software Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0358ba4cadcc5a6afd38) |
 | ↳ | Intern, Flight Software Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1617e7b99e06befc3fa7) |
-| ↳ | Intern, Flight Software Integrated Computer Unit (ICU) | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1a25cb7d2a9b3f64d7ae) |
 | **CACI International Inc** | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX | Entry-level job | 2026-12-08 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b13406764a918e3999f9dbb) |
 | **Northrop Grumman** | Systems Engineer - Flight Operations/Flight Controller Level 1/2 | Burlington, MA | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b18a178cba916cb1a639183) |
 | **HRL Laboratories** | GNC Embedded Software Engineer Intern Co-op | Malibu, CA | Internship | 2026-12-08 6:36 PM | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |
 | **Climactic** | GNC Hardware Engineer | Mountain View, CA | Entry-level job | 2026-12-08 ~4:41 AM | [Apply](https://jobright.ai/jobs/info/6b17ba69f28a70c9094937b6) |
-| **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
 | **Echodyne** | Radar Verification & Flight Test Intern | Kirkland, WA | Internship | 2026-12-07 9:34 PM | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | **Lockheed Martin** | Flight Test Discipline Engineer Intern | Patuxent River, MD | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b1731c70e5f00f17d06c2b2) |
 | ↳ | Flight Control Hardware - Intern | Fort Worth, TX | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b173187bacfefb9f725d5a4) |

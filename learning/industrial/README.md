@@ -1,6 +1,8 @@
 # Industrial engineering: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/industrial/README.md)
+[All majors](../README.md) · [Openings](../../majors/industrial/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -40,6 +42,13 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Schneider Electric University](https://www.se.com/us/en/about-us/university/) | Schneider Electric | Free courses; certification exams cost extra | Energy efficiency, data centers and automation |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [Caterpillar: Technicians for the World](https://www.cat.com/en_US/support/maintenance/dealer-technician/technicians-for-the-world.html) | Caterpillar | Free | Self-paced online courses on equipment systems: engines, hydraulics and electrical |
+| [SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate](https://www.solidworks.com/certifications/solidworks-cad-design-academic) | SOLIDWORKS (Dassault Systemes) | Free through a school that is a SOLIDWORKS Academic Certification Provider | The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher |
+| [PTC (Onshape): Onshape Learning Center: CAD Basics pathway](https://www.onshape.com/en/education/student-resources) | PTC (Onshape) | Free | Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account |
+| [Esri MOOCs](https://www.esri.com/training/mooc) | Esri | Free | Mapping and spatial analysis courses on set dates, with free ArcGIS software while the course is open. Finish before it closes to get the certificate |
+| [FEMA: IS-100.c: Introduction to the Incident Command System](https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c&lang=en) | FEMA | Free | How emergency response is organized. Often asked of people who work on public infrastructure. Needs a free FEMA student ID for the exam |
+| [Universal Robots: e-Series Core Track e-Learning](https://academy.universal-robots.com/free-e-learning/e-series-e-learning/) | Universal Robots | Free | Programming a collaborative robot in a simulator: tools, safety settings and a first application |
+| [SAP Learning Hub, student edition](https://learning.sap.com/jumpstart-your-career-as-a-student) | SAP | Free | Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality | $434 | No experience required |
 | [Microsoft Power BI Data Analyst (PL-300)](https://trainingsupport.microsoft.com/en-us/mcp/forum/all/exam-discounts-for-students/7066683e-5dce-43ea-b22d-ec4dd7dde2ee) | Dashboards and analytics | Verified students get about 45% off role-based Microsoft exams | Common in operations roles |
 | [CAPM](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 with a $32 PMI student membership | Entry step before the PMP, which needs work experience |

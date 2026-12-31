@@ -451,5 +451,5 @@
 | **AssetMark** | Associate Data Engineer | Charlotte, NC | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a503ce34649561ec08b0c14) |
 | **SHEIN Distribution Corporation** | Database Engineer Intern | San Diego, CA | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a1110b39fdbf21f36cb294a) |
 | **Power3 Solutions** | Database Engineer L0 | Annapolis Junction, MD | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b4d325d7b097d2df3d0f2) |
-| **Tata Consultancy Services** | Junior Data Engineer | Plano, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a414b51d528ac2915f97465) |
-| **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |
+| **Tata Consultancy Services** | Junior Data Engineer | Plano, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a414b51d528ac2915f97465) |
+| **Amazon Web Services (AWS)** | Data Engineer, AWS DC Central Operations | Seattle, WA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2ca08ec260bb1b8ae173cd) |

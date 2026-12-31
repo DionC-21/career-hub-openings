@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Rivian** | UIUC Research Park Intern - Power Electronics | Champaign, IL | Research | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6afc88636919d6792ef9ed70) |
+| **Rivian** | UIUC Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b363bbe2b2a00ec06fcbebb) |
+| ↳ | UIUC Research Park Intern - Power Electronics | Champaign, IL | Research | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6afc88636919d6792ef9ed70) |
 | **BAE Systems** | Power Supply Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) |
 | **CesiumAstro** | Summer 2027 – Power Electronics Internship | El Segundo, CA | Internship | 2026-12-28 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6ac00f5d8ff3fb9b3bc7a6e2) |
 | **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, CA | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6b13382d8871bada0e280aaf) |
@@ -22,7 +23,6 @@
 | **Heron Power** | Intern, Power Electronics Engineer, Fall 2027 | Scotts Valley, CA | Internship | 2026-12-21 ~6:49 PM | [Apply](https://jobright.ai/jobs/info/6b29a5188adab3bec561768d) |
 | **AMETEK** | Electrical Engineer Intern - Power Electronics | San Diego, CA | Internship | 2026-12-21 6:28 PM | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
 | **Alphabet Inc.** | 2027 PhD Residency, Utility-Scale Power Electronics | Mountain View, CA | Entry-level job | 2026-12-21 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b2983806b78cb63837123aa) |
-| **Rivian** | UIUC Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Research | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6b27b12914df4cb6e63cb4a2) |
 | **Nscale** | Analyst, Power Supply Agreements | United States | Entry-level job | 2026-12-18 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ab422e2d2f5fbd604be1ca0) |
 | **GE Vernova** | Power Conversion and Storage Solutions Spring Co-Op/Intern 2027 Jan-May | Findlay Township, Ohio | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b25c5c2b389ac6326ac39c0) |
 | **National Laboratory of the Rockies** | Graduate/PhD Graduate Intern: Electrical Engineering – Power Electronics and Grid Modeling | Golden, CO | Internship | 2026-12-17 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b074f0a20135524ca72bbb0) |

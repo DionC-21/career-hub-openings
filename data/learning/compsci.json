@@ -2,6 +2,141 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Computer science",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "Anthropic Academy",
+   "company": "Anthropic",
+   "courses": 23,
+   "free": 23
+  },
+  {
+   "academy": "OpenAI Academy",
+   "company": "OpenAI",
+   "courses": 14,
+   "free": 14
+  },
+  {
+   "academy": "NVIDIA certification",
+   "company": "NVIDIA",
+   "courses": 12,
+   "free": 0
+  },
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Databricks Academy",
+   "company": "Databricks",
+   "courses": 7,
+   "free": 6
+  },
+  {
+   "academy": "Cisco Networking Academy",
+   "company": "Cisco",
+   "courses": 5,
+   "free": 5
+  },
+  {
+   "academy": "Google Skills",
+   "company": "Google",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "AWS training",
+   "company": "AWS",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Hugging Face Learn",
+   "company": "Hugging Face",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Kaggle Learn",
+   "company": "Google (Kaggle)",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "NVIDIA Deep Learning Institute",
+   "company": "NVIDIA",
+   "courses": 3,
+   "free": 2
+  },
+  {
+   "academy": "Oracle University",
+   "company": "Oracle",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "IBM SkillsBuild",
+   "company": "IBM",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Linux Foundation Training",
+   "company": "Linux Foundation",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Qualcomm Academy",
+   "company": "Qualcomm",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "GitHub Education",
+   "company": "GitHub",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Microsoft Learn",
+   "company": "Microsoft",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "MongoDB University",
+   "company": "MongoDB",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Salesforce Trailhead",
+   "company": "Salesforce",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "SAP Learning",
+   "company": "SAP",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Siemens Healthineers Academy",
+   "company": "Siemens Healthineers",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Snowflake University",
+   "company": "Snowflake",
+   "courses": 1,
+   "free": 1
+  }
+ ],
  "certificates": [
   {
    "name": "Cisco Networking Academy: Introduction to Cybersecurity, Network Defense, Cyber Threat Management",
@@ -390,7 +525,7 @@
    "cost": "Free",
    "free": true,
    "best_paid": false,
-   "notes": "Badges and completion certificates; OpenAI says these are not certifications",
+   "notes": "The whole academy. Single courses are listed under OpenAI Academy",
    "url": "https://academy.openai.com/",
    "cost_source": "",
    "checked": "2026-12-28"
@@ -832,6 +967,17 @@
    "best_paid": false,
    "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
    "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "SAP Learning Hub, student edition",
+   "area": "SAP",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts",
+   "url": "https://learning.sap.com/jumpstart-your-career-as-a-student",
    "cost_source": "",
    "checked": "2026-12-29"
   },

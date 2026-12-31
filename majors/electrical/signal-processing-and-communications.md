@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-183 postings from the last 90 days, newest first. Updated 2026-12-31.
+187 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Plano, TX | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368ac22b2a00ec06fccd1c) |
+| **BAE Systems** | Digital Signal Processing Engineer (DSP Engineer) | Hudson, NH | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b19fd5e8eda238cfd980d87) |
+| **Intuitive Machines** | Communications Test and Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb891306c0aac84dd96ce7) |
+| **Tetra Tech** | Electrical & Telecommunications Engineer I | Ann Arbor, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647d658d1f6812415216b) |
+| ↳ | Electrical & Telecommunications Engineer I | Detroit, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647c158d1f68124152162) |
+| ↳ | Electrical & Telecommunications Engineer I | Huntsville, AL | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647b74d43cd23618cd908) |
 | **Pierce Manufacturing** | Electronic Communications Engineer | Clearwater, FL | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b353eea4c09c305ccd91e0f) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Northwell Health** | Enterprise Communications Engineer - IS Operation Center | Westbury, NY | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34541f29124bfbce9bdce5) |
@@ -65,8 +71,6 @@
 | **Idaho National Laboratory** | Wireless simulation Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b3a4949662caa721b0c79) |
 | **The Aerospace Corporation** | 2027 Signal Processing and Artificial Intelligence Engineer | El Segundo, CA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b2477cff1146cbfb4a04b) |
 | **Qualcomm** | Modem System Test Engineer - 6G/5G Data and Networking | San Diego, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a435f874461bf091787c316) |
-| **BAE Systems** | Digital Signal Processing Engineer (DSP Engineer) | Hudson, NH | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19fd5e8eda238cfd980d87) |
-| **Intuitive Machines** | Communications Test and Analysis Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6afb891306c0aac84dd96ce7) |
 | **Samsung Research America** | Wireless Connectivity & AI Incubation Research Intern | Plano, TX | Research | 2026-12-09 2:34 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | Plano, TX | Research | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a09977bf664e5f2a2c5a7) |
 | **Impulse Space** | Optical Communications Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b189ed92577beec1bc18af2) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-358 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+357 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -361,6 +361,5 @@
 | **Amazon** | ADC Engineer I, Non-Relational Database Services, DBS Non Relational | Denver, Colorado, USA | Entry-level job | 2026-07-06 ~7:05 PM | [Apply](https://jobright.ai/jobs/info/6a4c0b906189f64e437f0d6b) |
 | **Amazon Web Services (AWS)** | ADC Engineer I, Non-Relational Database Services, DBS Non Relational | Denver, CO | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c65c94f64ba41dcb5f5c9) |
 | **Quaise Energy** | Electromagnetics Engineer | Houston, TX | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a395d73214ae004c7a1e091) |
-| **Falcomm** | Undergraduate RFIC Engineering Intern | Atlanta, Georgia | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/69fa472d81706a5bd2174f47) |
-| **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 Job Details / HII's Mission Technologies division | Annapolis Junction, MD | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a49025cc2d11a6a46675321) |
-| **RTX** | Radar Systems Engineer I (On-Site) | US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01 of America | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a47186b4f64ba41dcb55e4e) |
+| **RTX** | Radar Systems Engineer I (On-Site) | US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01 of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a47186b4f64ba41dcb55e4e) |
+| **Mission Technologies, a division of HII** | Spectrum RF Engineer - 28902 Job Details / HII's Mission Technologies division | Annapolis Junction, MD | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49025cc2d11a6a46675321) |

@@ -2,6 +2,171 @@
  "updated": "2026-12-31",
  "certificates_checked": "2026-12-26",
  "major": "Computer engineering",
+ "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
+ "academies": [
+  {
+   "academy": "Anthropic Academy",
+   "company": "Anthropic",
+   "courses": 23,
+   "free": 23
+  },
+  {
+   "academy": "OpenAI Academy",
+   "company": "OpenAI",
+   "courses": 14,
+   "free": 14
+  },
+  {
+   "academy": "NVIDIA certification",
+   "company": "NVIDIA",
+   "courses": 12,
+   "free": 0
+  },
+  {
+   "academy": "MATLAB Academy",
+   "company": "MathWorks",
+   "courses": 10,
+   "free": 10
+  },
+  {
+   "academy": "Databricks Academy",
+   "company": "Databricks",
+   "courses": 7,
+   "free": 6
+  },
+  {
+   "academy": "SOLIDWORKS Certification",
+   "company": "SOLIDWORKS (Dassault Systemes)",
+   "courses": 6,
+   "free": 5
+  },
+  {
+   "academy": "Cisco Networking Academy",
+   "company": "Cisco",
+   "courses": 5,
+   "free": 5
+  },
+  {
+   "academy": "NI Learning",
+   "company": "NI (Emerson)",
+   "courses": 5,
+   "free": 5
+  },
+  {
+   "academy": "Google Skills",
+   "company": "Google",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "Universal Robots Academy",
+   "company": "Universal Robots",
+   "courses": 4,
+   "free": 4
+  },
+  {
+   "academy": "AWS training",
+   "company": "AWS",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Hugging Face Learn",
+   "company": "Hugging Face",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Kaggle Learn",
+   "company": "Google (Kaggle)",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "Nordic Developer Academy",
+   "company": "Nordic Semiconductor",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "NVIDIA Deep Learning Institute",
+   "company": "NVIDIA",
+   "courses": 3,
+   "free": 2
+  },
+  {
+   "academy": "Oracle University",
+   "company": "Oracle",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "STM32 Education",
+   "company": "STMicroelectronics",
+   "courses": 3,
+   "free": 3
+  },
+  {
+   "academy": "IBM SkillsBuild",
+   "company": "IBM",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Linux Foundation Training",
+   "company": "Linux Foundation",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Qualcomm Academy",
+   "company": "Qualcomm",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Schneider Electric University",
+   "company": "Schneider Electric",
+   "courses": 2,
+   "free": 2
+  },
+  {
+   "academy": "Arm Education",
+   "company": "Arm",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "GitHub Education",
+   "company": "GitHub",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Infineon Academy",
+   "company": "Infineon",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Microchip University",
+   "company": "Microchip",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "Microsoft Learn",
+   "company": "Microsoft",
+   "courses": 1,
+   "free": 1
+  },
+  {
+   "academy": "MongoDB University",
+   "company": "MongoDB",
+   "courses": 1,
+   "free": 1
+  }
+ ],
  "certificates": [
   {
    "name": "MATLAB and Simulink Onramp",
@@ -465,7 +630,7 @@
    "cost": "Free",
    "free": true,
    "best_paid": false,
-   "notes": "Badges and completion certificates; OpenAI says these are not certifications",
+   "notes": "The whole academy. Single courses are listed under OpenAI Academy",
    "url": "https://academy.openai.com/",
    "cost_source": "",
    "checked": "2026-12-28"
@@ -830,6 +995,17 @@
    "best_paid": false,
    "notes": "Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01",
    "url": "https://www.breakthroughtech.org/programs/",
+   "cost_source": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Universal Robots: e-Series Core Track e-Learning",
+   "area": "Universal Robots",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Programming a collaborative robot in a simulator: tools, safety settings and a first application",
+   "url": "https://academy.universal-robots.com/free-e-learning/e-series-e-learning/",
    "cost_source": "",
    "checked": "2026-12-29"
   },

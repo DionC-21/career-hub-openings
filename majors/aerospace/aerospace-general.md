@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GE Aerospace** | GE Aerospace Research - Composites Internship, 2027 | Niskayuna, NY | Research | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6afc82a43786d28f21459b50) |
 | **Lockheed Martin** | Aerospace/Project Engineer - Intern | Stratford, CT | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b34a2be266ae79a6dd843b6) |
 | **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
 | **Curtiss-Wright Corporation** | Manufacturing Engineer - Aerospace | Farmingdale, NY | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a8873e225fc4e7ae3db0725) |
@@ -56,7 +57,6 @@
 | ↳ | Engineering Intern - Aerospace / Manufacturing | Rancho Cucamonga, CA | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1c2d33da2cbc90ec5a5e) |
 | **Sierra Space** | 2027 Summer Internship - Aerospace Engineering | Centennial, CO | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b008ad6d1fe3bc162e3c92d) |
 | **Astrion** | Aerospace Engineering Internship 2027 | Columbia, MD | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6afe11f8f3e7976cc610ba7c) |
-| **GE Aerospace** | GE Aerospace Research - Composites Internship, 2027 | Niskayuna, NY | Research | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6afc82a43786d28f21459b50) |
 | **Parker Hannifin** | Product Design Engineering Co-Op - Aerospace January-August 2027 | Fort Worth, TX | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa5f2bd82e82a31997bf61d) |
 | **Fitch Group, Inc.** | Analyst, Aerospace & Defense / Transports (New York) | New York, NY | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6af7ea21c7349029d709958d) |
 | **Attalon, Inc.** | Quality Engineer - Aerospace and Defense | Richmond, CA | Entry-level job | 2026-12-04 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b126fc759467c9f3c09b2dc) |

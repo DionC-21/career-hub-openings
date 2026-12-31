@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Westinghouse Electric Company** | Summer Intern - Nuclear Engineering | Cranberry Township, PA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af8233e35427cce9bb2bc60) |
 | **Hatch** | Mechanical/Piping Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aecb808465e3d2371380f4f) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **Sargent & Lundy** | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e1f98a2fac6e2201b9be) |
@@ -34,8 +35,7 @@
 | **Omaha Public Power District** | Power Generation Engineer I | Omaha, NE | Entry-level job | 2026-12-18 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b256dbab389ac6326ac0b93) |
 | **Urenco Global** | Nuclear Criticality Safety Engineer - Hybrid | Eunice, NM | Entry-level job | 2026-12-18 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aeca9633967d67f6359e4c2) |
 | **Zachry Group** | Engineer I Piping | Downers Grove, IL | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6a985de9af954907d6572fb0) |
-| **Westinghouse Electric Company** | Summer Intern - Nuclear Engineering | Cranberry Township, PA | Internship | 2026-12-17 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6af8233e35427cce9bb2bc60) |
-| ↳ | Summer Intern - Nuclear Engineering Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Internship | 2026-12-17 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6af822f334e2d29dcb7532d6) |
+| **Westinghouse Electric Company** | Summer Intern - Nuclear Engineering Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Internship | 2026-12-17 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6af822f334e2d29dcb7532d6) |
 | **Constellation** | 2027 Power Plant Engineering Intern - Granite Ridge | Londonderry, NH | Internship | 2026-12-14 ~12:50 PM | [Apply](https://jobright.ai/jobs/info/6ae20156eb7e8f715a609027) |
 | **Black & Veatch** | Mechanical Engineer Intern - Piping (Raleigh) | Cary, NC | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b00b586e0dc96195928395b) |
 | **RigUp** | Workface Planner – Mechanical & Piping | Bastrop, TX | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c8231c556152b4092276d) |

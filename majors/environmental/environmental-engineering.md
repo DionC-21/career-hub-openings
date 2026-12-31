@@ -6,12 +6,16 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
+| **Arcadis** | Environmental Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ac6a75d4ac55253f5d7b605) |
+| ↳ | Environmental Engineer | Indianapolis, Indiana | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ad785e8e4b94611ab845cdf) |
+| ↳ | Entry Level Environmental Engineer | Philadelphia, PA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ac674be064da25272e1a743) |
+| ↳ | Entry Level Environmental Engineer | Butte, MT | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6b2c12d3b9c5ea21ace0ad47) |
 | **GZA GeoEnvironmental, Inc.** | Early Career Environmental Engineer/Scientist | Springfield, MA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b22ea7793b485be54342cd3) |
 | **New York State Parks, Recreation & Historic Preservation** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b3549df4aff1da020ca44e4) |
 | **Ascot Group** | Environmental Underwriting Intern | Houston, TX | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35452c4c09c305ccd92075) |
 | **New York State Office of Mental Health** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35239854de026ba79fa11a) |
 | **Wright-Pierce** | Environmental Entry-Level Engineer | Jacksonville, FL | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6aab0b6240807b73bd393872) |
-| **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Saputo Inc.** | Environmental Intern | Milwaukee, WI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6ac52713372c01f6cd737e2c) |
 | **Arup** | Graduate Environmental and Building Physics Engineer (Available 2027) | Los Angeles, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afaf460317abe715a25f9ec) |
 | ↳ | Graduate Environmental and Building Physics Engineer (Available 2027) | San Francisco, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6afaf4585305ed998d918d9b) |
@@ -57,13 +61,10 @@
 | **HDR** | Industrial Environmental Intern (Summer 2027) | Omaha, NE | Internship | 2026-12-26 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6aa1868b0ffb3d4fea6b522c) |
 | **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Environmental Engineering (Southfield, MI) | Southfield, MI | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4aa9253dbcd7bb021391) |
 | ↳ | Civil Engineering Intern - Environmental Services, Environmental Engineering (Austin) | Austin, TX | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a5e4eb7c84abdda805e) |
+| **Jacobs** | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
 | **Arcadis** | Environmental Engineer | Novi, MI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab2dee530340229a3230259) |
 | ↳ | Environmental Engineer | Milwaukee, WI | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ab6bf02d85922de20ce69dc) |
-| ↳ | Environmental Engineer | Sacramento, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ac6a75d4ac55253f5d7b605) |
-| ↳ | Environmental Engineer | Indianapolis, Indiana | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ad785e8e4b94611ab845cdf) |
 | ↳ | Environmental Engineer | Indianapolis, IN | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af48698cbd2ee75d155a823) |
-| ↳ | Entry Level Environmental Engineer | Philadelphia, PA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ac674be064da25272e1a743) |
-| ↳ | Entry Level Environmental Engineer | Butte, MT | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2c12d3b9c5ea21ace0ad47) |
 | **NYC Department of Environmental Protection (NYC DEP)** | Assistant Environmental Engineer/Technical Review | Queens, NY | Entry-level job | 2026-12-24 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2d65c31edfd7030e5f4253) |
 | **Packaging Corporation of America** | ENGINEER-ENVIRONMENTAL - (Valdosta GA Mill) | Valdosta, GA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8dd87e581f2d7bfdfe97b3) |
 | ↳ | Environmental Engineer - International Falls | International Falls, MN | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6abbd69e7119e56191ce971f) |
@@ -323,8 +324,7 @@
 | **Terracon** | Intern - Environmental | Dallas, TX | Internship | 2026-12-02 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b1059eb311724ec505f8728) |
 | **Ramboll** | Intern, Environmental Engineering/Science | Dublin, OH | Internship | 2026-12-02 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6b1051e1311724ec505f80a8) |
 | **Mott MacDonald** | Environmental Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6af7eeb335427cce9bb2b002) |
-| **Jacobs** | Entry Level Environmental Engineer | Dallas, TX | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b123827cb4e76ecee63eaa7) |
-| ↳ | Environmental Engineering Intern - Summer 2027 | Bellevue, WA | Internship | 2026-12-01 ~11:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f89175f38f8f66eaa1e81) |
+| **Jacobs** | Environmental Engineering Intern - Summer 2027 | Bellevue, WA | Internship | 2026-12-01 ~11:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f89175f38f8f66eaa1e81) |
 | **AECOM** | Graduate Environmental Engineer | Arlington, VA | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b05f6910e7eacd1ea644d78) |
 | **WM** | Engineering / Environmental Intern | Camden, TN | Internship | 2026-12-01 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f24dfadb1c9c7ace69fc0) |
 | ↳ | Engineering / Environmental Intern | Nashville, TN | Internship | 2026-12-01 ~3:25 PM | [Apply](https://jobright.ai/jobs/info/6b0f1004bfbd3c7230fb5d81) |

@@ -2,15 +2,15 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-556 postings from the last 90 days, newest first. Updated 2026-12-31.
+557 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b36317758d1f68124151f93) |
 | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Internship | 2026-12-30 6:14 PM | [Apply](https://careers.genmab.com/global/en/job/R18979) |
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
 | **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-30 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b1b1a50e958dcd034887692) |
 | **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **TAIRC** | Data Engineer | Indiana | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b342b318a2fac6e2201d434) |
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
@@ -128,6 +128,7 @@
 | **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
 | **University of Phoenix** | Data Engineer Summer 2027 Internship | Phoenix, AZ | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b23169dd650a1260a42aa27) |
 | **Cisco** | Data Engineer I (Intern) - United States | Research Triangle Park, NC | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22c0f3714c4b0694cedf6c) |
+| **University of Phoenix** | Data Engineer Intern | Remote in USA | Internship | 2026-12-16 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | **Dev10** | Entry Level Data Engineer | New York, NY | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b065450de976ed75330654f) |
 | **Barracuda** | Data Engineer Intern | Campbell, California | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22b720d650a1260a425e73) |
 | **Sierra Controls, LLC** | Data Engineer / SCADA Developer | Reno, NV | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22cf6dd650a1260a42728f) |
@@ -150,7 +151,6 @@
 | **Genmab** | Data Engineer and Analyst Intern (Databricks) | Princeton, NJ | Internship | 2026-12-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b216d061622c669628fa134) |
 | **Providence Health & Services** | Data Engineer I IS - Remote | Napa, CA | Entry-level job | 2026-12-15 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b2194ad232bf49fe2e737cb) |
 | **Pekin Insurance** | Data Engineer I | Pekin, IL | Entry-level job | 2026-12-15 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b218bd63e9ec7da8310bbe8) |
-| **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-15 3:01 PM | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W) |
 | **Samsung Semiconductor** | Data Engineer Intern | Plano, TX | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b04d6f77bec27df08f94cd7) |
 | **Quest Analytics®,LLC** | Data Engineer Intern - Summer 2027 | Overland Park, KS | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171a23e9ec7da8310a60b) |
 | **Metropolitan Transportation Authority** | Open Data Engineer, Emerging Talent Intern (Summer) | New York, NY | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b21822e3313803f2057de86) |
@@ -303,6 +303,7 @@
 | **DraftKings** | Data Engineer Intern | Boston, MA | Internship | 2026-11-19 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464) |
 | **Metropolitan Transportation Authority** | Database Administrator MS Access (User Support and Developer), Emerging Talent Intern (Spring) | Brooklyn, NY | Internship | 2026-11-18 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6ae120cade23f466ec8bc83c) |
 | **Torentify** | Data Engineer - Remote | Texas | Entry-level job | 2026-11-18 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6afdaa9a59ad78b3975787c7) |
+| **State Street** | Data Engineering & Product Intern | Quincy, MA | Internship | 2026-11-18 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
 | **Antech Diagnostics** | Software Engineer (VCA Inc. dba Antech Diagnostics, Fountain Valley, CA) | Fountain Valley, CA | Entry-level job | 2026-11-17 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6afc924893c0a36328a8cca9) |
 | **Red Alpha** | Data Engineer | Columbia, MD | Entry-level job | 2026-11-17 6:04 PM | [Apply](https://jobs.jobvite.com/redalpha/job/ocbSofwn?nl=1&nl=1&fr=false) |
 | **Octaura** | Intern, Data Engineering | New York, NY | Internship | 2026-11-17 ~5:49 PM | [Apply](https://jobright.ai/jobs/info/6afacc8c08edce8b5f75ae51) |

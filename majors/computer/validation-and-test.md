@@ -6,8 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **SpaceX** | Software Engineer, Hardware Test & Automation (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359be24aff1da020ca5ee0) |
-| ↳ | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA | Entry-level job | 2026-12-30 7:00 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
+| **SpaceX** | Software Engineer, Hardware Test & Automation (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b359be24aff1da020ca5ee0) |
+| **Shield** | Electrical Engineer, Hardware Test | Dallas, TX | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1b466bc431073053255b85) |
+| **SpaceX** | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA | Entry-level job | 2026-12-30 7:00 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
 | ↳ | Hardware Test Specialist, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb436dc3dff2d1c0c894e) |
 | **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
 | **New Eagle** | Hardware Test Engineer | Ann Arbor, MI | Entry-level job | 2026-12-28 10:57 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1) |
@@ -50,7 +51,6 @@
 | **American Honda Motor Company, Inc.** | Software & System Test Engineer | Raymond, OH | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c85b88765b02ed79b7baa) |
 | **SpaceX** | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08e035e133e07b9c0343) |
 | ↳ | Electrical Engineer, Hardware Reliability (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08cca6d9897b41ee94fc) |
-| **Shield** | Electrical Engineer, Hardware Test | Dallas, TX | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19ff574be7f62abc4984d8) |
 | **Tarana Wireless** | Hardware Test Engineer Intern | San Francisco Bay Area | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b11a7c73e3468f6f3db99e1) |
 | **Tesla** | Internship, Hardware Validation Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-12-06 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b1608bc1b008128d0ccfb42) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | North Reading, Massachusetts, USA | Internship | 2026-12-06 ~10:12 AM | [Apply](https://jobright.ai/jobs/info/69f100ebecbc8c2f73203020) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-152 postings from the last 90 days, newest first. Updated 2026-12-31.
+153 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50d1b93830dd549367c4) |
+| ↳ | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | North Chicago, IL | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50da251d77672327ec13) |
 | **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1) |
 | **Goldman Sachs** | The Core Engineering, New York, Associate, Quantitative Engineering | New York, NY | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32a0994eb7c84abddb192f) |
 | **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
@@ -57,7 +59,6 @@
 | **Nokia** | Quantum Information Research Intern | New Providence, NJ | Research | 2026-12-10 6:15 AM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | **Citi** | AVP Quantitative Engineer – Exotic Equity Derivatives | New York, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1ad5cb4bab701e690c8d38) |
 | **Merck** | 2027 Future Talent Program – Quantitative Pharmacology & Pharmacometrics – Intern | Rahway, NJ | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0475b22bc8a447156940) |
-| **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0981e7b99e06befc362d) |
 | **Keyrock** | DeFi Quant Research Intern - Digital Assets Market Making | London, UK; Brussels, Belgium | Research | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/keyrock/5dc81385-337e-471a-9269-baa9fc08005d/application?embed=true) |
 | **Booz Allen Hamilton** | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | Research | 2026-12-07 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6af354ec80020ca3a897493d) |
 | **Lilly USA** | Advanced Intelligence PhD Quantum Computing Internship | Indianapolis, IN | Internship | 2026-12-07 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Quantum-Computing-Simulation-Internship_R-116775) |

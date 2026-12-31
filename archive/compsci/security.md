@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,061 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,058 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -152,7 +152,6 @@
 | **State of Tennessee** | INFORMATION SECURITY ANALYST-JUNIOR - 09232026- 81219 | Nashville, TN | Entry-level job | 2026-09-23 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6ab3939d8836e3e468172999) |
 | **JT4** | Cybersecurity Analyst I | Las Vegas, NV | Entry-level job | 2026-09-23 ~6:41 AM | [Apply](https://jobright.ai/jobs/info/6a971592d13b4819f39def8f) |
 | **New York Cancer & Blood Specialists** | Jr. Cybersecurity Analyst | Port Jefferson Station, New York | Entry-level job | 2026-09-23 | [Apply](https://jobright.ai/jobs/info/6ab5401ed85922de20cdff59) |
-| **Collinear AI** | Mts Research - Cybersecurity | SF; Bengaluru, Karnataka, India; Sunnyvale, CA; United States | Research | 2026-09-22 6:25 PM | [Apply](https://jobs.ashbyhq.com/collinear-ai/06258760-3ac3-4cee-9ffc-f4ef021731aa/application?embed=true) |
 | **Sanofi** | 2027 Spring Co-op Cyber Security Operations Center, Morristown, NJ | Morristown, NJ | Internship | 2026-09-22 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ab19a5f32552369083e3467) |
 | **FM** | Cyber Co-Op | United States | Internship | 2026-09-22 ~2:22 PM | [Apply](https://jobright.ai/jobs/info/6ab28c3f1e4847ddae914b6f) |
 | ↳ | Cyber Specialist Co-Op | United States | Internship | 2026-09-22 ~11:53 AM | [Apply](https://jobright.ai/jobs/info/6ab28b5b8254c44790e55959) |
@@ -485,7 +484,6 @@
 | **Grant Thornton Ireland** | Cybersecurity and Privacy Intern - Summer 2027 | Charlotte, NC | Internship | 2026-08-31 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6a959e679fcec5442372dfc9) |
 | **Grant Thornton (US)** | Cybersecurity and Privacy Intern - Summer 2027 | Charlotte, NC | Internship | 2026-08-31 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6a95a008f28891320e85ccda) |
 | **ERCOT** | Summer Intern -- Cyber Security | Taylor, TX | Internship | 2026-08-31 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6a959151f28891320e85c747) |
-| **Ameritas** | Cybersecurity Intern | Cincinnati, OH | Internship | 2026-08-31 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6a959ef0f28891320e85cca0) |
 | **Avalore.ai** | Data Security Engineer | Arlington, VA | Entry-level job | 2026-08-31 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a958d4ff28891320e85c58b) |
 | **Southwest Airlines** | Spring 2027 Cybersecurity Analyst Internships | United States | Internship | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9643144c22023a07938bf5) |
 | **Mission Technologies, a division of HII** | Malware Analyst (Junior/Journeyman) Job Details / HII's Mission Technologies division | Fort Meade, MD | Entry-level job | 2026-08-30 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6a94d1f78e5968545337d668) |
@@ -1066,4 +1064,3 @@
 | **CyberSheath** | Cyber Security Analyst I | United States - Remote | Entry-level job | 2026-07-05 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6a42d04d6faf756060968104) |
 | **Tevora** | Cybersecurity Internship Fall 2026 - Solutions | Irvine, CA | Internship | 2026-07-05 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a2f5e22a1d15e3c55300b6f) |
 | **Northrop Grumman Australia** | Cybersecurity Analyst - 18954 - Colorado Spring CO | Colorado Springs, CO | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4c39f34f64ba41dcb5efa6) |
-| **Harbinger** | Intern, Cybersecurity | Garden Grove, CA | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2cbb57fc0644749054b174) |

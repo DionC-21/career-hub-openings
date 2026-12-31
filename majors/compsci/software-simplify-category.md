@@ -2,12 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-800 postings from the last 90 days, newest first. Updated 2026-12-31.
+799 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Betty** | Junior Insights Analyst | London, UK | Entry-level job | 2026-12-31 4:51 AM | [Apply](https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007) |
 | **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, WA | Research | 2026-12-30 9:46 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) |
 | **WK Kellogg Co** | Temporary Student Support - Retail Strategy | Battle Creek, MI | Entry-level job | 2026-12-30 7:16 PM | [Apply](https://jobs.wkkellogg.com/us/en/job/18406) |
 | **Sungrow** | Service Innovation & Development Intern | Houston, TX | Internship | 2026-12-30 6:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
@@ -181,7 +182,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Shape Corp** | Digital Transformation Engineer Intern | Grand Haven, MI | Internship | 2026-12-25 10:44 AM | [Apply](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) |
 | **IBM** | Global Mobility Data & Reporting Analyst | Raleigh, NC | Entry-level job | 2026-12-25 10:42 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=135558) |
 | ↳ | Digital & Technology Solutions Apprentice | Leicester, UK | Internship | 2026-12-25 10:41 AM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065) |
-| **Southern First Bank** | Development/Programming Intern | Greenville, SC | Internship | 2026-12-25 10:33 AM | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321) |
 | **LG Energy Solution Vertech** | BESS Analyst Co-op | Westborough, MA | Internship | 2026-12-25 10:18 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1) |
 | ↳ | Data Quality Co-op | Westborough, MA | Internship | 2026-12-25 10:18 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1) |
 | ↳ | Fleet Performance Co-op | Westborough, MA | Internship | 2026-12-25 10:18 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) |
@@ -264,7 +264,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | PhD Localization Research Intern | London, UK | Research | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a/application?embed=true) |
 | ↳ | PhD Research Intern | London, UK | Research | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f/application?embed=true) |
 | **Hitachi** | Robotics Intern | Novi, MI | Internship | 2026-12-17 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) |
-| **ABC Fitness** | Data Conversion Analyst | Remote in USA | Entry-level job | 2026-12-17 | [Apply](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) |
 | **Apple** | AIML Resident - Applied Sensing & Health | Cupertino, CA | Internship | 2026-12-16 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700419) |
 | ↳ | AIML Resident - Audio Algorithms | Cambridge, MA | Internship | 2026-12-16 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700404) |
 | **Toyota Research Institute** | Robotics Intern - Interactive Robot Policy Learning | Cambridge, MA | Internship | 2026-12-16 6:50 PM | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply) |
@@ -457,6 +456,7 @@ The title of these roles does not name the field, so read the posting before you
 | **HighTower Advisors** | Enterprise Data Governance and Operations Intern | Chicago, IL | Internship | 2026-11-24 1:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
 | **Fairfax Water** | Technical Services Aide Intern | Fairfax, VA | Internship | 2026-11-24 12:00 AM | [Apply](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) |
 | **ASRC Federal** | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | Internship | 2026-11-24 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
+| **National Laboratory of the Rockies** | Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems | Golden, CO | Internship | 2026-11-24 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630) |
 | **KLA** | Import/Export Analyst | Phoenix, AZ | Entry-level job | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Phoenix-AZ/Import-Export-Analyst_2643307) |
 | **Draper** | Simulation Engineer Intern | Cambridge, MA | Internship | 2026-11-24 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | **Clark Construction** | Construction Schedule Analyst | San Diego, CA | Entry-level job | 2026-11-24 | [Apply](https://clark.wd503.myworkdayjobs.com/clarkexternal/job/San-Diego-CA/Construction-Scheduling-Analyst_R5024712) |
@@ -656,7 +656,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Trilogy Health Services** | Value Based Care Finance Intern | Louisville, KY | Internship | 2026-11-02 9:20 AM | [Apply](https://jobs.trilogyhs.com/jobs/213634?icims=1&lang=en-us) |
 | **AXA** | Operations Metrics and Reporting Intern | Scottsdale, AZ | Internship | 2026-11-02 8:49 AM | [Apply](https://careers.axa.com/jobs/25497?icims=1) |
 | **NVIDIA** | Math Libraries Intern | Canada; Santa Clara, CA; United States | Internship | 2026-11-02 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) |
-| **Applied Materials** | Data Intelligence/Technical Program Manager Intern | Santa Clara, CA | Internship | 2026-11-02 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705) |
 | **7-Eleven** | Development Analyst Intern | Irving, TX | Internship | 2026-11-02 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319) |
 | **Microsoft** | Research Intern - Office of Applied Research | Redmond, WA; NYC | Research | 2026-10-30 6:51 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557051409) |
 | **Toyota Research Institute** | Accelerated Science Intern - Representation Learning for Molecules and Materials | Los Altos, CA | Internship | 2026-10-30 6:06 PM | [Apply](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply) |

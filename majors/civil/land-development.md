@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-331 postings from the last 90 days, newest first. Updated 2026-12-31.
+332 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Larson Design Group** | Summer Intern - Land Development | Williamsport, PA | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6afe0baff3e7976cc610b65c) |
+| **Michael Baker International** | Civil Associate I (Drainage Design EIT) | Midvale, UT | Entry-level job | 2026-12-31 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b21a4011622c669628fccb1) |
+| **HDR** | Site Civil Coordinator/EIT | Los Angeles, CA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6ae12a9c05a39c3e2c710a6d) |
+| ↳ | Site Civil Coordinator/EIT | Walnut Creek, CA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b173857d3076a5cf9a9acd3) |
 | **Atwell, LLC** | Civil Engineer – Land Development | Illinois | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ac7be9644d6e65604a03ee0) |
 | **VHB** | Land Development Engineer | Virginia Beach, VA | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a84b0c358ded76ad8fe8cde) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
@@ -54,8 +58,6 @@
 | **BGE, Inc.** | FRISCO - Land Development, Internship | Frisco, TX | Internship | 2026-12-18 ~4:54 PM | [Apply](https://jobright.ai/jobs/info/6b25921c6b78cb638370636c) |
 | **Westwood Professional Services** | Site Design Engineering Intern | Fort Worth, TX | Internship | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6a9882e4def18223c854fcf9) |
 | ↳ | Site Design Engineering Intern | Christiansburg, VA | Internship | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6a987f5aaf954907d6573a81) |
-| **HDR** | Site Civil Coordinator/EIT | Los Angeles, CA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ae1371f1f9d9308370a8b06) |
-| ↳ | Site Civil Coordinator/EIT | Walnut Creek, CA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b173857d3076a5cf9a9acd3) |
 | **Fairfax County Government** | Land Development Call Center Agent (Engineering Technician I) | Fairfax, VA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b26949614df4cb6e63c96ad) |
 | **Timmons Group** | Civil Engineer - Land Development | Richmond, VA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b243249d32cd76f641e6d27) |
 | **HDR** | Site Civil EIT/Designer | Pennington, NJ | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b242d2d155d4348d2e2cce6) |
@@ -184,7 +186,6 @@
 | **HR Green, Inc.** | Land Development Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-11-19 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6ac745e0316e89f61e8af46d) |
 | **Farnsworth Group, Inc.** | Municipal Engineer - Entry Level (0-5 yrs) | Robinson, IL | Entry-level job | 2026-11-18 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6ac69005064da25272e1b159) |
 | ↳ | Municipal Engineer - Entry Level (0-5 yrs) | Effingham, IL | Entry-level job | 2026-11-18 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6ac69736064da25272e1b558) |
-| **Larson Design Group** | Summer Intern - Land Development | Williamsport, PA | Internship | 2026-11-18 ~5:32 PM | [Apply](https://jobright.ai/jobs/info/6afe0baff3e7976cc610b65c) |
 | **BKF** | 2027 Summer Civil Engineering Intern - Land Development | Portland, OR | Internship | 2026-11-18 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6afdf35df170d82b3966fda2) |
 | **BKF Engineers** | 2027 Summer Civil Engineering Intern - Land Development | Portland, OR | Internship | 2026-11-18 ~3:12 PM | [Apply](https://jobright.ai/jobs/info/6afde3650324c008a17e21ac) |
 | **HDR** | Site Civil Intern | St. Louis Park, MN | Internship | 2026-11-18 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ac4ce4b4ac55253f5d734cc) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer - C++, Compiler | Burlington, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac5cb174ac55253f5d78277) |
 | **Meta** | Software Engineer, Systems ML - Frameworks / Compilers / Kernels | Menlo Park, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f66d8a2fac6e2201c2c3) |
 | **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6ac249b0064da25272e0b75e) |
@@ -39,7 +40,6 @@
 | **KLA** | System Software Engineer - Distributed Computing | Milpitas, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ae2f797684c93aab88cba87) |
 | **AMD** | Distributed Systems Software Engineer, Collectives | San Jose, CA | Entry-level job | 2026-12-11 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6ae23d0a1f9d9308370afd1d) |
 | **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA; Mountain View, CA; United States | Research | 2026-12-10 6:10 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
-| **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer - C++, Compiler | Burlington, MA | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ac5cb174ac55253f5d78277) |
 | **Jane Street** | Tools and Compilers Research and Development | New York, NY | Research | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad200c431073053251f97) |
 | **Amazon Web Services (AWS)** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-09 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b135b8419a2251d9057cf47) |
 | **Amazon** | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | Entry-level job | 2026-12-08 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1339117a4d7d5d6e91daf4) |

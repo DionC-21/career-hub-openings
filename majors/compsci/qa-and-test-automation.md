@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Michael Foods** | QA Lab Tech-Nights | Mars Hill, ME | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b362e17dc2f7ffbf87d7474) |
 | **Topstep** | Junior Software Development Engineer in Test (SDET) | United States | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309) |
 | **PCI Pharma Services** | QA Specialist I -Aseptic Core Monitor 2nd Shift | San Diego, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b355890dc2f7ffbf87d4fb7) |
 | **JBS USA** | 2ND SHIFT COLD SIDE QA | Worthington, MN | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3412eb8a2fac6e2201cc1d) |
@@ -325,7 +326,6 @@
 | **Thermo Fisher Scientific** | Engineer I, QA | Rockford, IL | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae2150bde23f466ec8c26c3) |
 | **Cal Poly Pomona Enterprises** | MWD QA & Data Management Co-Op Student Intern #755391491 | La Verne, CA | Internship | 2026-10-27 ~10:05 PM | [Apply](https://jobright.ai/jobs/info/6ace9c73680c80c8753bdd84) |
 | **Post Holdings** | QA Lab Tech-Nights | Mars Hill, Maine | Entry-level job | 2026-10-27 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0c6151f9d9308370a3a9f) |
-| **Michael Foods** | QA Lab Tech-Nights | Mars Hill, ME | Entry-level job | 2026-10-27 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ae0bc3f05a39c3e2c70bde3) |
 | **Bob Evans Farms, Inc.** | QA Lab Tech-Nights | Mars Hill, ME | Entry-level job | 2026-10-27 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ae0ba9267c31ab34899c4da) |
 | **8th Avenue Food & Provisions** | QA Lab Tech-Nights | Mars Hill, ME | Entry-level job | 2026-10-27 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ae0bba767c31ab34899c565) |
 | **Rubbercraft** | QA Engineer 1 | Long Beach, CA | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0a9f505a39c3e2c70b385) |

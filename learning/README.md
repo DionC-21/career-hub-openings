@@ -4,18 +4,22 @@
 
 Certificates were checked by hand on 2026-12-26. Course lists were collected on 2026-12-31.
 
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
+
+[Company academies](academies.md) lists whole catalogs from Anthropic, OpenAI, NVIDIA and others, easiest course first.
+
 | Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |
 | --- | --- | --- | --- | --- |
-| [Aerospace engineering](aerospace/README.md) | 32 | 23 | 5 | 105 |
-| [Biomedical engineering](biomedical/README.md) | 28 | 22 | 5 | 119 |
-| [Chemical engineering](chemical/README.md) | 17 | 13 | 5 | 41 |
-| [Civil engineering](civil/README.md) | 29 | 20 | 5 | 3 |
-| [Computer engineering](computer/README.md) | 86 | 76 | 27 | 300 |
-| [Computer science](compsci/README.md) | 91 | 77 | 159 | 1,641 |
-| [Electrical engineering](electrical/README.md) | 52 | 43 | 11 | 106 |
-| [Environmental engineering](environmental/README.md) | 18 | 11 | 5 | 3 |
-| [Industrial engineering](industrial/README.md) | 40 | 32 | 17 | 32 |
-| [Mechanical engineering](mechanical/README.md) | 41 | 32 | 7 | 117 |
+| [Aerospace engineering](aerospace/README.md) | 36 | 26 | 5 | 105 |
+| [Biomedical engineering](biomedical/README.md) | 31 | 25 | 5 | 119 |
+| [Chemical engineering](chemical/README.md) | 19 | 14 | 5 | 41 |
+| [Civil engineering](civil/README.md) | 33 | 23 | 5 | 3 |
+| [Computer engineering](computer/README.md) | 87 | 77 | 27 | 300 |
+| [Computer science](compsci/README.md) | 92 | 78 | 159 | 1,641 |
+| [Electrical engineering](electrical/README.md) | 53 | 44 | 11 | 106 |
+| [Environmental engineering](environmental/README.md) | 22 | 14 | 5 | 3 |
+| [Industrial engineering](industrial/README.md) | 47 | 39 | 17 | 32 |
+| [Mechanical engineering](mechanical/README.md) | 45 | 36 | 7 | 117 |
 
 [Every company certificate in one table](companies.md)
 

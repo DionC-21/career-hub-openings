@@ -29,4 +29,4 @@
 | **Lockheed Martin** | GNC Aerodynamics Engineer- Dallas OR Orlando | Grand Prairie, TX | Entry-level job | 2026-07-20 ~8:25 AM | [Apply](https://jobright.ai/jobs/info/6a5de2b4f29acc1a1174432e) |
 | **Analytical Mechanics Associates** | Intern - Aerothermodynamics | Mountain View, CA | Internship | 2026-07-16 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6a5960784da96a42cfd90fd5) |
 | **Beyond New Horizons** | Entry-Level Hypersonics Test Operations Engineer | Arnold AFB, TN | Entry-level job | 2026-07-11 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6a52eaba8576ec69c014df99) |
-| **Zipline** | Aerodynamics Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a2d1c89a1d15e3c552fdbc5) |
+| **Zipline** | Aerodynamics Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2d1c89a1d15e3c552fdbc5) |

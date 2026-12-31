@@ -802,6 +802,6 @@
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a3af867797099171917ca53) |
 | **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Conshohocken, PA, Newton, MA, Wallingford, CT, or Morristown, NJ) | Morristown, NJ | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69d9ccca5356a60f40fdca68) |
 | **GFT** | Entry Level Substation Engineer | Charlotte, NC, US | Entry-level job | 2026-07-04 ~10:57 PM | [Apply](https://jobright.ai/jobs/info/6a2c4de57cd40a338fae5c29) |
-| **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Conshohocken, PA, Newton, MA, Wallingford, CT, or Morristown, NJ) | Wallingford, CT | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/69da02dab67cec4f9b0a77e1) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Wilmington, DE, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3af871797099171917ca58) |
 | **HDR** | Substation Designer | Las Vegas, NV | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69ba976206c1ba00c54cbbee) |
+| **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Conshohocken, PA, Newton, MA, Wallingford, CT, or Morristown, NJ) | Wallingford, CT | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69da02dab67cec4f9b0a77e1) |

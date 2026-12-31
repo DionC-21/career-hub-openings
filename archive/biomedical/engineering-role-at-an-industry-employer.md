@@ -220,8 +220,8 @@ The title of these roles does not name the field, so read the posting before you
 | **STERIS** | Supplier Quality Engineer I | Eden Prairie, Minnesota | Entry-level job | 2026-08-16 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a491b644f64ba41dcb59b95) |
 | ↳ | Supplier Quality Engineer I | Eden Prairie, MN | Entry-level job | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
 | **Neuralink** | Mechanical Engineering Intern, Brain Interfaces | Austin, TX | Internship | 2026-08-16 | [Apply](https://jobright.ai/jobs/info/6a0f53f272b52f7225f3cc3d) |
-| ↳ | Mechanical Engineering Intern, Robotics | Fremont, California | Internship | 2026-08-15 ~9:56 AM | [Apply](https://jobright.ai/jobs/info/68802b0f764c3d7411c4fe8e) |
 | ↳ | Mechanical Engineering Intern, Robotics | South San Francisco, California | Internship | 2026-08-15 ~9:56 AM | [Apply](https://jobright.ai/jobs/info/6a53cef9c8eb0843027adcf4) |
+| ↳ | Mechanical Engineering Intern, Robotics | Fremont, California | Internship | 2026-08-15 ~9:56 AM | [Apply](https://jobright.ai/jobs/info/68802b0f764c3d7411c4fe8e) |
 | **Day & Zimmermann** | Systems Engineer | Texarkana, TX | Entry-level job | 2026-08-14 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6a62b0cdd5caab4af8baf4a2) |
 | **RS Medical** | Engineering Intern I | Vancouver, WA | Internship | 2026-08-13 ~3:57 PM | [Apply](https://jobright.ai/jobs/info/6a7cba00dc3dff2d1c0c8b71) |
 | **Applied Medical** | Machine Design Engineer, Automation | Rancho Santa Margarita, CA | Entry-level job | 2026-08-13 ~3:41 PM | [Apply](https://jobright.ai/jobs/info/6a5977fc3ac7627fe9fff5f0) |
@@ -334,4 +334,4 @@ The title of these roles does not name the field, so read the posting before you
 | **Boston Scientific** | Manufacturing Engineer I | Maple Grove, MN | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a43bc15b156014e414b8abf) |
 | ↳ | Manufacturing Engineer I Job Details / Boston Scientific | Maple Grove, MN, US, 55311 | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a47e9bc5d7b097d2df38a67) |
 | **Abbott** | Manufacturing Engineer I | United States - Minnesota - Plymouth of America | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4d4094c643fd23fed3c441) |
-| **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |
+| **STERIS** | Quality Engineer | Eden Prairie, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f6836619335383fb2c155) |

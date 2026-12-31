@@ -136,5 +136,5 @@
 | **Tower Research Capital** | Quantitative Trader Intern | Chicago, IL; NYC | Internship | 2026-07-05 6:34 PM | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) |
 | ↳ | Quantitative Developer Intern | Chicago, IL; NYC | Internship | 2026-07-05 6:34 PM | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
 | ↳ | Quantitative Trader | Chicago, IL; NYC | Entry-level job | 2026-07-05 6:34 PM | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142) |
-| **Amazon Web Services (AWS)** | Quantum Signal Train Engineer Internship, Amazon Center for Quantum Computing | Pasadena, CA | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/69d837779f97a42dc9c1b2ac) |
 | **Susquehanna International Group** | Trading System Engineering Internship: Summer 2027 | Bala-Cynwyd, PA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a484b495d985b994285aa) |
+| **Amazon Web Services (AWS)** | Quantum Signal Train Engineer Internship, Amazon Center for Quantum Computing | Pasadena, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d837779f97a42dc9c1b2ac) |

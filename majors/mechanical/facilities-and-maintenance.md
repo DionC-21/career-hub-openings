@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-861 postings from the last 90 days, newest first. Updated 2026-12-31.
+862 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nissan Motor Corporation** | Maintenance Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6ae122eb05a39c3e2c7105ae) |
+| **KLA** | Semiconductor Field Service Engineer - New College Grads | Boise, ID | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afe31980324c008a17e5646) |
+| **MKS Inc.** | 2027 Summer Facilities Engineering Intern (R19988) | Andover, MA | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b363b002b2a00ec06fcbeb1) |
+| **NXP Semiconductors** | Equipment Engineer Intern - Summer 2027 | Chandler, AZ | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6ac52c1a8ff3fb9b3bc880a0) |
 | **Veolia / North America** | Associate Project Engineer, Mechanical | Richmond, VA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3591474c09c305ccd93b3b) |
 | **Veolia** | Associate Project Engineer, Mechanical | Richmond, VA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b353a6023c9935090aeba63) |
 | **ASML** | Internship - Field Service Engineer | Albany, NY | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b0f3846adb1c9c7ace6b43e) |
@@ -335,14 +339,12 @@
 | ↳ | Field Service Engineer Apprentice | Houston, TX | Internship | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b175c2bde7588c096cb26b8) |
 | ↳ | Field Service Engineer Apprentice | Minneapolis, MN | Internship | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1af8034bab701e690ca478) |
 | **Kroger** | Summer 2027 Facility Engineering Intern - King Soopers | Denver, CO | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aefb25eb9f35750a98648) |
-| **KLA** | Semiconductor Field Service Engineer - New College Grads | Boise, ID | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afe31980324c008a17e5646) |
 | **K2 Space Corporation** | Solar Equipment Engineer | Los Angeles, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ae26f4a1f9d9308370b20c5) |
 | **Westinghouse Electric Company** | Electrical Commissioning Engineer | Rock Hill, SC | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6af1fbee8cbcfef4a59d70b0) |
 | **Varian** | Field Service Engineer | Denver, CO | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c8ee990b92e4d0cd57f48) |
 | **GlobalFoundries** | Equipment Engineer, Single Wafer Diffusion (2026 New College Graduate) | Malta, New York | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b0ef7ba8da39f9dd1b94875) |
 | **Northrop Grumman** | 2027 Associate Facilities Engineer | Redondo Beach, CA | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b186f0c6e492f1d10aa97fb) |
 | **TRUMPF** | Field Service Engineer | Orlando, FL | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b11013a277b2b5c22f4a891) |
-| **Nissan Motor Corporation** | Maintenance Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6ae122eb05a39c3e2c7105ae) |
 | **IKO North America** | Maintenance and Reliability Intern | Ironton, MO | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6adfe7b19e3e874dbfbb1786) |
 | **NiSource** | Substation Power Equipment Engineer - Job Family | Goshen, IN | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6afdfaab758942b6422b629c) |
 | **Mission Technologies, a division of HII** | Steam and Electric Plant Engineer (Engineer Test Operations 1) - 31460 Job Details / HII's Mission Technologies division | Newport News, VA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1fe702e8907145b65b45ed) |
@@ -692,7 +694,6 @@
 | ↳ | Plant Engineer Intern - Summer 2027 | Pleasanton, CA | Internship | 2026-10-28 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6aa9e44710b1cd4f41608a67) |
 | **Block Imaging** | Field Service Engineer I - X-Ray | Philadelphia,PA,US | Entry-level job | 2026-10-28 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/698a4f654db8972cecff8e29) |
 | ↳ | Field Service Engineer I - X-Ray | Philadelphia, PA | Entry-level job | 2026-10-28 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6a50f239ae4052672fe957af) |
-| **NXP Semiconductors** | Equipment Engineer Intern - Summer 2027 | Chandler, AZ | Internship | 2026-10-28 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ac52c1a8ff3fb9b3bc880a0) |
 | **Quest International Inc.** | Field Service Engineer I | New York, NY | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae34f3c77c09cb3bd4a4c8e) |
 | **K2 Space** | Solar Equipment Engineer | Los Angeles, CA | Entry-level job | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae34dd0d7424a2a828de97b) |
 | **Skyworks Solutions, Inc.** | Facilities Engineering Intern | Greensboro, NC | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae11de4829a3bada15fab7f) |

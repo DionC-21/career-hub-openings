@@ -18,6 +18,21 @@
    "deadline_label": ""
   },
   {
+   "name": "MD&M West 2027",
+   "org": "Medical device industry",
+   "url": "https://www.mdmwest.com",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "location": "Anaheim, CA",
+   "region": "US",
+   "kind": "society",
+   "topic": "Medical device industry",
+   "note": "Medical design and manufacturing show with about 1,500 exhibitors. Check the site",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "3DEXPERIENCE World 2027",
    "org": "Dassault Systemes",
    "url": "https://www.3dexperienceworld.com/",
@@ -28,6 +43,21 @@
    "kind": "society",
    "topic": "Dassault Systemes",
    "note": "SOLIDWORKS user conference. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "Stop the Stroke Hackathon (student competition)",
+   "org": "FSU Innovation Hub",
+   "url": "https://www.innovation.fsu.edu/stopstroke",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "location": "Tallahassee, FL",
+   "region": "US",
+   "kind": "society",
+   "topic": "FSU Innovation Hub",
+   "note": "One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals. Free",
    "source": "company",
    "deadline": "",
    "deadline_label": ""
@@ -76,6 +106,21 @@
    "region": "US",
    "topic": "Council on Undergraduate Research",
    "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "DeviceTalks Boston 2027",
+   "org": "Medical device industry",
+   "url": "https://boston.devicetalks.com",
+   "start": "2027-06-02",
+   "end": "2027-06-03",
+   "location": "Boston, MA",
+   "region": "US",
+   "kind": "society",
+   "topic": "Medical device industry",
+   "note": "Medical device engineering talks. Paid",
+   "source": "company",
    "deadline": "",
    "deadline_label": ""
   },
@@ -137,6 +182,21 @@
    "region": "US",
    "topic": "AISES",
    "source": "checked by hand",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "MD&M Midwest 2027",
+   "org": "Medical device industry",
+   "url": "https://www.mdmmidwest.com",
+   "start": "2027-10-26",
+   "end": "2027-10-28",
+   "location": "Minneapolis, MN",
+   "region": "US",
+   "kind": "society",
+   "topic": "Medical device industry",
+   "note": "Medical design and manufacturing show. Dates come from an event calendar; confirm on the site. Check the site",
+   "source": "company",
    "deadline": "",
    "deadline_label": ""
   },
@@ -214,6 +274,67 @@
    "note": "Past judges came from Medtronic and J&J",
    "checked_how": "read",
    "checked": "2026-12-28"
+  },
+  {
+   "company": "L'Oréal",
+   "type": "hackathon",
+   "name": "L'Oréal Brandstorm 2027",
+   "url": "https://www.loreal.com/en/brandstorm/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "chemical",
+    "industrial",
+    "biomedical"
+   ],
+   "note": "Teams of three, ages 18 to 30, invent a product or service using science and technology. Registration is open",
+   "sector": "Chemical, materials and consumer goods",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "Dyson",
+   "type": "hackathon",
+   "name": "James Dyson Award",
+   "url": "https://www.jamesdysonaward.org/",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "mechanical",
+    "electrical",
+    "industrial",
+    "biomedical",
+    "aerospace",
+    "computer"
+   ],
+   "note": "Design something that solves a problem. For engineering and design students and recent graduates. 2027 dates are not announced; in 2026 entries ran March 11 to July 15",
+   "sector": "Wearables and consumer hardware",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
+  },
+  {
+   "company": "FSU Innovation Hub",
+   "type": "hackathon",
+   "name": "Stop the Stroke Hackathon",
+   "url": "https://www.innovation.fsu.edu/stopstroke",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical",
+    "biomedical",
+    "industrial"
+   ],
+   "note": "One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals",
+   "top": true,
+   "travel": "On campus",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "location": "Tallahassee, FL",
+   "sector": "Software and tech",
+   "checked": "2026-12-31",
+   "checked_how": "opened"
   }
  ]
 }

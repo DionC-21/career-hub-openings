@@ -110,6 +110,21 @@
    "deadline_label": ""
   },
   {
+   "name": "AWWA ACE27",
+   "org": "Water industry (AWWA)",
+   "url": "https://ace.awwa.org/",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "location": "San Diego, CA",
+   "region": "US",
+   "kind": "society",
+   "topic": "Water industry (AWWA)",
+   "note": "The main drinking water conference; many water firms exhibit. Registration is open. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "A&WMA Annual Conference and Exhibition (ACE 2027)",
    "org": "Air & Waste Management Association",
    "start": "2027-06-28",
@@ -150,6 +165,21 @@
    "kind": "society",
    "topic": "Esri",
    "note": "The largest GIS conference. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "WEFTEC 2027",
+   "org": "Water industry (WEF)",
+   "url": "https://www.weftec.org/",
+   "start": "2027-09-25",
+   "end": "2027-09-29",
+   "location": "Chicago, IL",
+   "region": "US",
+   "kind": "society",
+   "topic": "Water industry (WEF)",
+   "note": "The largest water quality show in North America. Paid; ask about student rates",
    "source": "company",
    "deadline": "",
    "deadline_label": ""

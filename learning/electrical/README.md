@@ -1,6 +1,8 @@
 # Electrical engineering: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/electrical/README.md)
+[All majors](../README.md) · [Openings](../../majors/electrical/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -51,6 +53,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Vector: Free automotive network courses](https://www.vector.com/en/business-unit/training-and-certification/elearning/) | Vector | Free starter courses | CAN and vehicle networks; certificate not confirmed |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [Universal Robots: e-Series Core Track e-Learning](https://academy.universal-robots.com/free-e-learning/e-series-e-learning/) | Universal Robots | Free | Programming a collaborative robot in a simulator: tools, safety settings and a first application |
 | [NVIDIA Deep Learning Institute CUDA courses](https://www.nvidia.com/en-eu/training/online.md) | GPU and embedded AI | Some free; CUDA C++ courses about $30–$90 | Certificate of competency on select courses |
 | [NABCEP PV Associate](https://www.nabcep.org/?p=28940) | Solar and power | $25 application plus $125 exam | Needs an approved course first; NC State’s course is $350 for students, exam included |
 | [OSHA 10-Hour (Construction or General Industry)](https://www.osha.gov/training/outreach) | Safety on sites and plants | About $59–$89 online | Official Department of Labor card; useful for civil, mechanical, chemical and industrial |

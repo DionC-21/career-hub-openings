@@ -631,10 +631,10 @@
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a3af867797099171917ca53) |
 | **Carilion Clinic** | Materials Mgmt Specialist I - CRMH Materials Management Sign On & Referral Eligible | Roanoke, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a5032ac1544d7246c0d8075) |
 | **Westinghouse Electric Company** | Procurement Engineer 1 | Cranberry Township, PA | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/69bb866506c1ba00c54df902) |
-| **Alfa Laval** | Supply Chain Intern | Richmond, VA, US | Internship | 2026-07-04 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a0ff70c9f654b3359ce9024) |
-| **Bowman Consulting** | Traffic/Transportation Intern (Summer 2026) | Allentown, PA | Internship | 2026-07-04 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a0f8d5d12f8b43cf3980275) |
-| **Thomson Reuters** | Materials Management Associate | United States of America, Eagan, Minnesota | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/69d55ff6cfdc6132f94619fa) |
-| **Westinghouse Electric Company** | Procurement Engineer 1 Job Details / Westinghouse Electric Company, LLC | Cranberry Township, US | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a2bc98afc06447490547521) |
-| **Thomson Reuters** | Materials Management Associate | Eagan, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d72bfe950d1a0760b7bfd5) |
+| ↳ | Procurement Engineer 1 Job Details / Westinghouse Electric Company, LLC | Cranberry Township, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2bc98afc06447490547521) |
+| **Thomson Reuters** | Materials Management Associate | United States of America, Eagan, Minnesota | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d55ff6cfdc6132f94619fa) |
+| ↳ | Materials Management Associate | Eagan, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d72bfe950d1a0760b7bfd5) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Wilmington, DE, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3af871797099171917ca58) |
+| **Bowman Consulting** | Traffic/Transportation Intern (Summer 2026) | Allentown, PA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f8d5d12f8b43cf3980275) |
 | **Amazon** | Amazon Robotics - 2026 Supply Chain Intern/Co-op, Robotics Supply Chain | Westborough, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a77f6d3ec8317fe143d2d) |
+| **Alfa Laval** | Supply Chain Intern | Richmond, VA, US | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0ff70c9f654b3359ce9024) |

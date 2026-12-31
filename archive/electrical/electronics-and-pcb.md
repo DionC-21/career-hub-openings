@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-368 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+367 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -162,7 +162,6 @@
 | **Packet Digital** | Hardware Engineer - Intern | Fargo, ND | Internship | 2026-08-31 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6a95acf54c22023a0793505c) |
 | **Raytheon** | Digital Hardware Engineering I - Onsite | Huntsville, AL | Entry-level job | 2026-08-31 | [Apply](https://jobright.ai/jobs/info/6a9649ce9fcec54423732204) |
 | **RTX** | Digital Hardware Engineer 1 | Huntsville, AL | Entry-level job | 2026-08-31 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/Digital-Hardware-Engineering-I---Onsite_01870657) |
-| **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Internship | 2026-08-31 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884) |
 | **Military Spouse Jobs** | Supplier Development Engineer (PCB/ PCBA) - Hawthorne CA | Hawthorne, CA | Entry-level job | 2026-08-29 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a9312308e5968545337b05e) |
 | **Apple** | Data Center Hardware Engineering - Hardware System Integration Engineer | Sunnyvale, CA | Entry-level job | 2026-08-28 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6a920c15a27a2d3c9848b15c) |
 | **Tektronix** | Hardware Design Engineer | Beaverton, OR | Entry-level job | 2026-08-28 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6a751e0b972ac843c6999139) |
@@ -372,5 +371,5 @@
 | **Legrand, North America** | Hardware Engineer (Entry Level to Early in Career) | Fremont, CA, US | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a453756971cd25b06f880bb) |
 | **Boeing** | Entry-Level Avionics Systems Service Engineer | Seal Beach, CA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4b3174971cd25b06f9704b) |
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |
 | **Bio-Techne** | Hardware Engineer Intern | San Jose, CA | Internship | 2026-07-04 6:24 AM | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |

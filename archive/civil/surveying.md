@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-63 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+62 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -68,4 +68,3 @@
 | **RESPEC** | Survey Technician (temporary) | Fairbanks, AK | Entry-level job | 2026-07-13 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6a5544fdae07d60a8d0100cb) |
 | **Morrison-Maierle** | Land Survey Internship | Boise, ID | Internship | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a34f8187f3fdd180d4cc280) |
 | **FlatironDragados** | Survey Intern | Alpharetta, GA, US | Internship | 2026-07-08 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/69f947a2b1fc847fc1aeba09) |
-| **DOWL** | Survey Intern | Anchorage, AK | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/68bf98698e65e77df55bbaff) |

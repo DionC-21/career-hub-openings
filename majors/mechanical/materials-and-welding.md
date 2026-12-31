@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
+| ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
+| **Karman Space & Defense** | Material and Process Engineer I | Mukilteo, WA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b1a096b35e133e07b9c03f4) |
 | **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, AZ | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a04323c9935090aedcae) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
@@ -38,7 +41,6 @@
 | **Starpath** | Chemical / Materials Engineer – Space Solar | Carson, CA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a7bb2c9b933773d16be8ec9) |
 | **Intertek** | 2027 Construction Materials and Geotechnical Engineering Interns | Waukesha, WI | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6af378b810c7aed77861ab4a) |
 | **Consolidated Precision Products Corp** | Metallurgy Engineering Internship at CPP - Summer 2027 (Chittenango, NY) | Chittenango, NY | Internship | 2026-12-24 ~4:51 AM | [Apply](https://jobright.ai/jobs/info/6b2cd30ea09435ffa5774065) |
-| **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-23 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
 | **Formlabs** | 3D Print Optimization Engineer - June 2027 New Grads | Boston, MA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6ae22d221f9d9308370af329) |
 | ↳ | 3D Print Optimization Engineer - June 2027 New Grads | Somerville, MA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6ae22d26eb7e8f715a60b366) |
 | **Rocketdyne** | Associate Materials and Process Engineer | Jupiter, FL | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2bf8e7c59bb841665fa623) |
@@ -69,7 +71,6 @@
 | **BWXT** | Welding Engineer 1 Job Details / BWXT | Mount Vernon, IN | Entry-level job | 2026-12-20 | [Apply](https://jobright.ai/jobs/info/6b2b8af97906d2159fe45bb8) |
 | **ATI** | Summer 2027 Material Science/ Metallurgy Engineering Intern | Monroe, NC | Internship | 2026-12-19 ~9:26 AM | [Apply](https://jobright.ai/jobs/info/6ab3fc10ef911c35dffa2698) |
 | **RTX** | Additive Manufacturing Process Engineer I | East Hartford, CT | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b27406b14df4cb6e63cac59) |
-| **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-18 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | **Corning Incorporated** | Mechanical Testing Intern - Materials and Mechanics - Summer 2027 | Corning, NY | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b257e9c6b78cb6383705af0) |
 | **BAE Systems** | Additive Manufacturing Intern II, Summer 2027 (Onsite) | Hudson, NH | Internship | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6aaab9008e1bf0f764af5f49) |
 | **Meta** | Materials Engineer Intern- Surface Finishing, Coating (PhD) | Sunnyvale, CA | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6acfe093fe7a9bd5a6b9a612) |
@@ -119,7 +120,6 @@
 | **Relativity Space** | Materials Engineer Intern | Long Beach, CA | Internship | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6b1ab4f349662caa721aced9) |
 | **CNH** | Materials Engineering Intern - Paint & Polymers | New Holland, PA | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6b1a6ffd56287530732d4c6e) |
 | **Karman Space & Defense** | Material and Process Engineer I | Seattle, WA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1b7647779124769ad91a) |
-| ↳ | Material and Process Engineer I | Mukilteo, WA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a096b35e133e07b9c03f4) |
 | **Boehringer Ingelheim** | Material and Analytical Sciences - Intern Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6afcbf4ce8a9612f4e0db2d9) |
 | **Rocketdyne** | Materials Engineering Intern (Summer 2027) | Jupiter, FL | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6b0f723d4b9d4901f11d47f0) |
 | **Cleveland-Cliffs** | Material Science/Metallurgical Engineering Intern | Burns Harbor, IN | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa38005c5a856ac7e33995b) |

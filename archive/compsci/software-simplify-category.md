@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-200 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+199 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -130,7 +130,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Google** | Research Intern - PhD | Palo Alto, CA; Cambridge, MA; Madison, WI; Seattle, WA; Washington, DC; SF; Austin, TX; LA; San Jose, CA; Irvine, CA; Redwood City, CA; Raleigh, NC; San Bruno, CA; Redmond, WA; Durham, NC; Santa Cruz, CA; Chicago, IL; Goleta, CA; Pittsburgh, PA; Kirkland, WA; NYC; Bellevue, WA; Sunnyvale, CA; Mountain View, CA; Portland, OR; Boulder, CO; Atlanta, GA; San Diego, CA | Research | 2026-08-24 10:35 AM | [Apply](https://www.google.com/about/careers/applications/jobs/results/86701057991680710) |
 | **NVIDIA** | Architecture Energy Modeling Engineer - Power Modeling, Methodology and Analysis | Santa Clara, CA | Entry-level job | 2026-08-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398) |
 | **Marsh** | Government Health Consulting Informatics Intern - College Program | Phoenix, AZ; Minneapolis, MN | Internship | 2026-08-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
-| **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | Internship | 2026-08-20 9:15 PM | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833) |
 | **Auburn University** | Student Employee - Data Validation | Auburn, AL | Entry-level job | 2026-08-20 12:18 PM | [Apply](https://jobs.auburn.edu/jobs/10134?icims=1&lang=en-us) |
 | **Pennsylvania State University** | Graduate Assistant | University Park, State College, PA | Research | 2026-08-20 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/College-of-IST-Wage-Payroll-Graduate-Assistant_REQ_0000080280-2) |
 | **NVIDIA** | Autonomous Vehicles and Robotics Intern | Santa Clara, CA | Internship | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) |

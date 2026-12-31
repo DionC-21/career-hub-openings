@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-577 postings from the last 90 days, newest first. Updated 2026-12-31.
+578 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b3650712b2a00ec06fcc0cf) |
+| **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6aedeaa4c7498922fe0c58fc) |
+| **Syska Hennessy Group** | Plumbing Engineer I | Washington, DC | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6aa09b6d3b5aa83237b0a2ac) |
 | **Affiliated Engineers, Inc.** | Piping/Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af4257355dfd18e245c34b3) |
 | ↳ | Piping/Plumbing Engineer I | San Diego, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6ae0291e5dc7953215a459aa) |
 | ↳ | Piping/Plumbing Engineer I | Boston, MA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3592f854de026ba79fc7c6) |
@@ -109,7 +112,6 @@
 | **Vertiv** | Thermal Engineering Intern (Summer 2027) | Westerville, OH | Internship | 2026-12-20 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6a79df179ee17f276dbefdf5) |
 | **WSP** | Early Career Process Water/Plumbing Engineer | Atlanta, GA | Entry-level job | 2026-12-20 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ab589b5c6fe0dec811a1bd3) |
 | **Westinghouse Electric Company** | Summer Intern - Fluid Systems Job Details / Westinghouse Electric Company, LLC | Cranberry Township, PA | Internship | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ad257755290d4375c4526db) |
-| **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6aedeedecaf8e660b87d87db) |
 | **BAE Systems** | Engineer I - Thermal | Boulder, CO | Entry-level job | 2026-12-19 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b1468a9741fcdbeaa4719eb) |
 | **TerraPower** | Reactor Computational Fluid Dynamics Intern | Bellevue, WA | Internship | 2026-12-19 ~3:56 PM | [Apply](https://jobright.ai/jobs/info/6b136567de6c72603b512161) |
 | **York Space Systems** | Thermal Engineering Intern | Greenwood Village, CO | Internship | 2026-12-19 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aee0ff4bd2f33eea72d6d77) |
@@ -192,7 +194,6 @@
 | **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **Henkel** | Application Engineering Thermal Automotive Intern Summer 2027 | Chanhassen, MN | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6aa9df6e3387a3d9b67d7962) |
 | **Relativity Space** | Propulsion Engineer I, Combustion Devices | Long Beach, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0833b5b265c4efdb969f) |
-| **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b163e561b008128d0cd072a) |
 | **Sargent & Lundy** | HVAC Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6abd88eb064da25272dfe379) |
 | **HP** | Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling | Corvallis, OR | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b13a6d519a2251d9057e0ab) |
 | **Delta Electronics Americas** | Technical Service Engineer – Entry Level (UPS / HVAC) - United States | United States | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a310047779124769ae2ac) |

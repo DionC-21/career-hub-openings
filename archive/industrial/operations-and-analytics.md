@@ -329,8 +329,8 @@
 | **Stiegler EdTech** | Technology & Operations Intern (Unpaid) | Charlotte, NC | Internship | 2026-07-06 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a4bc1855d7b097d2df3e056) |
 | **MBZUAI (Mohamed bin Zayed University of Artificial Intelligence)** | Inference Optimization Intern – Performance Modeling | Sunnyvale, CA | Internship | 2026-07-06 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6a3c70d14d047136e0930d52) |
 | **Digi Security Systems** | PE Operations Internship | Dallas, TX | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a397a106484fb75f2b31c80) |
-| **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |
-| **Jacobs** | Simulation Analyst | Chantilly, VA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/69a0139f81476f6176ba1711) |
-| **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 Job Details / HII's Mission Technologies division | Pocasset, MA, Massachusetts | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a49023d3dbab558e29ad7a5) |
-| **CEVA Logistics** | Systems Operations Analyst Job Details / CMA CGM | Mt. Juliet, TN, US | Entry-level job | 2026-07-04 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6a48cbc4c2d11a6a46675011) |
 | **State of Florida** | OPS OPERATIONS ANALYST I - 37937028 Job Details / State of Florida | WEST PALM BEACH, FL, US, 33406 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a509cb45165966a11619668) |
+| **SpaceX** | Satellite On-Orbit Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a39790ef6b55d12c7928317) |
+| **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 Job Details / HII's Mission Technologies division | Pocasset, MA, Massachusetts | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49023d3dbab558e29ad7a5) |
+| **Jacobs** | Simulation Analyst | Chantilly, VA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69a0139f81476f6176ba1711) |
+| **CEVA Logistics** | Systems Operations Analyst Job Details / CMA CGM | Mt. Juliet, TN, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48cbc4c2d11a6a46675011) |

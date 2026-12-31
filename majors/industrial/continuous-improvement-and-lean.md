@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-287 postings from the last 90 days, newest first. Updated 2026-12-31.
+288 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
+| **Simpson Strong-Tie** | Continuous Improvement - Intern | West Chicago, IL | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6b0fac2a30338aab090aca37) |
+| **Martin Marietta** | Intern, Continuous Improvement/Industrial Engineering (Summer 2027) | Salisbury, NC | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ae255f3829a3bada1603b26) |
 | **Vishay Intertechnology, Inc.** | Lean Intern | Yankton, SD | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6afb317704af1c9f075c4f4e) |
 | **Bildt** | Production Engineer - Lean Construction / EPC Projects | United States | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b352c6754de026ba79fa397) |
 | **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b1aa4c08bc4b81ca059bda9) |
@@ -110,8 +113,6 @@
 | **Heaven Hill Brands** | Continuous Improvement Internship | Bardstown, KY | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b12e98f1d0a5ca530b3e9c1) |
 | **Forward Networks** | Productivity Engineering Intern | Santa Clara, CA | Internship | 2026-12-09 12:23 PM | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | **Daikin Applied Americas** | Lab Continuous Improvement Engineer Intern | Plymouth, MN | Internship | 2026-12-09 ~12:03 PM | [Apply](https://jobright.ai/jobs/info/6ae0b9ba5a5afc94bd2c67d1) |
-| **Martin Marietta** | Intern, Continuous Improvement/Industrial Engineering (Summer 2027) | Salisbury, NC | Internship | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae255f3829a3bada1603b26) |
-| **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
 | **Magna** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-09 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) |
 | **Post Holdings** | Continuous Improvement Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b18807c9ba6f7c1231d5e4d) |
 | **Sara Lee Frozen Bakery** | Engineering/Continuous Improvement Intern (Plant) | Tarboro, NC | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6ae24ddb6679108488c49cd8) |

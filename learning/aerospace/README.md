@@ -1,6 +1,8 @@
 # Aerospace engineering: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/aerospace/README.md)
+[All majors](../README.md) · [Openings](../../majors/aerospace/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -31,6 +33,9 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Autodesk: Learn Fusion for CAD in 90 Minutes](https://www.autodesk.com/learn/ondemand/course/learn-fusion-for-cad-in-90-minutes) | Autodesk | Free | CAD basics in Fusion |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [Ansys: Level 1: STK Certification](https://help.agi.com/stk/Content/training/Certification.htm) | Ansys | Free | Test on orbit and mission modeling in the free version of STK. Ansys also lists a $250 version for STK Pro, so confirm the price when you register |
+| [SOLIDWORKS (Dassault Systemes): CSWA - Academic: CAD Design Associate](https://www.solidworks.com/certifications/solidworks-cad-design-academic) | SOLIDWORKS (Dassault Systemes) | Free through a school that is a SOLIDWORKS Academic Certification Provider | The entry SOLIDWORKS exam: parts, assemblies and drawings. Ask your department whether it gives the exam; the student edition also comes with a voucher |
+| [PTC (Onshape): Onshape Learning Center: CAD Basics pathway](https://www.onshape.com/en/education/student-resources) | PTC (Onshape) | Free | Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account |
 | [Autodesk certification prep courses](https://www.autodesk.com/certification/support) | Fusion, Inventor, CAM | Courses free; exams paid | Beta exams have sometimes given passers a free voucher |
 | [Autodesk Certified Professional in Design for Manufacturing (Fusion)](https://www.autodesk.com/certification/all-certifications/design-manufacturing-professional) | CAD and manufacturing | $200 | Valid three years |
 | [Autodesk Certified Professional in CAM for 3-Axis Milling](https://www.autodesk.com/certification/all-certifications/cam-3-axis-milling-professional) | Machining | $200 | 120-minute exam |
@@ -38,6 +43,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [CAPM (Certified Associate in Project Management)](https://www.nasdaq.com/articles/capm-certification-cost-and-requirements) | Project management | $225 for PMI members, $300 otherwise; student membership is $32 | Entry step before the PMP, which needs work experience |
 | [ASQ Six Sigma Yellow Belt](https://www.asq.org/cert/six-sigma-yellow-belt?utm_id=LAQ) | Quality and process improvement | $434 exam; ASQ members save $100 | Green Belt is the version employers ask for most |
 | [SOLIDWORKS certification exams](https://www.solidworks.com/solidworks-certification-program) | SOLIDWORKS (Dassault Systemes) | $99 for CSWA or CSWP, $20 for CSWA-E; free through some schools | CSWA and CSWP |
+| [FAA: Part 107 Remote Pilot Certificate](https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate) | FAA | About $175 test fee | The license for flying drones for work, such as survey, inspection or research flights. A knowledge test at a testing center |
 | **Best paid:** [ASME GD&T Professional (GDTP) Technologist, Y14.5-2018](https://www.asme.org/getmedia/8d258559-2179-491e-8a60-b4aaee94d557/ASME_GDTP_Pricing_Structure.pdf) | Drawings and tolerancing | $395 | The credential for reading and applying GD&T; Senior level is $495 |
 | **Best paid:** [FE exam](https://ncees.org/engineering/fe/) | Licensure (Engineer in Training) | $225 paid to NCEES, plus any state board fee | 110 questions; take it in your final year while coursework is fresh. It is the first step toward a PE license |
 

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-194 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+193 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -197,6 +197,5 @@
 | **Rocket Lab** | Materials and Process Engineer I | Long Beach, CA | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a31c86f35e80310003a958e) |
 | **Formlabs** | 3D Print Production Associate | Billerica, MA | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a29c5bb1de59e0682a816b1) |
 | **Solcoa Industries** | Metallurgical Engineering Intern | San Francisco, CA | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b565d971cd25b06f9752e) |
-| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |
-| **General Motors** | 2026 Fall Intern - Research & Development: Materials Science / Metallurgical Engineering | Warren, MI | Research | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a2c26c4d3ec94183f4bb73b) |
 | **SKF Group** | Metallurgist | Muskegon, MI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f303018feca91f1492938c) |
+| **Joby Aviation** | Composite Production Engineer | Marina, CA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42d7da1cc9cc2b12fed106) |

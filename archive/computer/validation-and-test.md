@@ -73,5 +73,5 @@
 | **Super Micro Computer Spain, S.L.** | Hardware Validation Engineer | San Jose, CA | Entry-level job | 2026-07-10 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a50ea60ae4052672fe954eb) |
 | **Google** | Hardware Test Engineer, Platforms Infrastructure | Sunnyvale, CA, USA | Entry-level job | 2026-07-10 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a341d5e649fdf16292f417d) |
 | **Carrier** | Hardware Test Engineer | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA, US | Entry-level job | 2026-07-07 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a46333bc2d11a6a4666d0b2) |
-| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |
 | **Formlabs** | Hardware Test Engineering Intern (Fall 2026) | Somerville, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49bba2971cd25b06f95d18) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-405 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+404 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -409,5 +409,4 @@
 | **SpaceX** | Electrical Hardware Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-06 ~11:55 AM | [Apply](https://jobright.ai/jobs/info/69f4d527a3d34b4f76f52110) |
 | **A Igreja de Jesus Cristo dos Santos dos Últimos Dias** | IT Asset Management Intern (Hardware & Software) - 1 Year Hybrid | Riverton, UT | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4ca744c643fd23fed3ac15) |
 | **Formlabs** | Hardware R&D Engineering Intern (Fall 2026) | Somerville, MA | Internship | 2026-07-05 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6a3434561232144fb155ebb6) |
-| **Synopsys Inc** | Hardware Verification Engineer, Entry Level | Sunnyvale, CA | Entry-level job | 2026-07-04 ~8:53 AM | [Apply](https://jobright.ai/jobs/info/6a479739c2d11a6a46672b3a) |
 | **Bio-Techne** | Hardware Engineer Intern | San Jose, CA | Internship | 2026-07-04 6:24 AM | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533) |

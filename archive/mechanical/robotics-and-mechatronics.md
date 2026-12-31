@@ -342,8 +342,8 @@
 | **Neusoft** | Robotics Engineer(Mandarin) | Mountain View, CA | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c67425d7b097d2df40595) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Client Site - USA - CA - Rialto - 1568 N LINDEN AVE of America | Internship | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a527b418576ec69c014c266) |
 | **Foundation Robotics** | Robotics Build Engineer | San Francisco, CA | Entry-level job | 2026-07-05 ~12:53 PM | [Apply](https://jobright.ai/jobs/info/6a365f8df6b55d12c7922634) |
-| **Amazon** | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |
-| ↳ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |
-| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |
 | **Odys Aviation** | Robotics & Embedded Systems Intern | Long Beach, CA | Internship | 2026-07-04 10:08 AM | [Apply](https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f/application?embed=true) |
-| **Amazon** | Amazon Robotics - 2026 Supply Chain Intern/Co-op, Robotics Supply Chain | Westborough, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a77f6d3ec8317fe143d2d) |
+| **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Westboro, WI | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f2318a825a315d7ca3b27c) |
+| ↳ | Amazon Robotics - 2026 Supply Chain Intern/Co-op, Robotics Supply Chain | Westborough, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a77f6d3ec8317fe143d2d) |
+| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a2045c07d4b6ae1c44070) |
+| ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |

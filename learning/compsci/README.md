@@ -1,6 +1,8 @@
 # Computer science: certificates and courses
 
-[All majors](../README.md) · [Openings](../../majors/compsci/README.md)
+[All majors](../README.md) · [Openings](../../majors/compsci/README.md) · [Company academies](../academies.md)
+
+> **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
 ## Certificates
 
@@ -44,7 +46,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [Anthropic: Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Anthropic | Free | Course certificate |
 | [Anthropic: Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic | Free | Course certificate |
 | [Anthropic: Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Anthropic | Free | Course certificate |
-| [OpenAI Academy courses](https://academy.openai.com/) | OpenAI | Free | Badges and completion certificates; OpenAI says these are not certifications |
+| [OpenAI Academy courses](https://academy.openai.com/) | OpenAI | Free | The whole academy. Single courses are listed under OpenAI Academy |
 | [Google: Android Basics with Compose](https://developer.android.com/courses/android-basics-compose/course) | Google | Free | Badges for each pathway |
 | [Google: Introduction to Generative AI](https://www.skills.google/course_templates/536) | Google | Free | Google Skills badge |
 | [Google: Introduction to Large Language Models](https://www.skills.google/course_templates/539) | Google | Free | Google Skills badge |
@@ -85,6 +87,7 @@ Prices are what a student pays, checked on 2026-12-26. Free ones come first; the
 | [BlueDot Impact: Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) | BlueDot Impact | Free | Application rounds through March 2027; certificate not confirmed |
 | [PMI: Project management basics (KICKOFF)](https://www.pmi.org/kickoff) | PMI | Free, 45 minutes | Earns a badge you can share |
 | [Break Through Tech (Cornell Tech): AI Program with Cornell machine learning certificate](https://www.breakthroughtech.org/programs/) | Break Through Tech (Cornell Tech) | Free | Six months online, twice a year: machine learning course, team project, mentor and career coaching. Needs some programming; the last form did not take seniors. Send the Interest Form first, then the application. Apply by 2027-03-01 |
+| [SAP Learning Hub, student edition](https://learning.sap.com/jumpstart-your-career-as-a-student) | SAP | Free | Free student access to learning journeys in supply chain, finance and analytics, with practice systems and certification exam attempts |
 | [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/insights/2026/04/one-million-certified-cyber-conclusion) | Cybersecurity | No longer free | The free program stopped taking new people on May 20, 2026 |
 | [CompTIA Security+](https://hackerdna.com/blog/costo-certificacion-security-plus) | Cybersecurity | $439 list; about $209 through CompTIA’s academic store | The usual first paid security certification; new SY0-801 version since November 17, 2026 |
 | [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/learn/training/support/) | Data and AI | Many courses free; paid ones start at $30 | Select courses give a certificate of competency after an assessment |

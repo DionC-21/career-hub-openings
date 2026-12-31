@@ -2,11 +2,14 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-215 postings from the last 90 days, newest first. Updated 2026-12-31.
+217 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Axalta** | 2027 Chemical Engineering Intern Talent Pool | Greater Philadelphia | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6aa852be654b2a9424cfbff1) |
+| **Salas O'Brien** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3686fbd5e448a481eb7ebf) |
+| **Haag, a Salas O'Brien Company** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3683724d43cd23618ce30c) |
+| **Axalta** | 2027 Engineering Intern Talent Pool (Non-Chemical) | Greater Philadelphia | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa852a03a9f0a4fe6f18800) |
+| ↳ | 2027 Chemical Engineering Intern Talent Pool | Greater Philadelphia | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6aa852be654b2a9424cfbff1) |
 | **General Matter** | Summer 2027 Internship - Chemical Engineering | Los Angeles, CA | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b340e45cf95b79b8de64ee3) |
 | **Sargent & Lundy** | Chemical Engineering Intern - Project Services (Summer 2027) | Chicago, IL | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e23a29124bfbce9bb736) |
 | **Tesla** | Internship, Chemical Engineer, Cell Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d450a1c613142a3bc49a) |
@@ -77,7 +80,6 @@
 | **The Chemours Company** | Chemical Engineer Spring Intern | Newark, DE | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6ac526f54ac55253f5d74d3d) |
 | **Cretex Medical Component and Device Technologies** | Chemical Engineer I | Coon Rapids, MN | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0c0175b6738bbb62d012) |
 | **Cretex Companies, Inc.** | Chemical Engineer I | Coon Rapids, MN | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0e90e7b99e06befc3ab2) |
-| **Axalta** | 2027 Engineering Intern Talent Pool (Non-Chemical) | Greater Philadelphia | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6aa852a03a9f0a4fe6f18800) |
 | **Imerys** | Chemical Engineering Intern | Johns Creek, GA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a22b94d6c2f815f48acf7) |
 | **Lawrence Livermore National Laboratory** | Nuclear and Chemical Sciences Division Graduate Intern - Summer 2027 | Livermore, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6affac3eb47661ae4a62e8e8) |
 | ↳ | Nuclear and Chemical Sciences Division Undergraduate Intern - Summer 2027 | Livermore, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6affac3cb47661ae4a62e8e5) |

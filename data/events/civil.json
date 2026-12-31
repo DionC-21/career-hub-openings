@@ -3,6 +3,21 @@
  "major": "Civil engineering",
  "conferences": [
   {
+   "name": "ASC Regions 6 and 7 Student Competition 2027 (student competition)",
+   "org": "Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction",
+   "url": "https://www.asc67.org/competition.html",
+   "start": "2027-02-03",
+   "end": "2027-02-06",
+   "location": "Sparks, NV",
+   "region": "US",
+   "kind": "society",
+   "topic": "Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction",
+   "note": "Construction companies set the problems and recruit at the job fair. Entry is through a school team",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "ASCE2027",
    "org": "ASCE",
    "start": "2027-03-01",
@@ -126,6 +141,21 @@
    "deadline_label": ""
   },
   {
+   "name": "AWWA ACE27",
+   "org": "Water industry (AWWA)",
+   "url": "https://ace.awwa.org/",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "location": "San Diego, CA",
+   "region": "US",
+   "kind": "society",
+   "topic": "Water industry (AWWA)",
+   "note": "The main drinking water conference; many water firms exhibit. Registration is open. Paid; ask about student rates",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
    "name": "Esri Education Summit 2027",
    "org": "Esri",
    "url": "https://www.esri.com/en-us/about/events/education-summit/overview",
@@ -181,6 +211,21 @@
    "kind": "society",
    "topic": "Procore",
    "note": "Construction technology. Paid",
+   "source": "company",
+   "deadline": "",
+   "deadline_label": ""
+  },
+  {
+   "name": "WEFTEC 2027",
+   "org": "Water industry (WEF)",
+   "url": "https://www.weftec.org/",
+   "start": "2027-09-25",
+   "end": "2027-09-29",
+   "location": "Chicago, IL",
+   "region": "US",
+   "kind": "society",
+   "topic": "Water industry (WEF)",
+   "note": "The largest water quality show in North America. Paid; ask about student rates",
    "source": "company",
    "deadline": "",
    "deadline_label": ""
@@ -359,6 +404,39 @@
    "note": "For student papers on groundwater",
    "checked_how": "read",
    "checked": "2026-12-28"
+  },
+  {
+   "company": "Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction",
+   "type": "hackathon",
+   "name": "ASC Regions 6 and 7 Student Competition 2027",
+   "url": "https://www.asc67.org/competition.html",
+   "cost": "Entry is through a school team",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "Construction companies set the problems and recruit at the job fair",
+   "sector": "Civil, construction and environmental",
+   "end": "2027-02-06",
+   "location": "Sparks, NV",
+   "checked": "2026-12-29",
+   "checked_how": "opened",
+   "start": "2027-02-03"
+  },
+  {
+   "company": "Design-Build Institute of America",
+   "type": "hackathon",
+   "name": "National Design-Build Student Competition",
+   "url": "https://dbia.org/student-engagement/student-competition/",
+   "cost": "See the page",
+   "free": false,
+   "majors": [
+    "civil"
+   ],
+   "note": "School teams answer a design-build project brief. Details for the 2027 round come in spring 2027",
+   "sector": "Civil, construction and environmental",
+   "checked": "2026-12-29",
+   "checked_how": "opened"
   }
  ]
 }

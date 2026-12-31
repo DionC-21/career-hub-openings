@@ -6,15 +6,22 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
+| ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
+| ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
+| ↳ | System Development Engineer, Robotics Delivery & Packaging Innovation (RDPI), RDPI Hardware Solutions | Westborough, MA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b1766f1b9f85466568f6041) |
+| ↳ | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
+| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
+| ↳ | Robotics Systems Engineer I, Tech Deployment | Austin, TX | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ad7e5e0950ef68d51845246) |
+| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
+| ↳ | Robotics Systems Engineer I, Tech Deployment | Boston, MA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a82521519ce4e6e9d9484f8) |
+| ↳ | Robotics Systems Engineer , Tech Deployment | Austin, TX | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a8d31baa5639a481032567c) |
 | **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
 | ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Ginkgo Bioworks** | Mechatronics Engineer I | Boston, Massachusetts | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae9243f061d6d7ff3d80ba9) |
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
-| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
-| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
-| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
@@ -46,13 +53,6 @@
 | ↳ | Mechatronic Apprentice I | Wilmington, North Carolina | Internship | 2026-12-11 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6afb7f58c96cba79575bf721) |
 | **Physical Intelligence** | Mechatronics Intern | San Francisco, CA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aab61d68e1bf0f764af9701) |
 | **ITERRA** | RF Engineer – SDR & Sensor Integration | Hatillo, PR | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cd747ca2a1f46a5946045) |
-| **Amazon** | Robotics Systems Engineer I, Tech Deployment | Austin, TX | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ad7e5e0950ef68d51845246) |
-| ↳ | Robotics Systems Engineer I, Tech Deployment | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a82521519ce4e6e9d9484f8) |
-| ↳ | Robotics Systems Engineer , Tech Deployment | Austin, TX | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a8d31baa5639a481032567c) |
-| ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
-| ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
-| ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
-| ↳ | System Development Engineer, Robotics Delivery & Packaging Innovation (RDPI), RDPI Hardware Solutions | Westborough, MA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1766f1b9f85466568f6041) |
 | **The Toro Company** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6abfc1cc372c01f6cd72889b) |
 | **yondu** | Mechatronics Intern (Spring) | Gardena, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a091c488581ad6430d545) |
 | **ArcBest / Vaux** | Intern, Mechatronics Engineer - 2027 Vaux | Fort Smith, AR | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6b182fd437079c74d558ae29) |

@@ -6,6 +6,19 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
+| ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
+| ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
+| ↳ | System Development Engineer, Robotics Delivery & Packaging Innovation (RDPI), RDPI Hardware Solutions | Westborough, MA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6b1766f1b9f85466568f6041) |
+| **Control Southern** | Isolation and Actuation Application Engineering Internship - Summer 2027 | Suwanee, GA | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6abe5f798ff3fb9b3bc7358e) |
+| **Orchard** | Forward Deployed Robotics Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a5723b410c4d945d864d1ab) |
+| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
+| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
+| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
+| **Toyota Research Institute** | Robotics Intern, Post-Training and Continual Learning | Los Altos, CA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6adfda8e0a4cc7090f983e8b) |
+| ↳ | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af83c1935427cce9bb2c2ca) |
+| **Intuitive Machines** | Logistics and Mechanisms Engineering Intern | Linthicum Heights, MD | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b127295d9699dd7c0d93bf6) |
+| ↳ | Mechanisms Engineering Intern | Linthicum Heights, MD | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6affd8ba72b9be3685294589) |
 | **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
 | ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Ginkgo Bioworks** | Mechatronics Engineer I | Boston, Massachusetts | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae9243f061d6d7ff3d80ba9) |
@@ -16,9 +29,6 @@
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
-| **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
-| ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
-| ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
@@ -135,19 +145,10 @@
 | **Analog Devices** | Mechanical Engineer - Advanced Robotics Intern | Wilmington, MA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b18760b125a56f8b6ca3a98) |
 | **Toyota Research Institute** | Robotics Intern, World Foundation Models | Los Altos, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6adfda94c5c64fa3d9cc0521) |
 | ↳ | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6adfda8bc5c64fa3d9cc051a) |
-| **Intuitive Machines** | Logistics and Mechanisms Engineering Intern | Linthicum Heights, MD | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b127295d9699dd7c0d93bf6) |
-| ↳ | Mechanisms Engineering Intern | Linthicum Heights, MD | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6affd8ba72b9be3685294589) |
-| **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
-| ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
-| ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
-| ↳ | Robotics Solutions Industrial Design Engineer I | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b0f0eb1bfbd3c7230fb5c93) |
-| ↳ | System Development Engineer, Robotics Delivery & Packaging Innovation (RDPI), RDPI Hardware Solutions | Westborough, MA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1766f1b9f85466568f6041) |
-| **Orchard** | Forward Deployed Robotics Engineer | San Francisco, CA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a5723b410c4d945d864d1ab) |
+| **Amazon** | Robotics Solutions Industrial Design Engineer I | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b0f0eb1bfbd3c7230fb5c93) |
 | **The Toro Company** | Mechatronics Engineering Co-Op | Bloomington, MN | Internship | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6abfc1cc372c01f6cd72889b) |
 | **yondu** | Mechatronics Intern (Spring) | Gardena, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a091c488581ad6430d545) |
-| **Toyota Research Institute** | Robotics Intern, Post-Training and Continual Learning | Los Altos, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6adfda8e0a4cc7090f983e8b) |
-| ↳ | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ada73b54c3adc437ceccffd) |
-| ↳ | Robotics Intern, Teleoperation and Spatial Computing | Cambridge, MA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6af1ff8162fb9f5fcd892a68) |
+| **Toyota Research Institute** | Robotics Intern, Teleoperation and Spatial Computing | Cambridge, MA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6af1ff8162fb9f5fcd892a68) |
 | **ArcBest / Vaux** | Intern, Mechatronics Engineer - 2027 Vaux | Fort Smith, AR | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6b182fd437079c74d558ae29) |
 | **Tata Consultancy Services** | Robotics Engineer | Cupertino, CA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b1828b4f28a70c909495bfc) |
 | **GM Financial** | Robotic Process Automation Intern | Irving, TX | Internship | 2026-12-07 6:02 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
@@ -241,7 +242,6 @@
 | **Roboteon, Inc.** | Robotics engineer | San Jose, CA | Entry-level job | 2026-11-16 ~6:40 PM | [Apply](https://jobright.ai/jobs/info/6afb76f7c5917ce34b5db38f) |
 | **Omni Powertrain Technologies** | ELECTRICAL OR MECHATRONICS ENGINEERING INTERN | Houston, TX | Internship | 2026-11-16 ~5:06 PM | [Apply](https://jobright.ai/jobs/info/6ae8de1803f4a1104b257343) |
 | **Blue Origin** | Robotics Engineer I | Greater Seattle Area | Entry-level job | 2026-11-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af8767b35427cce9bb2deb2) |
-| **Control Southern** | Isolation and Actuation Application Engineering Internship - Summer 2027 | Suwanee, GA | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6abe5f798ff3fb9b3bc7358e) |
 | **Azalea Robotics** | Forward Deployed Robotics Engineer | Berkeley, CA | Entry-level job | 2026-11-16 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af78f25d0eefb7d11b8dc98) |
 | **Commonwealth Fusion Systems** | Intern - Electrical/Electromechanical Engineer - Spring 2027 | Devens, MA | Internship | 2026-11-15 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae50a9bc3139b475b5b863c) |
 | **ApolloTech MSI** | Robotics Engineer | Picatinny Arsenal, NJ | Entry-level job | 2026-11-14 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6af72730e3d8d612bf42074c) |

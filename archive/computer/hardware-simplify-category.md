@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-196 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+194 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -123,7 +123,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Functional Validation Intern - BS | Santa Clara, CA; Boise, ID; Westborough, MA | Internship | 2026-09-04 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514) |
 | **Axcelis Technologies** | Manufacturing Test Development Engineer 1 | Beverly, MA | Entry-level job | 2026-09-04 | [Apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Engineering-Test-I---1st-Shift_11785) |
 | **Keysight Technologies** | Integrated Photonics Research Intern | Santa Clara, CA | Research | 2026-09-03 6:21 PM | [Apply](https://jobs.keysight.com/jobs/54138?icims=1) |
-| **Tesla** | Access Control Systems Integration Engineer Intern - Access Control Systems | Palo Alto, CA | Internship | 2026-09-03 6:13 PM | [Apply](https://www.tesla.com/careers/search/job/282258) |
 | **Hewlett Packard Enterprise** | Pre-Silicon Diagnostics Intern | Fort Collins, CO | Internship | 2026-09-03 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394) |
 | **GlobalFoundries** | Device Engineer - Silicon Photonics | Malta, NY | Entry-level job | 2026-09-03 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Senior-Engineer-SiPh-Device_JR-2605058) |
 | **Amentum** | Entry Level Radiation Test Engineer | Crane, IN | Entry-level job | 2026-09-03 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716) |
@@ -148,7 +147,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Oshkosh** | Telematics Intern | Orlando, FL | Internship | 2026-08-31 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orlando-Florida-United-States/Telematics-Intern--Summer-2027-_R49827) |
 | **NXP Semiconductors** | Entry Level NVM Reliability Lab Engineer | Austin, TX | Entry-level job | 2026-08-31 | [Apply](https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302) |
 | **Moog** | Associate Design Engineer - PWB Design | Buffalo, NY | Entry-level job | 2026-08-31 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750) |
-| **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Internship | 2026-08-31 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884) |
 | **Schweitzer Engineering Laboratories** | Engineering Intern - Protection Systems Forensics | Pullman, WA | Internship | 2026-08-28 8:37 PM | [Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137) |
 | **SRI International** | Research Engineer - Semiconductor Materials | Princeton, NJ | Research | 2026-08-28 4:48 PM | [Apply](https://careers-sri.icims.com/jobs/6460/job?mobile=true&needsRedirect=false) |
 | **Cadence Design Systems** | Characterization and Support Intern - Fall 2026 | San Jose, CA | Internship | 2026-08-28 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Intern---Characterization-and-Support--Fall-2026-_R56108-1) |

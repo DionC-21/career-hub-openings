@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-68 postings from the last 90 days, newest first. Updated 2026-12-31.
+69 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **U.S. Department of Veterans Affairs** | Biomedical Engineer | Little Rock, AR | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b367c19dc2f7ffbf87d7f38) |
 | **Sandia National Laboratories** | Intern, R&D Undergraduate Year Round - Biotechnology and Bioengineering, Onsite | Livermore, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b17a607846376c5e53cc7ca) |
 | **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3272b92b2cc6cccfe78b30) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | Houston, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2994bb14df4cb6e63d25ce) |

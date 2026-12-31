@@ -6,6 +6,15 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GEA Group** | Manufacturing Engineer I | Galesville, WI | Entry-level job | 2026-11-25 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a98843483fc633357631ee8) |
+| **Absolics Inc.** | Plating Process Engineer | Covington, GA | Entry-level job | 2026-11-25 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a970ed7f5337b2cf731fc70) |
+| ↳ | Laser / Inspection Process Engineer | Covington, GA | Entry-level job | 2026-11-25 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a72449ee2b7476e7b2124ef) |
+| **SPX Technologies** | Intern, Manufacturing Engineer (QA) Job Details / our team | Olathe, KS | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6af81f76cb5a5d4a77fc9edc) |
+| **Dodge Industrial** | Manufacturing Engineering Intern 2026 | Santa Ana, CA | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6aceb00b70e50ec1b37f15fc) |
+| **Pride Mobility Products Corporation** | Junior Manufacturing Engineer - MS | Pontotoc, MS | Entry-level job | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ad24bf2810010ec72f56e86) |
+| ↳ | Junior Manufacturing Engineer - NV | North Las Vegas, NV | Entry-level job | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6ad24be0f04335fc70ed468b) |
+| ↳ | Manufacturing Engineer | North Las Vegas, NV | Entry-level job | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aea6bb0913589212b1f6c42) |
+| **Philips** | Co-op – Mechanical/Process Engineer – Reedsville, PA – 2027 | Reedsville, Pennsylvania | Internship | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aea462c897466e69e31d6e9) |
 | **Garney** | Project Engineer- Plant Operations Job Details / Garney Construction | Edwards, CO | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6af9024748f3528e5a72e936) |
 | **Reyco Granning Suspensions** | Manufacturing Engineering Co-op Spring | North Canton, OH | Internship | 2026-11-24 ~8:54 PM | [Apply](https://jobright.ai/jobs/info/6b061a103e56157448ed37e8) |
 | **Wells Enterprises** | Internship - Plant Engineering - Summer 2027 | Le Mars, IA | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6af5e5b4323c531f31e2dbfa) |
@@ -949,7 +958,6 @@
 | **SpaceX** | Manufacturing Engineer (Raptor Combustion Devices Machining) | Hawthorne, CA | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a499efac2d11a6a4667607c) |
 | ↳ | Supplier Industrialization Engineer, PCB (Starlink) | Redmond, WA | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a53df3e8ef95364ead93aa6) |
 | **Prestige Consumer Healthcare** | Manufacturing Process Engineer | Lynchburg, VA | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a6b243cca1f9338465f8980) |
-| **Milliken & Company** | Milliken Magnolia Plant - Manufacturing Intern - Summer 2027 Job Details / Milliken and Company | Blacksburg, South Carolina | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ab4af626ee03b57e1d43c12) |
 | **MechSpire** | Manufacturing Intern | New Windsor, NY | Internship | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0aed71f9d9308370a2e5e) |
 | **Graco** | Manufacturing Engineer I - Associate | Rogers, MN | Entry-level job | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ac3d7c8d9621c5b2839e277) |
 | **International Paper** | Manufacturing Engineer I (Entry-Level) | Manson, NC | Entry-level job | 2026-10-27 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0a9c667c31ab34899bb45) |
@@ -2785,9 +2793,9 @@
 | **Anthro Energy** | Manufacturing Engineering Intern | Alameda, CA | Internship | 2026-08-23 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/6a874abacde3717f9e9b1455) |
 | **MetOx International** | Process Engineering Intern | Houston, TX | Internship | 2026-08-23 ~9:00 AM | [Apply](https://jobright.ai/jobs/info/6a5540d5377f983ce8a98d04) |
 | **Danaher** | Technical Production Operations | Chaska, MN | Entry-level job | 2026-08-23 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a6d50daacb0a61f9dbc9b64) |
-| **Procter & Gamble** | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
-| ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO SWING ROAD PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a365f8d1232144fb1565a21) |
+| **Procter & Gamble** | Process Engineer, Greensboro Swing Road Plant | GREENSBORO SWING ROAD PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a365f8d1232144fb1565a21) |
 | ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO, North Carolina of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a363fbdce501060b5cf6764) |
+| ↳ | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
 | ↳ | Process Engineer, Lima Plant | LIMA (OHIO) PLANT of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a56c5cc53b3962b910b29a2) |
 | ↳ | Process Engineer, Mehoopany Plant | Mehoopany, PA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a4fa8109469c0662034e55c) |
 | ↳ | Process Engineer, Iowa City Beauty Care Plant | Iowa City, IA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a6da04674dc0046cb529f29) |
@@ -2998,11 +3006,3 @@
 | **Corning Incorporated** | Firing Process Engineer | Painted Post, NY | Entry-level job | 2026-08-10 ~10:49 PM | [Apply](https://jobright.ai/jobs/info/6a6cdbd75c54bc4752cefc32) |
 | **Millennium Space Systems** | Manufacturing Engineer - EGSE (Electrical Ground Support Equipment) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-08-10 ~9:44 PM | [Apply](https://jobright.ai/jobs/info/6a7a672ba26ccc369f83e2d3) |
 | **Sutter Health** | Apprentice Engineer, Plant Operations and Maintenance | San Francisco, CA | Internship | 2026-08-10 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a7a3c5067a1ad0bc53d2682) |
-| **Pentagon Technologies** | Process Engineer I/II (30537) | Austin, TX | Entry-level job | 2026-08-10 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a7a548f67a1ad0bc53d2fa2) |
-| **GE Vernova** | Manufacturing Engineer | United States | Entry-level job | 2026-08-10 ~8:42 PM | [Apply](https://jobright.ai/jobs/info/6a7a2870b17cba5690365af8) |
-| **1X** | Internship - Manufacturing Engineering (Fall) | San Carlos, CA | Internship | 2026-08-10 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6a7a3afabb6ca93ae561aadc) |
-| **TTM Technologies** | Process Engineer | Syracuse, NY | Entry-level job | 2026-08-10 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a723356cb96192a3684c9ea) |
-| **BWXT** | Manufacturing Engineer - Weekend Shift (Entry Level) | Mount Vernon, IN | Entry-level job | 2026-08-10 ~3:42 PM | [Apply](https://jobright.ai/jobs/info/6a76de70a26ccc369f8368d3) |
-| **Framatome North America** | Electrical Engineer I - Plant Engineering | Richland, WA | Entry-level job | 2026-08-10 ~2:42 PM | [Apply](https://jobright.ai/jobs/info/6a79f16267a1ad0bc53d09fd) |
-| **The Clorox Company** | Plant Intern | Burnside, KY | Internship | 2026-08-10 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a53ec468576ec69c01516c8) |
-| **Delta Faucet Company** | Production Intern | Greensburg, IN | Internship | 2026-08-10 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a71daa645b6af1c30dbadb6) |

@@ -2,11 +2,36 @@
 
 [All events](README.md) · [Openings by major](../README.md)
 
-165 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-31. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+170 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-31. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+
+## Top college hackathons
+
+Large or well-known ones that take students from other schools, plus the ones in Florida. Most are free with food included, and some help pay for travel. Many fill up or admit in rounds, so apply weeks ahead. Those with no dates yet are at the end.
+
+| Hackathon | Dates | Where | Apply by | Travel help | Good to know |
+| --- | --- | --- | --- | --- | --- |
+| [PennApps XXVII](https://pennapps.com/) | Feb 5–7, 2027 | Philadelphia, PA | Jan 6, 2027 | Some travel reimbursement | College students from any school; the application asks for a resume. The January 6 deadline comes from hackathon listings, so confirm it on the site |
+| [SpartaHack 12](https://www.spartahack.com/) | Feb 6–7, 2027 | East Lansing, MI | See the site | Very limited, by request | 24 hours, every major and experience level. Regular applications are open; no closing date is posted |
+| [TreeHacks 2027](https://treehacks.com/) | Feb 12–14, 2027 | Stanford, CA | See the site | Flights covered up to a cap for your region, plus food and a place to sleep | 36 hours. Any enrolled college student, undergraduate or graduate, from any school. Eight tracks including AI, edge AI, healthcare and sustainability, with more than $1M in prizes listed. No closing date is posted, so apply early |
+| [Stop the Stroke Hackathon](https://www.innovation.fsu.edu/stopstroke) | Feb 19, 2027 | Tallahassee, FL | See the site | On campus | One day, 8 AM to 5 PM, on the FSU campus. Mixed teams use AWS tools and health data to design something that reduces deaths from stroke. Up to $2,000 in cash prizes and two meals |
+| [HackIllinois 2027: Forge Your Frontier](https://www.hackillinois.org/) | Feb 26–28, 2027 | Urbana, IL | Jan 29, 2027 | Only for qualifying projects | Current college students and recent graduates, 18 or older. Listings give January 15 as the priority deadline and January 29 as the regular one, so confirm on the site. The Pro track needs a coding challenge |
+| [Hacklytics 2027: Digital Bloom](https://hacklytics.io/) | Feb 26–28, 2027 | Atlanta, GA | Jan 20, 2027 | Check the site | 36-hour data science hackathon, the closest of the big dated ones to Tallahassee. The January 20 deadline comes from a hackathon list, so confirm it on the site |
+| [Hacktech by Caltech](https://hack.caltech.edu/) | Feb 26–28, 2027 | Pasadena, CA | Jan 9, 2027 | Not stated on the site | Admission, meals and workshops are free. Applications close January 9 at 11:59 PM Pacific |
+| [Bitcamp 2027](https://bit.camp/) | Mar 26–28, 2027 | College Park, MD | See the site | Check the site | 36 hours with about 1,400 students, one of the largest on the East Coast. Beginners and every major welcome |
+| [YHack 2027](https://www.yhack.org/) | Mar 26–28, 2027 | New Haven, CT | See the site | Can be requested once accepted; East Coast travelers first | College students of every skill level, no hackathon experience needed. $150K in prizes |
+| [LA Hacks 2027](https://lahacks.com/) | Apr 16–18, 2027 | Los Angeles, CA | See the site | Limited | 36 hours at Pauley Pavilion. The site says mid-April; the April 16 to 18 dates come from the MLH calendar |
+| [HackFSU](https://hackfsu.com/) | Not posted yet | Tallahassee, FL | See the site | On campus | Florida State's own student hackathon. 2027 dates not posted yet; it usually runs in the spring |
+| [HackMIT](https://hackmit.org) | Not posted yet | Cambridge, MA | See the site | Partial to full in past years | More than 1,000 students. The site says mid-September 2027, exact dates not posted yet; the 2026 one was September 19 to 20 with applications due in early July |
+| [HackUTD 2027](https://hackutd.co) | Not posted yet | Richardson, TX | See the site | First come, first served in past years | 24 hours, in person, open to students from any school. 2027 dates not posted yet; the 2026 one was November 7-8 with a priority deadline of October 3 |
+| [iQuHACK](https://iquhack.mit.edu) | Not posted yet | Cambridge, MA | See the site | Has a remote option | MIT's quantum computing hackathon, in person or online. 2027 dates not posted yet; the 2026 one was January 30 to February 1 |
+| [Knight Hacks](https://knighthacks.org/) | Not posted yet | Orlando, FL | See the site | Check the site | 36 hours. 2027 dates not posted yet; the 2026 one was October 9 to 11 |
+| [ShellHacks](https://shellhacks.net/) | Not posted yet | Miami, FL | See the site | Check the site | 36 hours, the largest hackathon in Florida, with a career fair. 2027 dates not posted yet; the 2026 one was September 25 to 27 |
+| [StarkHacks](https://www.starkhacks.com/) | Not posted yet | West Lafayette, IN | See the site | Check the site | Hardware, robotics and AI, 36 hours, billed as the largest hardware hackathon. 2027 dates not posted yet; the 2026 one was April 17 to 19 with applications due January 30 |
+| [SwampHacks](https://swamphacks.com/) | Not posted yet | Gainesville, FL | See the site | Check the site | 36 hours, every experience level. 2027 dates not posted yet; the 2026 one was October 16 to 18 |
 
 ## In person: United States
 
-60 events, soonest first.
+48 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -27,15 +52,10 @@
 | [RoseHack](https://rosehackucr.com/) | Jan 30–31, 2027 | Riverside, California |  |  | MLH |
 | [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30–31, 2027 | College Station, TX |  | TBA | HackHQ |
 | [Citadel Women's Datathon 2027](https://www.citadel.com/careers/programs-and-events/datathons/) | Feb 5–7, 2027 | Miami, FL | Jan 11, 2027 |  | Citadel |
-| [PennApps XXVII](https://pennapps.com/) | Feb 5–7, 2027 | Philadelphia, PA | Jan 6, 2027 | $25,000 in prizes | HackHQ |
-| [UGAHacks](https://12.ugahacks.com/) | Feb 5–7, 2027 | Athens , Georgia |  |  | MLH |
 | [UGAHacks 12](https://ugahacks.com) | Feb 5–7, 2027 | Athens, GA |  | TBA | HackHQ |
 | [Hack@Brown 2027](https://hackatbrown.org/) | Feb 6–7, 2027 | Providence, RI |  | TBA | HackHQ |
 | [Hack_NCState 2027](https://hackncstate.org) | Feb 6–7, 2027 | Raleigh, NC |  | TBA | HackHQ |
 | [HackDuke 2027](https://2027.hackduke.org/) | Feb 6–7, 2027 | Durham, NC |  | TBA | HackHQ |
-| [SpartaHack](https://www.spartahack.com/) | Feb 6–7, 2027 | East Lansing, Michigan |  |  | MLH |
-| [SpartaHack 12](https://www.spartahack.com/apply) | Feb 6–7, 2027 | East Lansing, MI |  | TBA | HackHQ |
-| [TreeHacks 2027](https://treehacks.com/) | Feb 12–14, 2027 | Stanford, CA |  | $1M+ in prizes (advertised) | HackHQ |
 | [InnovateHer](https://innovateherhacks.org/) | Feb 13–14, 2027 | West Lafayette, Indiana |  |  | MLH |
 | [HackUSU 2027](https://huntsman.usu.edu/hackusu/) | Feb 19–20, 2027 | Logan, UT |  | TBA | HackHQ |
 | [SF Hacks 2027](https://sfhacks.io) | Feb 19–21, 2027 | San Francisco, CA |  | TBA | HackHQ |
@@ -43,10 +63,6 @@
 | [RebelHacks 2027 (University Student Hackathon)](https://rebelhacks.com/) | Feb 20–21, 2027 | Las Vegas, NV |  | $5,000+ cash | HackHQ |
 | [Ticket to Hack 2027](https://ticket-to-hack.devpost.com/) | Feb 20–21, 2027 | Charlottesville, VA |  | TBA | HackHQ |
 | [AI Innovation Challenge for Maternal & Family Wellbeing](https://www.madrona.com/ai-innovation-challenge/) | Feb 22–24, 2027 | Mountain View, CA | Jan 8, 2027 | Azure credits, mentorship and recognition awards | HackHQ |
-| [HackIllinois 2027: Forge Your Frontier](https://www.hackillinois.org/) | Feb 26–28, 2027 | Urbana-Champaign, IL | Jan 29, 2027 | TBA | HackHQ |
-| [Hacklytics 2027](https://hacklytics2027.web.app/) | Feb 26–28, 2027 | Atlanta, GA |  |  | MLH |
-| [Hacklytics 2027: Digital Bloom](https://hacklytics.io/) | Feb 26–28, 2027 | Atlanta, GA | Jan 20, 2027 | TBA | HackHQ |
-| [Hacktech by Caltech](https://hack.caltech.edu/) | Feb 26–28, 2027 | Pasadena, California |  |  | MLH |
 | [HackHERS 2027](https://ruhackhers.org/) | Feb 27–28, 2027 | New Brunswick, NJ |  | TBA | HackHQ |
 | [Hook Em Hacks 2027](https://hook-em-hacks-2027.devpost.com/) | Feb 27–28, 2027 | Austin, TX, USA |  | $1,000 in prizes | Devpost |
 | [LancerHacks X](https://lancerhacks-x-32290.devpost.com/) | Feb 27–28, 2027 | Mountain View, CA, USA |  |  | Devpost |
@@ -58,14 +74,11 @@
 | [WiCS Geaux Hack 2027](https://www.wicslsu.com/geauxhack/) | Mar 19–21, 2027 | Baton Rouge, LA |  | Prizes, amount TBA | HackHQ |
 | [RocketHacks 2027](https://www.rockethacks.org/) | Mar 20–21, 2027 | Toledo, OH |  | TBA | HackHQ |
 | [Weber State AI Hackathon 2027](https://hackathon.weber.edu/) | Mar 20, 2027 | Ogden, UT |  | TBA | HackHQ |
-| [Bitcamp 2027](https://bit.camp/) | Mar 26–28, 2027 | College Park, MD |  | TBA | HackHQ |
-| [YHack 2027](https://www.yhack.org/) | Mar 26–28, 2027 | New Haven, CT |  | $100K in prizes | HackHQ |
 | [DiamondHacks 2027](https://diamondhacks.acmucsd.com) | Apr 3–4, 2027 | La Jolla, CA |  | TBA | HackHQ |
 | [Shell Eco-marathon United States 2027](https://www.shellecomarathon.com/programme.html) | Apr 6–10, 2027 | Indianapolis, IN |  |  | Shell |
 | [HackKU27](https://hackku.org/) | Apr 9–11, 2027 | Lawrence, KS |  | TBA | HackHQ |
 | [Build305](https://build305.devpost.com/) | Apr 10–11, 2027 | Venue TBA - Miami, FL |  |  | Devpost |
 | [WEHack 2027](https://wehackutd.com/) | Apr 10–11, 2027 | Richardson, TX |  | TBA | HackHQ |
-| [LA Hacks 2027](https://lahacks.com/) | Apr 16–18, 2027 | Los Angeles, CA |  | $60K in prizes | HackHQ |
 | [Moon Base Challenge](https://moonbasechallenge.org) | May 6, 2027 | See the site | Jan 25, 2027 |  | NASA |
 | [NASA Lunabotics](https://www.nasa.gov/learning-resources/lunabotics-challenge/) | May 24–27, 2027 | Kennedy Space Center, FL | Jan 15, 2027 |  | NASA |
 | [University Rover Challenge 2027](https://urc.marssociety.org) | Jun 2–5, 2027 | Utah |  |  | The Mars Society |
@@ -162,7 +175,7 @@
 
 ## Dates not set yet
 
-30 events, soonest first.
+29 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -181,13 +194,12 @@
 | [HackBeanpot 2027 (Student Hackathon)](https://linktr.ee/hackbeanpot) | Dates not set | Boston, MA |  | TBA | HackHQ |
 | [HackGT](https://hack.gt) | Dates not set | Atlanta, GA |  |  | student-opportunities |
 | [HackHarvard](https://hackharvard.io) | Dates not set | Cambridge, MA |  |  | student-opportunities |
-| [HackMIT](https://hackmit.org) | Dates not set | Cambridge, MA |  |  | student-opportunities |
-| [HackUTD 2027](https://hackutd.co) | Dates not set | Richardson, TX |  |  | HackUTD (UT Dallas) |
 | [Hardware contests on Hackster](https://www.hackster.io/contests) | Dates not set | Online |  |  | Infineon, Nordic, Arduino and others |
 | [Healthcare Design Competition 2027](https://cbid.bme.jhu.edu/news-events/design-competition/) | Dates not set | Online |  |  | Johns Hopkins with medtech judges |
 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) | Dates not set | Online |  |  | Microsoft |
 | [IMC Prosperity](https://prosperity.imc.com) | Dates not set | Online |  |  | IMC Trading |
 | [International Quant Championship](https://www.worldquant.com/iqc/) | Dates not set | Online |  |  | WorldQuant |
+| [James Dyson Award](https://www.jamesdysonaward.org/) | Dates not set | Online |  |  | Dyson |
 | [Kaggle competitions](https://www.kaggle.com/competitions) | Dates not set | Online |  |  | Google (Kaggle) |
 | [MIT Hacking Medicine GrandHack](https://grandhack.mit.edu) | Dates not set | Cambridge, MA |  |  | student-opportunities |
 | [NASA Space Apps Challenge](https://www.spaceappschallenge.org) | Dates not set | Online |  |  | NASA |

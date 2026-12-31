@@ -946,4 +946,4 @@
 | **Ramp** | Software Engineer Internship, Android | New York, NY | Internship | 2026-07-05 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/69bc74a245e08b3dc1f9335d) |
 | **Publicis Sapient** | Android Mobile Developer (onsite in NYC) | New York, NY, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b24894f64ba41dcb5bc8e) |
 | **MAHLE** | Web Development Intern Job Details / MAHLE | Dayton, OH, US, 45404 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa984f64ba41dcb5b997) |
-| **Mission Technologies, a division of HII** | Front End Developer (Hybrid) - 28751 Job Details / HII's Mission Technologies division | Columbia, MD, Maryland | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a4902475d7b097d2df3aaeb) |
+| **Mission Technologies, a division of HII** | Front End Developer (Hybrid) - 28751 Job Details / HII's Mission Technologies division | Columbia, MD, Maryland | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a4902475d7b097d2df3aaeb) |
