@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
+| ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Ginkgo Bioworks** | Mechatronics Engineer I | Boston, Massachusetts | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae9243f061d6d7ff3d80ba9) |
 | **Neuralink** | Electrical Engineer Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6a88b6c4e8b6601d129083df) |
 | **Tractian** | Tractian Robotics Engineering Intern | Atlanta, GA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b342f7fcf95b79b8de65960) |
@@ -14,8 +16,6 @@
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
-| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
-| ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
 | ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |
@@ -220,8 +220,8 @@
 | **Amazon** | Mechatronic Apprentice I, Amazon Fulfillment RME, AUS2 RME | Pflugerville, TX | Internship | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af61cffa4a5218a07e83475) |
 | **HighRes** | Associate Robotic Automation Engineer | Beverly, MA | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6aff7cfeb47661ae4a62d616) |
 | **Neptune Medical** | Robotics Product Development Engineering Co-op | Burlingame, CA | Internship | 2026-11-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6aff38feb88323bd981bcdbc) |
-| **Neuralink** | Robot Optics Intern | Fremont, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6a06ff0c4a0a6a7e7d81eed6) |
-| ↳ | Robot Optics Intern | South San Francisco, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6a22672a597131741415eb05) |
+| **Neuralink** | Robot Optics Intern | South San Francisco, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6a22672a597131741415eb05) |
+| ↳ | Robot Optics Intern | Fremont, California | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6a06ff0c4a0a6a7e7d81eed6) |
 | **Amazon** | Robotics Field Engineer , RIVR | Austin, TX | Entry-level job | 2026-11-19 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ac501710e027c0f3b3ac414) |
 | **Intuitive** | Robotics Engineering Intern | Sunnyvale, CA | Internship | 2026-11-19 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6ae2235405a39c3e2c716e93) |
 | **Northrop Grumman** | 2027 Structural / Electromechanical Engineer Intern - Redondo Beach CA | Redondo Beach, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afe4b7ef3e7976cc610db2e) |

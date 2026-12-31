@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,040 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,043 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Relativity Space** | Production Planner | Stennis Space Center, MS | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359ed254de026ba79fc9a7) |
+| **Trinity Health** | Supply Chain Tech I | Columbus, OH | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3593dd23c9935090aeda78) |
+| **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA; Fremont, CA | Internship | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/292731) |
 | **Greenheck Group** | Sourcing Data Systems Co-op | Schofield, WI | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3574164c09c305ccd931ba) |
 | **Verus Aerospace** | Supply Chain Intern | Tacoma, WA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b233716a6f00505d4e66fc7) |
 | **Nexiora Holdings** | Integrated Supply Chain & Manufacturing Intern | Twinsburg, OH | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b3556e723c9935090aec5c1) |

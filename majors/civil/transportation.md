@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2) | San Francisco, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b35724a23c9935090aed01d) |
+| **AECOM** | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b189dfb9ba6f7c1231d6d97) |
 | **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1) | San Francisco, CA | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b35724a23c9935090aed01e) |
 | **HDR** | Traffic Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6abb6907d2914e9273ef1869) |
 | ↳ | Traffic Engineering Intern | Irvine, CA | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6ab68a71634ec6aa7c0d2fe8) |
@@ -418,7 +420,6 @@
 | **GFT** | Intern - Roadway Engineering | Columbus, OH | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6af353687c81de7a524be7c8) |
 | **AECOM** | Entry-Level Traffic Engineer | New York, NY | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b8a89a4269d0b6f88381f) |
 | ↳ | Entry-Level Traffic Engineer | Birmingham, AL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b8a9862673928271be675) |
-| ↳ | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b188ca2a54f2b9c74e6884d) |
 | **TYPSA US** | Traffic Designer/EIT-1 | Irvine, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a12856b16408675914637) |
 | **Gannett Fleming** | Highway Designer | Philadelphia, PA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a16167404ccda68b5d6fe) |
 | **City and County of San Francisco** | Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1c2b82dc2339512e3388) |
@@ -629,7 +630,6 @@
 | **North Dakota Office of Guardianship and Conservatorship** | Transportation Engineer | Minot, ND | Entry-level job | 2026-11-24 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b05a5cbd43f730eab594cd0) |
 | **Tyson Foods** | Transportation Operations - Summer Intern | Springdale, Arkansas | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6acd3eeee7a1d93332110bef) |
 | **Arcadis** | Traffic Internship | Atlanta, GA | Internship | 2026-11-24 ~8:01 AM | [Apply](https://jobright.ai/jobs/info/6b04a3adb4933fb9f435feed) |
-| **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2) | San Francisco, CA | Internship | 2026-11-24 ~5:52 AM | [Apply](https://jobright.ai/jobs/info/6aee8650d20350c7a507dd2b) |
 | **North Dakota Department of Transportation** | Transportation Engineer | Grand Forks, ND | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b07a705c9ff508d93ffa2f3) |
 | **Galloway & Company, LLC** | Traffic Design Engineer | Fairfax, VA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b067dd867bccf421e6f97a5) |
 | **Colliers Engineering & Design** | Highway & Traffic Engineer | Hamilton, NJ | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6ae92748fb2cd420ace6c860) |

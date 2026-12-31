@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-727 postings from the last 90 days, newest first. Updated 2026-12-30.
+730 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA | Internship | 2026-12-30 ~9:30 PM | [Apply](https://jobright.ai/jobs/info/6b35abbf23c9935090aede7d) |
+| **Idaho National Laboratory** | Embedded Software Engineer Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
+| **Kinetic Vision** | Firmware Embedded Co-op | Cincinnati, OH | Internship | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305) |
+| **MITRE** | Associate Embedded Software Engineer | Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117606) |
 | **OTTO Engineering, Inc.** | Embedded Software Intern - Communications - Summer 2027 | Carpentersville, IL | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6ae4ad91d7424a2a828e77cb) |
 | **Skydio** | Embedded Software Engineer Intern - Fall 2027 | San Mateo, CA | Internship | 2026-12-30 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6b35589cd57a28677af87a3a) |
 | **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1a2fa882dc2339512e3d71) |
@@ -13,7 +17,6 @@
 | **ENGIE North America Inc.** | Intern_Utility Performance Engineer | Iowa City, IA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34599b266ae79a6dd8389a) |
 | **We Energies** | Intern- Gas Storage Engineering | Fisher, IL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b341bbe7705faf5cbe8cfdf) |
 | **BAE Systems** | Embedded Software Engineer I | Maple Grove, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b21c0307f1a1669054d2e34) |
-| **ENGIE** | Utility Performance Engineer Intern | Iowa City, IA | Internship | 2026-12-29 7:00 PM | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
 | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b3418888a2fac6e2201cdfb) |
 | **Redwire** | Summer Simulation Software Engineering Intern | Denver, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b34017429124bfbce9bc484) |

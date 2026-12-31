@@ -6,12 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
+| ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Ginkgo Bioworks** | Mechatronics Engineer I | Boston, Massachusetts | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae9243f061d6d7ff3d80ba9) |
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
-| **Anyware Robotics** | Mechatronic Intern (2027 Spring) | Fremont, CA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c0cf95b79b8de66a71) |
-| ↳ | Mechatronics Engineer | Fremont, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3485c07705faf5cbe8e76d) |
 | **Amazon** | Mechatronic Apprentice I | Bristol, Indiana | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6aab143340807b73bd393ba5) |
 | ↳ | Mechatronic Apprentice I | Mt Juliet, TN | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b18641ccba916cb1a636df1) |
 | ↳ | Mechatronic Apprentice I | Tallahassee, FL | Internship | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6a68f04305bae84301b59710) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-865 postings from the last 90 days, newest first. Updated 2026-12-30.
+866 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Veolia / North America** | Associate Project Engineer, Mechanical | Richmond, VA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b3591474c09c305ccd93b3b) |
 | **Veolia** | Associate Project Engineer, Mechanical | Richmond, VA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b353a6023c9935090aeba63) |
 | **ASML** | Internship - Field Service Engineer | Albany, NY | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b0f3846adb1c9c7ace6b43e) |
 | ↳ | Field Service Engineer | Boise, ID | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afb5eb504af1c9f075c73f1) |

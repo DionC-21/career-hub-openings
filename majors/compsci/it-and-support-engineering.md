@@ -2,11 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,383 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,386 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zetta²** | Forward Deployed Engineer | Houston, TX | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6af6c3d4d0eefb7d11b87ad3) |
+| **The Kresge Foundation** | Information Technology Intern | Troy, MI | Internship | 2026-12-30 6:36 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) |
 | **StructaLink Group** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3577eb54de026ba79fbf63) |
+| **Dalio Family Office** | IT Data Intern - Summer 2027 | Westport, CT | Internship | 2026-12-30 4:51 PM | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
 | **Novus Labs** | Bilingual Automotive Infotainment HW/SW Integration Engineer | San Jose, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b3557e223c9935090aec64a) |
 | **Procter & Gamble** | IT Engineering Internship (Software, Platform, & Network) | Cincinnati, OH | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6a8ca1f8581f2d7bfdfe4d31) |
 | ↳ | IT Engineering (Software, Platform, & Network) (2027 Grads) | Cincinnati, OH | Entry-level job | 2026-12-30 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8cb49b25fc4e7ae3dba0f7) |
@@ -43,6 +46,7 @@
 | **Hydromenta Systems** | Remote Support Engineer Intern | Mayfield Heights, OH | Internship | 2026-12-29 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b33a04429124bfbce9ba876) |
 | **California State University, Bakersfield** | CFMS Process & Systems Analyst | Bakersfield, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b339b937705faf5cbe8ab1b) |
 | **McLane Company, Inc.** | IT&D Intern I (Summer 2027) | Temple, Texas | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1a1fc347779124769adb48) |
+| **Wealthspire** | 2027 Wealthspire IT Innovation Intern - Chicago, IL | Chicago, IL | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b357b9d54de026ba79fc1c2) |
 | **DC Water** | 300018-017:Summer Intern, ERP Systems and Controls | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a338266ae79a6dd843dc) |
 | ↳ | 300018-012:Summer Intern, ERP Systems and Controls | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a32b8c97ce6de2979fdf) |
 | ↳ | 601003-090:Summer Intern, IT-Infrastructure | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8) |
@@ -410,7 +414,6 @@
 | **Amazon** | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | Boston, MA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8) |
 | **AMD** | Lab Support Engineer | San Jose, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a16213323ac5e829eba41) |
 | **NTT DATA, Inc.** | Data Centre Service Delivery Field Support Engineer (L1) | Nevada | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19ffc6387a0d745d646f66) |
-| **Wealthspire** | 2027 Wealthspire IT Innovation Intern - Chicago, IL | Chicago, IL | Internship | 2026-12-09 ~7:44 PM | [Apply](https://jobright.ai/jobs/info/6afcc682e8a9612f4e0db71f) |
 | **Applied Intuition** | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA | Entry-level job | 2026-12-09 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6a98702cdd171c728579243f) |
 | **Amazon** | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA; Seattle, WA; East Palo Alto, CA; NYC | Entry-level job | 2026-12-09 6:23 PM | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
 | ↳ | Forward Deployed Engineer – Software Engineer Early Career | Seattle, WA; Arlington County, Arlington, VA | Entry-level job | 2026-12-09 6:23 PM | [Apply](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) |

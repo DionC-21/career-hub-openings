@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-578 postings from the last 90 days, newest first. Updated 2026-12-30.
+581 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MITRE** | Associate Modeling and Simulation / Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Fairborn, OH; Bellevue, NE | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117949) |
+| ↳ | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
+| ↳ | Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Huntsville, AL | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117763) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Littleton, CO | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b355640dc2f7ffbf87d4e58) |
 | **Packaging Corporation of America** | Plant Optimization Engineer INTERN (Cheswick, PA) | Cheswick, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b183c9ccba916cb1a63505c) |
 | **The Amatriot Group** | Operations Engineer | Monrovia, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2b83b8c59bb841665f85ee) |

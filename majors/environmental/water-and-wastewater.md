@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-880 postings from the last 90 days, newest first. Updated 2026-12-30.
+881 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Water Resources Engineering Intern- Summer 2027 | Austin, TX | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b3578864c09c305ccd93303) |
+| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
+| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |
 | **Jacobs** | Water/ Wastewater Engineering Intern – Summer 2027 | Little Rock, AR | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6afbe31007bef169f5ffebdd) |
 | ↳ | Entry Level Water/Wastewater Engineer | Wethersfield, CT | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ac3c7ce0e027c0f3b3a7528) |
 | **Arup** | Water Engineering Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afaf455317abe715a25f9c2) |
@@ -165,8 +168,6 @@
 | **Veolia / North America** | Water Quality Intern | West Nyack, NY | Internship | 2026-12-18 ~9:19 PM | [Apply](https://jobright.ai/jobs/info/6b25c7eb8c05d77f41267d86) |
 | **Veolia** | Water Quality Intern | West Nyack, NY 10994 | Internship | 2026-12-18 ~5:58 PM | [Apply](https://jobright.ai/jobs/info/6b25a43d8adab3bec560b058) |
 | **DOWL** | Water Resources Designer 1 | Bellevue, WA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b25845d6b78cb6383705e79) |
-| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
-| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd925c5b0bc482623f25f) |
 | **Walter P Moore** | Engineering Intern - Water Resources | Houston, TX | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a5332338576ec69c014ef54) |
 | **Black & Veatch** | Water Resources Engineer Intern | Austin, TX | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b2483f7155d4348d2e2f7d2) |
 | ↳ | Water Resources Engineer Intern | Overland Park, KS | Internship | 2026-12-17 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6b246e7ad32cd76f641e8b5b) |

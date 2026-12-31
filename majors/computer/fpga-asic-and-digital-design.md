@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-660 postings from the last 90 days, newest first. Updated 2026-12-30.
+662 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Upscale AI** | Principal DFT Engineer | Santa Clara, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b358cdf4c09c305ccd93a46) |
+| **MITRE** | Associate FPGA / ASIC Design Engineer | Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117605) |
 | **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
 | **Qualcomm** | SoC Power Design Engineer | San Diego, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b34b6bf8c97ce6de297a137) |
 | ↳ | SoC Power Design Engineer - ASICS Engineering | San Diego, CA | Entry-level job | 2026-12-30 5:56 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721658131) |

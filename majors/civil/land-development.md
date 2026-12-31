@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Atwell, LLC** | Civil Engineer – Land Development | Illinois | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ac7be9644d6e65604a03ee0) |
 | **VHB** | Land Development Engineer | Virginia Beach, VA | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6a84b0c358ded76ad8fe8cde) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Cincinnati, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b34d5dc15592f2f616f7105) |
@@ -106,7 +107,6 @@
 | ↳ | Site Civil Intern (Spring 2027) | Saint Louis Park, MN | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6b0dfdaf39539c788e6de23f) |
 | **HR Green, Inc.** | Land Development Engineering Intern - Summer 2027 | McHenry, IL | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6b1a746033da2cbc90ec1355) |
 | **Trilon** | Internship - Land Development | Springfield, Massachusetts | Internship | 2026-12-10 ~5:41 AM | [Apply](https://jobright.ai/jobs/info/6a98757add171c7285792607) |
-| **Atwell, LLC** | Civil Engineer – Land Development | Illinois | Entry-level job | 2026-12-09 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6ac7be9644d6e65604a03ee0) |
 | **Dewberry** | Entry Level Site/Civil Engineer | Gainesville, VA | Entry-level job | 2026-12-09 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a95c60ac8763a3a87ffbf5e) |
 | ↳ | Entry Level Site/Civil Engineer | Mount Laurel, NJ | Entry-level job | 2026-12-09 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6a95ef4a4c22023a07936fbb) |
 | ↳ | Entry Level Site/Civil Engineer | Richmond, VA | Entry-level job | 2026-12-09 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6ae35c31fb2cd420ace502a2) |

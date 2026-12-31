@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-174 postings from the last 90 days, newest first. Updated 2026-12-30.
+175 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MITRE** | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
 | **K2 Space Corporation** | Dynamics Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a8dfbfb25fc4e7ae3dbf02b) |
 | **Brunswick Corporation** | Vibration Test Engineer | Fond du Lac, WI | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afca6fad163750294925534) |
 | **PACCAR** | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b184f276e492f1d10aa8130) |

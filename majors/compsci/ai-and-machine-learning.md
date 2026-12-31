@@ -6,7 +6,23 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SambaNova** | AI Performance Engineer Intern | Austin, TX | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b070e976c5083822fdc647c) |
+| **Zetta²** | Forward Engineer / AI Developer - College Graduate Program | Houston, TX | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af6c3e3c7349029d7091045) |
+| **SambaNova** | AI Performance Engineer - New Grad | Austin, TX | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6ad7db0e3dc655658d8f0e43) |
+| **Circadia Health** | Forward Deployed AI Engineer | Salt Lake City, UT | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b18625c6e492f1d10aa8e9a) |
+| ↳ | Forward Deployed AI Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b185bae6e492f1d10aa8b34) |
+| **Farm Bureau Financial Services** | AI Innovation & Adoption Intern - Summer 2027 | West Des Moines, IA | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b358027d57a28677af88729) |
+| **ITI Engineering** | Applied AI Intern | Winter Springs, FL | Internship | 2026-12-30 6:34 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) |
 | **Anthropic** | Anthropic Fellows Program, AI Safety & Security | United States | Internship | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a53cda88a74e077472f9aa9) |
+| **Univera Healthcare** | College Intern - AI Engineering | Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY | Internship | 2026-12-30 6:25 PM | [Apply](https://careers.univerahealthcare.com/us/en/job/JR104463) |
+| **Brooks Running** | AI & Data Innovation Intern | Seattle, WA | Internship | 2026-12-30 6:22 PM | [Apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
+| ↳ | AI and Data Innovation Intern | Seattle, WA | Internship | 2026-12-30 6:22 PM | [Apply](https://careers.brooksrunning.com/us/en/job/P-100098) |
+| **Kinetic Vision** | Machine Learning and Data Engineering Co-op | Cincinnati, OH | Internship | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) |
+| **MITRE** | Generative and Agentic AI Intern | McLean, VA; Bedford, MA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117796) |
+| ↳ | Trustworthy AI Intern | McLean, VA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117833) |
+| ↳ | AI Solutions Architect Intern | McLean, VA; Bedford, MA; San Diego, CA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117733) |
+| ↳ | AI Engineer Intern | McLean, VA; Bedford, MA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117620) |
+| ↳ | Associate Generative AI Engineer | McLean, VA; Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117797) |
 | **Uniland Development Company** | AI & Applications Developer | Amherst, NY | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3572d04c09c305ccd93183) |
 | **NuAxis Innovations** | Junior Full Stack & AI Developer | Washington, DC | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b356d3223c9935090aece79) |
 | **Aflac** | IT Data Engineer I (AI/LLM's) | Columbus, GA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2b5792154a8943532bbb79) |
@@ -46,7 +62,6 @@
 | **AbbVie** | 2027 RDQA AI Tools Intern | North Chicago, IL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1862066e492f1d10aa8e63) |
 | ↳ | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1861f96e492f1d10aa8e5c) |
 | **Loop** | AI Software Engineer New Grad | Chicago, IL | Entry-level job | 2026-12-30 10:25 AM | [Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) |
-| **Westat** | Full Stack AI Engineer - AWS | Bethesda, MD | Entry-level job | 2026-12-30 10:19 AM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891) |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, CA | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6b18648ea54f2b9c74e66f17) |
 | **TikTok USDS Joint Venture** | Research Scientist Intern (Enterprise AI Agent) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6ac48775064da25272e13136) |
 | **General Motors** | 2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's) | Sunnyvale, CA | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6b24f77614df4cb6e63c1fe0) |
@@ -78,11 +93,11 @@
 | ↳ | 2027 University Graduate - Research Scientist | Seattle, WA | Research | 2026-12-30 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6b2351f193b485be54345fa2) |
 | **ByteDance** | Research Intern (AI Compute Efficiency & Scheduling) - 2027 Start (PhD) | Seattle, WA | Research | 2026-12-30 ~5:17 AM | [Apply](https://jobright.ai/jobs/info/6b34c3c529124bfbce9bec1a) |
 | **Miyamoto International** | AI and Business Systems Specialist | San Jose, CA | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b34be1529124bfbce9beb5b) |
+| **Watlow** | Rotational Engineer-AI Champion | St. Louis, MO | Entry-level job | 2026-12-30 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363) |
 | **Parsons Corporation** | Electro-Optical Systems / Computer Vision Intern – Summer 2027 | Westminster, CO | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b34269629124bfbce9bd078) |
 | **Mondee** | AI Builder Intern | Austin, TX | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b345c238c97ce6de297948a) |
 | **SambaNova** | Machine Learning Engineer - New Grad | Austin, TX | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab51ba298c77776f7d3) |
 | **Louisiana Economic Development** | Associate Data Engineer - AI & Analytics - 2027 | Monroe, LA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b3459908c97ce6de2979442) |
-| **SambaNova** | AI Performance Engineer Intern | Austin, TX | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b070e976c5083822fdc647c) |
 | **Loop** | 2027 Summer Intern / AI Software Engineer (SF) | San Francisco, CA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3412db8a2fac6e2201cc12) |
 | ↳ | 2027 Summer Intern / AI Software Engineer (Chicago) | Chicago, IL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3412d1cf95b79b8de64fea) |
 | ↳ | 2027 Summer Intern / AI Software Engineer (NY) | New York, NY | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3412da29124bfbce9bc97d) |
@@ -152,8 +167,10 @@
 | **Snap** | Machine Learning Engineer | London, UK | Entry-level job | 2026-12-29 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) |
 | **Parsons** | Electro-Optical Systems / Computer Vision Intern | Westminster, CO | Internship | 2026-12-29 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) |
 | **Glydways** | Autonomy Software Engineering Intern | United States | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a0587705faf5cbe8ebc6) |
+| **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) | New York, NY | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35ae45dc2f7ffbf87d665e) |
 | **ByteDance** | Research Intern (Frontier AI Systems) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b348b8acf95b79b8de66bf8) |
 | **Brown University Health** | AI Analyst | Providence, RI | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a3fd29124bfbce9be95a) |
+| **Midland Scientific** | Agentic AI Developer Intern | La Vista, NE | Internship | 2026-12-28 10:15 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) |
 | **Roche** | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco, CA | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32ae8f2b2cc6cccfe7da61) |
 | **Progress Rail** | AI Intern 3 - Student Support | Southlake, TX | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
 | ↳ | AI Intern 3 - Student Support | La Grange, IL | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
@@ -229,6 +246,7 @@
 | ↳ | Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | Seattle, WA | Research | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6b26433d14df4cb6e63c8dc1) |
 | ↳ | Research Scientist Graduate (Intelligent Creation) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-28 ~4:33 AM | [Apply](https://jobright.ai/jobs/info/6ac2b9ff8ff3fb9b3bc80236) |
 | **Wellmark Blue Cross and Blue Shield** | Software Engineer Internship – AI Platform Team | Des Moines, IA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae921df061d6d7ff3d80a91) |
+| **UnitedHealth Group** | AI/ML Engineer | Eden Prairie, MN | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6afe0dc3f170d82b39670dd5) |
 | **Ryan** | Full Stack AI Engineer - May 2027 Grads | Houston, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34031f8c97ce6de2977ba0) |
 | ↳ | Full Stack AI Engineer - May 2027 Grads | Atlanta, GA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33ffde7705faf5cbe8c6dc) |
 | ↳ | Full Stack AI Engineer - May 2027 Grads | Plano, TX | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33ff318a2fac6e2201c693) |
@@ -735,8 +753,6 @@
 | **Adobe** | GTM AI Product Management Intern | San Jose, CA | Internship | 2026-12-23 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
 | ↳ | GTM AI Engineer Intern | San Jose, CA | Internship | 2026-12-23 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | **Abridge** | Research Scientist Intern | New York, NY | Research | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c59deb9c5ea21ace0d0a6) |
-| **Circadia Health** | Forward Deployed AI Engineer | Salt Lake City, UT | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b18625c6e492f1d10aa8e9a) |
-| ↳ | Forward Deployed AI Engineer | Los Angeles, CA | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b185bae6e492f1d10aa8b34) |
 | **United Imaging Intelligence** | Research Intern, Medical Imaging and AI | Boston, MA | Research | 2026-12-22 ~8:26 PM | [Apply](https://jobright.ai/jobs/info/6b2b03b30f76006e96e0e967) |
 | **Roche** | 2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations | South San Francisco, CA | Internship | 2026-12-22 ~8:26 PM | [Apply](https://jobright.ai/jobs/info/6b2adaa50ca95bbbff87e02d) |
 | **IBM** | Research Scientist | Chicago, IL | Research | 2026-12-22 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b2b04ec2c400b47be4a5083) |
@@ -1490,19 +1506,3 @@
 | **TikTok USDS Joint Venture** | Machine Learning Engineer Graduate (Tech and Product) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6a72843d71acd469eeda85be) |
 | **Fora Travel** | Conversational AI Operations Specialist | New York, NY | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aae72b0de327d3e210d59ce) |
 | **Exelixis** | Associate Engineer- AI and Agentics | Alameda, CA | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ae3bb43c3139b475b5afd66) |
-| **TikTok USDS Joint Venture** | Machine Learning Engineer Intern (E-Commerce) - 2027 Start (PhD) | Seattle, WA | Internship | 2026-12-13 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6a8643952f4f0014cae29322) |
-| **Rivian** | Computer Vision Software - Summer 2027 Internships | Palo Alto, CA | Internship | 2026-12-13 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6ac931c26355f8776ff17e74) |
-| **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | Bellevue, WA | Research | 2026-12-13 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a9ee6d3f6ea002358296e27) |
-| **ByteDance** | Research Scientist - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-13 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6ae4c8deeab1f9673097c9c0) |
-| **Sumer Innovations** | Entry-Level Structural Engineer / AI Applications Specialist | Las Vegas, NV | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b1f9bff999440b862fd9690) |
-| **Schweitzer Engineering Laboratories (SEL)** | Associate Software Engineer - AI/ML | Pullman, WA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2070378c0267a494464696) |
-| **Persona AI** | Engineer 1 - Perception | Houston, TX | Entry-level job | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true) |
-| **United Imaging - North America** | AI Engineer Intern | Bellevue, WA | Internship | 2026-12-12 ~10:27 PM | [Apply](https://jobright.ai/jobs/info/6b1db5fbca2a1f46a59470b1) |
-| **United Imaging Healthcare** | AI Engineer Intern | Bellevue, WA | Internship | 2026-12-12 9:49 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450) |
-| **TikTok USDS Joint Venture** | Software Engineer, AI Data Application | Seattle, WA | Entry-level job | 2026-12-12 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6af532edcd7be4db20d8b486) |
-| ↳ | Software Engineer, AI Data Application | San Jose, CA | Entry-level job | 2026-12-12 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6af532f0cbd2ee75d155fefb) |
-| **Microsoft** | Research Intern - AI /Machine Learning Numerics & Efficiency | Mountain View, CA | Research | 2026-12-12 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6b1d86cdf37a0e9d31bf99e1) |
-| ↳ | Research Intern - AI System Architecture Modeling and Performance | Hillsboro, OR | Research | 2026-12-12 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6b1d86c949b4975ff6be0e25) |
-| **Capital One** | Current Master's, AI Engineering Internship Program - Summer 2027 | New York, NY | Internship | 2026-12-12 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6aa0177cea127c3794694e3a) |
-| **Precision Medicine Group** | Associate Research Scientist, Real World Evidence | Bethesda, MD | Research | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ae3960ec3139b475b5ae798) |
-| **Precision AQ** | Associate Research Scientist, Real World Evidence | Bethesda, MD | Research | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ae3959e77c09cb3bd4a7421) |

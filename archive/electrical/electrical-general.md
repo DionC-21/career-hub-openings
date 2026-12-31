@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Tempe, AZ | Internship | 2026-11-21 ~12:14 PM | [Apply](https://jobright.ai/jobs/info/6ae130ce67c31ab3489a15dc) |
 | **Jacobs** | Electrical Engineering Intern- Semiconductor - Summer 2027 | Pittsburgh, PA | Internship | 2026-11-21 ~12:14 PM | [Apply](https://jobright.ai/jobs/info/6af207651aaffa49f737fecd) |
 | ↳ | Electrical Engineering Intern- Semiconductor - Summer 2027 | Tempe, AZ | Internship | 2026-11-21 ~12:14 PM | [Apply](https://jobright.ai/jobs/info/6af441b69aac15a56d8251f7) |
 | ↳ | Entry Level Electrical Engineer | Sacramento, CA | Entry-level job | 2026-11-21 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b01aac7df73191d2e6b1ae9) |
@@ -3005,4 +3006,3 @@
 | **Kuka Systems GMBH Branch Office Paris** | Electrical Test Engineer | Broomfield, CO | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7ed081e51a1e18a240f179) |
 | **Burns & McDonnell** | Assistant Electrical Engineer, Transmission & Distribution - Network, Integration & Automation (Denver) | Denver, CO | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/69d478ea891d7b11cfcfaab4) |
 | **BAE Systems, Inc.** | Entry Level Electrical Engineer | San Diego, CA | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7eae1ce51a1e18a240ec10) |
-| **WindBorne Systems** | Electrical Engineer Intern | Palo Alto, CA | Internship | 2026-08-12 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6a7d24e883621355407ad8cd) |

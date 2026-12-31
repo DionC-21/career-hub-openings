@@ -2,17 +2,18 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-982 postings from the last 90 days, newest first. Updated 2026-12-30.
+983 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3590f34aff1da020ca5ce5) |
+| **Woven** | Software Engineer Intern - Full Stack | Ann Arbor, MI | Internship | 2026-12-30 6:46 PM | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) |
 | **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3575c9dc2f7ffbf87d592c) |
 | **Netrolynx AI** | Backend Developer Intern | Poughkeepsie, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35222823c9935090aeb15f) |
 | **Roblox** | Software Engineer, Frontend - Economy | San Mateo, CA | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adf7d1ac5c64fa3d9cbc07a) |
 | **Verkada** | Backend Engineer - Connectivity | San Mateo, CA | Entry-level job | 2026-12-30 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afb687a317abe715a26455f) |
 | **Qualcomm** | #Engineer, Full-Stack Platform Development | San Diego, CA | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1763b5d3076a5cf9a9c1a3) |
 | **Venmo** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b34324b8c97ce6de2978aeb) |
-| **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3431977705faf5cbe8d70e) |
 | **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b) |
 | **BAE Systems** | Engineer I – iOS Test | Washington, Ohio | Entry-level job | 2026-12-29 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b218b213e9ec7da8310bb42) |
 | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |

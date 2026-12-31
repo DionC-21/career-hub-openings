@@ -12,7 +12,7 @@ Openings is how many postings from that company are in this repository now. A bl
 
 | Company | Openings | Name | Cost | Majors | Note |
 | --- | --- | --- | --- | --- | --- |
-| Accenture | 20 | [Coding job simulation](https://www.theforage.com/simulations/accenture-nam/advanced-software-engineering-yjeu) | Free | Computer science, Computer | Self-paced tasks from Accenture North America |
+| Accenture | 21 | [Coding job simulation](https://www.theforage.com/simulations/accenture-nam/advanced-software-engineering-yjeu) | Free | Computer science, Computer | Self-paced tasks from Accenture North America |
 | Agilent |  | [Agilent University free courses](https://www.agilent.com/en/training-events/events/agilent-education) | Free self-paced library | Chemical, Biomedical, Environmental | Chromatography and spectroscopy |
 | Altium |  | [PCB Design certificate (Student Lab)](https://www.altium.com/education/students) | Free for students | Electrical, Computer | Certificate and badge for the full course; license included |
 | Ansys |  | [Contact Mechanics](https://innovation.ansys.com/public/learning/courses/contact-mechanics) | Free digital badge | Mechanical, Aerospace | Contact in finite element models. The site hides its page from checks, so confirm the details there |
@@ -45,8 +45,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Cisco | 62 | [Python Essentials 1](https://www.netacad.com/courses/python-essentials-1) | Free | Computer science, Computer, Electrical, Industrial, Mechanical | Completion badge |
 | Cockroach Labs |  | [CockroachDB University](https://learn.cockroachlabs.com/) | Free | Computer science | Distributed databases |
 | Danfoss | 13 | [Danfoss Learning](https://www.danfoss.com/en-us/service-and-support/learning/learning-faq/) | Free online courses | Mechanical, Electrical, Environmental | Drives, heating and cooling; certificates for full programs |
-| Databricks | 15 | [Databricks Fundamentals](https://www.databricks.com/resources/learn/training/databricks-fundamentals) | Free | Computer science, Industrial | Digital badge |
-| Databricks | 15 | [Generative AI Fundamentals](https://www.databricks.com/resources/learn/training/generative-ai-fundamentals) | Free | Computer science, Computer | Digital badge |
+| Databricks | 16 | [Databricks Fundamentals](https://www.databricks.com/resources/learn/training/databricks-fundamentals) | Free | Computer science, Industrial | Digital badge |
+| Databricks | 16 | [Generative AI Fundamentals](https://www.databricks.com/resources/learn/training/generative-ai-fundamentals) | Free | Computer science, Computer | Digital badge |
 | Datadog | 1 | [Learning path badges](https://www.datadoghq.com/blog/datadog-learning-paths/) | Free | Computer science | Monitoring and reliability |
 | dbt Labs |  | [dbt Fundamentals](https://learn.getdbt.com/courses/dbt-fundamentals) | Free | Computer science, Industrial | Data pipelines |
 | Deloitte | 63 | [Data Analytics job simulation](https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy) | Free | Computer science, Industrial | Set by Deloitte Australia; open to anyone |

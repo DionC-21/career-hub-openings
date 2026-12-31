@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ardurra** | Entry-Level Engineer – Construction Management | Snoqualmie, WA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aac78a43d96632d741ab1b5) |
+| **Kiewit** | Field/Office Engineer - Eastern District (WI, IL, IN) | Mount Pleasant, WI | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b184b4da54f2b9c74e65cde) |
+| **Hoar Construction** | Construction Internship Summer 2027 | Nashville, TN | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7474ecd54c2a7ecb45a) |
+| **North Carolina Department of Agriculture and Consumer Services** | Construction Inspection Interns - Saint Paul Regional Water Services - Saint Paul | Saint Paul, MN | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b35865154de026ba79fc44d) |
 | **HITT Contracting Inc.** | Commercial Construction Project Engineer- 2027 | Santa Clara, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b354485dc2f7ffbf87d47c6) |
 | ↳ | Commercial Construction Project Engineer- 2027 | Falls Church, VA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6aa1c6b8ef23570cae24626a) |
 | ↳ | Commercial Construction Project Engineer- 2026 | Santa Clara, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6aceaf27bb78de94580d7ab1) |
@@ -250,7 +254,6 @@
 | **WSP** | Construction Management Intern- Summer 2027 | Tacoma, WA | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b2a9a670ca95bbbff87bd12) |
 | **Kittle Property Group** | Construction Intern - Fort Worth, Texas (Summer 2027) | Fort Worth, TX | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b2aa22cfa9450e2fd07a951) |
 | **West Shore Home** | Facilities & Construction Intern | Mechanicsburg, PA | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b0df357621caf01dbda0164) |
-| **Hoar Construction** | Construction Internship Summer 2027 | Nashville, TN | Internship | 2026-12-22 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b0dd7474ecd54c2a7ecb45a) |
 | **Eurofins** | Design & Construction Intern | Lancaster, PA | Internship | 2026-12-22 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6b27d19d8c05d77f4126c316) |
 | **HITT Contracting Inc.** | Commercial Construction Intern - Summer 2027 | Austin, TX | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6ab1d705d43eb922ca0c13c9) |
 | **New York Power Authority** | EHS Project Construction Review Intern | White Plains, NY | Internship | 2026-12-22 ~7:18 AM | [Apply](https://jobright.ai/jobs/info/6af3860580020ca3a8976978) |
@@ -558,7 +561,6 @@
 | **SOLV Energy** | Preconstruction Project Engineer | San Diego, CA | Entry-level job | 2026-12-13 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6ac6634d0e027c0f3b3b2241) |
 | **Greystar** | Construction Internship | Tampa, FL | Internship | 2026-12-13 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6a8e1b03d34f700f87fd7f57) |
 | ↳ | Construction Internship | Charlotte, NC | Internship | 2026-12-13 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6a8f52df309e5f224870b86f) |
-| **Ardurra** | Entry-Level Engineer – Construction Management | Snoqualmie, WA | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aac78a43d96632d741ab1b5) |
 | **JE Dunn Construction** | Campus Intern Job Details / J.E. Dunn Construction Group Inc P | Atlanta, GA | Internship | 2026-12-13 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6af8c83686a9b19681afae78) |
 | **HDR** | Construction Intern | Omaha, NE | Internship | 2026-12-13 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6ac7f2dc0e573df8adc75418) |
 | **Ironcore Construction LLC** | Project Engineer (Multi-Family Construction) | Imperial, CA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b205315e8907145b65b6496) |
@@ -684,8 +686,7 @@
 | ↳ | Project Engineer, Construction | Eugene, OR | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1888562577beec1bc1800f) |
 | **Weeks Marine, Inc.** | Field/Office Engineer - Weeks Marine Construction (Hawaii) | Aiea, HI | Entry-level job | 2026-12-08 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6adfa34b9e3e874dbfbae962) |
 | **STRUCTURAL TECHNOLOGIES** | Construction Internship - Summer 2027 | Pompano Beach, FL | Internship | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b1859d2125a56f8b6ca2670) |
-| **Kiewit** | Field/Office Engineer - Eastern District (WI, IL, IN) | Mount Pleasant, WI | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b184b4da54f2b9c74e65cde) |
-| ↳ | Field/Office Engineer - Eastern District (WI, IL, IN) | Beloit, WI | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b184b3b125a56f8b6ca197a) |
+| **Kiewit** | Field/Office Engineer - Eastern District (WI, IL, IN) | Beloit, WI | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b184b3b125a56f8b6ca197a) |
 | **Diversified Roofing** | Construction Scheduling Intern | Phoenix, AZ | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b185232cba916cb1a6361ce) |
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027) | Memphis, TN | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a8ca2b8cde3717f9e9be51d) |
 | **Regeneron** | 2027 Summer Intern Engineering, Design, & Construction | Tarrytown, NY | Internship | 2026-12-08 ~11:12 AM | [Apply](https://jobright.ai/jobs/info/6afb6aa5c2bd7db01b881222) |
@@ -1505,4 +1506,3 @@
 | **Shirley Contracting Company, LLC** | Engineer (Civil Construction) | Richmond, VA | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ad9144de4b94611ab852ccd) |
 | **Bancroft** | Project Engineer - Construction (Land Development & Restoration) | Beaumont, CA | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ac286c14ac55253f5d6c975) |
 | **AECOM Hunt** | Graduate Construction Project Engineer – AECOM Hunt | Arlington, TX | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada6f603a69033df2258ec3) |
-| **Varda Space Industries** | Construction Management Internship – Spring 2027 | El Segundo, CA | Internship | 2026-10-22 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6ada5a0d3a69033df225813d) |

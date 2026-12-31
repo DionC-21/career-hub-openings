@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-648 postings from the last 90 days, newest first. Updated 2026-12-30.
+649 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | RFIC Layout Designer (Starshield Silicon) | Irvine, CA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b35ac104c09c305ccd93fb3) |
+| **Intuitive Machines** | RF Communication Systems Engineer | Palo Alto, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff93a21126e09fee09174e) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
 | **Skyworks Solutions, Inc.** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b04c45c7bec27df08f944eb) |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
@@ -196,7 +198,6 @@
 | ↳ | Analog Engineering Intern - Summer 2027 | Boston, MA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aff3086aea17e3f50eae607) |
 | **Draper** | Analog ASIC Design Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae21cf21f9d9308370ae359) |
 | ↳ | Analog Hardware Design Engineer 1 | Greater Boston | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1bf950f37a0e9d31bf56c9) |
-| **Intuitive Machines** | RF Communication Systems Engineer | Palo Alto, CA | Entry-level job | 2026-12-11 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aff93a21126e09fee09174e) |
 | **T-Mobile** | Summer 2027 RF Engineering Internship | Tampa, FL | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1a1f0dacbb325ef7207a73) |
 | **ITERRA** | RF Engineer – SDR & Sensor Integration | Hatillo, PR | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cd747ca2a1f46a5946045) |
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Entry-level job | 2026-12-11 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1) |

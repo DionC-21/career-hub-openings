@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chobani** | Intern: Process Engineering | Twin Falls, ID | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a65f4aff1da020ca612c) |
+| **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
+| ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
 | **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | ↳ | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Schreiber Foods** | Manufacturing Engineering Intern (Summer 2027) | West Bend, WI | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b3531c054de026ba79fa4f1) |
@@ -177,8 +180,6 @@
 | **Tate & Lyle** | Process Engineer - McIntosh, AL, Register you Interest | McIntosh, AL | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6a5d2094c8e3a473cb8b38df) |
 | **Relativity Space** | Manufacturing Engineer I, Paint and TPS | Long Beach, CA | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6a7110ace2b7476e7b20cc14) |
 | **Dodge Industrial** | Entry Level Manufacturing Engineer | Fairfield, Connecticut | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6af7795be3d8d612bf423d5d) |
-| **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
-| ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Manufacturing | Huntington Beach, CA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa1a30c2f936e4a53dad26e) |
 | **HNI Corporation** | Internship- Cedartown Manufacturing Engineering Summer 2027 | Cedartown, GA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa06bf7a2266b538d2303b3) |
 | **ByteDance** | Production Engineer Intern (AML-Production Engineer) - 2027 Summer | San Jose, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6b213587232bf49fe2e6fb70) |
@@ -1505,4 +1506,3 @@
 | **Philips** | Co-op – Mechanical/Process Engineer – Reedsville, PA – 2027 | Reedsville, Pennsylvania | Internship | 2026-11-25 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aea462c897466e69e31d6e9) |
 | **Garney** | Project Engineer- Plant Operations Job Details / Garney Construction | Edwards, CO | Entry-level job | 2026-11-25 | [Apply](https://jobright.ai/jobs/info/6af9024748f3528e5a72e936) |
 | **Reyco Granning Suspensions** | Manufacturing Engineering Co-op Spring | North Canton, OH | Internship | 2026-11-24 ~8:54 PM | [Apply](https://jobright.ai/jobs/info/6b061a103e56157448ed37e8) |
-| **Wells Enterprises** | Internship - Plant Engineering - Summer 2027 | Le Mars, IA | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6af5e5b4323c531f31e2dbfa) |

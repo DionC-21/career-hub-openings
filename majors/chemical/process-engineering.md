@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-996 postings from the last 90 days, newest first. Updated 2026-12-30.
+997 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chobani** | Intern: Process Engineering | Twin Falls, ID | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a65f4aff1da020ca612c) |
+| **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
+| ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
 | **DISH TV** | Process Engineer | Englewood, CO | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2015c0a3e8a71b2c7de597) |
 | **Absolics Inc.** | Photo Process Engineer | Covington, GA | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b1afcc749662caa721af25f) |
 | **Teledyne Technologies Incorporated** | Process Development Engineer | Mountain View, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b329cf1a1c613142a3bb02f) |
@@ -50,8 +53,6 @@
 | ↳ | Summer 2027 Intern - Process Engineer (Melt) | Lockport, NY | Internship | 2026-12-27 ~10:11 AM | [Apply](https://jobright.ai/jobs/info/6adba7dd46a8cabdc1ff40e5) |
 | **Mondelēz International** | Manufacturing Intern– Process Engineering | East Hanover, New Jersey | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6a96df63d13b4819f39dd663) |
 | **Tate & Lyle** | Process Engineer - McIntosh, AL, Register you Interest | McIntosh, AL | Entry-level job | 2026-12-27 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6a5d2094c8e3a473cb8b38df) |
-| **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e1f095adb9185290d95) |
-| ↳ | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6b295e10095adb9185290d7e) |
 | **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b297ea48adab3bec561643e) |
 | **Marmon Foodservice Technologies** | Process Engineering Intern | Milford, NH | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b132439593d8542eff54a18) |
 | ↳ | Process Engineering Intern | East Granby, CT | Internship | 2026-12-26 ~2:45 PM | [Apply](https://jobright.ai/jobs/info/6b13243d27e95e21ac717650) |

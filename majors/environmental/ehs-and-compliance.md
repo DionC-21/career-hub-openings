@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,016 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,017 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@
 | **Progress Rail, A Caterpillar Company** | Environmental, Health &amp; Safety (EHS) Intern | Mayfield, KY | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6aee030bcaf8e660b87d971e) |
 | **Veolia / North America** | Environmental Specialist I - Special Services | Flanders, NJ | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b17401137079c74d5585c49) |
 | **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
+| **DSV - Global Transport and Logistics** | Coordinator, HSE- LBJ FWY | Lancaster | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35a6cd4aff1da020ca613b) |
 | **Amazon** | EHS Specialist | Rancho Cordova, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3483cc29124bfbce9be3b7) |
 | **Silver King Beverage Co** | Document Control / Environmental Health & Safety (EHS) Intern | Salt Lake City, UT | Internship | 2026-12-28 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b32d4a02b2cc6cccfe7e7c1) |
 | **Click Bond** | Intern, Environmental Health & Saftey | Watertown, CT | Internship | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2055dd8c0267a494463d59) |

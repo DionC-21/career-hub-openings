@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-421 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+420 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -419,11 +419,10 @@
 | **ORC** | Right of Way QA/QC Specialist - Remote | Remote (Virtual) - US - US (Primary) | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4af4504f64ba41dcb5b922) |
 | **Barrett Petfood** | Brainerd Mill QA Tech Multiple shifts available | Brainerd, MN | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b7a79971cd25b06f978c1) |
 | **Impulse Space** | Test Automation Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b5c2d11a6a46675fe4) |
-| **Plume** | System QA Intern | Union City, CA, US | Internship | 2026-07-03 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a4855215d7b097d2df39e7a) |
 | **Tessera Data** | Income Verification QA Analyst, Truework | Nashville, TN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47b14ff9cbb100d1ab0ca7) |
+| **Plume** | System QA Intern | Union City, CA, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4855215d7b097d2df39e7a) |
 | **Nokia** | Test Automation Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1153bb69bd827926af3352) |
 | ↳ | Event-Driven Automation UI QA Student | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b0778d8d624381aa2356) |
 | ↳ | Deep Packet Inspection QA Student | 600 March Road, Ottawa, Ontario, K2K 2T6, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b05e34c4af7a79ab483a) |
-| ↳ | Software/QA Development Coop | 1 Robbins Road, Westford, Massachusetts, 01886-4113, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f23dedab4ec4779fff825e) |
-| **Egotechworld** | Software Quality Assurance Intern | Huntsville, AL | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48481ef9cbb100d1ab2560) |
+| ↳ | Software/QA Development Coop | 1 Robbins Road, Westford, Massachusetts, 01886-4113, US | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f23de58feca91f14923d5a) |
 | **BioSpace** | QA Calibration Specialist | Frederick, MD | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488ee54f64ba41dcb59223) |

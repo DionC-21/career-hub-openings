@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-863 postings from the last 90 days, newest first. Updated 2026-12-30.
+864 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Water Resources Engineering Intern- Summer 2027 | Austin, TX | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b3578864c09c305ccd93303) |
+| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
+| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |
 | **Hatch** | Hydropower & Dams Engineering Intern - Winter 2027 Job Details / Hatch | St. John's, NL, Canada | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6aecb7da3a3fa7f03ea8876c) |
 | **Souder, Miller & Associates** | Staff Engineer Water Resources | Las Cruces, NM | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b3546dd4c09c305ccd920e2) |
 | **Jacobs** | Water/ Wastewater Engineering Intern – Summer 2027 | Little Rock, AR | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6afbe31007bef169f5ffebdd) |
@@ -187,8 +190,6 @@
 | **Black & Veatch** | Civil Engineer Intern - Water (Phoenix) | Phoenix, AZ | Internship | 2026-12-19 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6b2138b53e9ec7da831087c5) |
 | **Novo Nordisk** | Graduate Water Engineer - 2027 Job Details / Mott MacDonald | Philadelphia, PA | Entry-level job | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b28059d14df4cb6e63cc7d4) |
 | **DOWL** | Water Resources Designer 1 | Bellevue, WA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b25845d6b78cb6383705e79) |
-| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
-| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd925c5b0bc482623f25f) |
 | **Schnabel Engineering** | Entry-Level (Staff) Dam Engineer | Boise, ID | Entry-level job | 2026-12-18 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a96ff40b22f636c814150e3) |
 | **Walter P Moore** | Engineering Intern - Water Resources | Houston, TX | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a5332338576ec69c014ef54) |
 | **Schnabel Engineering** | Entry Level (Staff) Dam Engineer | Greensboro, NC | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6a95ee163843db01599085de) |

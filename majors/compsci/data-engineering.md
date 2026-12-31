@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-568 postings from the last 90 days, newest first. Updated 2026-12-30.
+570 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Internship | 2026-12-30 6:14 PM | [Apply](https://careers.genmab.com/global/en/job/R18979) |
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
 | **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
@@ -15,6 +16,7 @@
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Amazon** | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, TN | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b334ecdc9f6180057495c47) |
 | **Google** | Data Engineer, Users and Products Engineering | Boulder, CO | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b338bc4cf95b79b8de62b63) |
+| **Accenture** | Data Engineer Databricks Junior 6685235 | Walnut Creek, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35afb023c9935090aedeef) |
 | **Toccata Data Solutions** | Junior Database Developer | Boca Raton, FL | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b32e3ed241a73c892d4dc2f) |
 | **Visa** | Data Engineer | Foster City, CA | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2185d33313803f2057e1eb) |
 | **Jump Trading** | Campus Data Engineer (Intern) | Chicago, IL | Internship | 2026-12-28 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6a4ec9ca0ea38951a6ff47ce) |

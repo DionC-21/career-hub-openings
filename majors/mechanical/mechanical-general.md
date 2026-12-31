@@ -6,6 +6,12 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Mechanical Engineer, Serviceability | Hayward, CA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b35ad6a54de026ba79fcc21) |
+| **Pierce Manufacturing** | Engineer Intern - Mechanical (Summer 2027) | Orlando, FL | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b3574acdc2f7ffbf87d58e7) |
+| **PAE** | Mechanical Engineer Internship Summer 2027 - Denver, CO | Denver, CO | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6aab7160c85610f4a4844b3c) |
+| **Berkshire Grey** | Spring 2027 Mechanical Engineering Co-op | Bedford, MA | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35894c4c09c305ccd9396c) |
+| **Structavia Consulting Engineers** | Mechanical Engineering Intern | Louisville, KY | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b357dcd4c09c305ccd935b5) |
+| **Applied Technical Services, LLC** | Summer Internship -Mechanical Dimensional Intern (58891) | Fort Wayne, IN | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b3588884aff1da020ca5b22) |
 | **Trove Brands** | Mechanical Engineering Intern | Lehi, UT | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b21d7cb3313803f20581939) |
 | **OTTO Engineering, Inc.** | Mechanical Engineer Intern - Communications - Summer 2027 | Carpentersville, IL | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6ae4ad9aeab1f9673097b9fb) |
 | **Miltec UV** | Mechanical Engineering Internship | Stevensville, MD | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b356df7d57a28677af88139) |
@@ -1500,9 +1506,3 @@
 | **Westinghouse Electric Company** | Summer Intern - LEU+ Mechanical Engineering | Hopkins, SC | Internship | 2026-11-22 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b02c9b7d7d09d301fa86b9f) |
 | ↳ | Mechanical Engineer | Cranberry Township, PA | Entry-level job | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6af8231a4ddfc50167b95eaa) |
 | ↳ | Mechanical Engineer Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Entry-level job | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6af8231a4ddfc50167b95eaa) |
-| **Fike Corporation** | Mechanical Engineering Co-op | Blue Springs, MO | Internship | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b047155c8533c23e3c35e47) |
-| **AMETEK** | Mechanical Engineering Co-Op | Suwanee, Georgia | Internship | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b047105a72582cade08d904) |
-| ↳ | Mechanical Engineering Co-Op Job Details / Ametek, Inc. | Suwanee, Georgia | Internship | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b047105a72582cade08d904) |
-| **Icarus** | Mechanical Engineer | Los Angeles, CA | Entry-level job | 2026-11-21 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6af2b3a9f1ee406a27fdec7c) |
-| **Neros Technologies** | Mechanical Engineer Intern - Summer 2027 | Torrance, CA | Internship | 2026-11-21 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b021f31bf981a0458227bae) |
-| **Enclave** | Mechanical Engineer | Soddy-Daisy, TN | Entry-level job | 2026-11-21 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b021966a950ebd73b60be33) |

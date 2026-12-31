@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,195 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,194 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
 | **Haag, a Salas O'Brien Company** | Electrical Power and Transmission Engineer Co-op / Intern – (Hybrid) | Dublin, OH | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6afb7795c2bd7db01b881db4) |
 | **Central Iowa Power Cooperative** | Power Engineering Intern - Summer 2027 | Cedar Rapids, IA | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6b3538ac23c9935090aeb9e4) |
@@ -16,7 +17,6 @@
 | **Iberdrola** | Engineers - Transmission Planning | Kirkwood, NY | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6afcc57ce0cdcfc91142f95e) |
 | **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Dallas, TX | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b34d55615592f2f616f70f6) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
-| **ENGIE** | Utility Performance Engineer Intern | Iowa City, IA | Internship | 2026-12-29 7:00 PM | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
 | **Sargent & Lundy** | Transmission Line Engineer 1 (Entry-Level) - Grid | Warrenville, IL | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b3404448c97ce6de2977c25) |
 | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b173eedb9f85466568f4e00) |
 | **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Elkridge, MD | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e2b029124bfbce9bb780) |
@@ -357,7 +357,6 @@
 | **NV5** | Electric Distribution Designer | San Diego, CA | Entry-level job | 2026-12-08 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b183dc09ba6f7c1231d309d) |
 | **MacLean Power Systems** | Manufacturing Engineer Intern- Royal Switchgear | Bessemer, AL | Internship | 2026-12-08 ~1:22 PM | [Apply](https://jobright.ai/jobs/info/6ac407ca372c01f6cd733800) |
 | **Kiewit** | Electrical Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-08 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6b17ce07a9b2dca430aedbd1) |
-| **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b1aa9f41cfd1407e7fdd656) |
 | **Eversource Energy** | Associate Engineer, Transmission System Planning (MA, CT, NH) | Hartford, CT | Entry-level job | 2026-12-08 | [Apply](https://jobright.ai/jobs/info/6b18873ccba916cb1a638326) |
 | **The Davey Tree Expert Company** | UAM Utility Designer 1 / Make Ready Engineering, Villa Rica, GA | Villa Rica, GA | Entry-level job | 2026-12-07 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b175284752291562189d58d) |

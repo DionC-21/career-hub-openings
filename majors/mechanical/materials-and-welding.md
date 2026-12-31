@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-389 postings from the last 90 days, newest first. Updated 2026-12-30.
+390 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, AZ | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a04323c9935090aedcae) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |

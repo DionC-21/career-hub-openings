@@ -2,12 +2,12 @@
 
 [All majors](../../README.md)
 
-1,925 open postings in 12 career types. Updated 2026-12-30.
+1,926 open postings in 12 career types. Updated 2026-12-30.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Process engineering](process-engineering.md) | 996 | 102 | [551](../../archive/chemical/process-engineering.md) |
-| [Water and environmental](water-and-environmental.md) | 369 | 42 | [275](../../archive/chemical/water-and-environmental.md) |
+| [Process engineering](process-engineering.md) | 997 | 103 | [551](../../archive/chemical/process-engineering.md) |
+| [Water and environmental](water-and-environmental.md) | 369 | 43 | [275](../../archive/chemical/water-and-environmental.md) |
 | [Chemical (general)](chemical-general.md) | 217 | 20 | [158](../../archive/chemical/chemical-general.md) |
 | [Pharma / bioprocess](pharma-bioprocess.md) | 98 | 11 | [38](../../archive/chemical/pharma-bioprocess.md) |
 | [Semiconductor process](semiconductor-process.md) | 80 | 8 | [40](../../archive/chemical/semiconductor-process.md) |

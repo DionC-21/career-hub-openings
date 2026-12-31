@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-559 postings from the last 90 days, newest first. Updated 2026-12-30.
+560 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Environment for the Americas** | Historically Black Colleges and Universities Internship Program / Natural Resource Assistant / Valley Forge National Historical Park | Phoenixville, Pennsylvania | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b35860edc2f7ffbf87d5ea8) |
 | **Terracon** | 2027 Summer Intern for Natural Resources-Environmental Department | Raleigh, NC | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b3526d823c9935090aeb215) |
 | **WSP in the U.S.** | Environmental Planning Intern - Summer 2027 | Honolulu, HI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b18554fcba916cb1a63638d) |
 | **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |

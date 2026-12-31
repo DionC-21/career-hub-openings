@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,377 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,378 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Varda Space Industries** | Construction Management Internship – Spring 2027 | El Segundo, CA | Internship | 2026-10-22 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6ada5a0d3a69033df225813d) |
 | **Guarantee Electrical Company** | Electrical Construction Intern | Denver, CO | Internship | 2026-10-22 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6ada47c003d2da752891394f) |
 | **MG2 Design** | Construction Inspection Intern | Brunswick, ME | Internship | 2026-10-22 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6ada1d7603d2da7528911d0d) |
 | **Ankura** | University Intern, Construction, Disputes & Advisory | New York, NY | Internship | 2026-10-22 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6aa1beeb0ffb3d4fea6b6d24) |

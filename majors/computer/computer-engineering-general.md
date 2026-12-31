@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-69 postings from the last 90 days, newest first. Updated 2026-12-30.
+70 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
+| **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-30 ~9:30 PM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
 | **TSC** | Computer Engineer Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
 | ↳ | Computer Engineering Spring Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34673929124bfbce9bdfe5) |
+| **MGM Resorts International** | Computer Engineer - The Cosmopolitan of Las Vegas | Las Vegas, NV | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35b3e054de026ba79fccfb) |
 | **Amentum** | Component Lab Computer Engineer | Crane, IN | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32778e76ff64cd1eb4c894) |
 | **Yazaki North America** | Intern, Electrical or Computer Engineer, Ford Business Unit | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182b3b4fc075c775caf2) |
 | ↳ | Intern, Electrical or Computer Engineer, Test System Development | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e182ac5b0bc48262413c9) |

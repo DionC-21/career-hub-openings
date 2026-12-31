@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-201 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+200 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -162,7 +162,6 @@ The title of these roles does not name the field, so read the posting before you
 | **FSH Technologies** | Engineer New Grad | Philadelphia, PA; NYC | Entry-level job | 2026-08-10 6:31 PM | [Apply](https://jobs.ashbyhq.com/FSH/71b6506a-10c2-4498-9cff-1009e0582bda/application?embed=true) |
 | **Flexcompute** | Scientific Computing New Grad - Rising Stars | Watertown, MA | Entry-level job | 2026-08-07 9:17 PM | [Apply](https://apply.workable.com/flexcompute/j/75BA5AB5DC/apply) |
 | **TikTok** | Search Safety Operations Intern - Platform Responsibility - Search | San Jose, CA | Internship | 2026-08-07 6:19 PM | [Apply](https://lifeattiktok.com/search/7670420117406452021) |
-| **Luminance** | R&D Engineer | Cambridge, UK | Entry-level job | 2026-08-07 2:17 AM | [Apply](https://apply.workable.com/luminance-1/j/A1D847B654/apply) |
 | **The Voleon Group** | Research Intern | Berkeley, CA; NYC | Research | 2026-08-07 | [Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9/application?embed=true) |
 | **Solace Health** | Associate Product Engineer | Redwood City, CA | Entry-level job | 2026-08-06 6:17 PM | [Apply](https://jobs.ashbyhq.com/solace/db008474-d93e-41a7-939e-8d5825eb0d0f/application?embed=true) |
 | **ByteDance** | Research Intern - SDN Traffic Intelligence & Control | San Jose, CA | Research | 2026-08-05 9:14 PM | [Apply](https://jobs.bytedance.com/en/position/7668118098724079877/detail) |

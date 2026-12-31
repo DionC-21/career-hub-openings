@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,222 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,224 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kinetic Vision** | Web and Cloud Co-op | Cincinnati, OH | Internship | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) |
+| **MITRE** | Associate Cloud Developer | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117424) |
 | **Bland** | Internal Platform Engineer | San Francisco, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3576f84aff1da020ca54e5) |
 | **Netrolynx AI** | DevOps Engineer intern | United States | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b356674dc2f7ffbf87d53e5) |
 | **Quecon, Inc.** | System Administrator/Infrastructure Engineer | Egg Harbor Township, NJ | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b356ad0dc2f7ffbf87d55bb) |

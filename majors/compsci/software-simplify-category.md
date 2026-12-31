@@ -2,12 +2,24 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-793 postings from the last 90 days, newest first. Updated 2026-12-30.
+806 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WK Kellogg Co** | Temporary Student Support - Retail Strategy | Battle Creek, MI | Entry-level job | 2026-12-30 7:16 PM | [Apply](https://jobs.wkkellogg.com/us/en/job/18406) |
+| **Sungrow** | Service Innovation & Development Intern | Houston, TX | Internship | 2026-12-30 6:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
+| **Idaho National Laboratory** | NRIC SI Solutions Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
+| ↳ | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | Internship | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) |
+| ↳ | Gamma/Neutron Imaging Intern | Idaho Falls, ID | Internship | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
+| **Sweetwater** | Data Products Intern | Fort Wayne, IN | Internship | 2026-12-30 6:32 PM | [Apply](https://careers.sweetwater.com/us/en/job/P-101809) |
+| **MITRE** | Autonomous Systems Intern | McLean, VA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117720) |
+| ↳ | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
+| ↳ | Intermediate Complex Systems Modeler | McLean, VA; Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117762) |
+| ↳ | Associate Complex Systems Modeler | McLean, VA; Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117506) |
+| ↳ | Associate Systems Engineer | McLean, VA; Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118084) |
+| **Dalio Family Office** | Knowledge Engineer Intern | Westport, CT | Internship | 2026-12-30 4:53 PM | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) |
 | **Rocket Lab Corporation** | Information Systems Intern | Albuquerque, NM | Internship | 2026-12-30 1:55 PM | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
 | **DC Water** | Engineering and Technical Services Planning Intern - Multiple Teams | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) |
 | ↳ | Summer Intern - LFDC Inventory Data | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
@@ -314,6 +326,7 @@ The title of these roles does not name the field, so read the posting before you
 | **City Utilities of Springfield** | GIS Specialist 1 | Springfield, MO | Entry-level job | 2026-12-11 | [Apply](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/GIS-Specialist-I_R26_476) |
 | **Barry-Wehmiller** | Market Data and Product Value Intern | Green Bay, WI | Internship | 2026-12-11 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | **Barr** | GIS Intern - GIS | Minneapolis, MN | Internship | 2026-12-11 | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |
+| **Activision-Blizzard** | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | Internship | 2026-12-11 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 | **ASML** | EUV End to End Industrialization Intern | Hillsboro, OR | Internship | 2026-12-11 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
 | **BioMarin** | Data Management Science Intern | Remote in USA | Internship | 2026-12-10 9:52 PM | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Internship | 2026-12-10 5:06 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |

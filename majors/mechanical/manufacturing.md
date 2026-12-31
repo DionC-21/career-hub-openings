@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Mechanical Engineer, Precision Machining (Starlink) | Woodinville, WA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aebc670f40efa43f4a1a89a) |
+| **Tesla** | Systems Engineer - Energy Service Tooling | Hayward, CA | Entry-level job | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/293904) |
 | **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Schreiber Foods** | Manufacturing Engineering Intern (Summer 2027) | West Bend, WI | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b3531c054de026ba79fa4f1) |
 | **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
@@ -891,7 +893,6 @@
 | **SpaceX** | Manufacturing Engineer (Starship Components Operations) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af63bcf323c531f31e31260) |
 | ↳ | Manufacturing Engineer, Components Test | Redmond, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ace8ac44f3229123da3cd4a) |
 | ↳ | Manufacturing Engineer (Raptor Valves Machining) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a729176e2b7476e7b213ea0) |
-| ↳ | Mechanical Engineer, Precision Machining (Starlink) | Woodinville, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aebc670f40efa43f4a1a89a) |
 | **Siemens Digital Industries Software** | Strategic Student Program: Cross-Domain Manufacturing Systems Engineering Intern (T&I, Spring 2027) | Detroit, MI | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b103e20311724ec505f6d1e) |
 | ↳ | Strategic Student Program: Cross-Domain Manufacturing Systems Engineering Intern (T&I, Spring 2027) | Wilsonville, OR | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b103dc99889c8801051760d) |
 | **General Dynamics** | Manufacturing Engineering Intern | Scottsdale, AZ | Internship | 2026-12-02 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b103c122359c0f0a54e8f4b) |
@@ -1505,4 +1506,3 @@
 | **Northrop Grumman** | Associate/Tooling Engineer Level 1/2 | Layton, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aecf4943967d67f635a14b3) |
 | ↳ | Manufacturing Engineer 1/2 | Rocket Center, WV | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea111e4f991d64376ca453) |
 | ↳ | 2026 Quality Manufacturing Engineer (Level 1 or 2) - Promontory UT | Promontory, UT | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aea4aa91ba298c777771892) |
-| **Niagara Bottling** | Manufacturing Intern - California | Ontario, CA | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aebac53765815f7d7462b24) |

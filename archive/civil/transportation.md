@@ -726,9 +726,9 @@
 | **BGE, Inc.** | ROUND ROCK - Transportation, Internship | Round Rock, TX | Internship | 2026-07-04 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a13f314619335383fb3ecf4) |
 | **HDR** | Highway Intern | United States-California-Riverside | Internship | 2026-07-04 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a0f05e372b52f7225f3a7d1) |
 | ↳ | Roadway EIT/Coordinator | Denver, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f1b8ea8feca91f14921fcc) |
-| **DKS Associates** | Traffic Design Engineering EIT | Seattle, WA | Entry-level job | 2026-07-03 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a39d79d214ae004c7a20c10) |
 | **RS&H** | Airfield Engineering Associate I | Philadelphia, PA, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a19c887c2a87d6cd3dfb7d0) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil Transportation) - NYS HELPS - (Region 8) | Holmes, NY | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d549cfcfdc6132f94610af) |
+| **DKS Associates** | Traffic Design Engineering EIT | Seattle, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a39d79d214ae004c7a20c10) |
 | **Bowman Consulting** | Traffic/Transportation Intern -Burlington, NJ | Burlington, NJ | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f800b9f654b3359ce6552) |
 | ↳ | Traffic/Transportation Intern -Fort Washington, PA | Fort Washington, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a62259111f771d1a0c38c) |
 | ↳ | Traffic/Transportation Intern -Pittsburgh, PA | Pittsburgh, PA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a1a63536b135014dbc89fc7) |

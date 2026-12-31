@@ -643,7 +643,7 @@
 | **STERIS** | Controls Engineer | St Louis, MO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f685c80bf0430c763374d) |
 | **HDR** | Control Systems EIT/Designer | Butte, MT | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f405391f90bd6ae23d341a) |
 | **Amazon** | Automation Engineer Apprentice | Arlington, WA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d7b45ff4ea471a51fdff36) |
-| **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
+| **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
 | **SharkNinja** | Fall 2026: Control Systems & Algorithm Engineering Co-op (July/August to December) | Needham, MA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a32fd8029c90c607e4d96a9) |
 | **Samsung Semiconductor** | Automation Engineer - AMHS | Taylor, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b3b499bf7365df089d00c) |
 | ↳ | Automation Engineer - AMHS | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47d5dac2d11a6a466731b1) |

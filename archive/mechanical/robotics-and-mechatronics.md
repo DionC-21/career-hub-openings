@@ -338,7 +338,7 @@
 | ↳ | Robotics Systems Engineer I, Amazon Robotics Deployment Engineering | Nashville, TN | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a0fa7a89f654b3359ce76d1) |
 | **Odys Aviation** | Robotics & Embedded Systems Intern | Long Beach, CA | Internship | 2026-07-04 10:08 AM | [Apply](https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f/application?embed=true) |
 | **Amazon** | Amazon Robotics - 2026 Supply Chain Intern/Co-op, Robotics Supply Chain | Westborough, MA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a77f6d3ec8317fe143d2d) |
-| **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
+| **Symbotic** | New Grad- Robotics Controls Engineer | Austin, TX | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0e3fb3beb4d73cb6230b3d) |
 | **Kraft Heinz** | Associate Engineer, R&D - Mechatronics | Glenview, IL, US | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2b33711de59e0682a888a2) |
 | **FieldAI** | Embedded Systems Engineer, Robotics Hardware | Irvine, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/689ac3b183d13d1f5b69c166) |
 | **Amazon** | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | Seattle, WA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2905fe883c0d3be6545636) |

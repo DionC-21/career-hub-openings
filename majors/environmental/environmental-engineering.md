@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GZA GeoEnvironmental, Inc.** | Early Career Environmental Engineer/Scientist | Springfield, MA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b22ea7793b485be54342cd3) |
 | **New York State Parks, Recreation & Historic Preservation** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b3549df4aff1da020ca44e4) |
 | **Ascot Group** | Environmental Underwriting Intern | Houston, TX | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35452c4c09c305ccd92075) |
 | **New York State Office of Mental Health** | Environmental Intern (SUNY Climate Corp/Park & Recreation Aide 4/6) | Staatsburg, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35239854de026ba79fa11a) |
@@ -195,7 +196,6 @@
 | ↳ | Environmental Internship (Level 1) | Brooklyn Heights, Ohio | Internship | 2026-12-16 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6ad0ffce18608b6f36f80700) |
 | **Barnes Aerospace** | Health Safety Environmental Intern - Co-Op | Ogden, UT | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b22f4671088b4cc18e45b73) |
 | **Barnes** | Health Safety Environmental Intern - Co-Op | Ogden, UT | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6b22f1971088b4cc18e45a55) |
-| **GZA GeoEnvironmental, Inc.** | Early Career Environmental Engineer/Scientist | Springfield, MA | Entry-level job | 2026-12-16 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ea7793b485be54342cd3) |
 | **City of Ames, Iowa** | Environmental Engineer I or II | Ames, IA | Entry-level job | 2026-12-16 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ee1b665b591caac3e5fc) |
 | **Architecture49 Inc.** | Early Career Environmental Engineering | Minneapolis, MN | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6ae906eb777c336eb6d68e9c) |
 | **SCS Engineers** | Civil or Environmental Engineering Intern | Omaha, NE | Internship | 2026-12-16 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b22cc01665b591caac3c75e) |

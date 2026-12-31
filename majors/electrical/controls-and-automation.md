@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,198 postings from the last 90 days, newest first. Updated 2026-12-30.
+1,200 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Jacobs** | Junior Instrument & Controls Engineer-Semiconductor | Portland, OR | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) |
+| **Idaho National Laboratory** | Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power | Idaho Falls, ID | Research | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551) |
 | **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
 | **Albireo Energy** | Field Automation Engineer - DATA CENTERS TURKEY, TX | Lubbock, TX | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3570b04c09c305ccd9310a) |
 | **Hatch** | Controls & Automation Engineering Intern | Pittsburgh, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b20c8dda3e8a71b2c7e19cc) |

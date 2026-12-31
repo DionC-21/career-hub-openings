@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-582 postings from the last 90 days, newest first. Updated 2026-12-30.
+583 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Affiliated Engineers, Inc.** | Piping/Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af4257355dfd18e245c34b3) |
+| ↳ | Piping/Plumbing Engineer I | San Diego, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6ae0291e5dc7953215a459aa) |
+| ↳ | Piping/Plumbing Engineer I | Boston, MA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3592f854de026ba79fc7c6) |
 | **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **WSP in the U.S.** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f7354de026ba79fbd05) |
 | **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f6dd57a28677af8819d) |
@@ -243,8 +246,6 @@
 | **Northrop Grumman** | 2026 Associate Thermal Test Engineer/ Thermal Test Engineer | Redondo Beach, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b119f202334ce8f253bf7b2) |
 | **AECOM Tishman** | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b0e1744f91499900ee5c279) |
 | **Tesla** | Internship, Thermal Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f733830338aab090ab386) |
-| **Affiliated Engineers, Inc.** | Piping/Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-01 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6af4257355dfd18e245c34b3) |
-| ↳ | Piping/Plumbing Engineer I | San Diego, CA | Entry-level job | 2026-12-01 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6ae0291e5dc7953215a459aa) |
 | **WGI** | Intern - MEP Summer 2027 | Austin, TX | Internship | 2026-12-01 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b0f29f4e67c242f7793ed95) |
 | **AECOM** | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY | Entry-level job | 2026-11-30 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7f14ecd54c2a7ecb518) |
 | **Rondo Energy** | Thermal CFD & FEA Simulation Intern | Alameda, CA | Internship | 2026-11-30 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b0dc8d52899ca384738a220) |

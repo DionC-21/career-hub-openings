@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-639 postings from the last 90 days, newest first. Updated 2026-12-30.
+642 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tesla** | Systems Engineer - Energy Service Tooling | Hayward, CA | Entry-level job | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/293904) |
+| **Idaho National Laboratory** | Radiation-Hardened Electronics Simulation Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528) |
+| ↳ | Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power | Idaho Falls, ID | Research | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551) |
+| **MITRE** | Associate FIB-SEM Engineer | Albuquerque, NM | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117799) |
 | **Teradyne** | Design and Verification Engineer Co-op | North Reading, MA | Internship | 2026-12-30 3:09 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800/?ats=successfactors) |
 | **SIG SAUER** | Electrical Engineering Intern | Exeter, NH | Internship | 2026-12-30 2:45 PM | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1) |
 | **Hyve Solutions** | System Engineer | Fremont, CA | Entry-level job | 2026-12-30 | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408) |
@@ -116,7 +120,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Component Engineer Associate | Orlando, FL | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477701621) |
 | ↳ | System Integration and Test Associate Engineer | Orlando, FL | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477828957) |
 | ↳ | Software Engineer Intern | Archbald, PA | Internship | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
-| ↳ | Systems Integration and Test Engineer | Grand Prairie, TX | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476323616) |
 | ↳ | Electrical Engineer Level 2 | Orlando, FL | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478263162) |
 | ↳ | Systems Integration/Test Engineer | Camden, AR | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478385026) |
 | ↳ | Software Engineer Intern - Space | Huntsville, AL | Internship | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |

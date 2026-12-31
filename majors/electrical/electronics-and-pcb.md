@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-763 postings from the last 90 days, newest first. Updated 2026-12-30.
+762 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -518,7 +518,6 @@
 | **Honeywell** | Electronics Engineer Intern | Poole, UK | Internship | 2026-11-05 10:41 AM | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159036) |
 | **Geosyntec Consultants** | PCB Design Engineer | Albuquerque, NM | Entry-level job | 2026-11-05 2:20 AM | [Apply](https://careers.geosyntec.com/jobs/4712?icims=1&lang=en-us) |
 | **Ultra Intelligence and Communications** | Graduate Hardware Engineer | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-Hardware-Engineer_REQ-12491-1) |
-| **Ultra** | Graduate Hardware Engineer | Maidenhead, UK | Entry-level job | 2026-11-05 | [Apply](https://ultra.wd3.myworkdayjobs.com/ultra-careers/job/Maidenhead-GBR/Graduate-Hardware-Engineer_REQ-12491-2) |
 | **Northrop Grumman** | 2027 Associate H/W Electronics Engineer – Sykesville MD | Sykesville, MD | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aeabd6d1ba298c777774abb) |
 | **KUKA** | Controls Hardware Intern | Clinton Township, MI | Internship | 2026-11-04 ~5:48 PM | [Apply](https://jobright.ai/jobs/info/6aeb988f765815f7d7461f6a) |
 | **Syncere** | Robotics Hardware Engineer Internship | Palo Alto, CA | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb88d1f40efa43f4a1861d) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-309 postings from the last 90 days, newest first. Updated 2026-12-30.
+310 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **Gellert Global Group** | Sustainability Intern | Madison, NJ | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e6bacf95b79b8de63f7d) |
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
+| **Antea Group USA** | Sustainability Project Professional | Denver, CO | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35901a4c09c305ccd93ae5) |
 | **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
 | ↳ | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b13650cde6c72603b512142) |
 | **General Atomics Aeronautical Systems** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2021038c0267a494462ae3) |

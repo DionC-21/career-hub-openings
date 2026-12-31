@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-791 postings from the last 90 days, newest first. Updated 2026-12-30.
+797 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA | Internship | 2026-12-30 ~9:30 PM | [Apply](https://jobright.ai/jobs/info/6b35abbf23c9935090aede7d) |
+| **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA; Fremont, CA | Internship | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/292731) |
+| **Idaho National Laboratory** | Embedded Software Engineer Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
+| **Kinetic Vision** | Hardware Embedded Co-op | Cincinnati, OH | Internship | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1) |
+| ↳ | Firmware Embedded Co-op | Cincinnati, OH | Internship | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305) |
+| **MITRE** | Associate Embedded Software Engineer | Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117606) |
 | **OTTO Engineering, Inc.** | Embedded Software Intern - Communications - Summer 2027 | Carpentersville, IL | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6ae4ad91d7424a2a828e77cb) |
 | **Skydio** | Embedded Software Engineer Intern - Fall 2027 | San Mateo, CA | Internship | 2026-12-30 ~4:07 PM | [Apply](https://jobright.ai/jobs/info/6b35589cd57a28677af87a3a) |
 | **Sandisk** | Engineering Intern – AI, Firmware & Automation | Irvine, CA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b1adb968a4d453428afd99d) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wells Enterprises** | Internship - Plant Engineering - Summer 2027 | Le Mars, IA | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6af5e5b4323c531f31e2dbfa) |
 | **SAPA Transmission, Inc.** | Manufacturing Engineering Intern | Shelby Township, MI | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b060bb3dbad4c4bd2503beb) |
 | **Henkel** | Smart Factory Intern - Summer / Fall 2027 | Rocky Hill, CT | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b060b350e7eacd1ea645802) |
 | **Medtronic** | Manufacturing Engineer I, Assembly Operations | Danvers, MA | Entry-level job | 2026-11-24 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afb50eb7d1820d918c28e3a) |
@@ -3005,4 +3006,3 @@
 | **The Clorox Company** | Plant Intern | Burnside, KY | Internship | 2026-08-10 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a53ec468576ec69c01516c8) |
 | **Delta Faucet Company** | Production Intern | Greensburg, IN | Internship | 2026-08-10 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6a71daa645b6af1c30dbadb6) |
 | **Vast** | Manufacturing Engineer, Structures | Long Beach, CA | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/697ab52c9d60e431a16c5907) |
-| **TD SYNNEX Multi-Country Area (English)** | Process Engineer Tech (Swing Shift) | Fremont, CA | Entry-level job | 2026-08-10 | [Apply](https://jobright.ai/jobs/info/6a7b622abc05d77f2bdde914) |

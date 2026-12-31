@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
+| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |
+| **Windsor Engineers** | Process Mechanical Designer | Portland, OR | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35912a4c09c305ccd93b35) |
+| **AECOM** | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b189dfb9ba6f7c1231d6d97) |
+| **Phenom People** | Product Development Engineer 1 - AI-Native | Horsham, PA | Entry-level job | 2026-12-30 6:30 PM | [Apply](https://careers.phenom.com/global/en/job/P-104781) |
 | **State of South Dakota** | Intern - DOT Bridge Design Engineering (Summer) | Pierre, SD | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3578454aff1da020ca5544) |
 | **Axiom Custom Products** | Seeking SolidWorks Drafters and Engineers | Portland, OR | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b356a3854de026ba79fbab3) |
 | **Glass House Brands Inc.** | Drafter | Camarillo, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b355304d57a28677af87772) |
@@ -278,8 +283,6 @@
 | ↳ | Product Engineer Intern - Specials | East Greenville, PA | Internship | 2026-12-18 ~8:11 PM | [Apply](https://jobright.ai/jobs/info/6b258b3b095adb9185285eaa) |
 | **Repower Electric Corp** | Mechanical Design Engineer | Gilbert, AZ | Entry-level job | 2026-12-18 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b259a56b389ac6326ac229f) |
 | **Amcor** | Product Development Engineering Intern | Evansville, IN | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6b25715b095adb9185284fbb) |
-| **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
-| ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd925c5b0bc482623f25f) |
 | **Kiewit** | Mechanical Design Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6af8223d4ddfc50167b95ce7) |
 | **Astranis Space Technologies** | Harness Design Engineer Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6ab596ead85922de20ce2782) |
 | **GEA Group** | Mechanical Designer | Oakdale, MN | Entry-level job | 2026-12-18 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b25653e095adb91852848f0) |
@@ -549,7 +552,6 @@
 | **Amphenol RF** | Design Engineer | Danbury, CT | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6a7e0c20ad9ff00c26ba98c3) |
 | **Adobe** | Design Engineer Intern | SF; San Jose, CA | Internship | 2026-12-10 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | ↳ | 2027 Intern - Design Engineer | San Jose, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b7c391922760aba772367) |
-| **AECOM** | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b188ca2a54f2b9c74e6884d) |
 | **MatX** | Technical Product Engineer | Mountain View, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a13cd6b16408675914774) |
 | **Pauley Construction, LLC** | Drafter/Designer | Colorado Springs, CO | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08b5e7b99e06befc3541) |
 | **Getinge** | Product Development Engineer | Boston, MA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a04c9ac3085e28e0ee736) |
@@ -1504,5 +1506,3 @@
 | **Leidos** | Electrical Hardware Design Engineering Intern | Huntsville, AL | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad62d80950ef68d51836da6) |
 | **Irwin** | Design Engineer Intern (Summer 2027) | Grand Rapids, MI | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad630ad67bec1d0d9c6bf3d) |
 | **Vestacy** | Jr. Packaging Engineer | New York City metropolitan area | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad633f53dc655658d8e332e) |
-| **AjaxTocco Magnethermic** | Mechanical Designer | Warren, OH | Entry-level job | 2026-10-19 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ad627a5e4b94611ab83b6db) |
-| **Lockheed Martin** | Mechanical Design Engineer Asc -Level 1 | Grand Prairie, TX | Entry-level job | 2026-10-19 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6acff3e8c9f40bec907ff10d) |

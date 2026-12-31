@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-948 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+945 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -949,8 +949,5 @@
 | **SynergisticIT** | Junior Java developer/DevOps Developer - Remote | Raleigh, NC | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49c5d34f64ba41dcb5aa67) |
 | **Toyota Material Handling** | Production Engineer | Columbus, IN | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2f7491afabbe533fb875ce) |
 | **THOR Solutions, LLC** | NMCI/NET System Administrator, Junior | Middletown, RI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a281fbb883c0d3be653fa02) |
-| **Neuralink** | IT Systems Administrator Intern | Fremont, California | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a07b5be939a5f01db952f58) |
-| ↳ | IT Systems Administrator Intern | South San Francisco, California | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a12cd93619335383fb3b5cf) |
 | **Mission Technologies, a division of HII** | Systems Administrator 1 Job Details / HII's Mission Technologies division | Virginia Beach, VA, Virginia | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a28c19f40ac8e32932a36ff) |
-| **Get Hire Technologies Inc.** | Entry-Level DevOps Engineer | Jersey City, NJ | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a48291a5d7b097d2df39724) |
 | **ByteDance** | Network Engineer Graduate (Physical Network Infra) - 2026 Start (BS/ MS) | San Jose, California of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47ae004f64ba41dcb573c0) |

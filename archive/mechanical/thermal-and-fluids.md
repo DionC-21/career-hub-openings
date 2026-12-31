@@ -366,7 +366,7 @@
 | **True Anomaly** | Propulsion and Fluids Production Engineer | Long Beach, CA | Entry-level job | 2026-07-04 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a35843cf6b55d12c792020a) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Van Horn, TX | Entry-level job | 2026-07-04 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/69bbd2485b89c002acf091ab) |
 | **SpaceX** | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
-| **Mitsubishi Electric Trane US** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-07-03 ~11:54 PM | [Apply](https://jobright.ai/jobs/info/6a4299f5a5e15b10683797cd) |
+| **Mitsubishi Electric Trane US** | HVAC Mechanical Engineer - REQ # 1500 | Southborough, MA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4299f5a5e15b10683797cd) |
 | **MAHLE** | Production Assembly Internship (HVAC Area) | Murfreesboro, TN, US, 37127 | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47e668971cd25b06f92e32) |
 | **Carrier** | Thermal Optimization Engineering Intern – Fall | CAG10: ALC HQ, 1025 Cobb Place Boulevard, Kennesaw, GA, 30145 USA of America | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a488d3d3dbab558e29acf1d) |
 | **Blue Origin** | Fluid Systems & Propulsion Engineer I – Early Career (2026 Starts) | Huntsville, AL | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69baedf53b74eb1e2c892a48) |

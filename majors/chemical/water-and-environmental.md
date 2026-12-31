@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GZA GeoEnvironmental, Inc.** | Early Career Environmental Engineer/Scientist | Springfield, MA | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b22ea7793b485be54342cd3) |
 | **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3) |
 | **Stantec** | Environmental Engineer In Training (EIT) | Fort Collins, CO | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b3457e37705faf5cbe8e0d9) |
@@ -72,7 +73,6 @@
 | **AECOM** | Entry-Level Environmental Engineer | Milwaukee, WI | Entry-level job | 2026-12-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6afe0416758942b6422b6853) |
 | **LaBella Associates** | Junior Environmental Engineer | Rochester, NY | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae9fe58913589212b1f1cab) |
 | **GHD** | Environmental Engineering Intern | Plainville, CT | Internship | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6a9595833843db0159905e4d) |
-| **GZA GeoEnvironmental, Inc.** | Early Career Environmental Engineer/Scientist | Springfield, MA | Entry-level job | 2026-12-16 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ea7793b485be54342cd3) |
 | **City of Ames, Iowa** | Environmental Engineer I or II | Ames, IA | Entry-level job | 2026-12-16 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b22ee1b665b591caac3e5fc) |
 | **Architecture49 Inc.** | Early Career Environmental Engineering | Minneapolis, MN | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6ae906eb777c336eb6d68e9c) |
 | **SCS Engineers** | Civil or Environmental Engineering Intern | Omaha, NE | Internship | 2026-12-16 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b22cc01665b591caac3c75e) |

@@ -146,5 +146,5 @@
 | ↳ | Mechanical Engineer - Manufacturing Machinery, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-07-05 ~1:53 PM | [Apply](https://jobright.ai/jobs/info/69f4d5270b36ff035474f5db) |
 | ↳ | Launch Engineer, Fluid Systems (Launch Pad) | Vandenberg Village, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3da781f90bd6ae23d225b) |
 | ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a45aa95971cd25b06f897c3) |
-| ↳ | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d54d26366bb95ba5543f0d) |
+| ↳ | Mechanical Engineer, Satellite Harnessing (Starlink) | Redmond, WA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3d3521122f340d29cef728) |
 | **Boeing** | Structural Repair Engineer (Struct & Payload Design Engr-General) | Seal Beach, CA of America | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46a49b8204a812e98c94e7) |

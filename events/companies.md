@@ -24,7 +24,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Dassault Systemes |  | [3DEXPERIENCE World 2027](https://www.3dexperienceworld.com/) | 2027-02-14 to 2027-02-17 | Nashville, TN | Paid; ask about student rates | Mechanical, Aerospace, Industrial, Biomedical | SOLIDWORKS user conference |
 | Dassault Systemes |  | [CATIA User Symposium Americas 2027](https://myevents.3ds.com/catia-user-symposium-americas-2027) | 2027-05-03 to 2027-05-06 | Detroit, MI | Paid | Mechanical, Aerospace | CAD |
 | Dassault Systemes |  | [SIMULIA Americas User Conference 2027](https://myevents.3ds.com/simulia-americas-users-conference-2027) | 2027-05-03 to 2027-05-05 | Detroit, MI | Paid | Mechanical, Aerospace | Simulation |
-| Databricks | 15 | [Data + AI Summit 2027](https://www.databricks.com/dataaisummit) | 2027-06-21 to 2027-06-24 | San Francisco, CA and online | Check the site | Computer science, Industrial | Data engineering and AI |
+| Databricks | 16 | [Data + AI Summit 2027](https://www.databricks.com/dataaisummit) | 2027-06-21 to 2027-06-24 | San Francisco, CA and online | Check the site | Computer science, Industrial | Data engineering and AI |
 | Datadog | 1 | [DASH 2027](https://dash.datadoghq.com/) | 2027-06-15 to 2027-06-16 | New York, NY | Paid | Computer science | Reliability and monitoring |
 | Dell | 21 | [Dell Technologies World 2027](https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/overview) | 2027-05-24 to 2027-05-27 | Las Vegas, NV | Paid | Computer science, Computer | Computing infrastructure |
 | Dynatrace |  | [Dynatrace Perform 2027](https://www.dynatrace.com/perform/pricing-travel/) | 2027-02-16 to 2027-02-18 | Las Vegas, NV | Paid | Computer science | Observability |
@@ -82,7 +82,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI labs |  | [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) |  |  | Free for most | Computer science, Computer | Usually announced a few weeks ahead |
 | AIAA with industry sponsors |  | [Design/Build/Fly 2027](https://www.aiaa.org/dbf) | 2027-04-15 to 2027-04-18 | Tucson, AZ | Team fee may apply | Aerospace, Mechanical, Electrical | Radio-controlled aircraft |
-| Amazon | 573 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
+| Amazon | 574 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
 | AMD | 28 | [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | 2027-03-15 to 2027-06-15 | Online | Free | Electrical, Computer, Computer science | FPGA and GPU projects; project due June 15, 2027. Apply by 2027-03-15 |
 | Apple | 88 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
 | AWS, Google Cloud, Microsoft and others |  | [Company hackathons on Devpost](https://devpost.com/hackathons) |  |  | Free | Computer science, Computer | Rolling; filter by online |
