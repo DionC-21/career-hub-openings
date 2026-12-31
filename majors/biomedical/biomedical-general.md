@@ -6,14 +6,14 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **U.S. Department of Veterans Affairs** | Biomedical Engineer | Little Rock, AR | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b367c19dc2f7ffbf87d7f38) |
+| **U.S. Department of Veterans Affairs** | Biomedical Engineer | Salisbury, North Carolina | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c98747906d2159fe4ba8e) |
+| ↳ | Biomedical Engineer | Little Rock, AR | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b367c19dc2f7ffbf87d7f38) |
 | **Sandia National Laboratories** | Intern, R&D Undergraduate Year Round - Biotechnology and Bioengineering, Onsite | Livermore, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b17a607846376c5e53cc7ca) |
 | **Children's National Hospital** | Research Biomed Operations Coordinator | Washington, DC | Research | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3272b92b2cc6cccfe78b30) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | Houston, TX | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2994bb14df4cb6e63d25ce) |
 | ↳ | Biomedical Engineer (Clinical Specialist) | Port Jefferson, NY | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aeb882e765815f7d746155a) |
 | ↳ | Biomedical Engineer (Clinical Specialist) | Camden, NJ | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2c0099c59bb841665faa76) |
 | ↳ | Biomedical Engineer (Clinical Specialist) | New Haven, CT | Entry-level job | 2026-12-28 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1c8de5c556152b409229e7) |
-| **U.S. Department of Veterans Affairs** | Biomedical Engineer | Salisbury, North Carolina | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c98747906d2159fe4ba8e) |
 | **Trimedx** | Biomedical Engineering Intern | Biddeford, ME | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0df001c5b0bc4826240176) |
 | ↳ | Biomedical Engineering Intern | Los Angeles, CA | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2cae15b9c5ea21ace0e74b) |
 | **Brainlab** | Biomedical Engineer (Clinical Specialist) | Lewiston, ID | Entry-level job | 2026-12-22 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6a8607604afae74a08342d70) |

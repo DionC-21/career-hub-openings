@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-420 postings from the last 90 days, newest first. Updated 2026-12-31.
+421 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GM Financial** | Intern- IAM QA | Arlington, TX | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1b56db49662caa721b14b7) |
 | **Michael Foods** | QA Lab Tech-Nights | Mars Hill, ME | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b362e17dc2f7ffbf87d7474) |
 | **Topstep** | Junior Software Development Engineer in Test (SDET) | United States | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309) |
 | **PCI Pharma Services** | QA Specialist I -Aseptic Core Monitor 2nd Shift | San Diego, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b355890dc2f7ffbf87d4fb7) |

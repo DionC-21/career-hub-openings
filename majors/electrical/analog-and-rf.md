@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Systems Development Engineer, US ADC DBS Non Relational | Jessup, MD | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a3c014c8bfad862bc99897b) |
+| ↳ | Systems Development Engineer, Frontier Amazon Dedicated Cloud (ADC) | Denver, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ac58e3ad9621c5b283a5e23) |
+| ↳ | Systems Development Engineer, AWS Commerce Platform-ADC | Denver, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aee180dbd2f33eea72d71df) |
+| ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ad91c2467bec1d0d9c83544) |
 | **SpaceX** | RFIC Engineer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f5c07705faf5cbe8c1ff) |
 | **RTX** | Radar Systems Engineer I | Marlborough, MA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ae1461805a39c3e2c7117aa) |
 | **Astranis Space Technologies** | RF Test Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afe4234f3e7976cc610d708) |
@@ -218,16 +222,12 @@
 | **Amazon Web Services (AWS)** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Arlington, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad939a4b0725dc268ddb218) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9384167bec1d0d9c8489c) |
 | ↳ | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Herndon, VA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ad9deff4c3adc437cec7c57) |
-| **Amazon** | Systems Development Engineer, US ADC DBS Non Relational | Jessup, MD | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6a3c014c8bfad862bc99897b) |
-| ↳ | Systems Development Engineer, Frontier Amazon Dedicated Cloud (ADC) | Denver, CO | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ac58e3ad9621c5b283a5e23) |
-| ↳ | Systems Development Engineer, AWS Commerce Platform-ADC | Denver, CO | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aee180dbd2f33eea72d71df) |
 | **Astera Labs** | Serdes Failure Analysis Engineer (NCG) | San Jose, CA | Entry-level job | 2026-12-09 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a527bcc9fbdab22fe13bc2b) |
 | **The Aerospace Corporation** | 2026 RF / Microwave Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b482c4bab701e690cd4c2) |
 | ↳ | 2027 Associate RF / Antenna Engineer | Chantilly, VA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b482d8bc4b81ca05a05b8) |
 | **Tesla** | Internship, Electromagnetic Compatibility Engineer, Electronic Devices, Vehicle Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1861857c8513ea4d33d7) |
 | **RTX** | Analog & Power Design Electrical Engineer I - Onsite | Marlborough, MA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b08d633da2cbc90ec4f12) |
 | **Draper** | Analog Hardware Design Engineer 1 | Cambridge, MA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1af40d1cfd1407e7fdf5b0) |
-| **Amazon** | ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering | Jessup, MD | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ad91c2467bec1d0d9c83544) |
 | **MACOM** | RF Power Amplifier Designer 5G | Northampton, MA | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6b1042c56aaa284d4e1ffb95) |
 | **Anthropic** | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | Entry-level job | 2026-12-08 7:01 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
 | **Keysight Technologies** | Radar Test Innovation Intern | Santa Rosa, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18540acba916cb1a6362d0) |

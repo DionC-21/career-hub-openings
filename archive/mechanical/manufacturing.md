@@ -2,10 +2,17 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,949 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,956 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Manufacturing Engineer I | Middle River, MD | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a546cdad007ee02d95fec36) |
+| **Quest Global** | Associate Modelling and Manufacturing Engineer | Phoenix, AZ | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb51c2fbe13dfb53df2920) |
+| **Celanese** | Electrical Engineering Manufacturing Intern | Bishop, TX | Internship | 2026-11-04 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aeb6deea0b134121d99a99d) |
+| **Relativity Space** | Components Manufacturing Engineer I, First Shift | Long Beach, CA | Entry-level job | 2026-11-04 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb73b8765815f7d7460776) |
+| **Flex** | Manufacturing Engineer Intern | Des Moines, IA | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6ae1fc98829a3bada15ffd57) |
+| **Celanese** | Industrial Engineering Manufacturing Intern | Moncks Corner, SC | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb6893f40efa43f4a1710f) |
+| **KYNTEC Corporation** | Manufacturing Engineer | Buffalo, NY | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb6a7582f0ac077443983f) |
 | **Chromalloy** | Associate CNC Programming & Machining Engineer | San Antonio, TX | Entry-level job | 2026-11-04 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb5dc082f0ac0774438dd6) |
 | **GE Vernova** | GE Vernova Investment Casting Manufacturing Internship – 2027 | Schenectady, NY | Internship | 2026-11-04 ~10:44 AM | [Apply](https://jobright.ai/jobs/info/6acea7c64f3229123da3d7af) |
 | **Hadrian** | Manufacturing Engineer, Capabilities | Los Angeles, CA | Entry-level job | 2026-11-04 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6aced00d4391691a335aeaaa) |
@@ -1952,6 +1959,6 @@
 | **Invio Automation** | Manufacturing Leadership Intern | New Baltimore, MI | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a3befb68bfad862bc9985c8) |
 | **KCC Companies** | Manufacturing Engineering Intern - Technology Location | Louisville, KY | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a42db876faf7560609684ff) |
 | **Impulse Space** | Manufacturing Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b45d7b097d2df3b849) |
-| **BAE Systems, Inc.** | Manufacturing Engineer | Endicott, New York | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6a2213dd7c30cc2cc516d46c) |
 | **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
 | **ReadyOne Industries** | Junior Manufacturing Engineer | ReadyOne Industries 1414 Ability Dr - El Paso, TX 79936 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a440f6a0153061b8b3df20b) |
+| **BAE Systems, Inc.** | Manufacturing Engineer | Endicott, New York | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2213dd7c30cc2cc516d46c) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-552 postings from the last 90 days, newest first. Updated 2026-12-31.
+553 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
+| ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
 | **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
 | **GHD** | Environmental Professional Intern | Baton Rouge, LA | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afcc369d86c15318a38e014) |
 | ↳ | Environmental Professional Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afdc63af170d82b3966dd1e) |
@@ -91,7 +93,6 @@
 | **St. Johns River Water Management District** | Environmental Scientist I | Lake Apopka, Florida | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2955a58adab3bec56149bd) |
 | **Whitestone Associates, Inc.** | Environmental Scientist | Miami, FL | Entry-level job | 2026-12-21 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae90e4d03f4a1104b259507) |
 | ↳ | Environmental Scientist | Wall Township, NJ | Entry-level job | 2026-12-21 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b0f2510adb1c9c7ace6a002) |
-| **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2026-12-21 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
 | **Arcadis** | Field Environmental Engineer, Geologist, or Scientist | Clifton Park, New York | Entry-level job | 2026-12-21 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6aea05a0fc85f3a39432ee20) |
 | **New York Power Authority** | Forestry Intern | Marcy, New York | Internship | 2026-12-21 ~7:19 AM | [Apply](https://jobright.ai/jobs/info/6b1b830a49662caa721b2118) |
 | **HDR** | Environmental Planning Intern | Dallas, TX | Internship | 2026-12-21 ~7:19 AM | [Apply](https://jobright.ai/jobs/info/6a9b0b56fe45b8490f6068f5) |

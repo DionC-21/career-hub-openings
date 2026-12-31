@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Barr Engineering Co.** | Geological or Environmental Engineer – Entry Level (Hybrid) | Duluth, MN | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6afdfaad758942b6422b629d) |
 | **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Arcadis** | Environmental Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ac6a75d4ac55253f5d7b605) |
 | ↳ | Environmental Engineer | Indianapolis, Indiana | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ad785e8e4b94611ab845cdf) |
@@ -283,7 +284,6 @@
 | **CDM Smith** | Environmental Engineer 1 | Raleigh, NC | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1b05b68a4d453428afef93) |
 | ↳ | Environmental Engineer 1 (2027 New Graduates!) | Truckee, CA | Entry-level job | 2026-12-10 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6ad5cbdeb0d1ea25e9f7a09c) |
 | **Packaging Corporation of America** | Environmental Engineer Co Op/Intern - All Mills | Texas | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6ad0446ffe4980b99fedbf62) |
-| **Barr Engineering Co.** | Geological or Environmental Engineer – Entry Level (Hybrid) | Duluth, MN | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6afdfaad758942b6422b629d) |
 | **Tucson Electric Power** | Student Intern, Environmental Energy Resources | Tucson, AZ | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b907da4269d0b6f88398f) |
 | **City and County of San Francisco** | Junior Engineer (Environmental) [5201] - Citywide (Eligible List ID # C00498) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1c16b93830dd54935596) |
 | **Packaging Corporation of America** | Environmental Engineer - All Mills | Texas | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3e4810010ec72f59a2b) |

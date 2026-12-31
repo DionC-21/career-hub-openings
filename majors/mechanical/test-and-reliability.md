@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Amazon** | System Development Engineer, Region Reliability Engineering | Denver, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aab2ff24be87a72913a3a3d) |
 | **Intel** | Advanced Packaging Quality and Reliability Engineer | Albuquerque, NM | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a277d63a63eb5748eca8a) |
 | **Dynareon** | Reliability Engineering Intern | Andover, MA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35be77dc2f7ffbf87d69ad) |
 | **Hydromenta Systems** | Reliability Engineering Intern | Rochester, NY | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b35401523c9935090aebcdb) |
@@ -92,7 +93,6 @@
 | **Anduril Industries** | Field Reliability Engineer - Undersea Reconnaissance & Strike | Quincy, MA | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a95e7bdf28891320e85ef04) |
 | **SpaceX** | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08e035e133e07b9c0343) |
 | **Ingredion Incorporated** | Reliability Engineering Intern | Winston-Salem, NC | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ac819ee0e573df8adc7613b) |
-| **Amazon** | System Development Engineer, Region Reliability Engineering | Denver, CO | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6aab2ff24be87a72913a3a3d) |
 | **Post Holdings** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b18807f2577beec1bc17b48) |
 | **Lockheed Martin** | Mechanical Test Engineer - Early Career | Marietta, GA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f475de7588c096cae02c) |
 | **Semtech** | Junior Reliability Engineer - Semiconductors | Bristol, UK | Entry-level job | 2026-12-08 | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Junior-Reliability-Engineer--Semiconductors_REQ3755) |

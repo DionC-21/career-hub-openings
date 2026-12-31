@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Littelfuse** | New Product Development Engineering Intern | Champaign, IL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b130f9e593d8542eff53cc7) |
+| **MacLean Power Systems** | Design Engineer | Mankato, MN | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b368a52d5e448a481eb7fc5) |
+| **Legence** | Mechanical Designer | Golden, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adfc4340a4cc7090f982edf) |
 | **Wunderlich-Malec Engineering, Inc.** | Associate Mechanical Designer | Oakdale, MN | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a552f66f2c46727285f06db) |
 | **Vicor** | Associate Design Engineer Job Details / Vicor Corporation | Andover, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6a728a64e2b7476e7b213d24) |
 | **Teradyne** | Design Engineering Co-Op Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA | Internship | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b368060d5e448a481eb7c5e) |
@@ -49,7 +52,6 @@
 | **Supermicro** | Hardware Design Engineer | San Jose, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b186e6b125a56f8b6ca337b) |
 | **Harbinger** | Associate Design Engineer, LV Devices | Garden Grove, CA | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6adfd2ac9a8c91d5c35899f2) |
 | **Moog Inc.** | Intern, Product Engineering | Buffalo, NY | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6b183e369ba6f7c1231d3123) |
-| **MacLean Power Systems** | Design Engineer | Mankato, MN | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b368a52d5e448a481eb7fc5) |
 | **KBR, Inc.** | Mechanical Design Engineer | Washington, DC | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b366aae58d1f6812415260e) |
 | **Freudenberg Medical** | Product Development Engineer I | Minnetonka, MN | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6ad21de2810010ec72f5577d) |
 | **Amazon** | Industrial Design Engineer Intern , Summer 2027 | Bellevue, WA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6ad7928ee4b94611ab846427) |
@@ -573,9 +575,7 @@
 | **PACCAR** | Summer 2027 - Mechanical Design Engineer Intern | Kirkland, WA | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6af7df634ddfc50167b9481f) |
 | **The Marvin Group** | R&D DESIGN ENGINEER I Job Details / Marvin Group | Inglewood, CA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6afcf9b0e0cdcfc911431a00) |
 | **TRM Labs** | University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco | Los Angeles, CA | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a5eee1bf29acc1a11749da8) |
-| **Legence** | Mechanical Designer | Golden, CO | Entry-level job | 2026-12-09 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6adfc4340a4cc7090f982edf) |
 | **MatX** | Technical Product Engineer | United States | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14) |
-| **Littelfuse** | New Product Development Engineering Intern | Champaign, IL | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b130f9e593d8542eff53cc7) |
 | **Keurig Dr Pepper Inc.** | Summer 2027 Intern - Coffee R&D Engineering | Burlington, MA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0aaa7bf664e5f2a2c65d) |
 | **EXP** | CAD Drafter | Washington, DC | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0d5062673928271bbbff) |
 | **Cowboy Space Corporation** | TCA Mechanical Design Engineer Level 1 | Kent, Washington | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6ab1673523005eee3545a2c2) |

@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Packaging Corporation of America** | Plant Optimization Engineer (New Oxford, PA) | New Oxford, PA | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6ae280f6829a3bada16059b6) |
+| ↳ | Plant Optimization Engineer (Wallula, WA) | Wallula, WA | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b1ae73ec4310730532529b4) |
+| **Samsung Semiconductor** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1890f9125a56f8b6ca48c7) |
+| ↳ | Photo Reticle Equipment and Operations Engineer | Taylor, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2417ced32cd76f641e5f0d) |
 | **Amazon** | Operations Engineering Field (Execution) Intern Spring and Summer 2027 (CA, CT, FL, TX) | Hesperia, CA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa0db46500b01124c77b189) |
 | **Intuitive Machines** | Satellite Mission Operations Intern – Altus | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b2412c6e1324869ae9fcd33) |
 | ↳ | Lunar Lander Mission Operations Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12727359467c9f3c09b4aa) |
@@ -21,8 +25,6 @@
 | **Nasdaq** | Systems Operations Analyst | Denver, CO | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1ac2e049662caa721ad3f3) |
 | **Perdue Farms** | Live Operations Intern | Salisbury, DE | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b0e5268fdad843b97fdc7f4) |
 | ↳ | Refinery Operations Intern | Salisbury, MD | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b354066d57a28677af8709f) |
-| **Samsung Semiconductor** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b1890f9125a56f8b6ca48c7) |
-| ↳ | Photo Reticle Equipment and Operations Engineer | Taylor, TX | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2417ced32cd76f641e5f0d) |
 | **Monteith Construction Corp.** | Construction Operations Intern | Winston-Salem, NC | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6b3400878c97ce6de2977a7b) |
 | **DC Water** | Summer Intern - Operations Asset Management | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
 | **SpaceX** | Operations Engineer (Production) | Hawthorne, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6a51c0af78e364789ca5c356) |
@@ -177,7 +179,6 @@
 | **Donaldson** | Industrial Data Systems Intern | Bloomington, MN | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b0897cff1146cbfb4933f) |
 | **PACCAR** | Summer Internship - Operations Support Engineering | Renton, WA | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6af7df52cb5a5d4a77fc8cbc) |
 | **Systems Planning & Analysis** | Space Operations Research Analyst | San Diego, CA | Research | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ac52951d9621c5b283a3923) |
-| **Packaging Corporation of America** | Plant Optimization Engineer (New Oxford, PA) | New Oxford, PA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ae280f6829a3bada16059b6) |
 | **Midcontinent Independent System Operator (MISO)** | Power System Operations Engineer I | Carmel, IN | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ac8484bab701e690c83bc) |
 | **Jane Street** | Trading Desk Operations Engineer | New York, NY | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad1fc4bab701e690c8a73) |
 | **The Aerospace Corporation** | Space Network Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a22c74d6c2f815f48ad35) |
@@ -186,8 +187,7 @@
 | **Bunge** | Operations Engineering Trainee | Avondale, Iowa | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b089aff0bb3d71a6231b758) |
 | ↳ | Operations Engineering Trainee Job Details / Bunge | Avondale, Iowa | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6aff606a97dcc4fc8dcab761) |
 | **The Aerospace Corporation** | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
-| **Packaging Corporation of America** | Plant Optimization Engineer (Wallula, WA) | Wallula, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1ae73ec4310730532529b4) |
-| ↳ | Plant Optimization Engineer (Wallula, WA) | Touchet, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a3cd0509662e9fafe11b0) |
+| **Packaging Corporation of America** | Plant Optimization Engineer (Wallula, WA) | Touchet, WA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a3cd0509662e9fafe11b0) |
 | **Becton Dickinson** | Distribution Optimization Analyst | Four Oaks, NC | Entry-level job | 2026-12-09 | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033) |
 | **onsemi** | Facilities Chemical Operations Engineer | Hopewell Junction, NY | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afc88fd1e98d304ea7f1aed) |
 | **Takeda** | 2027 Summer Internship Program: PV Operations Intern | Cambridge, MA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b178929752291562189e503) |

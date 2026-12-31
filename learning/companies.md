@@ -141,7 +141,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | MathWorks | 0 | [Simulink Onramp](https://matlabacademy.mathworks.com/details/simulink-onramp/simulink) | Free | Aerospace, Mechanical, Electrical, Computer, Biomedical | Certificate on completion, no exam |
 | MathWorks | 0 | [Wireless Communications Onramp](https://matlabacademy.mathworks.com/details/wireless-communications-onramp/wireless) | Free | Electrical, Computer | Digital communication links |
 | Microchip |  | [Microchip University](https://techtrain.microchip.com/mu) | Free | Electrical, Computer | Embedded control, motor control and power supply classes |
-| Microsoft | 164 | [Applied Skills credentials](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Free | Computer science, Computer | Lab-based assessments |
+| Microsoft | 165 | [Applied Skills credentials](https://learn.microsoft.com/en-us/credentials/applied-skills/) | Free | Computer science, Computer | Lab-based assessments |
 | MongoDB | 2 | [Associate Developer certification for students](https://www.mongodb.com/students) | Free for students | Computer science, Computer | Through the GitHub Student Developer Pack, after a learning path |
 | Neo4j |  | [Neo4j Certified Professional](https://graphacademy.neo4j.com/certifications/) | Free exam | Computer science | Graph databases |
 | New Relic | 1 | [New Relic Verified Foundation](https://learn.newrelic.com/page/new-relic-verified-foundation-nvf) | Free exam | Computer science | Monitoring and observability |

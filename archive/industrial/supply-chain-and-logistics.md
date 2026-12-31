@@ -630,7 +630,7 @@
 | **Mt. Olive Pickle Company Inc.** | 2001 Agriculture Procurement Summer Intern (Night Shift) | Mt Olive,NC,US | Internship | 2026-07-06 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a4ba5edc2d11a6a4667830b) |
 | **Sargent & Lundy** | Distribution Engineer 1 (Entry-Level) - Grid | Hamilton, NJ, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a3af867797099171917ca53) |
 | **Carilion Clinic** | Materials Mgmt Specialist I - CRMH Materials Management Sign On & Referral Eligible | Roanoke, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a5032ac1544d7246c0d8075) |
-| **Westinghouse Electric Company** | Procurement Engineer 1 | Cranberry Township, PA | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/69bb866506c1ba00c54df902) |
+| **Westinghouse Electric Company** | Procurement Engineer 1 | Cranberry Township, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69bb866506c1ba00c54df902) |
 | ↳ | Procurement Engineer 1 Job Details / Westinghouse Electric Company, LLC | Cranberry Township, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2bc98afc06447490547521) |
 | **Thomson Reuters** | Materials Management Associate | United States of America, Eagan, Minnesota | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d55ff6cfdc6132f94619fa) |
 | ↳ | Materials Management Associate | Eagan, MN | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d72bfe950d1a0760b7bfd5) |

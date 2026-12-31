@@ -44,8 +44,8 @@ Openings is how many postings from that company are in this repository now. A bl
 | Medical device industry |  | [DeviceTalks Boston 2027](https://boston.devicetalks.com) | 2027-06-02 to 2027-06-03 | Boston, MA | Paid | Biomedical | Medical device engineering talks |
 | Medical device industry |  | [MD&M Midwest 2027](https://www.mdmmidwest.com) | 2027-10-26 to 2027-10-28 | Minneapolis, MN | Check the site | Biomedical, Mechanical | Medical design and manufacturing show. Dates come from an event calendar; confirm on the site |
 | Medical device industry |  | [MD&M West 2027](https://www.mdmwest.com) | 2027-02-09 to 2027-02-11 | Anaheim, CA | Check the site | Biomedical, Mechanical, Industrial | Medical design and manufacturing show with about 1,500 exhibitors |
-| Microsoft | 164 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
-| Microsoft | 164 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
+| Microsoft | 165 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
+| Microsoft | 165 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
 | NVIDIA | 187 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
 | Oracle | 27 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
 | Procore |  | [Groundbreak 2027](https://www.procore.com/groundbreak) | 2027-09-15 to 2027-09-16 | Anaheim, CA | Paid | Civil, Industrial | Construction technology |
@@ -88,7 +88,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI labs |  | [AI hackathons on Cerebral Valley](https://cerebralvalley.ai/events) |  |  | Free for most | Computer science, Computer | Usually announced a few weeks ahead |
 | AIAA with industry sponsors |  | [Design/Build/Fly 2027](https://www.aiaa.org/dbf) | 2027-04-15 to 2027-04-18 | Tucson, AZ | Team fee may apply | Aerospace, Mechanical, Electrical | Radio-controlled aircraft |
-| Amazon | 561 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
+| Amazon | 564 | [Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) |  |  | Free | Computer science, Computer | University teams |
 | AMD | 28 | [AMD Open Hardware Design Competition 2027](https://openhw.eu/) | 2027-03-15 to 2027-06-15 | Online | Free | Electrical, Computer, Computer science | FPGA and GPU projects; project due June 15, 2027. Apply by 2027-03-15 |
 | Apple | 86 | [Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) |  |  | Free | Computer science, Computer | Opens each February |
 | AWS, Google Cloud, Microsoft and others |  | [Company hackathons on Devpost](https://devpost.com/hackathons) |  |  | Free | Computer science, Computer | Rolling; filter by online |
@@ -116,7 +116,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Kiewit, Mortenson, McCarthy, Granite, Hensel Phelps and Clark Construction |  | [ASC Regions 6 and 7 Student Competition 2027](https://www.asc67.org/competition.html) | 2027-02-03 to 2027-02-06 | Sparks, NV | Entry is through a school team | Civil | Construction companies set the problems and recruit at the job fair |
 | L'Oréal | 2 | [L'Oréal Brandstorm 2027](https://www.loreal.com/en/brandstorm/) |  |  | Free | Chemical, Industrial, Biomedical | Teams of three, ages 18 to 30, invent a product or service using science and technology. Registration is open |
 | Medtronic and BMES |  | [Student Design Competition](https://www.bmes.org/2026/student-design-competition) |  |  | Free to submit | Biomedical | The 2026 deadline was June 23; the 2027 page was not up yet |
-| Microsoft | 164 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) |  |  | Free | Computer science, Computer | For startups now, with a student category; listings give January 8 or February 28 as the deadline |
+| Microsoft | 165 | [Imagine Cup 2027](https://www.microsoft.com/en-us/startups/imaginecup2027) |  |  | Free | Computer science, Computer | For startups now, with a student category; listings give January 8 or February 28 as the deadline |
 | NASA |  | [Gateways to Blue Skies](https://blueskies.nianet.org) | 2027-05-01 to 2027-05-31 | See the site | Free | Aerospace, Mechanical, Electrical, Environmental | Aviation systems; proposals due February 22. Apply by 2027-02-22 |
 | NASA |  | [Human Lander Challenge](https://hulc.nianet.org) | 2027-06-21 to 2027-06-24 | Huntsville, AL | Free | Aerospace, Mechanical, Chemical, Electrical | Proposals due March 4. Apply by 2027-03-04 |
 | NASA |  | [Moon Base Challenge](https://moonbasechallenge.org) | 2027-05-06 | See the site | Free | Aerospace, Mechanical, Civil, Electrical, Computer, Computer science | Registration closes January 25; papers due February 22. Apply by 2027-01-25 |

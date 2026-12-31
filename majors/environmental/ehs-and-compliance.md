@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-1,013 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,014 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sabre Industries, Inc.** | EHS Coordinator | Alvarado, TX | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b36a62858d1f68124153503) |
 | **DSV - Global Transport and Logistics** | EHS Coordinator | Fort Worth, Texas | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b3687cc6887318a209d0647) |
 | **Shurtape Technologies, LLC** | Environmental Health & Safety Summer 2027 Internship | Avon, OH | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6aeb610982f0ac07744390c0) |
 | ↳ | Environmental Health & Safety Summer 2027 Internship | North Brunswick, NJ | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6aff7c0272b9be3685292684) |

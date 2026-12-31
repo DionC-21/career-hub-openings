@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-988 postings from the last 90 days, newest first. Updated 2026-12-31.
+989 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Applied Materials** | 2027 Summer Process Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae662baeab1f967309837e0) |
+| **Votorantim Cimentos North America (VCNA)** | Process Engineer 1 | Detroit, Michigan | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1a31234d6c2f815f48b1f6) |
 | **All Flex Solutions** | Process Engineer | Northfield, MN | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6afe9dc35695a992780abf70) |
 | **Tiffany & Co.** | Internship - Manufacturing/Process Engineer | Pelham, NY | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1ff437cc9b43b09beb31ee) |
 | **Regeneron** | Process Development Associate - Pilot Scale Purification | Tarrytown, NY | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b233c881088b4cc18e4840b) |
@@ -293,7 +295,6 @@
 | **Karman Space & Defense** | Material and Process Engineer I | Seattle, WA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1b7647779124769ad91a) |
 | **Sanmina** | Process Engineer - (109866) | San Jose, CA | Entry-level job | 2026-12-09 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6a6b9260ca1f9338465fb237) |
 | **Sanofi** | 2027 Summer Intern Process Engineering Swiftwater PA | Swiftwater, PA | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b1857992577beec1bc161be) |
-| **Applied Materials** | 2027 Summer Process Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ae662baeab1f967309837e0) |
 | **Apogee Enterprises, Inc.** | Summer Intern - Process Engineer | Louisville, KY | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ae228731f9d9308370aedb9) |
 | **Lilac** | Associate Process Engineer, Lithium Extraction | Berkeley, CA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afd3cdf22d5c881bd1c04b4) |
 | **MLC** | Process Engineering Co-Op | Calera, AL | Internship | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6b18270d37079c74d558a8cb) |

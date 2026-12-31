@@ -244,8 +244,8 @@
 | **Certerra RMA Group** | Geotechnical Engineer-Honolulu, HI | Honolulu, HI, US | Entry-level job | 2026-07-06 ~8:57 PM | [Apply](https://jobright.ai/jobs/info/6a4c2b3a5d7b097d2df3fbbf) |
 | ↳ | Soil/Geotechnical Engineer-Sun Valley, CA | Los Angeles, Las Vegas, NV, US | Entry-level job | 2026-07-06 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6a4bbaa8c2d11a6a4667864e) |
 | **OWN, Inc.** | Civil/Geotechnical Engineering Intern | Columbia, MO, US | Internship | 2026-07-05 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6a38d86229c90c607e4e8414) |
-| **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level Job Details / langan | Parsippany, NJ, US, 07054-2172 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a42a328a5e15b1068379a2d) |
-| ↳ | Geotechnical Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a3eae4478237a036d5e4ea5) |
+| **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level | New York, NY, US, 10001-2727 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a3eae4478237a036d5e4ea5) |
+| ↳ | Geotechnical Engineer - Entry Level Job Details / langan | Parsippany, NJ, US, 07054-2172 | Entry-level job | 2026-07-05 ~7:53 AM | [Apply](https://jobright.ai/jobs/info/6a42a328a5e15b1068379a2d) |
 | **WSP in the U.S.** | Associate Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1067f19fdbf21f36cae4b6) |
 | **Mott MacDonald** | Geotechnical Engineer | New York, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f3ad72c78b9e4518956dd8) |
 | **Langan Engineering & Environmental Services** | Geotechnical Engineer - Entry Level | Melville, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0a8c423b54ed42d74e078f) |

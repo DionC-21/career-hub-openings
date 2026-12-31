@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,474 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,475 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State of Indiana** | Governor's Summer Intern - BMV - Information Security Analyst | Indianapolis, IN | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b369a422b2a00ec06fcd096) |
+| **Amazon** | Systems Development Engineer, Cryptography and Identity Management | Seattle, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a9196c6c12c90443efc6cc3) |
 | **Rubrik** | Software Engineer - Product Platform Security | Palo Alto, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac530b10e027c0f3b3ad6f8) |
 | **Microsoft** | Security Operations Engineer - CTJ - TS/SCI | United States | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b368df26887318a209d085b) |
 | **Georgia System Operations Corporation** | OT Cybersecurity Engineer (Level I - V) | Tucker, GA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b3682ee2b2a00ec06fcca1d) |
@@ -406,7 +408,6 @@
 | **Amazon** | Security Engineer SoC, Devices and Services Security | Seattle, WA | Entry-level job | 2026-12-09 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6af61d50a4a5218a07e834a1) |
 | **Microsoft** | Security Operations Engineer | Redmond, WA | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1863ff9ba6f7c1231d4c84) |
 | ↳ | Security Operations Engineer (US Central and US East regions) | United States | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1863b1cba916cb1a636db8) |
-| **Amazon** | Systems Development Engineer, Cryptography and Identity Management | Seattle, WA | Entry-level job | 2026-12-09 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a9196c6c12c90443efc6cc3) |
 | **IDEMIA** | Cybersecurity Internship | Reston, VA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6ae09b618b6154d50cdf737c) |
 | **Wellmark Blue Cross and Blue Shield** | Cyber Security Internship | Des Moines, IA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6aa8b8f517ddad6a8a47ce93) |
 | **Versana** | Junior GRC Analyst | New York, NY | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1bbbc617f3802e865b1b4f) |

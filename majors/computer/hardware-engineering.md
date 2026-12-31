@@ -2,11 +2,15 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-832 postings from the last 90 days, newest first. Updated 2026-12-31.
+835 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Amazon** | Cloud Hardware Development Engineer I, Annapurna Labs, Early Career - 2027 | Austin, TX | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ab513e3d85922de20cdf4de) |
+| **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA; Denver, CO | Internship | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| ↳ | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX; Cupertino, CA; Denver, CO | Entry-level job | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) |
+| **RTX** | Hardware Engineer I | Middletown, RI | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b16e258a0ce988b34cf7a6a) |
+| **Amazon** | Cloud Hardware Engineer, AWS - Early Career (2027) | Austin, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b369a8f6887318a209d0ae9) |
+| ↳ | Cloud Hardware Development Engineer I, Annapurna Labs, Early Career - 2027 | Austin, TX | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ab513e3d85922de20cdf4de) |
 | **Advanced Energy** | Electronic Engineer I | Fort Collins, CO | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b1a0be875b6738bbb62cfa4) |
 | **Amazon** | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | Sunnyvale, CA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b1880756e492f1d10aaa168) |
 | **IBM** | AI Native Hardware & Software Codesign internship 2027 | Yorktown Heights, New York | Internship | 2026-12-31 ~12:26 PM | [Apply](https://jobright.ai/jobs/info/6afcba3de0cdcfc91142f017) |
@@ -174,7 +178,6 @@
 | **Astranis Space Technologies** | PCBA Associate Manufacturing Engineer (Winter 2027) | San Francisco, CA | Entry-level job | 2026-12-18 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b24e667e8ca036cd78e9f6e) |
 | **Ford Motor Company** | Electronics Hardware Engineer – Failure Analysis | Long Beach, CA | Entry-level job | 2026-12-18 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b240fadd32cd76f641e5668) |
 | **The Aerospace Corporation** | Analog Circuit Electrical Engineer | El Segundo, CA | Entry-level job | 2026-12-18 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536) |
-| **RTX** | Hardware Engineer I | Middletown, RI | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b16e258a0ce988b34cf7a6a) |
 | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Buffalo NY | Buffalo, NY | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2493a3155d4348d2e2fbd1) |
 | **Hewlett Packard Enterprise** | Electrical Hardware Engineer I - 0T1011 | Sunnyvale, CA | Entry-level job | 2026-12-17 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b244c6a4f423626a864e2e4) |
 | **Landis+Gyr** | Intern - Hardware Engineering | Pequot Lakes, MN | Internship | 2026-12-17 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6b241123e1324869ae9fca63) |

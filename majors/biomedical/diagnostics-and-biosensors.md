@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-28 postings from the last 90 days, newest first. Updated 2026-12-31.
+29 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Engram Biosciences** | Lab Automation Intern | Brisbane, California | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36aa4f6887318a209d0f92) |
 | **Takeda** | 2027 U.S Summer Internship Program: Assay Development & High-Throughput Screening Intern | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893ede7588c096cb32eb) |
 | **Bristol Myers Squibb** | Neuroscience Co-op: Assay Development (Microfluidics) | Cambridge, MA | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b175df9de7588c096cb2763) |
 | **Roche** | 2027 Summer Intern - PHCS Assay Development | Tucson, AZ | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32e8cb76ff64cd1eb52a5a) |

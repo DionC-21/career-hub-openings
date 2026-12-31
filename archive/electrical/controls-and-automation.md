@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-645 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+643 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -645,8 +645,6 @@
 | **Pieper Automation** | Automation Engineering Intern | Wrightstown, WI, 54180 | Internship | 2026-07-06 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a05fc277c753c287f6fdc83) |
 | **GE Vernova** | GT/ST/GEN Accessories Instrumentation Design Engineer | Greenville | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a53bccdd007ee02d95fc587) |
 | **Zipline** | Controls Engineer Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2ce65ef1751b183c81a1b8) |
-| **Westinghouse Electric Company** | New Grad Leadership Control System Engineer Job Details / Westinghouse Electric Company, LLC | Warrendale, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a474073c2d11a6a46671f5f) |
-| ↳ | New Grad Leadership Control System Engineer | Warrendale, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f41309f654b3359ce3ddd) |
 | **STERIS** | Controls Engineer | St. Louis, Missouri | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3e21e5d261407de980296c) |
 | ↳ | Controls Engineer | St Louis, MO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f685c80bf0430c763374d) |
 | **HDR** | Control Systems EIT/Designer | Butte, MT | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69f405391f90bd6ae23d341a) |

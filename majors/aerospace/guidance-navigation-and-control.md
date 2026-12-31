@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-452 postings from the last 90 days, newest first. Updated 2026-12-31.
+453 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hermeus** | Flight Operations & Airworthiness Engineering Intern - Fall 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa02825dbc0e60e37e0bb27) |
+| **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
 | **BETA TECHNOLOGIES** | Systems Engineer, Flight Controls | South Burlington, VT | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b367d114d43cd23618ce145) |
 | **Relativity Space** | GNC Performance Engineer I | Long Beach, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae14f7d67c31ab3489a234a) |
 | **Intuitive Machines** | Guidance, Navigation & Controls (GNC) Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af730c5d0eefb7d11b89aa6) |
@@ -66,8 +68,7 @@
 | ↳ | Avionics Systems Engineer (Special Programs) - Top Secret Clearance | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aea6ca0913589212b1f6c9e) |
 | ↳ | Avionics Systems Engineer (Special Programs) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aea6c8e897466e69e31eec0) |
 | ↳ | Electrical Design Engineer (Starfall Avionics) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b01e381df73191d2e6b21cd) |
-| **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
-| ↳ | Embedded Software Developer, Avionics | Poway, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d) |
+| **General Atomics** | Embedded Software Developer, Avionics | Poway, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d) |
 | **Varda Space Industries** | Avionics Engineering Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6abdfa1e4ac55253f5d5f5d1) |
 | ↳ | Flight Software Internship - Summer 2027 | El Segundo, CA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6abdfa1c4ac55253f5d5f5d0) |
 | **SpaceX** | Avionics Systems Engineer (Falcon & Dragon) | Hawthorne, CA | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aa5feee42411952ff9ab211) |

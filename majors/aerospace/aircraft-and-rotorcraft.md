@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-110 postings from the last 90 days, newest first. Updated 2026-12-31.
+111 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SIG SAUER, Inc.** | Intern, Research and Development (Uncrewed Systems) | Sanford, NC | Research | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369d8158d1f68124153221) |
 | **Kenworth Truck Co.** | Liaison Engineer | Renton, WA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ae10cdd6679108488c407b5) |
 | **Ameriflight, LLC** | Aircraft Records Analyst | Dallas, TX | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b340dadcf95b79b8de64ed5) |
 | **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae93a7373d24ab055c56253) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-862 postings from the last 90 days, newest first. Updated 2026-12-31.
+863 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Affiliated Engineers, Inc.** | Commissioning Intern | Madison, WI | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369c484d43cd23618cea84) |
 | **Nissan Motor Corporation** | Maintenance Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6ae122eb05a39c3e2c7105ae) |
 | **KLA** | Semiconductor Field Service Engineer - New College Grads | Boise, ID | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afe31980324c008a17e5646) |
 | **MKS Inc.** | 2027 Summer Facilities Engineering Intern (R19988) | Andover, MA | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b363b002b2a00ec06fcbeb1) |

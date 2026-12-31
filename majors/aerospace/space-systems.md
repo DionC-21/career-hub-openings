@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-308 postings from the last 90 days, newest first. Updated 2026-12-31.
+310 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a99a33a90a313642c651b74) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
 | **Intuitive Machines** | Satellite Mission Operations Intern – Altus | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b2412c6e1324869ae9fcd33) |
@@ -183,6 +184,7 @@
 | **Varda Space Industries** | Mechanisms & Payload Internship - Summer 2027 | El Segundo, CA | Internship | 2026-11-24 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6abdf7cb8ff3fb9b3bc72843) |
 | **General Dynamics** | Systems Engineer – Entry Level - Supporting Future Combatants and Mission Systems | Pittsfield, MA | Entry-level job | 2026-11-24 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b05b97b2cb8a4d8561c60ba) |
 | **Shield** | June 2027 Co-op - Mission Systems Engineering - 5813 | Dallas, TX | Internship | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b0618a50e7eacd1ea64607e) |
+| **ASRC Federal** | Associate Research Analyst - Supporting U.S. Space Force | Colorado Springs, CO | Research | 2026-11-23 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32015) |
 | **Anduril Industries** | Mission Engineer, Air Dominance & Strike, Early Career | Costa Mesa, California | Entry-level job | 2026-11-22 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a3da69f122f340d29cf1a1f) |
 | **Blue Origin** | Mission Planning Engineer - Lunar Permanence | Greater Seattle Area | Entry-level job | 2026-11-20 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b00bb09d1fe3bc162e3e6cf) |
 | **LMI** | Mission Engineering Intern, Emerging Technologies & Aerospace - Summer 2027 (UMD Students Only) | Washington, DC | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b009c6ad1fe3bc162e3d3cb) |

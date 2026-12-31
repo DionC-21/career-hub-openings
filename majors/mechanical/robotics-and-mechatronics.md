@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Analog Devices** | Mechanical Engineer - Advanced Robotics Intern | Wilmington, MA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b18760b125a56f8b6ca3a98) |
+| **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d1058d1f68124152ea6) |
 | **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
 | ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
 | ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
@@ -49,7 +51,6 @@
 | **The University of Texas at Austin** | Robotics and Autonomy Engineer (ESA) | PICKLE RESEARCH CAMPUS | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af397ab769e9374033c7f06) |
 | **Oceaneering** | C++ Robotics Algorithm Developer Intern | Austin, TX | Internship | 2026-12-25 2:52 PM | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713) |
 | **Zendar** | PhD Research Intern - Learned End-to-End Driving and Actuation | Berkeley, CA | Research | 2026-12-25 2:13 PM | [Apply](https://zendar.breezy.hr/p/16cbc991ca25/apply) |
-| **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7b33a1c613142a3b1f0c) |
 | **Boston Dynamics** | Actuation Mechanical Engineer Co-Op | Waltham, MA | Internship | 2026-12-25 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b119aa02334ce8f253bf465) |
 | **BAE Systems** | Engineer I - Electromechanical Harness Design | Westminster, CO | Entry-level job | 2026-12-24 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b1b499ec431073053255cc8) |
 | **Los Alamos National Laboratory** | Robotics & Automation Intern - Graduate | Los Alamos, NM | Internship | 2026-12-24 ~3:57 PM | [Apply](https://jobright.ai/jobs/info/6ad71fa73dc655658d8eaa2b) |
@@ -142,7 +143,6 @@
 | **Meta** | Research Scientist Intern, Actuation Materials & Devices (PhD) | Redmond, WA | Research | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1b061d4bab701e690cabeb) |
 | **Komatsu** | Robotics Intern | Warrendale, PA | Internship | 2026-12-11 5:52 AM | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
 | **Relativity Space** | Vehicle Mechanisms Engineer I | Long Beach, CA | Entry-level job | 2026-12-10 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6ad0f823a4f99fef819407c3) |
-| **Analog Devices** | Mechanical Engineer - Advanced Robotics Intern | Wilmington, MA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b18760b125a56f8b6ca3a98) |
 | **Toyota Research Institute** | Robotics Intern, World Foundation Models | Los Altos, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6adfda94c5c64fa3d9cc0521) |
 | ↳ | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6adfda8bc5c64fa3d9cc051a) |
 | **Amazon** | Robotics Solutions Industrial Design Engineer I | Boston, MA | Entry-level job | 2026-12-09 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b0f0eb1bfbd3c7230fb5c93) |

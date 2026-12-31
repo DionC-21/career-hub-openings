@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-972 postings from the last 90 days, newest first. Updated 2026-12-31.
+971 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Punch Through** | Mobile Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b9932b2a00ec06fcd76b) |
 | **Amazon** | Front-End Engineer Internship – 2027 (US) | Seattle, WA | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4) |
 | **EY** | SDC WAMT Back End Engineer---Analyst---Dallas, Raleigh, San Antonio Job Details / EY | Dallas, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b0fddc42359c0f0a54e76e5) |
 | **Ford Motor Company** | Full Stack Software Engineer | Dearborn, MI | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b171931846376c5e53c8418) |
@@ -131,7 +132,6 @@
 | **Netrolynx AI** | Backend Developer - Intern | United States | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2afa1d2c400b47be4a4b79) |
 | **Alphabet Inc.** | 2027 Intern, Software Engineering (Backend) | New York, NY | Internship | 2026-12-22 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b2af29d0ca95bbbff87ed30) |
 | **Virtu Financial** | Software Engineer - Desktop Frontend Developer (C#) | New York, NY | Entry-level job | 2026-12-22 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b2ae42e0f76006e96e0d891) |
-| **Punch Through** | Mobile Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aa5920ca95bbbff87c27b) |
 | **Oxy** | Full-Stack Software Engineer (University Relations) | Houston, TX | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b0df620c5b0bc4826240463) |
 | **Millennial Software** | Junior-Mid Full Stack Developer, TS/SCI with CI Poly - $95K-$180K + 15% 401k | Chantilly, VA | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a58d98e63a8f619507beb38) |
 | **Torentify** | Software Developer (React, Angular) - Remote Work | Saint Louis, MO | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b2a97f40ca95bbbff87bb66) |
@@ -527,7 +527,6 @@
 | **Skydio** | Frontend Software Engineer Intern - Summer 2027 | San Mateo, CA | Internship | 2026-11-13 ~9:14 AM | [Apply](https://jobright.ai/jobs/info/6ada69453a69033df22589d2) |
 | **Allen Control Systems** | Android Developer Intern, 2027 | Austin, TX | Internship | 2026-11-13 ~8:05 AM | [Apply](https://jobright.ai/jobs/info/6abd838ed9621c5b2838cba4) |
 | **Sony Interactive Entertainment** | Frontend Software Engineering Intern - Undergraduate | Los Angeles, CA | Internship | 2026-11-13 ~5:51 AM | [Apply](https://jobright.ai/jobs/info/6af6d7c2e3d8d612bf41eefc) |
-| **Fort Bend County** | Web Developer - Web Development - Information Technology | Richmond, TX | Entry-level job | 2026-11-13 | [Apply](https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26) |
 | **Infosys** | Java Developer | Bellevue, WA | Entry-level job | 2026-11-12 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6aed00ebab48a707938206bf) |
 | ↳ | Java Developer | Basking Ridge, NJ | Entry-level job | 2026-11-12 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6af4cde69144106c56a217dc) |
 | **SpaceX** | Full Stack Software Engineer, Operations Software (Starlink) | Redmond, WA | Entry-level job | 2026-11-12 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a8488457b33d722762568e0) |

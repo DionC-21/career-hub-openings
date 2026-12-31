@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-220 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+216 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -35,18 +35,14 @@
 | **Fuss & O'Neill** | Internship - Land Development | Manchester, NH | Internship | 2026-09-24 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6a992b1450bfe8474621ec7f) |
 | **Westwood Professional Services** | Site Design Engineering Intern | Lansdale, PA | Internship | 2026-09-24 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6a9890d6af954907d6574259) |
 | **Goodwyn Mills Cawood (GMC)** | Site Civil Engineering Intern (Tennessee Universities) | Nashville, TN | Internship | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6ab30ce330340229a32315f5) |
-| **Bohler** | Entry Level Civil Engineer - Land Development | Ridgewood, NJ | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6aad09ae0a4ce9becc77ad99) |
-| ↳ | Entry Level Civil Engineer - Land Development | Red Bank, NJ | Entry-level job | 2026-09-22 | [Apply](https://jobright.ai/jobs/info/6aaa81b5c85610f4a48404d8) |
 | **Trilon** | Land Development Project Engineer | Manassas, VA | Entry-level job | 2026-09-20 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a68e07f5d01972698ee506a) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Winter 2026/2027) | Jacksonville, FL | Internship | 2026-09-18 ~7:43 PM | [Apply](https://jobright.ai/jobs/info/6aadae96de327d3e210d3e27) |
-| **Bohler** | Entry Level Civil Engineer - Land Development | Melville, NY | Entry-level job | 2026-09-18 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6aad0f10421662ebd00f1121) |
 | **Dewberry** | Site/Civil Engineering Intern | Charlotte, NC | Internship | 2026-09-17 ~10:08 PM | [Apply](https://jobright.ai/jobs/info/6a69190405bae84301b5a84b) |
 | ↳ | Site/Civil Engineering Intern | Danville, VA | Internship | 2026-09-17 ~10:08 PM | [Apply](https://jobright.ai/jobs/info/6a9882d211f73b6462c8f039) |
 | **Trilon** | Internship - Land Development | Manchester, NH | Internship | 2026-09-16 ~7:02 PM | [Apply](https://jobright.ai/jobs/info/6a98757faf954907d65737e0) |
 | **Woolpert** | Site Civil Engineer Intern | Charlotte, NC | Internship | 2026-09-16 ~5:51 PM | [Apply](https://jobright.ai/jobs/info/6aaaeca04be87a72913a22f8) |
 | **Bohler** | Civil Engineering Intern - Land Development, Spring 2027 | Lehigh Valley, Pennsylvania | Internship | 2026-09-16 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6aaaa3814be87a72913a0656) |
 | ↳ | Civil Engineering Intern - Land Development, Winter 2026 | Columbus, OH | Internship | 2026-09-16 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6aaaa3094be87a72913a063c) |
-| ↳ | Entry Level Civil Engineer - Land Development | Warren, NJ | Entry-level job | 2026-09-15 ~8:40 PM | [Apply](https://jobright.ai/jobs/info/6aa9d4cd09ae03adcacdf98d) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | New Haven, CT | Internship | 2026-09-15 ~6:25 PM | [Apply](https://jobright.ai/jobs/info/6aa0ab36500b01124c77a73e) |
 | ↳ | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Los Angeles, CA | Internship | 2026-09-15 ~6:25 PM | [Apply](https://jobright.ai/jobs/info/6aa1bc20500b01124c77e9fa) |
 | **Hatch** | Site/Civil Engineering Intern | Houston, TX | Internship | 2026-09-14 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6aa83d8b654b2a9424cfb77e) |

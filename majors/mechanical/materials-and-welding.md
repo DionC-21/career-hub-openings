@@ -6,14 +6,14 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
+| **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
+| ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
 | **Karman Space & Defense** | Material and Process Engineer I | Mukilteo, WA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b1a096b35e133e07b9c03f4) |
 | **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, AZ | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a04323c9935090aedcae) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
 | **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, Arizona | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35dfe923c9935090aee567) |
-| **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-29 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
 | **Boehringer Ingelheim** | Automation, Material and Analytical Sciences - Co-Op | Ridgefield, CT | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6af7ec4a35427cce9bb2ae6c) |
 | **Freeport-McMoRan** | Metallurgist I | Miami, Arizona | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f7dcb30338aab090abafd) |
 | **Firefly Aerospace** | Internship - Materials & Processes - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b171c4a0e5f00f17d06b535) |

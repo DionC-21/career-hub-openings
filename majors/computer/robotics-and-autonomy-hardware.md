@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d1058d1f68124152ea6) |
 | **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
 | ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
 | ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
@@ -29,7 +30,6 @@
 | **Mitsubishi Electric Research Laboratories** | Multi-modal sensor fusion for predictive maintenance Intern | Cambridge, MA | Internship | 2026-12-26 10:17 AM | [Apply](https://merl.clearcompany.com/careers/jobs/e4fc5513-ad86-50d2-1e59-6d1521319b0f/apply) |
 | **The University of Texas at Austin** | Robotics Systems Engineering Scientist Associate | PICKLE RESEARCH CAMPUS | Entry-level job | 2026-12-26 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b107cbe9889c8801051a837) |
 | **Cushman & Wakefield** | Mechatronics & Robotics Apprentice | Etna, OH | Internship | 2026-12-26 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b2f8d92a1c613142a3b3208) |
-| **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7b33a1c613142a3b1f0c) |
 | **Evolv Technology** | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Waltham, MA | Internship | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b2d3d1201d02c0be7f11f1d) |
 | **Evolve Technology** | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Internship | 2026-12-24 10:31 AM | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
 | **JOST International** | Mechatronics Engineering Intern MI | Grand Haven, MI | Internship | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b2c098a3e6a59afa76cae32) |

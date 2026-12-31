@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Punch Through** | Embedded Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b98b58d1f68124153851) |
+| **Samsung Semiconductor** | Intern, SSD Firmware Engineer | San Jose, CA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afe2adff3e7976cc610cbbf) |
+| **Motorola Solutions** | 2027 Summer Internship - Embedded Software | Schaumburg, IL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1ad88f33da2cbc90ec3503) |
 | **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5) |
 | **Parker Hannifin** | Intern - Embedded Software Engineer | Livermore, CA | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a34b347779124769ae47c) |
 | **Microsoft** | Research Intern - Firmware Security | Redmond, WA | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b367d58d5e448a481eb7b72) |
@@ -104,7 +107,6 @@
 | **Apple** | Systems Software Engineer | San Diego, CA | Entry-level job | 2026-12-22 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b25d031b389ac6326ac3cc9) |
 | **Idaho National Laboratory** | Embedded Software Engineering Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-12-22 ~3:59 PM | [Apply](https://jobright.ai/jobs/info/6b2ac71c90afa188b0bce263) |
 | **Boeing** | Embedded Software Engineer - Entry-Level | Hazelwood, MO | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b29891b8c05d77f412723d3) |
-| **Punch Through** | Embedded Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b2aa58a90afa188b0bcd0b6) |
 | **Baxter International Inc.** | Intern - R&D - Embedded Software | Round Lake, IL | Internship | 2026-12-22 ~1:47 PM | [Apply](https://jobright.ai/jobs/info/6b296033095adb9185290ee7) |
 | **Marvell Technology** | Firmware Engineer Intern, MS - Summer 2027 | Santa Clara, CA | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6abec7d4064da25272e02ec5) |
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, CO | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b182a18a9b2dca430aefc97) |
@@ -232,10 +234,8 @@
 | **AMD** | Distributed Systems Software Engineer, Collectives | San Jose, CA | Entry-level job | 2026-12-11 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6ae23d0a1f9d9308370afd1d) |
 | **Parker Aerospace** | Embedded Software Engineer | Irvine, CA | Entry-level job | 2026-12-10 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b1b260b4bab701e690cc13e) |
 | **Toshiba America Electronic Components, Inc.** | 5064 Firmware Engineer Intern | San Jose, CA | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b1afcdb1cfd1407e7fdf9b6) |
-| **Motorola Solutions** | 2027 Summer Internship - Embedded Software | Schaumburg, IL | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1ad88f33da2cbc90ec3503) |
 | **Intel** | Robotics Software Developer | Phoenix, AZ | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1adf8b62673928271ba885) |
 | **Ensono** | Associate Mainframe Systems Programmer - Network | United States | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1aeb2e49662caa721ae7af) |
-| **Samsung Semiconductor** | Intern, SSD Firmware Engineer | San Jose, CA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6afe2adff3e7976cc610cbbf) |
 | **CACI International Inc** | Embedded Software Engineering Co-op - Spring 2027 | Danbury, CT | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1726b6de7588c096cb04bb) |
 | **Microsoft** | Firmware Engineer (SCHIE) | Redmond, WA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a098d04b7a4c0cd6a213f) |
 | **LeoLabs** | Embedded Software Engineer-PIPELINE | Menlo Park, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b11c9f91ea92104b5f85a50) |

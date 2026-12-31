@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Archer Meat Snacks** | Industrial Engineer I | Vernon, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b243024e1324869ae9fdda2) |
 | **Harris Teeter** | Industrial Engineering Intern | Matthews, NC | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b3674044d43cd23618cdfa6) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
 | **Precision Custom Components, LLC** | Industrial Engineer | York, PA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aa824b4a77a53f5a1577946) |
@@ -65,7 +66,6 @@
 | **Sundt Construction** | Heavy Industrial and Mining Intern - Engineer | AZ | Internship | 2026-12-23 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6abb21b57220f52e62aea9bb) |
 | **Nissan Motor Corporation** | Industrial Engineering Intern - Summer 2027 - Smyrna, TN | Smyrna, TN | Internship | 2026-12-23 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6ad649a167bec1d0d9c6cf97) |
 | **Publix Super Markets** | Student Industrial Engineer - Lakeland | Lakeland, FL | Internship | 2026-12-22 ~7:17 PM | [Apply](https://jobright.ai/jobs/info/6b1c2834f37a0e9d31bf61bc) |
-| **Archer Meat Snacks** | Industrial Engineer I | Vernon, CA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b243024e1324869ae9fdda2) |
 | **Federal Express Corporation** | Industrial Engineering Co-op (Summer 2027) | Moon Township, PA | Internship | 2026-12-22 ~5:04 PM | [Apply](https://jobright.ai/jobs/info/6b2ade5482ee6486b0b53f5b) |
 | **Ergon Inc.** | Russell Standard - Industrial Engineering Summer Internship | Valencia, PA | Internship | 2026-12-22 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b0ddc5539539c788e6dcbfc) |
 | **Advanced Atomization Technologies** | Industrial and Systems Engineer (PB2) | Clyde, NY | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b0da8ce4ecd54c2a7ec9867) |

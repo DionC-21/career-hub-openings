@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RosaicLabs** | Platforms Intern | Santa Clara, CA | Internship | 2026-12-31 2:39 PM | [Apply](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply) |
 | **Teradyne** | Design Engineer Co-op | North Reading, MA | Internship | 2026-12-31 11:01 AM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | **Tesla** | Systems Engineer - Energy Service Tooling | Hayward, CA | Entry-level job | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/293904) |
 | **Idaho National Laboratory** | Radiation-Hardened Electronics Simulation Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528) |
@@ -90,7 +91,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Device Integration Engineer Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) |
 | ↳ | Reliability Engineering Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) |
 | ↳ | Design Engineer Intern | Newport Beach, CA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3701/application?c=macomtech) |
-| ↳ | GaN Device Characterization & Modeling Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) |
 | ↳ | RF Electrical Engineer Diode Product Engineering Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) |
 | ↳ | Radio Frequency Product Engineering Intern | Lowell, MA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech) |
 | ↳ | Product Engineer Intern | Newport Beach, CA | Internship | 2026-12-26 6:22 AM | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech) |

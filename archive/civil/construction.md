@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PCL Construction** | Field Engineer Intern Job Details / PCL Construction | Texas | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0954c3adc437cecf368) |
 | **Shirley Contracting Company, LLC** | Engineer (Civil Construction Management) | Chantilly, VA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ad91441950ef68d5184dcbb) |
 | **PCL Construction** | Field Engineer- Spring 2027 Grads Job Details / PCL Construction | Glendale, CA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ab40573d2f5fbd604be0fac) |
 | **Teklus Companies** | Field Engineer - Industrial Construction | Mesa, AZ | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada6f683a69033df2258eca) |
@@ -761,7 +762,6 @@
 | **Olsson** | Student Internship - Construction Administration and Management | La Vista, NE | Internship | 2026-09-02 ~11:31 PM | [Apply](https://jobright.ai/jobs/info/6a95ee43cabc9f6703e1b0cf) |
 | ↳ | Student Internship - Construction Administration and Management | Fayetteville, AR | Internship | 2026-09-02 ~11:31 PM | [Apply](https://jobright.ai/jobs/info/6a95ee43cabc9f6703e1b0d1) |
 | ↳ | Student Internship - Construction Administration and Management | Lincoln, NE | Internship | 2026-09-02 ~11:31 PM | [Apply](https://jobright.ai/jobs/info/6a95ee41cabc9f6703e1b0ce) |
-| **Turner Construction Company** | Summer 2027 Construction Intern - Chicago | Chicago, IL | Internship | 2026-09-02 ~8:11 PM | [Apply](https://jobright.ai/jobs/info/6a989f45dd171c72857934d3) |
 | **Cummings Electrical** | Electrical Construction Management Intern | Fort Worth, TX | Internship | 2026-09-02 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6a988b1983fc63335763221f) |
 | **Quiddity** | Construction Management Intern - Summer 2027 | Houston, TX | Internship | 2026-09-02 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6a91cd238e59685453377df0) |
 | **Harold K Jordan & Co., Inc.** | Construction Intern | North Carolina | Internship | 2026-09-02 ~5:20 PM | [Apply](https://jobright.ai/jobs/info/6a98738511f73b6462c8ebe5) |
@@ -1386,5 +1386,5 @@
 | **The Boldt Company** | Project Engineer - Healthcare Construction Project | Lawton, OK, USA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4bd244971cd25b06f986a1) |
 | **CMTA, Inc.** | Construction Management Intern/Co-op Fall 2026 - Energy Solutions* | Louisville, KY | Internship | 2026-07-06 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a4b94645d7b097d2df3d929) |
 | **Delve Underground** | Construction Inspector/Field Engineer | New York,NY,US | Entry-level job | 2026-07-06 ~5:56 AM | [Apply](https://jobright.ai/jobs/info/69fe4eb67714cd50b910047d) |
-| **Interlaken, Inc. PDX** | Heavy Civil Construction Project Engineer | Gresham,OR,US | Entry-level job | 2026-07-04 ~5:53 PM | [Apply](https://jobright.ai/jobs/info/6a48fdc4971cd25b06f94d41) |
+| **Interlaken, Inc. PDX** | Heavy Civil Construction Project Engineer | Gresham,OR,US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48fdc4971cd25b06f94d41) |
 | **FlatironDragados** | Preconstruction Intern | San Diego, CA, US | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/699fce51ce78e77b4fe5b902) |

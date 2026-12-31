@@ -2,10 +2,21 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-332 postings from the last 90 days, newest first. Updated 2026-12-31.
+341 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hatch** | Site/Civil Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aecb81c3967d67f6359f002) |
+| **Bohler** | Entry Level Civil Engineer - Land Development | Warren, NJ | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a9061630bd89e205d249e71) |
+| ↳ | Entry Level Civil Engineer - Land Development | Melville, NY | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aee17c8c7498922fe0c7b3c) |
+| ↳ | Entry Level Civil Engineer - Land Development | Ridgewood, NJ | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a90614a2e254e06fb9f079c) |
+| ↳ | Entry Level Civil Engineer - Land Development | Red Bank, NJ | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a906155a198864866760ae8) |
+| ↳ | Entry Level Civil Engineer - Land Development | Towson, MD | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ae909fd061d6d7ff3d7fd6f) |
+| ↳ | Entry Level Civil Engineer - Land Development | Herndon, VA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a849fd9d34f700f87fb9bb9) |
+| ↳ | Entry Level Civil Engineer - Land Development | Richmond, VA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a84bc4358ded76ad8fe9244) |
+| ↳ | Entry Level Civil Engineer - Land Development, December 2026 Grad | Warrenton, VA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a84bbf42f4f0014cae22826) |
+| ↳ | Entry Level Civil Engineer - Land Development | Albany, NY | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aee17adc7498922fe0c7b10) |
+| ↳ | Entry Level Civil Engineer - Land Development | Warrenton, VA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a84bbe8e12474455273c35b) |
 | **Larson Design Group** | Summer Intern - Land Development | Williamsport, PA | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6afe0baff3e7976cc610b65c) |
 | **Michael Baker International** | Civil Associate I (Drainage Design EIT) | Midvale, UT | Entry-level job | 2026-12-31 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b21a4011622c669628fccb1) |
 | **HDR** | Site Civil Coordinator/EIT | Los Angeles, CA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6ae12a9c05a39c3e2c710a6d) |
@@ -102,8 +113,7 @@
 | **VHB** | Land Development Intern- Winter 2027 | Bedford, NH | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b21204bab701e690cbd67) |
 | **Bohler** | Civil Engineering Intern - Land Development, Summer 2027 | Atlanta, Georgia | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a8483c7e459fa3baa85ed71) |
 | **HDR** | Site Civil Engineering Intern | Boise, ID | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b1ad8a88a4d453428afd83c) |
-| **Hatch** | Site/Civil Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aecb81c3967d67f6359f002) |
-| **HDR** | Site Civil Engineering Intern (Buildings) | Boise, ID | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1ad30d49662caa721adbe3) |
+| ↳ | Site Civil Engineering Intern (Buildings) | Boise, ID | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1ad30d49662caa721adbe3) |
 | ↳ | Site Civil Intern | Saint Louis Park, MN | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6aa8250f654b2a9424cfafa2) |
 | ↳ | Site Civil Intern | Lexington, KY | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6ada5b383a69033df22581e3) |
 | ↳ | Site Civil Intern (Spring 2027) | Saint Louis Park, MN | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6b0dfdaf39539c788e6de23f) |
@@ -220,8 +230,7 @@
 | **Woolpert** | Site Civil Engineer Intern (Summer 2027) | Charlotte, NC | Internship | 2026-11-07 ~9:49 AM | [Apply](https://jobright.ai/jobs/info/6ab5968d634ec6aa7c0d04a1) |
 | **Benesch** | Civil Site/Land Development Internship | Raleigh, NC | Internship | 2026-11-07 ~9:49 AM | [Apply](https://jobright.ai/jobs/info/6aef24ee8022f8ddd319cd5a) |
 | **Westwood Professional Services** | Site Design Engineering Intern | Plano, TX | Internship | 2026-11-07 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a98944ec8ed473c5c764f27) |
-| **Bohler** | Entry Level Civil Engineer - Land Development | Towson, MD | Entry-level job | 2026-11-06 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6aee5a64bd2f33eea72db63e) |
-| ↳ | Civil Engineering Intern - Land Development, Summer 2027 | Frisco, TX | Internship | 2026-11-06 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a849fb4d34f700f87fb9ba3) |
+| **Bohler** | Civil Engineering Intern - Land Development, Summer 2027 | Frisco, TX | Internship | 2026-11-06 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a849fb4d34f700f87fb9ba3) |
 | ↳ | Civil Engineering Intern - Land Development, Summer 2027 | Charlotte, NC | Internship | 2026-11-06 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a849fc22f4f0014cae21b42) |
 | ↳ | Civil Engineering Intern - Land Development, Summer 2027 | Harrisburg, PA | Internship | 2026-11-06 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6a849fe8e12474455273b6e0) |
 | **Fuss & O'Neill** | Internship - Land Development | Providence, RI | Internship | 2026-11-06 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6a986d0bdef18223c854f5c7) |

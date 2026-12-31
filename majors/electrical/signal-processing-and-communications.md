@@ -2,12 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-187 postings from the last 90 days, newest first. Updated 2026-12-31.
+188 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Plano, TX | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368ac22b2a00ec06fccd1c) |
+| **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, NJ | Research | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b10abb854b2ba99e32cc23a) |
+| ↳ | 2027 Summer Intern, AI Wireless Research | Plano, TX | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368ac22b2a00ec06fccd1c) |
 | **BAE Systems** | Digital Signal Processing Engineer (DSP Engineer) | Hudson, NH | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b19fd5e8eda238cfd980d87) |
+| **Samsung Research America** | Summer Intern - AI Wireless Research | Plano, TX | Research | 2026-12-31 11:27 AM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) |
 | **Intuitive Machines** | Communications Test and Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb891306c0aac84dd96ce7) |
 | **Tetra Tech** | Electrical & Telecommunications Engineer I | Ann Arbor, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647d658d1f6812415216b) |
 | ↳ | Electrical & Telecommunications Engineer I | Detroit, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647c158d1f68124152162) |
@@ -25,7 +27,6 @@
 | **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Vancouver) | Vancouver, WA | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a5a253dbcd7bb0212ec) |
 | **Nokia** | Bell Labs Radio Systems 6G Intern | Murray Hill, NJ | Internship | 2026-12-25 ~5:04 AM | [Apply](https://jobright.ai/jobs/info/6b18348a125a56f8b6ca08af) |
 | **RTX** | Systems Engineer I - Signal Processing (Onsite) | Tucson, AZ | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1b08da8bc4b81ca059e7a5) |
-| **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, NJ | Research | 2026-12-24 ~12:47 PM | [Apply](https://jobright.ai/jobs/info/6b10abb854b2ba99e32cc23a) |
 | **HDR** | Information and Communications Technology (ICT) Intern/Co-Op | Charlotte, NC | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b1098d26429fb42eecfa30b) |
 | **The Aerospace Corporation** | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | Internship | 2026-12-22 ~7:17 PM | [Apply](https://jobright.ai/jobs/info/6b2adcc10f76006e96e0d402) |
 | **BAE Systems** | Communication Systems Electrical Engineer (Entry Level) | Saint Inigoes, Maryland | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1820f7f28a70c90949573b) |

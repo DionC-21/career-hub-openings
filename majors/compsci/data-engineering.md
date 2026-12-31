@@ -2,15 +2,19 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-557 postings from the last 90 days, newest first. Updated 2026-12-31.
+559 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dev10** | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b36317758d1f68124151f93) |
+| **Northwestern Mutual** | Data Engineer 1 | Milwaukee, WI | Entry-level job | 2026-12-31 | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) |
 | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Internship | 2026-12-30 6:14 PM | [Apply](https://careers.genmab.com/global/en/job/R18979) |
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
 | **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
+| **Northwestern Mutual** | Data Engineer I | Milwaukee, WI | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b369f5adc2f7ffbf87d88c6) |
+| **AAA Auto Club Enterprises** | D & A Associate Data Engineer | Costa Mesa, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36a2446887318a209d0d83) |
 | **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **TAIRC** | Data Engineer | Indiana | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b342b318a2fac6e2201d434) |
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
@@ -123,7 +127,6 @@
 | **Philips** | Co-op-Data Engineering-Reedsville, PA-July-December 2027 | Reedsville, Pennsylvania | Internship | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6a96f371246d697dcee0228a) |
 | **NationsBenefits** | Data Engineer 1 | Plantation, FL | Entry-level job | 2026-12-17 5:26 AM | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | **Global Partners** | Data Engineer Intern | Newton, MA | Internship | 2026-12-17 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
-| **AAA Auto Club Enterprises** | D & A Associate Data Engineer | Costa Mesa, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b25912214df4cb6e63c5783) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6b22ffb91088b4cc18e463cd) |
 | **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
 | **University of Phoenix** | Data Engineer Summer 2027 Internship | Phoenix, AZ | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b23169dd650a1260a42aa27) |
@@ -140,7 +143,6 @@
 | **Ellington Management Group** | SPRING + SUMMER 2027 CO-OP – SOFTWARE DEVELOPER / DATA ENGINEER | New York, NY | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b226c40714c4b0694cebd66) |
 | **EY** | Tax Technology and Transformation - Finance Transformation - Data Engineer - Analyst | New York, NY | Entry-level job | 2026-12-16 ~5:41 AM | [Apply](https://jobright.ai/jobs/info/6b218ec5232bf49fe2e733c4) |
 | **Takeda** | Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
-| **Dev10** | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
 | **CoorsTek** | Data Engineer 1 | Golden, CO | Entry-level job | 2026-12-16 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
 | **AAA Auto Club Enterprises** | D&A Data Engineer | Costa Mesa, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b2330a41088b4cc18e48009) |
 | **B4Corp** | 812316 Database Administrator $160,000.00 | Sterling, VA | Entry-level job | 2026-12-15 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b21fd42229dc368d4afad14) |

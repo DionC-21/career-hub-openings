@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Instructure** | L1 Support Engineer - Spanish Bilingual | Remote | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6ae2326e6679108488c48ce8) |
+| **Amazon** | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | Boston, MA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8) |
 | **Commure** | Forward Deployed Engineer | Mountain View, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b33527cc9f6180057495cca) |
 | **Applied Intuition** | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6a98702cdd171c728579243f) |
 | **Orchard** | Forward Deployed Robotics Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a5723b410c4d945d864d1ab) |
@@ -410,13 +412,11 @@
 | **Integrity Management Consulting** | Systems Analyst (Jr.) - TS/SCI | Washington, DC | Entry-level job | 2026-12-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1ad5891cfd1407e7fde601) |
 | **Snorkel AI** | IT Operations Engineer | San Francisco, CA (Hybrid) | Entry-level job | 2026-12-10 12:44 PM | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6285317004?gh_jid=6285317004) |
 | **Jane Street** | IT Operations Engineer | New York, NY | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad20c62673928271ba305) |
-| **Instructure** | L1 Support Engineer - Spanish Bilingual | Remote | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae2326e6679108488c48ce8) |
 | **Plaud** | IT Support Engineer (Contractor) | San Francisco, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac56d9d0e027c0f3b3aef71) |
 | **PFM** | Solutions Engineer | Philadelphia, PA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c3cc58765b02ed79b6627) |
 | **Northrop Grumman** | Computer Systems Analyst | Palmdale, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b7bf1fbb32daf57ac4d17) |
 | **New Charter** | Field Support Engineer | Woburn, MA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c94a7c556152b40922b2a) |
 | **Amazon Web Services (AWS)** | Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027 | Seattle, WA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a179735e133e07b9c0d62) |
-| **Amazon** | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | Boston, MA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8) |
 | **AMD** | Lab Support Engineer | San Jose, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a16213323ac5e829eba41) |
 | **NTT DATA, Inc.** | Data Centre Service Delivery Field Support Engineer (L1) | Nevada | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19ffc6387a0d745d646f66) |
 | **Amazon** | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA; Seattle, WA; East Palo Alto, CA; NYC | Entry-level job | 2026-12-09 6:23 PM | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |

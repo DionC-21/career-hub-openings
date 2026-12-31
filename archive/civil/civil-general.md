@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,432 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,434 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **CME Associates, Inc.** | Civil Field Engineer EIT | Buffalo, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c6686c51033758f42ae1) |
+| **CME Associates, Inc.** | Civil Field Engineer EIT | Rochester, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c66f6c51033758f42ae3) |
+| ↳ | Civil Field Engineer EIT | East Syracuse, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c66a061d6d7ff3d7cf46) |
+| ↳ | Civil Field Engineer EIT | Buffalo, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c6686c51033758f42ae1) |
 | **Schnabel Engineering** | Civil Engineering Intern – Tunnels | Chadds Ford, PA | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a9579170924ae4764cadaec) |
 | **Dynamic Engineering Consultants, PC** | Civil Engineering Internship (Summer 2027) | Marlton, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc4dc8763a3a87ffc9de) |
 | ↳ | Civil Engineering Internship (Summer 2027) | Lake Como, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6a95dc50f28891320e85e766) |
@@ -1205,8 +1207,8 @@
 | ↳ | Civil Engineering Intern (Wisconsin) | Schofield, WI | Internship | 2026-07-27 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6a67c1d2872eb74f9eadad08) |
 | **ISG** | Designer - Civil | Bloomington, MN | Entry-level job | 2026-07-27 ~5:47 PM | [Apply](https://jobright.ai/jobs/info/6a551c32f2c46727285efd5f) |
 | **Haley & Aldrich** | Staff Civil Engineer or Geologist 1 | Washington, DC | Entry-level job | 2026-07-27 ~4:43 PM | [Apply](https://jobright.ai/jobs/info/6a679e642bf1fb2b71926014) |
-| **LJB Inc.** | Civil Design Engineer | Richardson, TX 75080, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a449e9bb156014e414bcd3d) |
-| ↳ | Civil Design Engineer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd16ef17a815538a0226) |
+| **LJB Inc.** | Civil Design Engineer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd16ef17a815538a0226) |
+| ↳ | Civil Design Engineer | Richardson, TX 75080, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a449e9bb156014e414bcd3d) |
 | ↳ | Civil Engineering CAD Designer | South Portland, ME 04106, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a5a2660686b4755d1e13a3a) |
 | ↳ | Civil Engineering CAD Designer | Richardson, TX 75080, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a5a266bc8e3a473cb8aa27a) |
 | ↳ | Civil Design Engineer | Miamisburg, OH 45342, USA | Entry-level job | 2026-07-27 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a43bd19105260150b71e00a) |

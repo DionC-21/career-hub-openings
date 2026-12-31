@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-132 postings from the last 90 days, newest first. Updated 2026-12-31.
+133 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hermeus** | Structures Engineering Intern - Spring/Fall 2027 | Los Angeles, CA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a97755fe4e60e4b8da5e1d0) |
 | **Intuitive Machines** | Loads and Dynamics Intern | Houston, TX | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6afc6cbd7df9c4ceafeb9fba) |
 | ↳ | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **DRMP** | Structures Intern | Orlando, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2ad3e30f76006e96e0cf8d) |

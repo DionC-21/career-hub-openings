@@ -71,4 +71,4 @@
 | **Flatiron Construction** | Cost Engineer | Renton, WA | Entry-level job | 2026-07-23 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6a55a35d8719590518d94a58) |
 | **Wharton-Smith, Inc.** | Project Engineer Intern - Water/Wastewater Plants | Jacksonville, FL Office, 8649 Baypine Road, Jacksonville, Florida of America | Internship | 2026-07-13 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6a433251cbf92c7bcd36ecd7) |
 | **WSP** | Project Controls Engineer | 888 South Figueroa Street, Los Angeles, CA, 90017, US | Entry-level job | 2026-07-11 ~11:03 AM | [Apply](https://jobright.ai/jobs/info/6a3079a9093df201d07b1aad) |
-| **FlatironDragados** | Cost Engineer | Renton, WA, US | Entry-level job | 2026-07-04 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/6a2098adca8f0b365d7a238c) |
+| **FlatironDragados** | Cost Engineer | Renton, WA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2098adca8f0b365d7a238c) |

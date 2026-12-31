@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **EXP** | Electrical EIT / Engineering Trainee (Mining) | Coral Gables, FL | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afca2c8d86c15318a38cb4b) |
+| **EXP** | Electrical EIT / Engineering Trainee (Mining) | Coral Gables, FL | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afca2c8d86c15318a38cb4b) |
 | **HDR** | Electrical EIT/Designer | Arlington, VA | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6aecbfcca9ea762a04091b0f) |
 | ↳ | Electrical EIT/Designer | New York, NY | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b0da78339539c788e6daaaf) |
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |

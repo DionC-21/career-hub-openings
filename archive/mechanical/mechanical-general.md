@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **KION Group** | Mechanical Engineer (New Graduate / Early Career) | Salt Lake City, UT | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b05f58f45a65b5da366d058) |
 | **Collins Aerospace** | Mechanical Engineer I (Onsite) | Richardson, TX | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b06456d71c8f4e3660ec968) |
 | ↳ | Mechanical Engineer I (Onsite) | Sterling, VA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b06825c67bccf421e6f98a7) |
 | **Clayco** | Mechanical Engineer I - Mission Critical | Chicago, IL | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b05feaa0e7eacd1ea645292) |
@@ -3005,4 +3006,3 @@
 | **Applied Technical Services, LLC** | Entry-Level Mechanical Engineer (57201) | Cincinnati, OH | Entry-level job | 2026-08-03 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a5e6d6867b2850e77df11e2) |
 | **Mission Technologies, a division of HII** | Mechanical Engineer Job Details / HII's Mission Technologies division | Syracuse, NY | Entry-level job | 2026-08-03 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6a56a14910c4d945d864af55) |
 | ↳ | Mechanical Engineer (Engineer Mechanical 2)- 29510 | Eglin AFB, Florida | Entry-level job | 2026-08-03 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6a623449f805ef6ff423169e) |
-| **BAE Systems, Inc.** | Mechanical Engineering Coop (Summer/Fall 2027), Onsite | Cedar Rapids, IA | Internship | 2026-08-03 ~2:43 PM | [Apply](https://jobright.ai/jobs/info/6a70cd181003bd7b70d6cbb2) |

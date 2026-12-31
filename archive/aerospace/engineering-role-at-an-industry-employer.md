@@ -8,6 +8,10 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems, Inc.** | Systems Engineer | Fort Wayne, IN 46809 | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b060c44460ce5352ae3db8a) |
+| **L3Harris Technologies** | Intern, Information Security Systems Engineer (Salt Lake City, UT) | Salt Lake City, UT | Internship | 2026-11-22 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6b0340a0f8aac3fb5bbe3f4a) |
+| **Astranis Space Technologies** | Production Quality Intern (Winter 2027) | San Francisco, CA | Internship | 2026-11-22 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aade86f2e757fcb5c8baa1b) |
+| **Raytheon** | Systems Engineer I - Secure Systems (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-11-22 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa4034e422289703bd64a7b) |
 | **BAE Systems** | Sentinel Systems Engineer | Hill Air Force Base, UT | Entry-level job | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6af5503636c61b4fbd7705b9) |
 | **Agile Space Industries** | Summer Intern 2027 / Test Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b022069fbf556e62aa2b290) |
 | ↳ | Summer Intern 2027 / Materials & Process Engineer | Durango, CO | Internship | 2026-11-21 ~9:48 PM | [Apply](https://jobright.ai/jobs/info/6b021cffa950ebd73b60bf6f) |
@@ -3004,7 +3008,3 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | ECAD Design Engineer I (Remote) | United States | Entry-level job | 2026-08-25 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a8d5ec347679c68bf5e2c12) |
 | ↳ | Mechanical Engineer I - Controls and Actuation Systems | Tucson, AZ | Entry-level job | 2026-08-25 ~7:41 AM | [Apply](https://jobright.ai/jobs/info/6a8d5ea72f736c304f2a94ac) |
 | ↳ | Systems Engineering Test Equipment Intern (Summer 2027) | El Segundo, CA | Internship | 2026-08-25 ~7:01 AM | [Apply](https://jobright.ai/jobs/info/6a8d5ea9a5639a4810325b81) |
-| **RTX** | Mechanical Engineer I | Marlborough, MA | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f07eca10ee661e24d6152) |
-| ↳ | Multi-Product Power & Digital Electrical Engineer I – Onsite | McKinney, TX | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a8f7be27c32860d14cf5f7f) |
-| **Lockheed Martin** | Chemical Engineer Asc - Early Career | Camden, AR | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a9038b62e254e06fb9efb14) |
-| ↳ | EMI/EMC Systems Engineer | Littleton, CO | Entry-level job | 2026-08-25 | [Apply](https://jobright.ai/jobs/info/6a909d97a19886486676225a) |

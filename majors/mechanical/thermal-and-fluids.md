@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | Redmond, WA | Research | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d30dc2f7ffbf87d84df) |
 | **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b3650712b2a00ec06fcc0cf) |
 | **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6aedeaa4c7498922fe0c58fc) |
 | **Syska Hennessy Group** | Plumbing Engineer I | Washington, DC | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6aa09b6d3b5aa83237b0a2ac) |
@@ -189,7 +190,6 @@
 | **Microsoft** | Thermal Engineer - XBOX | Mountain View, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1aecd6e958dcd034885dd5) |
 | **IPS-Integrated Project Services** | Mechanical Engineer I (HVAC Facility Design) | Burlington, MA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a284e041dbd8437bebca4ad) |
 | **United Wholesale Mortgage** | 2027 HVAC Building Engineering Summer Internship Program | Pontiac, MI | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6ae8b294a2a252e21942855b) |
-| **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | Redmond, WA | Research | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1ad144c431073053251f2e) |
 | **Vertiv** | Thermal Site Based Services Intern (Summer 2027) | Westerville, OH | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6a8ddffea5639a4810328311) |
 | **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **Henkel** | Application Engineering Thermal Automotive Intern Summer 2027 | Chanhassen, MN | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6aa9df6e3387a3d9b67d7962) |

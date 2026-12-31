@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-876 postings from the last 90 days, newest first. Updated 2026-12-31.
+877 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Black & Veatch** | Civil Engineer Intern - Water (Charleston) | Charleston, SC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1adb31b24cbc6d6832a90b) |
 | **HDR** | Water/Wastewater Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6abb69158d6cbd13c60f06c0) |
 | ↳ | Water/Wastewater Engineering Intern- KY | Lexington, KY | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ab619c04873fd3fd852cc5a) |
 | ↳ | Water/Wastewater Intern | Kansas City, MO | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6a984c06def18223c854e84e) |

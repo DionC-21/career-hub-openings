@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP** | Geotechnical Engineering Intern - Summer 2027 | Birmingham, AL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afc90706919d6792ef9f2fa) |
 | **STV** | Geotechnical Lab and Field Services Intern - Summer 2027 | Glasgow, KY | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6ae0db25de23f466ec8b98f3) |
 | **Terracon** | Intern - Geotech Dept. | Houston, TX | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6b33e8917705faf5cbe8bd0d) |
 | ↳ | Intern (Geotechnical) | Tucson, AZ | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6b2ac69790afa188b0bce232) |
@@ -264,7 +265,6 @@
 | ↳ | Geotechnical Engineering Intern | Houston, TX | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6ac3cd580e027c0f3b3a7754) |
 | **Kleinfelder** | Entry Level Geotechnical Engineer | Denver, CO | Entry-level job | 2026-12-10 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6afe3c3f0cde47528ec13181) |
 | **GEI Consultants, Inc.** | Staff Geotechnical Engineer | Sacramento, CA | Entry-level job | 2026-12-09 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6a4015753bfa967791ebfe5a) |
-| **WSP** | Geotechnical Engineering Intern - Summer 2027 | Birmingham, AL | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6afc90706919d6792ef9f2fa) |
 | **ECS Group of Companies** | Geotechnical Internship (Level 2) | Waukesha, WI | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a6b2c48acb0a61f9dbbf86e) |
 | ↳ | Geotechnical Internship (Level 2) | Franklin, TN | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a7a04c09ee17f276dbf0ce3) |
 | ↳ | Geotechnical Internship (Level 2) | Orlando, FL | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6a7dedbbb56bea5779c026db) |

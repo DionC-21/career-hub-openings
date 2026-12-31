@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Charter Steel** | Automation and Controls Engineer Intern - Year Round | Saukville, WI | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa8641182e82a31997c5b22) |
+| **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
 | **ACCIONA** | SCADA/Network Engineer Intern | Chicago, IL | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1b21428bc4b81ca059f37a) |
 | **GenScript** | Automation Engineer | Piscataway, NJ | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6a8c952e581f2d7bfdfe491f) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | Buffalo, NY | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
@@ -118,7 +120,6 @@
 | **SpaceX** | Automation & Controls Engineer (Raptor Manufacturing Systems) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a45c6c6076271587529e014) |
 | ↳ | Welding Automation Engineer, Chamber and Nozzle (Raptor) | Hawthorne, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aac8cb23d96632d741ab597) |
 | ↳ | Manufacturing Automation Engineer, Solar (Starlink) | Redmond, WA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ae91674a2a252e21942cb1c) |
-| **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
 | **Zekelman Industries** | Electrical and Controls Engineer - Intern | Rochelle, IL | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6af39e6cf6053e296fc7eabb) |
 | **Harris** | Building Automation Intern | Boise, ID | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aa0b2765b2d5633ef3c0353) |
 | ↳ | Building Automation Intern | Sioux Falls, SD | Internship | 2026-12-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6adbd5920a4cc7090f9754fd) |
@@ -448,8 +449,7 @@
 | **ASML** | Automation Engineer | Wilton, CT | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c11664818b9566e3184ed) |
 | **Beyond New Horizons** | Early Career Electrical Controls Engineer | Arnold Air Force Base, TN | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b19fd80685272d144c26696) |
 | **Parsons Corporation** | Missile Guidance & Control Systems Intern (Summer 2027) | Huntsville, AL | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b134ea994d171c12f0e1307) |
-| **Charter Steel** | Automation and Controls Engineer Intern - Year Round | Saukville, WI | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6aa8641182e82a31997c5b22) |
-| ↳ | Electrical Controls Engineer Intern (Summer 2027) | Milwaukee, WI | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6ad0022bc9f40bec907ff5bc) |
+| **Charter Steel** | Electrical Controls Engineer Intern (Summer 2027) | Milwaukee, WI | Internship | 2026-12-09 ~4:25 PM | [Apply](https://jobright.ai/jobs/info/6ad0022bc9f40bec907ff5bc) |
 | **QuEra Computing Inc.** | Control Systems & Site Reliability Engineering Co-op | Boston, MA | Internship | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b05ba2ed43f730eab5956ed) |
 | **Noblis** | Control Systems Engineer | Philadelphia, PA | Entry-level job | 2026-12-09 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0b0925a5afc94bd2c622a) |
 | **Ahold Delhaize USA** | IT Risk and Controls Intern | Carlisle, PA | Internship | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b1849fa2577beec1bc155b2) |

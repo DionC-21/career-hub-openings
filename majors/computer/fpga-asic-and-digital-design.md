@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Upscale AI** | Principal DFT Engineer | Santa Clara, CA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b358cdf4c09c305ccd93a46) |
 | **NVIDIA** | ASIC Physical Design Engineer, Netlisting - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b0763046c5083822fdc91e6) |
 | ↳ | ASIC Verification Engineer - New College Grad 2027 | Austin, TX | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b1b712e62673928271be02a) |
 | **Amazon** | ASIC Engineer | Cupertino, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b184813125a56f8b6ca162f) |
@@ -28,7 +29,6 @@
 | ↳ | Design Verification Engineer - SoC | Mountain View, CA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a2d943f510bd6ac4e8918) |
 | **Intel** | RTL Design Engineer | Austin, TX | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6af38d1a4ac248020e8d248e) |
 | **AMETEK** | FPGA Engineering Intern | San Diego, CA | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b1a4d16857c8513ea4d468d) |
-| **Upscale AI** | Principal DFT Engineer | Santa Clara, CA | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b358cdf4c09c305ccd93a46) |
 | **MITRE** | Associate FPGA / ASIC Design Engineer | Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117605) |
 | **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
 | **Qualcomm** | SoC Power Design Engineer | San Diego, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6b34b6bf8c97ce6de297a137) |

@@ -2,12 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-799 postings from the last 90 days, newest first. Updated 2026-12-31.
+801 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Microsoft** | Research Intern - Azure Research, Systems | United States | Research | 2026-12-31 3:04 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
+| **Samsung Research America** | Information-Theoretic Foundations of On-Device Intelligence Intern | Plano, TX | Internship | 2026-12-31 10:34 AM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002) |
 | **Betty** | Junior Insights Analyst | London, UK | Entry-level job | 2026-12-31 4:51 AM | [Apply](https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007) |
 | **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, WA | Research | 2026-12-30 9:46 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) |
 | **WK Kellogg Co** | Temporary Student Support - Retail Strategy | Battle Creek, MI | Entry-level job | 2026-12-30 7:16 PM | [Apply](https://jobs.wkkellogg.com/us/en/job/18406) |
