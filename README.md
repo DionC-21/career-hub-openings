@@ -4,16 +4,16 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,922 | 645 | 3,779 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,922 | 646 | 3,779 |
 | [Biomedical engineering](majors/biomedical/README.md) | 685 | 52 | 533 |
 | [Chemical engineering](majors/chemical/README.md) | 1,925 | 202 | 1,182 |
-| [Civil engineering](majors/civil/README.md) | 7,996 | 1,141 | 6,071 |
-| [Computer engineering](majors/computer/README.md) | 3,470 | 474 | 1,857 |
-| [Computer science](majors/compsci/README.md) | 11,581 | 2,427 | 11,945 |
-| [Electrical engineering](majors/electrical/README.md) | 6,115 | 930 | 5,575 |
-| [Environmental engineering](majors/environmental/README.md) | 3,542 | 446 | 2,178 |
-| [Industrial engineering](majors/industrial/README.md) | 5,479 | 955 | 6,947 |
-| [Mechanical engineering](majors/mechanical/README.md) | 7,512 | 1,224 | 8,543 |
+| [Civil engineering](majors/civil/README.md) | 7,996 | 1,148 | 6,072 |
+| [Computer engineering](majors/computer/README.md) | 3,471 | 476 | 1,856 |
+| [Computer science](majors/compsci/README.md) | 11,581 | 2,428 | 11,944 |
+| [Electrical engineering](majors/electrical/README.md) | 6,115 | 931 | 5,575 |
+| [Environmental engineering](majors/environmental/README.md) | 3,542 | 447 | 2,178 |
+| [Industrial engineering](majors/industrial/README.md) | 5,479 | 959 | 6,950 |
+| [Mechanical engineering](majors/mechanical/README.md) | 7,512 | 1,225 | 8,543 |
 
 ## Certificates and courses
 
@@ -87,7 +87,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (660)
 - [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (639)
 - [Robotics and autonomy hardware](majors/computer/robotics-and-autonomy-hardware.md) (140)
-- [Validation and test](majors/computer/validation-and-test.md) (139)
+- [Validation and test](majors/computer/validation-and-test.md) (140)
 - [Systems software](majors/computer/systems-software.md) (101)
 - [Computer engineering (general)](majors/computer/computer-engineering-general.md) (69)
 - [Networking and data center hardware](majors/computer/networking-and-data-center-hardware.md) (47)

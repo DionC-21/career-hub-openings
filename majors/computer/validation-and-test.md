@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-139 postings from the last 90 days, newest first. Updated 2026-12-30.
+140 postings from the last 90 days, newest first. Updated 2026-12-30.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Hardware Test Specialist, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb436dc3dff2d1c0c894e) |
 | **K2 Space Corporation** | Hardware Reliability Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afcf0f8e8a9612f4e0dd2c9) |
 | **New Eagle** | Hardware Test Engineer | Ann Arbor, MI | Entry-level job | 2026-12-28 10:57 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1) |
 | **Vertiv** | System Test Engineering Intern (Summer 2027) | Delaware, OH | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6ac0127fd9621c5b2839624a) |

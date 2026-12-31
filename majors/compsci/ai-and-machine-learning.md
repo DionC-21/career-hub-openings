@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Anthropic** | Anthropic Fellows Program, AI Safety & Security | United States | Internship | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a53cda88a74e077472f9aa9) |
 | **Uniland Development Company** | AI & Applications Developer | Amherst, NY | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3572d04c09c305ccd93183) |
 | **NuAxis Innovations** | Junior Full Stack & AI Developer | Washington, DC | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b356d3223c9935090aece79) |
 | **Aflac** | IT Data Engineer I (AI/LLM's) | Columbus, GA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b2b5792154a8943532bbb79) |
@@ -1505,4 +1506,3 @@
 | **Capital One** | Current Master's, AI Engineering Internship Program - Summer 2027 | New York, NY | Internship | 2026-12-12 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6aa0177cea127c3794694e3a) |
 | **Precision Medicine Group** | Associate Research Scientist, Real World Evidence | Bethesda, MD | Research | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ae3960ec3139b475b5ae798) |
 | **Precision AQ** | Associate Research Scientist, Real World Evidence | Bethesda, MD | Research | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ae3959e77c09cb3bd4a7421) |
-| **Carrington Mortgage Services, LLC** | Analyst, AI Solutions, R1 | Franklin, TN | Entry-level job | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b00ad230f536e0ba72761a3) |

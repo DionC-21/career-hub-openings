@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-73 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+72 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,6 @@
 | **Google** | Hardware Validation Engineer, Cloud Platforms | Sunnyvale, CA | Entry-level job | 2026-08-01 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a51be108d7d3e6cf1cc2257) |
 | **Figure** | Hardware Test Intern [Fall 2026] | San Jose, CA | Internship | 2026-07-28 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6a3b037cdbedbf5680c725cf) |
 | **MDAEdge** | Junior System Test engineer | Lexington, KY | Entry-level job | 2026-07-27 | [Apply](https://jobright.ai/jobs/info/6a58805e0304e26a7e7e679d) |
-| **SpaceX** | Hardware Test Specialist, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-07-22 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6a50a9fdd5d2a327b664cd7f) |
 | **Arista Networks** | System Test Engineer Intern | Santa Clara, CA | Internship | 2026-07-22 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a609aa22a30b85637874975) |
 | **SpaceX** | Hardware Test Specialist, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-07-22 | [Apply](https://jobright.ai/jobs/info/6998d4a7e0bddb6acac7bfe4) |
 | **Figure** | Hardware Reliability Intern [Fall 2026] | San Jose, CA | Internship | 2026-07-21 | [Apply](https://jobright.ai/jobs/info/6a3b037cdbedbf5680c725cf) |

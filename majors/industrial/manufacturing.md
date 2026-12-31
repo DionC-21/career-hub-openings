@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
+| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
+| ↳ | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Schreiber Foods** | Manufacturing Engineering Intern (Summer 2027) | West Bend, WI | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b3531c054de026ba79fa4f1) |
 | **DISH TV** | Process Engineer | Englewood, CO | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2015c0a3e8a71b2c7de597) |
 | **Absolics Inc.** | Photo Process Engineer | Covington, GA | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b1afcc749662caa721af25f) |
@@ -1325,7 +1326,6 @@
 | ↳ | Mechanical Engineer (Starship Components Manufacturing) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a6d123dacb0a61f9dbc8cb0) |
 | ↳ | Manufacturing Engineer (Starship Components Operations) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af63bcf323c531f31e31260) |
 | ↳ | Manufacturing Engineer, Components Test | Redmond, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ace8ac44f3229123da3cd4a) |
-| ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
 | ↳ | Manufacturing Engineer (Raptor Valves Machining) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a729176e2b7476e7b213ea0) |
 | ↳ | New Graduate Engineer, Manufacturing (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a91b05e3603630099193c2d) |
 | **Ecolab** | Process Engineer | Phoenix, AZ | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ad68ef067bec1d0d9c70576) |

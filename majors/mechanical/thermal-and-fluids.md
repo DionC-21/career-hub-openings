@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **WSP in the U.S.** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f7354de026ba79fbd05) |
 | **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f6dd57a28677af8819d) |
 | **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
@@ -234,7 +235,6 @@
 | **SpaceX** | Construction Project Engineer (MEP) | Hawthorne, CA | Entry-level job | 2026-12-02 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6aa9904609ae03adcacddac9) |
 | ↳ | Thermal Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aea0eea913589212b1f2c43) |
 | ↳ | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a51dd9dae4052672fe9c1a9) |
-| ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
 | ↳ | Thermal Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ad92bd367bec1d0d9c8412d) |
 | **Meta** | Thermal Engineer Intern | Redmond, WA | Internship | 2026-12-02 ~11:30 AM | [Apply](https://jobright.ai/jobs/info/6ad67800950ef68d5183a1a2) |
 | **Johnson Controls** | HVAC Controls System Designer Assistant | Honolulu, HI | Entry-level job | 2026-12-02 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6b0f4288adb1c9c7ace6b892) |

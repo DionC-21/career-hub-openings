@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Littleton, CO | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b355640dc2f7ffbf87d4e58) |
 | **Varda Space Industries** | Spacecraft Systems Engineer, Flight Safety for Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b35532554de026ba79fb24b) |
@@ -26,8 +27,7 @@
 | **Lockheed Martin** | Satellite Mission Engr Asc - E1 | Huntsville, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d5) |
 | ↳ | Satellite Mission Engr Asc - E1 | Grand Forks, ND | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ac445ced9621c5b283a0bb4) |
 | **KBR, Inc.** | Software Application Developer Intern for GOES-R Series Satellites | United States | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127) |
-| **Varda Space Industries** | Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b30368f76ff64cd1eb4a250) |
-| ↳ | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
+| **Varda Space Industries** | Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles | El Segundo, CA | Entry-level job | 2026-12-26 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b30368b253dbcd7bb023bb8) |
 | **Boeing** | Satellite Systems Engineer (Associate) | CO | Entry-level job | 2026-12-26 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b22da5d1088b4cc18e4483d) |
 | **QinetiQ** | Graduate Mission Systems Engineer | Malvern, UK; Lincolnshire, UK | Entry-level job | 2026-12-26 6:33 AM | [Apply](https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors) |
 | **BAE Systems** | Optics Engineering - Payload Assembly Integration and Test Engineering Intern, Summer 2027 | Broomfield, CO | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b09c196b80cc2b409d858c7) |

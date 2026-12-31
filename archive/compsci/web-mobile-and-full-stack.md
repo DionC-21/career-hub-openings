@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-943 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+942 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -940,12 +940,11 @@
 | **MAHLE** | Web Development Intern Job Details / MAHLE | Dayton, OH, US, 45404 | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4afa984f64ba41dcb5b997) |
 | **Mission Technologies, a division of HII** | Front End Developer (Hybrid) - 28751 Job Details / HII's Mission Technologies division | Columbia, MD, Maryland | Entry-level job | 2026-07-04 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a4902475d7b097d2df3aaeb) |
 | **GenPark** | Full Stack Developer Intern | Seattle, WA | Internship | 2026-07-03 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6a486b075d7b097d2df39fe2) |
-| **LoVasco** | Software Engineer, Fullstack | Detroit, MI | Entry-level job | 2026-07-03 ~8:56 PM | [Apply](https://jobright.ai/jobs/info/6a4845def9cbb100d1ab2546) |
 | **e.Republic** | Junior Full Stack Developer | Remote (United States) | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a2afef4d3ec8317fe14669c) |
 | **Tessera Labs** | Software Engineering Intern, Frontend | Remote in the U.S. | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a0f301972b52f7225f3b865) |
 | ↳ | Software Engineering Intern, Frontend | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69d5e7434a12eb12c5e14809) |
 | **Nokia** | Web Developer Co-op/Intern | 600 March Road, Ottawa, Ontario, K2K 2E6, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/69f2b0758d8d624381aa2348) |
-| **LoVasco** | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
-| **Get Hire Technologies Inc.** | Full Stack Developer | Los Angeles, CA | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4828465d7b097d2df3970b) |
+| **LoVasco** | Software Engineer, Fullstack | Detroit, MI | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a4845def9cbb100d1ab2546) |
+| ↳ | Software Engineer - Fullstack | Detroit, Michigan | Entry-level job | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a46d2858204a812e98ca192) |
 | **GenPark** | Web Development Intern | San Jose, CA | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a47fe1af9cbb100d1ab1918) |
 | **Creatuity Corp.** | Web Development Intern - Summer 2012 | Richardson, Texas | Internship | 2026-07-03 | [Apply](https://jobright.ai/jobs/info/6a3d1c64122f340d29cef3b1) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **Quantum Space** | Propulsion Engineering Intern | Rockville, MD | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341a7829124bfbce9bcc0f) |
 | **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
 | ↳ | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
@@ -88,7 +89,6 @@
 | ↳ | Integration & Test Engineer (Starlink Propulsion) | Redmond, WA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6afdf73b8cffea7c97c8ee41) |
 | ↳ | Electric Propulsion Engineer, Mechanical - (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ae972d543826864b0fb984f) |
 | ↳ | Propulsion Thermal Analyst (Raptor Combustion Devices) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a51dd9dae4052672fe9c1a9) |
-| ↳ | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8e3703d34f700f87fd8404) |
 | ↳ | Software Engineer, Propulsion Simulation & Data Analysis | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a238098d46c0f7996084f82) |
 | ↳ | Electric Propulsion Engineer, Avionics (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6ab3f8fe7bd0813713314b7f) |
 | **Constellation** | Steam Turbine Engineer | Pasadena, TX | Entry-level job | 2026-12-01 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b0f1b469494bbeafd9b0881) |

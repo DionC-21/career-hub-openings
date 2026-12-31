@@ -55,6 +55,7 @@
 | ↳ | Water/Wastewater Engineer | Bangor, ME | Entry-level job | 2026-12-28 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b326f9176ff64cd1eb4c743) |
 | **Pentagon Technologies** | Wastewater Technician I (31220) | Portland, OR | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6afb87a406c0aac84dd96b55) |
 | **HDR** | Water/Wastewater Designer/EIT | Washington, DC | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b153f528417a14ef18636fb) |
+| ↳ | Water/Wastewater Designer/EIT | Newport News, VA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b153f4e8417a14ef18636f8) |
 | **GE Vernova** | Nuclear Thermal Hydraulics Engineer - LOCA & Containment | Wilmington, NC | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34038629124bfbce9bc553) |
 | **Apex Companies** | Landscape Technician (Stormwater) | Ashland, VA | Entry-level job | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/69fb87c887a4820e6da88aa1) |
 | **Sundt Construction** | Water/Wastewater Intern - Engineer | AZ | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6adbf68746a8cabdc1ff5cef) |
@@ -341,7 +342,6 @@
 | **HDR** | Water/Wastewater Designer/EIT | Baltimore, MD | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689d1762b44279961190f) |
 | ↳ | Water/Wastewater Designer/EIT | Roanoke, VA | Entry-level job | 2026-12-07 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b1689baa0ce988b34cf59aa) |
 | ↳ | Water/Wastewater Designer/EIT | Fulton, MD | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f53b9ba3f5e95300889) |
-| ↳ | Water/Wastewater Designer/EIT | Newport News, VA | Entry-level job | 2026-12-06 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6b153f4e8417a14ef18636f8) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) Job Details / Black & Veatch Family of Companies | Tampa, FL | Internship | 2026-12-05 ~2:12 PM | [Apply](https://jobright.ai/jobs/info/6afb704ec96cba79575bef0c) |
 | **Jacobs** | Civil or Environmental (Water/Wastewater) Engineering Intern – Summer 2027 | Cleveland, OH | Internship | 2026-12-05 ~12:09 PM | [Apply](https://jobright.ai/jobs/info/6b142ffd19a2251d9057f908) |
 | **HDR** | Stormwater Intern-RR | Round Rock, TX | Internship | 2026-12-05 ~7:50 AM | [Apply](https://jobright.ai/jobs/info/6ab6174dd85922de20ce44e3) |

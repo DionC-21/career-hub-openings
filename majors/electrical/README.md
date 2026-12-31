@@ -9,7 +9,7 @@
 | [Electrical (general)](electrical-general.md) | 1,500 | 395 | [3,000](../../archive/electrical/electrical-general.md) |
 | [Power systems](power-systems.md) | 1,195 | 127 | [807](../../archive/electrical/power-systems.md) |
 | [Controls and automation](controls-and-automation.md) | 1,198 | 133 | [644](../../archive/electrical/controls-and-automation.md) |
-| [Electronics and PCB](electronics-and-pcb.md) | 763 | 87 | [366](../../archive/electrical/electronics-and-pcb.md) |
+| [Electronics and PCB](electronics-and-pcb.md) | 763 | 88 | [366](../../archive/electrical/electronics-and-pcb.md) |
 | [Analog and RF](analog-and-rf.md) | 648 | 77 | [365](../../archive/electrical/analog-and-rf.md) |
 | [Semiconductor devices and photonics](semiconductor-devices-and-photonics.md) | 287 | 43 | [100](../../archive/electrical/semiconductor-devices-and-photonics.md) |
 | [Buildings and facilities](buildings-and-facilities.md) | 229 | 42 | [131](../../archive/electrical/buildings-and-facilities.md) |

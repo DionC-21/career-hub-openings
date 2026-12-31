@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ALTEN Technology USA** | Quality Inspection Engineer (2nd Shift) | Allentown, PA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b35845c23c9935090aed671) |
+| ↳ | Quality Inspection Engineer (1st Shift) | Allentown, PA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b35845edc2f7ffbf87d5e29) |
 | **Perfect Plastic Printing** | Quality Assurance Charter I - 2nd Shift | St. Charles, IL | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356d93dc2f7ffbf87d5703) |
 | **Olsson** | Quality Assurance/Commissioning Student Internship | Pampa, TX | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b22cb7e1088b4cc18e438b2) |
 | **OTTO Engineering, Inc.** | Quality Engineering Intern - Summer 2027 | Carpentersville, IL | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6aee011bd20350c7a5076f4d) |
@@ -69,6 +71,7 @@
 | **Visionworks of America** | Quality Assurance Tech - PM | San Antonio, TX | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b16f45cb9f85466568f15ac) |
 | **TTEC** | Quality Assurance Specialist | Charlotte, NC | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b170ad2b9f85466568f27a2) |
 | **Ascend Learning** | Associate Quality Engineer Job Details / Ascend Learning, LLC | Leawood, KS | Entry-level job | 2026-12-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6ac759f3b4b8d8fc2b43ece5) |
+| **Foster Farms** | Quality Assurance Representative (FSQA) (EP Evergreen)--Multiple Openings, Day/Night Shifts | Livingston, CA | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b2dca24c470f06583e49ad0) |
 | **Ferguson** | Quality Assurance Associate I | Upper Marlboro, MD | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b356de8d57a28677af88138) |
 | **C&S Wholesale Grocers** | Inventory Control Quality Assurance Auditor | Plant City, FL | Entry-level job | 2026-12-28 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b32d535a1c613142a3bc4ea) |
 | **Black & Veatch** | 1239 - Quality Intern | Field Assignment, Kansas | Internship | 2026-12-28 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b32cba4a1c613142a3bc0ab) |
@@ -1503,6 +1506,3 @@
 | **Nestlé** | Quality Assurance Management Development Associate | Davenport, IA | Entry-level job | 2026-11-05 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a7a03caa26ccc369f83c0ea) |
 | **Apple** | Silicon Validation Engineer | Cupertino, CA | Entry-level job | 2026-11-05 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aec9303a2661405dc2c436d) |
 | **OSI Group** | Food Science/ Quality Assurance Summer Internship 2027 - Geneva, IL | Geneva, IL | Internship | 2026-11-05 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6ab3e4310e0ae54eeea45381) |
-| **SharkNinja France** | SPRING 2027: QUALITY ENGINEERING CO-OP, SHARK (JANUARY THROUGH JUNE) | Needham, MA | Internship | 2026-11-05 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aec8578a2661405dc2c3e9f) |
-| **Entegris** | Reliability Engineer Co-Op | Bedford, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa3c57a626f9945308b311f) |
-| ↳ | Metrology Scientist Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa393ae4233a2201a2b231b) |

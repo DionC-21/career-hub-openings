@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-12-30 4:48 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4739321006) |
 | **Analog Devices** | PCB Design Co-Op (Jan-June) | Chelmsford, Massachusetts | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b176421752291562189dbe6) |
 | **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
@@ -651,7 +652,6 @@
 | **ADT** | Hardware Engineering & Connected Devices Internship | Boca Raton, FL | Internship | 2026-10-16 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6ad2b056c4290cef1412c7af) |
 | **Intel** | Circuit Design Engineer | Folsom, CA | Entry-level job | 2026-10-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ad27a49810010ec72f584fb) |
 | **ADT** | Hardware Engineering & Connected Devices Intern | Boca Raton, FL | Internship | 2026-10-16 6:11 PM | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) |
-| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-10-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Orvanta** | Avionics Engineer Internship | California | Internship | 2026-10-16 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6ad211ec25289a0b3bf53eaa) |
 | **Impulse Space** | Avionics Electrical Engineer (All Levels) | Redondo Beach, CA | Entry-level job | 2026-10-16 ~5:47 AM | [Apply](https://jobright.ai/jobs/info/6a541cc78a74e077472fabed) |
 | **Muon Space** | Harness Design Intern (Summer 2027) | San Jose, CA | Internship | 2026-10-15 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6abefeca064da25272e03f80) |

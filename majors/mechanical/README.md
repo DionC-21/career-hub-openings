@@ -10,7 +10,7 @@
 | [Manufacturing](manufacturing.md) | 1,500 | 285 | [1,951](../../archive/mechanical/manufacturing.md) |
 | [Design and product](design-and-product.md) | 1,500 | 172 | [1,508](../../archive/mechanical/design-and-product.md) |
 | [Facilities and maintenance](facilities-and-maintenance.md) | 865 | 157 | [796](../../archive/mechanical/facilities-and-maintenance.md) |
-| [Thermal and fluids](thermal-and-fluids.md) | 582 | 83 | [365](../../archive/mechanical/thermal-and-fluids.md) |
+| [Thermal and fluids](thermal-and-fluids.md) | 582 | 84 | [365](../../archive/mechanical/thermal-and-fluids.md) |
 | [Robotics and mechatronics](robotics-and-mechatronics.md) | 454 | 53 | [341](../../archive/mechanical/robotics-and-mechatronics.md) |
 | [Materials and welding](materials-and-welding.md) | 389 | 42 | [193](../../archive/mechanical/materials-and-welding.md) |
 | [Test and reliability](test-and-reliability.md) | 247 | 34 | [105](../../archive/mechanical/test-and-reliability.md) |

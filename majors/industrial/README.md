@@ -6,8 +6,8 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Manufacturing](manufacturing.md) | 1,500 | 418 | [3,000](../../archive/industrial/manufacturing.md) |
-| [Quality](quality.md) | 1,500 | 253 | [2,506](../../archive/industrial/quality.md) |
+| [Manufacturing](manufacturing.md) | 1,500 | 419 | [3,000](../../archive/industrial/manufacturing.md) |
+| [Quality](quality.md) | 1,500 | 256 | [2,509](../../archive/industrial/quality.md) |
 | [Supply chain and logistics](supply-chain-and-logistics.md) | 1,040 | 120 | [643](../../archive/industrial/supply-chain-and-logistics.md) |
 | [Operations and analytics](operations-and-analytics.md) | 578 | 57 | [318](../../archive/industrial/operations-and-analytics.md) |
 | [Industrial engineering](industrial-engineering.md) | 460 | 54 | [238](../../archive/industrial/industrial-engineering.md) |

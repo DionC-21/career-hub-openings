@@ -16,7 +16,7 @@
   },
   "Civil": {
    "kept": 1088,
-   "found": 4205
+   "found": 4206
   },
   "Computer": {
    "kept": 1235,
@@ -32,7 +32,7 @@
   },
   "Industrial": {
    "kept": 1108,
-   "found": 3385
+   "found": 3387
   },
   "Computer Science": {
    "kept": 1235,
@@ -43,12 +43,12 @@
   "aerospace": 8192,
   "biomedical": 1286,
   "chemical": 3139,
-  "civil": 14102,
-  "compsci": 42818,
+  "civil": 14103,
+  "compsci": 42817,
   "computer": 8435,
   "electrical": 13397,
   "environmental": 5794,
-  "industrial": 13397,
+  "industrial": 13400,
   "mechanical": 16916
  }
 }

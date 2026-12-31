@@ -70,6 +70,7 @@
 | ↳ | Distribution Designer I | Allentown, PA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b30e4db2b2cc6cccfe76f0f) |
 | **Pedernales Electric Cooperative** | Electrical Distribution Designer, Associate | Liberty Hill, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32cec776ff64cd1eb52109) |
 | **HKS Civil** | Dry Utility Design Engineer | Denver, CO | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b32a93da1c613142a3bb576) |
+| **1898 & Co.** | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Newton, MA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6aa1cb9b2f936e4a53dae2ea) |
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650) |
 | ↳ | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Internship | 2026-12-26 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef) |
 | **Burns & McDonnell** | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Orlando) | Orlando, FL | Internship | 2026-12-26 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2fe866241a73c892d44d67) |
@@ -105,7 +106,6 @@
 | ↳ | Electric Grid Planning Analyst | Windsor, CT | Entry-level job | 2026-12-25 ~5:36 AM | [Apply](https://jobright.ai/jobs/info/6aea9e551ba298c7777741c0) |
 | **Eaton** | Power Systems Engineer | Smyrna, GA | Entry-level job | 2026-12-25 ~5:36 AM | [Apply](https://jobright.ai/jobs/info/6b109adbfb61782b6f9d1306) |
 | **Kiewit** | Civil Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af4af623a9a26aee709fb03) |
-| **1898 & Co.** | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Newton, MA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa1cba23272060a8e3f2398) |
 | **Primergy** | Interconnection Intern | Oakland, CA | Internship | 2026-12-24 ~7:07 PM | [Apply](https://jobright.ai/jobs/info/6b2d96ba236dc79e96def39b) |
 | **National Laboratory of the Rockies** | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | Golden, CO | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b10c1b77b95ec2d6bf96311) |
 | ↳ | Graduate Intern- Mining Vehicle Analysis and Grid Integration | United States | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b22e85d93b485be54342bc6) |

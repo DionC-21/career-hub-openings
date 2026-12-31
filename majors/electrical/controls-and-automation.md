@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
 | **Albireo Energy** | Field Automation Engineer - DATA CENTERS TURKEY, TX | Lubbock, TX | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3570b04c09c305ccd9310a) |
 | **Hatch** | Controls & Automation Engineering Intern | Pittsburgh, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b20c8dda3e8a71b2c7e19cc) |
 | **Hallam-ICS** | Controls Engineer I | Mansfield, Massachusetts | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b3554a723c9935090aec469) |
@@ -36,7 +37,6 @@
 | **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
 | **Nidec Motor Corporation** | Associate Controls Engineer | Mankato, MN | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35286fdc2f7ffbf87d3c19) |
 | **DC Water** | 815009-027:Summer Intern, SCADA and Process Control | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a33115592f2f616f6bfb) |
-| **Baxter International Inc.** | Controls Engineer I (Nights) | Marion, NC | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) |
 | **Tolunay-Wong Engineers, Inc.** | Instrumentation and Deep Foundation Testing Field Engineer | Houston, TX | Entry-level job | 2026-12-28 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b332f578e18639b54389262) |
 | **Nestlé** | Electrical & Automation Engineer | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6ad63301950ef68d51837066) |
 | ↳ | Electrical & Automation Engineer Job Details / Nestle Operational Services Worldwide SA | Jonesboro, AR | Entry-level job | 2026-12-28 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6afd696ac287c018be3aab80) |

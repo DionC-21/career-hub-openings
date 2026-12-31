@@ -7,11 +7,11 @@
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
 | [Software engineering](software-engineering.md) | 1,500 | 681 | [3,000](../../archive/compsci/software-engineering.md) |
-| [AI and machine learning](ai-and-machine-learning.md) | 1,500 | 728 | [3,000](../../archive/compsci/ai-and-machine-learning.md) |
+| [AI and machine learning](ai-and-machine-learning.md) | 1,500 | 729 | [3,000](../../archive/compsci/ai-and-machine-learning.md) |
 | [Security](security.md) | 1,490 | 139 | [1,047](../../archive/compsci/security.md) |
 | [IT and support engineering](it-and-support-engineering.md) | 1,383 | 130 | [1,040](../../archive/compsci/it-and-support-engineering.md) |
 | [Cloud, DevOps and SRE](cloud-devops-and-sre.md) | 1,222 | 138 | [948](../../archive/compsci/cloud-devops-and-sre.md) |
-| [Web, mobile and full stack](web-mobile-and-full-stack.md) | 982 | 111 | [943](../../archive/compsci/web-mobile-and-full-stack.md) |
+| [Web, mobile and full stack](web-mobile-and-full-stack.md) | 982 | 111 | [942](../../archive/compsci/web-mobile-and-full-stack.md) |
 | [Systems and low-level](systems-and-low-level.md) | 727 | 81 | [384](../../archive/compsci/systems-and-low-level.md) |
 | [Data science and analytics](data-science-and-analytics.md) | 748 | 133 | [361](../../archive/compsci/data-science-and-analytics.md) |
 | [Data engineering](data-engineering.md) | 568 | 45 | [439](../../archive/compsci/data-engineering.md) |

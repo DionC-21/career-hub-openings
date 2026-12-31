@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dynamic Engineering Consultants, PC** | Civil CAD Designer | Lake Como, NJ | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a84831de459fa3baa85ed0e) |
+| ↳ | Civil Design Engineer | Lake Como, NJ | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a8483077b33d72276256640) |
+| ↳ | Civil Design Engineer | Chester, NJ | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a8483067b33d7227625663f) |
+| ↳ | Civil Design Engineer | Newark, NJ | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a88bc9025fc4e7ae3db21d0) |
 | **WSP in the U.S.** | Early Professional, Civil Engineering | Fort Worth, TX | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a999022138838706058e828) |
 | **KPFF Consulting Engineers** | CAD Drafter (Civil 3D) | Long Beach, CA, USA | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/69d968ce5356a60f40fd97f0) |
 | ↳ | CAD Drafter (Civil 3D) | Long Beach, CA | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a51e66fae4052672fe9ca3d) |
@@ -398,7 +402,6 @@
 | **WSP** | Civil Engineering Intern | Chicago, IL | Internship | 2026-12-17 ~12:05 PM | [Apply](https://jobright.ai/jobs/info/6b23f987155d4348d2e2ae6e) |
 | **Michael Baker International** | Civil Engineering Intern, Federal - Summer 2027 | Jacksonville, FL | Internship | 2026-12-17 ~12:05 PM | [Apply](https://jobright.ai/jobs/info/6aceafbc70e50ec1b37f15f1) |
 | **Ulteig** | Graduate Engineer - Civil | Colorado | Entry-level job | 2026-12-17 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b2400ea79cb96bfd8bef56e) |
-| **Dynamic Engineering Consultants, PC** | Civil CAD Designer | Lake Como, NJ | Entry-level job | 2026-12-17 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6a84831de459fa3baa85ed0e) |
 | **Kimley-Horn** | Civil Engineering Intern | Columbus, OH | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6afdb31f8cffea7c97c8c190) |
 | ↳ | Civil Engineering Intern | Akron, OH | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6afdb31af3e7976cc6107f34) |
 | ↳ | Civil Engineering Intern | Cary, NC | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b204550e336e7f922a2c281) |
@@ -413,9 +416,6 @@
 | ↳ | Civil Engineering Intern | Chicago, IL | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6af5cda38cc703bba47acf35) |
 | **Carollo Engineers** | Infrastructure Engineering Intern - Civil / Mechanical | Seattle, WA | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b063237dbad4c4bd2505171) |
 | **Kimley-Horn** | Civil Engineering Analyst - Aviation | Arlington, VA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b07299408b131a5c6578396) |
-| **Dynamic Engineering Consultants, PC** | Civil Design Engineer | Lake Como, NJ | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a8483077b33d72276256640) |
-| ↳ | Civil Design Engineer | Chester, NJ | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a8483067b33d7227625663f) |
-| ↳ | Civil Design Engineer | Newark, NJ | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a88bc9025fc4e7ae3db21d0) |
 | **HDR** | Substation Civil EIT/Coordinator | Saint Louis Park, MN | Entry-level job | 2026-12-17 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6acdd43c09635d4ede00b0ab) |
 | **Trimble Inc.** | Civil/Geo Applications Engineer - Rotational Development Program (July 2027) | Westminster, CO | Entry-level job | 2026-12-17 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6b1b067f8a4d453428afeff6) |
 | **Wilson & Company, Inc., Engineers and Architects** | Civil Engineer in Training | Las Cruces, NM | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a909afed96ad228f12622ff) |

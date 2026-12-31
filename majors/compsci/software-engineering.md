@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Jackson Laboratory** | Associate Scientific Software Engineer | Bar Harbor, ME | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b354b444aff1da020ca4546) |
+| ↳ | Associate Scientific Software Engineer | Farmington, CT | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b354e194c09c305ccd92389) |
 | **Wyetech, LLC** | SWE0-Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c) |
 | **Two Sigma** | Two Sigma Securities, Software Engineer | New York, NY | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6a34a336649fdf16292f6b17) |
 | **TikTok USDS Joint Venture** | Software Engineer, Data Foundation | San Jose, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6a6c562357120971bf3ab658) |
@@ -148,8 +150,6 @@
 | **Forj Medical** | Software Engineer Intern - Summer 2027 | Vadnais Heights, MN | Internship | 2026-12-29 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) |
 | ↳ | Design Software Engineer Intern | St Paul, MN | Internship | 2026-12-29 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) |
 | **Yazaki North America** | Intern, Software Engineer, EI Software | Canton, MI | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b0f31b431395938f8c3ed7c) |
-| **The Jackson Laboratory** | Associate Scientific Software Engineer | Bar Harbor, ME | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b354b444aff1da020ca4546) |
-| ↳ | Associate Scientific Software Engineer | Farmington, CT | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b354e194c09c305ccd92389) |
 | **Pioneer Telephone** | Internship-Software Engineer | Kingfisher, OK | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b3530bd23c9935090aeb545) |
 | **Paylocity** | Implementation Software Engineering - Intern | Pittsford, NY | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b2bd6773e6a59afa76c9858) |
 | **Parsons** | Software Engineer | Centreville, VA | Entry-level job | 2026-12-29 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027) |

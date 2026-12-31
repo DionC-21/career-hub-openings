@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Carrington Mortgage Services, LLC** | Analyst, AI Solutions, R1 | Franklin, TN | Entry-level job | 2026-12-12 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b00ad230f536e0ba72761a3) |
 | **Symbotic** | Intern - Physical AI Engineering | Wilmington, MA | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b184e11cba916cb1a635d4a) |
 | **Crocs, Inc.** | Applied AI Intern Job Details / Crocs, Inc. | Broomfield, CO | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1c648749b4975ff6bde9f6) |
 | **Qualcomm** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2026-12-12 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6afcd3682ac165125e4ccfb3) |
@@ -1860,7 +1861,6 @@
 | **Beckman Coulter Life Sciences** | Computer Science/Data AI Co-op Supply Chain | Indianapolis, IN | Internship | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aecd32ea2661405dc2c6ae3) |
 | **Baird** | Automation & AI Solutions Intern | Milwaukee, WI | Internship | 2026-11-04 | [Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1) |
 | **Helix Intelligence** | AI Research Validation Analyst Intern | New York, NY | Research | 2026-11-03 ~10:44 PM | [Apply](https://jobright.ai/jobs/info/6aea8f33440b469a1c0af0d0) |
-| **Anthropic** | Anthropic Fellows Program, AI Safety & Security | United States | Internship | 2026-11-03 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6a53cda88a74e077472f9aa9) |
 | **Atomic Machines** | Applied AI Engineer, People | Emeryville, California | Entry-level job | 2026-11-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6aea8323913589212b1f7752) |
 | ↳ | Applied AI Engineer, People | Emeryville, CA | Entry-level job | 2026-11-03 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6aea82d0440b469a1c0ae980) |
 | **ASML** | Internship- Business Systems AI | San Diego, CA | Internship | 2026-11-03 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6aea3a0bfc85f3a394331a7f) |

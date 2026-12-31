@@ -2,11 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,506 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+2,509 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Entegris** | Quality Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa406b2422289703bd64b7e) |
+| **SharkNinja France** | SPRING 2027: QUALITY ENGINEERING CO-OP, SHARK (JANUARY THROUGH JUNE) | Needham, MA | Internship | 2026-11-05 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6aec8578a2661405dc2c3e9f) |
+| **Entegris** | Reliability Engineer Co-Op | Bedford, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa3c57a626f9945308b311f) |
+| ↳ | Metrology Scientist Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa393ae4233a2201a2b231b) |
+| ↳ | Quality Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa406b2422289703bd64b7e) |
 | ↳ | Material Quality Engineering Co-Op | Billerica, MA | Internship | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa5fd7f654b2a9424cf6a86) |
 | **The Toro Company** | Quality Engineer Intern - Ditch Witch | Perry, OK | Internship | 2026-11-05 ~6:54 AM | [Apply](https://jobright.ai/jobs/info/6ab17b8ef9692ca98b049ec5) |
 | **Tesla** | Cabin Validation Engineer, Supplier Industrialization | Fremont, CA | Entry-level job | 2026-11-05 ~4:49 AM | [Apply](https://jobright.ai/jobs/info/6aec3e838d18f1312e9272e2) |

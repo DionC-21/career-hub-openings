@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-12-30 4:48 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4739321006) |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Broadview Heights, OH | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
 | **Boston Dynamics** | Mechanical Engineer Co-op, Atlas Hardware- Head | Waltham, MA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b1888ed2577beec1bc180d0) |
@@ -723,7 +724,6 @@
 | **Intel** | Circuit Design Engineer | Folsom, CA | Entry-level job | 2026-10-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ad27a49810010ec72f584fb) |
 | **IBM** | Hardware Developer Engineer Intern (Mechanical) 2027 - San Jose, CA | San Jose, CA | Internship | 2026-10-16 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6ad28c01810010ec72f58a3f) |
 | **ADT** | Hardware Engineering & Connected Devices Intern | Boca Raton, FL | Internship | 2026-10-16 6:11 PM | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) |
-| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-10-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Horizon Hobby** | Electrical Engineer - RF & PCB | Champaign, IL | Entry-level job | 2026-10-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ac813f0fcdafb60c6a47774) |
 | **Solidigm** | 2027 Graduate Hardware, Validation, and Product Engineering Internships - US | Rancho Cordova, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a9b755ffe45b8490f608587) |
 | ↳ | 2027 Undergraduate Hardware & Product Development Engineering Internships – US | Rancho Cordova, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6a9b755afe45b8490f608586) |
