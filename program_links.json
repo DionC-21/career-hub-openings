@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "links": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "result": "ok",
@@ -160,79 +160,79 @@
   "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Agents and Workflows | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/ai-for-college-students-gxgmr": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "AI for College Students | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/ai-foundations-dnq5w": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "AI Foundations | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/ai-leadership-kaf7k": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "AI Leadership | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Applied AI Foundations | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/build-with-retrieval-augmented-generation-2v6xg": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Build with Retrieval-Augmented Generation | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/design-and-build-agentic-systems-k5uke": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Design and Build Agentic Systems | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Evaluate AI Applications | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/extend-codex-workflows-4e61p": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Extend Codex Workflows | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/get-started-with-codex-jkhsq": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Get Started with Codex | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/optimize-ai-application-performance-1k50h": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Optimize AI Application Performance | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/scale-codex-across-teams-and-systems-jr83a": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Scale Codex Across Teams and Systems | OpenAI Academy",
    "final": ""
   },
   "https://academy.openai.com/public/courses/scope-ai-solutions-kjplw": {
    "result": "ok",
    "status": 200,
-   "title": "OpenAI Academy",
+   "title": "Scope AI Solutions | OpenAI Academy",
    "final": ""
   },
   "https://academy.postman.com/": {
@@ -311,6 +311,12 @@
    "result": "ok",
    "status": 200,
    "title": "Earn and Claim Digital Badges | AWS Training | AWS",
+   "final": ""
+  },
+  "https://bit.camp/": {
+   "result": "ok",
+   "status": 200,
+   "title": "",
    "final": ""
   },
   "https://bluedot.org/courses/technical-ai-safety": {
@@ -471,6 +477,30 @@
    "title": "Neo4j Certifications | GraphAcademy",
    "final": "https://graphacademy.neo4j.com/certifications"
   },
+  "https://hack.caltech.edu/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Hacktech by Caltech",
+   "final": ""
+  },
+  "https://hackfsu.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackFSU",
+   "final": "https://www.hackfsu.com/"
+  },
+  "https://hacklytics.io/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Hacklytics 2027: Digital Bloom · Data Science Hackathon at Georgia Tech",
+   "final": ""
+  },
+  "https://hackmit.org": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackMIT 2027",
+   "final": ""
+  },
   "https://hackutd.co": {
    "result": "ok",
    "status": 200,
@@ -551,11 +581,29 @@
    "title": "NASA Internship Programs - NASA",
    "final": "https://www.nasa.gov/learning-resources/internship-programs/"
   },
+  "https://iquhack.mit.edu": {
+   "result": "ok",
+   "status": 200,
+   "title": "iQuHACK – MIT's Annual Quantum Hackathon",
+   "final": ""
+  },
   "https://kicon.kicad.org/na2027/": {
    "result": "ok",
    "status": 200,
    "title": "KiCon North America 2027",
    "final": ""
+  },
+  "https://knighthacks.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "Blade | Knight Hacks Member Portal",
+   "final": ""
+  },
+  "https://lahacks.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "LA Hacks | UCLA's Student Hackathon",
+   "final": "https://www.lahacks.com/"
   },
   "https://learn.cockroachlabs.com/": {
    "result": "ok",
@@ -723,6 +771,12 @@
    "title": "AMD Open Hardware Design Competition",
    "final": ""
   },
+  "https://pennapps.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "PennApps XXVII | February 5-7, 2027",
+   "final": ""
+  },
   "https://prod65.designcon.com/en/resources/webinars.html": {
    "result": "blocked",
    "status": 403
@@ -757,6 +811,12 @@
    "title": "Trainer to the Pros — How Simpson Strong-Tie Educates the Industry -",
    "final": ""
   },
+  "https://shellhacks.net/": {
+   "result": "ok",
+   "status": 200,
+   "title": "ShellHacks 2026 - Florida's Largest Hackathon",
+   "final": ""
+  },
   "https://skillsbuild.org/learning-catalog/university-catalog": {
    "result": "ok",
    "status": 200,
@@ -781,9 +841,17 @@
    "title": "Procore Certification - Courses - Procore",
    "final": ""
   },
+  "https://swamphacks.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "SwampHacks XII",
+   "final": "https://xii.swamphacks.com/"
+  },
   "https://swe.org/apply-for-a-swe-scholarship/": {
-   "result": "blocked",
-   "status": 403
+   "result": "ok",
+   "status": 200,
+   "title": "Apply for a SWE Scholarship - Society of Women Engineers",
+   "final": ""
   },
   "https://techtrain.microchip.com/mu": {
    "result": "blocked",
@@ -835,6 +903,12 @@
    "result": "ok",
    "status": 200,
    "title": "Introduction to Linux (LFS101) - Linux Foundation - Education",
+   "final": ""
+  },
+  "https://treehacks.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "TreeHacks 2027",
    "final": ""
   },
   "https://unbound.bluebeam.com": {
@@ -1010,10 +1084,8 @@
    "final": ""
   },
   "https://www.breakthroughtech.org/programs/": {
-   "result": "ok",
-   "status": 200,
-   "title": "Programs | Break Through Tech",
-   "final": ""
+   "result": "blocked",
+   "status": "timed out"
   },
   "https://www.brookeowensfellowship.org/": {
    "result": "ok",
@@ -1281,6 +1353,12 @@
    "title": "HackerRank",
    "final": ""
   },
+  "https://www.hackillinois.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "HackIllinois 2027 | Forge Your Frontier",
+   "final": "https://hackillinois.org/"
+  },
   "https://www.hackster.io/contests": {
    "result": "ok",
    "status": 200,
@@ -1307,6 +1385,12 @@
    "result": "ok",
    "status": 200,
    "title": "NGS & Microarray Training | Hands-on or online Illumina training",
+   "final": ""
+  },
+  "https://www.innovation.fsu.edu/stopstroke": {
+   "result": "ok",
+   "status": 200,
+   "title": "General 1 — FSU Innovation",
    "final": ""
   },
   "https://www.jamesdysonaward.org/": {
@@ -1704,18 +1788,24 @@
    "status": "The read operation timed out"
   },
   "https://www.solidworks.com/solidworks-certification-program": {
-   "result": "blocked",
-   "status": "The read operation timed out"
-  },
-  "https://www.solidworks.com/sw/education/cad-certification-student-program.htm": {
    "result": "ok",
    "status": 200,
-   "title": "Academic Certification | SOLIDWORKS",
-   "final": "https://www.solidworks.com/certifications/academic-certification"
+   "title": "SOLIDWORKS Certification Program | SOLIDWORKS",
+   "final": ""
+  },
+  "https://www.solidworks.com/sw/education/cad-certification-student-program.htm": {
+   "result": "blocked",
+   "status": "The read operation timed out"
   },
   "https://www.spaceappschallenge.org": {
    "result": "blocked",
    "status": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local "
+  },
+  "https://www.spartahack.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "SpartaHack 12 | Michigan State's Official Hackathon",
+   "final": ""
   },
   "https://www.splunk.com/en_us/resources/splunk-academic-alliance.html": {
    "result": "ok",
@@ -1734,6 +1824,12 @@
   "https://www.st.com/content/st_com/en/support/learning/stm32-online-training.html": {
    "result": "blocked",
    "status": "The read operation timed out"
+  },
+  "https://www.starkhacks.com/": {
+   "result": "ok",
+   "status": 200,
+   "title": "StarkHacks",
+   "final": "https://starkhacks.com/"
   },
   "https://www.synopsys.com/community/snug/snug-silicon-valley.html": {
    "result": "ok",
@@ -1878,6 +1974,12 @@
    "status": 200,
    "title": "International Quant Championship 2026 - WorldQuant",
    "final": "https://www.worldquant.com/brain/iqc/"
+  },
+  "https://www.yhack.org/": {
+   "result": "ok",
+   "status": 200,
+   "title": "YHack 2027 · Yale's Largest Hackathon",
+   "final": ""
   }
  }
 }

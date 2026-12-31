@@ -6262,7 +6262,7 @@
    "location": "Tallahassee, FL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "PennApps (Penn)",
@@ -6285,7 +6285,7 @@
    "location": "Philadelphia, PA",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Hacktech (Caltech)",
@@ -6331,7 +6331,7 @@
    "location": "Urbana, IL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "SpartaHack (Michigan State)",
@@ -6397,7 +6397,7 @@
    "location": "College Park, MD",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "LA Hacks (UCLA)",
@@ -6419,7 +6419,7 @@
    "location": "Los Angeles, CA",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "StarkHacks (Purdue)",
@@ -6440,7 +6440,7 @@
    "location": "West Lafayette, IN",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "HackFSU (Florida State)",
@@ -6460,7 +6460,7 @@
    "location": "Tallahassee, FL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "SwampHacks (Florida)",
@@ -6480,7 +6480,7 @@
    "location": "Gainesville, FL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "Knight Hacks (UCF)",
@@ -6500,7 +6500,7 @@
    "location": "Orlando, FL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "ShellHacks (FIU)",
@@ -6520,7 +6520,7 @@
    "location": "Miami, FL",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
+   "checked_how": "opened"
   },
   {
    "company": "HackMIT (MIT)",
@@ -6534,33 +6534,13 @@
     "computer",
     "electrical"
    ],
-   "note": "More than 1,000 students. 2027 dates not posted yet; the 2026 one was September 19 to 20 with applications due in early July",
+   "note": "More than 1,000 students. The site says mid-September 2027, exact dates not posted yet; the 2026 one was September 19 to 20 with applications due in early July",
    "top": true,
    "travel": "Partial to full in past years",
    "location": "Cambridge, MA",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed"
-  },
-  {
-   "company": "HackPrinceton (Princeton)",
-   "type": "hackathon",
-   "name": "HackPrinceton",
-   "url": "https://hackprinceton.com/",
-   "cost": "Free",
-   "free": true,
-   "majors": [
-    "compsci",
-    "computer",
-    "electrical"
-   ],
-   "note": "36 hours, any college student. 2027 dates not posted yet; the fall 2026 one was November 13 to 15 with applications due September 28",
-   "top": true,
-   "travel": "Some admitted students get a partial stipend",
-   "location": "Princeton, NJ",
-   "sector": "Software and tech",
-   "checked": "2026-12-31",
-   "checked_how": "read"
+   "checked_how": "opened"
   },
   {
    "company": "MIT iQuHACK",
@@ -6602,7 +6582,7 @@
    "location": "Atlanta, GA",
    "sector": "Software and tech",
    "checked": "2026-12-31",
-   "checked_how": "listed",
+   "checked_how": "opened",
    "deadline": "2027-01-20"
   }
  ]
