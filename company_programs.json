@@ -6779,6 +6779,114 @@
    "sector": "AI labs and companies",
    "checked_how": "read",
    "checked": "2026-12-31"
+  },
+  {
+   "company": "Kleiner Perkins",
+   "type": "program",
+   "cohort": true,
+   "name": "KP Engineering Fellow, software (Summer 2027)",
+   "url": "https://jobs.ashbyhq.com/kleinerperkinsfellows/ae095fcc-c38e-4c41-814d-b562f05fa776",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "A full-time, in-person summer internship at a startup Kleiner Perkins has invested in, with a group of fellows. For students in computer science, engineering, math, physics or a related field. A listing gives the end of January 31, 2027 Pacific time as the final deadline, read as they arrive; confirm on the page",
+   "sector": "Software and tech",
+   "checked_how": "listed",
+   "deadline": "2027-01-31",
+   "location": "San Francisco Bay Area, CA",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "NASA L'SPACE Program (Arizona State University)",
+   "type": "program",
+   "cohort": true,
+   "name": "L'SPACE Mission Concept Academy and proposal writing academy (NPWEE)",
+   "url": "https://www.lspace.asu.edu/mission-concept-academy",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Free online NASA team academies, about 15 weeks with a live session one evening a week plus 10 to 20 hours of team work. For US citizens and permanent residents who are sophomores or above at a US college. Spring 2027 (January 19 to April 25) closed December 20, 2026; fall dates are not posted yet",
+   "sector": "Aerospace and defense",
+   "checked_how": "read",
+   "location": "Online",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "OpenAI",
+   "type": "program",
+   "cohort": true,
+   "name": "OpenAI Student Collective campus leads",
+   "url": "https://openai.com/student-collective/",
+   "cost": "Stipend each semester",
+   "free": false,
+   "majors": [
+    "aerospace",
+    "biomedical",
+    "chemical",
+    "civil",
+    "compsci",
+    "computer",
+    "electrical",
+    "environmental",
+    "industrial",
+    "mechanical"
+   ],
+   "note": "Undergraduates lead AI workshops and weekly build hours on their campus for a school year, 4 to 6 hours a week, in pairs. The 2026 to 2027 group is closed in the US; it asked for graduation after December 2027, and the next dates are not posted yet",
+   "sector": "AI labs and companies",
+   "checked_how": "read",
+   "location": "On your campus",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Neo",
+   "type": "program",
+   "cohort": true,
+   "name": "Neo Scholars",
+   "url": "https://neo.com/scholars",
+   "cost": "Free",
+   "free": true,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "A yearly class of undergraduates in the US and Canada who get startup founder mentors and introductions to startups. A guide says the application and a technical test come in May and June, with selection in September; 2027 dates are not posted yet, so confirm on the page",
+   "sector": "Software and tech",
+   "checked_how": "listed",
+   "checked": "2026-12-31"
+  },
+  {
+   "company": "Bessemer Venture Partners",
+   "type": "program",
+   "cohort": true,
+   "name": "Bessemer Fellows",
+   "url": "https://www.bvp.com/bessemer-fellows",
+   "cost": "Paid internship",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "note": "A paid summer role at a startup Bessemer has invested in, with a group of fellows, for undergraduate and graduate technical students. The 2027 window is not posted yet and listings disagree on timing; confirm on the page",
+   "sector": "Software and tech",
+   "checked_how": "listed",
+   "checked": "2026-12-31"
   }
  ]
 }
