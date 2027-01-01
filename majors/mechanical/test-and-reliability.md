@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Relativity Space** | Build Reliability Engineer I | Long Beach, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ae0fc6767c31ab34899f50f) |
 | **DEL REY Systems & Technology, Inc.** | Maritime EW Reliability Engineer I | Bedford, IN | Entry-level job | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b370a1958d1f68124154799) |
 | **Divergent** | Product Reliability Engineer | Torrance, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6adfd3b49a8c91d5c3589a8d) |
 | **Amazon** | System Development Engineer, Region Reliability Engineering | Denver, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aab2ff24be87a72913a3a3d) |
@@ -90,7 +91,6 @@
 | **JLL** | Junior Reliability Engineer | Charlotte, NC | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3512e958dcd0348885d3) |
 | **Firestorm** | Entry Mechanical Test Engineer | San Diego, CA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b494fb24cbc6d6832d33d) |
 | **Tesla** | Facilities Reliability Engineer | Buffalo, NY | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b0b758bc4b81ca059e900) |
-| **Relativity Space** | Build Reliability Engineer I | Long Beach, CA | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae0fc6767c31ab34899f50f) |
 | **Anduril Industries** | Field Reliability Engineer - Undersea Reconnaissance & Strike | Quincy, MA | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a95e7bdf28891320e85ef04) |
 | **SpaceX** | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08e035e133e07b9c0343) |
 | **Ingredion Incorporated** | Reliability Engineering Intern | Winston-Salem, NC | Internship | 2026-12-09 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ac819ee0e573df8adc7613b) |

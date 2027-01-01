@@ -8,13 +8,14 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Imprivata** | Quality Engineering Co-op (January-June) |  | Waltham, Massachusetts | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b069649662caa721af5b8) |
+| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | 2027 | Arlington, VA | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
 | **Eaton** | Manufacturing Engineer Co-op - Fall 2027 | Fall 2027 | Sumter, SC | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6aadbf94de327d3e210d43f9) |
 | **Eaton** | Co-op: Manufacturing Engineer |  | Sherman, TX | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6af790aad0eefb7d11b8ddfe) |
 | **Eaton** | Manufacturing Quality Engineer Co-op |  | Rumford, RI | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b18682a2577beec1bc16c20) |
 | **Eaton** | Manufacturing Engineer Co-op |  | Rumford, RI | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18687a9ba6f7c1231d4efd) |
-| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **HP Hood LLC** | Food Safety & Quality 2027 Intern/Co-Op | 2027 | Wilmington, MA | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6afdd6688cffea7c97c8d5aa) |
 | **Crane Company** | Manufacturing Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Crane Company** | Quality Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab7d57a28677af88a95) |
@@ -153,7 +154,6 @@
 | **Precision Castparts** | Quality Engineer Intern (Co-Op) |  | North Hollywood, CA | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1a401a82dc2339512e4190) |
 | **Baker Hughes** | Intern/Co-op - Manufacturing - Spring 2027 Opportunities | Spring 2027 | Pasadena, TX | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cda0dbe37db81c2bc9608) |
 | **Entegris** | IT Digital Ops & Supply Chain Data Co-Op |  | Round Rock, TX | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b259d1cfd1407e7fe0d85) |
-| **Imprivata** | Quality Engineering Co-op (January-June) |  | Waltham, Massachusetts | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b069649662caa721af5b8) |
 | **nVent** | Manufacturing Engineering Co-op (June - December 2027) | 2027 | Anoka, MN | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aa808b9a77a53f5a1576dc0) |
 | **Anduril Industries** | Winter 2027 Manufacturing Engineer Co-op | Winter 2027 | Ashville, OH | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6aa9830809ae03adcacdd9cf) |
 | **Cisco** | Systems Quality Engineer I (Co-op) - United States |  | Maynard, MA | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1a5cc118e1c1bd2ce4c896) |

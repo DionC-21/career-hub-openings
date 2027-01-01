@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IBM** | Quantum Algorithm Engineer | Research Triangle Park | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37ced6d5e448a481ebb377) |
 | **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50d1b93830dd549367c4) |
 | ↳ | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | North Chicago, IL | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50da251d77672327ec13) |
 | **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1) |
@@ -37,7 +38,6 @@
 | **Brookhaven Lab** | Student Assistant Intern - High-Frequency ASIC Design | Upton, Brookhaven, NY | Internship | 2026-12-18 | [Apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
 | **Schonfeld** | Quantitative Research Intern | Greenwich, CT | Research | 2026-12-17 3:41 PM | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) |
 | **IBM** | Quantum Control Distributed Runtime Internship 2027 | Yorktown Heights, New York | Internship | 2026-12-17 ~2:18 PM | [Apply](https://jobright.ai/jobs/info/6ae9f659a291a1db4de26525) |
-| **Man Group** | Systematic Quant Researcher Intern | London, UK | Research | 2026-12-17 12:48 PM | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **Smartodds** | Junior / Mid-level Quant Developer - Quant Research & Execution | London, UK | Research | 2026-12-17 12:18 PM | [Apply](https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution) |
 | **SESCO Enterprises** | Quantitative Research and Trading Intern | Pittsburgh, PA | Research | 2026-12-17 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ad734c8950ef68d5183eb55) |
 | **Jain Global** | Commodities Quantitative Research Extern Intern | London, UK; Houston, TX | Research | 2026-12-17 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |

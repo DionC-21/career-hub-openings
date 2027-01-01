@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2027-01-01 against 5,165 companies with an open posting.
+Checked 2027-01-01 against 5,179 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware
@@ -37,7 +37,7 @@ A name here means the public lists carried nothing for it in the last 90 days: i
 
 ## Industrial, logistics and manufacturing
 
-16 of 50 missing: American Airlines, Otis, Nike, Adidas, Under Armour, Lululemon, Anheuser-Busch, Tyson, Costco, XPO, J.B. Hunt, Flexport, Uline, Fastenal, [Milwaukee Tool](https://www.milwaukeetool.jobs/GradsAndInterns/Internships), Kohler.
+15 of 50 missing: American Airlines, Otis, Nike, Under Armour, Lululemon, Anheuser-Busch, Tyson, Costco, XPO, J.B. Hunt, Flexport, Uline, Fastenal, [Milwaukee Tool](https://www.milwaukeetool.jobs/GradsAndInterns/Internships), Kohler.
 
 ## Software and tech
 

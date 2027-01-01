@@ -3,24 +3,12 @@
  "major": "environmental",
  "coops": [
   {
-   "title": "Water/Wastewater/Water Resources Intern/Co-Op",
-   "company": "HDR",
-   "location": "Charlotte, NC, United States",
-   "url": "https://jobright.ai/jobs/info/6b1a19e24d6c2f815f48a752",
-   "posted": "2026-12-31",
-   "at": "2026-12-31T11:06Z",
-   "at_approx": true,
-   "subfield": "water and wastewater",
-   "term": "",
-   "intern": true
-  },
-  {
    "title": "Intern/Co-op - HES&S Safety and Industrial Hygiene (Fall 2027)",
    "company": "Marathon Petroleum Corporation",
    "location": "Findlay, OH, United States",
    "url": "https://jobright.ai/jobs/info/6aa77dba930bff471a2a3539",
-   "posted": "2026-12-30",
-   "at": "2026-12-30T14:42Z",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
    "at_approx": true,
    "subfield": "EHS and compliance",
    "term": "Fall 2027",
@@ -31,11 +19,46 @@
    "company": "Marathon Petroleum Corporation",
    "location": "Findlay, OH, United States",
    "url": "https://jobright.ai/jobs/info/6aa77c6a930bff471a2a3520",
-   "posted": "2026-12-30",
-   "at": "2026-12-30T14:42Z",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
    "at_approx": true,
    "subfield": "EHS and compliance",
    "term": "Summer 2027",
+   "intern": true
+  },
+  {
+   "title": "Energy Engineering Co-op",
+   "company": "Ameresco",
+   "location": "Worthington, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T14:32Z",
+   "at_approx": true,
+   "subfield": "sustainability and energy",
+   "term": ""
+  },
+  {
+   "title": "Water/Wastewater/Water Resources Intern/Co-Op",
+   "company": "HDR",
+   "location": "Charlotte, NC, United States",
+   "url": "https://jobright.ai/jobs/info/6b1a0a89e7b99e06befc36a6",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T12:28Z",
+   "at_approx": true,
+   "subfield": "water and wastewater",
+   "term": "",
+   "intern": true
+  },
+  {
+   "title": "Civil (Solid Waste) Intern/Co-Op",
+   "company": "HDR",
+   "location": "Raleigh, NC, United States",
+   "url": "https://jobright.ai/jobs/info/6ae1ec67829a3bada15ff3f0",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T12:28Z",
+   "at_approx": true,
+   "subfield": "remediation and waste",
+   "term": "",
    "intern": true
   },
   {
@@ -568,17 +591,6 @@
    "subfield": "environmental engineering",
    "term": "",
    "intern": true
-  },
-  {
-   "title": "Energy Engineering Co-op",
-   "company": "Ameresco",
-   "location": "Worthington, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af",
-   "posted": "2026-12-10",
-   "at": "2026-12-10T15:36Z",
-   "at_approx": true,
-   "subfield": "sustainability and energy",
-   "term": ""
   },
   {
    "title": "2027 Co-Op - Environmental Engineering",

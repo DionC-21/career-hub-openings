@@ -2,12 +2,20 @@
 
 [Co-ops and cohorts](README.md) · [Electrical engineering](../electrical/README.md)
 
-154 open co-ops, newest first. Updated 2027-01-01.
+155 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **DMC Engineering** | Electrical Engineering Co-op (UD Summer 2027) | Summer 2027 | Cincinnati, OH | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b240b21d32cd76f641e53ba) |
+| **DMC Engineering** | Electrical Engineering Co-op (UC Summer 2027) | Summer 2027 | Cincinnati, OH | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b240aaa4f423626a864b9c5) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027) | Summer 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
+| **Koch** | Georgia-Pacific Electrical Engineering Co-op |  | Green Bay, WI | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa6fb41930bff471a2a2c9d) |
+| **ASML** | Co-op - Optical Engineer (Internship) |  | Wilton, CT | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae27b2d1f9d9308370b2863) |
+| **Integrated Packaging Machinery** | Controls Engineer Intern/Co-Op 2027 | 2027 | Rockford, MI | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a906c6bd96ad228f1261286) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
 | **Anduril Industries** | Winter 2027 Electrical Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa9d74e09ae03adcacdfaac) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Spring/Summer 2027 | Mount Laurel, NJ | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
@@ -33,7 +41,6 @@
 | **Merck** | 2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op | 2027 | Cambridge, MA | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b130c04593d8542eff53a76) |
 | **MIT Lincoln Laboratory** | Rapid Prototyping Electrical Engineer Co-op - Group |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors) |
 | **MIT Lincoln Laboratory** | Printed Circuit Board Designer Co-op - Group |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors) |
-| **Integrated Packaging Machinery** | Controls Engineer Intern/Co-Op 2027 | 2027 | Rockford, MI | 2026-12-25 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6a9aa2e2fe45b8490f6041eb) |
 | **NY Creates** | Photonics Development Co-op |  | Albany, NY | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6b121939ceef8eadd2d730cc) |
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June) | Spring 2027 | Needham, MA | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6af5011e3a9a26aee70a2716) |
 | **Boston Dynamics** | Electrical Engineer Co-Op |  | Waltham, MA | 2026-12-25 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6b10575b6aaa284d4e200f08) |
@@ -74,8 +81,6 @@
 | **Newcomb & Boyd, LLP** | Mechanical Engineering and Electrical Engineering Co-Op |  | Jacksonville, FL | 2026-12-17 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b24345479cb96bfd8bf14b6) |
 | **Dana Incorporated** | Automation Engineering Intern/Co-op |  | Fort Wayne, IN | 2026-12-17 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b244bad4f423626a864e25f) |
 | **BAE Systems** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Summer/Fall 2027 | Cedar Rapids, IA | 2026-12-17 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6b11e792d9699dd7c0d8ffa3) |
-| **DMC Engineering** | Electrical Engineering Co-op (UD Summer 2027) | Summer 2027 | Cincinnati, OH | 2026-12-17 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b240b21d32cd76f641e53ba) |
-| **DMC Engineering** | Electrical Engineering Co-op (UC Summer 2027) | Summer 2027 | Cincinnati, OH | 2026-12-17 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6b240aaa4f423626a864b9c5) |
 | **Cisco** | Hardware Engineer PhD Co-op - United States |  | San Jose, CA | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6aea52ac1ba298c777771dd5) |
 | **RTX** | Avionics Computer Systems Engineering Co-op (Summer/Fall 2027) - Onsite | Summer/Fall 2027 | Cedar Rapids, IA | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ab34def762be1c53fc35a3d) |
 | **IMEG** | Electrical Engineering Co-op / Philadelphia, PA |  | Philadelphia, PA | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6ad7ca08950ef68d51843d8c) |
@@ -91,12 +96,9 @@
 | **AAM - American Axle & Manufacturing** | Kettering Controls Engineering Co-Op |  | Auburn Hills, MI | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b217b057f1a1669054cfda8) |
 | **Dematic** | Controls Engineering Intern/Co-Op |  | Henrietta, NY | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b1b3776cff1146cbfb4aa8b) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Spring 2027) | Spring 2027 | Canonsburg, PA | 2026-12-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aa8eadceff87f571fc980c1) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
 | **Hologic, Inc.** | Electrical Engineering Co-op |  | Marlborough, MA | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b1c279649b4975ff6bdd67c) |
 | **Nexus Engineering Group** | Electrical/Substation Engineering Internship or Co-Op (Summer 2027) | Summer 2027 | Maumee, OH | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6a9586e39fcec5442372d6fa) |
-| **ASML** | Co-op - Optical Engineer (Internship) |  | Wilton, CT | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6ae409bbd45dc30fb7d2e894) |
 | **Ahlstrom** | Maintenance Electrical Engineering Co-op |  | Rhinelander, WI | 2026-12-12 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a8f1799d7c91d0cf446d8b1) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
 | **CPI Electron Device Business** | MTS Electrical Engineering Co-Op |  | Beverly, MA | 2026-12-12 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6aebabf0a0b134121d99cfee) |
 | **CPI Electron Device Business** | CC Electrical Engineering Co-Op |  | Beverly, MA | 2026-12-12 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ae0fd121f9d9308370a672e) |
 | **CPI Electron Device Business** | Electrical Engineering Summer Co-Op | Summer | Beverly, MA | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6aff4b6172b9be3685290559) |
@@ -106,7 +108,6 @@
 | **Skyworks** | Radio Frequency Integrated Circuit Design Co-op |  | Andover, MA | 2026-12-11 6:23 PM | [Apply](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) |
 | **CMTA, Inc.** | Lighting Design Intern/Co-op Summer 2027 - Energy Solutions | Summer 2027 | Fairfax, VA | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae0371b065c4e77efafe867) |
 | **Rehlko** | Electrical Engineering Spring/Fall Co-op 2027 | Spring/Fall 2027 | Sheboygan, WI | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aab5d108e1bf0f764af9650) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027) | Summer 2027 | Findlay, OH | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Fall 2027) | Fall 2027 | Findlay, OH | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa87529654b2a9424cfcec2) |
 | **MSA - The Safety Company** | Intern / Co-op : Electrical Engineering, Cranberry (Summer 2027) | Summer 2027 | Cranberry Township, PA | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aff0857b88323bd981badd5) |
 | **AMETEK** | Electrical Engineering Co-op - Summer 2027 | Summer 2027 | Kent, OH | 2026-12-11 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6b14324805340fd786c52956) |

@@ -8,6 +8,11 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **TreeHouse Foods** | Packaging Engineer Co-Op 2027 | 2027 | Oak Brook, IL | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa9bb7b10b1cd4f41607632) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Charlotte, NC | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe19d9621c5b283ab6a0) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027) | 2027 | Charlotte, NC | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe26372c01f6cd73fc6d) |
+| **Carrier** | Mechanical Engineering – Co-op |  | Glen Allen, VA | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1b45d88bc4b81ca05a044f) |
+| **Textron** | Spring Co-Op - Maintenance Engineer | Spring | Wichita, KS | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3758e458d1f681241550cc) |
 | **Precision Castparts** | Metallurgy Intern (Co-Op) |  | South Gate, CA | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b24709b155d4348d2e2efae) |
 | **Precision Castpart** | Product Engineering Co-Op |  | San Leandro, CA | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36f54d58d1f68124154453) |
 | **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20616) | Spring 2027 | Andover, MA | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa1c71d2f936e4a53dae0cf) |
@@ -17,15 +22,12 @@
 | **nVent** | Mechanical Engineering and Design Co-op (January - August 2027) | 2027 | Anoka, MN | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa808dda77a53f5a1576ddd) |
 | **nVent** | Mechanical Engineering and Design Co-op (June - December 2027) | 2027 | Anoka, MN | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa808dfa77a53f5a1576de1) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Charlotte, NC | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe19d9621c5b283ab6a0) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027) | 2027 | Charlotte, NC | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe26372c01f6cd73fc6d) |
 | **Teradyne** | Design Engineer Co-op |  | North Reading, MA | 2026-12-31 11:01 AM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20614) | Spring 2027 | Andover, MA | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aa1983def23570cae244e8c) |
 | **Eaton** | Manufacturing Engineer Co-op - Fall 2027 | Fall 2027 | Sumter, SC | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6aadbf94de327d3e210d43f9) |
 | **Eaton** | Co-op: Manufacturing Engineer |  | Sherman, TX | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6af790aad0eefb7d11b8ddfe) |
 | **Eaton** | Manufacturing Quality Engineer Co-op |  | Rumford, RI | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b18682a2577beec1bc16c20) |
 | **Eaton** | Manufacturing Engineer Co-op |  | Rumford, RI | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18687a9ba6f7c1231d4efd) |
-| **Textron** | Spring Co-Op - Maintenance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e458d1f681241550cc) |
 | **Crane Company** | Manufacturing Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Crane Company** | Design Engineer Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab654de026ba79fc5e4) |
 | **Berkshire Grey** | Spring 2027 Mechanical Engineering Co-op | Spring 2027 | Bedford, MA | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35894c4c09c305ccd9396c) |
@@ -111,7 +113,6 @@
 | **PM Group** | Mechanical Engineering Co-op, For Drexel University Students - Spring/Summer 2027 cycle | Spring/Summer 2027 | Conshohocken, PA | 2026-12-19 ~9:26 AM | [Apply](https://jobright.ai/jobs/info/6ad150993d3a5aa909b39953) |
 | **Eaton** | Mechanical Engineer Internship / Co-op |  | Moon Township, PA | 2026-12-19 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6ab2928778c69ff506c3ef8e) |
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) | Summer | San Mateo, CA | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b256ecd6b78cb6383705177) |
-| **Carrier** | Mechanical Engineering – Co-op |  | Glen Allen, VA | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b1b45d88bc4b81ca05a044f) |
 | **The Vollrath Company** | Design Engineer CoOp (Summer/Fall 2027) | Summer/Fall 2027 | Sheboygan, WI | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a639b2787cef057612c9a52) |
 | **Legence** | Plumbing Engineer Intern/Co-op Summer 2027 | Summer 2027 | Lafayette, California | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6aecdd0a3967d67f635a068c) |
 | **Novelis** | Mechanical Engineer Co-Op |  | Kennesaw, GA | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6acfb1bf78d51ae69ce07819) |
@@ -170,7 +171,6 @@
 | **SharkNinja** | Spring 2027: Mechanical Engineering Co-op, Shark (January to June) | Spring 2027 | Needham, MA | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6ac7fc3afcdafb60c6a46ea3) |
 | **GAF** | Maintenance Engineer Co-Op |  | Shafter, CA | 2026-12-12 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ac6ba42064da25272e1c0fd) |
 | **Watlow** | Manufacturing Engineering Co-Op- COL |  | Columbia, MO | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b006f300f536e0ba7273c0c) |
-| **TreeHouse Foods** | Packaging Engineer Co-Op 2027 | 2027 | Oak Brook, IL | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6aa9bb7b10b1cd4f41607632) |
 | **Legence** | Mechanical Engineer Intern/Co-op Summer 2027 - Energy Solutions | Summer 2027 | Fairfax, VA | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6ad04461fe4980b99fedbf58) |
 | **Ahlstrom** | Maintenance Mechanical Engineering Co-Op |  | Rhinelander, WI | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a8f1782d7c91d0cf446d8a7) |
 | **Ahlstrom** | Mechanical Engineer Co-op, Spring 2027 | Spring 2027 | Stevens Point, WI | 2026-12-12 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a90d9498ffa38557e6cf1f3) |

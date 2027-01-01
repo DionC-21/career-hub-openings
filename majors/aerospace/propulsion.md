@@ -6,9 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sierra Space** | 2027 Summer Internship - Propulsion Engineering | Centennial, CO | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff1c17c1c02a9acd8089d7) |
+| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **Firefly Aerospace** | Internship - Propulsion Engineering - Spring 2027 | Briggs, TX | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b1a23e8acbb325ef7207d72) |
 | **Intuitive Machines** | Propulsion Intern - Aerospace Engineering | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b12727616fb26a9adf31350) |
-| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **Quantum Space** | Propulsion Engineering Intern | Rockville, MD | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b341a7829124bfbce9bcc0f) |
 | **Firefly Aerospace** | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6b171c3ab9f85466568f3448) |
 | ↳ | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b171c4dcdbb1ec8fa4abb00) |
@@ -73,8 +74,7 @@
 | ↳ | Mechanical Engineer I (Environmental/Propulsion) | Middleton, WI | Entry-level job | 2026-12-13 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b02cc8af8aac3fb5bbe3675) |
 | **Astranis Space Technologies** | Propulsion Manufacturing Intern (Winter 2027) | San Francisco, CA | Internship | 2026-12-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aadcd112e757fcb5c8ba69c) |
 | **Relativity Space** | Manufacturing Engineer I, Turbomachinery | Long Beach, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1aee2733da2cbc90ec4074) |
-| **Sierra Space** | 2027 Summer Internship - Propulsion Engineering | Centennial, CO | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6aff1c17c1c02a9acd8089d7) |
-| **Relativity Space** | Propulsion Engineer I, Combustion Devices | Long Beach, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0833b5b265c4efdb969f) |
+| ↳ | Propulsion Engineer I, Combustion Devices | Long Beach, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0833b5b265c4efdb969f) |
 | **Northrop Grumman** | 2027 Associate Propulsion Engineer/Propulsion Engineer - Promontory UT | Corinne, UT | Entry-level job | 2026-12-09 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b122175d9699dd7c0d92132) |
 | **Intuitive Machines** | Intern, Propulsion Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a102e04b7a4c0cd6a256c) |
 | **Northrop Grumman** | 2027 Associate Propulsion Engineer - Elkton MD | Elkton, MD | Entry-level job | 2026-12-08 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b16f81fcdbb1ec8fa4aa058) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **RTX** | Analog & Power Electronics Engineer I | Tucson, AZ | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) |
 | **Rivian** | UIUC Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b363bbe2b2a00ec06fcbebb) |
 | ↳ | UIUC Research Park Intern - Power Electronics | Champaign, IL | Research | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6afc88636919d6792ef9ed70) |
 | **BAE Systems** | Power Supply Test Engineer | Fort Wayne, IN | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) |
@@ -38,7 +39,6 @@
 | **GE Vernova** | Power Electronics Engineer | Findlay Township, Ohio | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b20361ba3e8a71b2c7df20d) |
 | ↳ | Engineering Intern - Power Conversion and Storage Summer 2027 | Findlay Township, Ohio | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b1c7f8090b92e4d0cd57bc5) |
 | **Harbinger** | Intern, Power Electronics Engineering | Garden Grove, CA | Internship | 2026-12-11 ~9:25 PM | [Apply](https://jobright.ai/jobs/info/6b1c91bbf37a0e9d31bf80ed) |
-| **RTX** | Analog & Power Electronics Engineer I | Tucson, AZ | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) |
 | **ITT Inc.** | Jr Power Electronics Engineer | Syracuse, NY | Entry-level job | 2026-12-11 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6aed2de2465e3d23713850a2) |
 | **EPRI** | EMT Modeling and Analysis with Inverter-Based DERs Student Engineer | United States | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afe37a08cffea7c97c91559) |
 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Research | 2026-12-09 10:49 AM | [Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us) |

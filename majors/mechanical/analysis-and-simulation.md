@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **Draper** | Acoustic and Vibration Technologies Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373f2d58d1f68124154de1) |
@@ -70,7 +71,6 @@
 | **Janicki** | Stress Analyst | Sedro-Woolley, WA | Entry-level job | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c98ad75a7562d0085d93d) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Oakland, CA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c597749b4975ff6bde57f) |
 | **Kimley-Horn** | Structural Analyst | Seattle, WA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6af21f960cb834dad9323ec2) |
-| **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Noise Control Engineering, LLC** | Entry Level Marine Sound & Vibration/Acoustical Engineer | Billerica, MA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b171717cdbb1ec8fa4ab6a2) |
 | **The Aerospace Corporation** | Space Network Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a22c74d6c2f815f48ad35) |
 | ↳ | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |

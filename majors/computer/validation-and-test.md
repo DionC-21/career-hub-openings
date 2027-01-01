@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Qualcomm** | Modem System Test Engineer - 6G/5G Data and Networking | San Diego, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6a435f874461bf091787c316) |
+| **General Matter** | Test Engineer - Electronics | Los Angeles, CA | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6a5405118a74e077472fa61f) |
+| **Viasat** | System Test Automation Engineer Intern | Germantown, MD | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6b3778c158d1f681241554f5) |
 | **SpaceX** | Software Engineer, Hardware Test & Automation (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b359be24aff1da020ca5ee0) |
 | **Shield** | Electrical Engineer, Hardware Test | Dallas, TX | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1b466bc431073053255b85) |
 | **SpaceX** | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA | Entry-level job | 2026-12-30 7:00 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
@@ -44,10 +47,7 @@
 | **Skild AI** | Hardware Validation - Electrical Engineer | San Mateo, CA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ae260b1de23f466ec8c5eae) |
 | **SpaceX** | Electrical On-orbit Hardware Reliability Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1b8182fc693377edf146da) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain System Test Planning and Database Management Intern (Internship - Summer 2027) | Superior Charter Township, Michigan | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b107eb24cbc6d6832c0ca) |
-| **Viasat** | System Test Automation Engineer Intern | Germantown, MD | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1ae4b84bab701e690c951e) |
-| ↳ | System Test Automation Engineer Intern | Carlsbad, CA | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1ae3225eb9f35750a97ec5) |
-| **Qualcomm** | Modem System Test Engineer - 6G/5G Data and Networking | San Diego, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a435f874461bf091787c316) |
-| **General Matter** | Test Engineer - Electronics | Los Angeles, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6a5405118a74e077472fa61f) |
+| **Viasat** | System Test Automation Engineer Intern | Carlsbad, CA | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1ae3225eb9f35750a97ec5) |
 | **American Honda Motor Company, Inc.** | Software & System Test Engineer | Raymond, OH | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c85b88765b02ed79b7baa) |
 | **SpaceX** | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08e035e133e07b9c0343) |
 | ↳ | Electrical Engineer, Hardware Reliability (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a08cca6d9897b41ee94fc) |

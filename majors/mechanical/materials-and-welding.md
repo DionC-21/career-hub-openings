@@ -2,17 +2,21 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-161 postings from the last 90 days, newest first. Updated 2027-01-01.
+164 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Parker Hannifin** | Metallurgical Intern Summer 2027 | Marysville, OH | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae10a8b05a39c3e2c70f687) |
+| **Relativity Space** | New Grad 2027 - Materials & Processes Engineer I | Long Beach, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6afe1bd9f170d82b39671699) |
+| **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
+| ↳ | Additive Manufacturing Materials Data Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
+| ↳ | Intern, Additive Manufacturing Materials Data | West Conshohocken, PA | Internship | 2027-01-01 ~5:25 AM | [Apply](https://jobright.ai/jobs/info/6b3755f14d43cd23618d08f0) |
 | **Precision Castparts** | Metallurgy Intern (Co-Op) | South Gate, CA | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b24709b155d4348d2e2efae) |
 | **StructaLink Group** | Materials Engineering Intern | Milwaukee, WI | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36c5472b2a00ec06fcdc43) |
 | **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
 | **Karman Space & Defense** | Material and Process Engineer I | Mukilteo, WA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b1a096b35e133e07b9c03f4) |
-| **ASTM International** | Intern, Additive Manufacturing Materials Data | West Conshohocken, PA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3755f14d43cd23618d08f0) |
 | **Freeport-McMoRan** | 2027 Summer Internship - Metallurgical Engineering - Corporate Strategic - Hybrid | Phoenix, AZ | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a04323c9935090aedcae) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences - Internship | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6ac91d51af788e6ad3b59f4d) |
 | ↳ | Process Scientist, Material and Analytical Sciences Co-Op | Ridgefield, CT | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6af7ec54cb5a5d4a77fc952d) |
@@ -91,7 +95,6 @@
 | **Tesla** | Internship, Materials Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-16 ~11:42 PM | [Apply](https://jobright.ai/jobs/info/6b235232a6f00505d4e676a4) |
 | **BAE Systems** | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Cedar Rapids, IA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6afe3e030324c008a17e5bd3) |
 | **StandardAero** | Engineering Intern (Metallurgical Engineering) | Dallas, TX | Internship | 2026-12-16 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b22d5ccd650a1260a427605) |
-| **Relativity Space** | New Grad 2027 - Materials & Processes Engineer I | Long Beach, CA | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6afe1bd9f170d82b39671699) |
 | **Vulcan Elements** | Materials & Process Intern | Research Triangle Park, NC | Internship | 2026-12-16 ~6:00 PM | [Apply](https://jobright.ai/jobs/info/6b22f518714c4b0694cf090e) |
 | **Tesla** | Internship, Materials Engineering (Summer 2027) | Austin, TX | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b23618c31da4e117d4bea91) |
 | **General Dynamics** | Materials & Process Engineer - Composites | Marion, VA | Entry-level job | 2026-12-15 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b21af4e1622c669628fd6b8) |

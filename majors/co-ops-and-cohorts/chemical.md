@@ -8,6 +8,9 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Marathon Petroleum Corporation** | Refining Chemical Engineering Intern/Co-op Fall 2027 | Fall 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa9c6aeeff87f571fc9b76a) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
 | **LSB Industries, Inc.** | Process Engineering Co-op/Intern (60430) |  | Oklahoma City, OK | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aff7d9472b9be36852929b0) |
 | **Ingevity** | Process Engineering Co-op, Spring | Spring | Covington, VA | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ae137f367c31ab3489a1967) |
 | **Regeneron** | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | 2027 | Rensselaer, NY | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
@@ -41,12 +44,10 @@
 | **CDM Smith** | Masters - Environmental Engineering COOP |  | Knoxville, TN | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b202336cc9b43b09beb3e77) |
 | **Precision Castparts** | Operations Process Control Co-Op |  | San Leandro, CA | 2026-12-14 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6b1a6d18c4310730532500c1) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Spring 2027) | Spring 2027 | Canonsburg, PA | 2026-12-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aa8eadceff87f571fc980c1) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
 | **Takeda** | Biotherapeutics Process Development Co-op – Cell Line Development: CHO Cell Engineering |  | Cambridge, MA | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1ccf162e69ff207dfbccf2) |
 | **GAF** | Process Engineer Co-Op |  | Myerstown, PA | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ac6ba3d0e027c0f3b3b40eb) |
 | **Ahlstrom** | PM35 Process Engineer Co-op, Spring 2027 | Spring 2027 | Stevens Point, WI | 2026-12-12 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6af42c559aac15a56d824d8c) |
 | **Ahlstrom** | Environmental Engineer Co-op |  | Rhinelander, WI | 2026-12-12 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a8f4faed7c91d0cf446ea7e) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
 | **Danaher** | Process Validation Engineering Co-Op |  | Fargo, ND | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6a974553b22f636c81417144) |
 | **Astronautics Corporation of America** | Process Engineering Co-Op |  | Oak Creek, WI | 2026-12-12 ~8:22 AM | [Apply](https://jobright.ai/jobs/info/6ad74fe952aa6152bb69ab64) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental Engineering (Summer 2027) | Summer 2027 | Chicago, IL | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6aaabe9176707040fb081dec) |
@@ -55,7 +56,6 @@
 | **Geosyntec Consultants** | Intern / Co-Op – Civil / Environmental Engineering |  | Richmond, VA | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6abe6d7fd9621c5b2838f1c1) |
 | **Geosyntec Consultants** | Intern / Co-Op - Civil / Environmental Engineering |  | Acton, MA | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6ac8dc25fcdafb60c6a499f0) |
 | **Geosyntec Consultants** | Intern / Co-Op - Civil / Environmental Engineer |  | Columbia, MD | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b0d878d2899ca3847387bf1) |
-| **Marathon Petroleum Corporation** | Refining Chemical Engineering Intern/Co-op Fall 2027 | Fall 2027 | Findlay, OH | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa9c6aeeff87f571fc9b76a) |
 | **Ashland** | Chemical Process Engineer Co-op/Intern |  | Calvert City, KY | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b20148a4d453428affd91) |
 | **Packaging Corporation of America** | Environmental Engineer Co Op/Intern - All Mills |  | Texas | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6ad0446ffe4980b99fedbf62) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | 2027 | Pittsburgh, PA | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |

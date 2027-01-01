@@ -2,12 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-417 postings from the last 90 days, newest first. Updated 2027-01-01.
+420 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Stuller** | Product Data Specialist | Lafayette, LA | Entry-level job | 2027-01-01 7:10 AM | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1074024209&lang=en-US) |
+| **ASTM International** | Additive Manufacturing Materials Data Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
+| ↳ | Publishing Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
+| **Pasco County** | GIS Intern - GIS, Utilities | Land O' Lakes, FL | Internship | 2027-01-01 12:00 AM | [Apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
 | **S&P Global** | Data Researcher - Data Research | Cardiff, UK | Research | 2027-01-01 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cardiff-UK/Specialist--Data-Research_333330-2) |
 | **Stuller** | Design Technologist Intern | Lafayette, LA | Internship | 2026-12-31 7:12 PM | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | **Microsoft** | Research Intern - Azure Research, Systems | United States | Research | 2026-12-31 3:04 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
@@ -17,7 +21,6 @@ The title of these roles does not name the field, so read the posting before you
 | **WK Kellogg Co** | Temporary Student Support - Retail Strategy | Battle Creek, MI | Entry-level job | 2026-12-30 7:16 PM | [Apply](https://jobs.wkkellogg.com/us/en/job/18406) |
 | **Sungrow** | Service Innovation & Development Intern | Houston, TX | Internship | 2026-12-30 6:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
 | **Idaho National Laboratory** | NRIC SI Solutions Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
-| ↳ | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | Internship | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) |
 | ↳ | Gamma/Neutron Imaging Intern | Idaho Falls, ID | Internship | 2026-12-30 6:37 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
 | **Sweetwater** | Data Products Intern | Fort Wayne, IN | Internship | 2026-12-30 6:32 PM | [Apply](https://careers.sweetwater.com/us/en/job/P-101809) |
 | **MITRE** | Autonomous Systems Intern | McLean, VA | Internship | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117720) |
@@ -202,6 +205,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Penta Group** | Media Intelligence Intern | Remote in USA | Internship | 2026-12-23 3:07 PM | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
 | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | Internship | 2026-12-23 2:43 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | **Samsung Research America** | Research Intern - Agentic Browser Research Engineer | Mountain View, CA | Research | 2026-12-23 12:14 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
+| **Eutelsat** | Technical Lead Intern | London, UK; Issy-les-Moulineaux, France; Turin, Metropolitan City of Turin, Italy | Internship | 2026-12-23 11:08 AM | [Apply](https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors) |
 | **Engelhart** | Power & Gas Research Intern | Houston, TX | Research | 2026-12-23 10:33 AM | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | **City of San Jose** | Associate Energy Specialist - Customer Programs, Energy Department | San Jose, CA | Entry-level job | 2026-12-23 3:00 AM | [Apply](https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763-0) |
 | **City of Huntsville** | GIS Technical Assistant Intern | Huntsville, AL | Internship | 2026-12-23 1:00 AM | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
@@ -328,7 +332,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Barry-Wehmiller** | Market Data and Product Value Intern | Green Bay, WI | Internship | 2026-12-11 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | **Barr** | GIS Intern - GIS | Minneapolis, MN | Internship | 2026-12-11 | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |
 | **Activision-Blizzard** | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | Internship | 2026-12-11 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
-| **ASML** | EUV End to End Industrialization Intern | Hillsboro, OR | Internship | 2026-12-11 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
 | **BioMarin** | Data Management Science Intern | Remote in USA | Internship | 2026-12-10 9:52 PM | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Internship | 2026-12-10 5:06 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 | **Legend Biotech** | Master Data Management & Governance Intern | Raritan, NJ | Internship | 2026-12-10 2:58 PM | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |

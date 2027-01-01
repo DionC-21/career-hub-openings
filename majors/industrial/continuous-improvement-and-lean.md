@@ -2,17 +2,19 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-132 postings from the last 90 days, newest first. Updated 2027-01-01.
+133 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Forward** | Productivity Engineering Intern | Santa Clara, CA | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b105c33da2cbc90ec5457) |
+| **BorgWarner** | Operational Excellence Intern (Industrial Solutions) | Hendersonville, NC | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ae203a9829a3bada16000ff) |
+| **Textron** | 2027 Internship - Continuous Improvement Leader | Wichita, KS | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b37590ed5e448a481eba24d) |
 | **Zoox** | Process Improvement - Customer Support [Summer 2027] | Foster City, CA | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6aff3195b88323bd981bcae8) |
 | **Stuller, Inc.** | Lean Management Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de826887318a209d1b69) |
 | **AffirmedRx, a Public Benefit Corporation** | Intern, Quality and Continuous Improvement | Louisville, KY | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36dec9d5e448a481eb9395) |
 | **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
 | **Simpson Strong-Tie** | Continuous Improvement - Intern | West Chicago, IL | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6b0fac2a30338aab090aca37) |
 | **Martin Marietta** | Intern, Continuous Improvement/Industrial Engineering (Summer 2027) | Salisbury, NC | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ae255f3829a3bada1603b26) |
-| **Textron** | 2027 Internship - Continuous Improvement Leader | Wichita, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37590ed5e448a481eba24d) |
 | **Vishay Intertechnology, Inc.** | Lean Intern | Yankton, SD | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6afb317704af1c9f075c4f4e) |
 | **Bildt** | Production Engineer - Lean Construction / EPC Projects | United States | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b352c6754de026ba79fa397) |
 | **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b1aa4c08bc4b81ca059bda9) |
@@ -42,7 +44,6 @@
 | **Tremco CPG Inc.** | CI Engineering Intern- Summer 2027 | 900 Opelousas St, Lake Charles, LA 70601 | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6aa08777ea127c3794697ae4) |
 | **Entegris** | Continuous Improvement Intern | Bedford, MA | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6af36e14f6053e296fc7c806) |
 | ↳ | Continuous Improvement Intern | Billerica, MA | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6af36de2769e9374033c64b2) |
-| **Forward** | Productivity Engineering Intern | Santa Clara, CA | Internship | 2026-12-24 ~4:51 AM | [Apply](https://jobright.ai/jobs/info/6b1b105c33da2cbc90ec5457) |
 | **PURIS** | Digital Operations & Continuous Improvement Intern | Dawson, MN | Internship | 2026-12-23 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6b2c074fb9c5ea21ace0a69e) |
 | **Tetra Pak** | Future Talent - Continuous Improvement Engineer | Winsted, MN | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c66294818b9566e319ebc) |
 | **Shurtape Technologies, LLC** | Continuous Improvement (LSS) Summer 2027 Internship | Hickory, NC | Internship | 2026-12-23 ~12:04 PM | [Apply](https://jobright.ai/jobs/info/6af1f86e0cb834dad93218e7) |

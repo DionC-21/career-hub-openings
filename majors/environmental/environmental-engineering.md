@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fenner Precision Polymers** | Health, Safety, and Environmental (HS&E) Intern - Summer 2027 | Manheim, Pennsylvania | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa9d83b09ae03adcacdfb23) |
+| **Tucson Electric Power** | Student Intern, Environmental Energy Resources | Tucson, AZ | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1b907da4269d0b6f88398f) |
+| **TRC Companies, Inc.** | Environmental Intern | Lowell, MA | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ac5b87c4ac55253f5d77fdc) |
 | **Barr Engineering Co.** | Geological or Environmental Engineer – Entry Level (Hybrid) | Duluth, MN | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6afdfaad758942b6422b629d) |
 | **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Arcadis** | Environmental Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ac6a75d4ac55253f5d7b605) |
@@ -167,7 +170,6 @@
 | ↳ | Environmental Intern | Houston, TX | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2462bf9692ca98b04d00d) |
 | ↳ | Environmental Intern | Madison, WI | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2462bf9692ca98b04d00c) |
 | ↳ | Environmental Intern | Boston, MA | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab261258254c44790e55278) |
-| ↳ | Environmental Intern | Lowell, MA | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab2611a1e4847ddae914471) |
 | ↳ | Environmental Intern | New York, NY | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6acfed832cc4e9d17e90b48e) |
 | ↳ | Environmental Intern | Clifton Park, NY | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab27fbb30340229a322dd51) |
 | ↳ | Environmental Intern | Greenville, South Carolina | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ab27fa9326574570a0012ea) |
@@ -281,11 +283,9 @@
 | ↳ | Intern / Co-Op - Civil / Environmental Engineer | Columbia, MD | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b0d878d2899ca3847387bf1) |
 | **ADM** | Environmental Intern - Decatur, IL | Decatur, IL | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c11d2959ce4f699bf9a76) |
 | **TRC Companies, Inc.** | Environmental Intern | Waltham, MA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aff1434c1c02a9acd8083ec) |
-| **Fenner Precision Polymers** | Health, Safety, and Environmental (HS&E) Intern - Summer 2027 | Manheim, Pennsylvania | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa9d83b09ae03adcacdfb23) |
 | **CDM Smith** | Environmental Engineer 1 | Raleigh, NC | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1b05b68a4d453428afef93) |
 | ↳ | Environmental Engineer 1 (2027 New Graduates!) | Truckee, CA | Entry-level job | 2026-12-10 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6ad5cbdeb0d1ea25e9f7a09c) |
 | **Packaging Corporation of America** | Environmental Engineer Co Op/Intern - All Mills | Texas | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6ad0446ffe4980b99fedbf62) |
-| **Tucson Electric Power** | Student Intern, Environmental Energy Resources | Tucson, AZ | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b907da4269d0b6f88398f) |
 | **City and County of San Francisco** | Junior Engineer (Environmental) [5201] - Citywide (Eligible List ID # C00498) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1c16b93830dd54935596) |
 | **Packaging Corporation of America** | Environmental Engineer - All Mills | Texas | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3e4810010ec72f59a2b) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | Pittsburgh, PA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |

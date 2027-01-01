@@ -3,6 +3,27 @@
  "major": "compsci",
  "coops": [
   {
+   "title": "Firmware Engineering Co-op",
+   "company": "Entrust",
+   "location": "Shakopee, MN, United States",
+   "url": "https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T11:31Z",
+   "at_approx": true,
+   "subfield": "systems and low-level",
+   "term": ""
+  },
+  {
+   "title": "Merchandising Intern Co-op - Advanced Analytics",
+   "company": "Dollar Tree",
+   "location": "Chesapeake, VA",
+   "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+   "posted": "2027-01-01",
+   "subfield": "data science and analytics",
+   "term": "",
+   "intern": true
+  },
+  {
    "title": "Quality, Software Validation Internship/Co-Op",
    "company": "SetPoint Medical",
    "location": "Valencia, CA, United States",
@@ -1282,17 +1303,6 @@
    "term": "2027"
   },
   {
-   "title": "Fall Software Engineer Distribution & Transportation Co-op",
-   "company": "Ahold Delhaize USA",
-   "location": "Quincy, MA, United States",
-   "url": "https://jobright.ai/jobs/info/6b04671f566251ad7b8616a2",
-   "posted": "2026-12-15",
-   "at": "2026-12-15T11:55Z",
-   "at_approx": true,
-   "subfield": "software engineering",
-   "term": "Fall"
-  },
-  {
    "title": "Demand Management Co-op",
    "company": "Tampa Bay Water",
    "location": "Clearwater, FL",
@@ -1522,17 +1532,6 @@
    "url": "https://jobright.ai/jobs/info/6ac50f8f372c01f6cd737484",
    "posted": "2026-12-10",
    "at": "2026-12-10T11:45Z",
-   "at_approx": true,
-   "subfield": "systems and low-level",
-   "term": ""
-  },
-  {
-   "title": "Firmware Engineering Co-op",
-   "company": "Entrust",
-   "location": "Shakopee, MN, United States",
-   "url": "https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212",
-   "posted": "2026-12-10",
-   "at": "2026-12-10T10:35Z",
    "at_approx": true,
    "subfield": "systems and low-level",
    "term": ""

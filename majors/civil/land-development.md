@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-157 postings from the last 90 days, newest first. Updated 2027-01-01.
+158 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **David Evans and Associates, Inc.** | Engineer-in-Training: Drainage | Boise, ID | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6ae2d6cce37c39926d3b3f57) |
+| **HDR** | Site Civil EIT/Designer | Pennington, NJ | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b243c71d32cd76f641e70ae) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Salt Lake City, UT | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ae1c13beb7e8f715a607947) |
 | **Hatch** | Site/Civil Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aecb81c3967d67f6359f002) |
 | **Bohler** | Entry Level Civil Engineer - Land Development | Warren, NJ | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a9061630bd89e205d249e71) |
 | ↳ | Entry Level Civil Engineer - Land Development | Melville, NY | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aee17c8c7498922fe0c7b3c) |
@@ -71,8 +74,7 @@
 | ↳ | Site Design Engineering Intern | Christiansburg, VA | Internship | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6a987f5aaf954907d6573a81) |
 | **Fairfax County Government** | Land Development Call Center Agent (Engineering Technician I) | Fairfax, VA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b26949614df4cb6e63c96ad) |
 | **Timmons Group** | Civil Engineer - Land Development | Richmond, VA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b243249d32cd76f641e6d27) |
-| **HDR** | Site Civil EIT/Designer | Pennington, NJ | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b242d2d155d4348d2e2cce6) |
-| ↳ | Site Civil Engineering Intern/Co-Op (Charlotte) | Charlotte, NC | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ace9777680c80c8753bdba4) |
+| **HDR** | Site Civil Engineering Intern/Co-Op (Charlotte) | Charlotte, NC | Internship | 2026-12-17 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ace9777680c80c8753bdba4) |
 | ↳ | Site Civil EIT/Coordinator | Englewood, CO | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6acdfce530e54149b59cbb53) |
 | **North Star Design LLC** | Site Civil Engineer | Flemington, NJ | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b232cca714c4b0694cf292c) |
 | **Kimley-Horn** | Land Development Civil Engineering Intern | Bradenton, FL | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b1097a1a32d5866a7ba856e) |
@@ -107,7 +109,6 @@
 | **McKim & Creed, Inc.** | Engineering Student Intern - Land Development | Newark, DE | Internship | 2026-12-12 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6a9035a98ffa38557e6cba15) |
 | **Atwell, LLC** | Civil Engineer – Land Development | Lincolnshire, Illinois | Entry-level job | 2026-12-12 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae48ba0d7424a2a828e6949) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineer (Spring 2027) | Cleveland, OH | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac79ee10e573df8adc733c3) |
-| **David Evans and Associates, Inc.** | Engineer-in-Training: Drainage | Boise, ID | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ae2d6cce37c39926d3b3f57) |
 | **Toll Brothers** | 2027 Internship Program: Land Development Intern | Reston, VA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6af60cffa4a5218a07e82c81) |
 | **Pape-Dawson** | Summer 2027 Internship - Land Development | Orlando, FL | Internship | 2026-12-10 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a975357d13b4819f39e0928) |
 | **VHB** | Land Development Intern- Winter 2027 | Bedford, NH | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b21204bab701e690cbd67) |

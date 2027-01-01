@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-375 postings from the last 90 days, newest first. Updated 2027-01-01.
+376 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
+| **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Internship | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
+| ↳ | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | Internship | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
 | **Great West Casualty Company** | Data Science Intern | South Sioux City, NE; Sioux City, IA | Internship | 2026-12-31 2:36 PM | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
 | **Honeywell Technologies** | Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern (US Person Required) | United States | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ada40fce4b94611ab85a994) |
 | **Park National Bank** | Data Engineering/Data Science Summer Internship | Newark, OH | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6ae113b71f9d9308370a778e) |
@@ -56,7 +59,6 @@
 | **Cintas** | Data Analytics Intern | Mason, OH | Internship | 2026-12-28 2:46 PM | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |
 | **Keurig Dr Pepper** | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX | Research | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951840) |
 | ↳ | Quality Data Analytics Intern - Quality Data Analytics, Research & Development | Frisco, TX | Research | 2026-12-28 2:37 PM | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951841) |
-| **Gallo** | Geospatial Data Science Intern | Modesto, CA | Internship | 2026-12-28 2:33 PM | [Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
 | **Vodafone** | Level 6 Data Scientist Apprentice | Newbury, UK | Internship | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698590887) |
 | ↳ | Graduate Finance Programme - Customer & Commercial Analytics | Newbury, UK | Entry-level job | 2026-12-28 2:06 PM | [Apply](https://vodafone.eightfold.ai/careers/job/563018698281017) |
 | **KEYENCE CORPORATION** | Data Scientist | Itasca, IL | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6af861ddcb5a5d4a77fcbbf5) |
@@ -173,7 +175,6 @@
 | **Takeda** | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Internship | 2026-12-22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | **Chobani** | Data Analytics Associate Job Details / Chobani | New York, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ca39fa09435ffa577390f) |
 | **OpenAI** | Data Scientist, Identity | San Francisco; United States | Entry-level job | 2026-12-21 11:52 PM | [Apply](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) |
-| **Seagate Technology** | AFM Software and Data Analytics Development Intern | United States | Internship | 2026-12-21 9:14 PM | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
 | **Rolls-Royce Motorcars** | Quality & Data Analytics Co-op | Spartanburg, SC | Internship | 2026-12-21 9:14 PM | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
 | **Evri** | Operations Intelligence Data Analyst New Grad - Operations Intelligence | Morley, UK | Entry-level job | 2026-12-21 8:00 PM | [Apply](https://jobs.dayforcehcm.com/en-GB/evri/CANDIDATEPORTAL/jobs/11884) |
 | **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 1 | Marysville, OH | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b29993d095adb9185292dec) |

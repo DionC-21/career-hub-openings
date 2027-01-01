@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Micron Technology** | Intern - CMOS Process Integration | Boise, ID | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ac3d43dd9621c5b2839e109) |
 | **Intel** | Process Integration Development Engineer - Defect Metrology | Hillsboro, OR | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ae15d48829a3bada15fce72) |
 | ↳ | Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 7 | Hillsboro, OR | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b231dfb1088b4cc18e47579) |
 | ↳ | Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 5 | Hillsboro, OR | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b231e191088b4cc18e47592) |
@@ -34,6 +35,5 @@
 | **Jacobs** | Chemical/ Process Engineering Intern -Semiconductor- Summer 2027 | Tempe, AZ | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af2063d8cbcfef4a59d773a) |
 | **Micron Technology** | New College Grad - FAB Process Engineer | Manassas, VA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1ae95e5eb9f35750a981c7) |
 | ↳ | New College Grad - Night Shift Process Engineer - Thin Films | Manassas, VA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1ae947cff1146cbfb48340) |
-| ↳ | Intern - CMOS Process Integration | Boise, ID | Internship | 2026-12-10 ~7:46 AM | [Apply](https://jobright.ai/jobs/info/6ac3d43dd9621c5b2839e109) |
 | **GlobalFoundries** | Silicon Photonics Process Integration Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b11c9bc3a8d78505c9bf401) |
 | **Micron Technology** | Intern - Process Development Engineer, 3D DRAM Dry Etch | Boise, ID | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6a7206c2ee751e0c793464ba) |

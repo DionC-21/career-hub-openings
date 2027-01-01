@@ -3,6 +3,99 @@
  "major": "electrical",
  "coops": [
   {
+   "title": "Electrical Engineering Co-op (UD Summer 2027)",
+   "company": "DMC Engineering",
+   "location": "Cincinnati, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6b240b21d32cd76f641e53ba",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T17:43Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": "Summer 2027"
+  },
+  {
+   "title": "Electrical Engineering Co-op (UC Summer 2027)",
+   "company": "DMC Engineering",
+   "location": "Cincinnati, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6b240aaa4f423626a864b9c5",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T17:43Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": "Summer 2027"
+  },
+  {
+   "title": "Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027)",
+   "company": "Marathon Petroleum Corporation",
+   "location": "Findlay, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": "Summer 2027",
+   "intern": true
+  },
+  {
+   "title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027)",
+   "company": "Marathon Petroleum Corporation",
+   "location": "Canonsburg, PA, United States",
+   "url": "https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": "Summer 2027",
+   "intern": true
+  },
+  {
+   "title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027)",
+   "company": "Marathon Petroleum Corporation",
+   "location": "Canonsburg, PA, United States",
+   "url": "https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": "Fall 2027",
+   "intern": true
+  },
+  {
+   "title": "Georgia-Pacific Electrical Engineering Co-op",
+   "company": "Koch",
+   "location": "Green Bay, WI, United States",
+   "url": "https://jobright.ai/jobs/info/6aa6fb41930bff471a2a2c9d",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T16:40Z",
+   "at_approx": true,
+   "subfield": "electrical (general)",
+   "term": ""
+  },
+  {
+   "title": "Co-op - Optical Engineer (Internship)",
+   "company": "ASML",
+   "location": "Wilton, CT, United States",
+   "url": "https://jobright.ai/jobs/info/6ae27b2d1f9d9308370b2863",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T15:38Z",
+   "at_approx": true,
+   "subfield": "semiconductor devices and photonics",
+   "term": "",
+   "intern": true
+  },
+  {
+   "title": "Controls Engineer Intern/Co-Op 2027",
+   "company": "Integrated Packaging Machinery",
+   "location": "Rockford, MI, United States",
+   "url": "https://jobright.ai/jobs/info/6a906c6bd96ad228f1261286",
+   "posted": "2027-01-01",
+   "at": "2027-01-01T12:28Z",
+   "at_approx": true,
+   "subfield": "controls and automation",
+   "term": "2027",
+   "intern": true
+  },
+  {
    "title": "2027 Co-Op – Manufacturing Controls Engineer",
    "company": "General Motors",
    "location": "Buffalo, NY, United States",
@@ -275,18 +368,6 @@
    "at": "2026-12-26T10:23Z",
    "subfield": "electronics and PCB",
    "term": ""
-  },
-  {
-   "title": "Controls Engineer Intern/Co-Op 2027",
-   "company": "Integrated Packaging Machinery",
-   "location": "Rockford, MI, United States",
-   "url": "https://jobright.ai/jobs/info/6a9aa2e2fe45b8490f6041eb",
-   "posted": "2026-12-25",
-   "at": "2026-12-26T04:39Z",
-   "at_approx": true,
-   "subfield": "controls and automation",
-   "term": "2027",
-   "intern": true
   },
   {
    "title": "Photonics Development Co-op",
@@ -733,28 +814,6 @@
    "term": "Summer/Fall 2027"
   },
   {
-   "title": "Electrical Engineering Co-op (UD Summer 2027)",
-   "company": "DMC Engineering",
-   "location": "Cincinnati, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6b240b21d32cd76f641e53ba",
-   "posted": "2026-12-17",
-   "at": "2026-12-17T18:12Z",
-   "at_approx": true,
-   "subfield": "electrical (general)",
-   "term": "Summer 2027"
-  },
-  {
-   "title": "Electrical Engineering Co-op (UC Summer 2027)",
-   "company": "DMC Engineering",
-   "location": "Cincinnati, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6b240aaa4f423626a864b9c5",
-   "posted": "2026-12-17",
-   "at": "2026-12-17T18:12Z",
-   "at_approx": true,
-   "subfield": "electrical (general)",
-   "term": "Summer 2027"
-  },
-  {
    "title": "Hardware Engineer PhD Co-op - United States",
    "company": "Cisco",
    "location": "San Jose, CA, United States",
@@ -922,18 +981,6 @@
    "intern": true
   },
   {
-   "title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027)",
-   "company": "Marathon Petroleum Corporation",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c",
-   "posted": "2026-12-13",
-   "at": "2026-12-13T14:21Z",
-   "at_approx": true,
-   "subfield": "electrical (general)",
-   "term": "Fall 2027",
-   "intern": true
-  },
-  {
    "title": "Electrical Engineering Co-op",
    "company": "Hologic, Inc.",
    "location": "Marlborough, MA, United States",
@@ -955,18 +1002,6 @@
    "intern": true
   },
   {
-   "title": "Co-op - Optical Engineer (Internship)",
-   "company": "ASML",
-   "location": "Wilton, CT, United States",
-   "url": "https://jobright.ai/jobs/info/6ae409bbd45dc30fb7d2e894",
-   "posted": "2026-12-12",
-   "at": "2026-12-12T17:42Z",
-   "at_approx": true,
-   "subfield": "semiconductor devices and photonics",
-   "term": "",
-   "intern": true
-  },
-  {
    "title": "Maintenance Electrical Engineering Co-op",
    "company": "Ahlstrom",
    "location": "Rhinelander, WI, United States",
@@ -976,18 +1011,6 @@
    "at_approx": true,
    "subfield": "electrical (general)",
    "term": ""
-  },
-  {
-   "title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027)",
-   "company": "Marathon Petroleum Corporation",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2",
-   "posted": "2026-12-12",
-   "at": "2026-12-12T14:28Z",
-   "at_approx": true,
-   "subfield": "electrical (general)",
-   "term": "Summer 2027",
-   "intern": true
   },
   {
    "title": "MTS Electrical Engineering Co-Op",
@@ -1087,18 +1110,6 @@
    "at_approx": true,
    "subfield": "electrical (general)",
    "term": "Spring/Fall 2027"
-  },
-  {
-   "title": "Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027)",
-   "company": "Marathon Petroleum Corporation",
-   "location": "Findlay, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d",
-   "posted": "2026-12-11",
-   "at": "2026-12-11T15:29Z",
-   "at_approx": true,
-   "subfield": "electrical (general)",
-   "term": "Summer 2027",
-   "intern": true
   },
   {
    "title": "Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Fall 2027)",

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Qualcomm** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6afcd3682ac165125e4ccfb3) |
 | **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer - C++, Compiler | Burlington, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac5cb174ac55253f5d78277) |
 | **Meta** | Software Engineer, Systems ML - Frameworks / Compilers / Kernels | Menlo Park, CA | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b33f66d8a2fac6e2201c2c3) |
 | **NVIDIA** | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b073a2a6c5083822fdc802d) |
@@ -34,7 +35,6 @@
 | **Aptiv** | Intern - Compiler Team | Walnut Creek, CA | Internship | 2026-12-13 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6ac89d03d4a5a0370740ed2a) |
 | **NVIDIA** | Software Engineer, DL Kernel Libraries - New College Grad 2027 | Santa Clara, CA | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b076ee62c2b1d2eebe14f8a) |
 | ↳ | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b07637cfbcb892eea5e2b61) |
-| **Qualcomm** | Machine Learning Compiler Engineer | New York, NY | Entry-level job | 2026-12-12 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6afcd3682ac165125e4ccfb3) |
 | **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Mountain View, CA | Research | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b18f262673928271bc187) |
 | **Trusted Concepts, Inc.** | Systems Software Engineering Intern | Arlington, VA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae3590ad7424a2a828def1a) |
 | **KLA** | System Software Engineer - Distributed Computing | Milpitas, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ae2f797684c93aab88cba87) |

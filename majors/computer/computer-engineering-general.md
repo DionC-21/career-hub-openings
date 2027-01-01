@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2026-12-30 ~9:30 PM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
+| **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, SC | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b4f9f8a4d453428b01732) |
 | **MGM Resorts International** | Computer Engineer - The Cosmopolitan of Las Vegas | Las Vegas, NV | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35b3e054de026ba79fccfb) |
 | **TSC** | Computer Engineer Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
 | ↳ | Computer Engineering Spring Intern | Plymouth, MA | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34673929124bfbce9bdfe5) |

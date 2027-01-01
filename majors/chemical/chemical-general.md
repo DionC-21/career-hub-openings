@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-102 postings from the last 90 days, newest first. Updated 2027-01-01.
+103 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ATI** | Performance Engineer - Chemical | Albany, OR | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6afe49be0324c008a17e6114) |
+| ↳ | Performance Engineer - Chemical | Albany, Oregon | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6afe542af3e7976cc610dd30) |
+| **TTM Technologies** | 2027 Summer Intern (Chemical Engineer) | Forest Grove, OR | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1ae2fc8a4d453428afdd02) |
+| **The Chemours Company** | Chemical Engineer Spring Intern | Newark, DE | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ac526f54ac55253f5d74d3d) |
 | **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
 | **Salas O'Brien** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3686fbd5e448a481eb7ebf) |
 | **Haag, a Salas O'Brien Company** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3683724d43cd23618ce30c) |
@@ -70,14 +74,11 @@
 | **Pratt Industries** | Chemical Engineer Intern | Wapakoneta, OH | Internship | 2026-12-12 ~8:22 AM | [Apply](https://jobright.ai/jobs/info/6afee5a31c42ea8f6b9fbcf8) |
 | **Albaugh, LLC** | Chemical Engineering Intern Job Details / Albaugh, LLC | St. Joseph, MO | Internship | 2026-12-12 ~6:13 AM | [Apply](https://jobright.ai/jobs/info/6af85d1486a9b19681af8fa7) |
 | **Packaging Corporation of America** | Chemical/Paper Engineer - All Mills | Texas | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ad04472c8ae22bb47ef6764) |
-| **TTM Technologies** | 2027 Summer Intern (Chemical Engineer) | Forest Grove, OR | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1ae2fc8a4d453428afdd02) |
 | **Constellation** | Summer 2027 Chemical Engineering Intern - Byron, IL | Byron, IL | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aec814bab701e690c9b16) |
 | **Constellation PowerLabs** | Summer 2027 Chemical Engineering Intern - Byron, IL | Byron, Illinois | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1ae33ee958dcd034885808) |
 | **Pacific Northwest National Laboratory** | NSIP Masters Intern - Nuclear, Chemical, & Biological Technology | Richland, WA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acf848bc4b81ca059cbf6) |
 | ↳ | NSIP PhD Intern - Nuclear, Chemical, & Biological Technology | Richland, WA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acf5d33da2cbc90ec2f24) |
 | **Loop CO2, inc.** | Chemical Engineering / Chemistry Intern – Spring 2027 | Marlborough, MA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acdd0e958dcd034884cea) |
-| **ATI** | Performance Engineer - Chemical | Albany, OR | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6afe49be0324c008a17e6114) |
-| **The Chemours Company** | Chemical Engineer Spring Intern | Newark, DE | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6ac526f54ac55253f5d74d3d) |
 | **Cretex Medical Component and Device Technologies** | Chemical Engineer I | Coon Rapids, MN | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0c0175b6738bbb62d012) |
 | **Cretex Companies, Inc.** | Chemical Engineer I | Coon Rapids, MN | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0e90e7b99e06befc3ab2) |
 | **Imerys** | Chemical Engineering Intern | Johns Creek, GA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a22b94d6c2f815f48acf7) |

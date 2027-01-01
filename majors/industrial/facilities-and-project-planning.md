@@ -6,8 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Textron** | 2027 Summer Intern - Facilities Design and Construction Ops – Fort Worth, TX | Fort Worth, TX | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3758fb4d43cd23618d0913) |
+| **Bobcat Company** | Product Cost Engineer Student Experience - Summer 2027 | Statesville, NC | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6af8610935427cce9bb2d5c5) |
 | **Ryan Companies US, Inc.** | Scheduling Engineer Intern | Chicago, IL | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6a7362d08dc3d52d8ed9f0ad) |
-| **Textron** | 2027 Summer Intern - Facilities Design and Construction Ops – Fort Worth, TX | Fort Worth, TX | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758fb4d43cd23618d0913) |
 | **Rivian** | Early Career - Material Flow Engineer | Normal, IL | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b34e689cf95b79b8de67764) |
 | **Jacobs** | Project Controls Engineer | Washington, DC | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af202df1116f6f0a076463f) |
 | **CoreWeave** | Project Engineer - Project Controls, Self Development | Livingston, NJ / New York, NY | Entry-level job | 2026-12-29 7:10 PM | [Apply](https://coreweave.com/careers/job?4739151006&board=coreweave&gh_jid=4739151006) |
@@ -39,6 +40,5 @@
 | **Georgia-Pacific LLC** | Cost Engineer | United States | Entry-level job | 2026-12-11 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c9afcbe37db81c2bc8d10) |
 | **SharkNinja** | Spring 2027: Cost Engineering Co-op (January to June) | Needham, MA | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6aff041bb88323bd981babc6) |
 | **Wharton-Smith, Inc.** | Project Engineer Intern - Water/Wastewater Plants | Jacksonville, FL | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b043c7b566251ad7b860654) |
-| **Bobcat Company** | Product Cost Engineer Student Experience - Summer 2027 | Statesville, NC | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6af8610935427cce9bb2d5c5) |
 | **KCI** | Cost Estimating Engineering Intern (Summer 2027) | Duluth, GA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6ab2d4091508734c1530c332) |
 | **Graycor** | Project Engineer Internship, Commercial/Industrial Construction | Phoenix, AZ | Internship | 2026-12-04 ~11:49 AM | [Apply](https://jobright.ai/jobs/info/6aff0d18b88323bd981bb07d) |

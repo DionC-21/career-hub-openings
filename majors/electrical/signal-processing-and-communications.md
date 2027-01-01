@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-97 postings from the last 90 days, newest first. Updated 2027-01-01.
+98 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Qualcomm** | Modem System Test Engineer - 6G/5G Data and Networking | San Diego, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6a435f874461bf091787c316) |
+| **SMUD** | 2027 Summer College Internship: Telecom Engineering Intern | Sacramento, CA | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b377fe0dc2f7ffbf87daae4) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, NJ | Research | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b10abb854b2ba99e32cc23a) |
 | ↳ | 2027 Summer Intern, AI Wireless Research | Plano, TX | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368ac22b2a00ec06fccd1c) |
 | **BAE Systems** | Digital Signal Processing Engineer (DSP Engineer) | Hudson, NH | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b19fd5e8eda238cfd980d87) |
@@ -71,7 +73,6 @@
 | **Sonova** | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | Entry-level job | 2026-12-11 5:27 AM | [Apply](https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors) |
 | **Idaho National Laboratory** | Wireless simulation Intern - Summer 2027 | Idaho Falls, ID | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b3a4949662caa721b0c79) |
 | **The Aerospace Corporation** | 2027 Signal Processing and Artificial Intelligence Engineer | El Segundo, CA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b2477cff1146cbfb4a04b) |
-| **Qualcomm** | Modem System Test Engineer - 6G/5G Data and Networking | San Diego, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a435f874461bf091787c316) |
 | **Samsung Research America** | Wireless Connectivity & AI Incubation Research Intern | Plano, TX | Research | 2026-12-09 2:34 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | Plano, TX | Research | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a09977bf664e5f2a2c5a7) |
 | **Impulse Space** | Optical Communications Engineering Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b189ed92577beec1bc18af2) |

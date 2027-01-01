@@ -8,6 +8,7 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
 | **Teradyne** | Design Engineer Co-op |  | North Reading, MA | 2026-12-31 11:01 AM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | **Kinetic Vision** | Hardware Embedded Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1) |
 | **Kinetic Vision** | Firmware Embedded Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305) |
@@ -58,7 +59,6 @@
 | **Hologic** | Software Engineer Co-op |  | Marlborough, MA | 2026-12-10 9:04 PM | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | **CACI International Inc** | Embedded Software Engineering Co-op - Spring 2027 | Spring 2027 | Danbury, CT | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1726b6de7588c096cb04bb) |
 | **Alliance Laundry Systems LLC** | Embedded Firmware Co-op |  | Ripon, WI | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6ac50f8f372c01f6cd737484) |
-| **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2026-12-10 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
 | **Rivian** | Software Engineering Intern - Embedded Software (Spring 2027 Co-op) | Spring 2027 | Palo Alto, CA | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ac420944ac55253f5d710e0) |
 | **The Toro Company** | Mechatronics Engineering Co-Op |  | Bloomington, MN | 2026-12-09 ~6:52 AM | [Apply](https://jobright.ai/jobs/info/6abfc1cc372c01f6cd72889b) |
 | **HRL Laboratories** | GNC Embedded Software Engineer Intern Co-op |  | Malibu, CA | 2026-12-08 6:36 PM | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |

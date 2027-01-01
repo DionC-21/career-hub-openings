@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-354 postings from the last 90 days, newest first. Updated 2027-01-01.
+353 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -125,8 +125,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Software Engineer Intern | Archbald, PA | Internship | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
 | ↳ | Electrical Engineer Level 2 | Orlando, FL | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478263162) |
 | ↳ | Systems Integration/Test Engineer | Camden, AR | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478385026) |
-| ↳ | Software Engineer Intern - Space | Huntsville, AL | Internship | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
-| ↳ | Software Engineer – Early Career - Space | Huntsville, AL | Entry-level job | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
 | ↳ | Electrical Engineer Early Career - RMS Core | Owego, NY | Entry-level job | 2026-12-25 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477784508) |
 | ↳ | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN | Research | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
 | ↳ | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | Internship | 2026-12-25 2:54 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980) |
@@ -165,7 +163,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Recording Subsystem Modeling and Optimization Intern | United States | Internship | 2026-12-21 9:14 PM | [Apply](https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors) |
 | **Rolls-Royce Motorcars** | E/E Analysis Co-op | Spartanburg, SC | Internship | 2026-12-21 9:14 PM | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) |
 | **Seagate Technology** | Advanced Media R&D Characterization and Recording Physicist Intern | Fremont, CA | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Fremont-Intern,-Advanced-Media-R&D-Characterization-and-Recording-Physicist-CA-94536/1440191600/?ats=successfactors) |
-| ↳ | Reader Characterization Intern | United States | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors) |
 | ↳ | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN; Longmont, CO | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) |
 | ↳ | NFT Optimization in Comsol Intern | United States | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors) |
 | ↳ | Research & Development Intern - Maths & Physics | Londonderry, UK | Research | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors) |
@@ -216,6 +213,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Nokia** | TRX Engineer Co-op | Dallas, TX | Internship | 2026-12-15 6:25 PM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
 | **Pacific Northwest National Laboratory** | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WA; Richland, WA | Internship | 2026-12-15 4:55 PM | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |
 | **onsemi** | Mask Design Automation Intern | Allen, TX | Internship | 2026-12-15 3:03 PM | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) |
+| **Vantage MedTech** | Medical Device Electrical Engineer Intern | Olathe, KS | Internship | 2026-12-15 2:12 PM | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | **L3Harris Technologies** | Associate Software Engineer New Grad | Salt Lake City, UT | Entry-level job | 2026-12-15 2:09 PM | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
 | **Meta** | Optical Engineer Intern - AR Display Engines | Redmond, WA | Internship | 2026-12-15 2:07 PM | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | **RAVE Aerospace** | Manufacturing Software Engineering Intern | Brea, CA | Internship | 2026-12-15 1:36 PM | [Apply](https://apply.workable.com/raveaerospace/j/D583C1C288/apply) |
@@ -289,6 +287,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Schneider Electric** | Electrical Engineer Intern | Cedar Rapids, IA | Internship | 2026-12-09 10:00 AM | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
 | **Acquired Data Solutions** | Test Integration Engineer Intern | Rockville, MD | Internship | 2026-12-09 2:22 AM | [Apply](https://acquiredata.bamboohr.com/careers/26/) |
 | **Systems, LLC** | Electrical Engineer 1 | Germantown, WI | Entry-level job | 2026-12-09 | [Apply](https://chamberlain.wd1.myworkdayjobs.com/Systems_LLC/job/Germantown-WI/Electrical-Engineer-1_JR31825-1) |
+| **NXP Semiconductors** | Entry Level Product/Test Engineer | Austin, TX | Entry-level job | 2026-12-09 | [Apply](https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659) |
 | **Moog** | Component Engineer | Phoenix, AZ | Entry-level job | 2026-12-09 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Phoenix-AZ/Component-Engineer_R-26-21753) |
 | **Microchip Technology** | Student Engineering Intern | Whiteley, UK | Internship | 2026-12-09 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26) |
 | **Lanteris Space Systems** | Flight Software Integrated Computer Unit Intern - ICU | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) |

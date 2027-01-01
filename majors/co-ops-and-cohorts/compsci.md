@@ -8,6 +8,8 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
+| **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics |  | Chesapeake, VA | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
 | **SetPoint Medical** | Quality, Software Validation Internship/Co-Op |  | Valencia, CA | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b2e22b2a00ec06fcd5f6) |
 | **AbbVie** | 2027 Automation & Process Analytics Technology Co-Op (June - Dec) | 2027 | Worcester, MA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6adfb14f9e3e874dbfbaf254) |
 | **Amazon** | Software Development Engineer Intern/Co-Op, ROBOTICS - 2027 | 2027 | Austin, TX | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6a9a2881551435518ebf3188) |
@@ -127,7 +129,6 @@
 | **Nightwing Intelligence Solutions** | Software Developer Intern/Co-op |  | Huntsville, AL | 2026-12-16 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
 | **CSL** | ECP Co-Op - Data Engineering |  | King of Prussia, PA | 2026-12-15 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b21c22b3e9ec7da8310e024) |
 | **Shield** | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | 2027 | Seattle, Washington | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b217638f16ddea9fb4bf150) |
-| **Ahold Delhaize USA** | Fall Software Engineer Distribution & Transportation Co-op | Fall | Quincy, MA | 2026-12-15 ~6:55 AM | [Apply](https://jobright.ai/jobs/info/6b04671f566251ad7b8616a2) |
 | **Tampa Bay Water** | Demand Management Co-op |  | Clearwater, FL | 2026-12-15 12:00 AM | [Apply](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) |
 | **Tektronix** | Firmware Engineering Co-Op (Fall 2027) | Fall 2027 | Solon, OH | 2026-12-14 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b207020999440b862fdc6c3) |
 | **Crown Equipment Corporation** | System Administrator Co-Op - Summer 2027 - Indefinite Authorization Required | Summer 2027 | New Bremen, OH | 2026-12-14 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b205a0de8907145b65b6849) |
@@ -150,7 +151,6 @@
 | **CACI International Inc** | Embedded Software Engineering Co-op - Spring 2027 | Spring 2027 | Danbury, CT | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1726b6de7588c096cb04bb) |
 | **Sanofi** | 2027 Summer Co-op Operational Excellence Digital Analytics, Framingham, MA | Summer 2027 | Framingham, MA | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6b1a34ebacbb325ef7208536) |
 | **Alliance Laundry Systems LLC** | Embedded Firmware Co-op |  | Ripon, WI | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6ac50f8f372c01f6cd737484) |
-| **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2026-12-10 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
 | **ASML** | Internship/Co-Op: Data Engineer |  | San Diego, CA | 2026-12-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b170731de7588c096caef99) |
 | **Rivian** | Software Engineering Intern - Embedded Software (Spring 2027 Co-op) | Spring 2027 | Palo Alto, CA | 2026-12-09 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ac420944ac55253f5d710e0) |
 | **HRL Laboratories** | GNC Embedded Software Engineer Intern Co-op |  | Malibu, CA | 2026-12-08 6:36 PM | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |

@@ -2,21 +2,28 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-243 postings from the last 90 days, newest first. Updated 2027-01-01.
+246 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sierra Space** | Thermal Analysis Engineer I | Louisville, Colorado | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6cce64ac55253f5d7c4b3) |
+| **Lawrence Livermore National Laboratory** | Metallurgist / Materials Engineer – Joining and Thermal Processing | Livermore, CA | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6affac4372b9be3685293aa2) |
+| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
+| **Vertiv** | Thermal Site Based Services Intern (Summer 2027) | Westerville, OH | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6a8ddffea5639a4810328311) |
+| **PAE** | Plumbing Design Engineer Internship Summer 2027 - Los Angeles, CA | Los Angeles, CA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3455ed29124bfbce9bdd64) |
+| **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **PAE** | Entry Level Plumbing Design Engineer - Boston, MA | Boston, MA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b3768164d43cd23618d0abf) |
 | **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | Redmond, WA | Research | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d30dc2f7ffbf87d84df) |
 | **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b3650712b2a00ec06fcc0cf) |
 | **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6aedeaa4c7498922fe0c58fc) |
 | **Syska Hennessy Group** | Plumbing Engineer I | Washington, DC | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6aa09b6d3b5aa83237b0a2ac) |
+| **Tom Green & Company Engineers, Inc.** | MEP Electrical Engineer (EIT) | Austin, TX | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b376c91d5e448a481eba5ad) |
+| ↳ | MEP Mechanical Engineer (EIT) | Austin, TX | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b376c7ad5e448a481eba583) |
 | **Boyd** | Boyd Thermal by Eaton - Buyer | Woburn, MA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a7c9b7a83621355407aa7e2) |
 | **Affiliated Engineers, Inc.** | Piping/Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af4257355dfd18e245c34b3) |
 | ↳ | Piping/Plumbing Engineer I | San Diego, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6ae0291e5dc7953215a459aa) |
 | ↳ | Piping/Plumbing Engineer I | Boston, MA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b3592f854de026ba79fc7c6) |
-| **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **WSP in the U.S.** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f7354de026ba79fbd05) |
 | **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f6dd57a28677af8819d) |
 | **Syska Hennessy Group** | Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6aa0364b500b01124c7775b6) |
@@ -32,7 +39,6 @@
 | ↳ | Plumbing / Public Health Engineering Intern (Summer 2027) | Houston, TX | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afaf4485305ed998d918d72) |
 | ↳ | Plumbing / Public Health Engineering Intern (Summer 2027) | Seattle, Washington | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afaf4465305ed998d918d6a) |
 | ↳ | Plumbing / Public Health Engineering Intern | San Francisco, CA | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afaf443484fef921e0469b6) |
-| **PAE** | Plumbing Design Engineer Internship Summer 2027 - Los Angeles, CA | Los Angeles, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b3455ed29124bfbce9bdd64) |
 | **Syska Hennessy Group** | Plumbing Engineering Summer Intern | San Diego, CA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b33f659266ae79a6dd81997) |
 | **Futurewei Technologies, Inc.** | Thermal Engineering Intern | San Jose, CA | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b34001229124bfbce9bc3de) |
 | **LaBella Associates** | Junior Plumbing Engineer | Elmira, NY | Entry-level job | 2026-12-29 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1696086bbb371406ba954d) |
@@ -182,7 +188,6 @@
 | **Tesla** | Internship, Thermal Controls Engineer, Vehicle Controls (Summer 2027) | Palo Alto, CA | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b1c9ccc5ce7b69084d9e999) |
 | **Worcester Polytechnic Institute** | Temporary Research Assistant in Physiological Fluid Mechanics | Worcester, Massachusetts | Research | 2026-12-11 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6a835b563eeac101cfa9f3b0) |
 | **WSP in the U.S.** | Plumbing & Fire Protection Engineering Co-op - Spring/Summer 2027 | Philadelphia, PA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6ac54b834ac55253f5d75d6c) |
-| **Sierra Space** | Thermal Analysis Engineer I | Louisville, Colorado | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6ac6cce64ac55253f5d7c4b3) |
 | **Relativity Space** | Manufacturing Engineer I, Turbomachinery | Long Beach, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1aee2733da2cbc90ec4074) |
 | **Tesla** | Internship, Thermal R&D, Thermal Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-11 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6b1bc2fb4818b9566e317aab) |
 | **Interface Engineering, Inc.** | Mechanical Designer/Engineer I (MEP-Entry Level) | Sacramento, CA | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b2d3ce958dcd0348881e1) |
@@ -191,8 +196,6 @@
 | **Microsoft** | Thermal Engineer - XBOX | Mountain View, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1aecd6e958dcd034885dd5) |
 | **IPS-Integrated Project Services** | Mechanical Engineer I (HVAC Facility Design) | Burlington, MA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a284e041dbd8437bebca4ad) |
 | **United Wholesale Mortgage** | 2027 HVAC Building Engineering Summer Internship Program | Pontiac, MI | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6ae8b294a2a252e21942855b) |
-| **Vertiv** | Thermal Site Based Services Intern (Summer 2027) | Westerville, OH | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6a8ddffea5639a4810328311) |
-| **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **Henkel** | Application Engineering Thermal Automotive Intern Summer 2027 | Chanhassen, MN | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6aa9df6e3387a3d9b67d7962) |
 | **Relativity Space** | Propulsion Engineer I, Combustion Devices | Long Beach, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0833b5b265c4efdb969f) |
 | **Sargent & Lundy** | HVAC Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6abd88eb064da25272dfe379) |

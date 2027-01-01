@@ -2,15 +2,17 @@
 
 [Co-ops and cohorts](README.md) · [Environmental engineering](../environmental/README.md)
 
-56 open co-ops, newest first. Updated 2027-01-01.
+57 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **HDR** | Water/Wastewater/Water Resources Intern/Co-Op |  | Charlotte, NC | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b1a19e24d6c2f815f48a752) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Fall 2027) | Fall 2027 | Findlay, OH | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa77dba930bff471a2a3539) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Summer 2027) | Summer 2027 | Findlay, OH | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa77c6a930bff471a2a3520) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Fall 2027) | Fall 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa77dba930bff471a2a3539) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Summer 2027) | Summer 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa77c6a930bff471a2a3520) |
+| **Ameresco** | Energy Engineering Co-op |  | Worthington, OH | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af) |
+| **HDR** | Water/Wastewater/Water Resources Intern/Co-Op |  | Charlotte, NC | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1a0a89e7b99e06befc36a6) |
+| **HDR** | Civil (Solid Waste) Intern/Co-Op |  | Raleigh, NC | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ae1ec67829a3bada15ff3f0) |
 | **Precision Castparts** | EHS Co-Op, Spring/Fall 2027 | Spring/Fall 2027 | Niskayuna, NY | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e73529124bfbce9bb995) |
 | **Fortifi Food Processing Solutions** | Sustainability & Manufacturing Engineering Co-Op |  | Wakeman, OH | 2026-12-28 ~8:56 AM | [Apply](https://jobright.ai/jobs/info/6aede97cc7498922fe0c5886) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Summer 2027 | San Francisco, CA | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aa1bc5aef23570cae245d59) |
@@ -58,7 +60,6 @@
 | **GEI Consultants, Inc.** | Waterfront/Coastal Engineering Intern or Co-Op |  | Newport, RI | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cc365ca2a1f46a5945e95) |
 | **CDM Smith** | Masters - Water Resources Engineering COOP |  | Boston, MA | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b05be8a4d453428afef98) |
 | **Packaging Corporation of America** | Environmental Engineer Co Op/Intern - All Mills |  | Texas | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6ad0446ffe4980b99fedbf62) |
-| **Ameresco** | Energy Engineering Co-op |  | Worthington, OH | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | 2027 | Pittsburgh, PA | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |
 | **CDM Smith** | Environmental Engineering Co-Op (January - May 2027) | 2027 | Raleigh, NC | 2026-12-08 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6b132a278871bada0e2803fe) |
 | **Lennox** | EHS & Security Technology Analyst - Co-Op |  | Richardson, TX | 2026-12-07 ~3:54 PM | [Apply](https://jobright.ai/jobs/info/6b16fc7a846376c5e53c6ebf) |

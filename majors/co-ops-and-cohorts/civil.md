@@ -2,19 +2,26 @@
 
 [Co-ops and cohorts](README.md) · [Civil engineering](../civil/README.md)
 
-153 open co-ops, newest first. Updated 2027-01-01.
+155 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027) | Summer 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
+| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Charlotte, NC | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe19d9621c5b283ab6a0) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027) | 2027 | Charlotte, NC | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe26372c01f6cd73fc6d) |
+| **Legence** | Construction Management Intern/Co-op Summer 2027 – Energy Solutions | Summer 2027 | Fairfax, VA | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6ae037205dc7953215a45ed7) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | Princeton, NJ | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b12cffd5be91c60e8da2570) |
+| **HDR** | Civil (Solid Waste) Intern/Co-Op |  | Raleigh, NC | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ae1ec67829a3bada15ff3f0) |
+| **HDR** | Water/Wastewater/Water Resources Intern/Co-Op |  | Charlotte, NC | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1a0a89e7b99e06befc36a6) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Summer 2027 | Salt Lake City, UT | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ae1c13beb7e8f715a607947) |
 | **Ayres Associates** | Intern/Co-Op - Construction Management |  | Waukesha, WI | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a8d8fc6581f2d7bfdfe7a31) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Lisle, IL | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ac690680e027c0f3b3b3158) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Charlotte, NC | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe19d9621c5b283ab6a0) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027) | 2027 | Charlotte, NC | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe26372c01f6cd73fc6d) |
 | **CESO, INC.** | 2027 Co-Op - Civil Engineering | 2027 | Columbus, OH | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e3a9f0a4fe6f16852) |
 | **Ayres Associates** | Internship/Co-Op - Civil Engineering |  | Green Bay, WI | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6a8c78d71d96e6541c8c1085) |
-| **HDR** | Water/Wastewater/Water Resources Intern/Co-Op |  | Charlotte, NC | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b1a19e24d6c2f815f48a752) |
 | **GPD Group** | Civil Structural Engineer Co-op |  | Atlanta, GA | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6aa89aa03a9f0a4fe6f1a016) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Summer 2027 | Boston, MA | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa09a31500b01124c77a0dc) |
 | **WSP in the U.S.** | Structural Engineering Co-op - Spring 2027 | Spring 2027 | Boston, MA | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b185eb36e492f1d10aa8d4a) |
@@ -105,7 +112,6 @@
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | Dallas, TX | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6adfc9ca5dc7953215a42f69) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | New York, NY | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aea59e2440b469a1c0ad2e2) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | Pittsburgh, PA | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aada17f3d96632d741af02b) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | Princeton, NJ | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b12cffd5be91c60e8da2570) |
 | **LJB Inc.** | Civil Engineering Co-op / Internship 2027 | 2027 | Independence, OH | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b2171a67f1a1669054cf65c) |
 | **KZF Design** | Structural Co-op |  | Cincinnati, OH | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b124c01ceef8eadd2d73f1a) |
 | **Kleinfelder** | Geotechnical Engineering Intern/Co-Op |  | Exton, PA | 2026-12-15 ~5:49 AM | [Apply](https://jobright.ai/jobs/info/6ae8c6b6061d6d7ff3d7cf80) |
@@ -118,12 +124,9 @@
 | **CDM Smith** | Masters - Environmental Engineering COOP |  | Knoxville, TN | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b202336cc9b43b09beb3e77) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Spring 2027) | Spring 2027 | Canonsburg, PA | 2026-12-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aa8eadceff87f571fc980c1) |
 | **CESO, INC.** | 2027 Co-Op - Civil Engineering Roadway/Traffic | 2027 | Columbus, OH | 2026-12-13 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6aad6c370ebc8fb2313e970f) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2026-12-13 ~9:21 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Summer 2027 | Bethlehem, PA | 2026-12-13 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6aca088f3c831dc4086bbc2f) |
-| **CMTA, Inc.** | Construction Management Intern/Co-op Summer 2027 – Energy Solutions | Summer 2027 | Fairfax, VA | 2026-12-12 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6ae037205dc7953215a45ed7) |
 | **Ahlstrom** | Environmental Engineer Co-op |  | Rhinelander, WI | 2026-12-12 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6a8f4faed7c91d0cf446ea7e) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Co-op, Advanced Structural Analysis Spring 2027 | Spring 2027 | Waltham, MA | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6ac802f5a444ac5d36f872e9) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
 | **Langan Engineering & Environmental Services** | Intern/Co-Op - Traffic Engineering (Spring 2027) | Spring 2027 | Chicago, IL | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6aa9c6c46d0edc2d91b0b6d4) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental Engineering (Summer 2027) | Summer 2027 | Chicago, IL | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6aaabe9176707040fb081dec) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineer (Spring 2027) | Spring 2027 | Cleveland, OH | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac79ee10e573df8adc733c3) |
@@ -131,7 +134,6 @@
 | **Geosyntec Consultants** | Intern / Co-Op – Civil / Environmental Engineering |  | Richmond, VA | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6abe6d7fd9621c5b2838f1c1) |
 | **Geosyntec Consultants** | Intern / Co-Op - Civil / Environmental Engineering |  | Acton, MA | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6ac8dc25fcdafb60c6a499f0) |
 | **Geosyntec Consultants** | Intern / Co-Op - Civil / Environmental Engineer |  | Columbia, MD | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b0d878d2899ca3847387bf1) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027) | Summer 2027 | Findlay, OH | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Fall 2027) | Fall 2027 | Findlay, OH | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6aa87529654b2a9424cfcec2) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Highway/Roadway Engineering (Summer 2027) | Summer 2027 | Austin, TX | 2026-12-11 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6ab6da5839fd8792cb73c621) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Highway/Roadway Engineering (Summer 2027) | Summer 2027 | Doylestown, PA | 2026-12-11 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6ac5642b4ac55253f5d767bf) |

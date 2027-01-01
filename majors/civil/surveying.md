@@ -2,10 +2,20 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-47 postings from the last 90 days, newest first. Updated 2027-01-01.
+49 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **KPFF Consulting Engineers** | Survey - Land Surveying Intern | Los Angeles, CA | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6af49a9b9144106c56a1f8a4) |
+| **Coleman Company, Inc** | Survey Intern | Savannah, Georgia | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b37bbf96887318a209d39e9) |
+| **Westwood Professional Services** | Survey Intern | Fort Worth, TX | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a98944edd171c7285793178) |
+| ↳ | Survey Intern | Houston, TX | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a98944edef18223c85504ae) |
+| ↳ | Survey Intern | Westminster, CO | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aab0fcec85610f4a4843618) |
+| ↳ | Survey Intern | Baxter, MN | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aab0502c85610f4a4843180) |
+| ↳ | Survey Intern | Overland Park, KS | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6abd7e76d9621c5b2838c9be) |
+| ↳ | Survey Intern | Plano, TX | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6abd87b04ac55253f5d5dfd4) |
+| ↳ | Survey Intern | Appleton, WI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b1be3f5f37a0e9d31bf547c) |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Princeton, NJ | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b12cffd5be91c60e8da2570) |
 | **State of Missouri** | Summer Survey Intern- St. Louis District | Chesterfield, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3751be2b2a00ec06fcf02b) |
 | **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | Internship | 2026-12-28 3:00 PM | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
 | **Ayres Associates** | Intern - Land Survey | Eau Claire, WI | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6abea3ca8ff3fb9b3bc74d4d) |
@@ -15,13 +25,6 @@
 | **WWC Engineering** | Land Survey Summer 2027 Intern | Helena, MT | Internship | 2026-12-20 ~5:05 PM | [Apply](https://jobright.ai/jobs/info/6b2462e3155d4348d2e2e7fd) |
 | **Westwood Professional Services** | Survey Field Intern | Charlotte, NC | Internship | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ac78093fcdafb60c6a446a1) |
 | ↳ | Survey Intern | Roanoke, VA | Internship | 2026-12-20 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6b0175470ae14188d58c41e5) |
-| ↳ | Survey Intern | Fort Worth, TX | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6a98944edd171c7285793178) |
-| ↳ | Survey Intern | Houston, TX | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6a98944edef18223c85504ae) |
-| ↳ | Survey Intern | Westminster, CO | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6aab0fcec85610f4a4843618) |
-| ↳ | Survey Intern | Baxter, MN | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6aab0502c85610f4a4843180) |
-| ↳ | Survey Intern | Overland Park, KS | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6abd7e76d9621c5b2838c9be) |
-| ↳ | Survey Intern | Plano, TX | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6abd87b04ac55253f5d5dfd4) |
-| ↳ | Survey Intern | Appleton, WI | Internship | 2026-12-19 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6b1be3f5f37a0e9d31bf547c) |
 | ↳ | Survey Intern | Dallas, TX | Internship | 2026-12-19 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b1be3e990b92e4d0cd553c0) |
 | **BGE, Inc.** | FORT WORTH - Survey, Internship | Fort Worth, TX | Internship | 2026-12-18 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6abf153a0e027c0f3b39c68c) |
 | **Colliers Engineering & Design** | Land Survey/Geomatics Intern | Charlotte, NC | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b219dac232bf49fe2e73cca) |
@@ -31,7 +34,6 @@
 | ↳ | Intern/Co-op – Land Surveying (Summer 2027) | Dallas, TX | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6adfc9ca5dc7953215a42f69) |
 | ↳ | Intern/Co-op – Land Surveying (Summer 2027) | New York, NY | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aea59e2440b469a1c0ad2e2) |
 | ↳ | Intern/Co-op – Land Surveying (Summer 2027) | Pittsburgh, PA | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6aada17f3d96632d741af02b) |
-| ↳ | Intern/Co-op – Land Surveying (Summer 2027) | Princeton, NJ | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b12cffd5be91c60e8da2570) |
 | **Fishbeck** | Survey Internship - Summer 2027 | Indianapolis, IN | Internship | 2026-12-15 ~8:01 AM | [Apply](https://jobright.ai/jobs/info/6a8caf61d34f700f87fd21b1) |
 | **VHB** | Geomatics Intern - Summer 2027 | Virginia Beach, VA | Internship | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/6ad7cadd54bbabbab0702476) |
 | **LaBella Associates** | Survey Technician | Poughkeepsie, NY | Entry-level job | 2026-12-15 | [Apply](https://jobright.ai/jobs/info/69ea05cfdc35f7132c4a6873) |

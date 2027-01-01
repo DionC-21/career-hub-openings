@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-547 postings from the last 90 days, newest first. Updated 2027-01-01.
+548 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wright-Pierce** | Civil Transportation Entry-Level Engineer | Portsmouth, NH | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6aab0b51c85610f4a484338d) |
+| **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Sioux Falls, SD | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa86c373a9f0a4fe6f19388) |
+| **Mark Thomas** | Transportation Engineering Intern | Walnut Creek, CA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aff403b72b9be368528ff17) |
+| **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Greenwood Village, CO | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac5596a0e027c0f3b3ae7d6) |
 | **Farnsworth Group, Inc.** | Transportation Engineering Intern - Summer 2027 | Nashville, TN | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6ac6fe11d9621c5b283ab698) |
 | **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2) | San Francisco, CA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b4a158d1f6812415372d) |
 | **RK&K** | College Intern - Highways | North Charleston, SC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac5295a372c01f6cd737f33) |
@@ -169,7 +173,6 @@
 | ↳ | Roadway Transportation Intern | Jacksonville, FL | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6ada474703d2da7528913910) |
 | ↳ | Roadway Design Engineer | Paramus, NJ | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6af442f542ec235b83f138ae) |
 | **AECOM** | Roadway Engineers and Designers | Arlington, VA | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b1b2847cff1146cbfb4a288) |
-| **Wright-Pierce** | Civil Transportation Entry-Level Engineer | Portsmouth, NH | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab0b51c85610f4a484338d) |
 | **Trilon** | Transportation Project Engineer I/II | St. Louis, MO | Entry-level job | 2026-12-24 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6a73a4bde55c73319eb18a8d) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | West Palm Beach, FL | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6aadae513dbb1f8967ceeff8) |
 | ↳ | Intern/Co-op – Traffic Engineering (Summer 2027) | Miami, FL | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6ab1b2a1d2a93d5a97ebc71d) |
@@ -426,8 +429,6 @@
 | **Bolton & Menk, Inc.** | Design Engineer - Transportation | Burnsville, MN | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1afb844bab701e690ca6ad) |
 | **AECOM** | Traffic Engineers and Designers | Nashville, TN | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b285333da2cbc90ec6145) |
 | **Gannett Fleming** | Intern - Roadway Engineering | San Antonio, TX | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1adf931cfd1407e7fdea3e) |
-| **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Sioux Falls, SD | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6aa86c373a9f0a4fe6f19388) |
-| ↳ | Summer 2027 Civil Engineer Intern - Surface Transportation | Greenwood Village, CO | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6ac5596a0e027c0f3b3ae7d6) |
 | **Goodwyn Mills Cawood (GMC)** | Transportation Intern | Huntsville, AL | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6b1aa9a249662caa721acba0) |
 | **HDR** | Rail Engineering Intern | Boston, MA | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6afe23caf3e7976cc610c40c) |
 | **HR Green, Inc.** | Transportation Civil Engineering Intern | Aurora, IL | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6b1a7452cff1146cbfb461a9) |

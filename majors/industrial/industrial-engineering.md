@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-190 postings from the last 90 days, newest first. Updated 2027-01-01.
+191 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kansas City National Security Campus** | Safey and Industrial Engineer Intenship | Kansas City, MO | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b1aeb624bab701e690c9a14) |
+| **HII** | 2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING | Pascagoula, MS | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b13299627e95e21ac717b30) |
+| **Anduril Industries** | 2027 Early Career Industrial Engineer | Ashville, OH | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6aa898fa82e82a31997c6a1b) |
+| **Zurn Elkay Water Solutions** | Industrial Engineering Intern (Summer 2027) | Freeport, IL | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6aa878b03a9f0a4fe6f1987d) |
 | **Archer Meat Snacks** | Industrial Engineer I | Vernon, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b243024e1324869ae9fdda2) |
 | **Harris Teeter** | Industrial Engineering Intern | Matthews, NC | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b3674044d43cd23618cdfa6) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
@@ -142,9 +146,6 @@
 | ↳ | Product & Partnerships Industrial Placement Intern | Manchester, UK | Internship | 2026-12-11 | [Apply](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1) |
 | **Boeing** | Next Generation Air Dominance Composite Industrial Engineer – Entry level/ Associate | Berkeley, MO | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a61a74d6c2f815f48bc78) |
 | **Sundt Construction** | Heavy Industrial Intern - Engineer | South Carolina | Internship | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6a8f66bfd96ad228f125d9f7) |
-| **HII** | 2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING | Pascagoula, MS | Internship | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6b13299627e95e21ac717b30) |
-| **Anduril Industries** | 2027 Early Career Industrial Engineer | Ashville, OH | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6aa898fa82e82a31997c6a1b) |
-| **Zurn Elkay Water Solutions** | Industrial Engineering Intern (Summer 2027) | Freeport, IL | Internship | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6aa878b03a9f0a4fe6f1987d) |
 | **Northrop Grumman** | 2027 Facilities Industrial Engineer Intern - Baltimore MD | Baltimore, MD | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a8c1349662caa721ac359) |
 | **Nissan Motor Corporation** | Industrial Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6ae0ef015a5afc94bd2c8e14) |
 | **OPmobility** | VIE Toledo - Injection Industrial Engineer Job Details / OP Mobility | Toledo, OH | Internship | 2026-12-09 ~12:03 PM | [Apply](https://jobright.ai/jobs/info/6ae1bb03eb7e8f715a6077b6) |

@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **FormFactor Inc.** | Semiconductor Engineering Intern | Farmers Branch, TX | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1aed7bc431073053252df2) |
+| **Koch Engineered Solutions** | Application Engineer - Opto-Electronics | Carlsbad, CA | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac8e15f6355f8776ff1659c) |
+| **Meta** | Research Scientist Intern, Optical Design and Fabrication (PhD) | Redmond, WA | Research | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b497e33da2cbc90ec715d) |
+| **ASML** | Co-op - Optical Engineer (Internship) | Wilton, CT | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae27b2d1f9d9308370b2863) |
+| **Meta** | Research Scientist Intern, Display Optics & Photonics (PhD) | Redmond, WA | Research | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a264b3f510bd6ac4e8671) |
 | **KLA** | Semiconductor Field Service Engineer - New College Grads | Boise, ID | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afe31980324c008a17e5646) |
 | **Micron Technology** | Semiconductor Design Engineer | Folsom, CA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afb88e9c2bd7db01b882a7a) |
 | **K2 Space Corporation** | Optical Engineer | Los Angeles, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6ab2d1b330340229a322fecb) |
@@ -56,9 +61,7 @@
 | ↳ | Semiconductor Equipment Engineering Summer Intern | Normandale | Internship | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b21e042232bf49fe2e76616) |
 | **MACOM** | Acoustic Wave Device Modeling and Design Intern | Lowell, MA | Internship | 2026-12-20 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6aba91afbe5f1e93251160ee) |
 | ↳ | Semiconductor Process Development Intern | Durham, NC | Internship | 2026-12-20 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6abbfea6d6acfd3dd29fb566) |
-| **Meta** | Research Scientist Intern, Optical Design and Fabrication (PhD) | Redmond, WA | Research | 2026-12-20 ~8:18 AM | [Apply](https://jobright.ai/jobs/info/6b1b497e33da2cbc90ec715d) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | Santa Clara, CA | Research | 2026-12-19 | [Apply](https://jobright.ai/jobs/info/6b2559fc6b78cb6383704418) |
-| **FormFactor Inc.** | Semiconductor Engineering Intern | Farmers Branch, TX | Internship | 2026-12-18 ~9:19 PM | [Apply](https://jobright.ai/jobs/info/6b1aed7bc431073053252df2) |
 | **Alarm.com** | Device Engineer I | Tysons, VA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b258100095adb91852859a7) |
 | **Micron Technology** | Intern - ID1 ATE PI Engineer | Boise, ID | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6acd5e77002e496d4bef207d) |
 | **ASML** | Optical Engineer Co-op Intern | Wilton, CT | Internship | 2026-12-18 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
@@ -85,11 +88,9 @@
 | **Analog Devices** | Design Evaluation Engineer - ATE Products | Wilmington, MA | Entry-level job | 2026-12-15 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362) |
 | **Dexcom** | Medical Device Engineer 1 | San Diego, CA | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b20686ae336e7f922a2ce95) |
 | **L3Harris Technologies** | Associate, Optical Engineer | Rochester, NY | Entry-level job | 2026-12-12 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b1d9a212e69ff207dfbdcb9) |
-| **ASML** | Co-op - Optical Engineer (Internship) | Wilton, CT | Internship | 2026-12-12 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6ae409bbd45dc30fb7d2e894) |
 | **Brady Corporation** | Materials Science Engineering Intern (Microfluidics & MEMS) | Lexington, KY | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6af4ee9e1b2c5dcbbcd6596c) |
 | **ASM** | 2027 Summer Internship - Semiconductor Engineering | Phoenix, AZ | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac7f825a444ac5d36f86d72) |
 | **Molex** | Optical Engineer Intern | Fremont, CA | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b1ca4c375a7562d0085db81) |
-| **Koch Engineered Solutions** | Application Engineer - Opto-Electronics | Carlsbad, CA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ac8e15f6355f8776ff1659c) |
 | **Intel** | Semiconductor Device Modeling PhD Intern | Hillsboro, OR | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6affa53f72b9be36852939c4) |
 | **Quartus Engineering** | Optical Engineer (Early Career) - 069QE | San Diego, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a55bd0814f1040fa611b4c8) |
 | **Molex** | Application Engineer - Opto-Electronics | Carlsbad, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6ac67de6d9621c5b283a9125) |
@@ -97,8 +98,7 @@
 | **nLIGHT, Inc.** | Optical Engineering Intern | Camas, WA | Internship | 2026-12-10 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6b1b06b48bc4b81ca059e6a0) |
 | **Ralliant** | Silicon Photonics Engineer Intern | Beaverton, OR | Internship | 2026-12-10 7:05 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 | ↳ | Silicon Photonics Engineering Intern (Summer 2027) | Beaverton, OR | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aee8f33da2cbc90ec40a6) |
-| **Meta** | Research Scientist Intern, Display Optics & Photonics (PhD) | Redmond, WA | Research | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a264b3f510bd6ac4e8671) |
-| ↳ | Research Scientist Intern - Display Optics & Photonics | Redmond, WA | Research | 2026-12-09 6:06 PM | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
+| **Meta** | Research Scientist Intern - Display Optics & Photonics | Redmond, WA | Research | 2026-12-09 6:06 PM | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
 | **ASML** | Internship - Optical Engineering, Non Product Metrology | San Diego, CA | Internship | 2026-12-09 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6b1092cd8ada6a6f3d8d8ef6) |
 | **Pacific Fusion** | Winter/Spring 2027 Optical Engineering Fellow | San Leandro, CA | Research | 2026-12-09 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6afcbf7ad86c15318a38dd03) |
 | **Rambus** | ATE Test Engineer Intern | San Jose, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b18519ecba916cb1a63616a) |

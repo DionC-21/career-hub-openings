@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-219 postings from the last 90 days, newest first. Updated 2027-01-01.
+220 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b379faf4d43cd23618d1142) |
+| **Textron** | 2027 Internship - Avionics and Electrical Systems Engineer | Wichita, KS | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3758e72b2a00ec06fcf0a1) |
+| **RTX** | Flight Controls Systems Engineer I - Onsite | Cedar Rapids, IA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6aab144b8e1bf0f764af8589) |
+| **Astrolab** | Avionics Engineer (All Levels) | Hawthorne, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6aa9cf696d0edc2d91b0bae5) |
+| **RTX** | Flight Control Software Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6ae0ba4d1f9d9308370a3579) |
 | **Hermeus** | Flight Operations & Airworthiness Engineering Intern - Fall 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa02825dbc0e60e37e0bb27) |
 | **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
 | **BETA TECHNOLOGIES** | Systems Engineer, Flight Controls | South Burlington, VT | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b367d114d43cd23618ce145) |
@@ -16,7 +21,6 @@
 | ↳ | Avionics Engineer – EE Design Engineer Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb8919be8589f0b74bf038) |
 | ↳ | Intern, Flight Software Integrated Computer Unit (ICU) | Palo Alto, CA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b1a1a25cb7d2a9b3f64d7ae) |
 | ↳ | Avionics Engineer – Test Engineer Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afb891dc2bd7db01b882ab0) |
-| **Textron** | 2027 Internship - Avionics and Electrical Systems Engineer | Wichita, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e72b2a00ec06fcf0a1) |
 | **Sierra Space** | Software Engineer I - Flight Software | Centennial, CO | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6afb8681c5917ce34b5dbe09) |
 | **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
 | **Rocket Lab** | Flight Software Engineer I | Littleton, CO | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b) |
@@ -46,7 +50,6 @@
 | ↳ | Flight Test Engineer | Huntington Beach, CA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a9875f5def18223c854f93f) |
 | ↳ | Flight Software Engineer | Huntington Beach, CA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6a96f83e455eaf6a08c1995f) |
 | **Raytheon** | Flight Control Software Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6ab43c4955e9168cf5ea5378) |
-| **RTX** | Flight Control Software Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6ad7635852aa6152bb69b2e0) |
 | **Lockheed Martin** | Flight Test Engineering Intern | Patuxent River, MD | Internship | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21972f3e9ec7da8310c32a) |
 | ↳ | Guidance/Navigation/Control Engineering Asc - E1 | Grand Prairie, TX | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad8f35a67bec1d0d9c80fd2) |
 | ↳ | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6afdc70c0324c008a17e0e90) |
@@ -76,8 +79,7 @@
 | **Stratolaunch** | Avionics Engineer - Payloads | Mojave, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ad9098867bec1d0d9c828b2) |
 | **SpaceX** | GNC Engineer (Starfall) | Hawthorne, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6a6d678c66158d7ef887d697) |
 | ↳ | GNC Engineer (Falcon) | Hawthorne, CA | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6af632aba4a5218a07e843cd) |
-| **RTX** | Flight Controls Systems Engineer I - Onsite | Cedar Rapids, IA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6af3b8814ac248020e8d406a) |
-| ↳ | Flight Controls Hardware Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6ae8f560a2a252e21942b2ab) |
+| **RTX** | Flight Controls Hardware Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6ae8f560a2a252e21942b2ab) |
 | **SpaceX** | Electronics Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-23 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a0bc43323ac5e829eb18f) |
 | **Anduril Industries** | 2027 Early Career Flight Software Engineer | Costa Mesa, CA | Entry-level job | 2026-12-23 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6a987b65def18223c854faa3) |
 | **The Aerospace Corporation** | 2027 Astrodynamics Engineer – Multi-Target Mission Sequencing & Optimization | El Segundo, CA | Entry-level job | 2026-12-23 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b297d7d8adab3bec5616340) |
@@ -166,7 +168,6 @@
 | **The Aerospace Corporation** | 2027 Guidance, Navigation & Control (GNC) Engineer | El Segundo, CA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b2482c431073053254b59) |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027 | Atlanta, GA | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aedf8e958dcd034885ebb) |
 | **Dassault Falcon Jet** | AVIONICS TECH- LITTLE ROCK SERVICE CENTER | Little Rock, AR | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a6cacd9ba7efe79c2f65d91) |
-| **Astrolab** | Avionics Engineer (All Levels) | Hawthorne, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6aa9cf696d0edc2d91b0bae5) |
 | **KBR, Inc.** | Entry Level Software Engineer - Flight Software and Computer Vision | Moffett Field, California | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c92468765b02ed79b7e76) |
 | **Amentum** | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL | Entry-level job | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
 | **SpaceX** | Electronics Reliability Engineer (Starship Avionics) | Hawthorne, CA | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0bc43323ac5e829eb18f) |

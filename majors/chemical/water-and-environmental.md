@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
+| **SEH** | Wastewater Treatment Engineer - Entry Level | Wisconsin | Entry-level job | 2027-01-01 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6aa9dc273387a3d9b67d77d6) |
 | **Barr Engineering Co.** | Geological or Environmental Engineer – Entry Level (Hybrid) | Duluth, MN | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6afdfaad758942b6422b629d) |
 | **WSP in the U.S.** | Early Career Environmental Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~11:32 AM | [Apply](https://jobright.ai/jobs/info/6afca49fe8a9612f4e0da272) |
 | **Arcadis** | Environmental Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ac6a75d4ac55253f5d7b605) |
@@ -119,12 +121,10 @@
 | **Geosyntec Consultants** | Intern / Co-Op – Civil / Environmental Engineering | Richmond, VA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6abe6d7fd9621c5b2838f1c1) |
 | ↳ | Intern / Co-Op - Civil / Environmental Engineering | Acton, MA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6ac8dc25fcdafb60c6a499f0) |
 | ↳ | Intern / Co-Op - Civil / Environmental Engineer | Columbia, MD | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b0d878d2899ca3847387bf1) |
-| **SEH** | Wastewater Treatment Engineer - Entry Level | Wisconsin | Entry-level job | 2026-12-11 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6aa9dc273387a3d9b67d77d6) |
 | **CDM Smith** | Environmental Engineer 1 | Raleigh, NC | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1b05b68a4d453428afef93) |
 | ↳ | Environmental Engineer 1 (2027 New Graduates!) | Truckee, CA | Entry-level job | 2026-12-10 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6ad5cbdeb0d1ea25e9f7a09c) |
 | **Packaging Corporation of America** | Environmental Engineer Co Op/Intern - All Mills | Texas | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6ad0446ffe4980b99fedbf62) |
 | **Jacobs** | Entry Level Drinking Water Treatment Engineer | Portland, OR | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae118b467c31ab3489a0887) |
-| **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **Packaging Corporation of America** | Environmental Engineer - All Mills | Texas | Entry-level job | 2026-12-09 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3e4810010ec72f59a2b) |
 | **CESO, INC.** | 2027 Co-Op - Environmental Engineering | Pittsburgh, PA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aa7fd2e82e82a31997c3213) |
 | **The Port Authority of New York & New Jersey** | Summer Intern, Environmental Engineering | New York, NY | Internship | 2026-12-08 ~9:04 PM | [Apply](https://jobright.ai/jobs/info/6b189b7da54f2b9c74e68d6e) |

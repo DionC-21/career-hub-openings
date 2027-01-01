@@ -6,7 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **PAE** | Entry Level Building Performance Specialist - San Francsico, CA | San Francisco, CA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b376840d5e448a481eba3ef) |
+| **Ameresco** | Energy Engineering Co-op | Worthington, OH | Internship | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af) |
+| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
+| ↳ | Entry Level Building Performance Specialist - San Francsico, CA | San Francisco, CA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b376840d5e448a481eba3ef) |
 | ↳ | Entry Level Building Performance Specialist - Portland, OR | Portland, OR | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b37685658d1f6812415525c) |
 | **Energy Resources Integration, LLC** | Energy Efficiency Engineer | San Ramon, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e3c458d1f6812415429c) |
 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a6120135524ca72b0ff) |
@@ -16,7 +18,6 @@
 | **BGRE** | Intern, Sustainability & ESG | Atlanta, GA | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6afb2c93317abe715a26154f) |
 | **Ameresco** | Renewable Energy Intern | Phoenix, AZ | Internship | 2026-12-29 ~9:47 AM | [Apply](https://jobright.ai/jobs/info/6b16dab5e00bdd2555938adf) |
 | **Antea Group USA** | Sustainability Project Professional | Denver, CO | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b35901a4c09c305ccd93ae5) |
-| **PAE** | Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA | Seattle, WA | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b00b22389d8ca1e84958a50) |
 | **General Atomics Aeronautical Systems** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b2021038c0267a494462ae3) |
 | **General Atomics** | Intern - Energy Management | San Diego, CA | Internship | 2026-12-28 ~2:25 PM | [Apply](https://jobright.ai/jobs/info/6b2028d8e8907145b65b55bb) |
 | **Eaton** | Multi-Family &amp; Sustainability Analyst | Fairfax, VA | Entry-level job | 2026-12-28 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b20281f999440b862fdae0f) |
@@ -101,7 +102,6 @@
 | **Qualus** | Energy Engineer | Reno, NV | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae38673d45dc30fb7d2a43e) |
 | **KCI** | Clean Energy Engineering Intern (Summer 2027) | Maitland, FL | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6af5ea0c80054650a5e79fde) |
 | **Bloom Energy** | Energy Transition Solutions Intern | San Jose, CA | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6afe366df170d82b3967283f) |
-| **Ameresco** | Energy Engineering Co-op | Worthington, OH | Internship | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1ab50b33da2cbc90ec24af) |
 | **Jacobs** | Building Energy Modeling Engineering Intern - Summer 2027 | Houston, TX | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6afc86fc93c0a36328a8c3db) |
 | **National Laboratory of the Rockies** | California Based Graduate Intern - Building Energy Modeling and Analysis | Los Angeles, CA | Internship | 2026-12-08 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6a511d578d7d3e6cf1cbf0db) |
 | **U-Haul** | Sustainability Intern | Phoenix, AZ | Internship | 2026-12-08 ~2:28 PM | [Apply](https://jobright.ai/jobs/info/6b183441cba916cb1a63484f) |

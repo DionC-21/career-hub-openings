@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Packaging Corporation of America** | Plant Optimization Engineer (Minneapolis, MN) | Minneapolis, MN | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ae0355c0a4cc7090f9861da) |
+| **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **DEL REY Systems & Technology, Inc.** | Sustainment Operations Research Analyst I | Bedford, IN | Research | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b370a22d5e448a481eb993b) |
 | **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e7ee6887318a209d1c8d) |
 | **Packaging Corporation of America** | Plant Optimization Engineer (New Oxford, PA) | New Oxford, PA | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6ae280f6829a3bada16059b6) |
@@ -170,10 +172,8 @@
 | **Atoms** | MBA Technical Strategy and Operations Intern | San Francisco, CA | Internship | 2026-12-11 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1c5481ca2a1f46a59442db) |
 | **Peraton** | Operations Research Associate | Scott AFB, Illinois | Research | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c5073ca2a1f46a5944206) |
 | **Amazon** | Operations Engineer I, AWS Managed Services (AMS) | Seattle, WA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c3c8aca2a1f46a5943be2) |
-| **Packaging Corporation of America** | Plant Optimization Engineer (Minneapolis, MN) | Minneapolis, MN | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae0355c0a4cc7090f9861da) |
-| ↳ | Plant Optimization Engineer - Mechanical (Kingsburg, CA) | Kingsburg, CA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae03558c5c64fa3d9cc294a) |
+| **Packaging Corporation of America** | Plant Optimization Engineer - Mechanical (Kingsburg, CA) | Kingsburg, CA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae03558c5c64fa3d9cc294a) |
 | **Seagate Technology** | Recording Subsystem Modeling and Optimization Internship - Summer 2027 | Normandale | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b186e5c9ba6f7c1231d53e8) |
-| **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Amentum** | Intern - Operations Systems Engineering Spring Intern | Huntsville, AL | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b39a75eb9f35750a9a846) |
 | **ValorC3 Data Centers** | Data Center Operations Specialist | Boise, ID | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b460e4bab701e690cd31c) |
 | **SpaceX** | Test Operations Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b493249662caa721b11d9) |

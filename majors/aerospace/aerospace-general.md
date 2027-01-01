@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Sierra Space** | 2027 Summer Internship - Aerospace Engineering | Centennial, CO | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b008ad6d1fe3bc162e3c92d) |
+| **Parker Hannifin** | Supply Chain Intern - Aerospace | Kent, WA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff4063b88323bd981bd3b5) |
 | **GE Aerospace** | GE Aerospace Research - Composites Internship, 2027 | Niskayuna, NY | Research | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6afc82a43786d28f21459b50) |
 | **Lockheed Martin** | Aerospace/Project Engineer - Intern | Stratford, CT | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b34a2be266ae79a6dd843b6) |
 | **General Atomics** | Aerospace Tools &amp; Software Engineer | Poway, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afb87fac5917ce34b5dbfa8) |
@@ -50,12 +52,10 @@
 | **SAIC** | Aerospace Engineering Intern | El Segundo, CA | Internship | 2026-12-12 ~8:22 AM | [Apply](https://jobright.ai/jobs/info/6b1bff7f5ce7b69084d9be01) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship: Power Controls & Systems | Niskayuna, NY | Research | 2026-12-11 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b1c4ab390b92e4d0cd56c3b) |
 | **Gallagher** | Aerospace Producer | Plano, TX | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ae39110c3139b475b5ae414) |
-| **Parker Hannifin** | Supply Chain Intern - Aerospace | Kent, WA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aff4063b88323bd981bd3b5) |
 | **Consolidated Precision Products Corp** | Engineering Intern (Aerospace Production) | Bloomington, MN | Internship | 2026-12-11 ~5:42 AM | [Apply](https://jobright.ai/jobs/info/6b1bbea990b92e4d0cd54e7d) |
 | **Honeywell Aerospace** | Honeywell Aerospace Early Career – IT Analyst | United States | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a973383246d697dcee03eb8) |
 | **Consolidated Precision Products Corp** | Engineering Intern - Aerospace / Manufacturing (Rancho Cucamonga, CA) | Rancho Cucamonga, CA | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cf3c82e69ff207dfbd0db) |
 | ↳ | Engineering Intern - Aerospace / Manufacturing | Rancho Cucamonga, CA | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1c2d33da2cbc90ec5a5e) |
-| **Sierra Space** | 2027 Summer Internship - Aerospace Engineering | Centennial, CO | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b008ad6d1fe3bc162e3c92d) |
 | **Astrion** | Aerospace Engineering Internship 2027 | Columbia, MD | Internship | 2026-12-10 ~9:58 AM | [Apply](https://jobright.ai/jobs/info/6afe11f8f3e7976cc610ba7c) |
 | **Parker Hannifin** | Product Design Engineering Co-Op - Aerospace January-August 2027 | Fort Worth, TX | Internship | 2026-12-07 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6aa5f2bd82e82a31997bf61d) |
 | **Fitch Group, Inc.** | Analyst, Aerospace & Defense / Transports (New York) | New York, NY | Entry-level job | 2026-12-05 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6af7ea21c7349029d709958d) |

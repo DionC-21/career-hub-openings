@@ -2,17 +2,21 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-237 postings from the last 90 days, newest first. Updated 2027-01-01.
+236 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **FIS** | Mainframe DB2 Database Administrator 1 | Georgia | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b1a0993488581ad6430d5dc) |
+| **Marcus Thomas LLC** | Associate Data Engineer (Cleveland, OH / Hybrid) | Warrensville Heights, OH | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b10576f9889c88010518d96) |
+| **Booz Allen Hamilton** | University - Data Engineer | Huntsville, AL | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b37884c58d1f681241556c7) |
+| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b37830f58d1f68124155662) |
 | **Palantir Technologies** | Data Engineer - Talent Acquisition Operations | New York, NY | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6ac6dc808ff3fb9b3bc8f6da) |
 | **Northwestern Mutual** | Data Engineer I | Milwaukee, WI | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b369f5adc2f7ffbf87d88c6) |
 | **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
 | ↳ | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b36317758d1f68124151f93) |
 | **Northwestern Mutual** | Data Engineer 1 | Milwaukee, WI | Entry-level job | 2026-12-31 | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) |
+| **Dev10** | Entry Level Data Engineer | New York, NY | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b065450de976ed75330654f) |
 | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Internship | 2026-12-30 6:14 PM | [Apply](https://careers.genmab.com/global/en/job/R18979) |
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
@@ -104,8 +108,6 @@
 | ↳ | Data Engineer Intern | Fort Worth, TX | Internship | 2026-12-18 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
 | **Mercury Insurance** | Data Engineer I | United States | Entry-level job | 2026-12-18 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b077db2fbcb892eea5e372c) |
 | **Procter & Gamble** | Data Engineer | Cincinnati, OH | Entry-level job | 2026-12-18 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
-| **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Internship | 2026-12-18 | [Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) |
-| **FIS** | Mainframe DB2 Database Administrator 1 | Georgia | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b1a0993488581ad6430d5dc) |
 | **Aggreko** | Graduate Data Engineer | Glasgow, UK | Entry-level job | 2026-12-18 | [Apply](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Graduate-Data-Engineer---Glasgow_JR22787) |
 | **Tesla** | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Internship | 2026-12-17 9:38 PM | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | **SBCC** | Data Engineer AETC Level One | Randolph Air Force Base, TX | Entry-level job | 2026-12-17 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b247f6779cb96bfd8bf37fa) |
@@ -131,7 +133,6 @@
 | **University of Phoenix** | Data Engineer Summer 2027 Internship | Phoenix, AZ | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b23169dd650a1260a42aa27) |
 | **Cisco** | Data Engineer I (Intern) - United States | Research Triangle Park, NC | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22c0f3714c4b0694cedf6c) |
 | **University of Phoenix** | Data Engineer Intern | Remote in USA | Internship | 2026-12-16 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
-| **Dev10** | Entry Level Data Engineer | New York, NY | Entry-level job | 2026-12-16 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b065450de976ed75330654f) |
 | **Barracuda** | Data Engineer Intern | Campbell, California | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22b720d650a1260a425e73) |
 | **Sierra Controls, LLC** | Data Engineer / SCADA Developer | Reno, NV | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22cf6dd650a1260a42728f) |
 | **Leidos** | Data Engineer | Gaithersburg, MD | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1aba7a4bab701e690c7eb2) |
@@ -178,12 +179,10 @@
 | **PAM Transport** | Associate Database Administrator | Tontitown, AR | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c04d8be37db81c2bc62bf) |
 | **Specialized Bicycle Components** | Early Career Data Engineer | Morgan Hill, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aff8a3db47661ae4a62dd11) |
 | **The University of Texas at Austin** | ETL Engineer | Austin, TX | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c95a45ce7b69084d9e79f) |
-| **Marcus Thomas LLC** | Associate Data Engineer (Cleveland, OH / Hybrid) | Warrensville Heights, OH | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b10576f9889c88010518d96) |
 | **H&R Block** | Associate Database Administrator-SQL | Missouri | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae45533da2cbc90ec3a3f) |
 | **Unisys** | Database Administrator (Oracle/SQL Server) - Federal Civilian | Pennsylvania | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ace358a4d453428afd1fb) |
 | **Jane Street** | Data Engineer | New York, NY | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad2108a4d453428afd4c3) |
 | **Optum** | Associate Data Engineer | United States | Entry-level job | 2026-12-10 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1ab443e958dcd03488440a) |
-| **Booz Allen Hamilton** | University - Data Engineer | Huntsville, AL | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a87151cfd1407e7fdd165) |
 | **Universities of Wisconsin** | CCANDL Data Engineer | Madison, WI | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1c7784959ce4f699bfb856) |
 | **SHEIN** | Database Engineer | San Diego, CA | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1a306e82dc2339512e3da8) |
 | **Community Tech Alliance** | Data Engineer, FoT | Washington, DC | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b2090f30f54700d3388fd27) |

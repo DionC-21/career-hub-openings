@@ -2,12 +2,15 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-105 postings from the last 90 days, newest first. Updated 2027-01-01.
+106 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ace Electric, Inc** | Project Engineer I - Electrical Construction | Plain City, OH | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b1ad6cee958dcd034885290) |
+| **David Evans and Associates, Inc.** | Electrical Designer, Distribution | Bellevue, WA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b226c4f665b591caac39de7) |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6a87a736cde3717f9e9b34ec) |
 | **EXP** | Electrical EIT / Engineering Trainee (Mining) | Coral Gables, FL | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afca2c8d86c15318a38cb4b) |
+| **Tom Green & Company Engineers, Inc.** | MEP Electrical Engineer (EIT) | Austin, TX | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b376c91d5e448a481eba5ad) |
 | **HDR** | Electrical EIT/Designer | Arlington, VA | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6aecbfcca9ea762a04091b0f) |
 | ↳ | Electrical EIT/Designer | New York, NY | Entry-level job | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6b0da78339539c788e6daaaf) |
 | **WSP in the U.S.** | Early Career Electrical Engineer - Buildings | Kansas City, Missouri | Entry-level job | 2026-12-29 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6abbd0457119e56191ce95c7) |
@@ -88,14 +91,12 @@
 | **WSP in the U.S.** | Data Center Electrical Engineer, Assistant Consultant | Troy, NY | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6aab163f76707040fb084165) |
 | **Cochran** | Project Engineer I (Electrical Construction) | Boise, ID | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dbfba39539c788e6db99b) |
 | **MYR Group** | Electrical Construction Project Engineer | San Jose, CA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a4ce4b50209ea6fd685039c) |
-| **David Evans and Associates, Inc.** | Electrical Designer, Distribution | Bellevue, WA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ad0b2b24cbc6d6832a375) |
 | **Anthropic** | Data Center Electrical Engineer | Remote-Friendly (Travel Required) | Entry-level job | 2026-12-11 12:26 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5508491008) |
 | **EMCOR Group, Inc.** | Electrical Project Engineer | College Point, NY | Entry-level job | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae359d2d45dc30fb7d28a89) |
 | **CMTA, Inc.** | Lighting Design Intern/Co-op Summer 2027 - Energy Solutions | Fairfax, VA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ae0371b065c4e77efafe867) |
 | **Verdantas** | Electrical Designer | Wilkes-Barre, PA 18702 | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1a127e75b6738bbb62d4bd) |
 | **Kiewit** | Electrical Designer - Kiewit Industrial & Water Engineering Job Details / Kiewit | Lone Tree, CO | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a74133bb17cba5690354cd7) |
 | **PS&S** | Electrical Designer | Warren, NJ | Entry-level job | 2026-12-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1adfb21cfd1407e7fdea95) |
-| **Ace Electric, Inc** | Project Engineer I - Electrical Construction | Plain City, OH | Entry-level job | 2026-12-10 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1ad6cee958dcd034885290) |
 | **General Matter** | Electrical Engineer - Buildings (New Grad) | Los Angeles, CA | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b18902ccba916cb1a638a10) |
 | **Kimley-Horn** | Electrical Engineering Intern -MEP | St. Louis Park, MN | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b186c97125a56f8b6ca31aa) |
 | **Haag, a Salas O'Brien Company** | Electrical Designer | Irvine, CA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b17e98fb018f2dbc2169bf5) |

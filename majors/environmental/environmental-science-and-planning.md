@@ -2,13 +2,14 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-268 postings from the last 90 days, newest first. Updated 2027-01-01.
+269 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
+| ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
+| **N.C. Department of Information Technology** | Advancing GIS-Based Natural Resource Management for NC State Parks | North Carolina | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1afaef4bab701e690ca634) |
 | **Carlson McCain, LLC** | Environmental Scientist | Plymouth, MN | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bc324d43cd23618cf1bf) |
-| **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
-| ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
 | **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |
 | **GHD** | Environmental Professional Intern | Baton Rouge, LA | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afcc369d86c15318a38e014) |
 | ↳ | Environmental Professional Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afdc63af170d82b3966dd1e) |

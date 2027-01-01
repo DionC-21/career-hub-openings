@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **True Anomaly** | Software Engineer I, Spacecraft Simulation (New Grad) | Denver, CO | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a8de098cc0cf27068525c61) |
+| **SpaceX** | Electrical Design Engineer, Satellites Payload (Starlink) | Palo Alto, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a735bec1ce9647cdbca7961) |
+| ↳ | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |
 | **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e7ee6887318a209d1c8d) |
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a99a33a90a313642c651b74) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
@@ -123,7 +126,6 @@
 | **Sierra Space** | Mission Design Engineer I | Centennial, CO | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ac6cce3372c01f6cd73f4c5) |
 | **Systems Planning & Analysis** | Space Operations Research Analyst | San Diego, CA | Research | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ac52951d9621c5b283a3923) |
 | **Planet** | Intern, Spacecraft Systems Engineering | San Francisco, CA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acbffcff1146cbfb475ef) |
-| **True Anomaly** | Software Engineer I, Spacecraft Simulation (New Grad) | Denver, CO | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a8de098cc0cf27068525c61) |
 | **CACI International Inc** | Early Career NASA Spacecraft Data Services Web Software Developer | Houston, TX | Entry-level job | 2026-12-10 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b1726bc0e5f00f17d06bc41) |
 | **RTX** | Mission Planning Engineer I - (Onsite) | Tucson, AZ | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1622df9480f5f9bb8a37) |
 | **The Aerospace Corporation** | 2026 Space Systems Modeling & Simulation Engineer | El Segundo, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b0e8b5eb9f35750a99544) |
@@ -135,7 +137,6 @@
 | **Anduril Industries** | 2027 Optical Payload Engineer Intern | Costa Mesa, CA | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6af3911f10c7aed77861bd0e) |
 | **Sovera Corporation** | Mechanical Engineer, Satellite Systems (All Levels) | El Segundo, CA | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afe598ef3e7976cc610deba) |
 | **Varda Space Industries** | Spacecraft Systems Engineer, Flight Safety | El Segundo, CA | Entry-level job | 2026-12-08 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6afb9850c5917ce34b5dc89e) |
-| **SpaceX** | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-08 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |
 | **Relativity Space** | Launch Operations Engineer I - Launch Operations | Cape Canaveral, FL | Entry-level job | 2026-12-07 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6a8779ee680f314a29d39109) |
 | **DS2** | Junior Software Engineer – Special Operations Mission Systems | Niceville, FL | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b179f1537079c74d5587cfe) |
 | **Boeing** | Satellite Systems Engineer (Associate) | Schriever Air Force Base, Colorado | Entry-level job | 2026-12-05 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b14411705340fd786c52d62) |
@@ -159,7 +160,6 @@
 | ↳ | New Graduate Engineer, Electrical - Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aecd502465e3d23713821a3) |
 | ↳ | Mechanical Engineer - Satellite Payload (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ae972d32b0b1eb5805b3063) |
 | ↳ | Electrical Test and Reliability Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a6c186dc00ae03109f8778d) |
-| ↳ | Electrical Design Engineer, Satellites Payload (Starlink) | Palo Alto, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a735bec1ce9647cdbca7961) |
 | ↳ | Automation and Test Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abab676ee0b348be729b0dd) |
 | ↳ | Electrical Hardware Engineer - Optics, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a8df74da5639a4810328c34) |
 | ↳ | Mission Integration Engineer, Mission and Ground Systems (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6acea5a870e50ec1b37f12db) |

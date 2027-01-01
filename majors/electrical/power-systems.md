@@ -2,20 +2,29 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-464 postings from the last 90 days, newest first. Updated 2027-01-01.
+466 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa) |
+| **Aspen Technology** | Power System Engineering Intern - Digital Grid Management - Summer 2027 | Medina, MN | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aa9ccad10b1cd4f41607fd1) |
+| **WSP in the U.S.** | Civil Engineering (Transmission) Intern - Summer 2027 | Lakewood, Colorado | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6aa16bef500b01124c77c8ad) |
+| **WSP** | Early Career Transmission Line Engineer | San Diego, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b1b3c5b8a4d453428b00dae) |
+| **Ulteig** | Summer 2027 Transmission Civil- Structural Engineer Intern | Greenwood Village, CO | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aab0d4476707040fb083da4) |
+| **Rehlko** | Test Engineer - Switchgear | Kohler, WI | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) |
+| **Westwood Professional Services** | Substation Intern, P&C | Raleigh, NC | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac561b1372c01f6cd73974e) |
+| ↳ | Substation Intern, P&C | Middleton, WI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac561b00e027c0f3b3aec35) |
+| **SMUD** | 2027 Summer College Internship: Distribution Operations Engineering Intern | Sacramento, CA | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b377fdbdc2f7ffbf87daae1) |
 | **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
-| **WSP in the U.S.** | Civil Engineering (Transmission) Intern - Summer 2027 | Lakewood, Colorado | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa16bef500b01124c77c8ad) |
-| ↳ | Early Career Substation Electrical Engineer | Saint Louis, MO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ab45dc77bd08137133176f1) |
+| **WSP in the U.S.** | Early Career Substation Electrical Engineer | Saint Louis, MO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ab45dc77bd08137133176f1) |
 | **Energy Vault** | Intern, Power Electronics Engineering – Power Systems | United States | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6afe1e88f3e7976cc610c11e) |
 | **RWE** | Operations Wind Engineering Intern, Summer 2027 Job Details / RWE | Austin, TX | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1b4a6e4bab701e690cd5db) |
 | **HDR** | Substation Designer | Phoenix, AZ | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6af910771465de0d45f83a5a) |
 | **TRC Companies, Inc.** | Transmission Engineer I | Madison, WI | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6b363a6bd5e448a481eb7256) |
 | **Rehlko** | Switchgear Design Engineer | Kohler, WI | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afe46f30cde47528ec136c7) |
 | **ICF** | Substation Protection & Control Designer - Remote | Reston, VA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6afcd8e394232f5ac42d2abd) |
-| **Kiewit** | Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b2ef77d253dbcd7bb022236) |
+| **Kiewit** | Structural Design Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a9e4caa68f82b403673992e) |
+| ↳ | Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b2ef77d253dbcd7bb022236) |
 | **Burns & McDonnell** | Substation Designer - Transmission & Distribution (Northeast Region) | Conshohocken, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b374ce82b2a00ec06fcef4a) |
 | **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
@@ -315,10 +324,7 @@
 | **Qualus** | Engineering Intern - Substation Protection & Control | Fort Worth, TX | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5c594818b9566e319b3e) |
 | ↳ | Engineering Intern - Substation Protection & Control | Farmington, UT | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c5c5949b4975ff6bde702) |
 | **GE Vernova** | GE Vernova - Power Systems Intern - Summer 2027 | Bellevue, Washington | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6b1c360bf37a0e9d31bf6677) |
-| **Aspen Technology** | Power System Engineering Intern - Digital Grid Management - Summer 2027 | Medina, MN | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6aa9ccad10b1cd4f41607fd1) |
 | **Pike Engineering** | Power Engineering Technologist I - CC | Columbus, OH | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b5dfc8a4d453428b01c2b) |
-| **WSP** | Early Career Transmission Line Engineer | San Diego, CA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3c5b8a4d453428b00dae) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa) |
 | **Carter Machinery** | ELECTRIC POWER GENERATION (EPG) FIELD SERVICE ASSISTANT | Manassas, VA | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b02ed4bab701e690caa85) |
 | **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
 | **Qualus** | Engineer I - Substation (Engineering Boot Camp July 2027) | Lake Mary, FL | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac540ba064da25272e15b1e) |
@@ -329,12 +335,8 @@
 | **Amphenol TCS** | Power Systems Engineer | Santa Clara, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad1408bc4b81ca059cd51) |
 | **Amphenol FCi** | Power Systems Engineer | Santa Clara, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad131cff1146cbfb478e7) |
 | **Amphenol** | Power Systems Engineer | Santa Clara, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad05d8bc4b81ca059cca7) |
-| **Ulteig** | Summer 2027 Transmission Civil- Structural Engineer Intern | Greenwood Village, CO | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6aab0d4476707040fb083da4) |
 | **Radian Generation** | Power Systems Engineer | United States | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6b1abeeec431073053251772) |
-| **Westwood Professional Services** | Substation Intern, P&C | Raleigh, NC | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6ac561b1372c01f6cd73974e) |
-| ↳ | Substation Intern, P&C | Middleton, WI | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6ac561b00e027c0f3b3aec35) |
 | **HDR** | Substation and Transmission Line Intern | Houston, TX | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6a968b98d13b4819f39dc5ad) |
-| **Rehlko** | Test Engineer - Switchgear | Kohler, WI | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) |
 | **K2 Space Corporation** | Solar Equipment Engineer | Los Angeles, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ae26f4a1f9d9308370b20c5) |
 | **The Aerospace Corporation** | 2027 Power Systems Engineering Graduate Intern | El Segundo, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b481f33da2cbc90ec70e9) |
 | **Enercon Services, Inc.** | New Graduate- Associate Substation Engineer - Power Delivery Team | The Woodlands, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ad5bde4b0d1ea25e9f78bf9) |

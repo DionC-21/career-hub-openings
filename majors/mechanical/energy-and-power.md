@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Valar Atomics** | Nuclear Engineer/Analyst - Graduate | Torrance, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b174c2cd3076a5cf9a9b825) |
 | **Hatch** | Mechanical/Piping Engineering Intern Job Details / Hatch | Tampa, FL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aecb814465e3d2371380f63) |
 | **Westinghouse Electric Company** | Summer Intern - Nuclear Engineering | Cranberry Township, PA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af8233e35427cce9bb2bc60) |
 | **Hatch** | Mechanical/Piping Engineering Intern Job Details / Hatch | Pittsburgh, PA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aecb808465e3d2371380f4f) |
@@ -29,7 +30,6 @@
 | **GE Vernova** | MRP - Turbine Assembly | Greenville, SC | Entry-level job | 2026-12-22 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2af9130f76006e96e0e3f6) |
 | **General Atomics Aeronautical Systems** | Intern - Nuclear Modeling Engineering | San Diego, CA | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b29ce86b389ac6326ad06b9) |
 | **General Atomics** | Intern - Nuclear Modeling Engineering | San Diego, CA | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6af248f48cbcfef4a59db054) |
-| **Valar Atomics** | Nuclear Engineer/Analyst - Graduate | Torrance, CA | Entry-level job | 2026-12-21 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b174c2cd3076a5cf9a9b825) |
 | **Solar Turbines** | 2027 Entry Level Gas Compressor Engineering Rotation | San Diego, CA | Entry-level job | 2026-12-21 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6a91c1c6c12c90443efc80b5) |
 | **Merrick & Company** | Process Piping Designer Apprentice | Greenwood Village, CO | Internship | 2026-12-21 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ae8ab05061d6d7ff3d7bc13) |
 | **Kairos Power** | Nuclear Engineering Internship - Summer 2027 | Alameda, California | Internship | 2026-12-20 ~9:24 AM | [Apply](https://jobright.ai/jobs/info/6a6293131e089c0cc884d639) |

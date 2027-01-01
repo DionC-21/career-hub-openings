@@ -11,7 +11,7 @@ Certificates were checked by hand on 2026-12-26. Course lists were collected on 
 | Major | Certificates | Free certificates | Free courses that give a certificate | Other courses |
 | --- | --- | --- | --- | --- |
 | [Aerospace engineering](aerospace/README.md) | 36 | 26 | 5 | 105 |
-| [Biomedical engineering](biomedical/README.md) | 31 | 25 | 5 | 119 |
+| [Biomedical engineering](biomedical/README.md) | 30 | 24 | 5 | 119 |
 | [Chemical engineering](chemical/README.md) | 19 | 14 | 5 | 41 |
 | [Civil engineering](civil/README.md) | 33 | 23 | 5 | 3 |
 | [Computer engineering](computer/README.md) | 87 | 77 | 27 | 300 |

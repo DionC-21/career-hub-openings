@@ -8,11 +8,11 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
+| **Textron** | Spring Co-Op - Maintenance Engineer | Spring | Wichita, KS | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3758e458d1f681241550cc) |
 | **Anduril Industries** | Winter 2027 Electrical Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa9d74e09ae03adcacdfaac) |
 | **RTX** | Systems Engineering Co-op - Open Systems Solutions - Summer/Fall 2027 - Onsite | Summer/Fall 2027 | Cedar Rapids, IA | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb5a2504af1c9f075c6da6) |
 | **RTX** | Systems Engineering Co-op |  | St. Petersburg, FL | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6ae10d7a829a3bada15fa0fa) |
-| **Textron** | Spring Co-Op - Maintenance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e458d1f681241550cc) |
-| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **Howmet Aerospace** | Co-Op - Manufacturing Engineering (Spring 2027) | Spring 2027 | Barberton, OH | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b1877c96e492f1d10aa9efb) |
 | **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern |  | Malibu, CA | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1a2fa882dc2339512e3d71) |
 | **HRL Laboratories, LLC** | GNC Embedded Software Engineer - Co-Op |  | Malibu, CA | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540) |

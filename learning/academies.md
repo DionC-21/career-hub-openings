@@ -4,7 +4,7 @@
 
 > **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 
-167 courses, badges and exams from 44 company academies. Beginner courses come first in each table and paid exams last.
+166 courses, badges and exams from 43 company academies. Beginner courses come first in each table and paid exams last.
 
 | Academy | Courses | Free | Majors |
 | --- | --- | --- | --- |
@@ -42,7 +42,6 @@
 | [EPA Watershed Academy](#epa-watershed-academy) | 1 | 1 | Chemical, Civil, Environmental |
 | [Esri Academy](#esri-academy) | 1 | 1 | Civil, Environmental, Industrial |
 | [FAA](#faa) | 1 | 0 | Aerospace, Civil, Environmental |
-| [FDA CDRH Learn](#fda-cdrh-learn) | 1 | 1 | Biomedical |
 | [GitHub Education](#github-education) | 1 | 1 | Computer science, Computer |
 | [Infineon Academy](#infineon-academy) | 1 | 1 | Computer, Electrical |
 | [Microchip University](#microchip-university) | 1 | 1 | Computer, Electrical |
@@ -379,12 +378,6 @@
 | Course | Level | Length | Cost | What you get | Note |
 | --- | --- | --- | --- | --- | --- |
 | [Part 107 Remote Pilot Certificate](https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate) | Exam |  | About $175 test fee | FAA remote pilot certificate | The license for flying drones for work, such as survey, inspection or research flights. A knowledge test at a testing center |
-
-## FDA CDRH Learn
-
-| Course | Level | Length | Cost | What you get | Note |
-| --- | --- | --- | --- | --- | --- |
-| [CDRH Learn: how FDA regulates medical devices](https://www.fda.gov/training-and-continuing-education/cdrh-learn) | Beginner |  | Free |  | Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework |
 
 ## GitHub Education
 

@@ -2,14 +2,18 @@
 
 [All majors](../../README.md) · [Biomedical engineering](README.md)
 
-156 postings from the last 90 days, newest first. Updated 2027-01-01.
+157 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Zimmer Biomet** | Manufacturing Engineer I | Warsaw, IN | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afe292f0cde47528ec12660) |
+| **STERIS** | Mechanical Engineering Intern - Summer 2027 | Mentor, OH | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afdf2820cde47528ec1043a) |
+| **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
+| **Neuralink** | Electrical Engineer Intern, Implant Embedded Systems | Austin, Texas | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a3ff43f3bfa967791ebfb85) |
+| **Zimmer Biomet** | Manufacturing Engineer I | Warsaw, IN | Entry-level job | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6afe29440324c008a17e4f92) |
 | **Isometric Micro Molding - Nissha Medical Technologies** | Mold Design Engineer (I-II) | New Richmond, WI | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ae0ec4b829a3bada15f897c) |
+| **Boston Scientific** | Supplier Quality Engineer Intern | Arden Hills, MN | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3760d3d5e448a481eba2e1) |
 | **Haemonetics** | Internship - Mechanical Engineering (Hybrid, Boston) | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b353c5b23c9935090aebaf7) |
 | ↳ | R&D Engineering – Disposables Intern (Hybrid, Boston) | Boston, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b353c71d57a28677af86ed7) |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Broadview Heights, OH | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
@@ -43,7 +47,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Insulet Corporation** | Supplier Quality Engineer, Plastics (Onsite - Acton, MA) | Acton, MA | Entry-level job | 2026-12-22 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b0e0ac2f91499900ee5bdef) |
 | **Neuralink** | Mechanical Engineering Intern, Robotics and Surgery Engineering | South San Francisco, CA | Internship | 2026-12-22 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6a53cef9c8eb0843027adcf4) |
 | **Philips** | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, MN | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6b0e33b9fdad843b97fdc142) |
-| **STERIS** | Mechanical Engineering Intern - Summer 2027 | Mentor, OH | Internship | 2026-12-21 ~10:19 PM | [Apply](https://jobright.ai/jobs/info/6b298f8a8c05d77f412726ee) |
 | **IRP Medical** | Quality Process Engineer 1 | San Clemente, CA | Entry-level job | 2026-12-21 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b29cae414df4cb6e63d447c) |
 | **GE HealthCare** | Advanced Manufacturing Engineering Intern/Co-op | Florence, SC | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b2949d46b78cb63837102d8) |
 | **Stryker** | Manufacturing Engineer, Product Transfer (Hybrid) | Arroyo, Puerto Rico | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b2972b5095adb91852918d2) |
@@ -104,11 +107,9 @@ The title of these roles does not name the field, so read the posting before you
 | **STERIS** | Systems Engineer I | Mentor, OH | Entry-level job | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c28e05ce7b69084d9c86d) |
 | **Align Technology** | Associate Process Engineer | San Jose, CA | Entry-level job | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c47e74818b9566e3195bc) |
 | **Freudenberg Medical** | Quality Engineer I | Beverly, MA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6afdf3700cde47528ec104c4) |
-| **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
-| ↳ | Integration Engineer Intern | Minneapolis, MN | Internship | 2026-12-10 5:32 PM | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
+| **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2026-12-10 5:32 PM | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
 | **Lexington Medical, Inc** | Manufacturing Engineering Intern | Bedford, MA | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aea741cfd1407e7fdef61) |
 | **Baxter International Inc.** | Intern - Product Development Engineering | Round Lake, IL | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1a0ffbe7b99e06befc3b7e) |
-| **Neuralink** | Electrical Engineer Intern, Implant Embedded Systems | Austin, Texas | Internship | 2026-12-10 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6a3ff43f3bfa967791ebfb85) |
 | **Lexington Medical, Inc** | Manufacturing Automation Engineer | Bedford, MA | Entry-level job | 2026-12-10 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6aaab01840807b73bd3913a8) |
 | **Boston Scientific** | Manufacturing Engineer I | Maple Grove, MN | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a10007bf664e5f2a2c9c8) |
 | **Insulet Corporation** | Associate Systems Engineer, V&V | Massachusetts | Entry-level job | 2026-12-09 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a0d35488581ad6430d89b) |

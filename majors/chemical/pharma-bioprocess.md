@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Regeneron** | MSAT Engineer | East Greenbush, NY | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b379c45d5e448a481eba9ed) |
 | **Vertex Pharmaceuticals** | Summer Intern 2027, Formulation Development | Boston, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37507258d1f68124155038) |
 | **Vertex** | Summer Intern 2027, Formulation Development | Boston, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373df44d43cd23618d0628) |
 | **Regeneron** | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
@@ -24,7 +25,6 @@
 | ↳ | 2027 Summer Internship Program: Manufacturing Sciences and Analytical Technologies (MSAT) Lab Intern Scientist | Los Angeles, CA | Internship | 2026-12-21 ~6:49 PM | [Apply](https://jobright.ai/jobs/info/6b23669a155d4348d2e28f68) |
 | **ADM** | Scientist I - Enzyme Downstream Processing - Decatur, IL | Decatur, IL | Entry-level job | 2026-12-21 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b2979b88adab3bec5616122) |
 | **KBI Biopharma** | Upstream Process Development Associate I/II | Durham, NC | Entry-level job | 2026-12-20 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ad29e9225289a0b3bf57f09) |
-| **Regeneron** | MSAT Engineer | East Greenbush, NY | Entry-level job | 2026-12-18 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afe16eff170d82b396713a5) |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle, WA | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b2550898adab3bec56081ad) |
 | **Boehringer Ingelheim** | Spring MSAT Co-Op | Saint Joseph, MO | Internship | 2026-12-17 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b244b9c4f423626a864e24c) |
 | **Eurofins** | Downstream Purification and Stability Scientist | Andover, Massachusetts | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ab3e881ef911c35dffa2125) |

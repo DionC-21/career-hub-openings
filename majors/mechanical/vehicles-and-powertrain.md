@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Waymo** | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b241449662caa721b0315) |
 | **Novus Labs** | Bilingual Automotive Infotainment HW/SW Integration Engineer | San Jose, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b3557e223c9935090aec64a) |
 | **SpaceX** | Test Engineer, Powertrain Components (Starship) | Hawthorne, CA | Entry-level job | 2026-12-29 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6a7f723ab56bea5779c0b5c9) |
 | **Hatch** | Rail Vehicle Engineering Intern Job Details / Hatch | Brooklyn, NY | Internship | 2026-12-24 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b15238e741fcdbeaa4729eb) |
@@ -39,8 +40,7 @@
 | **John Deere** | Engineer, Motor Grader Engine Application / Drivetrain | Davenport, IA | Entry-level job | 2026-12-11 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6aff7352b47661ae4a62c9f0) |
 | ↳ | Engineer, Motor Grader Engine Application / Drivetrain Job Details / John Deere | Davenport, IA | Entry-level job | 2026-12-11 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6b01918d0ae14188d58c4404) |
 | **Hyundai America Technical Center, Inc. (HATCI)** | Powertrain System Test Planning and Database Management Intern (Internship - Summer 2027) | Superior Charter Township, Michigan | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6b1b107eb24cbc6d6832c0ca) |
-| **Waymo** | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b241449662caa721b0315) |
-| ↳ | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Internship | 2026-12-10 5:06 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
+| **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Internship | 2026-12-10 5:06 PM | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 | **Amazon** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev | Seattle, WA | Internship | 2026-12-09 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6b189c7e125a56f8b6ca4c6b) |
 | **American Honda Motor Company, Inc.** | Hybrid Powertrain Design Engineer | Raymond, OH | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6af612e879862a378dcf0723) |
 | **Tesla** | Internship, Technical Program Manager, Vehicle Engineering (Summer 2027) | Palo Alto, CA | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b175ea2752291562189daa5) |

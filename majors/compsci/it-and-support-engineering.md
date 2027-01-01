@@ -2,10 +2,20 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-559 postings from the last 90 days, newest first. Updated 2027-01-01.
+566 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Siemens** | Solutions Engineer, Field Service | Peachtree Corners, GA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d8a6dc2f7ffbf87db83a) |
+| ↳ | Solutions Engineer, Field Service | Dallas, TX | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d84e6887318a209d3d7d) |
+| ↳ | Solutions Engineer, Field Service | Atlanta, Texas | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d822dc2f7ffbf87db82e) |
+| ↳ | Solutions Engineer, Field Service | Grand Prairie, TX | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6b37c2b158d1f68124156092) |
+| ↳ | Solutions Engineer, Field Service | Denver, IL | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6b37c29358d1f6812415608e) |
+| **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
+| **CoreWeave** | Technical Support Engineer - US West - Infra | San Francisco, CA | Entry-level job | 2027-01-01 10:12 AM | [Apply](https://coreweave.com/careers/job?4739530006&board=coreweave&gh_jid=4739530006) |
+| **NYISO** | Associate Market Solutions Engineer | Rensselaer, NY | Entry-level job | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a336e8cf6b55d12c7918e76) |
+| **Bass Pro Shops** | IT Developer Intern Summer 2027 | Springfield, MO | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aaaaeef40807b73bd391333) |
+| **Netic** | Forward Deployed Engineer (New Grad) | San Francisco, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b1b514a4bab701e690cd811) |
 | **Amazon** | Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027 | Arlington, VA | Entry-level job | 2026-12-31 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b1a2151857c8513ea4d39f6) |
 | **KLA** | Customer Support Engineer | Boise, ID | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6a9209fcd18f75674827b2a5) |
 | ↳ | Customer Support Engineer - Nationwide Opportunities - Veterans Make America! | Malta, NY | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6a87793de8b6601d12903c8f) |
@@ -235,7 +245,6 @@
 | **Niagara Bottling** | IT Intern | Diamond Bar, CA | Internship | 2026-12-18 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6aec48353a37cbc7f394f81f) |
 | **Trafigura** | Associate Forward Deployed Engineer | Houston, TX | Entry-level job | 2026-12-18 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | ↳ | Associate Forward Deployed Engineer | London, UK | Entry-level job | 2026-12-18 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/London---Greenergy-Traf-Office/Associate-Forward-Deployed-Engineer---London_R-019222) |
-| **Publishers Circulation Fulfillment** | IT Intern - Software Development | Remote in USA | Internship | 2026-12-18 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
 | **Copart** | Software Engineer Intern - ERP | Dallas, TX | Internship | 2026-12-18 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
 | **California State University, Bakersfield** | CFMS Process & Systems Analyst | Kern County, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b260f3c8c05d77f41268ef2) |
 | **Palantir Technologies** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG | New York, NY | Internship | 2026-12-17 ~11:09 PM | [Apply](https://jobright.ai/jobs/info/6a60b50e2a30b85637874f1d) |
@@ -397,13 +406,11 @@
 | **Honeywell Aerospace** | Honeywell Aerospace Early Career – IT Analyst | United States | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a973383246d697dcee03eb8) |
 | **BioSpace** | SAP Validation Intern | Bridgewater, NJ | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1ce68749b4975ff6be02f0) |
 | **Cintas** | IT Intern - Engineer - Customer Channels | Mason, OH | Internship | 2026-12-10 ~11:08 PM | [Apply](https://jobright.ai/jobs/info/6b1b4a67c431073053255d22) |
-| **Netic** | Forward Deployed Engineer (New Grad) | San Francisco, CA | Entry-level job | 2026-12-10 ~10:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b514a4bab701e690cd811) |
 | **Panasonic Avionics Corporation** | Electrical Aircraft Integration Engineer I | Bothell, WA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ae154df829a3bada15fc588) |
 | **Lennox** | SAP EWM/IBP Functional Analyst Co-Op | Richardson, TX | Internship | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3e7c8a4d453428b00e60) |
 | ↳ | SAP SD Functional Analyst Co-Op | Richardson, TX | Internship | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3e84c431073053255849) |
 | **Formosa Plastics Corporation, U.S.A.** | SYSTEM ANALYST | Livingston, NJ | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ad2b603c4290cef1412c944) |
 | **Novita AI** | Forward Deployed Engineer Intern | San Mateo, CA | Internship | 2026-12-10 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6acd3a46d113c967e3c7cc36) |
-| **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2026-12-10 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
 | **SEKISUI KYDEX** | IT Systems Analyst Intern SUMMER | Bloomsburg, PA | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b1ada49662caa721affab) |
 | **Entegris** | IT Digital Ops & Supply Chain Data Co-Op | Round Rock, TX | Internship | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b259d1cfd1407e7fe0d85) |
 | **SEKISUI KYDEX** | IT Programmer Analyst Intern SUMMER | Bloomsburg, PA | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6b1b0fcacff1146cbfb4974f) |
