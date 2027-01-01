@@ -31,6 +31,7 @@
 | **Qualcomm** | PCB Designer | San Diego, CA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3643e22b2a00ec06fcbf43) |
 | **SiMa.ai** | Engineer, Hardware Design (AI2573) | San Jose, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6b33dad129124bfbce9bb46d) |
 | **Johnson Controls** | NextGen Hardware Engineer- HVACR | New Freedom, PA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b0edca59494bbeafd9ae04c) |
+| **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) |
 | **ABB** | Associate Hardware Project Engineer | Cleveland, OH | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35596fd57a28677af87a86) |
 | ↳ | Associate Hardware Project Engineer | Cleveland, OH 44122 | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35559423c9935090aec4d0) |
 | **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
@@ -258,7 +259,6 @@
 | **Teradyne** | Hardware Verification Engineer (Defense & Aerospace, North Reading, MA) | North Reading, MA | Entry-level job | 2026-12-13 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af822d435427cce9bb2bbc1) |
 | **Raytheon** | Power & Analog Hardware Electrical Engineer I (Onsite) | Huntsville, AL | Entry-level job | 2026-12-13 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6aa53cb442411952ff9a7cb7) |
 | **Astrolab** | PCB Designer (All Levels) | Hawthorne, CA | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aac8d2e95c707f49dff1ba2) |
-| **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2059c222255db1d5b2b33e) |
 | **Pierce Manufacturing** | EMC and Hardware Development Engineer | McConnellsburg, PA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b205d6e8c0267a4944640aa) |
 | **Oshkosh Corporation** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2035f8b60c288f0739bc0d) |
 | ↳ | EMC and Hardware Development Engineer | McConnellsburg, PA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b207005e8907145b65b6eda) |

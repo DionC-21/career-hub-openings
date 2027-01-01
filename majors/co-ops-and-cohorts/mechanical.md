@@ -2,12 +2,13 @@
 
 [Co-ops and cohorts](README.md) · [Mechanical engineering](../mechanical/README.md)
 
-238 open co-ops, newest first. Updated 2027-01-01.
+239 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Blue Ventis** | Manufacturing Process Engineering Co-op |  | Decatur, AL | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37f70ad5e448a481ebc086) |
 | **TreeHouse Foods** | Packaging Engineer Co-Op 2027 | 2027 | Oak Brook, IL | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa9bb7b10b1cd4f41607632) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Charlotte, NC | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe19d9621c5b283ab6a0) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027) | 2027 | Charlotte, NC | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ac6fe26372c01f6cd73fc6d) |

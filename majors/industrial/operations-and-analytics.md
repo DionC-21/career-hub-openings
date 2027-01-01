@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-236 postings from the last 90 days, newest first. Updated 2027-01-01.
+237 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
+| ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
+| ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |
+| **PSC by Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37e4304d43cd23618d23ab) |
 | **Packaging Corporation of America** | Plant Optimization Engineer (Minneapolis, MN) | Minneapolis, MN | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ae0355c0a4cc7090f9861da) |
 | **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **DEL REY Systems & Technology, Inc.** | Sustainment Operations Research Analyst I | Bedford, IN | Research | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b370a22d5e448a481eb993b) |
@@ -19,6 +23,7 @@
 | ↳ | Lunar Lander Mission Operations Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12727359467c9f3c09b4aa) |
 | **KLA** | Operations Research & Simulation Intern | Ann Arbor, MI | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b1a0ab23323ac5e829eb0f0) |
 | **Enbridge** | Junior Operations Engineer | Superior, WI | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b29891014df4cb6e63d1dfb) |
+| **Pratt Miller** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f820d5e448a481ebc0d9) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35c16023c9935090aee217) |
 | **MITRE** | Associate Modeling and Simulation / Operations Research Analyst | Colorado Springs, CO; McLean, VA; Bedford, MA; Fairborn, OH; Bellevue, NE | Research | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117949) |
 | ↳ | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
@@ -43,9 +48,6 @@
 | **Legrand** | Operations Engineering Intern | Mascoutah, IL | Internship | 2026-12-28 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b328d1ca1c613142a3b9798) |
 | **Interfor** | Operations Intern | Swainsboro, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6aa4d76a654b2a9424cf1871) |
 | **Yazaki North America** | Intern, Operations EAG | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0e1870f91499900ee5c339) |
-| **Vulcan Materials Company** | Quarry Operations Intern | Vestavia Hills, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9c72f10b1cd4f41607d5d) |
-| ↳ | Quarry Operations Intern | Birmingham, AL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aa9cb2309ae03adcacdf506) |
-| ↳ | Quarry Operations Intern | Bartlett, IL | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6adbb42b389e06bb41ad366c) |
 | **Koch** | Operations Intern | Dodge City, KS | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6a860419e459fa3baa865601) |
 | **Nominal** | Mission Operations Engineer - Internship (Summer 2027) | New York, NY | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6ac84cb90e573df8adc76bf1) |
 | **ByteDance** | AI Creator Operations Intern (CapCut) - 2027 Start | Los Angeles, CA | Internship | 2026-12-27 ~6:59 AM | [Apply](https://jobright.ai/jobs/info/6aca6abe3c831dc4086bc1d7) |
@@ -66,7 +68,6 @@
 | **Packaging Corporation of America** | Plant Optimization Engineer (Omaha, NE) | Omaha, NE | Entry-level job | 2026-12-24 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6ad10921e2d41540d4a6d9d4) |
 | **RWE** | Operations Engineering Electrical BOP Intern, Summer 2027 Job Details / RWE | Austin, TX | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1082ee9889c8801051ae13) |
 | **American Honda Motor Company, Inc.** | Equipment Production Simulation Engineer | Marysville, OH | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2f32e6241a73c892d44036) |
-| **Pratt Miller** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-23 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c53108933287d37339824) |
 | **APM Terminals** | Marine Operations Intern | Elizabeth, NJ | Internship | 2026-12-23 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6b2c36b8c59bb841665fc805) |
 | **Formlabs** | 3D Print Optimization Engineer - June 2027 New Grads | Boston, MA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6ae22d221f9d9308370af329) |
 | ↳ | 3D Print Optimization Engineer - June 2027 New Grads | Somerville, MA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6ae22d26eb7e8f715a60b366) |

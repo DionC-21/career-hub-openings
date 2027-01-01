@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Samsung Semiconductor** | CVD Equipment Engineer | Taylor, TX | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b1b4ee0cff1146cbfb4b464) |
+| **Mission Technologies, a division of HII** | Steam and Electric Plant Engineer (Engineer Test Operations 1) - 31460 | Newport News, VA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b1b37b333da2cbc90ec6997) |
 | **Cytek Biosciences** | Field Service Engineer, Washington DC | Washington, DC | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6b1bae195fc04ceb21a7eeb0) |
 | **GE HealthCare** | Field Service Engineer Apprentice - Minneapolis, MN | Minneapolis, MN | Internship | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b1af8034bab701e690ca478) |
 | **Horizon Lane** | Facilities Engineering Intern | Andover, MA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b37a72b4d43cd23618d1525) |
@@ -334,14 +336,12 @@
 | **Honeywell Technologies** | Equipment Maintenance Engineer | Freeport, IL | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b0cf06868c5723eb71fb769) |
 | **Moog Inc.** | Intern, Facilities Engineering | Salt Lake City, UT | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6b1c2bee4818b9566e318d00) |
 | **Colliers Engineering & Design** | Building Envelope Commissioning Intern | Boston, MA | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6ac7b6010e573df8adc73c4e) |
-| **Samsung Semiconductor** | CVD Equipment Engineer | Taylor, TX | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b4ee0cff1146cbfb4b464) |
 | **Micron Technology** | New College Grad - FAB Equipment Engineer | Manassas, VA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1ae94a33da2cbc90ec3cf8) |
 | **Canon Financial Services, Inc.** | Field Service Engineer I - Semiconductor | San Jose, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aec90f4465e3d237137f933) |
 | ↳ | Field Service Engineer I - Semiconductor | Hillsboro, OR | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa1bb63ef23570cae245cfa) |
 | **Danaher** | Field Service Engineer - Minneapolis/St. Paul, MN | Minneapolis, MN | Entry-level job | 2026-12-11 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aff6aa5dd029d798066c06d) |
 | ↳ | Field Service Engineer - Territory: Fort Myers-Sarasota, FL | Fort Myers, FL | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1c9f912e69ff207dfbc67a) |
 | **Solutech** | Associate Field Service Engineer | Omaha, NE | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6adb12bbc5c64fa3d9cada7b) |
-| **Mission Technologies, a division of HII** | Steam and Electric Plant Engineer (Engineer Test Operations 1) - 31460 | Newport News, VA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b37b333da2cbc90ec6997) |
 | **Idaho Forest Group** | Maintenance Engineer (Lewiston) | Lewiston, ID | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b49754bab701e690cd553) |
 | **CML Security, LLC** | Detention Equipment Engineer | Broomfield, CO | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b2d4962673928271bcad6) |
 | **GE HealthCare** | Field Service Engineer Apprentice | San Antonio, TX | Internship | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b175c4237079c74d5586a4a) |

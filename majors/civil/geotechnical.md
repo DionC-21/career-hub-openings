@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-321 postings from the last 90 days, newest first. Updated 2027-01-01.
+322 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fisher Industries** | Civil Engineering Construction Materials Testing Technician | Tempe, AZ | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6aa3b20a626f9945308b27b7) |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **WSP in the U.S.** | Geotechnical Engineering Intern- Summer 2027 | New York, NY | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6afca4ede0cdcfc91142e4eb) |
 | ↳ | Associate Geotechnical Engineer | Irvine, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ae3540ad7424a2a828dec99) |
 | **HDR** | Geotechnical EIT | Folsom, CA | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6ada204d03d2da7528911eb2) |
@@ -258,7 +260,6 @@
 | **WSP in the U.S.** | Associate Consultant, Geotechnical Engineering | San Francisco, CA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aff650ab88323bd981be976) |
 | **Geosyntec Consultants** | Early-Career Geotechnical Engineer or Geologist | Costa Mesa, CA | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b225d33da2cbc90ec5d1d) |
 | **GEI Consultants, Inc.** | Staff Geotechnical Engineer | Portland, OR | Entry-level job | 2026-12-10 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a4015753bfa967791ebfe5a) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **Inberg-Miller Engineers** | Staff I-II (Geotechnical) | Greeley, CO | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae8f95eb9f35750a98178) |
 | ↳ | Staff I-II (Geotechnical) | Green River, WY | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae8d133da2cbc90ec3c83) |
 | **Schnabel Engineering** | Civil Engineering Intern – Geotech | Sterling, VA | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6ae10022de23f466ec8bb301) |

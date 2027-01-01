@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kittelson & Associates, Inc.** | Transportation Engineering and Planning Intern (Summer 2027) | Boston, MA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37ed0758d1f68124156d79) |
 | **Wright-Pierce** | Civil Transportation Entry-Level Engineer | Portsmouth, NH | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6aab0b51c85610f4a484338d) |
 | **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Sioux Falls, SD | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa86c373a9f0a4fe6f19388) |
 | **Mark Thomas** | Transportation Engineering Intern | Walnut Creek, CA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aff403b72b9be368528ff17) |
@@ -16,7 +17,6 @@
 | ↳ | College Intern - Highways | Baltimore, MD | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b2066384ae9a950287bd36b) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b36ac6edc2f7ffbf87d8c3c) |
 | **Patel, Greene & Associates, LLC (PGA)** | Roadway Engineer Intern | Temple Terrace, Florida | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6a54f0beae07d60a8d00ddef) |
-| **Kittelson & Associates, Inc.** | Transportation Engineering and Planning Intern (Summer 2027) | Boston, MA | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368ddf2b2a00ec06fcce2d) |
 | **STV** | Rail Engineering Specialist | Philadelphia, PA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1874c72577beec1bc177a0) |
 | **New York State Office of Mental Health** | Engineer Trainee/Assistant Engineer (Civil/Transportation) NY HELPS | Albany, NY | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b369840dc2f7ffbf87d869b) |
 | **Hanson Professional Services Inc.** | Aviation Civil Engineer (EIT) | Springfield, IL, US | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a10037d619335383fb30180) |

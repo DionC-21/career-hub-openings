@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **North Carolina Department of Agriculture and Consumer Services** | Stormwater Intern | Waukee, IA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37481d58d1f68124154f04) |
+| **Jacobs** | Entry Level Water/Wastewater Engineer | Wethersfield, CT | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6ac3c7ce0e027c0f3b3a7528) |
 | **Larson Design Group** | Summer Intern - Water/Wastewater | Apalachin, NY | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff616ab88323bd981be680) |
 | ↳ | Summer Intern - Water/Wastewater | Harrisburg, PA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff61681c42ea8f6b9fff1e) |
 | ↳ | Summer Intern - Water/Wastewater | Ithaca, NY | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b00550b3a9a0230ab0266b2) |
@@ -30,7 +32,6 @@
 | ↳ | General Water/Wastewater Engineering Internship | Birmingham, AL | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a5de2f6f3674a0545d25d01) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Charleston) | Charleston, SC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1adb31b24cbc6d6832a90b) |
 | **Novo Nordisk** | Water Engineering Internship - 2027 Job Details / Mott MacDonald | Pittsburgh, PA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b372f16dc2f7ffbf87da18a) |
-| **North Carolina Department of Agriculture and Consumer Services** | Stormwater Intern | Waukee, IA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37481d58d1f68124154f04) |
 | **City of Atlanta** | DWM Intern - 2027 College Student Summer Internship – Office of Water Treatment and Reclamation | Atlanta, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3736fedc2f7ffbf87da28a) |
 | ↳ | DWM Intern - 2027 College Student Summer Internship – Office of Watershed Protection – Drinking/Wastewater Labs | Atlanta, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3736f06887318a209d26ff) |
 | **Arcadis** | Water Engineer Intern | Syracuse, NY | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a9f15672c964816f65ef3a0) |
@@ -44,7 +45,6 @@
 | **Hatch** | Hydropower & Dams Engineering Intern - Winter 2027 Job Details / Hatch | St. John's, NL, Canada | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6aecb7da3a3fa7f03ea8876c) |
 | **Souder, Miller & Associates** | Staff Engineer Water Resources | Las Cruces, NM | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b3546dd4c09c305ccd920e2) |
 | **Jacobs** | Water/ Wastewater Engineering Intern – Summer 2027 | Little Rock, AR | Internship | 2026-12-30 ~1:59 PM | [Apply](https://jobright.ai/jobs/info/6afbe31007bef169f5ffebdd) |
-| ↳ | Entry Level Water/Wastewater Engineer | Wethersfield, CT | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ac3c7ce0e027c0f3b3a7528) |
 | **Arup** | Water Engineering Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afaf455317abe715a25f9c2) |
 | **DC Water** | Water Infrastructure Intern | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) |
 | ↳ | Water Infrastructure Intern - Water Infrastructure | Washington, DC | Internship | 2026-12-30 5:36 AM | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) |

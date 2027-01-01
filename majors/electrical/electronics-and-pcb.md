@@ -33,6 +33,7 @@
 | **Qualcomm** | PCB Designer | San Diego, CA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3643e22b2a00ec06fcbf43) |
 | **Intuitive Machines** | Avionics Engineer – Test Engineer Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afb891dc2bd7db01b882ab0) |
 | **Johnson Controls** | NextGen Hardware Engineer- HVACR | New Freedom, PA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b0edca59494bbeafd9ae04c) |
+| **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) |
 | **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-12-30 4:48 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4739321006) |
 | **Analog Devices** | PCB Design Co-Op (Jan-June) | Chelmsford, Massachusetts | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b176421752291562189dbe6) |
@@ -234,7 +235,6 @@
 | **Thermagia Engineering** | Electronic Engineer Intern | El Segundo, CA | Internship | 2026-12-14 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6b1fb6a4a3e8a71b2c7dd722) |
 | **RTX** | Graduate Electronics Engineer | Harlow, UK | Entry-level job | 2026-12-14 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Graduate-Electronics-Engineer--GDP---September-2027-Start-_01891369-1) |
 | **Astrolab** | PCB Designer (All Levels) | Hawthorne, CA | Entry-level job | 2026-12-13 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aac8d2e95c707f49dff1ba2) |
-| **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2059c222255db1d5b2b33e) |
 | **Oshkosh Corporation** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2035f8b60c288f0739bc0d) |
 | **Amentum** | Hardware Engineer Junior | Vandenberg Village, CA | Entry-level job | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b2023ce999440b862fdacec) |
 | **The Swift Group, LLC** | Hardware Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-12 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ae3a78eeab1f96730975f61) |

@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-382 postings from the last 90 days, newest first. Updated 2027-01-01.
+384 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vexra Engineering** | Process Development Intern | Boston, MA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b37f4b74d43cd23618d2664) |
+| **Apogee Enterprises, Inc.** | Summer Intern - Process Engineer | Cincinnati, OH | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6ae277a905a39c3e2c71aaf1) |
 | **DENSO in North America** | Process Engineer 1 | Maryville, TN | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ae1f795829a3bada15ff9e2) |
 | **Analog Devices** | Process Development Engineering Intern | Chelmsford, Massachusetts | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b1aed1d4bab701e690c9bad) |
 | **Graphic Packaging International** | Process Engineer | Macon, GA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6af3f2efe841cc0145ad6807) |

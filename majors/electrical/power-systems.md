@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-466 postings from the last 90 days, newest first. Updated 2027-01-01.
+467 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **STV** | Substation Designer, Protection & Control | Irvine, CA | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b1ae9c78bc4b81ca059d833) |
+| **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
+| ↳ | Thermal Power Engineering Intern Job Details / Hatch | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1c9c462e69ff207dfbc599) |
+| **Burns & McDonnell** | Substation Designer - Transmission & Distribution (Northeast Region) | Conshohocken, PA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b374ce82b2a00ec06fcef4a) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa) |
 | **Aspen Technology** | Power System Engineering Intern - Digital Grid Management - Summer 2027 | Medina, MN | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aa9ccad10b1cd4f41607fd1) |
 | **WSP in the U.S.** | Civil Engineering (Transmission) Intern - Summer 2027 | Lakewood, Colorado | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6aa16bef500b01124c77c8ad) |
@@ -25,7 +29,6 @@
 | **ICF** | Substation Protection & Control Designer - Remote | Reston, VA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6afcd8e394232f5ac42d2abd) |
 | **Kiewit** | Structural Design Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a9e4caa68f82b403673992e) |
 | ↳ | Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b2ef77d253dbcd7bb022236) |
-| **Burns & McDonnell** | Substation Designer - Transmission & Distribution (Northeast Region) | Conshohocken, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b374ce82b2a00ec06fcef4a) |
 | **The Davey Tree Expert Company** | Distribution Designer | Altoona, PA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a1a3b509662e9fafe095d) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Mount Laurel, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
 | **Haag, a Salas O'Brien Company** | Electrical Power and Transmission Engineer Co-op / Intern – (Hybrid) | Dublin, OH | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6afb7795c2bd7db01b881db4) |
@@ -326,10 +329,8 @@
 | **GE Vernova** | GE Vernova - Power Systems Intern - Summer 2027 | Bellevue, Washington | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6b1c360bf37a0e9d31bf6677) |
 | **Pike Engineering** | Power Engineering Technologist I - CC | Columbus, OH | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b5dfc8a4d453428b01c2b) |
 | **Carter Machinery** | ELECTRIC POWER GENERATION (EPG) FIELD SERVICE ASSISTANT | Manassas, VA | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b02ed4bab701e690caa85) |
-| **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
 | **Qualus** | Engineer I - Substation (Engineering Boot Camp July 2027) | Lake Mary, FL | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac540ba064da25272e15b1e) |
-| **STV** | Substation Designer, Protection & Control | Irvine, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae9c78bc4b81ca059d833) |
-| **Qualus** | Engineer I - Protection & Control (Engineering Boot Camp July 2027) | Lake Mary, FL | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ac540d7064da25272e15b26) |
+| ↳ | Engineer I - Protection & Control (Engineering Boot Camp July 2027) | Lake Mary, FL | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ac540d7064da25272e15b26) |
 | **Pike Corporation** | Power Engineering Technologist I - CC | Columbus, OH | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1acda9e958dcd034884cdb) |
 | **Midcontinent Independent System Operator (MISO)** | Power System Operations Engineer I | Carmel, IN | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ac8484bab701e690c83bc) |
 | **Amphenol TCS** | Power Systems Engineer | Santa Clara, CA | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ad1408bc4b81ca059cd51) |

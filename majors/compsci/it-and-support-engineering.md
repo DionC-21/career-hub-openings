@@ -2,10 +2,16 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-566 postings from the last 90 days, newest first. Updated 2027-01-01.
+569 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **EliseAI** | Associate Solutions Engineer / Healthcare | New York, NY | Entry-level job | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b38109c2b2a00ec06fd108c) |
+| **SAP** | SAP iXp Intern - Site Speed Performance [Newtown Square, PA] | Newtown Square, Pennsylvania | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6af5450a9144106c56a249bb) |
+| **Siemens** | Solutions Engineer, Field Service | Milwaukee, WI | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b37e4f56887318a209d460e) |
+| ↳ | Solutions Engineer, Field Service | Madison, Minnesota | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b37e4f24d43cd23618d2464) |
+| **Oracle** | Support Engineer 1 | Kansas City, MO | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b0f01ffbfbd3c7230fb5327) |
+| ↳ | Support Engineer 1 | United States | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6afdc9210cde47528ec0e461) |
 | **Siemens** | Solutions Engineer, Field Service | Peachtree Corners, GA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d8a6dc2f7ffbf87db83a) |
 | ↳ | Solutions Engineer, Field Service | Dallas, TX | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d84e6887318a209d3d7d) |
 | ↳ | Solutions Engineer, Field Service | Atlanta, Texas | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37d822dc2f7ffbf87db82e) |
@@ -35,7 +41,6 @@
 | **impact.com** | Integration Engineer | Columbus, OH | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6a3b1f73797099171917d4be) |
 | **CrossCountry Consulting** | Jr. Forward Deployed Software Engineer - (VA) | McLean, VA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4) |
 | **Ascent Developer Solutions** | Forward Deployed Engineer I | Encino, CA | Entry-level job | 2026-12-31 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ad8fb68e4b94611ab85143e) |
-| **Oracle** | Support Engineer 1 | United States | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afdc9210cde47528ec0e461) |
 | **The Church of Jesus Christ of Latter-day Saints** | 2027 IT Engineer Technical Intern (May & August hires) | Riverton, UT | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3728032b2a00ec06fceacb) |
 | **Horizon Lane** | Remote Support Engineer Intern(internship) | Mayfield Heights, OH | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3754346887318a209d2a76) |
 | **Zetta²** | Forward Deployed Engineer | Houston, TX | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6af6c3d4d0eefb7d11b87ad3) |
@@ -149,7 +154,6 @@
 | **Ford Motor Company** | Calibration HIL Integration Engineer | Dearborn, MI | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b2c12db8933287d37337659) |
 | **Fleet Response** | Help Desk Support Engineer I | Hudson, OH | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b126663085aa0770a933d12) |
 | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops | Columbus, OH | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b10142c0e58d1ef57a3f0ef) |
-| **Oracle** | Support Engineer 1 | Kansas City, MO | Entry-level job | 2026-12-24 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6b0f01ffbfbd3c7230fb5327) |
 | **Impulse Space** | Kick-Stage Integration Engineer (All Levels) | Redondo Beach, CA | Entry-level job | 2026-12-23 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b1a075d7404ccda68b5cb67) |
 | **Rex Moore Electrical & Systems Contractors & Engineers** | Associate Systems Analyst | Sacramento, CA | Entry-level job | 2026-12-23 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2c6b40b9c5ea21ace0d697) |
 | **Artos AI** | Forward Deployed Engineer | San Francisco, CA | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb) |
@@ -391,7 +395,6 @@
 | **DMA - DuCharme, McMillen & Associates, Inc.** | IT Quality Assurance Intern - Summer 2027 | Lisle, IL | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6a8cac65d34f700f87fd1fca) |
 | **Navy Federal Credit Union** | Associate System Analyst/System Analyst (Financial Risk Management Systems and Data Management) | Vienna, VA | Entry-level job | 2026-12-11 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c43df49b4975ff6bde046) |
 | **Quest Global** | Quality Process and Documentation Support Engineer | Erie, PA | Entry-level job | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b1c2825ca2a1f46a5943554) |
-| **SAP** | SAP iXp Intern - Site Speed Performance [Newtown Square, PA] | Newtown Square, Pennsylvania | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6af5450a9144106c56a249bb) |
 | **Integrated Technology Systems** | L1 Support Engineer | New York, NY | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ad9367539284cd5242856c0) |
 | **Cleo** | Support Engineer I | United States | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c32febe37db81c2bc6f1e) |
 | ↳ | Support Engineer I [2nd Shift] | United States | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c330275a7562d0085bd0b) |

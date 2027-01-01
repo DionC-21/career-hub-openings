@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Burns & McDonnell** | Project Controls Intern - Construction (Phoenix) | Phoenix, AZ | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37e626dc2f7ffbf87dc0ee) |
 | **Textron** | 2027 Summer Intern - Facilities Design and Construction Ops – Fort Worth, TX | Fort Worth, TX | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3758fb4d43cd23618d0913) |
 | **Bobcat Company** | Product Cost Engineer Student Experience - Summer 2027 | Statesville, NC | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6af8610935427cce9bb2d5c5) |
 | **Ryan Companies US, Inc.** | Scheduling Engineer Intern | Chicago, IL | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6a7362d08dc3d52d8ed9f0ad) |
@@ -22,7 +23,6 @@
 | ↳ | Project Controls Intern - Construction (Kansas City) | Kansas City, MO | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9e2b2cc6cccfe73e5b) |
 | ↳ | Project Controls Intern - Construction (Atlanta) | Atlanta, GA | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ac876ff64cd1eb47999) |
 | ↳ | Project Controls Intern - Construction (Minneapolis) | Minneapolis, MN | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a81a1c613142a3b1990) |
-| ↳ | Project Controls Intern - Construction (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a9f241a73c892d42da3) |
 | ↳ | Project Controls Intern - Construction (Vancouver) | Vancouver, WA | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4ab476ff64cd1eb47966) |
 | **Tutor Perini Corporation** | Assistant Scheduling Engineer | Mt. Vernon, NY | Entry-level job | 2026-12-23 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6abad702be5f1e9325117b55) |
 | **HDR** | Facilities Design Intern | Los Angeles, CA | Internship | 2026-12-22 ~6:10 PM | [Apply](https://jobright.ai/jobs/info/6b2ad5b990afa188b0bceb6d) |

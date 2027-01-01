@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Pape-Dawson** | Summer 2027 Internship - Land Development | Orlando, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6a975357d13b4819f39e0928) |
 | **David Evans and Associates, Inc.** | Engineer-in-Training: Drainage | Boise, ID | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6ae2d6cce37c39926d3b3f57) |
 | **HDR** | Site Civil EIT/Designer | Pennington, NJ | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b243c71d32cd76f641e70ae) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Salt Lake City, UT | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ae1c13beb7e8f715a607947) |
@@ -110,7 +111,6 @@
 | **Atwell, LLC** | Civil Engineer – Land Development | Lincolnshire, Illinois | Entry-level job | 2026-12-12 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6ae48ba0d7424a2a828e6949) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineer (Spring 2027) | Cleveland, OH | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac79ee10e573df8adc733c3) |
 | **Toll Brothers** | 2027 Internship Program: Land Development Intern | Reston, VA | Internship | 2026-12-10 ~10:01 PM | [Apply](https://jobright.ai/jobs/info/6af60cffa4a5218a07e82c81) |
-| **Pape-Dawson** | Summer 2027 Internship - Land Development | Orlando, FL | Internship | 2026-12-10 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a975357d13b4819f39e0928) |
 | **VHB** | Land Development Intern- Winter 2027 | Bedford, NH | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b21204bab701e690cbd67) |
 | **Bohler** | Civil Engineering Intern - Land Development, Summer 2027 | Atlanta, Georgia | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6a8483c7e459fa3baa85ed71) |
 | **HDR** | Site Civil Engineering Intern | Boise, ID | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b1ad8a88a4d453428afd83c) |

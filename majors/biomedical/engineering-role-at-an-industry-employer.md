@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **B. Braun Medical Inc. (US)** | Bbraun R&D Materials Lab Co-Op | Allentown, PA | Internship | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b3807274d43cd23618d287b) |
 | **STERIS** | Mechanical Engineering Intern - Summer 2027 | Mentor, OH | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afdf2820cde47528ec1043a) |
 | **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b2cb1e958dcd0348881b4) |
 | **Neuralink** | Electrical Engineer Intern, Implant Embedded Systems | Austin, Texas | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6a3ff43f3bfa967791ebfb85) |
@@ -73,8 +74,7 @@ The title of these roles does not name the field, so read the posting before you
 | **Lifecore Biomedical** | Associate Manufacturing Engineer | Chaska, MN | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b246ea8155d4348d2e2eebc) |
 | **Dexcom** | Process Development Engineer 1 | San Diego, CA | Entry-level job | 2026-12-17 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b245e0f79cb96bfd8bf291b) |
 | **Stryker** | Quality Engineer | Arlington, TN | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b2674626b78cb6383709daa) |
-| **B. Braun Medical Inc. (US)** | Bbraun R&D Materials Lab Co-Op | Allentown, PA | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b26024c8c05d77f41268be4) |
-| **Stryker** | Design Engineer - Electrical, RISE | Portage, MI | Entry-level job | 2026-12-16 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6a9793f4f9a3053e6a309049) |
+| ↳ | Design Engineer - Electrical, RISE | Portage, MI | Entry-level job | 2026-12-16 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6a9793f4f9a3053e6a309049) |
 | **Boston Scientific** | Electrophysiology R&D Engineering Intern | Arden Hills, MN | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6b1c3ba0f37a0e9d31bf684c) |
 | **Abbott** | R&D Engineer I | Plymouth, MN | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22d45b665b591caac3cc02) |
 | **STERIS** | Quality Engineer | Montgomery, AL | Entry-level job | 2026-12-16 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b062fd90e7eacd1ea646bdb) |

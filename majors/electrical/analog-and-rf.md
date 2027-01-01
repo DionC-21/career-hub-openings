@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Infineon Technologies** | RGP - Advanced Mixed Signal Modeling Engineer | Andover, MA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a99341d8974952dfc949dbd) |
 | **Samsung Semiconductor** | Intern, Serdes Analog Design Engineer | San Jose, CA | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff9c4772b9be3685293799) |
 | **Lightmatter** | Analog Engineering Intern - Summer 2027 | Mountain View, CA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff308a72b9be368528f65e) |
 | ↳ | Analog Engineering Intern - Summer 2027 | Boston, MA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff3086aea17e3f50eae607) |
@@ -213,7 +214,6 @@
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Entry-level job | 2026-12-11 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1) |
 | **Leidos** | RF Engineer | Huntsville, AL | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1af26be958dcd03488617a) |
 | **Texas Instruments** | Analog IC Design Engineer Intern - AI/ML | Dallas, TX | Internship | 2026-12-10 6:27 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320) |
-| **Infineon Technologies** | RGP - Advanced Mixed Signal Modeling Engineer | Andover, MA | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6a99341d8974952dfc949dbd) |
 | **pSemi, A Murata Company** | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2027 | Austin, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1ad19c8a4d453428afd473) |
 | **Texas Instruments** | Analog IC Design (AI/ML) Engineering Intern | Dallas, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acf468bc4b81ca059cbca) |
 | **Analog Devices** | Analog Design Engineering Intern - Summer 2027 | Dallas, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6afcee9a94232f5ac42d3693) |

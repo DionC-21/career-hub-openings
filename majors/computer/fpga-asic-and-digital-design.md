@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Samsung Research America (SRA)** | 2027 Spring Intern, Memory Subsystem, SoC Architecture | Mountain View, CA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aff6a29c1c02a9acd80bd24) |
+| **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Austin, TX | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1b798cfbb32daf57ac4c3b) |
+| **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |
+| **Marvell Technology** | Digital IC Design Engineer - Early Career | Westborough, MA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b1af63dcff1146cbfb48c0a) |
 | **NVIDIA** | PCIe Design Verification Intern - Summer 2027 | Austin, TX | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b0763066c5083822fdc91e9) |
 | **Lightmatter** | Chip Architecture Intern – Summer 2027 | Boston, MA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff31e4c1c02a9acd809bbc) |
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6aff5d7fb88323bd981be339) |
@@ -196,7 +200,6 @@
 | ↳ | Wireless SOC Design Verification Engineer | Irvine, CA | Entry-level job | 2026-12-11 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1c959fc556152b40922b4e) |
 | **Intel** | Physical Design Engineer | Santa Clara, CA | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c6a8075a7562d0085cdb2) |
 | **SAIC** | SOC AI Cybersecurity Intern | United States | Internship | 2026-12-11 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6b1c42b88765b02ed79b687d) |
-| **Samsung Research America (SRA)** | 2027 Spring Intern, Memory Subsystem, SoC Architecture | Mountain View, CA | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6aff6a29c1c02a9acd80bd24) |
 | **Teradyne** | Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1dec90b92e4d0cd55d3e) |
 | **Qualcomm** | Next-Gen, High-Speed HBM, LPDDR Memory Controller ASIC Digital Design Engineer | San Diego, CA | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b1b513d1cfd1407e7fe23a9) |
 | **NXP Semiconductors** | Entry Level Silicon Validation Engineer | San Diego Metropolitan Area | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6aff65351c42ea8f6ba0020f) |
@@ -206,20 +209,17 @@
 | **Sandisk** | Summer 2027 Intern - RTL design & development for FPGA Solution | Milpitas, CA | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cdaa7f37a0e9d31bf8bf7) |
 | **Auradine** | Design Verification Engineer | Santa Clara, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a5f814a8c7fd835513b9419) |
 | **Amazon** | ASIC Engineer Intern | Austin, TX; Redmond, WA; Sunnyvale, CA; San Diego, CA | Internship | 2026-12-10 9:53 PM | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
-| **Marvell Technology** | Digital IC Design Engineer - Early Career | Westborough, MA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1af63dcff1146cbfb48c0a) |
 | **Cisco** | ASIC Design Verification Engineer I (Full Time) - United States | San Jose, CA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b132c967a4d7d5d6e91d47a) |
 | **Qualcomm** | Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering | San Diego, CA | Entry-level job | 2026-12-10 6:49 PM | [Apply](https://qualcomm.eightfold.ai/careers/job/446722476244) |
 | **Intel** | CPU Physical Design Engineer | Austin, TX | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1af5cdcff1146cbfb48bab) |
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-10 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b073a8bfbcb892eea5e1a0e) |
 | **Texas Instruments** | Analog IC Design Engineer Intern - AI/ML | Dallas, TX | Internship | 2026-12-10 6:27 PM | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320) |
-| **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |
 | **Virtu Financial** | 2027 Internship- Hardware Engineer (FPGA) | Austin, TX | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aef5d62673928271bafcc) |
 | **pSemi, A Murata Company** | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2027 | Austin, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1ad19c8a4d453428afd473) |
 | **Texas Instruments** | Analog IC Design (AI/ML) Engineering Intern | Dallas, TX | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1acf468bc4b81ca059cbca) |
 | **Marvell** | Digital IC Design Engineer – Early Career | Westborough, MA | Entry-level job | 2026-12-10 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) |
 | **Epiq** | Cyber Security Analyst (SOC) | Phoenix, AZ | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b1fe962673928271bc3e9) |
 | **Analog Devices** | Design Verification Engineer Intern | Wilmington, MA; Durham, NC | Internship | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) |
-| **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Austin, TX | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b798cfbb32daf57ac4c3b) |
 | **Anthropic** | Chip Design Verification Engineer | San Francisco, CA | Entry-level job | 2026-12-09 7:58 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5506994008) |
 | **Amazon** | Security Engineer SoC, Devices and Services Security | Seattle, WA | Entry-level job | 2026-12-09 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6af61d50a4a5218a07e834a1) |
 | **Qualcomm** | GPU Emulation Engineer Intern | Cambridge, UK | Internship | 2026-12-09 6:12 PM | [Apply](https://qualcomm.eightfold.ai/careers/job/446722594015) |

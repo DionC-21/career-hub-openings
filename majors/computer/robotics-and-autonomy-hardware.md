@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **ASML** | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d1058d1f68124152ea6) |
+| **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b03db5d5da88988c83fe23d) |
+| ↳ | Internship - Mechatronics Engineer | Wilton Center, CT | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d1058d1f68124152ea6) |
 | **Amazon** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Boston, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6aab144040807b73bd393bb3) |
 | ↳ | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) Technology Deployment | Austin, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6df7a372c01f6cd73f732) |
 | ↳ | Robotics - Hardware Development Engineer | Westborough, MA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6afcd0c3d86c15318a38e7f7) |
@@ -23,7 +24,6 @@
 | **Radiant Roadways, Inc.** | Mechatronics Engineering Intern | Arvada, CO | Internship | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48) |
 | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b175287846376c5e53cac11) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
-| **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |

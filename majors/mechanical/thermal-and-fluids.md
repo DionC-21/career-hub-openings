@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-246 postings from the last 90 days, newest first. Updated 2027-01-01.
+247 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
+| ↳ | Thermal Power Engineering Intern Job Details / Hatch | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1c9c462e69ff207dfbc599) |
+| **Microsoft** | Thermal Engineer - XBOX | Mountain View, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2574e5095adb918528512f) |
 | **Sierra Space** | Thermal Analysis Engineer I | Louisville, Colorado | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6cce64ac55253f5d7c4b3) |
 | **Lawrence Livermore National Laboratory** | Metallurgist / Materials Engineer – Joining and Thermal Processing | Livermore, CA | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6affac4372b9be3685293aa2) |
 | **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
@@ -192,8 +195,6 @@
 | **Tesla** | Internship, Thermal R&D, Thermal Engineering (Summer 2027) | Fremont, CA | Internship | 2026-12-11 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6b1bc2fb4818b9566e317aab) |
 | **Interface Engineering, Inc.** | Mechanical Designer/Engineer I (MEP-Entry Level) | Sacramento, CA | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b2d3ce958dcd0348881e1) |
 | **Tranter** | Thermal/Fluids Test Engineer Internship/Co-Op | Houston, TX | Internship | 2026-12-10 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b12441cfd1407e7fe03ae) |
-| **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
-| **Microsoft** | Thermal Engineer - XBOX | Mountain View, CA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1aecd6e958dcd034885dd5) |
 | **IPS-Integrated Project Services** | Mechanical Engineer I (HVAC Facility Design) | Burlington, MA | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a284e041dbd8437bebca4ad) |
 | **United Wholesale Mortgage** | 2027 HVAC Building Engineering Summer Internship Program | Pontiac, MI | Internship | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6ae8b294a2a252e21942855b) |
 | **Henkel** | Application Engineering Thermal Automotive Intern Summer 2027 | Chanhassen, MN | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6aa9df6e3387a3d9b67d7962) |

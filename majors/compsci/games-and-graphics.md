@@ -6,11 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Complex NTWRK** | Studio Operations (XR FOCUSED) Intern 2027 - College Credit | New York, NY | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1b0c89c431073053253e23) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO | Colorado Springs, CO | Internship | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b33850c29124bfbce9ba4c6) |
 | **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, CA | Entry-level job | 2026-12-27 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6abd039f4ac55253f5d5acea) |
 | **Riot Games** | Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027 | Los Angeles, CA | Internship | 2026-12-25 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6af4c888cd7be4db20d886dc) |
 | **OPEX** | Unreal Engine C++ Developer - Warehouse Automation | Moorestown, NJ | Entry-level job | 2026-12-25 2:06 PM | [Apply](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) |
-| **Complex NTWRK** | Studio Operations (XR FOCUSED) Intern 2027 - College Credit | New York, NY | Internship | 2026-12-24 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1b0c89c431073053253e23) |
 | **Axon** | Unity Developer - Internal Tools | Seattle, Washington | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af34f4380020ca3a89745ae) |
 | **Electronic Arts** | Rendering VFX Software Engineer | Birmingham, UK | Entry-level job | 2026-12-22 10:38 AM | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762) |
 | **IGT** | Game Mathematician Intern | Reno, NV | Internship | 2026-12-17 ~10:58 AM | [Apply](https://jobright.ai/jobs/info/6b2059d94ae9a950287bcfbe) |

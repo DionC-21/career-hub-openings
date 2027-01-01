@@ -8,6 +8,9 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Raytheon** | Systems Engineer I - Lifecycle Engineering- Onsite | Andover, MA | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6ad9286967bec1d0d9c83f35) |
+| **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b072d202c2b1d2eebe12ac6) |
+| **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Textron** | 2027 Summer High School Intern - Engineering (Columbus, GA) | Columbus, GA | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b374b326887318a209d294b) |
 | **Sierra Space** | Thermal Analysis Engineer I | Louisville, Colorado | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac6cce64ac55253f5d7c4b3) |
 | **Relativity Space** | Build Reliability Engineer I | Long Beach, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ae0fc6767c31ab34899f50f) |
@@ -71,7 +74,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Moog Inc.** | Intern, Electrical Engineering | Buffalo, NY | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b33e64a7705faf5cbe8bbd1) |
 | ↳ | Intern, Electrical Engineering | Torrance, CA | Internship | 2026-12-30 ~7:18 PM | [Apply](https://jobright.ai/jobs/info/6b356441dc2f7ffbf87d531e) |
 | **United Launch Alliance (ULA)** | Systems Safety Engineer 1 | Centennial, CO | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b2878278c05d77f4126dcca) |
-| **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Moog Inc.** | Intern, Mechanical Engineering | Torrance, CA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b3529974c09c305ccd91513) |
 | **BAE Systems** | Quality Engineering Intern II (Summer 2027) Cedar Rapids, IA | Cedar Rapids, IA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b04d88a7fd2e33bde097d76) |
 | ↳ | Electrical Engineering Intern - Summer 2027 | Fort Wayne, IN | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6afc704a755d7cdf65800810) |
@@ -462,7 +464,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Space Dynamics Laboratory** | Structural Analysis & Dynamics Mechanical Engineer | North Logan, UT | Entry-level job | 2026-12-23 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c2c197906d2159fe496a9) |
 | **Quantum Space** | Engineering Intern (Spring 2027) | Tulsa, OK | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b2c231ea09435ffa5770ca3) |
 | **General Atomics Aeronautical Systems** | Intern - Materials Modeling Engineering | San Diego, CA | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b1b554ec431073053255f0d) |
-| **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Internship | 2026-12-23 ~4:29 PM | [Apply](https://jobright.ai/jobs/info/6b072db12c2b1d2eebe12b3f) |
 | **Mission Technologies, a division of HII** | Systems Engineer I - Navy Training Systems - 31319 | Virginia Beach, VA | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f99565f38f8f66eaa22e9) |
 | **BAE Systems** | Component Engineer - Entry Level | Fort Wayne, IN | Entry-level job | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6aaa99284be87a72913a044f) |
 | ↳ | Electrical Engineering Internship Summer 2027 | Wayne, NJ | Internship | 2026-12-23 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b0712d9fbcb892eea5e0118) |
@@ -945,7 +946,6 @@ The title of these roles does not name the field, so read the posting before you
 | **RTX** | Test Engineering Analysis Engineer I (Onsite) | East Hartford, CT | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6aab01eb4be87a72913a2b1f) |
 | **L3Harris Technologies** | Associate, Systems Engineering | Colorado Springs, CO | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c39bf5ce7b69084d9ce42) |
 | **Moog Inc.** | Intern, Facilities Engineering | Salt Lake City, UT | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6b1c2bee4818b9566e318d00) |
-| **Raytheon** | Systems Engineer I - Lifecycle Engineering- Onsite | Andover, MA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ad9286967bec1d0d9c83f35) |
 | **RTX** | Component Electrical Engineer I (Hybrid) | McKinney, TX | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b16e2ac9f42096f7bd8ff6f) |
 | **Lockheed Martin** | Project Engineer Asc - Early Career | Englewood, CO | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1ac81c1cfd1407e7fddf72) |
 | ↳ | Database Engineer Asc - Early Career | King of Prussia, PA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b3fa81cfd1407e7fe1b8f) |

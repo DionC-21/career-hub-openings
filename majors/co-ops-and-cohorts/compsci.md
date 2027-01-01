@@ -8,6 +8,7 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mercury Systems** | 2027 Firmware Engineering Co-Op | 2027 | Huntsville, AL | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
 | **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics |  | Chesapeake, VA | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
 | **SetPoint Medical** | Quality, Software Validation Internship/Co-Op |  | Valencia, CA | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b2e22b2a00ec06fcd5f6) |
@@ -144,7 +145,6 @@
 | **Rochester Regional Health** | RIT Co-op: Web Applications |  | Rochester, NY | 2026-12-13 | [Apply](https://jobright.ai/jobs/info/6b20591a999440b862fdbf63) |
 | **Beckman Coulter Life Sciences** | Firmware Engineer Co-op |  | Indianapolis, IN | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aee0acfc7498922fe0c73e1) |
 | **Toyota Automated Logistics** | Software QA Co-op (Summer 2027) | Summer 2027 | Louisville, Kentucky | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6ac96b61d4a5a037074124b2) |
-| **Mercury Systems** | 2027 Firmware Engineering Co-Op | 2027 | Huntsville, AL | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Lennox** | SAP EWM/IBP Functional Analyst Co-Op |  | Richardson, TX | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3e7c8a4d453428b00e60) |
 | **Lennox** | SAP SD Functional Analyst Co-Op |  | Richardson, TX | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b3e84c431073053255849) |
 | **Entegris** | IT Digital Ops & Supply Chain Data Co-Op |  | Round Rock, TX | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b259d1cfd1407e7fe0d85) |

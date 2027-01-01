@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-321 postings from the last 90 days, newest first. Updated 2027-01-01.
+322 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Los Alamos National Laboratory** | High Performance Computing Post Bachelor Student | Los Alamos, New Mexico | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6ac0b621372c01f6cd72c688) |
+| **Mercury Systems** | 2027 Firmware Engineering Co-Op | Huntsville, AL | Internship | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Vermeer Corporation** | Embedded Software Engineer Internship Summer 2027 | Pella, IA | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a9666ead13b4819f39db95a) |
 | **Toshiba America Electronic Components, Inc.** | 5064 Firmware Engineer Intern | San Jose, CA | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1afcdb1cfd1407e7fdf9b6) |
 | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern | Santa Clara, CA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ae3b9ddd45dc30fb7d2c200) |
@@ -225,7 +227,6 @@
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | Internship | 2026-12-12 ~3:55 PM | [Apply](https://jobright.ai/jobs/info/6af2a9d56d2bd34f89adbd34) |
 | **Beckman Coulter Life Sciences** | Firmware Engineer Co-op | Indianapolis, IN | Internship | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aee0acfc7498922fe0c73e1) |
 | **BradyPLUS** | Firmware Engineer Intern | Milwaukee, WI | Internship | 2026-12-12 ~7:17 AM | [Apply](https://jobright.ai/jobs/info/6b1818da37079c74d558a11a) |
-| **Mercury Systems** | 2027 Firmware Engineering Co-Op | Huntsville, AL | Internship | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Analog Devices** | Embedded Software Engineer Intern | Wilmington, MA | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6aa95ee3eff87f571fc995fb) |
 | ↳ | Embedded Software Engineer Intern | Austin, TX | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6afdd43b0cde47528ec0ebef) |
 | **Space Kinetic Corp.** | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c212675a7562d0085b692) |

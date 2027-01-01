@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Early Career Structural Engineer - Transportation | Valhalla, NY | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf768f170d82b396700ba) |
+| ↳ | Early Career Structural Engineer - Transportation | Troy, NY | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf760f3e7976cc610aacb) |
+| **Burns & McDonnell** | Assistant Structural Designer (Chicago) | Chicago, IL | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b374d092b2a00ec06fcefb9) |
 | **Novo Nordisk** | Graduate Structural Engineer - 2027 Job Details / Mott MacDonald | Chicago, IL | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b280607095adb918528d05b) |
 | **Michael Baker International** | Bridge Intern, Summer 2027 | Lakewood, CO | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa9677f10b1cd4f41605d41) |
 | **Benesch** | Structural Engineering Internship | Allentown, PA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a9af75d2cdc5958f53e9e3d) |
@@ -77,7 +80,6 @@
 | **DLR Group** | Structural Engineering Intern / Summer 2027 | Chicago, IL | Internship | 2026-12-31 ~4:59 AM | [Apply](https://jobright.ai/jobs/info/6afdc9b1f170d82b3966de19) |
 | **State of Missouri** | Summer Bridge Maintenance Intern - St. Louis District | Chesterfield, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37480f6887318a209d28ca) |
 | **Kiewit** | Structural Design Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a9e4caa68f82b403673992e) |
-| **Burns & McDonnell** | Assistant Structural Designer (Chicago) | Chicago, IL | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b374d092b2a00ec06fcefb9) |
 | **Zachry Group** | Engineer I Civil/Structural | Downers Grove, IL | Entry-level job | 2026-12-30 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6af4f1d5cd7be4db20d8a006) |
 | **State of South Dakota** | Intern - DOT Bridge Design Engineering (Summer) | Pierre, SD | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3578454aff1da020ca5544) |
 | **WSP in the U.S.** | Structural Engineering Intern- Summer 2027 | Lawrenceville, NJ | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6aa47088f7baf881567cebdf) |
@@ -608,12 +610,10 @@
 | **The George Washington University** | Research Associate, 11th Street Bridge Park Project | Washington, DC | Research | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c392abe37db81c2bc7166) |
 | **Kimley-Horn** | Structural Analyst | Seattle, WA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6af21f960cb834dad9323ec2) |
 | **AME Design Group** | Structural BIM Modeler | Dallas, TX | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b006f7c89d8ca1e84956026) |
-| **WSP in the U.S.** | Early Career Structural Engineer - Transportation | Troy, NY | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ac67e870e027c0f3b3b2afc) |
 | **SSOE Group** | Structural Engineer | Austin, TX | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af1fd691aaffa49f737f850) |
 | ↳ | Structural Engineer | Scottsdale, AZ | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ac429d3372c01f6cd73457b) |
 | ↳ | Structural Engineer | Hillsboro, OR | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ac429d2064da25272e118bd) |
 | **Michael Baker International** | Structural Intern, Summer 2027 | Jacksonville, FL | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6aab1d5dc85610f4a4843b33) |
-| **WSP in the U.S.** | Early Career Structural Engineer - Transportation | Valhalla, NY | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6afdf768f170d82b396700ba) |
 | **WSP** | Early Career Civil/Structural Engineer - Renewables | Billings, MT | Entry-level job | 2026-12-11 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6ae24e1405a39c3e2c718d1b) |
 | **Stantec** | Structural Engineering Intern - Mining (Summer 2027) | Chandler, AZ | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c0133c556152b4092037f) |
 | **Mott MacDonald** | Graduate Structural Engineer - 2027 Job Details / Mott MacDonald | Seattle, WA | Entry-level job | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b1aa2e15eb9f35750a96986) |

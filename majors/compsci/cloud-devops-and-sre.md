@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Onyx Point, LLC.** | Cloud Software Engineer 1-KR-6145 | Hanover, MD | Entry-level job | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b0da021c5b0bc482623cec6) |
 | **ByteDance** | Production System Engineer Project Intern (Server DevOps) - 2027 Start | New York, NY | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b379f03dc2f7ffbf87daddf) |
 | **Meta** | Production Engineer | New York, NY | Entry-level job | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b21f1f07f1a1669054d46c4) |
 | **CGI** | DevOps Engineer | Lebanon, VA | Entry-level job | 2027-01-01 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b2bf7f43e6a59afa76ca601) |
@@ -552,7 +553,6 @@
 | **TekSynap** | Network Engineer | Washington, DC | Entry-level job | 2026-12-01 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6ace2ba04f3229123da3a9b8) |
 | **ByteDance** | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA | Entry-level job | 2026-12-01 9:36 PM | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
 | **TekSynap** | Junior Network Engineer | Huntsville, AL | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f3b6eadb1c9c7ace6b628) |
-| **Onyx Point, LLC.** | Cloud Software Engineer 1-KR-6145 | Hanover, MD | Entry-level job | 2026-12-01 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b0da021c5b0bc482623cec6) |
 | **McCann Industries, Inc.** | Junior Systems Administrator | Addison, IL | Entry-level job | 2026-12-01 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b0f15f97e6652edfa94eaf0) |
 | **Siemens** | Electro-Mechanical Production Engineer- Rolling Stock | Lexington, NC | Entry-level job | 2026-12-01 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6af1e0a762fb9f5fcd891899) |
 | **Moody's Corporation** | Associate Fabric Platform Engineer | Charlotte, NC | Entry-level job | 2026-12-01 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ad69b5052aa6152bb6971e3) |

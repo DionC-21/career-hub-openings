@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mercury Systems** | 2027 Firmware Engineering Co-Op | Huntsville, AL | Internship | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Vermeer Corporation** | Embedded Software Engineer Internship Summer 2027 | Pella, IA | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a9666ead13b4819f39db95a) |
 | **Toshiba America Electronic Components, Inc.** | 5064 Firmware Engineer Intern | San Jose, CA | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1afcdb1cfd1407e7fdf9b6) |
 | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern | Santa Clara, CA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ae3b9ddd45dc30fb7d2c200) |
@@ -261,7 +262,6 @@
 | **Robynex Automation** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6b1c3fb7f37a0e9d31bf69b6) |
 | **Honeywell Technologies** | Embedded Engineer - Summer 2027 Intern | United States | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6a8dfbda25fc4e7ae3dbf019) |
 | ↳ | Embedded Engineer - Summer 2027 Intern (US Person Required) | United States | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6ac3fbc08ff3fb9b3bc834dd) |
-| **Mercury Systems** | 2027 Firmware Engineering Co-Op | Huntsville, AL | Internship | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Analog Devices** | Embedded Software Engineer Intern | Wilmington, MA | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6aa95ee3eff87f571fc995fb) |
 | ↳ | Embedded Software Engineer Intern | Austin, TX | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6afdd43b0cde47528ec0ebef) |
 | **Space Kinetic Corp.** | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c212675a7562d0085b692) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b03db5d5da88988c83fe23d) |
 | **apexanalytix** | Robotic Process Automation Developer Intern (Summer 2027) | Greensboro, NC | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa95db5eff87f571fc99590) |
 | **Toyota Research Institute** | Robotics Intern, World Foundation Models | Los Altos, CA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6adfda94c5c64fa3d9cc0521) |
 | ↳ | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6adfda8bc5c64fa3d9cc051a) |
@@ -36,7 +37,6 @@
 | **Relativity Space** | Vehicle Mechanisms Engineer I - 2026 Graduate | Long Beach, CA | Entry-level job | 2026-12-29 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6aa48007422289703bd66d4a) |
 | **Blue River Technology** | Mechatronics Engineer | Santa Clara, CA | Entry-level job | 2026-12-29 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6af370597c81de7a524bf9af) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | Wilmington, Massachusetts | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b355b53dc2f7ffbf87d50c5) |
-| **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6aff4057aea17e3f50eaef54) |
 | **Analog Devices** | Mechatronics Engineering Intern | Beaverton, OR | Internship | 2026-12-27 ~12:22 PM | [Apply](https://jobright.ai/jobs/info/6af390a510c7aed77861bcb3) |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~9:08 AM | [Apply](https://jobright.ai/jobs/info/6abd9228064da25272dfe7e5) |
 | ↳ | Mechatronics Engineering Internship | Milpitas, CA | Internship | 2026-12-27 ~8:04 AM | [Apply](https://jobright.ai/jobs/info/6abd779d8ff3fb9b3bc70c61) |

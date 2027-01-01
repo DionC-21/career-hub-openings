@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-165 postings from the last 90 days, newest first. Updated 2027-01-01.
+166 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **PSC by Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37e4304d43cd23618d23ab) |
 | **True Anomaly** | Software Engineer I, Spacecraft Simulation (New Grad) | Denver, CO | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a8de098cc0cf27068525c61) |
 | **SpaceX** | Electrical Design Engineer, Satellites Payload (Starlink) | Palo Alto, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a735bec1ce9647cdbca7961) |
 | ↳ | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |

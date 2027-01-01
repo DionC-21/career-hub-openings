@@ -1,6 +1,6 @@
 # Employers with no posting here
 
-Checked 2027-01-01 against 5,179 companies with an open posting.
+Checked 2027-01-01 against 5,186 companies with an open posting.
 A name here means the public lists carried nothing for it in the last 90 days: it may not be hiring students right now, or the lists may not cover it. Names marked (board added) are read from the company's own job board in `sources.json`; they stay here until that board has a role that fits. A linked name opens the employer's own careers page.
 
 ## Wearables and consumer hardware

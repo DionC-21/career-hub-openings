@@ -8,6 +8,7 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mercury Systems** | 2027 Firmware Engineering Co-Op | 2027 | Huntsville, AL | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Entrust** | Firmware Engineering Co-op |  | Shakopee, MN | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6ac64f76d9621c5b283a8212) |
 | **Teradyne** | Design Engineer Co-op |  | North Reading, MA | 2026-12-31 11:01 AM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | **Kinetic Vision** | Hardware Embedded Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1) |
@@ -55,7 +56,6 @@
 | **Beckman Coulter Life Sciences** | Firmware Engineer Co-op |  | Indianapolis, IN | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6aee0acfc7498922fe0c73e1) |
 | **Skyworks** | Radio Frequency Integrated Circuit Design Co-op |  | Andover, MA | 2026-12-11 6:23 PM | [Apply](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) |
 | **Nokia** | Optical Sensing Hardware Developer Co-op |  | New Providence, NJ | 2026-12-11 6:12 PM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
-| **Mercury Systems** | 2027 Firmware Engineering Co-Op | 2027 | Huntsville, AL | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6ac65c768ff3fb9b3bc8cc1d) |
 | **Hologic** | Software Engineer Co-op |  | Marlborough, MA | 2026-12-10 9:04 PM | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | **CACI International Inc** | Embedded Software Engineering Co-op - Spring 2027 | Spring 2027 | Danbury, CT | 2026-12-10 ~1:18 PM | [Apply](https://jobright.ai/jobs/info/6b1726b6de7588c096cb04bb) |
 | **Alliance Laundry Systems LLC** | Embedded Firmware Co-op |  | Ripon, WI | 2026-12-10 ~6:45 AM | [Apply](https://jobright.ai/jobs/info/6ac50f8f372c01f6cd737484) |

@@ -9,6 +9,7 @@
 | **Relativity Space** | AM Modeling & Simulation Engineer Intern | Long Beach, CA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b42678bc4b81ca05a0295) |
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Intuitive Machines** | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
+| **Pratt Miller** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f820d5e448a481ebc0d9) |
 | **Draper** | Acoustic and Vibration Technologies Intern (Summer 2027) | Cambridge, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373f2d58d1f68124154de1) |
 | **Cooper Standard** | CAE Intern | Northville, MI | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b1713cdb9f85466568f2d4a) |
 | **MITRE** | Modeling and Simulation Engineer - Associate | McLean, VA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R118190) |
@@ -31,7 +32,6 @@
 | **Leonardo DRS** | Mechanical Engineer I - FEA & Shock | Fitchburg, MA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a56d6c321f64463ad357294) |
 | ↳ | Mechanical Engineer I - FEA & Shock Job Details / Leonardo DRS, Inc. | Fitchburg, MA | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6afd305df1e9f80d47c3376a) |
 | **American Honda Motor Company, Inc.** | Equipment Production Simulation Engineer | Marysville, OH | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2f32e6241a73c892d44036) |
-| **Pratt Miller** | Simulation Engineer - Motorsports | Huntersville, NC | Entry-level job | 2026-12-23 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c53108933287d37339824) |
 | **Space Dynamics Laboratory** | Structural Analysis & Dynamics Mechanical Engineer | North Logan, UT | Entry-level job | 2026-12-23 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c2c197906d2159fe496a9) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Waltham, MA | Internship | 2026-12-23 ~9:50 AM | [Apply](https://jobright.ai/jobs/info/6af1d8441116f6f0a0762eba) |
 | **CNH** | NVH Test Engineer | Racine, WI | Entry-level job | 2026-12-22 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2aa3e7fa9450e2fd07aab4) |

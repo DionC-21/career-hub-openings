@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |
 | **Knights of Columbus** | Information Security Analyst GRC | New Haven, Connecticut | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b21a6ae232bf49fe2e7442c) |
 | **Lightmatter** | IT and Security Intern – Summer 2027 | Boston, MA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff31d672b9be368528f7ca) |
 | **Legend Biotech** | Security Operations Center (SOC) Intern | Somerset, NJ | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b1b0e5ee958dcd034887000) |
@@ -394,7 +395,6 @@
 | **Executive Office of Technology Services and Security** | Junior Security Engineer | Chelsea, MA | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b398833da2cbc90ec6a52) |
 | **BAE Systems** | Cyber Anst II | Nashua, NH | Entry-level job | 2026-12-10 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b1b223333da2cbc90ec5cf9) |
 | **McAfee** | Vulnerability management Intern | Frisco, Texas | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b1af9874bab701e690ca549) |
-| **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |
 | **General Dynamics** | Cybersecurity Defense and Resilience Intern | Scottsdale, AZ | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1aed9b8a4d453428afe373) |
 | **The Aerospace Corporation** | 2027 Space Systems Cybersecurity and Assessments Engineer | Colorado Springs, CO | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a332e4d6c2f815f48b2b0) |
 | **Innovative Defense Technologies (IDT)** | IT Security Engineer Intern - JobID-0297 | San Diego, CA | Internship | 2026-12-10 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b1ada48c431073053252431) |

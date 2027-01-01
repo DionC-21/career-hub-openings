@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **City of Greeley** | Intern (II-III) - AI Development and Testing | Greeley, CO | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2015e74ae9a950287bb6ae) |
+| **Visa** | Associate Data Engineer, AI Studio | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b06da2ec739c3ea3097d19e) |
 | **Enormous Enterprise LLC** | Project Coordinator - AI Transformation | United States | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20312d5db7d5b78193afcf) |
 | **CHEManager International** | Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b202aa00f54700d3388da8a) |
 | ↳ | Research Scientist I - Heczey Lab | Seattle, WA | Research | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b202a98b85f755e2216d4d3) |
@@ -151,12 +153,10 @@
 | **Lands'​ End** | IT Security and AI Internship: Summer 2027 | Dodgeville, WI | Internship | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6b1c3e932e69ff207dfbabe5) |
 | **Andreessen Horowitz** | AI Researcher Intern | San Francisco, CA | Research | 2026-12-11 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6b1c3e30959ce4f699bfa870) |
 | **NVIDIA** | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2026 | Santa Clara, CA | Research | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b076358fbcb892eea5e2b1f) |
-| **Infineon Technologies** | International Graduate Program – System Application Engineer for AI Power | San Jose, CA | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6af247541116f6f0a0767f05) |
 | **Koch Engineered Solutions** | Software Engineer (AI Agents) | Fremont, CA | Entry-level job | 2026-12-11 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b0618770e7eacd1ea646069) |
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | Research | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c130249b4975ff6bdd068) |
 | **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Mountain View, CA | Research | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1b18f262673928271bc187) |
 | **Medical Associates Clinic** | IT AI Development Summer Intern | Dubuque, IA | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b1c1ff05ce7b69084d9c45f) |
-| **Honeywell Technologies** | Artificial Intelligence/Machine Learning - Summer 2027 Intern | United States | Internship | 2026-12-11 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a8dd22347679c68bf5e4f34) |
 | **Synopsys Inc** | Summer 2027: Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1b115ecff1146cbfb49827) |
 | **Meta** | Research Scientist Intern, FAIR - Video Generation Self-Improvement (PhD) | Menlo Park, CA | Research | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae10406829a3bada15f9a01) |
 | ↳ | Research Scientist Intern - Neural Representations Compression | Redmond, WA | Research | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6ae120236679108488c413de) |

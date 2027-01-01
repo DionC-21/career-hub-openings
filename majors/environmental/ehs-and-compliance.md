@@ -2,10 +2,15 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-418 postings from the last 90 days, newest first. Updated 2027-01-01.
+421 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Prysmian** | HSE Intern (Williamsport) | Williamsport, PA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6afe52a0758942b6422b937c) |
+| **LanzaTech** | EHS Professional | Skokie, IL | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b1c37184818b9566e319033) |
+| **Vulcan Materials Company** | 2027 Summer Internship- Safety, Health, and Environmental (SHE) | Birmingham, AL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6ac4fa570e027c0f3b3ac212) |
+| **Prysmian** | HSE Intern (Lexington, SC) | Lexington, SC | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aff1f16aea17e3f50ead803) |
+| **Triumvirate Environmental** | Environmental Specialist | Indianapolis, IN | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6aece257465e3d237138284b) |
 | **Valvoline Global Operations** | Environmental, Health and Safety (EHS) Summer 2027 Internship | Cincinnati, OH | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b24497b426e365208325804) |
 | **Parker Hannifin** | Environmental Health and Safety (EHS) Intern Summer 2027 - HPM Otsego | Otsego, MI | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ae10a851f9d9308370a700f) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - HES&S Safety and Industrial Hygiene (Fall 2027) | Findlay, OH | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa77dba930bff471a2a3539) |
@@ -281,7 +286,6 @@
 | **Eaton** | EHS Analyst | Waukesha, WI | Entry-level job | 2026-12-12 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a58811c72fe7a7b98dcf09d) |
 | ↳ | EHS Analyst | South Milwaukee, WI | Entry-level job | 2026-12-12 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ae39dd9fb2cd420ace52917) |
 | **Textron Aviation** | 2027 Intern- EHS - Williamsport, PA | Williamsport, PA | Internship | 2026-12-11 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6a966526455eaf6a08c1728f) |
-| **LanzaTech** | EHS Professional | Skokie, IL | Entry-level job | 2026-12-11 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c37184818b9566e319033) |
 | **WSP** | Industrial Hygienist Intern – Summer 2027 | Jacksonville, FL | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6aff51e8aea17e3f50eafa03) |
 | **Parker Hannifin** | EHS Intern - Summer 2027 | Woburn, MA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aff7899c1c02a9acd80c37a) |
 | **Foot Locker** | Supply Chain EHS Intern | Junction City, KS | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aa966343387a3d9b67d4e61) |
@@ -293,7 +297,6 @@
 | **Vestas** | HSE Coordinator - Green Shift | Windsor, CO | Entry-level job | 2026-12-10 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b286f8a4d453428b002cb) |
 | **Prysmian** | HSE Intern (Claremont Fiber) | Claremont, NC | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6afe2f3b0cde47528ec12c56) |
 | **Boehringer Ingelheim** | Environmental Health and Safety, Summer Internship Job Details / BoehringerPRD | Ridgefield, CT | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda4e8cffea7c97c8d8f6) |
-| **Prysmian** | HSE Intern (Williamsport) | Williamsport, PA | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6afe52a0758942b6422b937c) |
 | **Pfizer** | Environmental Monitoring Analyst I (3rd Shift) | Rochester, MI | Entry-level job | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b09b1a8dd884ad2cc58de75) |
 | **Seagate Technology** | Environmental, Health, and Safety Intern | Edina, MN | Internship | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6af822ea34e2d29dcb7532cb) |
 | **Foremost Farms USA** | Environmental Health & Safety Internship (Summer 2027) | Madison, WI | Internship | 2026-12-10 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6aa9b34128e24cb38513b7ad) |

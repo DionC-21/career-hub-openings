@@ -8,6 +8,7 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **B. Braun Medical Inc. (US)** | Bbraun R&D Materials Lab Co-Op |  | Allentown, PA | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b3807274d43cd23618d287b) |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Spring 2027 | Broadview Heights, OH | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
 | **ZOLL Medical Corporation** | Test Development Engineering Co-Op |  | Chelmsford, MA | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b18577d9ba6f7c1231d4431) |
 | **Bristol Myers Squibb** | Neuroscience Co-op: Assay Development (Microfluidics) |  | Cambridge, MA | 2026-12-29 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b175df9de7588c096cb2763) |
@@ -24,7 +25,6 @@
 | **Globus Medical** | Project Engineer Co-Op |  | Collegeville, Pennsylvania | 2026-12-18 ~8:11 PM | [Apply](https://jobright.ai/jobs/info/6b25b0c68c05d77f412670a4) |
 | **ZOLL Medical Corporation** | Supplier Quality Engineering Co-Op |  | Pawtucket, RI | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6b048ec32d88b678f1177444) |
 | **ZOLL Medical Corporation** | Supplier Quality Engineering Co-Op |  | Chelmsford, MA | 2026-12-18 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6aeb479082f0ac077443800b) |
-| **B. Braun Medical Inc. (US)** | Bbraun R&D Materials Lab Co-Op |  | Allentown, PA | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b26024c8c05d77f41268be4) |
 | **Johnson & Johnson MedTech** | Production Engineering Co-op |  | Danvers, MA | 2026-12-16 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6b2282c293b485be5433eb1c) |
 | **Neptune Medical** | Clinical Development Engineering Co-op |  | Burlingame, CA | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b0f4a641878ab7c8203479f) |
 | **Neptune Medical** | FPGA & Embedded Vision Engineer Co-op |  | Burlingame, CA | 2026-12-15 ~8:17 PM | [Apply](https://jobright.ai/jobs/info/6b21d38f3e9ec7da8310e9cd) |

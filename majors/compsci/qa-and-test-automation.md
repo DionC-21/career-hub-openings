@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Bonduelle Americas** | QA Tech, 2nd shift | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a051ed422395b6dc6da41b3) |
+| ↳ | QA Tech 1 (1st shift) | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a069af0f3d6cc51d6394a07) |
+| ↳ | QA Tech, 2nd shift | Irwindale, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a57e8b768d16a30e241059d) |
 | **Tempus AI** | Quality Assurance (QA) Specialist | Chicago, IL | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ac52c15064da25272e15378) |
 | **JBS USA** | QA - QUALITY ASSURANCE PRODUCTION | Olympia, WA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6afce3a094232f5ac42d309f) |
 | **PTC** | Onshape QA Intern (Summer 2027) | Boston, MA | Internship | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae080e79e3e874dbfbb491c) |
@@ -148,9 +151,6 @@
 | **CPG** | QA/QC Commissioning Associate I | Atlanta, GA | Entry-level job | 2026-12-04 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b13613694d171c12f0e1afe) |
 | **Kroger** | PRODUCE MDSG/QA ASP | Westerville, OH | Entry-level job | 2026-12-04 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b1320178871bada0e27fc52) |
 | **Equitable** | QA Analyst | Charlotte, NC | Entry-level job | 2026-12-04 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6b12c57cceef8eadd2d76188) |
-| **Bonduelle Americas** | QA Tech, 2nd shift | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2026-12-04 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6a051ed422395b6dc6da41b3) |
-| ↳ | QA Tech 1 (1st shift) | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2026-12-04 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6a51a17978e364789ca5a805) |
-| ↳ | QA Tech, 2nd shift | Irwindale, CA | Entry-level job | 2026-12-04 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6a57e8b768d16a30e241059d) |
 | **American Industrial Transport - AITX** | IT - Software Development & QA Internship | St. Charles, MO | Internship | 2026-12-04 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6b126a2fcb4e76ecee63f9f9) |
 | **Native Maine Produce & Specialty Foods** | QA Tech | Westbrook, ME | Entry-level job | 2026-12-03 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6aff7b7ab47661ae4a62d3b9) |
 | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 | Newark, CA | Internship | 2026-12-03 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6aff800add029d798066d13a) |

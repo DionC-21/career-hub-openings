@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
 | ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
 | **N.C. Department of Information Technology** | Advancing GIS-Based Natural Resource Management for NC State Parks | North Carolina | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1afaef4bab701e690ca634) |
@@ -210,7 +211,6 @@
 | **Ardurra** | GIS/Environmental Intern | Cherry Hill, NJ | Internship | 2026-12-10 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6a95a2729fcec5442372e0da) |
 | **Peachtree Pest Control** | Wildlife Professional | Jonesboro, GA | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b167b266bbb371406ba916f) |
 | ↳ | Wildlife Professional | McDonough, GA | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b065ea887d3139cb4fa0ca1) |
-| **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **University of Wyoming** | Research Assistant - Haub School of Environment & Natural Resources | Pinedale, WY | Research | 2026-12-10 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b1ae9288a4d453428afdfcb) |
 | **The LiRo Group** | Geologist/Environmental Scientist | Brooklyn, NY | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1aca6c5eb9f35750a97386) |
 | **State of South Dakota** | Environmental Scientist I or II | Sioux Falls, SD | Entry-level job | 2026-12-10 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6b1039f5311724ec505f6940) |

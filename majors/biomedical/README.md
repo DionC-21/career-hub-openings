@@ -6,7 +6,7 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 157 | 21 |  |
+| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 157 | 22 |  |
 | [Biomedical (general)](biomedical-general.md) | 34 | 8 |  |
 | [Medical devices](medical-devices.md) | 16 | 3 |  |
 | [Diagnostics and biosensors](diagnostics-and-biosensors.md) | 12 | 6 |  |

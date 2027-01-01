@@ -6,6 +6,19 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Honeywell Technologies** | Artificial Intelligence/Machine Learning - Summer 2027 Intern | United States | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6a8dd22347679c68bf5e4f34) |
+| **Element Biosciences** | AI Intern | San Diego, California | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b253e46b389ac6326abf54b) |
+| **Infineon Technologies** | International Graduate Program – System Application Engineer for AI Power | San Jose, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6af243cb62fb9f5fcd896459) |
+| **Crowe** | Microsoft AI Business Solutions Operations Implementation Consultant | Boston, MA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2ab29e2c400b47be4a2397) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Charlotte, NC | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2ab1cf2c400b47be4a236c) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Houston, TX | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2aad6cfa9450e2fd07b09f) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | New York, NY | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2aae5782ee6486b0b52687) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Atlanta, GA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2ab06590afa188b0bcd662) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | South Bend, IN | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2aad902c400b47be4a2272) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Tampa, FL | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2ab7c42c400b47be4a2612) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Cleveland, OH | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2abdc6fa9450e2fd07b784) |
+| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Chicago, IL | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2ae30c0f76006e96e0d6eb) |
+| **BCG X** | Forward Deployed AI Engineer, United States - BCG X | Boston, MA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b09c2f4b80cc2b409d859a3) |
 | **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, CA | Research | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6afe2adef3e7976cc610cbb7) |
 | **Prophet** | Software Engineer Intern — AI Foundry & Digital Growth | New York, NY | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b2457f6155d4348d2e2e3bf) |
 | **NVIDIA** | PhD Research Intern, Physical AI - Foundation Models - 2027 | Santa Clara, CA | Research | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6b073a3db624dcc57de78b14) |
@@ -984,15 +997,6 @@
 | **Humanity & Wellness Expansion LLC** | AI & Mental Health Research Intern | Portland, Oregon | Research | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b29fcc96b78cb63837157fb) |
 | **General Dynamics Information Technology** | AI Engineer Associate | Falls Church, VA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2b31aa2c400b47be4a5b62) |
 | **GEICO** | AI Applied Research & Machine Learning Intern | Palo Alto, CA | Research | 2026-12-21 | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
-| **Crowe** | Microsoft AI Business Solutions Operations Implementation Consultant | Boston, MA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ab29e2c400b47be4a2397) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Charlotte, NC | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ab1cf2c400b47be4a236c) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Houston, TX | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2aad6cfa9450e2fd07b09f) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | New York, NY | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2aae5782ee6486b0b52687) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Atlanta, GA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ab06590afa188b0bcd662) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | South Bend, IN | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2aad902c400b47be4a2272) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Tampa, FL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ab7c42c400b47be4a2612) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Cleveland, OH | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2abdc6fa9450e2fd07b784) |
-| ↳ | Microsoft AI Business Solutions Operations Implementation Consultant | Chicago, IL | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ae30c0f76006e96e0d6eb) |
 | **Centific** | AI Research & Development Trainee | Redmond, WA | Research | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6b2ab3f090afa188b0bcd725) |
 | **Callaway Golf** | Artificial Intelligence Intern | Carlsbad, CA | Internship | 2026-12-21 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
 | **Booz Allen Hamilton** | AI/ML Engineer | San Diego, CA | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6aff47b397dcc4fc8dcaa930) |
@@ -1064,7 +1068,6 @@
 | **BAE Systems** | AI/ML Solutions Engineer | Rockville, MD | Entry-level job | 2026-12-19 ~4:35 PM | [Apply](https://jobright.ai/jobs/info/6b14512c77e3753873e21075) |
 | **TikTok** | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, WA | Entry-level job | 2026-12-19 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a2f9ccbb9f4dd0b4d51cb60) |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation | Mountain View, CA | Internship | 2026-12-19 ~2:51 PM | [Apply](https://jobright.ai/jobs/info/6ab1b38ef9692ca98b04b72c) |
-| **BCG X** | Forward Deployed AI Engineer, United States - BCG X | Boston, MA | Entry-level job | 2026-12-19 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b09ba425f0c27a3a3cec97a) |
 | **Tenneco** | AI Hub Content & Community Intern Job Details / Tenneco | United States | Internship | 2026-12-19 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff27a81c42ea8f6b9fda51) |
 | ↳ | AI Hub Content & Community Intern | United States | Internship | 2026-12-19 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6aff2716b88323bd981bc0d0) |
 | **Microsoft** | Research Intern - Efficient AI Software Systems | Redmond, WA | Research | 2026-12-19 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6ad18435c24514d0596cccaf) |
@@ -1156,7 +1159,6 @@
 | **Worldpac** | Associate AI Engineer | Oak Brook, IL | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b0fcc422359c0f0a54e72f2) |
 | **Military Spouse Jobs** | AI Innovator Entry Level - Pittsfield, MA | Pittsfield, MA | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b2546518c05d77f41263a0b) |
 | **Rippling** | Machine Learning Software Engineer Intern - Winter 2027 | San Francisco, CA | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a2d4deea1d15e3c552fe065) |
-| **Element Biosciences** | AI Intern | San Diego, California | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6b253e46b389ac6326abf54b) |
 | **Apple** | Software Engineer Intern - AI & Data Platforms | London, UK | Internship | 2026-12-18 11:09 AM | [Apply](https://jobs.apple.com/en-us/details/200699899) |
 | **Medical Associates Clinic & Health Plans** | IT AI Development Intern | Dubuque, IA | Internship | 2026-12-18 11:04 AM | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
 | **OpenAI** | Applied AI Engineer, Plugins | London, UK; United Kingdom | Entry-level job | 2026-12-18 10:52 AM | [Apply](https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb) |
@@ -1504,5 +1506,3 @@
 | **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI | Austin, TX | Internship | 2026-12-14 3:10 PM | [Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) |
 | **HERE Technologies** | Intern - Physical-AI Research | Chicago, IL | Research | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203273e8907145b65b5950) |
 | **Futurixe LLC** | Agentic AI & AI Deployment Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20339a5db7d5b78193b0c5) |
-| **City of Greeley** | Intern (II-III) - AI Development and Testing | Greeley, CO | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2015e74ae9a950287bb6ae) |
-| **Visa** | Associate Data Engineer, AI Studio | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b06da2ec739c3ea3097d19e) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-98 postings from the last 90 days, newest first. Updated 2027-01-01.
+99 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | **Tetra Tech** | Electrical & Telecommunications Engineer I | Ann Arbor, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647d658d1f6812415216b) |
 | ↳ | Electrical & Telecommunications Engineer I | Detroit, MI | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647c158d1f68124152162) |
 | ↳ | Electrical & Telecommunications Engineer I | Huntsville, AL | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3647b74d43cd23618cd908) |
+| **Frontline Communications** | Electronic Communications Engineer | Clearwater, FL | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f796d5e448a481ebc0aa) |
 | **Pierce Manufacturing** | Electronic Communications Engineer | Clearwater, FL | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b353eea4c09c305ccd91e0f) |
 | **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6) |
 | **Northwell Health** | Enterprise Communications Engineer - IS Operation Center | Westbury, NY | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34541f29124bfbce9bdce5) |

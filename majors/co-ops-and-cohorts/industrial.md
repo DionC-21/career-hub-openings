@@ -2,12 +2,13 @@
 
 [Co-ops and cohorts](README.md) · [Industrial engineering](../industrial/README.md)
 
-201 open co-ops, newest first. Updated 2027-01-01.
+202 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Blue Ventis** | Manufacturing Process Engineering Co-op |  | Decatur, AL | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37f70ad5e448a481ebc086) |
 | **Imprivata** | Quality Engineering Co-op (January-June) |  | Waltham, Massachusetts | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b069649662caa721af5b8) |
 | **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |

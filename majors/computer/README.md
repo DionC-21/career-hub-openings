@@ -6,10 +6,10 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Hardware engineering](hardware-engineering.md) | 382 | 104 | [2](../../archive/computer/hardware-engineering.md) |
-| [Embedded and firmware](embedded-and-firmware.md) | 356 | 93 |  |
+| [Hardware engineering](hardware-engineering.md) | 382 | 105 | [2](../../archive/computer/hardware-engineering.md) |
+| [Embedded and firmware](embedded-and-firmware.md) | 356 | 94 |  |
 | [Hardware (Simplify category)](hardware-simplify-category.md) | 353 | 135 |  |
-| [FPGA, ASIC and digital design](fpga-asic-and-digital-design.md) | 271 | 81 |  |
+| [FPGA, ASIC and digital design](fpga-asic-and-digital-design.md) | 271 | 85 |  |
 | [Validation and test](validation-and-test.md) | 65 | 18 |  |
 | [Robotics and autonomy hardware](robotics-and-autonomy-hardware.md) | 56 | 24 |  |
 | [Systems software](systems-software.md) | 44 | 12 |  |
