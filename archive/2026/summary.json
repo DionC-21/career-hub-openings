@@ -1,0 +1,16 @@
+{
+ "year": 2026,
+ "through": "2026-11-30",
+ "openings": {
+  "aerospace": 12066,
+  "biomedical": 2502,
+  "chemical": 5034,
+  "civil": 21916,
+  "compsci": 70548,
+  "computer": 10974,
+  "electrical": 19486,
+  "environmental": 9668,
+  "industrial": 23109,
+  "mechanical": 27494
+ }
+}
