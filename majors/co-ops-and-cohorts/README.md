@@ -10,20 +10,20 @@ FSU lists a zero-hour cooperative education course and charges one credit hour f
 
 ## Co-ops by major
 
-1879 open co-ops. Updated 2026-12-31. One posting can sit under more than one major.
+912 open co-ops. Updated 2027-01-01. One posting can sit under more than one major.
 
 | Major | Open co-ops |
 | --- | --- |
-| [Aerospace engineering](aerospace.md) | 86 |
-| [Biomedical engineering](biomedical.md) | 145 |
-| [Chemical engineering](chemical.md) | 206 |
-| [Civil engineering](civil.md) | 288 |
-| [Computer engineering](computer.md) | 179 |
-| [Computer science](compsci.md) | 323 |
-| [Electrical engineering](electrical.md) | 269 |
-| [Environmental engineering](environmental.md) | 128 |
-| [Industrial engineering](industrial.md) | 332 |
-| [Mechanical engineering](mechanical.md) | 443 |
+| [Aerospace engineering](aerospace.md) | 71 |
+| [Biomedical engineering](biomedical.md) | 39 |
+| [Chemical engineering](chemical.md) | 65 |
+| [Civil engineering](civil.md) | 153 |
+| [Computer engineering](computer.md) | 75 |
+| [Computer science](compsci.md) | 169 |
+| [Electrical engineering](electrical.md) | 154 |
+| [Environmental engineering](environmental.md) | 56 |
+| [Industrial engineering](industrial.md) | 201 |
+| [Mechanical engineering](mechanical.md) | 238 |
 
 ## Cohorts and fellowships
 

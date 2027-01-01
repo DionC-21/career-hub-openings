@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-72 postings from the last 90 days, newest first. Updated 2026-12-31.
+47 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **State of Missouri** | Summer Survey Intern- St. Louis District | Chesterfield, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3751be2b2a00ec06fcf02b) |
 | **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | Internship | 2026-12-28 3:00 PM | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
 | **Ayres Associates** | Intern - Land Survey | Eau Claire, WI | Internship | 2026-12-27 ~1:26 PM | [Apply](https://jobright.ai/jobs/info/6abea3ca8ff3fb9b3bc74d4d) |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Land Survey (Summer 2027) | Cleveland, OH | Internship | 2026-12-24 ~4:51 AM | [Apply](https://jobright.ai/jobs/info/6b2cd54382fab0cb59f96f26) |
@@ -52,29 +53,3 @@
 | **IMEG** | Surveying Intern / Palmetto Bay, FL | Palmetto Bay, FL | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6ad96f47b0725dc268ddc7e0) |
 | **Kimley-Horn** | Land Surveyor Intern | Kansas City, MO | Internship | 2026-12-02 ~11:30 AM | [Apply](https://jobright.ai/jobs/info/6b0620ad460ce5352ae3e6fb) |
 | **Fishbeck** | Survey Internship - Summer 2027 | Terre Haute, IN | Internship | 2026-12-01 ~5:44 AM | [Apply](https://jobright.ai/jobs/info/6a8caf6625fc4e7ae3db9e8c) |
-| **Morrison-Maierle** | Land Survey Internship | Kalispell, MT | Internship | 2026-11-24 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6b05b653d43f730eab59545c) |
-| ↳ | Entry Land Survey Technician | Billings, MT | Entry-level job | 2026-11-24 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a563244f7517b519ad5425b) |
-| **Colliers Engineering & Design** | CADD Operator - Land Survey | Albany, NY | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6a7360ac8dc3d52d8ed9efcc) |
-| **KPFF Consulting Engineers** | Survey - Land Surveying Intern | Los Angeles, CA | Internship | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6af49a9b9144106c56a1f8a4) |
-| **GPI / Greenman-Pedersen, Inc.** | Land Surveying Internships (2027) | Buffalo, NY | Internship | 2026-11-17 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6afc89f01e98d304ea7f1bff) |
-| **WGI** | Intern - Geomatics Summer 2027 | Orlando, FL | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6afb43aa5305ed998d91bb57) |
-| **Arcadis** | Survey Technician | Columbus, OH | Entry-level job | 2026-11-14 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6a509e852e2ceb72963b3b65) |
-| ↳ | Survey Technician | Columbus, OH | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/69beb105b1060245628426e0) |
-| **American Structurepoint** | Survey Internship - Indianapolis, IN | Indianapolis, IN | Internship | 2026-11-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6af71de93ba46d7b6c16341a) |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Austin, TX | Internship | 2026-11-11 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6adfc9c15dc7953215a42f65) |
-| **CAGE Engineering, Inc.** | Land Surveying Intern - Summer 2027 | Lakewood, CO | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6af375b14ac248020e8d1428) |
-| **SAM** | Land Surveying Intern | Crestview, FL | Internship | 2026-11-09 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6af24ad20cb834dad9325d75) |
-| **National Grid** | Graduate Development Program, Associate Surveyor, Right of Way & Survey Engineering Job Details / natgridProd | Waltham, MA | Entry-level job | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af4d7d0cd7be4db20d88fa2) |
-| **Texas Department of Transportation** | Land Survey Intern | Austin, TX | Internship | 2026-11-05 ~3:00 PM | [Apply](https://jobright.ai/jobs/info/6aecbbb0a2661405dc2c5bee) |
-| **Dynamic Engineering Consultants, PC** | Land Surveyor Internship (Summer 2027) | Marlton, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6aa8af0417ddad6a8a47ca53) |
-| ↳ | Land Surveyor Internship (Summer 2027) | Toms River, NJ | Internship | 2026-11-02 ~12:51 PM | [Apply](https://jobright.ai/jobs/info/6ae057d85dc7953215a469b1) |
-| **First American** | ALTA Land Surveying Project Coordinator | Norman, OK | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae8ead5fb2cd420ace6a16b) |
-| **Benesch** | Survey Intern | Kansas City, KS | Internship | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ab0ab473dbb1f8967cf354b) |
-| **CAGE Engineering, Inc.** | Land Survey Intern - Summer 2027 | Lisle, IL | Internship | 2026-10-27 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6ae0fada829a3bada15f944e) |
-| **Schneider Geomatics** | Geomatics Intern | Indiana | Internship | 2026-10-27 ~12:49 PM | [Apply](https://jobright.ai/jobs/info/6a5cac6c686b4755d1e1c3f1) |
-| **Atwell, LLC** | Survey CAD Technician | Fort Worth, Texas | Entry-level job | 2026-10-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6a59ee51856af468ab005cb5) |
-| **Jacobs** | Entry Level Field Engineer / Quantity Surveyor Professional | Clayton, NC | Entry-level job | 2026-10-21 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad8dbb6b0725dc268dd6883) |
-| **Fishbeck** | Survey Internship - Summer 2027 | Grand Rapids, MI | Internship | 2026-10-19 | [Apply](https://jobright.ai/jobs/info/6a8c93f1cde3717f9e9be075) |
-| **Colliers Engineering & Design** | Land Survey/Geomatics Intern | Albany, NY | Internship | 2026-10-15 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6ac7b5fe0e573df8adc73c4d) |
-| **CAGE Engineering, Inc.** | Land Surveying Intern - Summer 2027 | Venice, FL | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acda17c77057049843ffcee) |
-| **Allan Myers Inc.** | Survey CAD Technician | Williamsburg, VA | Entry-level job | 2026-10-07 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6a79c962a26ccc369f83acd4) |

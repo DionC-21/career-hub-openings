@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-44 postings from the last 90 days, newest first. Updated 2026-12-31.
+24 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -30,23 +30,3 @@
 | **Oak Ridge Institute for Science and Education** | Fluorine-free Ominiphobic Coatings Research Internship | Clemson, SC | Research | 2026-12-04 ~10:31 PM | [Apply](https://jobright.ai/jobs/info/6b13655819a2251d9057d410) |
 | **Jabil** | Plastics Engineering Intern | Clinton, MA | Internship | 2026-12-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6b11dafd16fb26a9adf2cfa5) |
 | **Lane Enterprises, LLC** | Plastics Engineer Trainee | Shippensburg, PA | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f35f7adb1c9c7ace6b1cc) |
-| **Erbe USA Incorporated** | Polymers Intern | Tempe, AZ | Internship | 2026-11-30 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6b0df16f621caf01dbda00d0) |
-| **Henkel** | Water-based Adhesive Product Development Intern - Summer 2027 | Bridgewater, NJ | Internship | 2026-11-24 ~7:47 PM | [Apply](https://jobright.ai/jobs/info/6b060b1d460ce5352ae3dad0) |
-| **Textiles Coated International (TCI)** | Coating Process Engineer | Manchester, NH | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b06e3650cb1362925cf1122) |
-| **General Motors** | 2027 Summer Intern - Research and Development - Aftertreatment Catalysis | Warren, MI | Research | 2026-11-21 ~10:07 AM | [Apply](https://jobright.ai/jobs/info/6ae4b5db77c09cb3bd4adebe) |
-| **National Laboratory of the Rockies** | Graduate Intern – Agentic AI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts | Golden, CO | Internship | 2026-11-19 ~4:22 PM | [Apply](https://jobright.ai/jobs/info/6ae227bc05a39c3e2c7172e9) |
-| **The AZEK Company** | R&D Intern, Polymer Composite Formulation & Processing | Wilmington, OH | Internship | 2026-11-13 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6af78f3fd0eefb7d11b8dc9d) |
-| **Metivo — a Part of BASF Group** | Coating Shift Engineer Job Details / BASF Catalysts | Huntsville, AL | Entry-level job | 2026-11-09 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6af268f21116f6f0a076905f) |
-| **Corning Incorporated** | New Grad Polymer Engineer - Summer / Fall 2027 Start Date Job Details / Corning | Corning, NY | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb676da0b134121d99a525) |
-| **SprintRay Inc.** | Engineering Intern – Materials & Resin Development | Huntington Beach, CA | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae413d3fb2cd420ace561e4) |
-| **Bosch** | Intern- Plastics Process Engineer | Albion, Indiana | Internship | 2026-10-28 ~11:02 PM | [Apply](https://jobright.ai/jobs/info/6a988919def18223c854ff4d) |
-| **CNH** | Materials Engineering Intern - Paint & Polymers | New Holland, PA 17557 | Internship | 2026-10-28 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ac6b99d4ac55253f5d7bc47) |
-| **Keysight Technologies** | Coating Manufacturing Engineer Intern | Santa Clara, CA | Internship | 2026-10-23 ~7:19 PM | [Apply](https://jobright.ai/jobs/info/6adbca25c5c64fa3d9cb13de) |
-| **Idaho National Laboratory** | Catalysis and Spectroscopy Research Internship - Summer 2027 | Idaho Falls, ID | Research | 2026-10-23 ~5:03 PM | [Apply](https://jobright.ai/jobs/info/6adbabdd5dc7953215a33e21) |
-| **Westinghouse Electric Company** | I&C Engineer - Catalyst Rotation Program Job Details / Westinghouse Electric Company, LLC | Warrendale, PA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6adab094950ef68d51859cc0) |
-| **James Hardie** | R&D Intern - Polymer Composite Formulation & Processing Job Details / James Hardie | Wilmington, Ohio | Internship | 2026-10-19 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6ad615e354bbabbab06f4559) |
-| ↳ | R&D Intern - Polymer Composite Formulation & Processing | Wilmington, Ohio | Internship | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad58ed483ada13a9da0e77f) |
-| **BASF Environmental Catalyst and Metal Solutions** | Coating Shift Engineer | Huntsville, AL | Entry-level job | 2026-10-16 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a7ca2b77c52154b59f5b4bd) |
-| **Bosch** | Intern- Plastics Process Engineer | Albion, IN | Internship | 2026-10-14 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6a988919def18223c854ff4d) |
-| **Westinghouse Electric Company** | I&C Engineer - Catalyst Rotation Program | Warrendale, Pennsylvania | Entry-level job | 2026-10-14 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6acfb45dc0dd9da253cf40f6) |
-| **James Hardie** | R&D Polymer Science Intern - AZEK Job Details / James Hardie | Wilmington, Ohio | Internship | 2026-10-07 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ab3262430340229a3231ab8) |

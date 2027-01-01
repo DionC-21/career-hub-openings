@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Electrical engineering certificates](README.md)
 
-117 courses collected on 2026-12-31. The links come from public lists and were not opened one by one, so a few may be dead.
+117 courses collected on 2027-01-01. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Electrical Engineering
 

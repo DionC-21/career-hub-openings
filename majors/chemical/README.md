@@ -2,19 +2,19 @@
 
 [All majors](../../README.md)
 
-1,909 open postings in 12 career types. Updated 2026-12-31.
+770 open postings in 12 career types. Updated 2027-01-01.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Process engineering](process-engineering.md) | 989 | 96 | [560](../../archive/chemical/process-engineering.md) |
-| [Water and environmental](water-and-environmental.md) | 363 | 40 | [281](../../archive/chemical/water-and-environmental.md) |
-| [Chemical (general)](chemical-general.md) | 217 | 20 | [159](../../archive/chemical/chemical-general.md) |
-| [Pharma / bioprocess](pharma-bioprocess.md) | 96 | 7 | [40](../../archive/chemical/pharma-bioprocess.md) |
-| [Semiconductor process](semiconductor-process.md) | 80 | 12 | [40](../../archive/chemical/semiconductor-process.md) |
-| [Oil, gas and refining](oil-gas-and-refining.md) | 38 | 5 | [46](../../archive/chemical/oil-gas-and-refining.md) |
-| [Polymers and materials](polymers-and-materials.md) | 44 | 6 | [24](../../archive/chemical/polymers-and-materials.md) |
-| [Process control](process-control.md) | 43 | 2 | [21](../../archive/chemical/process-control.md) |
-| [Process safety](process-safety.md) | 13 | 2 | [13](../../archive/chemical/process-safety.md) |
-| [Food and consumer](food-and-consumer.md) | 13 | 1 | [7](../../archive/chemical/food-and-consumer.md) |
-| [Batteries and electrochemistry](batteries-and-electrochemistry.md) | 8 | 0 | [8](../../archive/chemical/batteries-and-electrochemistry.md) |
-| [Energy transition](energy-transition.md) | 5 | 0 | [2](../../archive/chemical/energy-transition.md) |
+| [Process engineering](process-engineering.md) | 381 | 87 |  |
+| [Water and environmental](water-and-environmental.md) | 150 | 30 | [2](../../archive/chemical/water-and-environmental.md) |
+| [Chemical (general)](chemical-general.md) | 102 | 17 |  |
+| [Pharma / bioprocess](pharma-bioprocess.md) | 39 | 7 |  |
+| [Semiconductor process](semiconductor-process.md) | 31 | 12 |  |
+| [Polymers and materials](polymers-and-materials.md) | 24 | 5 |  |
+| [Process control](process-control.md) | 20 | 2 |  |
+| [Oil, gas and refining](oil-gas-and-refining.md) | 12 | 5 |  |
+| [Process safety](process-safety.md) | 3 | 2 |  |
+| [Food and consumer](food-and-consumer.md) | 3 | 1 |  |
+| [Batteries and electrochemistry](batteries-and-electrochemistry.md) | 3 | 0 |  |
+| [Energy transition](energy-transition.md) | 2 | 0 |  |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-79 postings from the last 90 days, newest first. Updated 2026-12-31.
+34 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -40,48 +40,3 @@
 | **Rail Safety and Standards Board** | Emissions Analyst | London, UK | Entry-level job | 2026-12-03 | [Apply](https://careers-rssb.icims.com/jobs/1855/job?mobile=true&needsRedirect=false) |
 | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA; Remote in USA | Internship | 2026-12-03 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | **Dudek** | As-Needed Air Quality Specialist - CA | California | Entry-level job | 2026-12-02 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6ab4052064816213f2d96a8f) |
-| **Colgate-Palmolive** | Supply Chain Climate Risk Intern | New York, NY | Internship | 2026-11-26 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b089e5e0bb3d71a6231b7dd) |
-| **SCS Engineers** | Air Compliance Engineer or Scientist | Long Beach, CA | Entry-level job | 2026-11-23 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6b04b8117bec27df08f93a25) |
-| **Mendocino Forest Products Company, LLC** | Forest Carbon Analyst | Ukiah, CA | Entry-level job | 2026-11-20 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b006fe289d8ca1e84956057) |
-| **Hatch** | Bus and Zero Emissions Intern | Boston, MA | Internship | 2026-11-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6aaacbfcc85610f4a4841b53) |
-| ↳ | Bus and Zero Emissions Intern Job Details / Hatch | Boston, MA | Internship | 2026-11-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6aecb80cab48a7079381dc3c) |
-| **North Dakota Department of Environmental Quality** | Environmental Scientist for Air Quality Compliance | Bismarck, ND | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b0109ecaf6fea8c089b62da) |
-| **Ramboll** | Consultant, Air Quality | Denver, CO | Entry-level job | 2026-11-18 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afc9d93d86c15318a38c55c) |
-| **HDR** | Air Quality Permitting and Compliance Intern | St. Louis Park, MN | Internship | 2026-11-18 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ac4c4a6064da25272e13830) |
-| **Princess Cruises** | Intern, Energy Analytics & Decarbonization (CCL) | Miami, FL | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6afb4e4d7d1820d918c28bad) |
-| **State of Connecticut** | Connecticut Careers Trainee (Engineering And Related) Travel Demand / Air Quality Modeling #261106-1993FS-001 | Newington, CT | Entry-level job | 2026-11-16 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6afadbbd7f9ead6668e9cce1) |
-| **Carnival Cruise Line** | Intern, Energy Analytics & Decarbonization (CCL) | Miami, FL | Internship | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afbf01640b855eb290c8bbf) |
-| **The Aerospace Corporation** | 2027 Enterprise Resiliency Modeling and Simulation Engineer | El Segundo, CA | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6aecd4dcab48a7079381ee0a) |
-| **Dewberry** | Entry Level Resilience Planner | Richmond, VA | Entry-level job | 2026-11-11 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6af4f4de1b2c5dcbbcd65d0e) |
-| **Massachusetts Executive Office of Labor and Workforce Development (LWD)** | Environmental Justice and Air Quality Intern (Worcester) (UNPAID) | Worcester, MA | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af38c0e80020ca3a8976d56) |
-| ↳ | BAW Air Quality Intern (Woburn) (UNPAID) | Woburn, MA | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af38c0e4ac248020e8d2409) |
-| **Commonwealth of Massachusetts** | BAW Air Quality Intern (Woburn) (UNPAID) | Woburn, MA | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af38fb110c7aed77861bc41) |
-| ↳ | Environmental Justice and Air Quality Intern (Worcester) (UNPAID) | Worcester, MA | Internship | 2026-11-10 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6af38fae4ac248020e8d260b) |
-| **Burns & McDonnell** | Environmental Engineering Intern - Environmental Services, Air Quality & Noise (Austin/Fort Worth) | Austin, TX | Internship | 2026-11-09 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6ab4e4423362fb9a8705f3ed) |
-| **Ramboll** | Intern, Air Quality | Los Angeles, CA | Internship | 2026-11-05 ~4:14 PM | [Apply](https://jobright.ai/jobs/info/6aecce20a9ea762a04092514) |
-| ↳ | Associate Consultant, Air Quality | Los Angeles, CA | Entry-level job | 2026-11-05 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6aecce003a3fa7f03ea895e7) |
-| ↳ | Associate Consultant, Air Quality | Phoenix, AZ | Entry-level job | 2026-11-04 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6ac6b9ab0e027c0f3b3b40c3) |
-| **Idaho Department of Environmental Quality** | Air Quality Permitting Engineer | Boise, ID | Entry-level job | 2026-10-30 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6ae4fa09eab1f9673097ea17) |
-| **Dominion Energy** | Intern - Air Emissions Monitoring | Chester, VA | Internship | 2026-10-27 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6ad7d1fee4b94611ab84921a) |
-| **TRC Companies, Inc.** | Air Quality Engineer | Raleigh, NC | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0db905a5afc94bd2c81dd) |
-| **HDR** | Air Quality Permitting and Compliance Intern | Saint Louis Park, MN | Internship | 2026-10-27 ~9:15 AM | [Apply](https://jobright.ai/jobs/info/6aa82342654b2a9424cfae53) |
-| **TRC** | Air Quality Engineer | Raleigh, NC | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae14a9b05a39c3e2c7119e4) |
-| **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Emission Lab Engineer I/II Job Details / Hyundai Motor Company | Chino, CA | Entry-level job | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6ae02dd99a8c91d5c358c0b2) |
-| **GE Aerospace** | Engineer - Climate Science | Niskayuna, NY | Entry-level job | 2026-10-23 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6adb61ab9e3e874dbfb9f99c) |
-| **New York State Office of Mental Health** | Assistant Research Scientist / Research Scientist 1 (Air Pollution) | Albany, NY | Research | 2026-10-21 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6ad8be6e39284cd52427fee2) |
-| **Ramboll** | Intern, Air Quality | Irvine, CA | Internship | 2026-10-20 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6ad7cff867bec1d0d9c79448) |
-| **North Carolina Department of Agriculture and Consumer Services** | Minor Source Air Permitting Engineer - EIT I | Denver, CO | Entry-level job | 2026-10-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6ad2b3b8f04335fc70ed71b1) |
-| **NYC Department of Environmental Protection (NYC DEP)** | Air Permitting Engineering Intern | Queens, NY | Internship | 2026-10-16 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6ad27303810010ec72f58266) |
-| **NYC Department of Health and Mental Hygiene** | Air Permitting Engineering Intern | Queens, NY | Internship | 2026-10-16 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6ad218f7f04335fc70ed2cf3) |
-| **City of New York** | Air Permitting Engineering Intern | Corona, NY | Internship | 2026-10-16 ~9:52 AM | [Apply](https://jobright.ai/jobs/info/6ad21150f04335fc70ed2a99) |
-| **Ramboll** | Associate Consultant, Air Quality | Irvine, CA | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad242d5c4290cef141297e5) |
-| **State of Wisconsin** | Vehicle Emissions Quality Assurance Specialist | Waukesha, WI | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6ad00b5cc0dd9da253cf6115) |
-| **North Carolina Department of Agriculture and Consumer Services** | Air Pollution Monitoring Analyst 2026-02496 | Cheyenne, WY | Entry-level job | 2026-10-12 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6acd0b28002e496d4bef0333) |
-| **Tallgrass** | Intern-Air Compliance | Lakewood, CO | Internship | 2026-10-12 ~8:25 AM | [Apply](https://jobright.ai/jobs/info/6a9a3cca90a313642c654cf5) |
-| **Hyundai America Technical Center, Inc. (HATCI)** | Vehicle Emission Lab Engineer I/II | Chino, CA | Entry-level job | 2026-10-11 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6a7cdd5f77d5f033c4b910f4) |
-| **BBT Architects** | Net Zero Emerging Leaders Architectural Intern | Bend, OR | Internship | 2026-10-08 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ac7d4c0a444ac5d36f8615f) |
-| **James Hardie** | R&D Engineering Intern, Climate Resilience Job Details / James Hardie | Fontana, CA | Internship | 2026-10-07 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6ab3259430340229a3231a8f) |
-| **Minnesota Pollution Control Agency** | Air Compliance & Enforcement Inspector - Environmental Specialist 1 | St. Paul, MN | Entry-level job | 2026-10-05 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ac3e657372c01f6cd732c0e) |
-| **Maul Foster & Alongi, Inc.** | Early Career Air Quality Specialist | Portland, OR | Entry-level job | 2026-10-04 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac2b4104ac55253f5d6d0a9) |
-| **Landau Associates** | Early Career Air Quality Specialist | Baton Rouge, LA | Entry-level job | 2026-10-02 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6ac04403064da25272e0891e) |
-| **University of Arizona** | Climate Change Adaptation Graduate Student Specialist | Tucson, AZ | Entry-level job | 2026-10-02 ~4:39 PM | [Apply](https://jobright.ai/jobs/info/6abffc70d9621c5b28395ae2) |

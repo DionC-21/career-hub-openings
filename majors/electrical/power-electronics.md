@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-108 postings from the last 90 days, newest first. Updated 2026-12-31.
+50 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -56,61 +56,3 @@
 | **Tesla** | Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-12-01 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6b0f733ca82a4233599bb226) |
 | **CisLunar Industries** | Power Electronics Engineer | Loveland, CO | Entry-level job | 2026-12-01 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f342d31395938f8c3efdf) |
 | **Lunar Energy** | Power Electronics Test Intern | Mountain View, CA | Internship | 2026-12-01 ~3:25 PM | [Apply](https://jobright.ai/jobs/info/6afb9c20c96cba79575c0acc) |
-| **Tesla** | Internship, System Test Engineer, Off-Board Vehicle Charging, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-24 ~9:59 PM | [Apply](https://jobright.ai/jobs/info/6b062ce145a65b5da366ee3a) |
-| **Meta** | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA | Internship | 2026-11-24 6:36 PM | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
-| **Keysight Technologies** | R&D BS / MS Electrical Engineer Full Time Power Electronics Hardware Design - Budd Lake, NJ | Budd Lake, NJ | Entry-level job | 2026-11-24 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b060ac1dbad4c4bd2503b5b) |
-| **Karman Industries** | Superstar Power Electronics Engineer | Torrance, CA | Entry-level job | 2026-11-23 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b04f9522d88b678f117abab) |
-| **Tesla** | Internship, Electrical Engineer, Power Electronics, Optimus (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-22 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6b038a00754c32e575312011) |
-| ↳ | Internship, Power Electronics Controls Engineer, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-22 ~9:11 PM | [Apply](https://jobright.ai/jobs/info/6b0389feba759e898387aa42) |
-| ↳ | Internship, Commercial Charging Product Management, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-21 ~2:23 PM | [Apply](https://jobright.ai/jobs/info/6b01d086a512f514bbde3c48) |
-| **Lucid Motors** | Power Electronics Control Engineer Intern, Summer 2027 | Newark, CA | Internship | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b00a9afdfa58e4c244dd46c) |
-| **Tesla** | Test Engineer, Power Electronics, Semi | Palo Alto, CA | Entry-level job | 2026-11-19 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6aff9d1edd029d798066dd98) |
-| ↳ | Internship, Mechanical Design Engineer, Energy Infrastructure Power Electronics, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-19 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6af904ccf015f35e7418cba1) |
-| ↳ | Internship, Mechanical Design Engineer, Vehicle Power Electronics, Energy Engineering (Winter/Spring 2027) | Palo Alto, CA | Internship | 2026-11-16 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6afba9a2c2bd7db01b883be5) |
-| **Shield** | Power Electronics - Electrical Engineer I | Seattle, WA | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afed3281c42ea8f6b9fb88c) |
-| **Shield AI** | Power Electronics - Electrical Engineer I | Seattle, WA | Entry-level job | 2026-11-13 | [Apply](https://jobright.ai/jobs/info/6af7ed8635427cce9bb2af07) |
-| **ChargePoint** | Power Electronics Engineer Intern | Campbell, CA | Internship | 2026-11-12 ~7:29 PM | [Apply](https://jobright.ai/jobs/info/6af63d2279862a378dcf204e) |
-| **Analog Devices** | Power Electronics Engineer | San Jose, CA | Entry-level job | 2026-11-12 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6ada43ca4c3adc437cecb26a) |
-| **Schneider Electric** | Summer 2027 Power Electronics Intern | Andover, Massachusetts | Internship | 2026-11-12 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6af5d26d8cc703bba47ad223) |
-| ↳ | Summer 2027 Power Electronics Co-Op | Andover, Massachusetts | Internship | 2026-11-12 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6af5d265323c531f31e2d0fa) |
-| **Nexteer Automotive** | Electric Motor Drives Internship Summer 2027 | Saginaw, MI | Internship | 2026-11-09 ~9:08 PM | [Apply](https://jobright.ai/jobs/info/6af235c762fb9f5fcd895c73) |
-| **BMW Group** | Intern, Power Electronics & GaN Technology - Spring 2027 | Mountain View, CA | Internship | 2026-11-06 ~8:08 PM | [Apply](https://jobright.ai/jobs/info/6aee5c8ae0c9de7b05f8e536) |
-| **IGS Energy** | Power Supply Analyst | Ohio | Entry-level job | 2026-11-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aee0451c7498922fe0c6b78) |
-| **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Summer 2027-2 | Findlay Township, Ohio | Internship | 2026-11-03 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6ae9f860a291a1db4de26624) |
-| **Alphabet Inc.** | PhD Residency, Utility-Scale Power Electronics (Winter 2026) | Mountain View, CA | Entry-level job | 2026-11-03 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa03b4c3b5aa83237b07a5d) |
-| **GE Vernova** | Power Conversion and Storage Solutions Spring Co-Op/Intern 2027 Jan-May | Findlay, PA | Internship | 2026-11-03 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6ae9e98043826864b0fbb3ee) |
-| **Northrop Grumman** | 2027 Electrical Engineer - Analog & Power Electronics - Dulles VA | Dulles, VA | Entry-level job | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeb69b365311d97105b8535) |
-| **Astranis Space Technologies** | Power Electronics Intern (Summer 2027) | San Francisco, CA | Internship | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6ab3530ba353d86e6786ec56) |
-| **ALTEN Technology USA** | Test Engineer Power Electronics Traction Inverters | Newark, CA | Entry-level job | 2026-11-02 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ae92a39061d6d7ff3d80ec7) |
-| **ABB** | Integrated Motor Drive Co-Op - Spring 2027 | Greenville, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ad6aadc52aa6152bb697abd) |
-| ↳ | Integrated Motor Drive SW Co-Op - Spring 2027 | Greenville, SC | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ad6ab07e4b94611ab8411ae) |
-| **OpenAI** | Data Center Controls Engineer (BMS / EPMS) | San Francisco, CA | Entry-level job | 2026-11-01 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6ae7e440fb2cd420ace63e08) |
-| ↳ | Controls Engineer, BMS & EPMS | San Francisco; United States | Entry-level job | 2026-11-01 8:05 PM | [Apply](https://jobs.ashbyhq.com/openai/a46ffc60-39c6-4b1e-bd0f-9c33a8b06703) |
-| **Keysight Technologies** | R&D Power Electronics Electrical Engineering Intern | Loveland, CO | Internship | 2026-10-29 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6ae3c233eab1f96730976f4a) |
-| **Hawaiian Electric** | Summer Intern - Environmental - Power Supply Job Details / hawaiianel | Honolulu, HI | Internship | 2026-10-29 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ae37b3fd7424a2a828e0235) |
-| **Johnson Controls** | BMS Associate | Glendale, Kentucky | Entry-level job | 2026-10-29 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6ac68c8c8ff3fb9b3bc8db33) |
-| **Wright Electric** | Power Electronics & Motor Controls Engineering Intern | Malta, New York | Internship | 2026-10-27 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6ae111c605a39c3e2c70fc54) |
-| **GE Vernova** | GE Vernova Power Conversion Engineering Intern/Co-op – Fall 2027 | Findlay Township, Ohio | Internship | 2026-10-27 ~4:17 PM | [Apply](https://jobright.ai/jobs/info/6ae0da0705a39c3e2c70d4fb) |
-| **SpaceX** | Power Electronics Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-10-27 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6a4404e157ffc22029405ecd) |
-| **Hawaiian Electric** | Summer Intern - Environmental - Power Supply | Honolulu, HI | Internship | 2026-10-27 ~9:15 AM | [Apply](https://jobright.ai/jobs/info/6ad87e2367bec1d0d9c7da1a) |
-| **American Honda Motor Company, Inc.** | Battery Management System Engineer | Raymond, OH | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6acffc482cc4e9d17e90b8cb) |
-| **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Summer 2027 | Findlay Township, PA | Internship | 2026-10-25 ~10:28 AM | [Apply](https://jobright.ai/jobs/info/6ac0f4cd4ac55253f5d69b79) |
-| **NASA Jet Propulsion Laboratory** | Power Electronics Engineer I | Pasadena, California | Entry-level job | 2026-10-23 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6ad6584767bec1d0d9c6dd18) |
-| **DynaChrg** | Entry Level - EV Charging Systems QA Test Engineer | Calabasas, CA | Entry-level job | 2026-10-23 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6adbbfb546a8cabdc1ff4862) |
-| **Schneider Electric** | Power Electronics Co-Op | Andover, Massachusetts | Internship | 2026-10-23 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6adb7e1b5dc7953215a32e1d) |
-| **Toshiba International Corporation** | Power Electronics Industrial Engineering Intern | Houston, TX | Internship | 2026-10-21 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6ad91f8c950ef68d5184e3fe) |
-| **X, The Moonshot Factory** | PhD Residency, Utility-Scale Power Electronics (Winter 2026) | Mountain View, CA | Entry-level job | 2026-10-21 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6ad8bccc950ef68d51849c5a) |
-| **Elve, Inc.** | Electrical Engineer - Power Electronics | San Francisco, CA | Entry-level job | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac27108064da25272e0c16a) |
-| ↳ | Electrical Engineer - Power Electronics | Davis, CA | Entry-level job | 2026-10-20 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ac275308ff3fb9b3bc7f26c) |
-| **Dominion Energy** | Associate Engineer/ Engineer- Inverter Based Resources Quality Assurance (Glen Allen, VA) | Glen Allen, VA | Entry-level job | 2026-10-19 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6acdb79f7c7bc52e04f55a14) |
-| **Wabash Valley Power Alliance** | Power Supply & Energy Services Internship - Summer 2027 | Indianapolis, IN | Internship | 2026-10-16 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6ad24840810010ec72f56cf5) |
-| **Amazon** | Power Electronics Engineer, CT Power Team | Redmond, WA | Entry-level job | 2026-10-12 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6acd3ea93c831dc4086c148a) |
-| **BorgWarner** | Power Electronics Intern (Year-Round) | Kokomo, IN | Internship | 2026-10-10 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6aad6a960ebc8fb2313e95c6) |
-| **GE Vernova** | Engineering Intern - Power Conversion & Storage AI Tool Developer 2027 | Niskayuna, NY | Internship | 2026-10-10 ~12:03 PM | [Apply](https://jobright.ai/jobs/info/6aad4c660ebc8fb2313e8aa9) |
-| **Collins Aerospace** | Power Electronics Engineer I (Onsite) | Cedar Rapids, IA | Entry-level job | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac8f867c3a8af9c54a0861f) |
-| **Heron Power** | Intern, Power Electronics Controls Engineer | Scotts Valley, CA | Internship | 2026-10-07 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6ac68d95064da25272e1b016) |
-| **RTX** | Power Electronics Test Engineer I - Onsite | McKinney, TX | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ac3f413d9621c5b2839ecb4) |
-| **EMCOR Group, Inc.** | Building Management Systems (BMS) Service Coordinator | New York, NY | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ab175a7f9692ca98b049bde) |
-| **Amperesand** | Power Electronics Design Intern | San Francisco, CA | Internship | 2026-10-05 ~1:06 PM | [Apply](https://jobright.ai/jobs/info/6abc3329b23c6fb2b81a5d00) |
-| **GE Vernova** | GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Spring 2027 | Findlay, PA | Internship | 2026-10-03 ~11:57 AM | [Apply](https://jobright.ai/jobs/info/6ac10d3d372c01f6cd72cf0a) |
-| **Amperesand** | Power Electronics Control Intern | Reno, NV | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aaf501b0ebc8fb2313ed9fa) |

@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Aerospace engineering](../aerospace/README.md)
 
-86 open co-ops, newest first. Updated 2026-12-31.
+71 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -11,6 +11,8 @@
 | **Anduril Industries** | Winter 2027 Electrical Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa9d74e09ae03adcacdfaac) |
 | **RTX** | Systems Engineering Co-op - Open Systems Solutions - Summer/Fall 2027 - Onsite | Summer/Fall 2027 | Cedar Rapids, IA | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afb5a2504af1c9f075c6da6) |
 | **RTX** | Systems Engineering Co-op |  | St. Petersburg, FL | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6ae10d7a829a3bada15fa0fa) |
+| **Textron** | Spring Co-Op - Maintenance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e458d1f681241550cc) |
+| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **Howmet Aerospace** | Co-Op - Manufacturing Engineering (Spring 2027) | Spring 2027 | Barberton, OH | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b1877c96e492f1d10aa9efb) |
 | **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern |  | Malibu, CA | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1a2fa882dc2339512e3d71) |
 | **HRL Laboratories, LLC** | GNC Embedded Software Engineer - Co-Op |  | Malibu, CA | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540) |
@@ -77,20 +79,3 @@
 | **Shield AI** | Electrical Engineering Co-op - Electrical Engineering - Hardware Test |  | Seattle, WA | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
 | **Anduril Industries** | 2027 Product Data Quality Co-op | 2027 | Santa Ana, CA | 2026-12-01 ~4:30 PM | [Apply](https://jobright.ai/jobs/info/6afca5bfd163750294925492) |
 | **Northrop Grumman** | 2027 Fall Co-op Tooling Engineer | Fall 2027 | Iuka, MS | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b11161ea82eed946e876df7) |
-| **Anduril Industries** | Winter 2027 Reliability Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-11-30 ~10:09 PM | [Apply](https://jobright.ai/jobs/info/6ac43e430e027c0f3b3aa43c) |
-| **General Dynamics Mission Systems** | Mechanical Engineering Co-Op - (May 2027-December 2027) | 2027 | McLeansville, NC | 2026-11-30 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6b0dcf6a39539c788e6dc2c0) |
-| **Draper** | GNC Systems Engineering Co-Op (Spring 2027) | Spring 2027 | Cambridge, MA | 2026-11-28 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6aee07e95c81f621d3110c76) |
-| **BioSpace** | Undergrad Co-op - Operations - Facilities & Engineering (Electrical) (Jan -Mar 2027) | 2027 | West Greenwich, RI | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6b0938b693edc9a38db99c12) |
-| **Shield** | June 2027 Co-op - Mission Systems Engineering - 5813 | 2027 | Dallas, TX | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b0618a50e7eacd1ea64607e) |
-| **RTX** | Aftermarket and Sustainment Engineering - Structures Engineer Co-Op (January 2027) (Hybrid) | 2027 | Aguadilla, PR | 2026-11-14 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6abef321d9621c5b2839262c) |
-| **Anduril Industries** | Winter 2027 Propulsion Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-10-28 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6aa9921909ae03adcacdde77) |
-| **RTX** | Head-up Guidance Systems Engineering Co-op, Spring/Summer 2027 (Onsite) | Spring/Summer 2027 | Wilsonville, OR | 2026-10-27 ~8:03 AM | [Apply](https://jobright.ai/jobs/info/6aa82bf63a9f0a4fe6f17b25) |
-| **GE Aerospace** | Systems Engineering Co-op - Mechanical/Aerospace Engineering (Electric Power) - US - Fall 2027 | Fall 2027 | Dayton, OH | 2026-10-21 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6a8279fc379c304e892f2719) |
-| **GE Aerospace** | Systems Engineering Co-op - Mechanical/Aerospace Engineering (Electric Power) - US - Spring 2027 | Spring 2027 | Dayton, OH | 2026-10-20 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6a8279df2dbaf907b0763da6) |
-| **GE Aerospace** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Spring 2027 | Spring 2027 | Grand Rapids, MI | 2026-10-20 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6a827a0a3eeac101cfa9b05a) |
-| **GE Aerospace** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Fall 2027 | Fall 2027 | Grand Rapids, MI | 2026-10-19 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6a8279d8b5a0ac0e84a2110e) |
-| **Kratos Defense and Security Solutions** | CO-OP: Hypersonic Structures |  | Birmingham, AL | 2026-10-15 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ab44654d2f5fbd604be2942) |
-| **Quartus Engineering** | Aerospace Design Engineer Intern/Co-Op, Spring 2027 - 104QE | Spring 2027 | Herndon, VA | 2026-10-14 ~6:30 PM | [Apply](https://jobright.ai/jobs/info/6acfe6502cc4e9d17e90b0a6) |
-| **GE Aerospace** | Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Fall 2027 - Returning Students | Fall 2027 | Grand Rapids, MI | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf40ad113c967e3c7b508) |
-| **GE Aerospace** | Systems Engineering Co-op - Mechanical/Aerospace Engineering (Avionics) - US - Fall 2027 - Returning Students | Fall 2027 | Grand Rapids, MI | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf4013c831dc4086bfbd9) |
-| **GE Aerospace** | Systems Engineering Co-op - Mechanical/Aerospace Engineering (Electric Power) - US - Fall 2027 - Returning Students | Fall 2027 | Dayton, OH | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf415e7a1d9333210f309) |

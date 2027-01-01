@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings by major](../README.md)
 
-170 upcoming hackathons for computer science and computer engineering students, collected on 2026-12-31. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
+169 upcoming hackathons for computer science and computer engineering students, collected on 2027-01-01. A hackathon leaves this page the day after it ends. Events for high school students only are left out.
 
 ## Top college hackathons
 
@@ -112,7 +112,7 @@ Large or well-known ones that take students from other schools, plus the ones in
 
 ## Online
 
-56 events, soonest first.
+55 events, soonest first.
 
 | Hackathon | Dates | Where | Apply by | Prizes | Listed on |
 | --- | --- | --- | --- | --- | --- |
@@ -122,7 +122,6 @@ Large or well-known ones that take students from other schools, plus the ones in
 | [Ultimate AI Game Hackathon](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon) | Nov 30, 2026 – Jan 31, 2027 | Online |  | PS5 Pro + GTA VI for every member of the winning team | HackHQ |
 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Dec 1, 2026 – Jan 25, 2027 | Online |  | $30,000 | HackHQ |
 | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Dec 19, 2026 – Jan 18, 2027 | Online | Jan 18, 2027 | $700 confirmed cash plus sponsor benefits | HackHQ |
-| [evensonarisnord](https://evensonarisnord.devpost.com/) | Dec 31, 2026 | Online |  | $150 in prizes | Devpost |
 | [JanHacks™ 2027](https://janhacks-2027.devpost.com/) | Jan 1 – Mar 1, 2027 | Online |  |  | Devpost |
 | [MACHINE AGE](https://machineage.devpost.com/) | Jan 1 – Mar 31, 2027 | Online |  | $10,000 in prizes | Devpost |
 | [Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com/) | Jan 1–15, 2027 | Online |  |  | Devpost |

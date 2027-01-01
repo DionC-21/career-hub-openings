@@ -2,11 +2,11 @@
 
 [Openings by major](../README.md) · [Certificates and courses](../learning/README.md)
 
-Collected on 2026-12-31. Society conferences were checked by hand on 2026-12-26.
+Collected on 2027-01-01. Society conferences were checked by hand on 2026-12-26.
 
 ## Hackathons
 
-[170 upcoming hackathons](hackathons.md) for computer science and computer engineering: 73 in the United States, 20 in Canada, 77 online.
+[169 upcoming hackathons](hackathons.md) for computer science and computer engineering: 73 in the United States, 20 in Canada, 76 online.
 
 ## Conferences
 

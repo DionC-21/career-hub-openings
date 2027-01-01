@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/compsci/README.md) · [Certificates and courses](../learning/compsci/README.md)
 
-78 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
+78 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
 
 Hackathons are on [their own page](hackathons.md).
 
@@ -46,7 +46,7 @@ From confs.tech. The date in the last column is when talk proposals close.
 
 | Conference | Dates | Where | Topic | Deadline |
 | --- | --- | --- | --- | --- |
-| [M365 Con](https://m365con.net) | Jan 11–21, 2027 | Online | general | Dec 31, 2026 |
+| [M365 Con](https://m365con.net) | Jan 11–21, 2027 | Online | general |  |
 | [Upstream](https://upstream.snowxa.com) | Jan 14–16, 2027 | San Francisco, CA, U.S.A. | opensource |  |
 | [JChampions Conference](https://jchampionsconf.com) | Jan 21–26, 2027 | Online | java |  |
 | [Daytona Compute](https://compute.daytona.io) | Feb 3–4, 2027 | San Francisco, CA, U.S.A. | api |  |

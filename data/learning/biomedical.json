@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "certificates_checked": "2026-12-26",
  "major": "Biomedical engineering",
  "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
@@ -319,17 +319,6 @@
    "best_paid": false,
    "notes": "Self-paced courses on parts and assemblies in browser CAD. Needs a free Onshape account",
    "url": "https://www.onshape.com/en/education/student-resources",
-   "cost_source": "",
-   "checked": "2026-12-29"
-  },
-  {
-   "name": "CDRH Learn: how FDA regulates medical devices",
-   "area": "FDA",
-   "cost": "Free",
-   "free": true,
-   "best_paid": false,
-   "notes": "Video modules from FDA staff on device classification, 510(k), clinical studies and quality rules. No certificate, so list it as coursework",
-   "url": "https://www.fda.gov/training-and-continuing-education/cdrh-learn",
    "cost_source": "",
    "checked": "2026-12-29"
   },

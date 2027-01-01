@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/electrical/README.md) · [Certificates and courses](../learning/electrical/README.md)
 
-49 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
+49 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
 
 ## Society, career and company conferences
 

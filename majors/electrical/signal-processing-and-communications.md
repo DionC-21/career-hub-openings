@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-188 postings from the last 90 days, newest first. Updated 2026-12-31.
+97 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -103,94 +103,3 @@
 | **Michael Baker International** | Telecom Designer (Buildings Engineering) | Lakewood, CO | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6af36fe2769e9374033c6590) |
 | **The Aerospace Corporation** | 2027 Communication Architectures Modeling and Analysis Engineer | El Segundo, CA | Entry-level job | 2026-12-02 | [Apply](https://jobright.ai/jobs/info/6b11f385d9699dd7c0d90c6f) |
 | **MITRE** | Communications Engineering Intern | Bedford, MA | Internship | 2026-12-01 ~3:25 PM | [Apply](https://jobright.ai/jobs/info/6ac7f11651a1b3e4219ef7e1) |
-| **Shure** | Unified Communication (UC) Technology Intern | Skokie, IL | Internship | 2026-11-27 ~12:12 PM | [Apply](https://jobright.ai/jobs/info/6a9a253790a313642c65490d) |
-| **Bose Corporation** | DSP/ML Research Engineer Co-op / Spring 2027 | Framingham, MA | Research | 2026-11-26 ~1:41 PM | [Apply](https://jobright.ai/jobs/info/6aebb376f40efa43f4a19f04) |
-| **Baylor Scott & White Institute for Rehabilitation** | 2027 Summer Internship - Network / Unified Communications (UC) Intern | Mechanicsburg, PA | Internship | 2026-11-26 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ae352c3d7424a2a828dec15) |
-| **TFWireless Inc (NASA JPL spinoff)** | Satellite Laser Communications Intern - FEC & DSP Algorithms | Minneapolis, MN | Internship | 2026-11-25 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b079de71c953ffe4a37dc65) |
-| **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA | Internship | 2026-11-25 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b0781f6c9ff508d93ff9a51) |
-| ↳ | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Internship | 2026-11-25 6:19 PM | [Apply](https://www.tesla.com/careers/search/job/291227) |
-| **Leidos** | Signal Processing Intern | Arlington, VA | Internship | 2026-11-25 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b06dfbcee0b2dc8c369f928) |
-| **Berkshire Hathaway Energy** | Intern - Telecom Engineering | Des Moines, IA | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b070b96b624dcc57de76dba) |
-| **Lockheed Martin** | Digital Signal Processing Spring Internship | Cherry Hill, NJ | Internship | 2026-11-25 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b05c422707ad7f35053a7f1) |
-| **BHE Compression Services** | Intern - Telecom Engineering | Urbandale, IA | Internship | 2026-11-25 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b07056ab624dcc57de76a7d) |
-| **BAE Systems** | Communication Systems Electrical Engineer (Entry Level) | Saint Inigoes, MD | Entry-level job | 2026-11-24 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b05af3f707ad7f350539919) |
-| **NVIDIA** | Deep Learning Framework Communications Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b073ac62c2b1d2eebe135c3) |
-| **Applied Physical Sciences Corp (APS)** | Intern – Signal Processing Engineer (REQ 366) | Pawcatuck, CT | Internship | 2026-11-23 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b048adbb4933fb9f435ec84) |
-| **Zebra Technologies** | 2027 Summer Internship (US) – WWAN Cellular Engineer | Holtsville, NY | Internship | 2026-11-23 ~1:17 PM | [Apply](https://jobright.ai/jobs/info/6b04674b566251ad7b8616c5) |
-| **BAE Systems, Inc.** | Communication Systems Electrical Engineer (Entry Level) | Saint Inigoes Shores, MD | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b05b9002835ccc63ff541f1) |
-| **Lockheed Martin** | Signal Processing Engineer Early Career | Manassas, VA | Entry-level job | 2026-11-20 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6aff52071c42ea8f6b9ff6b4) |
-| **STR** | Associate Signal Processing Engineer | Woburn, MA | Entry-level job | 2026-11-20 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b0066c90f536e0ba72738de) |
-| **Northwood** | DSP Engineer (Platform) | Los Angeles, CA | Entry-level job | 2026-11-20 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6a71143602d93145bf88e263) |
-| **Tiami Networks** | 6G Wireless Sensing Research Intern | Greater Sacramento | Research | 2026-11-19 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6aff53fbaea17e3f50eafaa8) |
-| **GE Vernova** | GE Vernova Gas Power Communications Intern | Greenville, South Carolina | Internship | 2026-11-19 ~5:26 PM | [Apply](https://jobright.ai/jobs/info/6abe68e20e027c0f3b3987f8) |
-| **Meta** | Wireless Engineering Intern | Sunnyvale, CA | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae1040b05a39c3e2c70f223) |
-| **ThinkTek** | Telecommunications Engineer – Junior | Washington, DC | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b00121846419e65476b2566) |
-| ↳ | Telecommunications Engineer – Junior with Security Clearance | Washington, DC | Entry-level job | 2026-11-18 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6afd8afd59ad78b397578036) |
-| **Spectrum** | 2027 Summer Intern: Wireless Engineer I | Greenwood Village, CO | Internship | 2026-11-16 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6afba311b2e06df25797648e) |
-| **Hewlett Packard Enterprise** | Wireless Networking Intern | San Jose, CA | Internship | 2026-11-16 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6adad183aa0961bcee9dcaee) |
-| **Salt River Project** | College Intern - Telecom Systems | Tempe, AZ | Internship | 2026-11-16 ~7:06 AM | [Apply](https://jobright.ai/jobs/info/6afac1bc1460f8021289ceab) |
-| **ThinkTek - Orange County Managed IT Services & Business IT Support** | Telecommunications Engineer – Junior | Washington, DC | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6afc7f9d1e98d304ea7f13f1) |
-| **M.C. Dean, Inc.** | Communications Manufacturing Engineer | Ruther Glen, VA | Entry-level job | 2026-11-15 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6a5210e98ef95364ead8caf3) |
-| **Lockheed Martin** | Laser Communication Engineer | Littleton, CO | Entry-level job | 2026-11-13 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ab5680f634ec6aa7c0ceb3c) |
-| **Northrop Grumman** | 2027 Associate Digital Signal Processing Engineer - Cincinnati OH | Cincinnati, OH | Entry-level job | 2026-11-13 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6af4bf1c3a9a26aee70a0345) |
-| **Ribbon Communications** | Digital Signal Processing Engineer | Westford, Massachusetts | Entry-level job | 2026-11-13 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ad646f03dc655658d8e3f5f) |
-| **HDR** | Information Communication Technology (ICT)/Security Intern (Summer 2027) | Omaha, NE | Internship | 2026-11-13 ~6:57 AM | [Apply](https://jobright.ai/jobs/info/6aa186a6dbc0e60e37e11b25) |
-| **Tata Consultancy Services** | Wireless Network Engineer | Atlanta, GA | Entry-level job | 2026-11-12 | [Apply](https://jobright.ai/jobs/info/6adf7c2e9e3e874dbfbaca24) |
-| **Tetra Tech** | Junior Electrical and Telecommunications Engineer | Detroit, MI | Entry-level job | 2026-11-10 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ae35551eab1f967309731c2) |
-| **MITRE** | Wireless Communications Modeling & Simulation Intern | McLean, VA | Internship | 2026-11-10 ~9:48 AM | [Apply](https://jobright.ai/jobs/info/6ae24dc1829a3bada160365d) |
-| ↳ | SATCOM Intern - Airborne SATCOM & Connectivity | Fairborn, OH | Internship | 2026-11-10 ~9:48 AM | [Apply](https://jobright.ai/jobs/info/6ae24dcb1f9d9308370b077a) |
-| **SpaceX** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | Entry-level job | 2026-11-08 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a4885bec2d11a6a46674a0b) |
-| **The Aerospace Corporation** | 2026 Communications System and DSP Engineer | El Segundo, CA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6acfbf06fe7a9bd5a6b99a25) |
-| ↳ | 2026 Communications and Signal Processing Engineer | Chantilly, VA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6ae534b5d7424a2a828ec537) |
-| ↳ | 2027 Entry Level DSP & SDR Engineer | Chantilly, VA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6ae534a2c3139b475b5b98c9) |
-| **HDR** | Information Communication Technology (ICT)/Security Intern | Omaha, NE | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aeca500a9ea762a04090963) |
-| **Jacobs** | Entry Level Communication Systems Engineer | Oakland, CA | Entry-level job | 2026-11-05 | [Apply](https://jobright.ai/jobs/info/6aed4c15a3da3840d4abaabe) |
-| **Lenovo** | Communication and Media Intern (Quality Engineering Team) - Spring 2027 | Morrisville, NC | Internship | 2026-11-04 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6ac40e438ff3fb9b3bc83d41) |
-| **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | Internship | 2026-11-04 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6aea89b2913589212b1f7d24) |
-| **SpaceX** | Wireless Systems Engineer (Starlink Mobile) | Sunnyvale, CA | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a51e65678e364789ca5e8cb) |
-| **Qualcomm** | Modem System Test Engineer – 6G/5G Air Interface | San Diego, CA | Entry-level job | 2026-11-04 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aea39ed913589212b1f4c8a) |
-| **Bose** | DSP/ML Research Engineer Intern | Framingham, MA | Research | 2026-11-04 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371) |
-| **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Electric Grid Communications Security, Energy Systems (Gr 47) Job Details / MIT Lincoln Laboratory | Lexington, MA | Research | 2026-11-03 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6ae9dc0632411b3e5a2e273f) |
-| **Tucson Electric Power** | Student Intern, Communications Engineering | Tucson, AZ | Internship | 2026-11-03 ~6:15 AM | [Apply](https://jobright.ai/jobs/info/6acd0b73d113c967e3c7bcfe) |
-| **HDR** | Information Communication Technology (ICT)/Security Intern | Kansas City, MO | Internship | 2026-11-02 ~7:01 AM | [Apply](https://jobright.ai/jobs/info/6ae8621e6c51033758f3ff45) |
-| **Motorola Solutions** | R&D Intern - Wireless Systems Engineer - 2026 | Los Angeles, CA | Internship | 2026-11-01 ~3:10 PM | [Apply](https://jobright.ai/jobs/info/69cad8b6a8c1822476e20b0b) |
-| **Motorola Mobility (a Lenovo Company)** | Communication and Media Intern (Quality Engineering Team) - Spring 2027 | Morrisville, NC | Internship | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6ae6de5fc3139b475b5bd939) |
-| **GE Vernova** | GE Vernova Gas Power Communications Intern | Greenville, SC | Internship | 2026-10-29 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6abfb27e8ff3fb9b3bc7875c) |
-| **Hawaiian Electric** | Summer Intern - Telecommunications Engineering - Oahu Job Details / hawaiianel | Honolulu, HI | Internship | 2026-10-29 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6ae37b7ceab1f967309746db) |
-| **Select Medical** | 2027 Summer Internship - Network / Unified Communications (UC) Intern | Mechanicsburg, PA | Internship | 2026-10-29 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6ae3614aeab1f967309737f0) |
-| **Northwood** | DSP Engineer | Torrance, CA | Entry-level job | 2026-10-29 ~9:38 AM | [Apply](https://jobright.ai/jobs/info/6a71143602d93145bf88e263) |
-| **MIT Lincoln Laboratory** | Summer Research Program Intern 2027, Electric Grid Communications Security, Energy Systems (Gr 47) | Lexington, MA | Research | 2026-10-28 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6ae263fcde23f466ec8c6139) |
-| **BAE Systems** | Communication Systems Electrical Engineer | Saint Inigoes, MD | Entry-level job | 2026-10-28 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6ac667b30e027c0f3b3b2324) |
-| **KLA** | AI Engineer (Computer Vision/Signal Processing) | Milpitas, CA | Entry-level job | 2026-10-28 ~9:37 AM | [Apply](https://jobright.ai/jobs/info/6a8cfaf31d96e6541c8c3aac) |
-| **The Aerospace Corporation** | 2027 Space Communications and Network Systems Undergrad Intern | El Segundo, CA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae2a7dfde23f466ec8c8007) |
-| **NSTAR, now Eversource Energy- Follow our new company page, Eversource Energy** | Associate Engineer, Telecommunications Engineering (Hybrid Schedule) | Manchester, NH | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae192b705a39c3e2c7135aa) |
-| **Eversource Energy** | Associate Engineer, Telecommunications Engineering (Hybrid Schedule) | Manchester, NH | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae0eb85829a3bada15f88cf) |
-| **Apple** | Cellular Protocol Development Engineer | San Diego | Entry-level job | 2026-10-26 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6adfd58f9e3e874dbfbb0b29) |
-| **Dominion Energy** | Intern - Data Communications Engineering | Glen Allen, VA | Internship | 2026-10-26 ~3:16 PM | [Apply](https://jobright.ai/jobs/info/6ad68088e4b94611ab83f79a) |
-| **Qualcomm** | Modem Firmware Engineer | San Diego, CA | Entry-level job | 2026-10-23 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6abd912e4ac55253f5d5e404) |
-| **Stantec** | Information Communications Technology (ICT ) Intern - Buildings (Summer 2027) | Lynnwood, WA | Internship | 2026-10-22 ~2:39 PM | [Apply](https://jobright.ai/jobs/info/6ada3b514c3adc437cecaadc) |
-| **The Aerospace Corporation** | 2027 Digital Communication Grad Intern | El Segundo, CA | Internship | 2026-10-21 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad948de67bec1d0d9c853a3) |
-| **AECOM** | Digital Infrastructure / Telecommunications Engineering Intern | Philadelphia, PA | Internship | 2026-10-21 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6ad92b76950ef68d5184ed46) |
-| **The Aerospace Corporation** | 2027 Digital Communication Undergraduate Intern | El Segundo, CA | Internship | 2026-10-21 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6ad8d4e1b0725dc268dd64bf) |
-| **Booz Allen Hamilton** | Wireless Infrastructure Engineer, Junior | McLean, VA | Entry-level job | 2026-10-21 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6a838b60b5a0ac0e84a26a42) |
-| **Cayuse Holdings** | Voice Data Communications Engineer, SME | Illinois | Entry-level job | 2026-10-20 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6ab3106e78c69ff506c423e2) |
-| **Merck** | 2027 Future Talent Program - Quantitative Biosciences, Cellular Pharmacology & Lead Discovery - Intern | South San Francisco, CA | Internship | 2026-10-20 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6a9f5b03f6ea00235829802e) |
-| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Denver) | Denver, CO | Entry-level job | 2026-10-19 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6ad69e66950ef68d5183bc03) |
-| **HP** | Audio and DSP Development Engineering Intern | Scotts Valley, CA | Internship | 2026-10-19 ~8:20 PM | [Apply](https://jobright.ai/jobs/info/6ad661f2950ef68d51839433) |
-| **MIT Lincoln Laboratory** | Strategic & Long-Range Communications Intern (Summer 2027) - Group 61 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-18 ~7:19 AM | [Apply](https://jobright.ai/jobs/info/6ad48b19ebd52f378af8de87) |
-| ↳ | Laser Communications Intern (Summer 2027) - Group 66 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-16 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6ad1e820097baf4fb049e5c8) |
-| ↳ | Optical & Quantum Communications Intern (Summer 2027) - Group 67 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-16 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6ad1e812ac037ffd0b6200b9) |
-| **Apple** | Wireless RTL Design Engineer | Irvine, CA | Entry-level job | 2026-10-14 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6acfe668fe7a9bd5a6b9a916) |
-| **InterDigital, Inc.** | Intern, WIFI - Wireless Researcher | Melville, NY | Research | 2026-10-14 ~12:44 PM | [Apply](https://jobright.ai/jobs/info/6a50db5501740136c2141f8f) |
-| **Burns & McDonnell** | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Southern California) | San Diego, CA | Entry-level job | 2026-10-14 ~12:37 PM | [Apply](https://jobright.ai/jobs/info/6ace936d70e50ec1b37f0b9b) |
-| ↳ | Assistant Telecommunications Engineer, Electrical and/or Computer Engineer - Transmission & Distribution (Southern California) | Brea, CA | Entry-level job | 2026-10-14 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6acf81edfe7a9bd5a6b9859d) |
-| **MITRE** | Communications Network Engineering Intern | McLean, VA | Internship | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6ad014e9c0dd9da253cf62c4) |
-| **Florida International University** | Junior Voice Communications Engineer | Miami, FL | Entry-level job | 2026-10-13 ~5:47 AM | [Apply](https://jobright.ai/jobs/info/6acde093ab6cf97cf137b63d) |
-| **STV** | Communications Engineering Specialist | Douglassville, Pennsylvania, US | Entry-level job | 2026-10-11 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/69fb61f187a4820e6da87b58) |
-| **Comtech Telecommunications Corp.** | DSP/Systems Engineering Co-Op | Chandler, AZ | Internship | 2026-10-11 ~7:49 AM | [Apply](https://jobright.ai/jobs/info/6aba8972ee0b348be729a024) |
-| **Association of American Railroads** | 2027 Internship Opportunity: Communication & Train Control (C&TC) Support Intern | Pueblo, CO | Internship | 2026-10-09 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6aa3e7a2422289703bd63fb6) |
-| **Northrop Grumman** | Calling all Electro Optical Signal Image Processing Engineers (2-3-4-5) | Chandler, AZ | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac7d93d0e573df8adc74af0) |
-| **Viasat** | Digital Signal Processing (DSP) Engineer, Early Career | Tempe, AZ | Entry-level job | 2026-10-06 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6ac539c9d9621c5b283a3f0c) |
-| **Boeing** | Entry Level Systems Engineer-Digital Signal Processing | El Segundo, CA | Entry-level job | 2026-10-06 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6abf15118ff3fb9b3bc77506) |
-| **Hawaiian Electric** | Summer Intern - Telecommunications Engineering - Oahu | Honolulu, HI | Internship | 2026-10-05 ~11:21 PM | [Apply](https://jobright.ai/jobs/info/6ac411104ac55253f5d70bf3) |
-| **California Correctional Health Care Services** | ASSOCIATE TELECOMMUNICATIONS ENGINEER | Sacramento County | Entry-level job | 2026-10-05 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6ac42814372c01f6cd7344b8) |

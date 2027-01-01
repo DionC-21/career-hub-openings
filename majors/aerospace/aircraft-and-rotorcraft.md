@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-111 postings from the last 90 days, newest first. Updated 2026-12-31.
+47 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -53,67 +53,3 @@
 | ↳ | Aviation Engineering Intern | Columbia, SC | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ab53a929d4843569fe48855) |
 | ↳ | Aviation Engineering Intern | Raleigh, NC | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ab53a93d85922de20cdfe30) |
 | ↳ | Aviation Engineering Intern | Cody, WY | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a95b5c8cabc9f6703e195c0) |
-| **Booz Allen Hamilton** | Aircraft Survivability Equipment Software Engineer | Jacksonville, FL | Entry-level job | 2026-11-30 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6b0e017639539c788e6de3b0) |
-| **nTop** | Aircraft Design Fellow (Summer 2027 Internship) | New York, NY | Research | 2026-11-30 ~9:00 PM | [Apply](https://jobright.ai/jobs/info/6aff8f9f72b9be36852931ad) |
-| **Envoy Air** | College Intern - Aircraft Maintenance | Irving, TX | Internship | 2026-11-30 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6ae84479061d6d7ff3d79b5e) |
-| **SBA Communications** | UAS Automation & AI Specialist - Drone Program | Boca Raton, FL | Entry-level job | 2026-11-30 | [Apply](https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771) |
-| **GE Aerospace** | GE Aviation Associate Embedded Systems Engineer (Bohemia, NY) | Bohemia, NY | Entry-level job | 2026-11-29 | [Apply](https://jobright.ai/jobs/info/6b0dad02f91499900ee58557) |
-| **Kenworth Truck Co.** | Liaison Engineer Intern | Chillicothe, OH | Internship | 2026-11-28 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6aee3c2dbd2f33eea72d9e79) |
-| ↳ | Liaison Engineer Intern Job Details / PACCAR | Chillicothe, OH | Internship | 2026-11-28 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6aff276797dcc4fc8dca9280) |
-| **Amentum** | Roboticist / UAS Design Engineer | Ijamsville, MD | Entry-level job | 2026-11-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6aee0f37c7498922fe0c772b) |
-| **Ardurra** | Aviation Engineering Intern | Coeur d'Alene, ID | Internship | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6a95b6e8f28891320e85d707) |
-| **Sequoia** | Missile Industrial Base Intern | Alexandria, VA | Internship | 2026-11-25 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b0722dcb624dcc57de77b16) |
-| **Garver** | Aviation Electrical Engineering Intern | Birmingham, AL | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6aabff253dbb1f8967ce82fd) |
-| **CACI International Inc** | Munitions Engineer | Picatinny Arsenal, NJ | Entry-level job | 2026-11-19 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6aee042ac7498922fe0c6b3c) |
-| **Northrop Grumman** | 2027 Associate Liaison/MRB Engineer/ Liaison/MRB Engineer | Clearfield, UT | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6afdc4b30324c008a17e0d2a) |
-| **Garmin** | Aviation Programs Engineer Intern | Olathe, KS | Internship | 2026-11-18 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6ad67bdde4b94611ab83f31a) |
-| **Northrop Grumman** | Aircraft - Technical Editor and Writer Level 2 or 3 | Palmdale, CA | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afcd8d694232f5ac42d2aa7) |
-| **Torch Technologies** | Systems Engineer/Analyst - Air & Missile Defense | Huntsville, AL | Entry-level job | 2026-11-17 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Systems-Engineer-Analyst--Air---Missile-Defense-_R2208-1) |
-| **Textron Aviation** | 2027 Intern - Mechanical Engineer (Uncrewed Land & Air) - Hunt Valley, MD | Hunt Valley, MD | Internship | 2026-11-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6afb5f287f9ead6668ea1984) |
-| **Envoy Air** | College Intern - Aircraft Maintenance Excellence & Program Development | Irving, TX | Internship | 2026-11-16 ~7:06 AM | [Apply](https://jobright.ai/jobs/info/6ae8446dfb2cd420ace65677) |
-| **Shield AI** | 2027 Summer Intern - Aviation Safety & Airworthiness - 6456 | Dallas, TX | Internship | 2026-11-14 ~7:20 PM | [Apply](https://jobright.ai/jobs/info/6af8e8529501ee962015dbcd) |
-| **Actus Consulting Group** | Aircraft Parts Associate Coordinator -/Repair (Hybrid)- Torrance, California | Torrance, CA | Entry-level job | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af98f139501ee962015ec6c) |
-| **Lockheed Martin** | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
-| ↳ | sUAS/Drone Software Engineer - Intern | San Luis Obispo, CA | Internship | 2026-11-13 ~5:10 PM | [Apply](https://jobright.ai/jobs/info/6ae4b861c3139b475b5b5205) |
-| ↳ | sUAS/Drone Software Engineer Asc - Early Career | San Luis Obispo, CA | Entry-level job | 2026-11-13 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ae4b853c3139b475b5b51f8) |
-| **Shrewsberry & Associates** | Intern - Aviation Engineering | Denver, CO | Internship | 2026-11-10 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6af3854710c7aed77861b5d2) |
-| **Skywest Airlines of USA** | Aircraft Heavy Maintenance Parts Coordinator - JAX | Jacksonville, FL | Entry-level job | 2026-11-10 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6af39f73f6053e296fc7ebf5) |
-| **Center for Strategic and International Studies (CSIS)** | Spring Intern, Missile Defense Project | Washington, D.C. | Internship | 2026-11-10 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ae0eea467c31ab34899ea79) |
-| **Sierra Nevada Corporation** | Liaison Engineer Intern - Summer 2027 | Vandalia, OH | Internship | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af29de0d622b1b75451a895) |
-| **Ardurra** | Aviation Engineering Intern | Draper, UT | Internship | 2026-11-07 ~7:29 AM | [Apply](https://jobright.ai/jobs/info/6a95b6eacabc9f6703e1960d) |
-| ↳ | Aviation Engineering Intern | Wilmington, NC | Internship | 2026-11-07 ~7:29 AM | [Apply](https://jobright.ai/jobs/info/6ab550d7c6fe0dec811a05cc) |
-| **PACCAR** | Liaison Engineer Intern | Chillicothe, OH | Internship | 2026-11-06 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aee1f35c7498922fe0c844a) |
-| **Military Spouse Jobs** | Missile Test Engineer - Entry Level - Rockville, MD | Rockville, MD | Entry-level job | 2026-11-05 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6aec9417465e3d237137fab1) |
-| **Eaton** | Missile Test Engineer - Entry Level - Rockville, MD | Rockville, MD | Entry-level job | 2026-11-05 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6aec908a3967d67f6359d8b0) |
-| **BAE Systems, Inc.** | Missile Test Engineer - Entry Level | Rockville, MD | Entry-level job | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aecad5ea2661405dc2c5151) |
-| **Amazon** | Hardware Dev Engineer I, Prime Air, Drone Engineering | Seattle, WA | Entry-level job | 2026-10-31 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6ae54e09d7424a2a828ecc33) |
-| **Zipline** | Aircraft Software Integration Intern (Spring 2027) | South San Francisco, CA | Internship | 2026-10-30 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6a9b13a79c24314c35f97a96) |
-| **TSC** | Junior Software Engineer (UAS) | Arlington, VA | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae3f807d45dc30fb7d2e068) |
-| **Textron** | 2027 Summer Intern - Liaison Engineering - Amarillo, TX | Amarillo, TX | Internship | 2026-10-28 ~3:48 PM | [Apply](https://jobright.ai/jobs/info/6ae22d1ceb7e8f715a60b35a) |
-| **Panasonic Energy Corporation of North America** | Electrical Aircraft Integration Engineer I | Bothell, WA | Entry-level job | 2026-10-27 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ae0f2be05a39c3e2c70e6b7) |
-| **Panasonic Appliances Refrigeration Systems de México S. A. de C. V.** | Electrical Aircraft Integration Engineer I | Bothell, WA | Entry-level job | 2026-10-27 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ae0ebf8829a3bada15f8942) |
-| **MIT Lincoln Laboratory** | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) Job Details / MIT Lincoln Laboratory | Lexington, MA | Research | 2026-10-24 ~11:28 AM | [Apply](https://jobright.ai/jobs/info/6adcac9646a8cabdc1ff7fa9) |
-| **Air Methods** | Aircraft Records Auditor | Greenwood Village, CO | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada71544c3adc437cecce36) |
-| **Vylor** | UAS Field Sensing Intern | Connell, WA | Internship | 2026-10-21 ~10:23 AM | [Apply](https://jobright.ai/jobs/info/6abc23d67119e56191ceba8d) |
-| **BETA TECHNOLOGIES** | Aircraft Design & Engineering Internships - Summer 2027 | South Burlington, VT | Internship | 2026-10-19 ~4:43 AM | [Apply](https://jobright.ai/jobs/info/6ad5c268361c015bf0cfa691) |
-| **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Full Time) | Fremont, CA | Internship | 2026-10-18 ~4:16 PM | [Apply](https://jobright.ai/jobs/info/6ad50ee783ada13a9da0d746) |
-| **Collins Aerospace** | Software Engineer I - Aircraft Interiors (ONSITE) | Winston-Salem, NC | Entry-level job | 2026-10-18 | [Apply](https://jobright.ai/jobs/info/6ad708be52aa6152bb699ca3) |
-| **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech (Unpaid, Onsite, Full Time) | Fremont, CA | Internship | 2026-10-17 | [Apply](https://jobright.ai/jobs/info/6ad46cb725289a0b3bf5cf62) |
-| ↳ | Mechanical Engineer Internship - Aircraft Drone Tech (Unpaid, Onsite, Part Time) | Fremont, CA | Internship | 2026-10-16 | [Apply](https://jobright.ai/jobs/info/6ad2e67725289a0b3bf593f5) |
-| **Scientific Applications & Research Associates (SARA), Inc.** | Machine Learning Systems Engineer (UAS) - 1685 | Colorado Springs, CO | Entry-level job | 2026-10-13 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6ace50264f3229123da3b4ba) |
-| **Howmet Aerospace** | MRB Coordinator | Rancho Cucamonga, CA | Entry-level job | 2026-10-11 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6acc0eacd113c967e3c79885) |
-| **HII** | ENGINEERING PLANNING ANALYST 1, AIRCRAFT CARRIER ENGINEERING | Newport News, VA | Entry-level job | 2026-10-11 ~6:39 AM | [Apply](https://jobright.ai/jobs/info/6acb5161d113c967e3c78988) |
-| **Newport News Shipbuilding, A Division of HII** | ENGINEERING PLANNING ANALYST 1, AIRCRAFT CARRIER ENGINEERING | Newport News, VA | Entry-level job | 2026-10-11 ~4:38 AM | [Apply](https://jobright.ai/jobs/info/6acb343ad113c967e3c788af) |
-| **Republic Airways** | Aviation Engineering Intern - Summer 2027 | Carmel, Indiana | Internship | 2026-10-09 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6aabff3d3e3ce93970c7b0f8) |
-| ↳ | Aviation Engineering Intern - Spring 2027 | Carmel, IN | Internship | 2026-10-09 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6aabfef13d96632d741a88d8) |
-| **DMR Technologies** | Drone Systems Engineering Intern | Lafayette, LA | Internship | 2026-10-09 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6ac2750b064da25272e0c479) |
-| **DoorDash** | Operations Specialist - Commercial Drone Operations | Concord, CA | Entry-level job | 2026-10-09 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6ac8bc86c3a8af9c54a0790f) |
-| **Northrop Grumman** | 2027 Intern - Airworthiness Engineer | San Diego, CA | Internship | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac7d92651a1b3e4219eef41) |
-| **Leonardo DRS** | 2027 Summer - Electrical Sensors & Aviation Engineering Intern - Dallas TX Job Details / Leonardo DRS, Inc. | Dallas, TX | Internship | 2026-10-07 ~3:24 PM | [Apply](https://jobright.ai/jobs/info/6ac67d54064da25272e1aa90) |
-| **Pilatus Aircraft USA Ltd** | Aircraft Parts Administrator | Broomfield, CO | Entry-level job | 2026-10-06 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ac5503ed9621c5b283a49fe) |
-| **Gulfstream Aerospace** | Summer 2027 - MRB/Liaison Design Collegiate Intern | Savannah, GA | Internship | 2026-10-06 ~4:04 PM | [Apply](https://jobright.ai/jobs/info/6abfe367064da25272e06754) |
-| **Spirit Defense, A Boeing Company** | Spirit Defense - Summer 2027 Internship Program (Paid) - Liaison Engineering | Wichita, KS | Internship | 2026-10-06 ~12:21 PM | [Apply](https://jobright.ai/jobs/info/6ac507058ff3fb9b3bc871c2) |
-| **Boeing** | Boeing - Wichita Summer 2027 Internship Program (Paid) - Liaison Engineering | Wichita, KS | Internship | 2026-10-06 ~12:21 PM | [Apply](https://jobright.ai/jobs/info/6aa1332f97d0340e3dbaec7b) |
-| **Garmin** | Intern - Aviation Programs Engineering | Olathe, KS | Internship | 2026-10-05 ~11:21 PM | [Apply](https://jobright.ai/jobs/info/6ac3f8604ac55253f5d7016a) |
-| ↳ | Aircraft Performance Engineering Intern | Scottsdale, AZ | Internship | 2026-10-02 ~10:06 AM | [Apply](https://jobright.ai/jobs/info/6aa5c9f22ed333b4ea5c7d34) |
-| **Garver** | Aviation Electrical Engineering Intern | Fayetteville, AR | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac06c70372c01f6cd72c00f) |

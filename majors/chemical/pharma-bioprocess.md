@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-96 postings from the last 90 days, newest first. Updated 2026-12-31.
+39 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vertex Pharmaceuticals** | Summer Intern 2027, Formulation Development | Boston, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37507258d1f68124155038) |
+| **Vertex** | Summer Intern 2027, Formulation Development | Boston, MA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373df44d43cd23618d0628) |
 | **Regeneron** | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-12-29 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6abfca27d9621c5b283946ba) |
 | ↳ | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-12-27 ~11:17 AM | [Apply](https://jobright.ai/jobs/info/6abfc3cf8ff3fb9b3bc78b07) |
 | **Panther Life Sciences** | Formulation Engineer | Pittsburgh, PA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b309982253dbcd7bb024221) |
@@ -43,62 +45,3 @@
 | ↳ | Process Development Associate - Purification Development (PMPD) | Tarrytown, New York | Entry-level job | 2026-12-03 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b0da6462899ca3847388c05) |
 | **Viltis** | Associate Scientist I – Upstream Process Development & Microbial Fermentation | San Carlos, CA | Entry-level job | 2026-12-01 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b0f11adee8438c63c018290) |
 | **Cargill** | Fermentation Scientist | Plymouth, MN | Entry-level job | 2026-12-01 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b0de5a1621caf01dbd9fade) |
-| **Elektrofi** | Research Associate, Formulation Development | Boston, MA | Research | 2026-11-26 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6ace7c4dba99f15ef41250b0) |
-| **BioSpace** | 2027 Summer Co-op Purification Process Development, Framingham, MA | Framingham, MA | Internship | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6b0938cca58d22a4055282fc) |
-| **Denali Therapeutics** | Intern, Early-Stage Purification Development | South San Francisco, CA | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b0713df08b131a5c6577817) |
-| **WuXi Biologics** | Downstream Process Development Co-op | Cranbury, NJ | Internship | 2026-11-25 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b06f383ee0b2dc8c36a0027) |
-| **Sanofi** | 2027 Summer Co-op Purification Process Development, Framingham, MA | Framingham, MA | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b058e3d0a025d0ca4ff39c6) |
-| ↳ | 2027 Summer Co op Drug Substance Process Development Waltham MA | Waltham, MA | Internship | 2026-11-25 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b008e7a0f536e0ba727502d) |
-| **Agilent Technologies** | Research Associate, Process Development, Biologics | Charlottetown, PE, Canada | Research | 2026-11-24 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b04e0d37bec27df08f95161) |
-| **True Northon** | Upstream Development Intern | Boston, MA | Internship | 2026-11-24 ~4:30 PM | [Apply](https://jobright.ai/jobs/info/6b05e81b45a65b5da366c8e0) |
-| **TechVyne** | Upstream Process Development Intern | Boston, MA | Internship | 2026-11-24 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6b05b548707ad7f350539bab) |
-| **Vortexion Labs** | Biologics MSAT Intern | Boston, MA | Internship | 2026-11-24 ~12:11 PM | [Apply](https://jobright.ai/jobs/info/6b05a6772cb8a4d8561c5716) |
-| **BioSpace** | MSAT Engineer | East Greenbush, NY | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b052ca313646880439e72b1) |
-| ↳ | Process Development Engineer - Early Stage Purification Development | Tarrytown, NY | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b052c982d88b678f117b6f5) |
-| **ADM** | Scientist (I) Small Scale Fermentation - Proteins, Decatur, IL | Decatur, IL | Entry-level job | 2026-11-21 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b0203bfa950ebd73b60bcc4) |
-| **Solvyr** | Upstream Process Development Intern | Boston, MA | Internship | 2026-11-20 ~7:07 PM | [Apply](https://jobright.ai/jobs/info/6b00c339dfa58e4c244de488) |
-| **Merck** | Biologics Process Research & Development, Associate Scientist | Rahway, NJ | Research | 2026-11-20 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a8ddd3347679c68bf5e5325) |
-| **Xtalks** | Research Associate, Purification Process Development... | Waltham, MA | Research | 2026-11-19 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6afec44897dcc4fc8dca6e56) |
-| **Thermo Fisher Scientific** | MSAT Scientist I | Greenville, NC | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6ae539f4d45dc30fb7d35ffe) |
-| **ADM** | Scientist I, Benchtop and Pilot-Scale Fermentation - Decatur, IL | Decatur, IL | Entry-level job | 2026-11-17 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6afceb01e8a9612f4e0dcefd) |
-| **Novareth** | Upstream Process Development Intern | Boston, MA | Internship | 2026-11-16 ~6:03 AM | [Apply](https://jobright.ai/jobs/info/6afacccc1460f8021289d153) |
-| **Eurofins** | Upstream Process Development Scientist | Boston, MA | Entry-level job | 2026-11-11 ~2:37 PM | [Apply](https://jobright.ai/jobs/info/6af4ad63cd7be4db20d8785e) |
-| **Thermo Fisher Scientific** | Associate Scientist, Purification Process | Wilmington, DE | Entry-level job | 2026-11-11 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6af3f30ce229a09f4237981d) |
-| **Novonesis** | Fermentation Control Intern | Morrisville, North Carolina | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af53cc5a3cce217be6c896c) |
-| **Sartorius** | Microbial Engineering/Alternative Host Bioprocessing Intern - Onsite, Marlborough, MA | Marlborough, Massachusetts | Internship | 2026-11-10 ~9:16 PM | [Apply](https://jobright.ai/jobs/info/6af36db2769e9374033c649d) |
-| **TechMore** | Upstream Process Development Intern | Boston, MA | Internship | 2026-11-10 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6af36878f6053e296fc7c184) |
-| **BioSpace** | Research Associate, Purification Process Development (Contractor) | Waltham, MA | Research | 2026-11-06 | [Apply](https://jobright.ai/jobs/info/6aeeba298022f8ddd319b6c2) |
-| **Avid Bioservices** | Research Associate, Downstream Process Development | Tustin, CA | Research | 2026-11-04 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6acec87570e50ec1b37f1cbb) |
-| **VARITE INC** | Research Associate - I - Formulation Development (Drug products) | Foster City, CA | Research | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6adf9ee70a4cc7090f9813e2) |
-| **Flagship Pioneering** | Research Associate I/II, Bioprocess Development | Cambridge, MA | Research | 2026-10-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa48b778275e3a211760bdf) |
-| **BioSpace** | 2027 Summer Intern Process Sciences Downstream Purification Support (IOPS) | Rensselaer, NY | Internship | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae42e83fb2cd420ace56831) |
-| **Xtalks** | Intern, Cell Culture Process Development | Cranbury, NJ | Internship | 2026-10-28 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ae1c2ca05a39c3e2c714041) |
-| **DMC Biotechnologies, Inc.** | Research Associate / Senior Research Associate, Fermentation | Morrisville, NC | Research | 2026-10-27 ~11:37 PM | [Apply](https://jobright.ai/jobs/info/6abc3862d6acfd3dd29fcca5) |
-| **RoboStruct Technologies** | Cell Culture Intern | Framingham, MA | Internship | 2026-10-26 ~12:52 PM | [Apply](https://jobright.ai/jobs/info/6adf6efd9a8c91d5c35853d0) |
-| **PathQuest** | Cell Culture Intern | Framingham, MA | Internship | 2026-10-26 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6adf3328065c4e77efaf5feb) |
-| **Panther Life Sciences** | Formulation Development Co-Op (Spring/Summer 2027) | Pittsburgh, PA | Internship | 2026-10-24 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6adcf08146a8cabdc1ff8af1) |
-| **Regeneron** | 2027 Co-op Upstream Bioprocessing & Cell Culture Development | Tarrytown, NY | Internship | 2026-10-24 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6adcbbb60a4cc7090f97818b) |
-| ↳ | 2027 Co-op Downstream Purification, Analytics, & Bioconjugate Process Development | Tarrytown, NY | Internship | 2026-10-24 ~10:37 AM | [Apply](https://jobright.ai/jobs/info/6adca43a0a4cc7090f977c7c) |
-| **MannKind Corporation** | Formulation Development Co-op (Spring 2027) | Bedford, MA | Internship | 2026-10-24 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6aa40bd0f3aa936e2cdaf73e) |
-| **BioSpace** | 2027 Co-op Downstream Purification, Analytics, & Bioconjugate Process Development | Tarrytown, NY | Internship | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6adc36e79e3e874dbfba37d1) |
-| ↳ | 2027 Co-op Upstream Bioprocessing & Cell Culture Development (IOPS) | Rensselaer, NY | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9945f54bbabbab07100f6) |
-| ↳ | Internship- Fermentation | Clayton, NC | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9943239284cd524287a97) |
-| ↳ | 2027 Spring Co op CMC Synthetics Platform Process and Pharmaceutical Engineering Scientist | Cambridge, MA | Entry-level job | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9aa4454bbabbab071060a) |
-| ↳ | 2027 Co-op Upstream Bioprocessing & Cell Culture Development | Tarrytown, NY | Internship | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9946c67bec1d0d9c86c68) |
-| **Lundbeck** | Development Associate I - Downstream Process Development | Bothell, WA | Entry-level job | 2026-10-20 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ad79a583dc655658d8edf0b) |
-| **Merck** | 2027 Future Talent Program – Biologics Process Research & Development Intern | Rahway, NJ | Research | 2026-10-20 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6abaaf5ead8589219ef7eac3) |
-| **BioSpace** | 2027 Spring Co-Op Downstream Process Development and Technologies, Framingham, MA | Framingham, MA | Internship | 2026-10-18 ~4:59 AM | [Apply](https://jobright.ai/jobs/info/6ad478ccebd52f378af8dd13) |
-| **Hydranautics - A Nitto Group Company** | MSAT Engineer I Job Details / Nitto Denko Corp. | Milford, MA | Entry-level job | 2026-10-17 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6a9af6582cdc5958f53e9bc8) |
-| **Thermo Fisher Scientific** | Associate Scientist: Pharmaceutical Powder & Process Engineering | South San Francisco, CA | Entry-level job | 2026-10-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6ab40dc97bd0813713315741) |
-| **Novo Nordisk** | Internship- Fermentation | Clayton, NC | Internship | 2026-10-16 ~4:58 AM | [Apply](https://jobright.ai/jobs/info/6ad096e5614121de7d947662) |
-| **Sanofi** | 2027 Spring Co-Op Downstream Process Development and Technologies, Framingham, MA | Framingham, MA | Internship | 2026-10-15 ~3:49 PM | [Apply](https://jobright.ai/jobs/info/6acff99178d51ae69ce092bb) |
-| **BioSpace** | Associate MSAT Engineer | East Greenbush, NY | Entry-level job | 2026-10-15 | [Apply](https://jobright.ai/jobs/info/6ad1abdef84e5d9c7fd2b698) |
-| **Regeneron** | Associate MSAT Engineer | Tech Valley | Entry-level job | 2026-10-13 | [Apply](https://jobright.ai/jobs/info/6acd7987d113c967e3c7df62) |
-| **BioSpace** | 2027 Spring Co-op Cell Culture Process Development, Framingham, MA | Framingham, MA | Internship | 2026-10-12 | [Apply](https://jobright.ai/jobs/info/6acdba7b7c7bc52e04f55a57) |
-| **Sanofi** | 2027 Spring Co-op Cell Culture Process Development, Framingham, MA | Framingham, Massachusetts | Internship | 2026-10-09 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6ac81bc2fcdafb60c6a47a40) |
-| **Thermo Fisher Scientific** | Scientist I Upstream and Downstream Process Development | Plainville, MA | Entry-level job | 2026-10-09 ~7:40 AM | [Apply](https://jobright.ai/jobs/info/6ab0ff30a01841b5b76889e4) |
-| **BioSpace** | 2027 Co-op Downstream Purification & Process Characterization (IOPS) | Rensselaer, NY | Internship | 2026-10-08 | [Apply](https://jobright.ai/jobs/info/6ac88987c3a8af9c54a0711d) |
-| **Gilead Sciences** | Intern - PDM - Pre-Pivotal Biologics Formulation and Process Development | Foster City, CA | Internship | 2026-10-07 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6a9fe1d236c44a0fd09b8baf) |
-| **DMC Biotechnologies, Inc.** | Engineer I, Downstream Processing | Boulder, CO | Entry-level job | 2026-10-05 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6abc384eb23c6fb2b81a5e20) |
-| **Agilent Technologies** | Material Science & Technology (MSAT) Associate | Newport, DE | Entry-level job | 2026-10-05 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6ac405768ff3fb9b3bc8380b) |
-| **Travere Therapeutics** | Manufacturing Science and Technology (MSAT) Intern (Summer 2027) | San Diego Metropolitan Area | Internship | 2026-10-05 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6ac3f206372c01f6cd7330aa) |

@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/chemical/README.md) · [Certificates and courses](../learning/chemical/README.md)
 
-19 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2026-12-31.
+19 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
 
 ## Society, career and company conferences
 

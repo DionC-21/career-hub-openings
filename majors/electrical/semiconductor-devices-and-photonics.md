@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-285 postings from the last 90 days, newest first. Updated 2026-12-31.
+115 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | ↳ | Semiconductor Field Service Engineer | Rio Rancho, NM | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6ab5be60b3db59402d0fed4f) |
 | **Oratomic** | Optical Engineer | Pasadena, CA | Entry-level job | 2026-12-29 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6a4ccf1c99523700cbff39e8) |
 | **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-12-29 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) |
+| **Hexagon Manufacturing Intelligence - Americas** | R&D Optical Engineer | Skaneateles Falls, NY | Entry-level job | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b16f371bacfefb9f725a83a) |
 | **BAE Systems** | Optical Engineering Intern, Summer 2027 | Boulder, CO | Internship | 2026-12-28 ~9:57 PM | [Apply](https://jobright.ai/jobs/info/6b0e091e2899ca384738c947) |
 | **nLIGHT, Inc.** | Optical Engineer- Defense | Camas, WA | Entry-level job | 2026-12-28 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff7376b47661ae4a62ca11) |
 | **Futurewei Technologies, Inc.** | Optics and Photonics Research Intern | Basking Ridge, NJ | Research | 2026-12-28 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6b32aeac241a73c892d4ca1a) |
@@ -120,174 +121,3 @@
 | **KLA** | Semiconductor Field Service Engineer | Boise, ID | Entry-level job | 2026-12-01 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6ab419d5d2f5fbd604be191a) |
 | **OpenLight** | Photonic Hardware Test Internship | Goleta, CA | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ad0204078d51ae69ce09cee) |
 | **Arrow Electronics** | Device Engineer (Einfochips Inc.) | Cedar Rapids, IA | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0ddf0b621caf01dbd9f535) |
-| **Anduril** | Optical Engineer New Grad | Waltham, MA | Entry-level job | 2026-11-30 5:47 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007) |
-| **Seagate Technology** | Optics & Photonics Engineering Intern - Summer 2027 | Shakopee, MN | Internship | 2026-11-30 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6b05f9923e56157448ed2627) |
-| **MITRE** | Optics and Photonics Student Researcher | Bedford, MA | Research | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6affa42872b9be368529399e) |
-| **KLA** | Optical Engineering Intern | Ann Arbor, MI | Internship | 2026-11-28 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6ad253eb5290d4375c452464) |
-| **Seagate Technology** | Integrated Photonics Research Intern - Advanced Degrees - Summer 2027 | Shakopee, MN | Research | 2026-11-27 ~2:19 PM | [Apply](https://jobright.ai/jobs/info/6b04a8b62d88b678f11787fc) |
-| **onsemi** | Spring 2027 - Semiconductor AI Specialist Intern | Gresham, OR | Internship | 2026-11-26 ~4:50 PM | [Apply](https://jobright.ai/jobs/info/6acfb2f178d51ae69ce078ba) |
-| **Areté** | Optical Engineering Intern | Tucson, AZ | Internship | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6aebcd3efbe13dfb53df75bc) |
-| **Fiserv** | Android Application Framework Developer - Device Engineering | Sunnyvale, CA | Entry-level job | 2026-11-26 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6afcbc6f2ac165125e4cbfef) |
-| **Absolics Inc.** | Laser / Inspection Process Engineer | Covington, GA | Entry-level job | 2026-11-25 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6a72449ee2b7476e7b2124ef) |
-| **GlobalFoundries** | Quantum & Cryogenic Semiconductor Technology PhD Intern (Summer 2027) | Malta, New York | Internship | 2026-11-25 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afbca7b1c71d952627eebd5) |
-| ↳ | AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027) | Malta, New York | Internship | 2026-11-25 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6afbca7a29e5a8844e65501a) |
-| ↳ | GaN & Compound Semiconductor Device Technology Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-11-25 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afbca7940b855eb290c774d) |
-| ↳ | Heterogeneous Integrated Photonics Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-11-24 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6afbca7b755d7cdf657fd2bb) |
-| ↳ | Device Engineer, ULP CMOS (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-11-24 | [Apply](https://jobright.ai/jobs/info/6b0732d72c2b1d2eebe12f0d) |
-| **Teradyne** | Optical Engineer (Teradyne, North Reading, MA) | North Reading, MA | Entry-level job | 2026-11-23 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6af628ac323c531f31e30857) |
-| **Hydromenta Systems** | Optical Engineering | Irvine, CA | Entry-level job | 2026-11-22 ~12:34 PM | [Apply](https://jobright.ai/jobs/info/6b03106ac35a3d9ff8f48c61) |
-| **Bluecrest Partners** | Optical Engineering | Irvine, CA | Entry-level job | 2026-11-22 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b02fe4ad7d09d301fa86f0b) |
-| **BeamSphere** | Optical engineering intern | Irvine, CA | Internship | 2026-11-21 ~7:57 AM | [Apply](https://jobright.ai/jobs/info/6b017c67505c87ccb3a2d41f) |
-| **GlobalFoundries** | AI-Enabled Device Modeling Intern (Summer 2027) | Malta, New York | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b007ea889d8ca1e84956afa) |
-| **Seagate Technology** | Semiconductor Memory Characterization Engineer Intern | Shakopee, MN | Internship | 2026-11-20 ~10:26 AM | [Apply](https://jobright.ai/jobs/info/6afba58cb2e06df2579765f8) |
-| **Honeywell Aerospace** | Semiconductor Engineer Intern | United States | Internship | 2026-11-20 2:28 AM | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
-| **The Aerospace Corporation** | 2027 Electro Optical Engineer | Chantilly, VA | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afe27d80324c008a17e4cc8) |
-| **Skyworks Solutions, Inc.** | High-Speed Optoelectronics Co-Design PhD Intern - Summer 2027 | Irvine, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff79a4dd029d798066c827) |
-| ↳ | Semiconductor Packaging Summer Intern (May - Aug '27) | Irvine, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff799ab47661ae4a62cfdb) |
-| **MKS Inc.** | 2027 Spring Optical Engineering Intern (R20149) | Rochester, NY | Internship | 2026-11-19 ~4:22 PM | [Apply](https://jobright.ai/jobs/info/6aaa59852339cb004a614e9b) |
-| **RTX** | Semiconductor Manufacturing Engineer I | Goleta, CA | Entry-level job | 2026-11-19 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ae233b7829a3bada1602703) |
-| **GlobalFoundries** | Semiconductor Fab Cleanroom Equipment Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-11-19 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6af4faa5cbd2ee75d155eeb7) |
-| **Corning Incorporated** | Optical Engineering Intern - Summer 2027 | Hickory, NC | Internship | 2026-11-19 ~10:57 AM | [Apply](https://jobright.ai/jobs/info/6aff04a9b88323bd981bac1f) |
-| **L3Harris Technologies** | Associate Optical Engineer Intern | Rochester, NY | Internship | 2026-11-19 10:40 AM | [Apply](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) |
-| **Seagate Technology** | Advanced Data Storage Device Physics Intern | Bloomington, MN | Internship | 2026-11-19 ~8:46 AM | [Apply](https://jobright.ai/jobs/info/6afee19cc1c02a9acd807548) |
-| **Micron Technology** | Intern - DRAM Device Engineer | Boise, ID | Internship | 2026-11-19 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6af72201e3d8d612bf420451) |
-| **Lawrence Livermore National Laboratory** | Laser and Experimental Systems Engineering Undergraduate Intern - Summer 2027 | Livermore, CA | Internship | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6abd1d51d9621c5b2838a04b) |
-| **Hewlett Packard Enterprise** | Product Line Manager Intern - Photonics & Optical Networking | Westford, MA | Internship | 2026-11-19 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) |
-| **GlobalFoundries** | Silicon Photonics Device Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6b00c81f89d8ca1e8495980e) |
-| ↳ | Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate) | Malta, New York | Entry-level job | 2026-11-19 | [Apply](https://jobright.ai/jobs/info/6af4faac2278454e18c3a2f1) |
-| **Analog Devices** | Test Engineer - Product Development | Chandler, AZ | Entry-level job | 2026-11-19 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Test-Engineer---Product-Development_R268502) |
-| **Ayar Labs** | Intern, Laser Control & Validation Engineering | San Jose, CA | Internship | 2026-11-18 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb638382f0ac077443924a) |
-| **Lumentum** | Internship - Semiconductor Fab Process Engineer | Greensboro, NC | Internship | 2026-11-18 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ac52cd0064da25272e153bb) |
-| **GlobalFoundries** | AI/ML Device Modeling Engineer (2027 New College Graduate) | Austin, TX | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff0dfcaea17e3f50eaccfe) |
-| **Smith+Nephew** | Intern Optics and Optical Engineering R&D | Andover, MA | Internship | 2026-11-17 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afc69fd1e98d304ea7f09f8) |
-| **ASML** | Internship - Optical Engineering | San Diego, CA | Internship | 2026-11-17 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afc9f0bd163750294924e87) |
-| **GlobalFoundries** | Silicon Photonics Process Integration Intern (Summer 2027) | Malta, New York | Internship | 2026-11-17 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6afc39f507bef169f5fffee0) |
-| **VertoTech** | Optical Engineering Intern | New York, NY | Internship | 2026-11-17 ~5:38 AM | [Apply](https://jobright.ai/jobs/info/6afc11b229e5a8844e6569a2) |
-| **Nokia** | Optoelectronics Test Development Coop | Allentown, PA | Internship | 2026-11-16 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6afb66d47d1820d918c2a07f) |
-| **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Entry-level job | 2026-11-16 12:28 PM | [Apply](https://www.psiquantum.com/apply?gh_jid=8205589003) |
-| **Hewlett Packard Enterprise** | Optical Engineering Intern | Sunnyvale, CA | Internship | 2026-11-16 ~10:23 AM | [Apply](https://jobright.ai/jobs/info/6ac5a6b8064da25272e17bc4) |
-| ↳ | Large-Scale Integrated Photonics Lab Research Associate Intern | Milpitas, CA | Research | 2026-11-16 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6af5284fcd7be4db20d8b1c7) |
-| **GlobalFoundries** | AI-Enabled Computational Materials & Device Engineering PhD Intern | Malta, NY | Internship | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435) |
-| ↳ | Quantum & Cryogenic Semiconductor Technology PhD Intern | Malta, NY | Internship | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Quantum---Cryogenic-Semiconductor-Technology-PhD-Intern--Summer-2027-_JR-2604436) |
-| ↳ | GaN and Compound Semiconductor Device Technology Engineer New Grad | Malta, NY | Entry-level job | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/GaN---Compound-Semiconductor-Device-Technology-Engineer--2027-New-College-Graduate-_JR-2604443) |
-| ↳ | Heterogeneous Integrated Photonics Engineer New Grad | Malta, NY | Entry-level job | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Heterogeneous-Integrated-Photonics-Engineer--2027-New-College-Graduate-_JR-2604442) |
-| ↳ | Semiconductor Design Ground Rule Development Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-11-16 | [Apply](https://jobright.ai/jobs/info/6ac90ec9fcdafb60c6a4a8d5) |
-| **QinetiQ US** | Associate Optical Engineer with Security Clearance | Lorton, VA | Entry-level job | 2026-11-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6af9d3cd48f3528e5a72fdad) |
-| **Horizon Lane** | Optical Engineering Intern | Irvine, CA | Internship | 2026-11-15 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6af9765648f3528e5a72f4c2) |
-| **Tech World Networking** | Optical Engineering Intern | New York, NY | Internship | 2026-11-14 ~7:29 AM | [Apply](https://jobright.ai/jobs/info/6af839c14ddfc50167b96502) |
-| **AeroNex Systems** | Optical Engineering Intern | New York City metropolitan area | Internship | 2026-11-14 ~7:29 AM | [Apply](https://jobright.ai/jobs/info/6af8360486a9b19681af828d) |
-| **Seagate Technology** | Advanced Data Storage Device Physics Intern | Edina, Minnesota | Internship | 2026-11-13 ~8:30 PM | [Apply](https://jobright.ai/jobs/info/6af778b8e3d8d612bf423cdc) |
-| **Lockheed Martin** | Production Test Engineer (Missile Assembly)(ATE) - Troy, Alabama | Troy, AL | Entry-level job | 2026-11-13 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6a905ab37c32860d14cf8d69) |
-| ↳ | Electro-Optical Engineer - SP Active EO Engr, LG2, Quantum | Orlando, FL | Entry-level job | 2026-11-13 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ac928636355f8776ff17add) |
-| **Ayar Labs** | Intern, Si Photonics Validation Engineer | San Jose, CA | Internship | 2026-11-13 ~4:03 PM | [Apply](https://jobright.ai/jobs/info/6af75d16c7349029d7094f19) |
-| **Skyworks Solutions, Inc.** | High-Speed Optoelectronics Design Winter/Spring Co-Op (Jan-June '27) | Irvine, CA | Internship | 2026-11-13 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6af736f4c7349029d709336f) |
-| **Bruker** | Electromechanical Assembly and Test Engineer – Microscope Production | Washington, WA | Entry-level job | 2026-11-13 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) |
-| **RTX** | EO Optical Engineer I (Onsite) | Tucson, AZ | Entry-level job | 2026-11-12 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6af225628cbcfef4a59d99c4) |
-| **IBM** | Quantum Device Engineer Intern 2027 | Albany, NY | Internship | 2026-11-12 ~1:55 PM | [Apply](https://jobright.ai/jobs/info/6ad7ef9067bec1d0d9c7ad24) |
-| **CACI International Inc** | Optical Engineer | Danbury, CT | Entry-level job | 2026-11-12 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aea1a69440b469a1c0aa9df) |
-| **Lightmatter** | Photonics Layout Intern - Summer 2027 | Boston, MA | Internship | 2026-11-11 ~6:59 PM | [Apply](https://jobright.ai/jobs/info/6af4db0f9144106c56a22159) |
-| ↳ | Photonics Engineer Intern - Summer 2027 | Boston, MA | Internship | 2026-11-11 ~6:59 PM | [Apply](https://jobright.ai/jobs/info/6af4d8f63a9a26aee70a1142) |
-| **MKS Inc.** | 2027 Photonics Technical Content Intern (R20546) | Rochester, NY | Internship | 2026-11-11 ~11:58 AM | [Apply](https://jobright.ai/jobs/info/6abc25b3a9a644f96568a916) |
-| **Capgemini Engineering** | Electronics & Semiconductor Engineer | Modena, UT | Entry-level job | 2026-11-11 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6af441f174e9e877adee3d9d) |
-| **OpenLight** | Photonic Systems R&D Test Internship | Goleta, CA | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6ad02048c0dd9da253cf64c6) |
-| **Northrop Grumman** | 2027 Optics/Photonic Engineering Intern - Apopka FL | Apopka, FL | Internship | 2026-11-11 | [Apply](https://jobright.ai/jobs/info/6af3cff54ac248020e8d49d4) |
-| **Hewlett Packard Enterprise** | Large-Scale Integrated Photonics Lab Research Associate Intern | Milpitas, CA; Fort Collins, CO; Santa Barbara, CA | Research | 2026-11-11 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/Large-Scale-Integrated-Photonics-Lab-Research-Associate-Intern_1218729) |
-| **Lightmatter** | Silicon, Hardware, & Photonics Engineering - Internship | Boston, MA | Internship | 2026-11-10 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6af367f2f6053e296fc7c0e5) |
-| **GlobalFoundries** | AI Enabled Device Modeling | Malta, New York | Entry-level job | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6ae29bfbde23f466ec8c7d3c) |
-| ↳ | Device Engineering Intern, Silicon Photonics (Summer 2027) | Malta, NY | Internship | 2026-11-10 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6aee3916bd2f33eea72d9bf7) |
-| ↳ | Silicon Photonics Process Integration Intern (Summer 2027) | Malta, NY | Internship | 2026-11-10 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6ae0f65367c31ab34899f139) |
-| ↳ | Device Engineering Intern - Silicon Photonics | Malta, NY | Internship | 2026-11-10 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604261) |
-| **Thorlabs** | Photonics Support Engineer I | Newton, New Jersey | Entry-level job | 2026-11-09 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6a55cd8eec54dd532d813b48) |
-| ↳ | Photonics Support Engineer I | Lafayette, CO | Entry-level job | 2026-11-09 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ac904ebc3a8af9c54a08986) |
-| **Microchip Technology** | Device Engineer Intern | San Jose, CA | Internship | 2026-11-09 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26) |
-| **The Aerospace Corporation** | 2027 Quantum Photonics Scientist - Engineer I | El Segundo, CA | Entry-level job | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af27b15905985ccaa40ca93) |
-| **Broadcom** | Test Engineer (ATE) | San Jose, CA | Entry-level job | 2026-11-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ad2776d5290d4375c4533d2) |
-| **Keysight Technologies** | Semiconductor R&D Process Integration Intern | Santa Rosa, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee0dccbd2f33eea72d6c91) |
-| **GlobalFoundries** | Program Management Intern, Silicon Photonics (Summer 2027) | Malta, NY | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aedffaccaf8e660b87d9304) |
-| **Electronic Theatre Controls** | Optical Engineer INTERN- Summer 2027 | Middleton, WI | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee0811caf8e660b87d9e02) |
-| **Ayar Labs** | Intern, Experimentalist, Lasers and Opto-electronic System | San Jose, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee0673c7498922fe0c6ea7) |
-| ↳ | Intern, Photonic Device Design | San Jose, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee06685c81f621d3110a87) |
-| ↳ | Intern, Photonics Design - Advanced Filter Design | San Jose, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee065bcaf8e660b87d9ba5) |
-| ↳ | Intern, Photonics Design - Multiphysics Design | San Jose, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee065b5c81f621d3110a69) |
-| **Ephemeris Net** | 2027 Spring Optical Engineering Internship | Oakland, CA | Internship | 2026-11-06 ~10:51 AM | [Apply](https://jobright.ai/jobs/info/6a9a0a84551435518ebf2c2a) |
-| **Lightmatter** | Photonics Characterization Intern- Winter 2026 | Boston, MA | Internship | 2026-11-05 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6aecf884a2661405dc2c819b) |
-| **AMD** | Summer/Fall 2027 PhD Photonics Design and Engineering Co-Op | San Jose, CA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aecaa76ab48a7079381d230) |
-| **Meta** | Optical Engineering Intern - Camera, Depth & Cover Window Optics | Sunnyvale, CA | Internship | 2026-11-05 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6acfa852fe7a9bd5a6b992d5) |
-| **Intel** | ATD Laser Development Engineer | Phoenix, AZ | Entry-level job | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ace7706bb78de94580d627f) |
-| **Optimax Systems, Inc.** | Associate Optical Engineer | Ontario, New York | Entry-level job | 2026-11-04 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb8e04a0b134121d99bd97) |
-| **Corning Incorporated** | Optical Design Intern - Summer 2027 Job Details / Corning | Fairport, NY | Internship | 2026-11-04 ~2:20 PM | [Apply](https://jobright.ai/jobs/info/6aeb6642a0b134121d99a367) |
-| **Nokia** | Optoelectronics Test Mech Development Intern | Allentown, PA | Internship | 2026-11-03 ~11:51 PM | [Apply](https://jobright.ai/jobs/info/6aea9d83d22d4c08ec60545e) |
-| **Ayar Labs** | Intern, Photonics Test Engineering | San Jose, CA | Internship | 2026-11-03 ~8:22 PM | [Apply](https://jobright.ai/jobs/info/6aea6688fc85f3a3943336e7) |
-| **Axoft** | Medical Device Engineering Intern | Cambridge, MA | Internship | 2026-11-03 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6aea02fb1ba298c77776df2e) |
-| **Apple** | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-02 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ae92b2afb2cd420ace6ca09) |
-| ↳ | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-02 9:29 PM | [Apply](https://jobs.apple.com/en-us/details/200693031) |
-| **Thorlabs** | Photonics Engineer I | Ann Arbor, MI | Entry-level job | 2026-11-02 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6ae8a6506c51033758f414c7) |
-| **KBR, Inc.** | Junior Optical Engineer / Optical Physicist | Haleakala, HI | Entry-level job | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6aeb0977765815f7d745c404) |
-| **GlobalFoundries** | Silicon Photonics Advanced Packaging Intern (Summer 2027) | Malta, New York | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae92ec403f4a1104b25a545) |
-| ↳ | PDK Design Engineering Intern, Silicon Photonics (Summer 2027) | Malta, New York | Internship | 2026-11-02 | [Apply](https://jobright.ai/jobs/info/6ae92f7d777c336eb6d6a3fc) |
-| **Teradyne** | Optical Engineer (Teradyne, North Reading, MA) Job Details / Teradyne | North Reading, MA | Entry-level job | 2026-11-01 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6ad8b87b39284cd52427fc71) |
-| **MechNova** | Optical Engineering Intern | New York, NY | Internship | 2026-10-31 | [Apply](https://jobright.ai/jobs/info/6ae6b986fb2cd420ace612d1) |
-| **QinetiQ US** | Associate Optical Engineer | Lorton, VA | Entry-level job | 2026-10-30 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6ae50b64d7424a2a828eb37d) |
-| **Safran Defense & Space, Inc.** | Optical Engineering Internship Job Details / Safran DSI | Bedford, NH | Internship | 2026-10-30 ~2:00 PM | [Apply](https://jobright.ai/jobs/info/6ab9f4e739fd8792cb7418d1) |
-| **Nokia** | Silicon Photonics Packaging Engineer Co-op | Sunnyvale, CA | Internship | 2026-10-30 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae4bcd6c3139b475b5b54b1) |
-| **ASML** | Co-Op - Optical Engineer (Internship) | Wilton Center, CT | Internship | 2026-10-29 ~10:47 PM | [Apply](https://jobright.ai/jobs/info/6ae3ec78fb2cd420ace550d0) |
-| **Qorvo, Inc.** | Device Engineering Intern Job Details / Qorvo | Richardson, TX | Internship | 2026-10-29 ~7:12 PM | [Apply](https://jobright.ai/jobs/info/6ae3b32aeab1f967309766cb) |
-| **Government Tactical Solutions, LLC** | Optical Engineer (Junior) | Crane, IN | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae8ef1d061d6d7ff3d7e9a9) |
-| **GlobalFoundries** | Silicon Photonics Device Engineer (2027 New College Graduate) | Malta, NY | Entry-level job | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae4c06f77c09cb3bd4ae4e7) |
-| **Cohu, Inc.** | ATE Applications Engineer | Norwood, MA | Entry-level job | 2026-10-28 ~9:40 PM | [Apply](https://jobright.ai/jobs/info/6aa8404b82e82a31997c4b91) |
-| **Lumentum** | Internship - Semiconductor Equipment Engineer | Greensboro, NC | Internship | 2026-10-28 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6ad821bbe4b94611ab84bd7a) |
-| **GlobalFoundries** | Silicon Photonics Device Engineer | Malta, NY | Entry-level job | 2026-10-28 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Device-Engineer--2027-New-College-Graduate-_JR-2604301) |
-| ↳ | AI Enabled Device Modeling | Malta, NY; Essex Junction, VT | Entry-level job | 2026-10-28 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling_JR-2606083) |
-| **Xcimer Energy** | Summer 2027 Internship - Optical Engineering | Denver, CO | Internship | 2026-10-27 ~11:16 PM | [Apply](https://jobright.ai/jobs/info/6aa51489930bff471a29cfed) |
-| **Skyworks Solutions, Inc.** | Device Engineering Intern | Richardson, TX | Internship | 2026-10-27 ~10:05 PM | [Apply](https://jobright.ai/jobs/info/6ae130111f9d9308370a8797) |
-| **Tessolve** | Post Silicon ATE Test Intern | San Jose, CA | Internship | 2026-10-26 ~10:29 PM | [Apply](https://jobright.ai/jobs/info/6adfe7cbc5c64fa3d9cc0dce) |
-| **Sandia National Laboratories** | Intern, R&D Graduate Year-Round - Photonic and Phononic Microsystems, Hybrid | Albuquerque, NM | Internship | 2026-10-26 ~10:29 PM | [Apply](https://jobright.ai/jobs/info/6adfe5975dc7953215a44070) |
-| ↳ | Intern, R&D Graduate Year-Round - Photonic and Phononic Microsystems ME, Hybrid | Albuquerque, NM | Internship | 2026-10-26 ~10:29 PM | [Apply](https://jobright.ai/jobs/info/6adfe586c5c64fa3d9cc0b5e) |
-| **Qorvo, Inc.** | Device Engineering Intern | Richardson, TX | Internship | 2026-10-26 ~5:50 AM | [Apply](https://jobright.ai/jobs/info/6adf00665dc7953215a3cc42) |
-| **Micron Technology** | Intern - ATE Process Engineer, PCVD ID1 | Boise, ID | Internship | 2026-10-24 ~10:20 AM | [Apply](https://jobright.ai/jobs/info/6adbda4b389e06bb41ad47bf) |
-| **GlobalFoundries** | Silicon Photonics Test Development Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-10-23 ~9:39 PM | [Apply](https://jobright.ai/jobs/info/6ad24f78c4290cef14129fa8) |
-| **Enervexa PowerLabs** | Optical Engineering Intern | Rochester, NY | Internship | 2026-10-23 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6adb12d891f93f4b057166e7) |
-| **Bruker Daltonics** | Electromechanical Assembly and Test Engineer – Microscope Production | Bellevue, WA | Entry-level job | 2026-10-23 | [Apply](https://jobright.ai/jobs/info/6abe9266372c01f6cd72469f) |
-| **Draper** | Optical Engineer | Cambridge, MA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ada64dd3a69033df22587a4) |
-| **The Aerospace Corporation** | 2027 Photonics Technologies Undergraduate Intern | El Segundo, CA | Internship | 2026-10-21 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad948ddb0725dc268ddbbc3) |
-| ↳ | 2027 Photonics Technologies Graduate Intern | El Segundo, CA | Internship | 2026-10-21 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6ad948e7e4b94611ab854f47) |
-| **Seagate Technology** | Device Physics Summer Intern (PhD) | Bloomington, MN | Internship | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ad93635e4b94611ab85437c) |
-| **Johnson & Johnson MedTech** | R&D Device Engineer Summer Intern | Raritan, NJ | Internship | 2026-10-21 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6ad9318fe4b94611ab8540c5) |
-| **QuEra Computing Inc.** | Optical Engineer Co-Op | Boston, MA | Internship | 2026-10-21 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ad90c1d950ef68d5184d879) |
-| **NASA Jet Propulsion Laboratory** | Optical Engineer I | Pasadena, California | Entry-level job | 2026-10-20 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6aceddc5ba99f15ef4126fe6) |
-| ↳ | Optical Engineer I | Pasadena, CA | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6acedd5f70e50ec1b37f1fc6) |
-| **Intel** | Silicon Photonics Quality & Reliability Engineer | Albuquerque, NM | Entry-level job | 2026-10-20 | [Apply](https://jobright.ai/jobs/info/6ad90aff54bbabbab070c14d) |
-| **Draper** | Optoelectronics Electrical Engineering Co-Op | Cambridge, MA | Internship | 2026-10-19 ~10:40 PM | [Apply](https://jobright.ai/jobs/info/6ad6754867bec1d0d9c6f10e) |
-| **Meta** | Optical Engineering AI and Data Analytics Intern | Sunnyvale, CA | Internship | 2026-10-19 6:33 PM | [Apply](https://www.metacareers.com/jobs/1851348099357899) |
-| **GlobalFoundries** | Semiconductor Manufacturing Engineer (2027 New College Graduate) | Essex Junction, VT | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6ac7e67f51a1b3e4219ef4a5) |
-| **KLA** | Semiconductor Field Service Engineer - New College Grad | Hillsboro, OR | Entry-level job | 2026-10-19 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6ad630c152aa6152bb6925d2) |
-| **Space Dynamics Laboratory** | Electro-Optical Engineer Intern | North Logan, UT | Internship | 2026-10-19 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6ad6208c67bec1d0d9c6b552) |
-| **Electronic Theatre Controls** | Optical Engineer Intern | Middleton, WI | Internship | 2026-10-19 ~10:31 AM | [Apply](https://jobright.ai/jobs/info/6ad60c6d52aa6152bb6912a2) |
-| **MIT Lincoln Laboratory** | Optical Engineering Intern - Optical Engineer (Summer 2027) - Group 78 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-18 ~7:19 AM | [Apply](https://jobright.ai/jobs/info/6ad48b1583ada13a9da0c39a) |
-| ↳ | Optical Engineering Intern - Optical Specialist (Summer 2027) - Group 78 Job Details / MIT Lincoln Laboratory | Lexington, MA | Internship | 2026-10-18 ~7:19 AM | [Apply](https://jobright.ai/jobs/info/6ad48b13f04335fc70edbc90) |
-| **Intel** | Semiconductor Packaging Research Engineer | Phoenix, AZ | Research | 2026-10-16 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6ad1ccd0311ec4a1e77fa3d7) |
-| **GlobalFoundries** | Silicon Photonics Test Development Engineer | Essex Junction, VT | Entry-level job | 2026-10-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Silicon-Photonics-Test-Development-Engineer--2027-New-College-Graduate-_JR-2604257) |
-| **Infleqtion** | Associate Laser Systems Engineer | Boulder, CO | Entry-level job | 2026-10-15 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6ad104593d3a5aa909b37101) |
-| **Lockheed Martin** | Production Test Engineer (ATE) - Early Career | Troy, AL | Entry-level job | 2026-10-15 ~10:39 AM | [Apply](https://jobright.ai/jobs/info/6acff3bcc0dd9da253cf583c) |
-| **VertoTech** | Optical Engineering Intern (R20149) | New York, NY | Internship | 2026-10-15 ~7:32 AM | [Apply](https://jobright.ai/jobs/info/6ad0a18bc8ae22bb47ef7322) |
-| **The Aerospace Corporation** | 2027 Photonics Device Characterization Undergraduate Intern | El Segundo, CA | Internship | 2026-10-14 ~5:16 AM | [Apply](https://jobright.ai/jobs/info/6acf2c5c4f3229123da3f124) |
-| **Analog Devices** | Associate Test Engineer - Product Development | Chandler, AZ | Entry-level job | 2026-10-13 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Product-Development_R265969) |
-| **Enervexa PowerLabs** | Optical Engineering Intern | New York, NY | Internship | 2026-10-12 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6acd4620ddd23cce28a118bb) |
-| **Alarm.com** | Device Engineer I | San Diego, CA | Entry-level job | 2026-10-12 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a77300867a1ad0bc53cc1e0) |
-| **Polaris Electro-Optics, Inc.** | Photonic Layout Engineer | San Diego, CA | Entry-level job | 2026-10-10 ~4:40 AM | [Apply](https://jobright.ai/jobs/info/6ac9ebfbb883fcb4e0beca72) |
-| **Thorlabs** | Photonics Engineer I | Goleta, CA | Entry-level job | 2026-10-09 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6ac8ea09fcdafb60c6a49d4e) |
-| **Gridvanta PowerTech** | Optical Engineering Intern | New York, NY | Internship | 2026-10-09 ~8:11 AM | [Apply](https://jobright.ai/jobs/info/6ac8bd33d4a5a0370740f2c7) |
-| **Northrop Grumman** | Calling all Secret-Cleared Optical Engineers! (Chandler) | Chandler, AZ | Entry-level job | 2026-10-09 | [Apply](https://jobright.ai/jobs/info/6ac7a4b9fcdafb60c6a44deb) |
-| **Astera Labs** | ATE Engineer Intern | San Jose, CA | Internship | 2026-10-08 ~5:27 AM | [Apply](https://jobright.ai/jobs/info/6ac745828ff3fb9b3bc907a7) |
-| **Northrop Grumman** | 2027 Associate Optical Engineer / Optical Engineer - Manhattan Beach CA | Manhattan Beach, CA | Entry-level job | 2026-10-07 | [Apply](https://jobright.ai/jobs/info/6ac5a255d9621c5b283a61dc) |
-| **Corning Incorporated** | Optical Design Intern - Summer 2027 | Fairport, NY | Internship | 2026-10-06 ~9:03 PM | [Apply](https://jobright.ai/jobs/info/6ac5852c064da25272e175da) |
-| **GlobalFoundries** | Silicon Photonics Reliability Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-10-06 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6abac9e7ee0b348be729b73d) |
-| ↳ | Device Engineer, ULP CMOS (2027 New College Graduate) | Malta, NY | Entry-level job | 2026-10-06 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6ab9b4deba1c25652c614cef) |
-| **Baker Hughes** | R&D Optical Engineer | Skaneateles, NY | Entry-level job | 2026-10-06 ~5:51 AM | [Apply](https://jobright.ai/jobs/info/6a77a9a3a26ccc369f837a48) |
-| **Astera Labs** | ATE Engineer Intern - Engineering Ops Technology Intern | San Jose, CA | Internship | 2026-10-06 2:17 AM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731409005) |
-| **Hewlett Packard Enterprise** | Optical Engineering Intern | Sunnyvale, CA | Internship | 2026-10-06 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Optical-Engineering-Intern_1214223) |
-| **Amazon** | Production Test Engineer, Leo Propulsion Production Test Team | Redmond, WA | Entry-level job | 2026-10-04 ~9:39 AM | [Apply](https://jobright.ai/jobs/info/6ac19967d9621c5b28399312) |
-| **Micron Technology** | Semiconductor Design Engineer New Grad - DRAM Products Group | Boise, ID | Entry-level job | 2026-10-04 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR114119) |
-| **VIAVI Solutions** | Electrical & Optical Engineering Intern | Indianapolis, IN | Internship | 2026-10-03 | [Apply](https://jobright.ai/jobs/info/6aa9804509ae03adcacdd956) |
-| **Northrop Grumman** | 2027 Intern Optical Engineer - Redondo Beach CA | Redondo Beach, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6abef8a0064da25272e03e11) |
-| **AMD** | Spring/Summer 2027 Masters Photonics Design Engineering Co-Op | San Jose, CA | Internship | 2026-10-02 | [Apply](https://jobright.ai/jobs/info/6ac046ec372c01f6cd72b73a) |

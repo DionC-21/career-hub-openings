@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "certificates_checked": "2026-12-26",
  "major": "Computer science",
  "caution": "A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.",
@@ -10157,17 +10157,6 @@
    "source": "Developer-Y/cs-video-courses"
   },
   {
-   "name": "CVX 101: Convex Optimization",
-   "url": "https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/info",
-   "provider": "Stanford University",
-   "topic": "Machine Learning",
-   "kind": "course",
-   "cost": "Free",
-   "level": "",
-   "hours": "",
-   "source": "prakhar1989/awesome-courses"
-  },
-  {
    "name": "Data 100: Principles and Techniques of Data Science - UC Berkeley",
    "url": "https://ds100.org",
    "provider": "ds100.org",
@@ -12421,17 +12410,6 @@
    "level": "",
    "hours": "",
    "source": "Developer-Y/cs-video-courses"
-  },
-  {
-   "name": "StatLearning: Intro to Statistical Learning",
-   "url": "https://lagunita.stanford.edu/courses/HumanitiesandScience/StatLearning/Winter2015/about",
-   "provider": "Stanford University",
-   "topic": "Machine Learning",
-   "kind": "course",
-   "cost": "Free",
-   "level": "",
-   "hours": "",
-   "source": "prakhar1989/awesome-courses"
   },
   {
    "name": "The Ancient Secrets of Computer Vision, University of Washington - Joseph Redmon",

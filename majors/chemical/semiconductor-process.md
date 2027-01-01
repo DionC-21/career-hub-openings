@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-80 postings from the last 90 days, newest first. Updated 2026-12-31.
+31 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -37,52 +37,3 @@
 | ↳ | Intern - CMOS Process Integration | Boise, ID | Internship | 2026-12-10 ~7:46 AM | [Apply](https://jobright.ai/jobs/info/6ac3d43dd9621c5b2839e109) |
 | **GlobalFoundries** | Silicon Photonics Process Integration Engineering Intern (Summer 2027) | Malta, New York | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b11c9bc3a8d78505c9bf401) |
 | **Micron Technology** | Intern - Process Development Engineer, 3D DRAM Dry Etch | Boise, ID | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6a7206c2ee751e0c793464ba) |
-| **Keysight Technologies** | Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication | Santa Rosa, CA | Entry-level job | 2026-11-30 | [Apply](https://jobright.ai/jobs/info/6aeac575897466e69e320efc) |
-| **TSMC** | Process Integration Engineer | Camas, WA | Entry-level job | 2026-11-29 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6af54bb92278454e18c3be57) |
-| **Intel** | Process Integration and Yield Eng PhD Intern, 2027 | Hillsboro, OR | Internship | 2026-11-27 ~8:58 AM | [Apply](https://jobright.ai/jobs/info/6ad0122f78d51ae69ce09aad) |
-| **Micron Technology** | Intern - Process Development Engineer, 3D DRAM CMP | Boise, ID | Internship | 2026-11-27 ~5:45 AM | [Apply](https://jobright.ai/jobs/info/6a7ab4de9ee17f276dbf3f32) |
-| **Nokia** | PIC Process Integration Intern | Sunnyvale, CA | Internship | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6acea809680c80c8753be1ec) |
-| **Microchip Technology Inc.** | Engineer I– Process (Thin Films/CMP) | Colorado Springs, CO | Entry-level job | 2026-11-25 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b0729842c2b1d2eebe128e5) |
-| **Samsung Semiconductor** | Etch Process Engineer - Days | Taylor, TX | Entry-level job | 2026-11-24 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6a5819d072fe7a7b98dccfcd) |
-| **Intel** | Process Integration Development Engineer PhD Intern New 2027 | Hillsboro, OR | Internship | 2026-11-24 ~11:04 AM | [Apply](https://jobright.ai/jobs/info/6acd567bd113c967e3c7d633) |
-| **Keysight Technologies** | Recent Graduate-Process Engineer – Advanced Semiconductor Packaging | Santa Rosa, CA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6aeac577913589212b1f8cef) |
-| **Jacobs** | Chemical/ Process Engineering Intern -Semiconductor- Summer 2027 | Portland, OR | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6af207318cbcfef4a59d77fd) |
-| **Jireh Semiconductor Inc.** | Entry Process Integration Engineer | Hillsboro, OR | Entry-level job | 2026-11-21 | [Apply](https://jobright.ai/jobs/info/6b03c130ba759e898387b99f) |
-| **Micron Technology** | Intern - Process Pathfinding, DRAM Dry Etch | Boise, ID | Internship | 2026-11-20 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6a720c9502d93145bf892205) |
-| ↳ | Night Shift Process Engineer - Thin Films | Manassas, VA | Entry-level job | 2026-11-20 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6ae2522f829a3bada160389b) |
-| **Intel** | Process Integration Development Engineer PhD Intern 2027 | Hillsboro, OR | Internship | 2026-11-19 ~8:46 AM | [Apply](https://jobright.ai/jobs/info/6ae20e55829a3bada1600977) |
-| **Lumentum** | Internship - Semiconductor Fab Process Engineer | Greensboro, NC | Internship | 2026-11-18 ~7:09 AM | [Apply](https://jobright.ai/jobs/info/6ac52cd0064da25272e153bb) |
-| **GlobalFoundries** | Silicon Photonics Process Integration Intern (Summer 2027) | Malta, New York | Internship | 2026-11-17 ~8:55 AM | [Apply](https://jobright.ai/jobs/info/6afc39f507bef169f5fffee0) |
-| **Seagate Technology** | Wafer Photo Process Engineering Internship - Summer 2027 | Bloomington, MN | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6afb3e5d317abe715a2624d7) |
-| **TSMC** | Process Integration Engineer Job Details / TSMC | Camas, WA | Entry-level job | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6af54bb92278454e18c3be57) |
-| **Samsung Semiconductor** | Etch Process Engineer - Nights | Taylor, TX | Entry-level job | 2026-11-13 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a52d2198576ec69c014d985) |
-| **Tesla** | Internship, Process Engineer, Dielectric Deposition, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6ac4d03d4ac55253f5d734f8) |
-| ↳ | Internship, Process Engineer, Wet Etch, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-11-12 ~9:54 PM | [Apply](https://jobright.ai/jobs/info/6ac4d03c8ff3fb9b3bc8667f) |
-| **Jacobs** | Entry Level Chemical/Process Engineer -Semiconductor - Summer 2027 | Tempe, AZ | Internship | 2026-11-11 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6adfca49c5c64fa3d9cbfa1c) |
-| ↳ | Entry Level Chemical/Process Engineer -Semiconductor- Summer 2027 | Pittsburgh, PA | Internship | 2026-11-11 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6adfca449e3e874dbfbb0473) |
-| **GlobalFoundries** | Silicon Photonics Process Integration Intern (Summer 2027) | Malta, NY | Internship | 2026-11-10 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6ae0f65367c31ab34899f139) |
-| **Jacobs** | Chemical/ Process Engineering Intern - Semiconductor Facilities - Summer 2027 | Moon Township, PA | Internship | 2026-11-09 ~3:08 PM | [Apply](https://jobright.ai/jobs/info/6af2065c0cb834dad9322288) |
-| **Tesla** | Internship, Process Engineer, Dry Etch, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-11-07 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6aefd095676e3f91d326df6c) |
-| ↳ | Internship, Process Engineer, Lithography, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-11-07 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6aefc1d17bf8e8b9eaf80ac2) |
-| ↳ | Internship, Process Engineer, Metal Deposition, Terafab (Winter/Spring 2027) | Austin, TX | Internship | 2026-11-07 ~10:14 PM | [Apply](https://jobright.ai/jobs/info/6aefd0987bf8e8b9eaf81210) |
-| **Infineon Technologies** | Graduate - Process Integration Engineer | Leominster, MA | Entry-level job | 2026-11-07 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6aee2fb3d20350c7a507a167) |
-| **Keysight Technologies** | Semiconductor R&D Process Integration Intern | Santa Rosa, CA | Internship | 2026-11-06 ~2:21 PM | [Apply](https://jobright.ai/jobs/info/6aee0dccbd2f33eea72d6c91) |
-| **onsemi** | Summer 2027 - Thin Films, Implant & Diffusion Process Engineering Intern | Hopewell Junction, NY | Internship | 2026-11-05 ~5:30 PM | [Apply](https://jobright.ai/jobs/info/6aece6e93a3fa7f03ea8a340) |
-| **Wolfspeed** | Process Integration Engineering Intern - Summer 2027 | Marcy, NY | Internship | 2026-11-05 ~4:14 PM | [Apply](https://jobright.ai/jobs/info/6ad65d903dc655658d8e53dc) |
-| **Intel** | Process Integration & Yield Engineering PhD Intern | Hillsboro, OR | Internship | 2026-11-05 ~8:02 AM | [Apply](https://jobright.ai/jobs/info/6acfd88afe7a9bd5a6b9a445) |
-| **Apple** | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-02 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6ae92b2afb2cd420ace6ca09) |
-| ↳ | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-02 9:29 PM | [Apply](https://jobs.apple.com/en-us/details/200693031) |
-| **Keysight Technologies** | Process Engineer – Semiconductor Wafer Fabrication | Santa Rosa, CA | Entry-level job | 2026-11-02 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb5bfb2cd420ace6af95) |
-| ↳ | Process Engineer – Advanced Semiconductor Packaging | Santa Rosa, CA | Entry-level job | 2026-11-02 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb54fb2cd420ace6af8c) |
-| **Samsung Semiconductor** | Etch Process Engineer - Nights | 1530 FM 973 Taylor, TX, USA | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6a52d2198576ec69c014d985) |
-| **Teledyne Technologies Incorporated** | Wafer Fab Process Engineer | Goleta, CA | Entry-level job | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6a5259d58576ec69c014b941) |
-| **Jacobs** | Chemical/ Process Engineering Intern -Semiconductor- Summer 2027 | Moon, PA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae29d5d05a39c3e2c71bb1e) |
-| ↳ | Chemical/ Process Engineering Intern -Semiconductor- Summer 2027 | Pittsburgh, PA | Internship | 2026-10-28 | [Apply](https://jobright.ai/jobs/info/6ae29c611f9d9308370b35bf) |
-| **Seagate Technology** | Wafer Process Control Intern - Wet Processes Summer 2027 | Bloomington, MN | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6adaaf45950ef68d51859ba6) |
-| **Samsung Semiconductor** | Etch Process Engineer - Days | 12100 Samsung Blvd, Austin, TX, USA | Entry-level job | 2026-10-24 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a4a5683f9cbb100d1ab49dc) |
-| **Jacobs** | Chemical/ Process Engineering Intern -Semiconductor- Winter 2026 | Moon, PA | Internship | 2026-10-23 ~9:44 PM | [Apply](https://jobright.ai/jobs/info/6adbe9a00a4cc7090f975acc) |
-| **Samsung Semiconductor** | CVD Process Engineer - Days | Taylor, TX | Entry-level job | 2026-10-22 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a8efb29a10ee661e24d5c52) |
-| **Intel** | Process Integration and Yield Engineering PhD Intern | Hillsboro, OR | Internship | 2026-10-14 ~6:30 PM | [Apply](https://jobright.ai/jobs/info/6ab09290de327d3e210d81d2) |
-| **Micron Technology** | Intern - ADV DRAM Process Integration Engineer | Boise, ID | Internship | 2026-10-09 ~8:11 AM | [Apply](https://jobright.ai/jobs/info/6a8fcf2f0bd89e205d247c53) |
-| **Intel** | Back End( BE) Process Integration Engineer | Hillsboro, OR | Entry-level job | 2026-10-08 ~9:40 AM | [Apply](https://jobright.ai/jobs/info/6aaad3ac4be87a72913a19ec) |
-| **GlobalFoundries** | Process Integration Intern, ULP CMOS Technology Development (Summer 2027) | Malta, NY | Internship | 2026-10-06 ~7:46 PM | [Apply](https://jobright.ai/jobs/info/6aba61b51acb8fc6f09bf660) |

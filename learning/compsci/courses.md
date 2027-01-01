@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Computer science certificates](README.md)
 
-1,800 courses collected on 2026-12-31. The links come from public lists and were not opened one by one, so a few may be dead.
+1,800 courses collected on 2027-01-01. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Advanced Information Security
 

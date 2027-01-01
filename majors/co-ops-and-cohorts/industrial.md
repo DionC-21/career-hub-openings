@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Industrial engineering](../industrial/README.md)
 
-332 open co-ops, newest first. Updated 2026-12-31.
+201 open co-ops, newest first. Updated 2027-01-01.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -14,6 +14,7 @@
 | **Eaton** | Co-op: Manufacturing Engineer |  | Sherman, TX | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6af790aad0eefb7d11b8ddfe) |
 | **Eaton** | Manufacturing Quality Engineer Co-op |  | Rumford, RI | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b18682a2577beec1bc16c20) |
 | **Eaton** | Manufacturing Engineer Co-op |  | Rumford, RI | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18687a9ba6f7c1231d4efd) |
+| **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
 | **HP Hood LLC** | Food Safety & Quality 2027 Intern/Co-Op | 2027 | Wilmington, MA | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6afdd6688cffea7c97c8d5aa) |
 | **Crane Company** | Manufacturing Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Crane Company** | Quality Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab7d57a28677af88a95) |
@@ -208,135 +209,3 @@
 | **MSA - The Safety Company** | Industrial Engineering Co-Op/Intern Summer 2027 - Murrysville | Summer 2027 | Murrysville, PA | 2026-12-01 ~11:02 AM | [Apply](https://jobright.ai/jobs/info/6af20e3b8cbcfef4a59d7a5b) |
 | **Northrop Grumman** | 2027 Fall Co-op Tooling Engineer | Fall 2027 | Iuka, MS | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b11161ea82eed946e876df7) |
 | **Getinge** | Quality Engineering Co-Op Job Details / Getinge |  | Waltham, MA | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b13993894d171c12f0e26ff) |
-| **Anduril Industries** | Winter 2027 Reliability Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-11-30 ~10:09 PM | [Apply](https://jobright.ai/jobs/info/6ac43e430e027c0f3b3aa43c) |
-| **Emerson** | Advanced Manufacturing Engineering Co-op - Spring 2027 | Spring 2027 | Elyria, OH | 2026-11-30 ~3:19 PM | [Apply](https://jobright.ai/jobs/info/6b0db7184ecd54c2a7eca1da) |
-| **Heron Power** | Intern, Supply Chain Management (Co-op) |  | Scotts Valley, CA | 2026-11-29 ~11:10 PM | [Apply](https://jobright.ai/jobs/info/6b0cdc632baa9fb07ea4d24c) |
-| **Moderna** | Co-Op, Quality Assurance & Compliance |  | Norwood, MA | 2026-11-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ad13503a4f99fef81942ae4) |
-| **Coty** | Process Engineer Co-Op Job Details / coty |  | Hunt Valley, MD | 2026-11-28 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6aced5cfbb78de94580d8404) |
-| **Precision Castparts** | Quality Engineering Co-Op - Summer 2027 | Summer 2027 | Mentor, OH | 2026-11-28 | [Apply](https://jobright.ai/jobs/info/6ae9636ea291a1db4de23b66) |
-| **Moderna** | Co-Op, Process Engineering, CQV & Manufacturing Engineering |  | Norwood, MA | 2026-11-27 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6ad13533e2d41540d4a6f059) |
-| **General Motors** | 2027 Co-Op Student – Manufacturing Quality Engineer | 2027 | Bay City, MI | 2026-11-27 ~7:54 AM | [Apply](https://jobright.ai/jobs/info/6ac69252064da25272e1b2b2) |
-| **Entegris** | Manufacturing Engineering Co-Op |  | Aurora, IL | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa382b74238ea18d430c22b) |
-| **Entegris** | NPI Engineering Co-Op |  | Chaska, MN | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa1b4562f936e4a53dad90e) |
-| **Entegris** | Manufacturing Engineering Co-Op |  | Chaska, MN | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa1ca9e3272060a8e3f2338) |
-| **Entegris** | Manufacturing Engineering Co-Op |  | Hillsboro, OR | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa38c27959a10d7230d2496) |
-| **Entegris** | Manufacturing Engineer Co-Op |  | Bedford, MA | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa40f30f3aa936e2cdaf836) |
-| **Entegris** | Operations Co-Op |  | Hillsboro, OR | 2026-11-27 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa3a6005c11cce3603655f8) |
-| **SharkNinja** | Spring 2027: Quality Engineering Co-op, Shark (January through June) | Spring 2027 | Needham, MA | 2026-11-26 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6aebb1be765815f7d7462e66) |
-| **Mondelēz International** | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) |  | Naperville, IL | 2026-11-26 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6ae83fbda2a252e219425f4e) |
-| **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Detroit, MI | 2026-11-26 ~9:25 AM | [Apply](https://jobright.ai/jobs/info/6a95e9764c22023a07936de2) |
-| **Coty** | Process Engineer Co-Op |  | Hunt Valley, MD | 2026-11-26 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6af77cf3d0eefb7d11b8d1ab) |
-| **Amgen** | Undergrad Co-op - Operations - Facilities & Engineering (Electrical) (Jan -Mar 2027) | 2027 | West Greenwich, RI | 2026-11-26 ~8:20 AM | [Apply](https://jobright.ai/jobs/info/6b04ba497fd2e33bde096c9c) |
-| **Entegris** | Industrial Engineering Co-Op |  | Billerica, MA | 2026-11-26 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6aa3c7d24238ea18d430e2d6) |
-| **BioSpace** | Undergrad Co-op - Operations - Facilities & Engineering (Electrical) (Jan -Mar 2027) | 2027 | West Greenwich, RI | 2026-11-26 | [Apply](https://jobright.ai/jobs/info/6b0938b693edc9a38db99c12) |
-| **ASML** | Internship - Industrial/Mechanical Engineer (Co-op) |  | Wilton Center, CT | 2026-11-25 ~3:51 PM | [Apply](https://jobright.ai/jobs/info/6b0733fafbcb892eea5e1495) |
-| **Federal Express Corporation** | Industrial Engineer Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Indianapolis, IN | 2026-11-24 ~5:35 PM | [Apply](https://jobright.ai/jobs/info/6b05fb06460ce5352ae3d360) |
-| **Bose Corporation** | Customer Quality Engineer Co-op |  | Bloomfield Hills, MI | 2026-11-24 ~1:15 PM | [Apply](https://jobright.ai/jobs/info/6b04c03858147eafa2995c84) |
-| **Ahold Delhaize USA** | Fall Advanced Analytics Procurement Co-op | Fall | Quincy, MA | 2026-11-23 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b046743a72582cade08d0e9) |
-| **Ahold Delhaize USA** | Fall Advanced Analytics Procurement Co-op | Fall | Salisbury, NC | 2026-11-23 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b04673ca72582cade08d0e6) |
-| **FedEx** | Industrial Engineer Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Indianapolis, IN | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b0639a8460ce5352ae3f28b) |
-| **ITT Inc.** | Hardware & Indirect Sourcing Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Seneca Falls, NY | 2026-11-22 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6aabe57c2e757fcb5c8b2a6c) |
-| **Food Lion** | Fall Advanced Analytics Procurement Co-op | Fall | Quincy, MA | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b046d3921f0a1e0c849ad41) |
-| **Bose Corporation** | Associate Customer Quality Engineer Co-op |  | Bloomfield Hills, Michigan | 2026-11-22 | [Apply](https://jobright.ai/jobs/info/6b0479eb21f0a1e0c849b583) |
-| **Precision Castparts** | Quality Co-Op (Part Time Internship) |  | Woodinville, WA | 2026-11-20 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6b00e7e52ad6cde5ef24fee1) |
-| **Philips** | Co-op - Procurement Engineering - Murrysville, PA - January-June 2027 | 2027 | Murrysville, PA | 2026-11-20 ~10:22 PM | [Apply](https://jobright.ai/jobs/info/6b00cc572ad6cde5ef24f198) |
-| **Schneider Electric** | Summer 2027 Quality Assurance Co-Op | Summer 2027 | Red Oak, Texas | 2026-11-20 ~4:55 PM | [Apply](https://jobright.ai/jobs/info/6b00ad1289d8ca1e849585a6) |
-| **RTX** | Quality Management System Co-Op (Spring/Summer 2027) | Spring/Summer 2027 | Burnsville, MN | 2026-11-20 ~6:28 AM | [Apply](https://jobright.ai/jobs/info/6ae3e8f9eab1f967309780ba) |
-| **SharkNinja France** | SPRING 2027: COST ENGINEERING CO-OP (JANUARY TO JUNE) | Spring 2027 | Needham, MA | 2026-11-19 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6aff8d7672b9be36852930ce) |
-| **Amsted Rail** | Supply Chain Co-Op |  | Granite City, IL | 2026-11-19 ~6:35 PM | [Apply](https://jobright.ai/jobs/info/6aff6ff46f4ca73dfeb44249) |
-| **Merck** | 2027 Future Talent Program - Device Development & Technology - Systems & Human Factors Engineering - Co-op | 2027 | Rahway, NJ | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae26abf05a39c3e2c71a3af) |
-| **RTX** | Industrial Engineering Co-Op (Spring/Summer 2027) | Spring/Summer 2027 | Cedar Rapids, IA | 2026-11-19 ~8:46 AM | [Apply](https://jobright.ai/jobs/info/6ac55f440e027c0f3b3aeade) |
-| **RTX** | Industrial Engineering Co-Op (Spring/Summer 2027) | Spring/Summer 2027 | Coralville, IA | 2026-11-19 ~6:38 AM | [Apply](https://jobright.ai/jobs/info/6ae25fb06679108488c4ab7d) |
-| **MIT Lincoln Laboratory** | Microfabrication Industrial Engineering Co-Op, June 2027 - Dec 2027 (Group 08-84) Job Details / MIT Lincoln Laboratory | 2027 | Lexington, MA | 2026-11-18 ~2:04 PM | [Apply](https://jobright.ai/jobs/info/6afdd67a8cffea7c97c8d5d1) |
-| **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Engineering (L&SE) Project Controls (Summer 2027) | Summer 2027 | Findlay, OH | 2026-11-18 ~11:53 AM | [Apply](https://jobright.ai/jobs/info/6aa8ca3410b1cd4f4160405f) |
-| **Teradyne** | Quality Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | Spring 2027 | North Reading, MA | 2026-11-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6af822a542ae65e2c8f3b0b0) |
-| **Rolls-Royce** | Quality Engineering - Co-op |  | Mankato, MN | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6aff20fbb88323bd981bbd2b) |
-| **Barry-Wehmiller** | Supply Chain / Procurement Co-Op |  | United States | 2026-11-17 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6afcb192d163750294925a93) |
-| **FedEx** | Industrial Engineering & Operations Research (IEOR) Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Memphis, TN | 2026-11-15 | [Apply](https://jobright.ai/jobs/info/6afb5d0a04af1c9f075c702e) |
-| **MKS Inc.** | 2027 Spring Quality Engineer Intern/Co-op (R20246) | Spring 2027 | Richmond, CA | 2026-11-14 ~3:01 PM | [Apply](https://jobright.ai/jobs/info/6aa1c73c500b01124c77efab) |
-| **Shield AI** | June 2027 Co-op - Reliability Engineering #5953 | 2027 | Seattle, WA | 2026-11-14 ~1:56 PM | [Apply](https://jobright.ai/jobs/info/6af8940e34e2d29dcb755b34) |
-| **MSA - The Safety Company** | Co-op: Verification and Validation Engineering (Spring 2027) | Spring 2027 | Cranberry Township, PA | 2026-11-14 ~10:43 AM | [Apply](https://jobright.ai/jobs/info/6adb72635dc7953215a32a4a) |
-| **RTX** | Industrial Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Melbourne, FL | 2026-11-14 ~6:26 AM | [Apply](https://jobright.ai/jobs/info/6abec71c0e027c0f3b39ae8e) |
-| **RTX** | Industrial Engineering Co-Op (Spring/Summer 2027) | Spring/Summer 2027 | Wilson, NC | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af938ac1465de0d45f83ed4) |
-| **RTX** | Lean & Continuous Improvement Industrial Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Wilson, NC | 2026-11-14 | [Apply](https://jobright.ai/jobs/info/6af919801465de0d45f83b53) |
-| **Valeo** | Quality Engineer Co-Op (Spring 2027) | Spring 2027 | Hamilton, OH | 2026-11-13 ~4:03 PM | [Apply](https://jobright.ai/jobs/info/6af743dae3d8d612bf4219fe) |
-| **Schneider Electric** | Summer 2027 Industrial Engineering Co-Op | Summer 2027 | Red Oak, Texas | 2026-11-13 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6af7470de3d8d612bf421c06) |
-| **Zimmer Biomet** | 2027 Spring Co-Op, Quality Engineer | Spring 2027 | Fair Lawn, NJ | 2026-11-13 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aecf3b5a2661405dc2c7ed3) |
-| **AbbVie** | 2027 Validation Engineering Co-Op (Jan-July) (Undergraduate) | 2027 | Worcester, MA | 2026-11-13 ~10:21 AM | [Apply](https://jobright.ai/jobs/info/6ada3a2503d2da7528912e04) |
-| **Pursuit Aerospace** | Quality Engineer Co-Op For Spring 2027 | Spring 2027 | Malden, MA | 2026-11-12 ~8:43 PM | [Apply](https://jobright.ai/jobs/info/6af628a979862a378dcf155b) |
-| **MKS Inc.** | 2027 Spring Reliability Engineering Co-op (R20156) | Spring 2027 | Rochester, NY | 2026-11-12 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aa1a4e90ffb3d4fea6b6383) |
-| **Dayco** | Validation Engineering College Co-op |  | Troy, MI | 2026-11-12 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6ad92f35b0725dc268ddabe1) |
-| **Insulet Corporation** | Co-op, Quality Engineering: January-June (Onsite) |  | Acton, MA | 2026-11-12 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6abc9ea9fe3d1e10c0200f39) |
-| **MSA - The Safety Company** | Industrial Engineering Co-Op/Intern Spring 2027 - Murrysville | Spring 2027 | Murrysville, PA | 2026-11-10 ~9:48 AM | [Apply](https://jobright.ai/jobs/info/6aa0484f5b2d5633ef3bda68) |
-| **Coty** | Supply Chain AI & Digital Transformation Co-op Job Details / coty |  | Hunt Valley, MD | 2026-11-10 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6ae9a3ec43826864b0fba1dd) |
-| **Thermo Fisher Scientific** | Metrology Engineering Co-op |  | Rochester, NY | 2026-11-10 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6ac9a80b355bcebcb69e7df0) |
-| **RTX** | Customer Quality Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Burnsville, MN | 2026-11-10 ~7:26 AM | [Apply](https://jobright.ai/jobs/info/6ad6470054bbabbab06f61a9) |
-| **Precision Castparts** | Quality Engineer Co-op or Intern |  | Algona, WA | 2026-11-09 ~10:16 PM | [Apply](https://jobright.ai/jobs/info/6af266d562fb9f5fcd897626) |
-| **Federal Express Corporation** | Industrial Engineer Co-op (Spring 2027) | Spring 2027 | Moon Township, PA | 2026-11-09 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6af2349e1116f6f0a07674b6) |
-| **RTX** | Industrial Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Cedar Rapids, IA | 2026-11-09 | [Apply](https://jobright.ai/jobs/info/6af294b06d2bd34f89adb8d2) |
-| **FedEx** | Industrial Engineer Co-op (Spring 2027) | Spring 2027 | Moon Township, PA | 2026-11-08 | [Apply](https://jobright.ai/jobs/info/6af274f162fb9f5fcd897bcb) |
-| **Church & Dwight Co., Inc.** | 2027 Undergraduate Global Quality Co-Op (6 months) | 2027 | Princeton, NJ | 2026-11-07 ~3:24 PM | [Apply](https://jobright.ai/jobs/info/6a99ddba040e5c3d07599707) |
-| **BAE Systems, Inc.** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Summer/Fall 2027 | Cedar Rapids, IA | 2026-11-07 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6aef681940b5de2d2b310bef) |
-| **Johnson & Johnson MedTech** | DePuy Synthes Supply Chain Engineering Co-Op |  | Raynham, MA | 2026-11-07 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6aef37797bf8e8b9eaf7e3a0) |
-| **Johnson & Johnson MedTech** | DePuy Synthes Supply Chain Engineering Co-Op |  | Bridgewater, MA | 2026-11-07 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6aef36828022f8ddd319d144) |
-| **ASML** | Internship- Lean, Operational Excellence & Process Coordinator (Co-Op) |  | Chandler, AZ | 2026-11-05 ~10:13 PM | [Apply](https://jobright.ai/jobs/info/6aed03a7a2661405dc2c862b) |
-| **Entegris** | Industrial Engineering Co-Op |  | Bedford, MA | 2026-11-05 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6aa4c12e2ed333b4ea5c3e49) |
-| **Entegris** | Continuous Improvement Co-Op |  | Billerica, MA | 2026-11-05 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6aa1ca922f936e4a53dae246) |
-| **Chemtrade** | Co-op - Operations |  | Richmond, CA | 2026-11-04 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6aebb6d5fbe13dfb53df6beb) |
-| **Federal Express Corporation** | Industrial/Mechanical Engineer Co-op (Spring 2027) | Spring 2027 | Miami, FL | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb8803a0b134121d99babe) |
-| **RTX** | Industrial Engineer Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Coralville, IA | 2026-11-04 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6aea148e1ba298c77776f332) |
-| **Beckman Coulter Life Sciences** | Computer Science/Data AI Co-op Supply Chain |  | Indianapolis, IN | 2026-11-04 | [Apply](https://jobright.ai/jobs/info/6aecd32ea2661405dc2c6ae3) |
-| **MIT Lincoln Laboratory** | Microfab Industrial Eng. Co-Op / Microelectronics Laboratory (Jan - August 2027) - Group 08-35 Job Details / MIT Lincoln Laboratory | 2027 | Lexington, MA | 2026-11-03 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6ae9dc20b387e4d91fac623e) |
-| **FedEx** | Industrial/Mechanical Engineer Co-op (Spring 2027) | Spring 2027 | Miami, FL | 2026-11-03 | [Apply](https://jobright.ai/jobs/info/6aeb89a082f0ac077443ac3c) |
-| **Applied Materials** | 2027 Spring Purchasing Co-op (Billerica, MA) | Spring 2027 | Billerica, MA | 2026-11-02 ~3:09 PM | [Apply](https://jobright.ai/jobs/info/6ae65003d45dc30fb7d38c96) |
-| **FedEx** | Industrial Engineer Co-op (Summer 2027) | Summer 2027 | Moon Township, PA | 2026-11-01 | [Apply](https://jobright.ai/jobs/info/6ae8e677fb2cd420ace69f78) |
-| **Johnson & Johnson Innovative Medicine** | TDS Clinical Supply Chain Planning Co-Op |  | Malvern, PA | 2026-10-31 ~12:58 PM | [Apply](https://jobright.ai/jobs/info/6ae60410eab1f96730982a98) |
-| **RTX** | Operational Excellence (OPEX) Co-Op (January 2027) (Onsite) | 2027 | Santa Isabel, PR | 2026-10-30 ~10:03 PM | [Apply](https://jobright.ai/jobs/info/6ae4e190c3139b475b5b6d95) |
-| **NTPC – Northwest Territories Power Corporation** | Distribution Engineering Co-op Student - 4 Month Casual |  | Hay River, NT, Canada | 2026-10-30 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6ae5126177c09cb3bd4b195e) |
-| **HEAPY** | Spring 2027 Optimization Engineering Co-Op | Spring 2027 | Cincinnati, OH | 2026-10-29 ~11:01 AM | [Apply](https://jobright.ai/jobs/info/6ae342f1eab1f967309729e1) |
-| **Johnson & Johnson** | DePuy Synthes Supply Chain Engineering Co-Op |  | Raynham, MA | 2026-10-29 | [Apply](https://jobright.ai/jobs/info/6ae4c2e5d7424a2a828e8430) |
-| **RTX** | Industrial Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Coralville, IA | 2026-10-28 ~9:50 PM | [Apply](https://jobright.ai/jobs/info/6ae25f65de23f466ec8c5d26) |
-| **Anduril Industries** | Winter 2027 Supply Chain Analyst Co-op | Winter 2027 | Quincy, MA | 2026-10-28 ~12:16 PM | [Apply](https://jobright.ai/jobs/info/6aa991a26d0edc2d91b0a17c) |
-| **Ultralife Corporation** | Supply Chain Co-Op |  | Newark, NY | 2026-10-27 ~11:38 AM | [Apply](https://jobright.ai/jobs/info/6ae0b2e305a39c3e2c70b7f5) |
-| **Lutron Electronics** | Fall 2027 - Supply Chain Specialist Co-Op - Lehigh Valley, PA | Fall 2027 | Coopersburg, PA | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6acee3b970e50ec1b37f20a3) |
-| **Lutron Electronics** | Spring 2027 - Supply Chain Specialist Co-Op - Lehigh Valley, PA | Spring 2027 | Coopersburg, PA | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6acee3d24391691a335aed47) |
-| **Current Lighting** | Continuous Improvement / Manufacturing Engineering Co-op |  | East Flat Rock, NC | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae1f1871f9d9308370ac75b) |
-| **VEGA Americas, Inc.** | Supply Chain Co-Op - Spring 2027 | Spring 2027 | Mason, OH | 2026-10-26 ~3:39 PM | [Apply](https://jobright.ai/jobs/info/6acd196ae7a1d9333210ff10) |
-| **SEW-EURODRIVE - USA** | Industrial Gear Mechanical Engineering Co-Op |  | Wellford, SC | 2026-10-26 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6adf6d7a065c4e77efaf764c) |
-| **RTX** | Industrial Engineering Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Bellevue, IA | 2026-10-26 | [Apply](https://jobright.ai/jobs/info/6adfb9b09a8c91d5c3588839) |
-| **Flex** | Industrial Engineering Co-Op - Spring 2027 | Spring 2027 | Orangeburg, SC | 2026-10-25 ~12:44 PM | [Apply](https://jobright.ai/jobs/info/6a99a02f90a313642c65198a) |
-| **Regeneron** | 2027 Co-op Process Management, Operations & Continuous Improvement | 2027 | Tarrytown, New York | 2026-10-24 ~11:28 AM | [Apply](https://jobright.ai/jobs/info/6abfb810064da25272e058f7) |
-| **ITW** | Industrial Engineering Co-Op |  | Clearwater, FL | 2026-10-23 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6abe7a634ac55253f5d60c26) |
-| **J.D. Irving, Limited** | Continuous Improvement Engineering Co-op - Winter 2027 | Winter 2027 | Macon, Georgia | 2026-10-23 ~11:08 AM | [Apply](https://jobright.ai/jobs/info/6adb5e4a46a8cabdc1ff283f) |
-| **ZOLL Medical Corporation** | Operations Engineering Co-Op - Spring/Summer | Spring/Summer | Pittsburgh, PA | 2026-10-23 ~6:37 AM | [Apply](https://jobright.ai/jobs/info/6abe82934ac55253f5d61020) |
-| **Raytheon** | Industrial Engineering Co-Op (Spring/Summer 2027) | Spring/Summer 2027 | Cedar Rapids, IA | 2026-10-21 ~8:00 AM | [Apply](https://jobright.ai/jobs/info/6ad683cae4b94611ab83fafc) |
-| **Midcontinent Independent System Operator (MISO)** | 2027 Spring Co-op - Systems Operations Engineer | Spring 2027 | Carmel, IN | 2026-10-21 ~8:00 AM | [Apply](https://jobright.ai/jobs/info/6aa01c3cdbc0e60e37e0b742) |
-| **BioSpace** | 2027 Co-op Process Management, Operations & Continuous Improvement | 2027 | Tarrytown, NY | 2026-10-21 | [Apply](https://jobright.ai/jobs/info/6ad9947439284cd524287ada) |
-| **GE Aerospace** | Supply Chain Operations Co-op – US – Spring 2027 | Spring 2027 | Evendale, OH | 2026-10-20 ~11:46 AM | [Apply](https://jobright.ai/jobs/info/6a8279ecb5a0ac0e84a21118) |
-| **Raytheon** | Industrial Engineering Co-Op (Summer/Fall 2027) | Summer/Fall 2027 | Cedar Rapids, IA | 2026-10-20 ~8:13 AM | [Apply](https://jobright.ai/jobs/info/6ad13dc7a4f99fef81942fbf) |
-| **GE Vernova** | Part Time Supply Chain Co-Op |  | Allentown, PA | 2026-10-19 ~9:36 PM | [Apply](https://jobright.ai/jobs/info/6ad680ac54bbabbab06f8e99) |
-| **Coty** | Supply Chain AI & Digital Transformation Co-op |  | Hunt Valley, MD | 2026-10-19 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6ad679863dc655658d8e658d) |
-| **GE Aerospace** | Supply Chain Operations Co-op – US – Fall 2027 | Fall 2027 | Evendale, OH | 2026-10-19 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a827a1bb5a0ac0e84a21129) |
-| **Precision Castparts** | Operations Co-op / Intern - Deer Creek |  | Milwaukie, OR | 2026-10-17 ~1:19 PM | [Apply](https://jobright.ai/jobs/info/6ad391265290d4375c457172) |
-| **Emerson** | Operations Engineering Co-Op (Spring Semester - January 2027 Start) | Spring 2027 | 4725 Highway 75 S, Sherman, TX 75090 | 2026-10-17 ~8:51 AM | [Apply](https://jobright.ai/jobs/info/6a99e635138838706059148f) |
-| **ZOLL Medical Corporation** | Human Factors and Usability Engineering Co-op |  | Pittsburgh, PA | 2026-10-17 ~8:37 AM | [Apply](https://jobright.ai/jobs/info/6ab69c8e9d4843569fe4e397) |
-| **OLEDWorks** | OLED Industrial Engineering Co-op |  | Rochester, NY | 2026-10-15 ~4:38 PM | [Apply](https://jobright.ai/jobs/info/6ad124d83d3a5aa909b3846c) |
-| **Rennscot MFG** | Industrial Engineering Co-Op |  | Woburn, MA | 2026-10-15 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6ad102c4a4f99fef81940fbf) |
-| **Entegris** | Continuous Improvement Co-Op |  | Colorado Springs, CO | 2026-10-14 | [Apply](https://jobright.ai/jobs/info/6aa5e91d654b2a9424cf5de5) |
-| **Collins Aerospace** | Industrial Engineer Co-op (Spring/Summer 2027) | Spring/Summer 2027 | Coralville, IA | 2026-10-13 ~7:39 PM | [Apply](https://jobright.ai/jobs/info/6acea37ebb78de94580d76cc) |
-| **GE Aerospace** | Supply Chain Operations Co-op – US – Fall 2027 - Returning Students | Fall 2027 | Evendale | 2026-10-12 ~5:21 PM | [Apply](https://jobright.ai/jobs/info/6accf426e7a1d9333210f310) |
-| **Textron** | Spring Co-Op - Production Control & Logistics - Fabrication | Spring | Wichita, KS | 2026-10-12 ~1:28 PM | [Apply](https://jobright.ai/jobs/info/6accfdbed113c967e3c7b85b) |
-| **BAE Systems** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Spring/Summer, 2027 | Spring/Summer 2027 | Cedar Rapids, IA | 2026-10-11 ~4:16 PM | [Apply](https://jobright.ai/jobs/info/6a4e6df9fc327f422fef2ad7) |
-| **Johnson & Johnson MedTech** | Operational Excellence Engineering Co-Op |  | Danvers, MA | 2026-10-10 ~7:40 PM | [Apply](https://jobright.ai/jobs/info/6aae0466de327d3e210d4dc3) |
-| **Brunswick Corporation** | Mercury Marine: Continuous Improvement Co-op |  | Fond du Lac, WI | 2026-10-08 ~2:40 PM | [Apply](https://jobright.ai/jobs/info/6a8deb22581f2d7bfdfe9f26) |
-| **The Mosaic Company** | Operations Engineering Co-op/Intern - Summer 2027 | Summer 2027 | Bartow, FL | 2026-10-08 ~8:09 AM | [Apply](https://jobright.ai/jobs/info/6aaaa8728e1bf0f764af5879) |
-| **Entegris** | Continuous Improvement Engineer Co-Op |  | San Luis Obispo, CA | 2026-10-08 ~8:09 AM | [Apply](https://jobright.ai/jobs/info/6aaaaa13f6bd9d2d17c18957) |
-| **Skyworks Solutions, Inc.** | Digital Supply Chain Summer/Fall Co-Op (June-Dec '27) | Summer/Fall | Irvine, CA | 2026-10-06 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6ac599530e027c0f3b3afab9) |
-| **Caterpillar Inc.** | 2026 Supply Chain Co-Op | 2026 | Cary, NC | 2026-10-06 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ac40748d9621c5b2839f30c) |
-| **NX Automotive Logistics USA, Inc.** | Spring 2027 - Industrial Engineering Co-op | Spring 2027 | East Liberty, OH | 2026-10-06 ~2:50 PM | [Apply](https://jobright.ai/jobs/info/6ac527974ac55253f5d74d8e) |
-| **Johnson & Johnson Innovative Medicine** | Supply Chain 2027 Co-op/Intern | 2027 | Raritan, NJ | 2026-10-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aa8163d930bff471a2a50bc) |
-| **Johnson & Johnson Innovative Medicine** | Supply Chain 2027 Co-op/Intern | 2027 | Titusville, NJ | 2026-10-06 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6aa8164f3a9f0a4fe6f170e1) |
-| **Lennox** | Continuous Improvement Co-Op |  | Marshalltown, IA | 2026-10-06 ~11:39 AM | [Apply](https://jobright.ai/jobs/info/6aa8249a654b2a9424cfaf61) |
-| **Gradian Thermal Solutions** | Lean Engineering Co-op (51100) |  | Dayton, MN | 2026-10-04 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6a6bb78032f9300c3a3e0830) |
-| **Altec** | Operations Supply Chain Co-op |  | Daleville, VA | 2026-10-03 ~8:39 AM | [Apply](https://jobright.ai/jobs/info/6aa4628c422289703bd666be) |
-| **Johnson & Johnson MedTech** | Supply Chain Co-Op |  | New Brunswick, NJ | 2026-10-02 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6ac029ed0e027c0f3b3a02de) |
