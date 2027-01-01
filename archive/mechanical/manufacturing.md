@@ -1957,8 +1957,8 @@
 | **S&C Electric Company** | Manufacturing Quality Engineer I | Chicago, IL | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69c8f082e565c26a70032c0e) |
 | **Regal Rexnord** | Cnc Milling | Cleveland, OH | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69f4ff3643a25828a8d160f4) |
 | **Invio Automation** | Manufacturing Leadership Intern | New Baltimore, MI | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a3befb68bfad862bc9985c8) |
-| **KCC Companies** | Manufacturing Engineering Intern - Technology Location | Louisville, KY | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a42db876faf7560609684ff) |
-| **Impulse Space** | Manufacturing Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b45d7b097d2df3b849) |
 | **Zipline** | Quality & Manufacturing Intern (Fall 2026) | South San Francisco, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a11000212f8b43cf3988a8f) |
 | **ReadyOne Industries** | Junior Manufacturing Engineer | ReadyOne Industries 1414 Ability Dr - El Paso, TX 79936 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a440f6a0153061b8b3df20b) |
+| **KCC Companies** | Manufacturing Engineering Intern - Technology Location | Louisville, KY | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42db876faf7560609684ff) |
+| **Impulse Space** | Manufacturing Engineering Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a4990b45d7b097d2df3b849) |
 | **BAE Systems, Inc.** | Manufacturing Engineer | Endicott, New York | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2213dd7c30cc2cc516d46c) |

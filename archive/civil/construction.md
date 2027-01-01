@@ -2,11 +2,13 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,382 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,384 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **PCL Construction** | Field Engineer Intern Job Details / PCL Construction | Texas | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0954c3adc437cecf368) |
+| **PCL Construction** | Field Engineer Intern Job Details / PCL Construction | Colorado | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab09b4c3adc437cecf36e) |
+| ↳ | HSE Internship- Summer 2027 Job Details / PCL Construction | Glendale, CA | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0993a69033df225b5b4) |
+| ↳ | Field Engineer Intern Job Details / PCL Construction | Texas | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0954c3adc437cecf368) |
 | **Shirley Contracting Company, LLC** | Engineer (Civil Construction Management) | Chantilly, VA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ad91441950ef68d5184dcbb) |
 | **PCL Construction** | Field Engineer- Spring 2027 Grads Job Details / PCL Construction | Glendale, CA | Entry-level job | 2026-10-22 ~10:39 PM | [Apply](https://jobright.ai/jobs/info/6ab40573d2f5fbd604be0fac) |
 | **Teklus Companies** | Field Engineer - Industrial Construction | Mesa, AZ | Entry-level job | 2026-10-22 ~6:39 PM | [Apply](https://jobright.ai/jobs/info/6ada6f683a69033df2258eca) |

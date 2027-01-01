@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Electrical Engineering Internship Summer 2027 | Northern New Jersey | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b0713cffbcb892eea5e01e2) |
 | **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a9788d8e4e60e4b8da5e3b9) |
 | ↳ | Structures/Mechanical Engineering Intern - Fall 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a9778e6246d697dcee056cf) |
 | **BAE Systems** | Engineering Intern III, Summer 2027 | New York, NY | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa5591f930bff471a29e52e) |
@@ -439,7 +440,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Mission Technologies, a division of HII** | Systems Engineer I - Navy Training Systems - 31319 | Virginia Beach, VA | Entry-level job | 2026-12-23 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f99565f38f8f66eaa22e9) |
 | **BAE Systems** | Component Engineer - Entry Level | Fort Wayne, IN | Entry-level job | 2026-12-23 ~2:34 PM | [Apply](https://jobright.ai/jobs/info/6aaa99284be87a72913a044f) |
 | ↳ | Electrical Engineering Internship Summer 2027 | Wayne, NJ | Internship | 2026-12-23 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b0712d9fbcb892eea5e0118) |
-| ↳ | Electrical Engineering Internship Summer 2027 | Northern New Jersey | Internship | 2026-12-23 ~2:16 PM | [Apply](https://jobright.ai/jobs/info/6b0713cffbcb892eea5e01e2) |
 | **Raytheon** | Electrical Engineer I | Portsmouth, Rhode Island | Entry-level job | 2026-12-23 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae8c036777c336eb6d65d00) |
 | **BAE Systems** | Production Support Mechanical Engineer I | Nashua, NH | Entry-level job | 2026-12-23 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6b1a5f55251d77672327eec4) |
 | ↳ | M&amp;S Engineering Intern, Summer 2027 | Rockville, MD | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6b06fd666c5083822fdc5d30) |

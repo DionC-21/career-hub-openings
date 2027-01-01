@@ -6,10 +6,10 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Civil (general)](civil-general.md) | 1,500 | 209 | [1,434](../../archive/civil/civil-general.md) |
-| [Construction](construction.md) | 1,500 | 231 | [1,382](../../archive/civil/construction.md) |
-| [Structural](structural.md) | 1,500 | 223 | [1,220](../../archive/civil/structural.md) |
-| [Transportation](transportation.md) | 1,230 | 165 | [730](../../archive/civil/transportation.md) |
+| [Civil (general)](civil-general.md) | 1,500 | 218 | [1,438](../../archive/civil/civil-general.md) |
+| [Construction](construction.md) | 1,500 | 233 | [1,384](../../archive/civil/construction.md) |
+| [Structural](structural.md) | 1,500 | 226 | [1,220](../../archive/civil/structural.md) |
+| [Transportation](transportation.md) | 1,230 | 167 | [730](../../archive/civil/transportation.md) |
 | [Water](water.md) | 860 | 119 | [494](../../archive/civil/water.md) |
 | [Geotechnical](geotechnical.md) | 569 | 102 | [243](../../archive/civil/geotechnical.md) |
 | [Environmental](environmental.md) | 392 | 41 | [293](../../archive/civil/environmental.md) |

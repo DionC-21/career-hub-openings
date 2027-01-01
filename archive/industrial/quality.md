@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,504 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+2,506 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ascendria Consulting** | Quality Engineering Intern | Broomfield, CO | Internship | 2026-11-05 ~4:14 PM | [Apply](https://jobright.ai/jobs/info/6aecd48d3a3fa7f03ea8991a) |
+| **Sappi** | Reliability Engineer Co-op Job Details / Sappi | Cloquet, MN | Internship | 2026-11-05 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6aecb7f23967d67f6359efc4) |
 | **Blount Fine Foods** | Food Safety and Quality Intern | Fall River, MA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aeca970465e3d23713804ec) |
 | **SMC Ltd** | Quality Engineer I or II | Santa Rosa, CA | Entry-level job | 2026-11-05 ~12:36 PM | [Apply](https://jobright.ai/jobs/info/6ad0042bc9f40bec907ff655) |
 | **Nestlé** | Quality Assurance Management Development Associate | Davenport, IA | Entry-level job | 2026-11-05 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6a7a03caa26ccc369f83c0ea) |

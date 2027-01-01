@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
+| **FormFactor Inc.** | Field Service Engineer, Probe Card | Beaverton, OR, US | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a10e45b69bd827926af0e9a) |
+| ↳ | Field Service Engineer, Probe Card | Beaverton, OR | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a541aebd007ee02d95fdbd0) |
+| ↳ | Field Service Engineer, Probe Card | Beaverton, OR | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6977eac488e2b47213bbeb5b) |
 | **Affiliated Engineers, Inc.** | Commissioning Intern | Madison, WI | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369c484d43cd23618cea84) |
 | **Nissan Motor Corporation** | Maintenance Engineering Intern - Summer 2027 - Canton, MS | Canton, MS | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6ae122eb05a39c3e2c7105ae) |
 | **KLA** | Semiconductor Field Service Engineer - New College Grads | Boise, ID | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6afe31980324c008a17e5646) |
@@ -233,7 +237,6 @@
 | ↳ | Field Service Engineer - Industrial Automation | Los Angeles, CA | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4f73313803f205817a4) |
 | ↳ | Field Service Engineer - Industrial Automation | Miami, FL | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4e37f1a1669054d3a43) |
 | ↳ | Field Service Engineer - Industrial Automation | Oak Park, MI | Entry-level job | 2026-12-17 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6b21d4ea7f1a1669054d3a48) |
-| **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
 | **Danaher** | Field Service Engineer - Cooperstown, NY/remote | Syracuse, NY | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b07403220135524ca72b324) |
 | **Westinghouse Electric Company** | Associate Field Service Engineer Job Details / Westinghouse Electric Company, LLC | Madison, Pennsylvania | Entry-level job | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6af547ac3a9a26aee70a3c16) |
 | **Scientific Safety Alliance, an Inc. 5000 Company** | Field Service Engineer - Controlled Environments - Biotech | Milwaukee, WI | Entry-level job | 2026-12-17 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6ab15ce9191d8c340dbda229) |
@@ -281,7 +284,6 @@
 | **ST Engineering MRAS** | Facilities Engineer I | Middle River, MD | Entry-level job | 2026-12-14 ~6:37 PM | [Apply](https://jobright.ai/jobs/info/6b206a71a3e8a71b2c7e051a) |
 | **ENFRA** | Commissioning Intern | Little Rock, AR | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2034cf999440b862fdb2a0) |
 | **Fresenius Kabi USA** | Field Service Engineer (Jacksonville, FL) | United States | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b2004deb85f755e2216c8d1) |
-| **FormFactor Inc.** | Field Service Engineer, Probe Card | Beaverton, OR | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6a541aebd007ee02d95fdbd0) |
 | **Ecolab** | Operation & Maintenance Engineer (System Owner) | Phoenix, AZ | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b201fa40f54700d3388d676) |
 | **Superior** | Commissioning Internship - Summer 2027 | Columbus, OH | Internship | 2026-12-14 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6b05a5b12835ccc63ff537d0) |
 | **CNH** | Plant Engineering Intern | New Holland, PA | Internship | 2026-12-14 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6aa52926654b2a9424cf3156) |
@@ -530,8 +532,6 @@
 | **Elekta** | Associate Field Service Engineer - Baton Rouge/Shreveport, LA | Louisiana - Home Based, US | Entry-level job | 2026-11-18 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6a1b551d6b135014dbc8e812) |
 | **Veolia** | Instrumentation & Equipment Engineering Intern | Cary, NC | Internship | 2026-11-18 ~3:12 PM | [Apply](https://jobright.ai/jobs/info/6afde377f170d82b3966f058) |
 | **Analog Devices** | Equipment Engineering Intern | Wilmington, MA | Internship | 2026-11-18 ~3:12 PM | [Apply](https://jobright.ai/jobs/info/6afdeb9c0cde47528ec0ff8b) |
-| **FormFactor Inc.** | Field Service Engineer, Probe Card | Beaverton, OR, US | Entry-level job | 2026-11-18 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a10e45b69bd827926af0e9a) |
-| ↳ | Field Service Engineer, Probe Card | Beaverton, OR | Entry-level job | 2026-11-18 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6977eac488e2b47213bbeb5b) |
 | **Metropolitan Utilities District** | Intern - Plant Engineering | Omaha, NE | Internship | 2026-11-18 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6afdc5518cffea7c97c8ca56) |
 | **Danaher** | Field Service Engineer - Minneapolis, MN | Minneapolis, MN | Entry-level job | 2026-11-18 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6ae0ff85de23f466ec8bb26d) |
 | **Repeat Business Systems, Inc** | Field Service Engineer for Imaging/Mailing | Liverpool, NY | Entry-level job | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afe9ddc5695a992780abf74) |

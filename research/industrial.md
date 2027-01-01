@@ -12,7 +12,18 @@
 | [RIT Advanced Manufacturing for Biomedical Applications REU](https://www.rit.edu/engineeringtechnology/nsf-reu-advanced-manufacturing-biomedical-applications) | Feb 5, 2027 | May 30 – Aug 7, 2027 | $7,000, housing, $1,000 for meals | Rochester, NY | No research experience needed |
 | [Georgia Tech SURE](https://sure.gatech.edu/) | Feb 15, 2027 | 10 weeks |  | Atlanta, GA | Rising juniors and seniors in any computing, engineering or science major at a US school |
 
-## Company programs, fellowships and lab internships
+## Cohorts and fellowships
+
+A cohort is a group that starts and finishes together: a paid fellowship, a free course taught live, or a mentored program. Most take applications for a few weeks once or twice a year, so the date matters more than for a job posting.
+
+| Name | From | Apply by | Pay or award | Note |
+| --- | --- | --- | --- | --- |
+| [Claude Corps fellowship (Cohort 3)](https://www.codepath.org/claude-corps) | Anthropic and CodePath | Feb 28, 2027 | $85,000 salary and benefits | Twelve months, full time, building AI tools inside a nonprofit, starting August 2027. Age 18 or older, allowed to work in the US, early in your career; no degree or coding background needed. Students can apply only if they would not have to pause their studies. Finish the free AI Fluency and Claude 101 courses first. Some listings give January 31 as the deadline, so apply early |
+| [Claude Campus: Builder Club leads and Campus Ambassadors](https://claude.com/programs/campus) | Anthropic | See page | $3,600 stipend | Lead a Claude Builder Club on your campus for a school year, with API credits for members. The 2026 to 2027 group is closed; applications were open September 1 to 12, so look again in late summer. Any student can join a club that already exists |
+| [L'SPACE Mission Concept Academy and proposal writing academy (NPWEE)](https://www.lspace.asu.edu/mission-concept-academy) | NASA L'SPACE Program (Arizona State University) | See page | Free | Free online NASA team academies, about 15 weeks with a live session one evening a week plus 10 to 20 hours of team work. For US citizens and permanent residents who are sophomores or above at a US college. Spring 2027 (January 19 to April 25) closed December 20, 2026; fall dates are not posted yet |
+| [OpenAI Student Collective campus leads](https://openai.com/student-collective/) | OpenAI | See page | Stipend each semester | Undergraduates lead AI workshops and weekly build hours on their campus for a school year, 4 to 6 hours a week, in pairs. The 2026 to 2027 group is closed in the US; it asked for graduation after December 2027, and the next dates are not posted yet |
+
+## Company programs and lab internships
 
 | Name | From | Apply by | Pay or award | Note |
 | --- | --- | --- | --- | --- |

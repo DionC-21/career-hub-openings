@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-632 postings from the last 90 days, newest first. Updated 2026-12-31.
+631 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -520,7 +520,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Apple** | Silicon Photonics Process Integration Engineer | Cupertino, CA | Entry-level job | 2026-11-02 9:29 PM | [Apply](https://jobs.apple.com/en-us/details/200693031) |
 | **AMAX** | Junior System Engineer | Fremont, CA | Entry-level job | 2026-11-02 9:20 PM | [Apply](https://apply.workable.com/amax-1/j/C8FD3B365F/apply) |
 | **Keysight Technologies** | IC Test Engineer | Santa Rosa, CA | Entry-level job | 2026-11-02 8:21 PM | [Apply](https://jobs.keysight.com/jobs/55322?icims=1) |
-| **Proper Voltage** | Associate Electrical Engineer | Carlsbad, CA | Entry-level job | 2026-11-02 6:29 PM | [Apply](https://ats.rippling.com/proper-voltage/jobs/7d272a91-31f4-4532-ba1d-9bbdc54672b4) |
 | **Metalenz** | Meta-Optics Intern | Boston, MA | Internship | 2026-11-02 10:36 AM | [Apply](https://jobs.ashbyhq.com/metalenz/c8150d66-9f72-4508-ac94-8a7efa54e206/application?embed=true) |
 | **Qualcomm** | Associate Calibration Engineer - Calibration Engineering | San Diego, CA | Entry-level job | 2026-11-02 2:46 AM | [Apply](https://qualcomm.eightfold.ai/careers/job/446721831785) |
 | **Teledyne** | Component Engineer | El Segundo, CA | Entry-level job | 2026-11-02 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---El-Segundo-CA/Component-Engineer_REQ37241-1) |

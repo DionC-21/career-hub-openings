@@ -12,7 +12,7 @@ Written 2026-12-31 by `review.py`. Everything else refreshes by itself.
 
 ## `company_programs.json`
 
-359 entries, 0 ended, 0 not checked in 180 days.
+372 entries, 0 ended, 0 not checked in 180 days.
 
 ## `research_seed.json`
 

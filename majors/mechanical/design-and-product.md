@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **GTI Energy** | Intern - Mechanical Design & Analysis (Summer 2027) | Des Plaines, IL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ae16b681f9d9308370aa4fa) |
 | **Littelfuse** | New Product Development Engineering Intern | Champaign, IL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b130f9e593d8542eff53cc7) |
 | **MacLean Power Systems** | Design Engineer | Mankato, MN | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b368a52d5e448a481eb7fc5) |
 | **Legence** | Mechanical Designer | Golden, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adfc4340a4cc7090f982edf) |
@@ -1387,7 +1388,6 @@
 | **Paul Mueller Company** | DESIGN ENGINEER I | Springfield, Missouri | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6adb4ca99e3e874dbfb9f4a5) |
 | **Lutron Electronics** | Spring 2027 - Packaging Engineering Co-Op - Austin, TX | Austin, TX | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6acee3964f3229123da3e4f3) |
 | **Integer Consulting** | R&D Engineer I | Plymouth, MN | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae27be4eb7e8f715a60e8ca) |
-| **GTI Energy** | Intern - Mechanical Design & Analysis (Summer 2027) | Des Plaines, IL | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae16b681f9d9308370aa4fa) |
 | **JMT** | Water/Wastewater Design Engineer | New York City metropolitan area | Entry-level job | 2026-10-26 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6adfe3ac9e3e874dbfbb146d) |
 | **Solar Turbines** | Entry Level Mechanical Design Engineer | San Diego, CA | Entry-level job | 2026-10-26 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6adfd4b9c5c64fa3d9cc007b) |
 | **Merciv** | Serova - Founding Product Engineer | San Francisco, CA | Entry-level job | 2026-10-26 ~8:39 PM | [Apply](https://jobright.ai/jobs/info/6acd4a663c831dc4086c1964) |

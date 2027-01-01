@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Kaleidoscope Innovation** | Human Factors Intern | Cincinnati, OH | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b12657359467c9f3c09ad9d) |
 | **AbbVie** | 2027 Human Factors Center of Excellence Intern | North Chicago, IL | Internship | 2026-12-29 ~10:52 AM | [Apply](https://jobright.ai/jobs/info/6b16f444bacfefb9f725a95f) |
 | **Hubbell Incorporated** | 2027 Summer Intern: EHS - Occupational Ergonomics | Oklahoma City, OK | Internship | 2026-12-26 ~9:22 AM | [Apply](https://jobright.ai/jobs/info/6af863db86a9b19681af9b06) |
 | **International** | Entry-Level Human Factors and Ergonomics Engineer | Lisle, IL | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22caf7714c4b0694cee5c6) |
@@ -21,7 +22,6 @@
 | **PA Consulting** | Human Factors Engineer / Consultant | Boston, MA | Entry-level job | 2026-11-25 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6af4cd5dcbd2ee75d155d247) |
 | **OXOS Medical** | Human Factors Intern | Atlanta, GA | Internship | 2026-11-19 ~2:14 PM | [Apply](https://jobright.ai/jobs/info/6aff30a472b9be368528f679) |
 | **Merck** | 2027 Future Talent Program - Device Development & Technology - Systems & Human Factors Engineering - Co-op | Rahway, NJ | Internship | 2026-11-19 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6ae26abf05a39c3e2c71a3af) |
-| **Kaleidoscope Innovation** | Human Factors Intern | Cincinnati, OH | Internship | 2026-11-18 ~12:59 PM | [Apply](https://jobright.ai/jobs/info/6adb0a39c5c64fa3d9cad5f2) |
 | **Northrop Grumman** | 2027 Intern - Human Factors Engineering | Melbourne, FL | Internship | 2026-11-18 | [Apply](https://jobright.ai/jobs/info/6afc9cf794232f5ac42cfd2a) |
 | **Consulting US** | Human Factors Engineer / Consultant | Boston, Kentucky | Entry-level job | 2026-11-12 ~5:37 AM | [Apply](https://jobright.ai/jobs/info/6af581ec19170ead30588349) |
 | **REGENT** | Human Factors Intern (Summer) | North Kingstown, RI | Internship | 2026-11-09 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6af27b028cbcfef4a59dc636) |

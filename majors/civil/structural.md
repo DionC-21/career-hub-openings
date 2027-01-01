@@ -6,6 +6,11 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Encorus Group** | Structural Engineering Intern | Depew, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2434ed155d4348d2e2d16f) |
+| **KPFF Consulting Engineers** | Entry-Level Structural Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bbd12b2a00ec06fcd7e2) |
+| ↳ | Structural Engineer (0-3 years experience) | Seattle, WA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b0f70a0a82a4233599bafd3) |
+| ↳ | Structural Engineer (0-3 years experience) | Tacoma, WA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b0f70c85f38f8f66eaa0d63) |
+| ↳ | Entry Level Structural Engineer | Austin, TX | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b1c7c1e5ce7b69084d9e16a) |
 | **Valmont Industries, Inc.** | Civil/Structural Engineering Intern | Bellville, TX | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a975229b22f636c81417569) |
 | ↳ | Civil/Structural Engineering Intern | Tuscaloosa, AL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a982b0baf954907d6571b72) |
 | **Tetra Tech** | Structural Engineer Intern | Marlborough, MA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369c0b2b2a00ec06fcd10f) |
@@ -45,10 +50,8 @@
 | ↳ | Structural Engineering Intern - Summer 2027 | Goshen, NY | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6af23d7e1116f6f0a07679ba) |
 | **KPFF Consulting Engineers** | 2027 Structural Engineering Intern | Boise, ID | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6a95e6cf4c22023a07936b7b) |
 | ↳ | Structural Engineering Intern | Long Beach, CA | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b356694d57a28677af87e21) |
-| ↳ | Structural Engineer (0-3 years experience) | Tacoma, WA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b0f70c85f38f8f66eaa0d63) |
 | **ITW** | Engineer - TrusSteel (Civil/Structural) | Earth City, MO | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6af75f66e3d8d612bf422c28) |
 | **GPD Group** | Civil Structural Engineer Co-op | Atlanta, GA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6aa89aa03a9f0a4fe6f1a016) |
-| **KPFF Consulting Engineers** | Structural Engineer (0-3 years experience) | Seattle, WA | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b3546f523c9935090aebf4d) |
 | **WSP in the U.S.** | Early Career Structural Engineer (Buildings) | Irvine, CA | Entry-level job | 2026-12-30 ~1:34 PM | [Apply](https://jobright.ai/jobs/info/6afb74e1c96cba79575bf236) |
 | **State of Missouri** | Technical Intern (Structural Technician) | Jefferson City, MO | Internship | 2026-12-30 ~12:55 PM | [Apply](https://jobright.ai/jobs/info/6b3531b854de026ba79fa4ed) |
 | **VAA LLC** | Entry-Level Structural Technician I & II (Hybrid) | Minneapolis, MN | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b1b62c6cff1146cbfb4bada) |
@@ -389,7 +392,6 @@
 | **Walter P Moore** | Structural Intern | Houston, TX | Internship | 2026-12-17 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b242fcde1324869ae9fdd73) |
 | ↳ | Structural Intern | Los Angeles, CA | Internship | 2026-12-17 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b242fe2155d4348d2e2cef6) |
 | **HDR** | Bridge Engineering Intern | Indianapolis, IN | Internship | 2026-12-17 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b242f34d32cd76f641e6b0f) |
-| **Encorus Group** | Structural Engineering Intern | Depew, NY | Internship | 2026-12-17 ~4:28 PM | [Apply](https://jobright.ai/jobs/info/6b2434ed155d4348d2e2d16f) |
 | **Kingfish Coastal Engineering & Permitting** | Structural Engineer in Training | Bradenton, FL | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b2433fee1324869ae9fe044) |
 | **Exponent** | Structural Engineer/Associate (Infrastructure Risk) (Ph.D.) | Menlo Park, CA | Entry-level job | 2026-12-17 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0f14f09494bbeafd9b0477) |
 | **Sargent & Lundy** | Structural Engineering Intern - Nuclear (Summer 2027) | Minneapolis, MN | Internship | 2026-12-17 ~1:12 PM | [Apply](https://jobright.ai/jobs/info/6a95f44d3843db01599088f6) |
@@ -580,8 +582,6 @@
 | **Kleinfelder** | Structural Engineer - Vertical Design | Hunt Valley, MD | Entry-level job | 2026-12-12 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6b00804bdfa58e4c244dbc95) |
 | **Jacobs** | Entry Level Structural Engineer | Philadelphia, PA | Entry-level job | 2026-12-12 | [Apply](https://jobright.ai/jobs/info/6ac8eb9bd4a5a0370740fc51) |
 | **State of Indiana** | Bridge Inspection Engineering Assistant | Crawfordsville, IN | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c80482e69ff207dfbbf2c) |
-| **KPFF Consulting Engineers** | Entry-Level Structural Engineer | San Francisco, CA | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6a51d01b8d7d3e6cf1cc346c) |
-| ↳ | Entry Level Structural Engineer | Austin, TX | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c7c1e5ce7b69084d9e16a) |
 | **WSP** | Structural Engineering Intern- Summer 2027 | Herndon, VA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6aaaf3388e1bf0f764af776e) |
 | **Simpson Gumpertz & Heger (SGH)** | Technical Intern, Advanced Structural Analysis Summer 2027 | Oakland, CA | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c597749b4975ff6bde57f) |
 | **EXP** | Structural Designer/Engineer | 205 North Michigan Avenue, Chicago, IL, 60601, US | Entry-level job | 2026-12-11 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6a3125a035e80310003a53ef) |

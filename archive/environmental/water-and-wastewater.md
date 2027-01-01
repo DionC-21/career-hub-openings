@@ -157,8 +157,8 @@
 | ↳ | Environmental Engineering Intern - Water Services (Summer 2027!) | Manchester, NH | Internship | 2026-09-15 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6aa9b8d23387a3d9b67d653a) |
 | **GPI / Greenman-Pedersen, Inc.** | Civil/Structural/Highway/Water Resources Engineering Internships (Summer 2027) | Shelton, CT | Internship | 2026-09-15 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6aa9b1e46d0edc2d91b0aaf5) |
 | **Dewberry** | Water/Wastewater Engineering Intern | Parsippany, NJ | Internship | 2026-09-15 ~6:25 PM | [Apply](https://jobright.ai/jobs/info/6a9723c6e4e60e4b8da5c4cf) |
-| **Simpson Gumpertz & Heger (SGH)** | Field Engineer (Entry-level) – Water Infrastructure | Houston, Texas | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2035564bdf8a5a96bcf0f2) |
-| ↳ | Field Engineer (Entry-level) - Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a1ee421c5277c00c6481337) |
+| **Simpson Gumpertz & Heger (SGH)** | Field Engineer (Entry-level) - Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a1ee421c5277c00c6481337) |
+| ↳ | Field Engineer (Entry-level) – Water Infrastructure | Houston, Texas | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2035564bdf8a5a96bcf0f2) |
 | **ASRC Industrial** | Wastewater Treatment Systems Engineer - Fernald, OH | Fernald, Ohio | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aa95caa28e24cb385139ffe) |
 | **Black & Veatch** | Process Engineer Intern - Wastewater | Kansas City, MO | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9ed40eff87f571fc9c94b) |
 | **Eurofins** | Scientist I (GCMS) - Eurofins Drinking Water and Wastewater West, LLC - Pomona, CA | Pomona, California | Entry-level job | 2026-09-14 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6a8f7f727c32860d14cf6007) |

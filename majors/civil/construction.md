@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Lewoint** | Pre-Construction Internship | Chicago, IL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36c5036887318a209d1698) |
+| **McKinstry** | Construction Project Engineer Intern | Bozeman, MT | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36ac11d5e448a481eb8850) |
 | **Turner Construction Company** | Summer 2027 Construction Intern - Chicago | Chicago, IL | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368edc58d1f68124152f17) |
 | ↳ | Summer 2027 Construction Intern - Cincinnati | Cincinnati, OH | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368f3edc2f7ffbf87d8568) |
 | **McKinstry** | Construction Project Engineer Intern | Austin, TX | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afdffe38cffea7c97c8f2ef) |
@@ -1504,5 +1506,3 @@
 | ↳ | Solar Field Engineer Intern 1 Job Details / PCL Construction | Oregon | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab104950ef68d51859d16) |
 | ↳ | Field Engineer Intern Job Details / PCL Construction | Boise, ID | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0b454bbabbab07187f7) |
 | ↳ | Field Engineer Intern Job Details / PCL Construction | Phoenix, AZ | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0a24c3adc437cecf378) |
-| ↳ | Field Engineer Intern Job Details / PCL Construction | Colorado | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab09b4c3adc437cecf36e) |
-| ↳ | HSE Internship- Summer 2027 Job Details / PCL Construction | Glendale, CA | Internship | 2026-10-22 ~11:05 PM | [Apply](https://jobright.ai/jobs/info/6adab0993a69033df225b5b4) |

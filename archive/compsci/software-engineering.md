@@ -6,7 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Lowe's Companies, Inc.** | Exploratory Software Engineering - Undergrad Internship - Summer 2027 | Charlotte, NC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aa8ba1410b1cd4f41603b32) |
+| **Adobe** | Software Development Engineer - 2027 University Graduate | Seattle, WA | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082fe5db7d5b78193cb07) |
+| **Lowe's Companies, Inc.** | Software Engineer – Undergrad Internship – Summer 2027 | Charlotte, NC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aa863d182e82a31997c5b12) |
+| ↳ | Exploratory Software Engineering - Undergrad Internship - Summer 2027 | Charlotte, NC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aa8ba1410b1cd4f41603b32) |
 | **Intel** | Software Engineer Undergraduate Intern | Hillsboro, OR | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6b207415a3e8a71b2c7e08ba) |
 | **PayPal** | Software Engineer | Scottsdale, AZ | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b1bc0e958dcd03488775b) |
 | **General Atomics Aeronautical Systems** | Software Developer I | Poway, CA | Entry-level job | 2026-12-14 ~7:38 PM | [Apply](https://jobright.ai/jobs/info/6b2079664ae9a950287bd9e9) |
@@ -3004,5 +3006,3 @@
 | **KBR, Inc.** | Junior Software Engineer | El Segundo, CA | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae243096679108488c496c5) |
 | **Hakkōda, an IBM Company** | Intern Software Engineer / Agent Engineer - EDA - Poughkeepsie 2027 | Poughkeepsie, NY | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae16f811f9d9308370aa63f) |
 | **Great American Insurance Company** | Emerging Technology Intern | Cincinnati, OH | Internship | 2026-10-27 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801) |
-| **General Dynamics Mission Systems** | Software Engineer Intern | Scottsdale, AZ | Internship | 2026-10-27 | [Apply](https://careers-gdms.icims.com/jobs/75626/job?mobile=true&needsRedirect=false) |
-| **Chatham Financial** | Software Engineer Intern | Denver, CO | Internship | 2026-10-27 | [Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349) |

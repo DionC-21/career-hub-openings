@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Hazen and Sawyer** | Water/Wastewater Engineering Internship | Independence, OH | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b1273cc59467c9f3c09b5ca) |
+| ↳ | Water / Wastewater Engineering Internship | Saratoga Springs, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b127391ceef8eadd2d74dcc) |
+| ↳ | Water/Wastewater Engineering Internship | Cincinnati, OH | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b1273a216fb26a9adf31442) |
+| ↳ | General Water/Wastewater Engineering Internship | Birmingham, AL | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6a5de2f6f3674a0545d25d01) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Charleston) | Charleston, SC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1adb31b24cbc6d6832a90b) |
 | **HDR** | Water/Wastewater Engineering Intern | Saint Louis Park, MN | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6abb69158d6cbd13c60f06c0) |
 | ↳ | Water/Wastewater Engineering Intern- KY | Lexington, KY | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ab619c04873fd3fd852cc5a) |
@@ -18,10 +22,6 @@
 | ↳ | Water/Wastewater Intern | Purchase, NY | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afe45c7758942b6422b8f86) |
 | ↳ | Water/Wastewater Engineering Intern | Madison, WI | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b11d68459467c9f3c096d47) |
 | ↳ | Water/Wastewater/Water Resources Intern/Co-Op | Charlotte, NC | Internship | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b1a19e24d6c2f815f48a752) |
-| **Hazen and Sawyer** | Water/Wastewater Engineering Internship | Independence, OH | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b1273cc59467c9f3c09b5ca) |
-| ↳ | Water / Wastewater Engineering Internship | Saratoga Springs, NY | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b127391ceef8eadd2d74dcc) |
-| ↳ | Water/Wastewater Engineering Internship | Cincinnati, OH | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b1273a216fb26a9adf31442) |
-| ↳ | General Water/Wastewater Engineering Internship | Birmingham, AL | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6a5de2f6f3674a0545d25d01) |
 | **Jacobs** | Entry Level Water/Wastewater Engineering Graduate | Reston, VA | Entry-level job | 2026-12-30 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6afc84f87df9c4ceafebaa20) |
 | ↳ | Water Resources Engineering Intern- Summer 2027 | Austin, TX | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b3578864c09c305ccd93303) |
 | **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |

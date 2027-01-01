@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20616) | Andover, MA | Internship | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa1c71d2f936e4a53dae0cf) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineer Entry Level | Charlotte, NC | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ae2009a6679108488c465de) |
 | **Hermeus** | Structures/Mechanical Engineering Intern - Fall 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a9778e6246d697dcee056cf) |
 | **ASML** | Internship - Mechanical Engineer | Wilton, CT | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b25694614df4cb6e63c41f6) |
 | **Koch Engineered Solutions** | MECHANICAL ENGINEER | Rosemount, MN | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b0618e03e56157448ed3712) |
@@ -293,7 +295,6 @@
 | ↳ | Summer 2027 Mechanical Intern | Deerfield Beach, FL | Internship | 2026-12-25 ~6:09 AM | [Apply](https://jobright.ai/jobs/info/6aff7dc0865dbcc3f26fd39f) |
 | ↳ | Summer 2027 Mechanical Intern | Brentwood, TN | Internship | 2026-12-25 ~6:09 AM | [Apply](https://jobright.ai/jobs/info/6aa02079500b01124c776f19) |
 | **Centrus Energy Corp.** | Engineering Intern (Mechanical & Electrical) - Summer 2027 | Piketon, OH | Internship | 2026-12-25 ~6:09 AM | [Apply](https://jobright.ai/jobs/info/6b08397dcc765a1208d9ba21) |
-| **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20616) | Andover, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6aa1c71d2f936e4a53dae0cf) |
 | **General Atomics Aeronautical Systems** | Intern - Mechanical Engineer | Herndon, VA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1cac00be37db81c2bc8f95) |
 | ↳ | Intern - Mechanical Engineering | Acton, MA | Internship | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b1ca57c49b4975ff6bdfa1f) |
 | **DLR Group** | Mechanical Engineering Intern / Summer 2027 | Orlando, FL | Internship | 2026-12-24 ~11:33 PM | [Apply](https://jobright.ai/jobs/info/6abed3744ac55253f5d63137) |
@@ -1031,7 +1032,6 @@
 | **Johnson Health Tech North America** | Mechanical Engineering Intern-Matrix Fitness | Cottage Grove, WI | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1af3e1e958dcd034886273) |
 | ↳ | Mechanical Engineering Intern-Matrix Fitness | United States | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6afb8471c5917ce34b5dba7c) |
 | **HII** | 2027 COLLEGE SUMMER INTERN- MECHANICAL ENGINEERING | Pascagoula, MS | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6af54c303a9a26aee70a40de) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineer Entry Level | Charlotte, NC | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ae2009a6679108488c465de) |
 | **Rolls-Royce** | Associate Applications Engineer - Mechanical | Mankato, MN | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a074d7bf664e5f2a2c431) |
 | **City and County of San Francisco** | Junior Engineer (Mechanical) [5201] - Citywide (Eligible List ID # C00499) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1c1a857c8513ea4d370f) |
 | **JLL** | Mechanical Engineer, Summer 2027 Internship - New York, NY | New York, NY | Internship | 2026-12-09 ~10:59 PM | [Apply](https://jobright.ai/jobs/info/6b1a05d4ba4cadcc5a6afece) |

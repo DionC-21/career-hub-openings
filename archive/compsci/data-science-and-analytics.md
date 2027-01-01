@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-365 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+364 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -143,7 +143,6 @@
 | **MKS Inc.** | 2027 Spring Data & Analytics Intern (R20783) | Andover, MA | Internship | 2026-09-09 ~9:20 PM | [Apply](https://jobright.ai/jobs/info/6aa1c7a2dbc0e60e37e139df) |
 | **KPMG US** | Associate Data Programmer, Global Trade Analytics | San Francisco, CA | Entry-level job | 2026-09-09 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6aa1d0260ffb3d4fea6b7474) |
 | **Amazon Web Services (AWS)** | ADC Engineer, AWS DBS ADC Analytics | Denver, CO | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a85127fc1a3fd7120f74699) |
-| **Zions Bank** | Quantitative Modeling Analyst Intern - Corporate Quantitative Analytics | United States | Internship | 2026-09-09 11:21 AM | [Apply](https://zionsbancorp.taleo.net/careersection/joinexternalmobile/jobdetail.ftl?job=071620) |
 | **Navy Federal** | Summer Associate Intern - Business Intelligence & Data Analytics | Winchester, VA; Pensacola, FL; Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107) |
 | ↳ | Data Scientist Intern | Winchester, VA; Pensacola, FL; Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32081) |
 | ↳ | Data Scientist Intern | Vienna, VA | Internship | 2026-09-09 10:16 AM | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079) |

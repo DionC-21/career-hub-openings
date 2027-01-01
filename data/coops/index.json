@@ -1,0 +1,49 @@
+{
+ "updated": "2026-12-31",
+ "explain": "A co-op is a paid, full-time job in your field that usually lasts four to eight months, so it takes the place of a fall or spring semester. An internship usually fits inside one summer. A cohort is a group that starts and finishes together, such as a paid fellowship.",
+ "before": "A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.",
+ "coops": 1877,
+ "cohorts": 17,
+ "majors": {
+  "aerospace": {
+   "coops": 86,
+   "cohorts": 7
+  },
+  "biomedical": {
+   "coops": 145,
+   "cohorts": 4
+  },
+  "chemical": {
+   "coops": 206,
+   "cohorts": 4
+  },
+  "civil": {
+   "coops": 288,
+   "cohorts": 4
+  },
+  "computer": {
+   "coops": 179,
+   "cohorts": 17
+  },
+  "compsci": {
+   "coops": 323,
+   "cohorts": 14
+  },
+  "electrical": {
+   "coops": 269,
+   "cohorts": 15
+  },
+  "environmental": {
+   "coops": 128,
+   "cohorts": 4
+  },
+  "industrial": {
+   "coops": 332,
+   "cohorts": 4
+  },
+  "mechanical": {
+   "coops": 441,
+   "cohorts": 8
+  }
+ }
+}

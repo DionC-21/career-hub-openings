@@ -6,6 +6,15 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Timmons Group** | Civil Engineering Internship - Summer 2027 | Ashburn, VA | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6aa02ee1a2266b538d22e8f5) |
+| ↳ | Civil Engineering Internship - Summer 2027 | Virginia Beach, VA | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6aa02ed4dbc0e60e37e0bcf0) |
+| ↳ | Civil Engineering Internship - Summer 2027 | Charleston, South Carolina | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6aa04512a2266b538d22f52a) |
+| **RVi Planning + Landscape Architecture** | Civil Engineering Internship - Summer 2027 | Tampa, FL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36c0fddc2f7ffbf87d90c6) |
+| ↳ | Civil Engineering Internship - Summer 2027 | Fort Myers, FL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36bc0b58d1f681241538f7) |
+| ↳ | Civil Engineering Internship - Summer 2027 | Bonita Springs, FL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36bbc7d5e448a481eb8abb) |
+| ↳ | Civil Engineering Internship - Summer 2027 | Palm Beach Gardens, FL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36bbba58d1f681241538dd) |
+| **LJB Inc.** | Civil Engineering CAD Designer | South Portland, ME | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b1087320e58d1ef57a43c4c) |
+| **Farnsworth Group, Inc.** | Civil or Mechanical Engineer Entry Level | Charlotte, NC | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ae2009a6679108488c465de) |
 | **WSP in the U.S.** | Civil Engineering Intern (Transmission) - Summer 2027 | Syracuse, NY | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa812233a9f0a4fe6f16fee) |
 | ↳ | Civil Engineering Intern- Summer 2027 | Lisle, IL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa8290a654b2a9424cfb17e) |
 | ↳ | Civil Engineering (Transmission) Intern - Summer 2027 | Lakewood, Colorado | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aa16bef500b01124c77c8ad) |
@@ -712,7 +721,6 @@
 | **Quanta Infrastructure Solutions Group** | Civil Design Engineer | Lone Tree, CO | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1ca4c1c556152b40922e92) |
 | **HNTB** | WED - Intern Civil Engineer (Summer 2027) (For Current & Recent HNTB Interns Only) | Bellevue, WA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6a73caf41ce9647cdbcaa2fd) |
 | ↳ | Civil Engineering Intern (Summer 2027) | Oakland, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6abb11b01acb8fc6f09c2b8d) |
-| **Farnsworth Group, Inc.** | Civil or Mechanical Engineer Entry Level | Charlotte, NC | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ae2009a6679108488c465de) |
 | **City and County of San Francisco** | Junior Engineer (Civil) [5201] - Citywide (Eligible List ID # C00496) | San Francisco, CA | Entry-level job | 2026-12-09 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a1bf818e1c1bd2ce4b5af) |
 | **Bowman Consulting** | Civil Engineering Intern | Reno, NV | Internship | 2026-12-09 ~10:59 PM | [Apply](https://jobright.ai/jobs/info/6b19fee3387a0d745d646ea4) |
 | **Kimley-Horn** | Civil Engineering Intern | Spokane, WA | Internship | 2026-12-09 ~8:50 PM | [Apply](https://jobright.ai/jobs/info/6b0dd98b621caf01dbd9f0b2) |
@@ -788,7 +796,6 @@
 | ↳ | Civil Engineer in Training | Salt Lake City, UT | Entry-level job | 2026-12-07 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6aed3af2a9ea762a04095a44) |
 | **Iowa Department of Insurance & Financial Services** | Intern - Civil Engineer | West Des Moines, IA | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b173954de7588c096cb13ac) |
 | **AECOM** | Civil Engineering Intern II | Chicago, IL | Internship | 2026-12-07 ~8:19 PM | [Apply](https://jobright.ai/jobs/info/6b11a79d1ea92104b5f841cc) |
-| **LJB Inc.** | Civil Engineering CAD Designer | South Portland, ME | Entry-level job | 2026-12-07 ~7:37 PM | [Apply](https://jobright.ai/jobs/info/6b1087320e58d1ef57a43c4c) |
 | **Navajo Transitional Energy Company, LLC** | Civil/Mechanical Engineer - Intern | Farmington, NM | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172bb6cdbb1ec8fa4ac46f) |
 | **Atwell, LLC** | Civil Engineering Internship - Summer 2027 | Lincolnshire, Illinois | Internship | 2026-12-07 ~7:13 PM | [Apply](https://jobright.ai/jobs/info/6b172d1dde7588c096cb0889) |
 | **Laland Baptiste** | Civil Engineer- Entry Level | Mineola, NY | Entry-level job | 2026-12-07 ~5:41 PM | [Apply](https://jobright.ai/jobs/info/6b171ea4b9f85466568f35ce) |
@@ -1255,11 +1262,8 @@
 | **Timmons Group** | Civil Engineering Intern - Summer 2027 | Richmond, VA | Internship | 2026-11-16 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6afb4e41317abe715a262ff2) |
 | **WSP** | Early Career Civil Engineer | Buffalo, NY | Entry-level job | 2026-11-16 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afb564f04af1c9f075c6af9) |
 | **Timmons Group** | Civil Engineering Internship - Summer 2027 | Richmond, VA | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aba9fb21acb8fc6f09c0a16) |
-| ↳ | Civil Engineering Internship - Summer 2027 | Ashburn, VA | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6ae0c61005a39c3e2c70c1a1) |
-| ↳ | Civil Engineering Internship - Summer 2027 | Virginia Beach, VA | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aa02ed4dbc0e60e37e0bcf0) |
 | ↳ | Civil Engineering Internship - Summer 2027 | Plano, TX | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aa02ed8500b01124c7772f0) |
 | ↳ | Civil Engineering Internship - Summer 2027 | Columbia, SC | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aa045183b5aa83237b080ec) |
-| ↳ | Civil Engineering Internship - Summer 2027 | Charleston, South Carolina | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6aa04512a2266b538d22f52a) |
 | **Tighe & Bond** | Civil Engineering Internship - Site Design - Summer 2027 | Rhinebeck, NY | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6afb44da317abe715a26285e) |
 | **KPFF Consulting Engineers** | Civil Engineering Intern, Summer 2027 | Newport Beach, CA | Internship | 2026-11-16 ~2:52 PM | [Apply](https://jobright.ai/jobs/info/6a9a22c490a313642c6548c9) |
 | ↳ | Civil Engineering Intern - 2027 | Eugene, OR | Internship | 2026-11-16 ~1:45 PM | [Apply](https://jobright.ai/jobs/info/6a99be1a90a313642c65270c) |
@@ -1502,7 +1506,3 @@
 | **McKinley Architecture and Engineering** | Civil Engineering Intern | Marietta, OH | Internship | 2026-11-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6ae890336c51033758f40a68) |
 | **EDG** | Civil Engineering Intern | Metairie, LA | Internship | 2026-11-02 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6adf7e169e3e874dbfbacb94) |
 | **Trilon** | Civil Engineer | Maumee, OH | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6a55fc3653b3962b910acfd1) |
-| **DuBois & King, Inc.** | Civil Engineer | South Burlington, VT | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6ab15f5832552369083e1b02) |
-| **Arizona Public Service - APS** | 2027 Summer Internship - Transmission and Distribution Engineering (Electrical, Civil, Mechanical) Job Details / APS | Phoenix, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fbb203f4a1104b2589da) |
-| ↳ | Palo Verde Engineering Summer Internship (Civil Engineer) Job Details / APS | Tonopah, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb9d03f4a1104b2589ca) |
-| **Kimley-Horn** | Civil Engineering Analyst | Pasadena, CA | Entry-level job | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6aa0afd35b2d5633ef3c020a) |

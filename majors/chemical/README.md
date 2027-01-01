@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | [Process engineering](process-engineering.md) | 989 | 96 | [560](../../archive/chemical/process-engineering.md) |
 | [Water and environmental](water-and-environmental.md) | 363 | 40 | [281](../../archive/chemical/water-and-environmental.md) |
-| [Chemical (general)](chemical-general.md) | 217 | 19 | [159](../../archive/chemical/chemical-general.md) |
+| [Chemical (general)](chemical-general.md) | 217 | 20 | [159](../../archive/chemical/chemical-general.md) |
 | [Pharma / bioprocess](pharma-bioprocess.md) | 96 | 7 | [40](../../archive/chemical/pharma-bioprocess.md) |
 | [Semiconductor process](semiconductor-process.md) | 80 | 12 | [40](../../archive/chemical/semiconductor-process.md) |
 | [Oil, gas and refining](oil-gas-and-refining.md) | 38 | 5 | [46](../../archive/chemical/oil-gas-and-refining.md) |

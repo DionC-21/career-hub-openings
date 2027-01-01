@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-426 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+425 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -146,7 +146,6 @@
 | ↳ | Geologist | Vermillion, SD | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa39f224238ea18d430cfd4) |
 | **North Carolina Department of Agriculture and Consumer Services** | Environmental Scientist 1/2/3 | West Monroe, LA | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3eee5422289703bd64301) |
 | **Kimley-Horn** | Environmental Science Intern | Charleston, SC | Internship | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6a90ce810bd89e205d24c5fe) |
-| **Carlson McCain, LLC** | Environmental Scientist | Plymouth, MN | Entry-level job | 2026-09-10 | [Apply](https://jobright.ai/jobs/info/6aa3b0de4238ea18d430d792) |
 | **Dewberry** | Entry-Level Environmental Scientist | Fairfax, VA | Entry-level job | 2026-09-09 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6a95c60b4c22023a07935ad1) |
 | ↳ | Entry-Level Environmental Scientist | Owings Mills, MD | Entry-level job | 2026-09-09 ~10:41 PM | [Apply](https://jobright.ai/jobs/info/6a95c5ffc8763a3a87ffbf59) |
 | **Barton & Loguidice** | Environmental Scientist | Albany, NY | Entry-level job | 2026-09-09 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6a848e4e2f4f0014cae215e3) |

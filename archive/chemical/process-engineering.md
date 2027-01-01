@@ -336,9 +336,9 @@
 | **Hargrove Engineers & Constructors** | Process Engineering Co-Op | Mobile, AL | Internship | 2026-08-24 ~2:01 PM | [Apply](https://jobright.ai/jobs/info/6a886e084afae74a0834b9e4) |
 | **BAE Systems** | Process Engineer I - Second Shift | Nashua, NH | Entry-level job | 2026-08-24 ~1:40 PM | [Apply](https://jobright.ai/jobs/info/6a8c707125fc4e7ae3db83ff) |
 | **MetOx International** | Process Engineering Intern | Houston, TX | Internship | 2026-08-23 ~9:00 AM | [Apply](https://jobright.ai/jobs/info/6a5540d5377f983ce8a98d04) |
-| **Procter & Gamble** | Process Engineer, Greensboro Swing Road Plant | GREENSBORO, North Carolina of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a363fbdce501060b5cf6764) |
+| **Procter & Gamble** | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
+| ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO, North Carolina of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a363fbdce501060b5cf6764) |
 | ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO SWING ROAD PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a365f8d1232144fb1565a21) |
-| ↳ | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
 | ↳ | Process Engineer, Lima Plant | LIMA (OHIO) PLANT of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a56c5cc53b3962b910b29a2) |
 | ↳ | Process Engineer, Mehoopany Plant | Mehoopany, PA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a4fa8109469c0662034e55c) |
 | ↳ | Process Engineer, Iowa City Beauty Care Plant | Iowa City, IA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a6da04674dc0046cb529f29) |
@@ -562,7 +562,7 @@
 | **Precigen** | Research Associate, Process Development | Germantown, MD, US | Research | 2026-07-05 ~3:53 PM | [Apply](https://jobright.ai/jobs/info/69d949509f97a42dc9c20923) |
 | **Moderna** | Engineer I, Process Development, Pilot Scale Operations | Norwood, Massachusetts of America | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a49dc2c5d7b097d2df3bc88) |
 | **Broad Institute of MIT and Harvard** | Clinical Lab Process Development Associate I- Cell Factory | Burlington, MA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/69e0808dc5691b27c176dad2) |
-| **Procter & Gamble** | Process Engineer, Iowa City Beauty Care Plant | IOWA CITY, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3f2545ce7cce40b3423195) |
+| **Procter & Gamble** | Process Engineer, Greensboro Swing Road Plant | Greensboro, North Carolina | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3660f0ce501060b5cf6cbb) |
+| ↳ | Process Engineer, Iowa City Beauty Care Plant | IOWA CITY, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3f2545ce7cce40b3423195) |
 | ↳ | Process Engineer, Iowa City Oral Care | Iowa City, Iowa of America | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3d6377882f121f56a3733d) |
-| ↳ | Process Engineer, Greensboro Swing Road Plant | Greensboro, North Carolina | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3660f0ce501060b5cf6cbb) |
 | **Phoenix Tailings** | 3.5.Chemical Process Engineer I -Separation | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1d93a66b135014dbc96d47) |

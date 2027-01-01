@@ -398,13 +398,13 @@
 | **Gravity** | Jr Embedded Software Developer | Ventura, California | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c66a25d7b097d2df40508) |
 | **GRVTY** | Jr Embedded Software Developer | Ventura, CA | Entry-level job | 2026-07-06 | [Apply](https://jobright.ai/jobs/info/6a4c98b2c643fd23fed3aaa7) |
 | **Persistent Systems, LLC** | Intern - Embedded Software Engineer (Summer 2026) | New York, NY | Internship | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a2d2b7fa1d15e3c552fdd12) |
-| **Neuralink** | Embedded Software Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a0f500d83d714428981e885) |
-| ↳ | Embedded Software Engineer, Implant Embedded Systems | Austin, TX | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef) |
 | **Odys Aviation** | Robotics & Embedded Systems Intern | Long Beach, CA | Internship | 2026-07-04 10:08 AM | [Apply](https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f/application?embed=true) |
 | **Rockwell Automation** | Associate Software Engineer-Embedded | Mayfield Heights, Ohio, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a38cf0ef6b55d12c7925e83) |
 | ↳ | Associate Software Engineer-Embedded | Mayfield Heights, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2c8cdac260bb1b8ae17083) |
 | **Rehlko** | Project Engineer – Embedded Software | Kohler, WI | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d6e542706f771673baebbd) |
 | **Neuralink** | Embedded Software Engineer Intern, Implant Embedded Systems | Austin, TX | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f53b880bf0430c7632a5c) |
+| ↳ | Embedded Software Engineer, Implant Embedded Systems | San Francisco, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f500d83d714428981e885) |
+| ↳ | Embedded Software Engineer, Implant Embedded Systems | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef) |
 | **FieldAI** | Embedded Systems Engineer-Federal | Pittsburgh, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1377d212f8b43cf398f13d) |
 | **Castelion** | Embedded Software Engineer Intern - Fall 2026 | Torrance, California | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48f3a34f64ba41dcb598f4) |
 | **Bobcat Company** | Embedded Software Engineer (Level DOE) | Fargo, ND | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0c09a44d93203636875848) |

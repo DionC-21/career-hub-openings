@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,434 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,438 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **DuBois & King, Inc.** | Civil Engineer | South Burlington, VT | Entry-level job | 2026-11-02 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6ab15f5832552369083e1b02) |
+| **Arizona Public Service - APS** | 2027 Summer Internship - Transmission and Distribution Engineering (Electrical, Civil, Mechanical) Job Details / APS | Phoenix, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fbb203f4a1104b2589da) |
+| ↳ | Palo Verde Engineering Summer Internship (Civil Engineer) Job Details / APS | Tonopah, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb9d03f4a1104b2589ca) |
+| **Kimley-Horn** | Civil Engineering Analyst | Pasadena, CA | Entry-level job | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6aa0afd35b2d5633ef3c020a) |
 | **CME Associates, Inc.** | Civil Field Engineer EIT | Rochester, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c66f6c51033758f42ae3) |
 | ↳ | Civil Field Engineer EIT | East Syracuse, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c66a061d6d7ff3d7cf46) |
 | ↳ | Civil Field Engineer EIT | Buffalo, NY | Entry-level job | 2026-11-02 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6ae8c6686c51033758f42ae1) |

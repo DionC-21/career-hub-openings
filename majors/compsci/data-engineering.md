@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Dev10** | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
+| **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
+| ↳ | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b36317758d1f68124151f93) |
 | **Northwestern Mutual** | Data Engineer 1 | Milwaukee, WI | Entry-level job | 2026-12-31 | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) |
 | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Internship | 2026-12-30 6:14 PM | [Apply](https://careers.genmab.com/global/en/job/R18979) |
@@ -128,7 +129,6 @@
 | **NationsBenefits** | Data Engineer 1 | Plantation, FL | Entry-level job | 2026-12-17 5:26 AM | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | **Global Partners** | Data Engineer Intern | Newton, MA | Internship | 2026-12-17 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6b22ffb91088b4cc18e463cd) |
-| **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
 | **University of Phoenix** | Data Engineer Summer 2027 Internship | Phoenix, AZ | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b23169dd650a1260a42aa27) |
 | **Cisco** | Data Engineer I (Intern) - United States | Research Triangle Park, NC | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22c0f3714c4b0694cedf6c) |
 | **University of Phoenix** | Data Engineer Intern | Remote in USA | Internship | 2026-12-16 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |

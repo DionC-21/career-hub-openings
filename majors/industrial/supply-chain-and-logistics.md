@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Allegiant** | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b201ff5999440b862fdab9d) |
 | **MechNova** | Graduate Industrial Engineer/Supply Chain Intern | Jonestown, Pennsylvania | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368c822b2a00ec06fccdc5) |
 | **QTS Data Centers** | Summer 2027 Internship: Construction Procurement | Irving, TX | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6adf942e5dc7953215a4072d) |
 | **Focus Loom** | Integrated Supply Chain & Manufacturing Intern | Milwaukee, WI | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b367b46d5e448a481eb7b07) |
@@ -280,7 +281,6 @@
 | **Solidigm** | Supply Chain & Procurement Intern for Integrated Circuits (ICs) | San Jose, CA | Internship | 2026-12-14 ~4:12 PM | [Apply](https://jobright.ai/jobs/info/6abe911bd9621c5b283901c7) |
 | **Michael Foods** | Intern - Egg Procurement Logistics | Wakefield, NE | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20314eb85f755e2216d6fe) |
 | **Samsung Semiconductor** | Engineer, Capacity Planning | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b203399a3e8a71b2c7df117) |
-| **Allegiant** | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV | Internship | 2026-12-14 ~1:57 PM | [Apply](https://jobright.ai/jobs/info/6b201ff5999440b862fdab9d) |
 | **CNH** | Logistics Engineer Intern | Benson, MN | Internship | 2026-12-14 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6aa485ccf3aa936e2cdb18ae) |
 | ↳ | Industrial Logistics Intern | Benson, MN | Internship | 2026-12-14 ~11:41 AM | [Apply](https://jobright.ai/jobs/info/6ac46a874ac55253f5d724be) |
 | **Blount Fine Foods** | Transportation Intern | Fall River, MA | Internship | 2026-12-14 ~9:27 AM | [Apply](https://jobright.ai/jobs/info/6abc524cfbb3359bcc7d15e6) |

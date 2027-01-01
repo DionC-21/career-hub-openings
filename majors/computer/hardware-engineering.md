@@ -6,7 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA; Denver, CO | Internship | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| **Amazon** | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b6a36887318a209d1142) |
+| ↳ | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA; Denver, CO | Internship | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
 | ↳ | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX; Cupertino, CA; Denver, CO | Entry-level job | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) |
 | **RTX** | Hardware Engineer I | Middletown, RI | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b16e258a0ce988b34cf7a6a) |
 | **Amazon** | Cloud Hardware Engineer, AWS - Early Career (2027) | Austin, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b369a8f6887318a209d0ae9) |
@@ -87,7 +88,6 @@
 | **SPX Technologies** | Hardware / Systems Engineer Intern | Fremont, CA | Internship | 2026-12-26 5:11 AM | [Apply](https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors) |
 | **WD** | Hardware Development Engineering | San Jose, CA | Entry-level job | 2026-12-25 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6ae51f41c3139b475b5b8fa3) |
 | **STR** | Associate RF Hardware Engineer | Woburn, MA | Entry-level job | 2026-12-25 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c1b27be37db81c2bc666f) |
-| **Siemens** | Research Intern - Machine Learning for Electronics Design Automation | Remote in USA | Research | 2026-12-25 3:36 PM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) |
 | **Lockheed Martin** | Hardware Engineer Associate | Hanover, MD | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477933319) |
 | **National Laboratory of the Rockies** | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems | Golden, CO | Internship | 2026-12-25 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6b11f44b16fb26a9adf2e4f2) |
 | **Daikin Applied Americas** | Power Electronics Intern | Staunton, VA | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6ad8bee739284cd52427ff1b) |

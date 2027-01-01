@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Sanford, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a91a2b2a00ec06fcd4aa) |
 | ↳ | Intern, CNC Programming | Rochester, NH | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a0d458d1f6812415336d) |
 | ↳ | Intern, Manufacturing Engineering (Ammunition) | Jacksonville, Arkansas | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369fdf2b2a00ec06fcd223) |
@@ -45,7 +46,6 @@
 | **Tesla** | Systems Engineer - Energy Service Tooling | Hayward, CA | Entry-level job | 2026-12-30 6:45 PM | [Apply](https://www.tesla.com/careers/search/job/293904) |
 | **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
 | **Schreiber Foods** | Manufacturing Engineering Intern (Summer 2027) | West Bend, WI | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b3531c054de026ba79fa4f1) |
-| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Newington, NH | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b3558a24aff1da020ca4aec) |
 | **Nexiora Holdings** | Integrated Supply Chain & Manufacturing Intern | Twinsburg, OH | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b3556e723c9935090aec5c1) |
 | **Henkel** | Manufacturing Engineer | Brandon, SD | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6afd0848fcf47cc441c82a20) |

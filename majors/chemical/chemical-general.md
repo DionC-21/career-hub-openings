@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
 | **Salas O'Brien** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3686fbd5e448a481eb7ebf) |
 | **Haag, a Salas O'Brien Company** | Chemical Engineering Intern | Nashville, TN | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b3683724d43cd23618ce30c) |
 | **Axalta** | 2027 Engineering Intern Talent Pool (Non-Chemical) | Greater Philadelphia | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa852a03a9f0a4fe6f18800) |
@@ -45,8 +46,7 @@
 | **Freudenberg Group** | Chemical Regulations Intern | Howell, MI | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b26390eb389ac6326ac528c) |
 | **Chem-Trend** | Chemical Regulations Intern | Howell, MI | Internship | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b262cc9095adb9185289541) |
 | **Naval Nuclear Laboratory (FMP)** | Entry Level Chemist & Chemical Engineer | Niskayuna, NY | Entry-level job | 2026-12-17 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b245bac426e365208326143) |
-| **LotusWorks** | Chemical and Gas Commissioning Internship | Sunnyvale, CA | Internship | 2026-12-17 ~9:51 AM | [Apply](https://jobright.ai/jobs/info/6b23dd7fd32cd76f641e43f8) |
-| **Naval Nuclear Laboratory (FMP)** | Entry Level Chemist & Chemical Engineer Chemical Engineering | West Mifflin, PA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b14aff3a46132e5464198ec) |
+| ↳ | Entry Level Chemist & Chemical Engineer Chemical Engineering | West Mifflin, PA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b14aff3a46132e5464198ec) |
 | ↳ | Entry Level Chemist & Chemical Engineer Chemical Engineering | Niskayuna, NY | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b160150e00bdd2555935667) |
 | ↳ | Entry Level Chemist & Chemical Engineer | West Mifflin, PA | Entry-level job | 2026-12-17 ~9:36 AM | [Apply](https://jobright.ai/jobs/info/6b23d6b6e1324869ae9fb195) |
 | **Westinghouse Electric Company** | Summer Intern - Chemical Engineering Job Details / Westinghouse Electric Company, LLC | Rock Hill, SC | Internship | 2026-12-17 ~8:44 AM | [Apply](https://jobright.ai/jobs/info/6af822f286a9b19681af7d12) |

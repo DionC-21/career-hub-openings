@@ -4,16 +4,20 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,913 | 622 | 3,784 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,913 | 623 | 3,784 |
 | [Biomedical engineering](majors/biomedical/README.md) | 683 | 46 | 531 |
-| [Chemical engineering](majors/chemical/README.md) | 1,909 | 190 | 1,201 |
-| [Civil engineering](majors/civil/README.md) | 7,976 | 1,133 | 6,085 |
-| [Computer engineering](majors/computer/README.md) | 3,444 | 508 | 1,876 |
-| [Computer science](majors/compsci/README.md) | 11,540 | 2,254 | 11,973 |
-| [Electrical engineering](majors/electrical/README.md) | 6,088 | 930 | 5,556 |
-| [Environmental engineering](majors/environmental/README.md) | 3,523 | 423 | 2,196 |
-| [Industrial engineering](majors/industrial/README.md) | 5,461 | 900 | 6,948 |
-| [Mechanical engineering](majors/mechanical/README.md) | 7,489 | 1,170 | 8,553 |
+| [Chemical engineering](majors/chemical/README.md) | 1,909 | 191 | 1,201 |
+| [Civil engineering](majors/civil/README.md) | 7,976 | 1,149 | 6,091 |
+| [Computer engineering](majors/computer/README.md) | 3,443 | 508 | 1,876 |
+| [Computer science](majors/compsci/README.md) | 11,543 | 2,267 | 11,972 |
+| [Electrical engineering](majors/electrical/README.md) | 6,089 | 936 | 5,556 |
+| [Environmental engineering](majors/environmental/README.md) | 3,524 | 424 | 2,195 |
+| [Industrial engineering](majors/industrial/README.md) | 5,461 | 908 | 6,950 |
+| [Mechanical engineering](majors/mechanical/README.md) | 7,490 | 1,177 | 8,553 |
+
+## Co-ops and cohorts
+
+[Co-ops and cohorts](majors/co-ops-and-cohorts/README.md): 1,877 open co-ops by major, and 17 cohorts and fellowships with their deadlines. Read the note there about enrollment and financial aid before you accept one.
 
 ## Certificates and courses
 
@@ -85,7 +89,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Hardware engineering](majors/computer/hardware-engineering.md) (835)
 - [Embedded and firmware](majors/computer/embedded-and-firmware.md) (787)
 - [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (660)
-- [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (632)
+- [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (631)
 - [Robotics and autonomy hardware](majors/computer/robotics-and-autonomy-hardware.md) (132)
 - [Validation and test](majors/computer/validation-and-test.md) (141)
 - [Systems software](majors/computer/systems-software.md) (101)
@@ -97,7 +101,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 - [Software engineering](majors/compsci/software-engineering.md) (1,500)
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
-- [Security](majors/compsci/security.md) (1,475)
+- [Security](majors/compsci/security.md) (1,478)
 - [IT and support engineering](majors/compsci/it-and-support-engineering.md) (1,375)
 - [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (1,223)
 - [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (971)
@@ -114,7 +118,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Electrical (general)](majors/electrical/electrical-general.md) (1,500)
 - [Power systems](majors/electrical/power-systems.md) (1,180)
 - [Controls and automation](majors/electrical/controls-and-automation.md) (1,197)
-- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (756)
+- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (757)
 - [Analog and RF](majors/electrical/analog-and-rf.md) (645)
 - [Semiconductor devices and photonics](majors/electrical/semiconductor-devices-and-photonics.md) (286)
 - [Buildings and facilities](majors/electrical/buildings-and-facilities.md) (228)
@@ -125,7 +129,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 - [EHS and compliance](majors/environmental/ehs-and-compliance.md) (1,014)
 - [Water and wastewater](majors/environmental/water-and-wastewater.md) (877)
-- [Environmental science and planning](majors/environmental/environmental-science-and-planning.md) (553)
+- [Environmental science and planning](majors/environmental/environmental-science-and-planning.md) (554)
 - [Environmental engineering](majors/environmental/environmental-engineering.md) (593)
 - [Sustainability and energy](majors/environmental/sustainability-and-energy.md) (307)
 - [Remediation and waste](majors/environmental/remediation-and-waste.md) (100)
@@ -150,7 +154,7 @@ Internships, entry-level jobs and research openings for engineering students, so
 - [Facilities and maintenance](majors/mechanical/facilities-and-maintenance.md) (863)
 - [Thermal and fluids](majors/mechanical/thermal-and-fluids.md) (578)
 - [Robotics and mechatronics](majors/mechanical/robotics-and-mechatronics.md) (445)
-- [Materials and welding](majors/mechanical/materials-and-welding.md) (390)
+- [Materials and welding](majors/mechanical/materials-and-welding.md) (391)
 - [Test and reliability](majors/mechanical/test-and-reliability.md) (245)
 - [Analysis and simulation](majors/mechanical/analysis-and-simulation.md) (172)
 - [Energy and power](majors/mechanical/energy-and-power.md) (152)
@@ -178,6 +182,7 @@ Public GitHub lists kept by SimplifyJobs and jobright-ai, plus the job boards in
 | `build_pages.py` | Writes `majors/`, `archive/` and this page. |
 | `build_feed.py` | Writes `data/` for the career hub. |
 | `build_search.py` | Writes `data/companies.json` and `data/co/`, which let the hub search every company here. |
+| `coops.py` | Writes `majors/co-ops-and-cohorts/` and `data/coops/`. `build_pages.py` runs it. |
 | `learning.py` | Writes `learning/` and `data/learning/`: certificates and courses. See `LEARNING.md`. |
 | `company_programs.json`, `programs.py` | Certificates, webinars, conferences and competitions that companies run. `learning.py` and `events.py` add them to every major. |
 | `add_programs.py` | Filters new finds against this repository and adds the ones that pass to `company_programs.json`. |

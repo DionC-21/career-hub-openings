@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Netrolynx AI** | Backend Developer Intern | Poughkeepsie, NY | Internship | 2026-12-31 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b36d65d6887318a209d1920) |
 | **Punch Through** | Mobile Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b9932b2a00ec06fcd76b) |
 | **Amazon** | Front-End Engineer Internship – 2027 (US) | Seattle, WA | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4) |
 | **EY** | SDC WAMT Back End Engineer---Analyst---Dallas, Raleigh, San Antonio Job Details / EY | Dallas, TX | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b0fddc42359c0f0a54e76e5) |
@@ -19,11 +20,11 @@
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Internship | 2026-12-30 ~8:23 PM | [Apply](https://jobright.ai/jobs/info/6b3590f34aff1da020ca5ce5) |
 | **Woven** | Software Engineer Intern - Full Stack | Ann Arbor, MI | Internship | 2026-12-30 6:46 PM | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) |
 | **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | Internship | 2026-12-30 ~6:13 PM | [Apply](https://jobright.ai/jobs/info/6b3575c9dc2f7ffbf87d592c) |
-| **Netrolynx AI** | Backend Developer Intern | Poughkeepsie, NY | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b35222823c9935090aeb15f) |
 | **Roblox** | Software Engineer, Frontend - Economy | San Mateo, CA | Entry-level job | 2026-12-30 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6adf7d1ac5c64fa3d9cbc07a) |
 | **Verkada** | Backend Engineer - Connectivity | San Mateo, CA | Entry-level job | 2026-12-30 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afb687a317abe715a26455f) |
 | **Qualcomm** | #Engineer, Full-Stack Platform Development | San Diego, CA | Entry-level job | 2026-12-30 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b1763b5d3076a5cf9a9c1a3) |
 | **Venmo** | Software Engineer, iOS | New York, NY | Entry-level job | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6b34324b8c97ce6de2978aeb) |
+| **TTM Technologies** | Front End Engineering Apprentice - 1st Shift | Santa Ana, CA | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36d9ed58d1f681241540a2) |
 | **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b) |
 | **BAE Systems** | Engineer I – iOS Test | Washington, Ohio | Entry-level job | 2026-12-29 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b218b213e9ec7da8310bb42) |
 | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5) |
@@ -175,7 +176,6 @@
 | **Hadrian** | All Levels: Frontend Software Engineer | Torrance, CA | Entry-level job | 2026-12-18 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6ae1124d1f9d9308370a767a) |
 | **Astranis Space Technologies** | Software Engineer Backend Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6ab30bdc30340229a323159f) |
 | **ArtsQuest** | WEB DEVELOPMENT WINTER/SPRING INTERNSHIP, NO SOFTWARE DEVELOPMENT CONTENT | Bethlehem, PA | Internship | 2026-12-18 ~10:18 AM | [Apply](https://jobright.ai/jobs/info/6aecb63c3a3fa7f03ea88621) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Remote; Ireland; Europe; United States; United Kingdom | Entry-level job | 2026-12-18 9:30 AM | [Apply](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | **Qualcomm** | #Backend Software Engineer | San Diego, CA | Entry-level job | 2026-12-18 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6ab1a0eb191d8c340dbdbf57) |
 | **Bullzeye Equipment & Supply** | Full Stack Web Developer | St. Stephen, SC, US | Entry-level job | 2026-12-18 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/69e93c7f3aa0c479643a8a30) |
 | **Corsair** | Jr. Front-End Developer Intern | Milpitas, CA | Internship | 2026-12-18 ~5:42 AM | [Apply](https://jobright.ai/jobs/info/6b24f0ade8ca036cd78ea093) |

@@ -420,4 +420,4 @@
 | **Marketeq Talent** | IT Quality Assurance Internship (QA) | United States | Internship | 2026-07-06 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a4bcff56189f64e437efdd5) |
 | **ORC** | Right of Way QA/QC Specialist - Remote | Remote (Virtual) - US - US (Primary) | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4af4504f64ba41dcb5b922) |
 | **Barrett Petfood** | Brainerd Mill QA Tech Multiple shifts available | Brainerd, MN | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b7a79971cd25b06f978c1) |
-| **Impulse Space** | Test Automation Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 ~8:33 PM | [Apply](https://jobright.ai/jobs/info/6a4990b5c2d11a6a46675fe4) |
+| **Impulse Space** | Test Automation Intern (Fall 2026) | Redondo Beach, CA | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a4990b5c2d11a6a46675fe4) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-553 postings from the last 90 days, newest first. Updated 2026-12-31.
+554 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Carlson McCain, LLC** | Environmental Scientist | Plymouth, MN | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bc324d43cd23618cf1bf) |
 | **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
 | ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
 | **Benesch** | Natural Resources - Internship | Milwaukee, WI | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6adf831c5dc7953215a3fa07) |

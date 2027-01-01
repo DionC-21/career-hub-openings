@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Trio Electric** | Project Engineer - Commercial Construction (Electrical) | Houston, TX | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b052fe559529b1a42d3f98b) |
 | **Sleep Number Corporation** | Associate Electrical Design Engineer | Minneapolis, MN | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b061ad8dbad4c4bd25045e1) |
 | **Mercury Systems** | 2027 Hardware Electrical Engineering Intern | Hudson, NH | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b0506217bec27df08f95945) |
 | **HII** | ENGINEER ELECTRICAL 1 | Newport News, VA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b05dcc3d43f730eab596d95) |
@@ -800,7 +801,6 @@
 | **Arizona Public Service - APS** | Palo Verde Engineering Summer Internship (Electrical/Computer Engineer) Job Details / APS | Tonopah, AZ | Internship | 2026-11-02 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6ae8fb9503f4a1104b2589c0) |
 | **Skyband Systems** | Electrical Engineer | Kirkland, WA | Entry-level job | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6ae911a7fb2cd420ace6bd81) |
 | **Enterprise Solutions Inc.** | Electrical Engineer - Radio Communication Products | Schaumburg, IL | Entry-level job | 2026-11-02 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6ae90fef6c51033758f45e27) |
-| **Proper Voltage** | Associate Electrical Engineer | Carlsbad, CA | Entry-level job | 2026-11-02 6:29 PM | [Apply](https://ats.rippling.com/proper-voltage/jobs/7d272a91-31f4-4532-ba1d-9bbdc54672b4) |
 | **PACCAR** | 2027 Summer Internship: Electrical Engineer | Denton, TX | Internship | 2026-11-02 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6ae8eda9fb2cd420ace6a366) |
 | **BHE Compression Services** | Intern (Electrical Engineering) | Lusby, MD | Internship | 2026-11-02 ~5:28 PM | [Apply](https://jobright.ai/jobs/info/6ae8f53c061d6d7ff3d7ed57) |
 | **Haag, a Salas O'Brien Company** | Entry Level Electrical Engineer | Merritt Island, FL | Entry-level job | 2026-11-02 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6a5897539838a11e5d83947b) |

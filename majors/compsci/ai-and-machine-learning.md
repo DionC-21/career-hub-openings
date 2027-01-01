@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fortinet** | Early Careers: Applied AI Engineer | Sunnyvale, CA | Entry-level job | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6b36d14c2b2a00ec06fcde24) |
+| **HMSA** | Associate AI Engineer | Honolulu, HI | Entry-level job | 2026-12-31 6:10 PM | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
+| **Mayo Clinic Healthcare London** | Intern- Computational Pathology and AI | Rochester, MN | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b20e58d1f681241536d5) |
 | **Synopsys Inc** | Summer 2027: Applied AI Engineering Internship | Morrisville, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a0f56887318a209d0d27) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, NJ | Research | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b10abb854b2ba99e32cc23a) |
 | **Overwatch Imaging** | Internship Opportunity – Computer Vision/AI | Hood River, OR | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a2484d43cd23618cec34) |
@@ -493,7 +496,6 @@
 | ↳ | Summer 2027 AI Intern, Advanced Rail Technology | La Grange, IL | Internship | 2026-12-25 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6ae5018ed7424a2a828eacce) |
 | **SAP** | SAP iXp Intern - Agentic AI Research PhD Associate | Palo Alto, CA | Research | 2026-12-25 ~3:57 PM | [Apply](https://jobright.ai/jobs/info/6b27e5a4095adb918528c9d0) |
 | **Siemens** | Research Intern - Scientific Machine Learning for Physics and Simulation | Remote in USA | Research | 2026-12-25 3:36 PM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519) |
-| ↳ | Research Intern - Machine Learning for Electronics Design Automation | Remote in USA | Research | 2026-12-25 3:36 PM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) |
 | **Sterling Computers** | Backend ML Engineer | North Sioux City, SD | Entry-level job | 2026-12-25 3:09 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1) |
 | **Lockheed Martin** | A/AI Machine Learning Engineer - Enterprise Business Services | Fort Worth, TX | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477966218) |
 | ↳ | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX | Internship | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
@@ -517,8 +519,7 @@
 | **ByteDance** | Research Scientist Graduate (Seed Model - Speech - Interaction & Learning) - 2026 Start (PhD) | San Jose, CA | Research | 2026-12-25 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b2e9cc12b2cc6cccfe74610) |
 | **NVIDIA** | AI and Quant DevTech Engineer - New College Grad 2027 | Santa Clara, CA | Entry-level job | 2026-12-25 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b11e8ffd9699dd7c0d900e6) |
 | **AbbVie** | 2027 Agentic AI Intern (PhD) | Cambridge, MA | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e7c0076ff64cd1eb47f02) |
-| **Siemens** | Research Intern - Machine Learning for Power Systems | Remote in USA | Research | 2026-12-25 11:33 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) |
-| ↳ | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA; Princeton, NJ | Internship | 2026-12-25 11:09 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) |
+| **Siemens** | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA; Princeton, NJ | Internship | 2026-12-25 11:09 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) |
 | ↳ | System Simulation and AI-driven Design Engineer Intern | Remote in USA; Princeton, NJ | Internship | 2026-12-25 11:09 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) |
 | ↳ | AI Software Developer Intern - T&I | Mason, OH | Internship | 2026-12-25 10:47 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443) |
 | **PennEngineering** | AI & Data Intern | Danboro, PA; United States | Internship | 2026-12-25 10:43 AM | [Apply](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) |
@@ -1505,4 +1506,3 @@
 | **Invenergy** | Intern, Applied AI (Enterprise Analytics & AI) | Chicago, IL | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6b1fd5878c0267a494461a51) |
 | **Intel** | AI-Driven Physical Design Engineering (PhD Intern) | Santa Clara, CA | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ac956186355f8776ff18a87) |
 | **Autodesk** | PhD Researcher, AI Research | San Francisco, CA | Research | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ac649978ff3fb9b3bc8c4c3) |
-| **Artefact** | AI Applied Engineer | New York, NY | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6b038894ba759e898387a61b) |

@@ -154,8 +154,8 @@
 | **The Garrett Companies** | Stormwater Technician | Denver, CO | Entry-level job | 2026-09-15 ~10:42 PM | [Apply](https://jobright.ai/jobs/info/6a889fe1cde3717f9e9b6323) |
 | **RSI** | Wastewater Treatment Systems Engineer | Cincinnati, OH | Entry-level job | 2026-09-15 ~9:41 PM | [Apply](https://jobright.ai/jobs/info/6aa9df773387a3d9b67d7969) |
 | **Dewberry** | Water/Wastewater Engineering Intern | Parsippany, NJ | Internship | 2026-09-15 ~6:25 PM | [Apply](https://jobright.ai/jobs/info/6a9723c6e4e60e4b8da5c4cf) |
-| **Simpson Gumpertz & Heger (SGH)** | Field Engineer (Entry-level) – Water Infrastructure | Houston, Texas | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2035564bdf8a5a96bcf0f2) |
-| ↳ | Field Engineer (Entry-level) - Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a1ee421c5277c00c6481337) |
+| **Simpson Gumpertz & Heger (SGH)** | Field Engineer (Entry-level) - Water Infrastructure | Waltham, Massachusetts | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a1ee421c5277c00c6481337) |
+| ↳ | Field Engineer (Entry-level) – Water Infrastructure | Houston, Texas | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6a2035564bdf8a5a96bcf0f2) |
 | **ASRC Industrial** | Wastewater Treatment Systems Engineer - Fernald, OH | Fernald, Ohio | Entry-level job | 2026-09-15 ~12:42 PM | [Apply](https://jobright.ai/jobs/info/6aa95caa28e24cb385139ffe) |
 | **Black & Veatch** | Process Engineer Intern - Wastewater | Kansas City, MO | Internship | 2026-09-15 | [Apply](https://jobright.ai/jobs/info/6aa9ed40eff87f571fc9c94b) |
 | **Eurofins** | Scientist I (GCMS) - Eurofins Drinking Water and Wastewater West, LLC - Pomona, CA | Pomona, California | Entry-level job | 2026-09-14 ~11:41 PM | [Apply](https://jobright.ai/jobs/info/6a8f7f727c32860d14cf6007) |

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Artefact** | AI Applied Engineer | New York, NY | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6b038894ba759e898387a61b) |
 | **ByteDance** | Research Scientist (Seed Model - Vision) | San Jose, CA | Research | 2026-12-14 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fc7e2e8907145b65b4223) |
 | **New York University** | Junior Research Scientist (Prof. Luneva and Prof. Jung) | New York, NY | Research | 2026-12-14 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fc59c22255db1d5b28d8f) |
 | ↳ | Junior Research Scientist (Prof. Mouchtaki) | New York, NY | Research | 2026-12-14 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fc594e8907145b65b41d7) |
@@ -3005,4 +3006,3 @@
 | ↳ | Applied AI New Grad - Non Silicon | San Jose, CA | Entry-level job | 2026-10-06 2:17 AM | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005) |
 | **Veolia / North America** | SAP & ServiceNow AI Automation Intern | Trevose, PA | Internship | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ab762053a2ec87116e2604d) |
 | **Unissant** | AI Solutions Engineer – Agent Development | Herndon, VA | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6aba96b0ad8589219ef7e0b8) |
-| **Target** | Engineer – Trend Brain Team (Backend/GenAI) | Brooklyn Park, MN | Entry-level job | 2026-10-06 | [Apply](https://jobright.ai/jobs/info/6ac43a378ff3fb9b3bc84fcb) |

@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,475 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,478 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **New York State Insurance Fund (NYSIF)** | Information Security Office Intern (Data Privacy) | New York, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36abb26887318a209d0fd5) |
+| ↳ | Information Security Office Intern (Data Privacy) | Albany, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36ab402b2a00ec06fcd50b) |
+| **Tyler Technologies** | Associate SOC Analyst | Orono, ME | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b242552426e36520832444a) |
 | **State of Indiana** | Governor's Summer Intern - BMV - Information Security Analyst | Indianapolis, IN | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b369a422b2a00ec06fcd096) |
 | **Amazon** | Systems Development Engineer, Cryptography and Identity Management | Seattle, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6a9196c6c12c90443efc6cc3) |
 | **Rubrik** | Software Engineer - Product Platform Security | Palo Alto, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6ac530b10e027c0f3b3ad6f8) |
@@ -36,6 +39,7 @@
 | **OCLC** | Security Engineer Intern | Dublin, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b1741f4de7588c096cb1a07) |
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op | Jackson, MS | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
 | **Mission Technologies, a division of HII** | Cyberspace Defensive Analyst 1 | Fort Meade, Maryland | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b1247c859467c9f3c09a3f1) |
+| **SBM Management Services, LP** | IT Security Analyst | Saint Louis, MO | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36b8184d43cd23618cf09d) |
 | **DENPRO** | IT Security Analyst | Bryans Road, MD | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f035dc2f7ffbf87d6e9b) |
 | **CrowdStrike** | Information Security Launch Intern (Summer 2027) | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b343f42cf95b79b8de65f19) |
 | **Wellmark Blue Cross and Blue Shield** | Security Analyst Internship | Des Moines, IA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3439568c97ce6de2978d9a) |
@@ -243,7 +247,6 @@
 | **Extant Aerospace** | Cybersecurity Summer Intern | Melbourne, FL | Internship | 2026-12-17 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b244a4fe1324869ae9febc3) |
 | **Anduril Industries** | Associate Systems Security Engineer, Program Protection | Costa Mesa, CA | Entry-level job | 2026-12-17 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b243bbde1324869ae9fe24c) |
 | **Capstone Research Corporation** | Cyber Engineer Intern | Huntsville, AL | Internship | 2026-12-17 ~3:22 PM | [Apply](https://jobright.ai/jobs/info/6b242c044f423626a864cf15) |
-| **Tyler Technologies** | Associate SOC Analyst | Orono, ME | Entry-level job | 2026-12-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b242552426e36520832444a) |
 | **Anthropic** | Security Engineer - Threat Intel | San Francisco, CA / New York City, NY | Entry-level job | 2026-12-17 1:45 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5513924008) |
 | **Colorado Springs Utilities** | Identity & Access Management Engineer (Entry Level) | Colorado Springs, CO | Entry-level job | 2026-12-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b24123a4f423626a864c165) |
 | **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | Entry-level job | 2026-12-17 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6b1a0f85b5b265c4efdb9d28) |

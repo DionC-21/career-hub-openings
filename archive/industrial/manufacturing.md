@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Webull Financial** | Production Engineer | Saint Petersburg, FL | Entry-level job | 2026-11-25 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ab1584c191d8c340dbda00e) |
 | **STERIS** | Process Manufacturing Engineer I | Mentor, OH | Entry-level job | 2026-11-25 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ab1d07b191d8c340dbdcf07) |
 | ↳ | Process Manufacturing Engineer I | Richmond, California | Entry-level job | 2026-11-25 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ac55efb4ac55253f5d76553) |
 | **Novonesis** | Microbial Manufacturing Internships | Salem, VA | Internship | 2026-11-25 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6aea0560fc85f3a39432ee00) |
@@ -2801,9 +2802,9 @@
 | **Anthro Energy** | Manufacturing Engineering Intern | Alameda, CA | Internship | 2026-08-23 ~9:59 AM | [Apply](https://jobright.ai/jobs/info/6a874abacde3717f9e9b1455) |
 | **MetOx International** | Process Engineering Intern | Houston, TX | Internship | 2026-08-23 ~9:00 AM | [Apply](https://jobright.ai/jobs/info/6a5540d5377f983ce8a98d04) |
 | **Danaher** | Technical Production Operations | Chaska, MN | Entry-level job | 2026-08-23 ~8:40 AM | [Apply](https://jobright.ai/jobs/info/6a6d50daacb0a61f9dbc9b64) |
-| **Procter & Gamble** | Process Engineer, Greensboro Swing Road Plant | GREENSBORO, North Carolina of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a363fbdce501060b5cf6764) |
+| **Procter & Gamble** | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
+| ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO, North Carolina of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a363fbdce501060b5cf6764) |
 | ↳ | Process Engineer, Greensboro Swing Road Plant | GREENSBORO SWING ROAD PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a365f8d1232144fb1565a21) |
-| ↳ | Process Engineer, Box Elder Plant | BOX ELDER PLANT, US | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a3afeb31232144fb1571215) |
 | ↳ | Process Engineer, Lima Plant | LIMA (OHIO) PLANT of America | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a56c5cc53b3962b910b29a2) |
 | ↳ | Process Engineer, Mehoopany Plant | Mehoopany, PA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a4fa8109469c0662034e55c) |
 | ↳ | Process Engineer, Iowa City Beauty Care Plant | Iowa City, IA | Entry-level job | 2026-08-23 | [Apply](https://jobright.ai/jobs/info/6a6da04674dc0046cb529f29) |
@@ -3005,4 +3006,3 @@
 | **Vicor** | Associate Test Engineer - R & D and Manufacturing | Andover, MA | Entry-level job | 2026-08-11 ~11:43 AM | [Apply](https://jobright.ai/jobs/info/6a7b2a1eb933773d16be5939) |
 | **Jabil** | Manufacturing Engineer - Intern | West Chester, PA | Internship | 2026-08-11 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6a7b2a1877e6b569c61bec7e) |
 | **Module X Solutions LLC** | Manufacturing Engineer Tech | Shreveport, LA | Entry-level job | 2026-08-11 ~10:45 AM | [Apply](https://jobright.ai/jobs/info/6a79f8fa9ee17f276dbf0748) |
-| **General Dynamics Mission Systems** | Manufacturing Engineer | Bloomington, MN | Entry-level job | 2026-08-11 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a7afcc867a1ad0bc53d4e22) |

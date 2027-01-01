@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Mortenson** | Safety Engineer I & II - Bluvera Manufacturing | Indianapolis, IN | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b1896656e492f1d10aaad66) |
+| ↳ | Safety Engineer I & II - Bluvera Manufacturing | Rayville, Louisiana | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b36c4816887318a209d1683) |
+| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Sanford, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a91a2b2a00ec06fcd4aa) |
 | ↳ | Intern, Manufacturing Engineering (Ammunition) | Jacksonville, Arkansas | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369fdf2b2a00ec06fcd223) |
 | **Mechronix** | Manufacturing Digital Systems Intern | Tysons Corner, VA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369b6b6887318a209d0b18) |
@@ -58,7 +61,6 @@
 | **Schreiber Foods** | Manufacturing Engineering Intern (Summer 2027) | West Bend, WI | Internship | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6b3531c054de026ba79fa4f1) |
 | **DISH TV** | Process Engineer | Englewood, CO | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b2015c0a3e8a71b2c7de597) |
 | **Absolics Inc.** | Photo Process Engineer | Covington, GA | Entry-level job | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b1afcc749662caa721af25f) |
-| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Newington, NH | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b3558a24aff1da020ca4aec) |
 | **Henkel** | Manufacturing Engineer | Brandon, SD | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6afd0848fcf47cc441c82a20) |
 | **Greenheck Group** | Manufacturing Engineer I/II | Rocklin, CA | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6afe18198cffea7c97c901da) |
@@ -1139,7 +1141,6 @@
 | **Delta Electronics Americas** | Industrial Manufacturing Engineer | Plano, TX | Entry-level job | 2026-12-08 ~8:38 PM | [Apply](https://jobright.ai/jobs/info/6ad6f20254bbabbab06fbf20) |
 | **Veolia** | Process Engineering Intern | Minnetonka, MN | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6b188faa6e492f1d10aaab77) |
 | **Marvin** | Process Engineering Internship | Roanoke, VA | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6b188af56e492f1d10aaa81e) |
-| **Mortenson** | Safety Engineer I & II - Bluvera Manufacturing | Indianapolis, IN | Entry-level job | 2026-12-08 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1896656e492f1d10aaad66) |
 | **Air Distribution Technologies** | Manufacturing Support Specialist | Tarboro, NC | Entry-level job | 2026-12-08 6:34 PM | [Apply](https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=08d5209f-2a68-4c1e-b7e9-8ffb32de0ebe) |
 | **Lilly Pulitzer** | Production Intern | King of Prussia, PA | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6af4602155dfd18e245c42e5) |
 | **Amphenol Network Solutions** | Manufacturing Engineer I | Liberty Lake, WA | Entry-level job | 2026-12-08 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6b1867f3a54f2b9c74e67107) |
@@ -1505,4 +1506,3 @@
 | **Astrolab** | Production Engineering Intern | Hawthorne, CA | Internship | 2026-11-25 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b071ceb08b131a5c6577d34) |
 | **MasTec Communications Group** | Outside Plant Engineer | Spring Lake, North Carolina | Entry-level job | 2026-11-25 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b0728aa6c5083822fdc7442) |
 | **Danfoss** | Manufacturing Engineering Automation Intern, summer 2027 | Milwaukee, WI | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b07149c2c2b1d2eebe11dff) |
-| **Webull Financial** | Production Engineer | Saint Petersburg, FL | Entry-level job | 2026-11-25 ~1:35 PM | [Apply](https://jobright.ai/jobs/info/6ab1584c191d8c340dbda00e) |

@@ -25,6 +25,7 @@
 | **TRC Companies, Inc.** | Transmission Line Engineering Intern | Madison, WI | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6aa87aae3a9f0a4fe6f199a1) |
 | **Iberdrola** | Engineers - Transmission Planning | Kirkwood, NY | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6afcc57ce0cdcfc91142f95e) |
 | **Arup** | Graduate High Voltage Electrical Engineer (Available 2027) | Dallas, TX | Entry-level job | 2026-12-30 ~6:33 AM | [Apply](https://jobright.ai/jobs/info/6b34d55615592f2f616f70f6) |
+| **American Electric Power** | Engineer (Transmission Line) | Tulsa, OK | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36dad5dc2f7ffbf87d963d) |
 | **We Energies** | Intern - Power Generation Mechanical Engineering | Port Washington, WI | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac) |
 | **Sargent & Lundy** | Transmission Line Engineer 1 (Entry-Level) - Grid | Warrenville, IL | Entry-level job | 2026-12-29 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b3404448c97ce6de2977c25) |
 | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b173eedb9f85466568f4e00) |
@@ -334,7 +335,6 @@
 | **HDR** | Substation and Transmission Line Intern | Houston, TX | Internship | 2026-12-10 ~8:54 AM | [Apply](https://jobright.ai/jobs/info/6a968b98d13b4819f39dc5ad) |
 | **Rehlko** | Test Engineer - Switchgear | Kohler, WI | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) |
 | **K2 Space Corporation** | Solar Equipment Engineer | Los Angeles, CA | Entry-level job | 2026-12-10 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ae26f4a1f9d9308370b20c5) |
-| **American Electric Power** | Engineer (Transmission Line) | Tulsa, OK | Entry-level job | 2026-12-10 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b1a090c75b6738bbb62cd04) |
 | **The Aerospace Corporation** | 2027 Power Systems Engineering Graduate Intern | El Segundo, CA | Internship | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6b1b481f33da2cbc90ec70e9) |
 | **Enercon Services, Inc.** | New Graduate- Associate Substation Engineer - Power Delivery Team | The Woodlands, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ad5bde4b0d1ea25e9f78bf9) |
 | **Enercon** | New Graduate- Associate Substation Engineer - Power Delivery Team | The Woodlands, TX | Entry-level job | 2026-12-10 | [Apply](https://jobright.ai/jobs/info/6ad5e30ee4b94611ab83838a) |

@@ -7,6 +7,7 @@
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **Punch Through** | Cloud Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b99a2b2a00ec06fcd76e) |
+| **Amazon** | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b6a36887318a209d1142) |
 | **Onyx Point, LLC.** | Cloud Software Engineer 1-KR6290 | Hanover, MD | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bd096887318a209d12fc) |
 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast | Boardman, OR | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6af7c2c334e2d29dcb751523) |
 | ↳ | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA; Denver, CO | Internship | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
@@ -237,7 +238,6 @@
 | **Insulet Corporation** | Co-op, DevOps Engineer: January - June 2027 (Hybrid) | Acton, MA | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ab1861dd43eb922ca0bf61a) |
 | **Genuine Parts Company** | Cloud Developer Intern | Birmingham, AL | Internship | 2026-12-18 ~11:26 AM | [Apply](https://jobright.ai/jobs/info/6a974550e4e60e4b8da5d4fd) |
 | **Astranis Space Technologies** | Satellite Network Operations Engineer | San Francisco, CA | Entry-level job | 2026-12-18 ~10:35 AM | [Apply](https://jobright.ai/jobs/info/6aed1ec9a9ea762a040950ae) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Platform Engineering | Remote; Ireland; Europe; United States; United Kingdom | Entry-level job | 2026-12-18 9:30 AM | [Apply](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | **Supermicro** | Production Engineer | San Jose, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6afe49290cde47528ec137a2) |
 | **Palantir Technologies** | Software Engineer, Internship - Production Infrastructure | New York, NY | Internship | 2026-12-17 ~11:09 PM | [Apply](https://jobright.ai/jobs/info/6a50aa075165966a1161a9b2) |
 | ↳ | Software Engineer, Internship - Production Infrastructure | Seattle, WA | Internship | 2026-12-17 ~11:09 PM | [Apply](https://jobright.ai/jobs/info/6a5529f32084cd792b476915) |
