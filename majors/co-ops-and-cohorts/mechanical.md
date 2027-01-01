@@ -2,12 +2,14 @@
 
 [Co-ops and cohorts](README.md) · [Mechanical engineering](../mechanical/README.md)
 
-441 open co-ops, newest first. Updated 2026-12-31.
+443 open co-ops, newest first. Updated 2026-12-31.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Precision Castparts** | Metallurgy Intern (Co-Op) |  | South Gate, CA | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b24709b155d4348d2e2efae) |
+| **Precision Castpart** | Product Engineering Co-Op |  | San Leandro, CA | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36f54d58d1f68124154453) |
 | **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20616) | Spring 2027 | Andover, MA | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa1c71d2f936e4a53dae0cf) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineering Telecom Co-Op (May-Dec 2027) | 2027 | Lisle, IL | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ac690680e027c0f3b3b3158) |
 | **Teradyne** | Design Engineering Co-Op Spring 2027, (Teradyne, North Reading, MA) | Spring 2027 | North Reading, MA | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b368060d5e448a481eb7c5e) |

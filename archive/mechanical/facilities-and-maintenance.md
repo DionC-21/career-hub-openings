@@ -795,11 +795,11 @@
 | **UVeye** | Field Service Engineer - Denver | CO, Denver, US | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a50963e5165966a1161942d) |
 | **Danaher Corporation** | Field Service Engineer - Raleigh/Durham, NC | Fayetteville, NC | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4be0494eb370649b27b61e) |
 | **Coastal Hospitality Associates** | Holiday Inn Oceanside- Maintenance Engineer (Full Time) | Virginia Beach, VA | Entry-level job | 2026-07-05 | [Apply](https://jobright.ai/jobs/info/6a4b4f034f64ba41dcb5c235) |
-| **Kiewit** | Equipment Engineer - Kiewit Mining Group 2026 | Denver, CO | Entry-level job | 2026-07-04 ~10:57 PM | [Apply](https://jobright.ai/jobs/info/69d59f6ae63cea7a8b662991) |
 | **Videojet Technologies** | Field Service Engineer - Columbus, OH | Columbus, OH | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0f9ecb83d7144289821bc5) |
 | **TRC Companies, Inc.** | Testing & Commissioning Engineer I | Lancaster, Pennsylvania, USA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3ac2ffdd879c60912b03d9) |
 | ↳ | Testing & Commissioning Engineer I | Lancaster, PA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2a6cba1de59e0682a847dd) |
 | **MasTec Utility Services** | Outside Plant Engineer | Denver, CO, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3f1f9978237a036d5e696d) |
+| **Kiewit** | Equipment Engineer - Kiewit Mining Group 2026 | Denver, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d59f6ae63cea7a8b662991) |
 | **GIRI Hotels** | Maintenance Engineer - Part Time (June-November) | Bow, NH 03304, USA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a4956cc971cd25b06f953b7) |
 | **Corning Incorporated** | Equipment Engineer I | Phoenix, AZ, US, 85353 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49e4f7971cd25b06f95f51) |
 | **Alter Domus** | Field Service Engineer New York, United States Jul. 03, 2026 | New York, NY | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a495276c2d11a6a466758e0) |

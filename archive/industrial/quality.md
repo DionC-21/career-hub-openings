@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-2,506 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+2,508 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IPC Foundry Group, Inc.** | Quality Engineer | Lindon, UT | Entry-level job | 2026-11-05 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6aecee35ab48a7079381fd9b) |
+| **onsemi** | Summer 2027 - Metrology Engineering Intern | Hopewell Junction, NY | Internship | 2026-11-05 ~5:30 PM | [Apply](https://jobright.ai/jobs/info/6aece6e2465e3d2371382b37) |
 | **Ascendria Consulting** | Quality Engineering Intern | Broomfield, CO | Internship | 2026-11-05 ~4:14 PM | [Apply](https://jobright.ai/jobs/info/6aecd48d3a3fa7f03ea8991a) |
 | **Sappi** | Reliability Engineer Co-op Job Details / Sappi | Cloquet, MN | Internship | 2026-11-05 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6aecb7f23967d67f6359efc4) |
 | **Blount Fine Foods** | Food Safety and Quality Intern | Fall River, MA | Internship | 2026-11-05 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6aeca970465e3d23713804ec) |

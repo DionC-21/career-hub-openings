@@ -246,4 +246,4 @@
 | **Quanta Manufacturing Nashville** | Industrial Engineer | Fremont, CA 94538, USA | Entry-level job | 2026-07-08 | [Apply](https://jobright.ai/jobs/info/6a509eb5ddd293054ccaa8dc) |
 | **Ford Pro** | Industrial Engineer, BlueOval Battery Park Michigan | Marshall, MI | Entry-level job | 2026-07-07 ~2:55 PM | [Apply](https://jobright.ai/jobs/info/6a4d274d3122a76a8fd54698) |
 | **RTX** | 2026 Full-time - Industrial Engineer I - Onsite (AZ) | Tucson, AZ | Entry-level job | 2026-07-07 ~11:54 AM | [Apply](https://jobright.ai/jobs/info/6a4cfd22d27b2c4dda9b5aaf) |
-| **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |
+| **Addison HVAC** | Industrial Engineer Intern | Orlando, FL | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a42d9deff87fd527f985d02) |

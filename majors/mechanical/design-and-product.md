@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Precision Castpart** | Product Engineering Co-Op | San Leandro, CA | Internship | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36f54d58d1f68124154453) |
+| **Stuller, Inc.** | Jewelry CAD Design Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de806887318a209d1b67) |
+| **Pareto Labs** | Design Engineer Intern (UI & Prototyping) | United States | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36e3654d43cd23618cfaf7) |
 | **GTI Energy** | Intern - Mechanical Design & Analysis (Summer 2027) | Des Plaines, IL | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6ae16b681f9d9308370aa4fa) |
 | **Littelfuse** | New Product Development Engineering Intern | Champaign, IL | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b130f9e593d8542eff53cc7) |
 | **MacLean Power Systems** | Design Engineer | Mankato, MN | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b368a52d5e448a481eb7fc5) |
@@ -1503,6 +1506,3 @@
 | **HDR** | CAD Water Intern-WG | Austin, TX | Internship | 2026-10-19 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ad665f167bec1d0d9c6e7d9) |
 | **Superior Industries Inc** | Design Engineer I - Crushing Equipment | Morris, MN | Entry-level job | 2026-10-19 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad6594fe4b94611ab83dbb0) |
 | **Baskervill** | Mechanical Designer | Richmond, VA | Entry-level job | 2026-10-19 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6ad652d967bec1d0d9c6d825) |
-| **Ursa Major** | 2027 Summer Design Engineering Intern | Berthoud, CO | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad6546d54bbabbab06f6dfc) |
-| **ATCS** | Transportation Design Engineering Intern | Altoona, PA | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad6519152aa6152bb693d68) |
-| **Westinghouse Electric Company** | Summer Intern - Product Engineer | Cranberry Township, PA | Internship | 2026-10-19 ~2:07 PM | [Apply](https://jobright.ai/jobs/info/6ad63a4154bbabbab06f58ca) |

@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wawa, Inc.** | Manufacturing Internship | Media, PA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36df71d5e448a481eb93a9) |
+| **Stuller, Inc.** | Manufacturing Engineer Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de824d43cd23618cfa36) |
 | **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Sanford, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a91a2b2a00ec06fcd4aa) |
 | ↳ | Intern, CNC Programming | Rochester, NH | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a0d458d1f6812415336d) |
@@ -1504,5 +1506,3 @@
 | **General Dynamics** | Manufacturing Engineer | Pittsfield, MA | Entry-level job | 2026-11-04 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6aeba09082f0ac077443bb67) |
 | **DZYNE Technologies** | Associate Manufacturing Engineer | Irvine, CA | Entry-level job | 2026-11-04 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6aeb9a43a0b134121d99c5e9) |
 | **Grand Rapids Chair Company** | Manufacturing Engineering Intern/Co-op | Byron Center, MI | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6aeb85ddf40efa43f4a18428) |
-| **Apogee Enterprises, Inc.** | Manufacturing Internships Summer 2027 | Owatonna, MN | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ace7018bb78de94580d608a) |
-| **somafina** | Manufacturing Engineer (overnight shift) | Lindon, UT | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb854f82f0ac077443a95c) |

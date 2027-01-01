@@ -419,11 +419,11 @@
 | **Google** | ASIC Design Verification Engineer, Google Cloud | Sunnyvale, CA, USA | Entry-level job | 2026-07-06 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6a19a38b2b206f3955eaf4dc) |
 | **Ayar Labs** | Engineer, ASIC Design Verification | San Jose, CA | Entry-level job | 2026-07-06 ~10:54 AM | [Apply](https://jobright.ai/jobs/info/6a4ba4a85d7b097d2df3dadb) |
 | **SK hynix memory solutions America Inc.** | ASIC Digital Design Intern | San Jose, CA | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a110c3e619335383fb3652d) |
-| **SpaceX** | Design Verification Engineer (Silicon Engineering) | Irvine, California | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a176b1a1430333075cd0d75) |
-| **Tenstorrent** | Physical Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac7) |
-| ↳ | Physical Design Engineer | Santa Clara, California | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a06f2e924dcb03739f1a791) |
-| ↳ | Physical Design Engineer | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac8) |
-| ↳ | Physical Design Engineer | Fort Collins, Colorado | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a06f2ec24dcb03739f1a7a9) |
+| **Tenstorrent** | Physical Design Engineer | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac8) |
+| ↳ | Physical Design Engineer | Santa Clara, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac7) |
 | ↳ | Physical Design Engineer | Fort Collins, CO | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0715db078fec52738a8ac9) |
-| **SpaceX** | Design Verification Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3c37f8122f340d29cecfe8) |
+| ↳ | Physical Design Engineer | Fort Collins, Colorado | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a06f2ec24dcb03739f1a7a9) |
+| ↳ | Physical Design Engineer | Santa Clara, California | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a06f2e924dcb03739f1a791) |
+| **SpaceX** | Design Verification Engineer (Silicon Engineering) | Irvine, California | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a21f66dca8f0b365d7aa195) |
+| ↳ | Design Verification Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a3c37f8122f340d29cecfe8) |
 | **NVIDIA** | Formal Verification Engineer - New College Grad 2026 | Austin, TX | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/69d56451366bb95ba5544ae0) |

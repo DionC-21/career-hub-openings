@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-631 postings from the last 90 days, newest first. Updated 2026-12-31.
+629 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -170,7 +170,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | NFT Optimization in Comsol Intern | United States | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors) |
 | ↳ | Research & Development Intern - Maths & Physics | Londonderry, UK | Research | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors) |
 | ↳ | Device Physics Intern | Bloomington, MN | Internship | 2026-12-21 9:13 PM | [Apply](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors) |
-| **Yunex Traffic** | Software Engineer Apprentice | England, UK | Internship | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors) |
 | **AMETEK** | Electrical Engineer Intern - Power Electronics | San Diego, CA | Internship | 2026-12-21 6:28 PM | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
 | **Vicor** | Associate Electrical Design Product Engineer | Andover, MA | Entry-level job | 2026-12-21 6:19 PM | [Apply](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors) |
 | **General Motors** | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Research | 2026-12-21 2:13 PM | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
@@ -217,7 +216,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Nokia** | TRX Engineer Co-op | Dallas, TX | Internship | 2026-12-15 6:25 PM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
 | **Pacific Northwest National Laboratory** | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WA; Richland, WA | Internship | 2026-12-15 4:55 PM | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |
 | **onsemi** | Mask Design Automation Intern | Allen, TX | Internship | 2026-12-15 3:03 PM | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) |
-| **Vantage MedTech** | Medical Device Electrical Engineer Intern | Olathe, KS | Internship | 2026-12-15 2:12 PM | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | **L3Harris Technologies** | Associate Software Engineer New Grad | Salt Lake City, UT | Entry-level job | 2026-12-15 2:09 PM | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
 | **Meta** | Optical Engineer Intern - AR Display Engines | Redmond, WA | Internship | 2026-12-15 2:07 PM | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | **RAVE Aerospace** | Manufacturing Software Engineering Intern | Brea, CA | Internship | 2026-12-15 1:36 PM | [Apply](https://apply.workable.com/raveaerospace/j/D583C1C288/apply) |

@@ -2,10 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,478 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,479 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SBM Management Services, LP** | IT Security Analyst | Saint Louis, MO | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b36b8184d43cd23618cf09d) |
+| **Render** | Software Engineer, Application Security (all levels) | San Francisco, CA | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf) |
+| **Stuller, Inc.** | Information Security Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de7c4d43cd23618cfa31) |
+| **Amazon** | Security Engineer – 2027 (US) | Seattle, WA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b00e1a90ae14188d58c21dd) |
 | **New York State Insurance Fund (NYSIF)** | Information Security Office Intern (Data Privacy) | New York, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36abb26887318a209d0fd5) |
 | ↳ | Information Security Office Intern (Data Privacy) | Albany, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36ab402b2a00ec06fcd50b) |
 | **Tyler Technologies** | Associate SOC Analyst | Orono, ME | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b242552426e36520832444a) |
@@ -39,7 +43,6 @@
 | **OCLC** | Security Engineer Intern | Dublin, OH | Internship | 2026-12-30 ~7:27 AM | [Apply](https://jobright.ai/jobs/info/6b1741f4de7588c096cb1a07) |
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op | Jackson, MS | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
 | **Mission Technologies, a division of HII** | Cyberspace Defensive Analyst 1 | Fort Meade, Maryland | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b1247c859467c9f3c09a3f1) |
-| **SBM Management Services, LP** | IT Security Analyst | Saint Louis, MO | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36b8184d43cd23618cf09d) |
 | **DENPRO** | IT Security Analyst | Bryans Road, MD | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f035dc2f7ffbf87d6e9b) |
 | **CrowdStrike** | Information Security Launch Intern (Summer 2027) | Sunnyvale, CA | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b343f42cf95b79b8de65f19) |
 | **Wellmark Blue Cross and Blue Shield** | Security Analyst Internship | Des Moines, IA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3439568c97ce6de2978d9a) |
@@ -161,7 +164,6 @@
 | **REDLattice, Inc.** | Summer 2027 Cybersecurity Internship | Chantilly, VA | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6b2b9f583e6a59afa76c8d01) |
 | **Leidos** | Defensive Cyber Software Developer | Lawton, OK | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6b29b222b389ac6326acfc2d) |
 | **Madison Square Garden Entertainment Corp.** | Information Security - Summer 2027 Student Associate | New York, NY | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6b2161ae3313803f2057c5f4) |
-| **Render** | Software Engineer, Application Security (all levels) | San Francisco, CA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf) |
 | **Amentum** | Security Analyst | Chantilly, VA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b0f308de67c242f7793f555) |
 | **Advance Auto Parts** | Cybersecurity Intern | Raleigh, NC | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2c0a38b9c5ea21ace0a77b) |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, GA | Internship | 2026-12-22 ~8:26 PM | [Apply](https://jobright.ai/jobs/info/6b2b0b1b82ee6486b0b5565a) |
@@ -702,7 +704,6 @@
 | **Fabri** | DevOps, IT & Cybersecurity Intern | Billerica, MA | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b01c7b5df73191d2e6b1dd6) |
 | **Clyvra** | Security Analyst Intern (CLY0020) | Chicago, IL | Internship | 2026-11-21 ~1:20 PM | [Apply](https://jobright.ai/jobs/info/6b01c468df73191d2e6b1d89) |
 | **Kyndrix** | Technology & Cybersecurity Summer Intern | Detroit, MI | Internship | 2026-11-21 ~9:02 AM | [Apply](https://jobright.ai/jobs/info/6b018786df73191d2e6b1609) |
-| **Amazon** | Security Engineer – 2027 (US) | Seattle, WA | Entry-level job | 2026-11-21 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6b00e1a90ae14188d58c21dd) |
 | **Dolby Laboratories** | Information Security Engineer | Atlanta, Georgia | Entry-level job | 2026-11-21 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6a90cc262e254e06fb9f2f1c) |
 | **Kyndrix** | Security Analyst Intern | Culver City, CA | Internship | 2026-11-21 ~6:53 AM | [Apply](https://jobright.ai/jobs/info/6b016704a512f514bbde302b) |
 | **Clyvra** | Security Analyst Intern | New York, NY | Internship | 2026-11-21 ~6:53 AM | [Apply](https://jobright.ai/jobs/info/6b0171490ae14188d58c4180) |

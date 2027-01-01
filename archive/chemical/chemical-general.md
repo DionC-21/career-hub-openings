@@ -159,7 +159,7 @@
 | **SpaceX** | Chemical Engineer | Vandenberg, CA | Entry-level job | 2026-07-08 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a03e0abbc4184089f2363ba) |
 | **Westinghouse Electric Company** | Chemical Quality Engineer | Hopkins, SC, US, 29061 | Entry-level job | 2026-07-08 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4353cf4461bf091787bf53) |
 | **Huntsman Corporation** | Chemical Engineering Intern | USA - Texas - Houston - The Woodlands - Corporate Office of America | Internship | 2026-07-06 ~4:36 PM | [Apply](https://jobright.ai/jobs/info/6a4bf0d44eb370649b27b9e8) |
-| **Phoenix Tailings** | 2.5. Chemical Engineer I – Hydrometallurgy | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a20c2a2c00e701fe836b7e8) |
+| **Phoenix Tailings** | 2.5. Chemical Engineer I – Hydrometallurgy | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a1199569fdbf21f36cb4492) |
 | ↳ | 2.5. Chemical Engineer I - Hydrometallurgy | Burlington, MA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a049309f3d6cc51d6380b70) |
 | ↳ | 2.6. Chemical Development Engineer I | Burlington, MA | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a0d503922d0d34036c9d096) |
 | ↳ | 2.6. Chemical Development Engineer I | Burlington, MA, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a04931f6c07461fe170e988) |

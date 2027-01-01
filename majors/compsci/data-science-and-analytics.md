@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-757 postings from the last 90 days, newest first. Updated 2026-12-31.
+756 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,6 @@
 | **Salute** | Data Analyst | Remote in USA | Entry-level job | 2026-12-26 6:21 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133) |
 | **SEACORP** | Software Engineer - Data Analytics | Manassas, VA | Entry-level job | 2026-12-26 6:08 AM | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp) |
 | **Valley National Bank** | Consumer Data Analytics Intern | Morristown, NJ | Internship | 2026-12-26 5:53 AM | [Apply](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606) |
-| **Fitch Group** | Analytics Engineer | London, UK | Entry-level job | 2026-12-26 5:53 AM | [Apply](https://careers.fitch.group/job/London-Analytics-Engineer/1387439533/?ats=successfactors) |
 | **CRH** | Business Intelligence Data Analytics Intern | Atlanta, GA | Internship | 2026-12-26 5:53 AM | [Apply](https://jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333/?ats=successfactors) |
 | **Landis+Gyr** | Software Engineering Intern - IoT & Device Data Analytics | Alpharetta, GA | Internship | 2026-12-26 5:51 AM | [Apply](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors) |
 | **Hubbell** | Finance – Pricing Data Analytics Intern | St. Louis, MO | Internship | 2026-12-26 5:42 AM | [Apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors) |
@@ -172,6 +171,7 @@
 | **Phoenix Contact** | Business Intelligence Intern | Harrisburg, PA | Internship | 2026-12-22 11:55 AM | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - Quality Data Analytics | Frisco, TX | Internship | 2026-12-22 ~8:35 AM | [Apply](https://jobright.ai/jobs/info/6ac97225c3a8af9c54a0aca6) |
 | **Crowe** | Data Analytics Developer Intern | Chicago, IL | Internship | 2026-12-22 ~8:27 AM | [Apply](https://jobright.ai/jobs/info/6a7f63d1927c79391ad08821) |
+| **City of Seattle** | Data Analyst Intern | Seattle, WA | Internship | 2026-12-22 3:00 AM | [Apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) |
 | **Takeda** | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Internship | 2026-12-22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | **Chobani** | Data Analytics Associate Job Details / Chobani | New York, NY | Entry-level job | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2ca39fa09435ffa577390f) |
 | **OpenAI** | Data Scientist, Identity | San Francisco; United States | Entry-level job | 2026-12-21 11:52 PM | [Apply](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) |
@@ -179,7 +179,6 @@
 | **Rolls-Royce Motorcars** | Quality & Data Analytics Co-op | Spartanburg, SC | Internship | 2026-12-21 9:14 PM | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
 | **Evri** | Operations Intelligence Data Analyst New Grad - Operations Intelligence | Morley, UK | Entry-level job | 2026-12-21 8:00 PM | [Apply](https://jobs.dayforcehcm.com/en-GB/evri/CANDIDATEPORTAL/jobs/11884) |
 | **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 1 | Marysville, OH | Internship | 2026-12-21 ~8:00 PM | [Apply](https://jobright.ai/jobs/info/6b29993d095adb9185292dec) |
-| **Yunex Traffic** | Data Analytics Engineer Apprentice | Dorset, UK | Internship | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors) |
 | **The Wonderful Company** | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA; LA | Internship | 2026-12-21 2:30 PM | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
 | **PURIS** | Business Intelligence Developer | Minneapolis, MN | Entry-level job | 2026-12-21 2:17 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | **Blackrock Neurotech** | BCI Internship - Data Science Team | Salt Lake City, UT | Internship | 2026-12-21 ~1:03 PM | [Apply](https://jobright.ai/jobs/info/6b29524eb389ac6326acbfdf) |

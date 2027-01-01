@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-402 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+403 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | **Eaton** | Embedded Software Engineer | Franksville, WI | Entry-level job | 2026-09-24 ~12:40 PM | [Apply](https://jobright.ai/jobs/info/6ab409660e0ae54eeea462f9) |
 | **GE Aerospace** | Embedded Systems Engineer Co-op (Bohemia, NY) – Spring 2027 | Bohemia, NY | Internship | 2026-09-24 ~10:10 AM | [Apply](https://jobright.ai/jobs/info/6a5443fbd007ee02d95fe30c) |
 | **Bobcat Company** | Embedded Software Engineer Student Experience - Spring 2027 | Bismarck, ND | Internship | 2026-09-24 ~7:45 AM | [Apply](https://jobright.ai/jobs/info/6ab4e9c42dd8a22b0fefd809) |
+| **AddSecure** | Junior Software Developer: Embedded Linux | Reading, UK | Entry-level job | 2026-09-24 5:32 AM | [Apply](https://career.addsecure.com/jobs/8447809-junior-software-developer-working-on-embedded-linux-products?ats=teamtailor) |
 | **Hewlett Packard Enterprise** | Software Engineer - Embedded System (Sunnyvale, CA.) | Sunnyvale, CA | Entry-level job | 2026-09-24 | [Apply](https://jobright.ai/jobs/info/6ab42a787bd08137133161bd) |
 | **General Dynamics** | Engineering Leadership Program Engineer (EE, SW, Firmware, Sys) - Class of 2027) | Bloomington, MN | Entry-level job | 2026-09-23 ~10:42 PM | [Apply](https://jobright.ai/jobs/info/6ab477a10e0ae54eeea48a42) |
 | **Axon** | 2027 US Embedded Engineering Internship | Boston, MA | Internship | 2026-09-23 ~9:51 PM | [Apply](https://jobright.ai/jobs/info/6a8f6f2b8ffa38557e6c9555) |

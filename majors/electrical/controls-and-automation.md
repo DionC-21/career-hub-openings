@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Cushman & Wakefield** | Automation Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae22b90de23f466ec8c3945) |
+| **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **Charter Steel** | Automation and Controls Engineer Intern - Year Round | Saukville, WI | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa8641182e82a31997c5b22) |
 | **General Atomics** | Flight Test Instrumentation Engineer | Poway, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1adde0e958dcd0348855ad) |
 | **ACCIONA** | SCADA/Network Engineer Intern | Chicago, IL | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1b21428bc4b81ca059f37a) |
@@ -58,7 +60,6 @@
 | **Precision Castparts** | Intern, Automation Engineering | Phoenix, AZ | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32dbff241a73c892d4d93c) |
 | **Howmet Aerospace** | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) | Whitehall, MI | Internship | 2026-12-28 ~6:41 PM | [Apply](https://jobright.ai/jobs/info/6b32d8b44eb7c84abddb2df5) |
 | **SpaceX** | Automation & Controls Engineer (Facilities) | Hawthorne, CA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b32b23a2b2cc6cccfe7dbaf) |
-| **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | Entry-level job | 2026-12-28 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b3236d2a1c613142a3b6232) |
 | **Wunderlich-Malec Engineering, Inc.** | Associate Controls Engineer | Pleasanton, CA | Entry-level job | 2026-12-28 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6afc8a793786d28f2145a07a) |
 | **Hydromenta Systems** | Automation Engineering Intern | Atlanta, GA | Internship | 2026-12-28 ~10:02 AM | [Apply](https://jobright.ai/jobs/info/6b3265a4241a73c892d478c3) |
@@ -156,7 +157,6 @@
 | **Amcor** | Automation Intern | Evansville, IN | Internship | 2026-12-22 ~9:32 PM | [Apply](https://jobright.ai/jobs/info/6b2b16212c400b47be4a5521) |
 | **Hargrove Engineers & Constructors** | Electrical (Instrumentation) Engineering Intern | West Baton Rouge Parish, LA | Internship | 2026-12-22 ~8:26 PM | [Apply](https://jobright.ai/jobs/info/6b2b019d0f76006e96e0e897) |
 | **Fluor Corporation** | Designer I - Control Systems | Houston, TX | Entry-level job | 2026-12-22 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b094779a58d22a4055284ae) |
-| **Cushman & Wakefield** | Automation Engineer | Sacramento, CA | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6ae22b90de23f466ec8c3945) |
 | **Amentum** | Early Career Controls and Instrumentation Engineer | Tullahoma, TN | Entry-level job | 2026-12-22 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b1c21fe5ce7b69084d9c513) |
 | **Allergan Aesthetics, an AbbVie Company** | Associate Automation Engineering | Barceloneta, Puerto Rico | Entry-level job | 2026-12-22 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b2adf8782ee6486b0b54011) |
 | **Greenheck Group** | Automation Engineer I/II | Schofield, WI | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6afe3d3bf170d82b39672bf8) |

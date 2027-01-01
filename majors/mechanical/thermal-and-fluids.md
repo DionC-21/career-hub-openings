@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | Redmond, WA | Research | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d30dc2f7ffbf87d84df) |
 | **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b3650712b2a00ec06fcc0cf) |
 | **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6aedeaa4c7498922fe0c58fc) |
@@ -16,7 +17,6 @@
 | **SpaceX** | Manufacturing Engineer, Raptor Turbomachinery | Hawthorne, CA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b357fd1dc2f7ffbf87d5cf4) |
 | **WSP in the U.S.** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f7354de026ba79fbd05) |
 | **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA | Entry-level job | 2026-12-30 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b356f6dd57a28677af8819d) |
-| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-30 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Syska Hennessy Group** | Plumbing Engineer I | San Francisco, CA | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6aa0364b500b01124c7775b6) |
 | **Cushing Terrell** | Refrigeration Engineer in Training | Boise, ID | Entry-level job | 2026-12-30 ~12:33 PM | [Apply](https://jobright.ai/jobs/info/6b352c5fd57a28677af867bb) |
 | **Arup** | Plumbing Engineering Intern (Summer 2027) | Newark, NJ | Internship | 2026-12-30 ~8:36 AM | [Apply](https://jobright.ai/jobs/info/6afaf44c317abe715a25f9ae) |

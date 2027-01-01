@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Procore Technologies** | Software Engineer | Austin, TX | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b207f08e336e7f922a2d577) |
+| **BAE Systems** | Software Analyst I | Hudson, New Hampshire | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082164ae9a950287bdbf5) |
 | **Adobe** | Software Development Engineer - 2027 University Graduate | Seattle, WA | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082fe5db7d5b78193cb07) |
 | **Lowe's Companies, Inc.** | Software Engineer – Undergrad Internship – Summer 2027 | Charlotte, NC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aa863d182e82a31997c5b12) |
 | ↳ | Exploratory Software Engineering - Undergrad Internship - Summer 2027 | Charlotte, NC | Internship | 2026-12-14 ~7:41 PM | [Apply](https://jobright.ai/jobs/info/6aa8ba1410b1cd4f41603b32) |
@@ -433,7 +435,6 @@
 | **Microsoft** | Software Engineer - CTJ - Top Secret | Reston, VA | Entry-level job | 2026-12-09 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b083ded0bb3d71a6231a6e8) |
 | **AMERICAN SYSTEMS** | Software Engineer/Developer | Orlando, FL | Entry-level job | 2026-12-09 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afdf963758942b6422b620a) |
 | **IBM** | Software Engineering Intern - Quantum Information Science 2027 | Poughkeepsie, NY | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6b1842212577beec1bc1511e) |
-| **Amazon** | Software Development Engineer Intern, AWS Database - 2027 (US) | Austin, TX | Internship | 2026-12-09 ~1:07 PM | [Apply](https://jobright.ai/jobs/info/6abd4fd1d9621c5b2838b807) |
 | **Forward Networks** | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Internship | 2026-12-09 11:53 AM | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
 | **Midwest Machinery Co.** | Associate Developer | Sauk Rapids, MN | Entry-level job | 2026-12-09 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b1343c57a4d7d5d6e91e352) |
 | **IBM** | Application Developer-zOS | San Francisco, CA | Entry-level job | 2026-12-09 ~11:37 AM | [Apply](https://jobright.ai/jobs/info/6b12e60d8871bada0e27d410) |
@@ -3005,4 +3006,3 @@
 | **Light & Wonder** | Software Engineer | Las Vegas, NV | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae24e94eb7e8f715a60c766) |
 | **KBR, Inc.** | Junior Software Engineer | El Segundo, CA | Entry-level job | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae243096679108488c496c5) |
 | **Hakkōda, an IBM Company** | Intern Software Engineer / Agent Engineer - EDA - Poughkeepsie 2027 | Poughkeepsie, NY | Internship | 2026-10-27 | [Apply](https://jobright.ai/jobs/info/6ae16f811f9d9308370aa63f) |
-| **Great American Insurance Company** | Emerging Technology Intern | Cincinnati, OH | Internship | 2026-10-27 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801) |

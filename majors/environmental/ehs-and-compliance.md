@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Giampaolo Group Inc.** | EHS Coordinator (Environmental Health & Safety & Quality) | Niagara Falls, NY | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36821b6887318a209d03cf) |
+| **Hillmann Consulting, LLC** | Industrial Hygienist | Union, NJ | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b11bb12ffcc4a68edc51f96) |
 | **Sabre Industries, Inc.** | EHS Coordinator | Alvarado, TX | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b36a62858d1f68124153503) |
 | **DSV - Global Transport and Logistics** | EHS Coordinator | Fort Worth, Texas | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b3687cc6887318a209d0647) |
 | **Shurtape Technologies, LLC** | Environmental Health & Safety Summer 2027 Internship | Avon, OH | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6aeb610982f0ac07744390c0) |
@@ -63,7 +65,6 @@
 | ↳ | Intern/Co-op - HES&S Safety and Industrial Hygiene (Summer 2027) | Findlay, OH | Internship | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6aa77c6a930bff471a2a3520) |
 | **The Toro Company** | EHS Intern - BOSS Snowplow | Iron Mountain, MI | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6aa3d3003a768473c9369a4f) |
 | **Polaris Inc.** | EHS&S Specialist | Riverside, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6aa07fca3b5aa83237b09994) |
-| **Giampaolo Group Inc.** | EHS Coordinator (Environmental Health & Safety & Quality) | Niagara Falls, NY | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36821b6887318a209d03cf) |
 | **DSV - Global Transport and Logistics** | Coordinator, HSE- LBJ FWY | Lancaster | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35a6cd4aff1da020ca613b) |
 | **JLL** | Environmental Health and Safety Specialist | Thousand Oaks, CA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b299bea14df4cb6e63d2999) |
 | **Forensic Analytical Consulting Services, Inc.** | Environmental Health Specialist | Modesto, CA | Entry-level job | 2026-12-29 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b04de4813646880439e606f) |
@@ -377,7 +378,6 @@
 | **Texas Gas Transmission** | Environmental Compliance Intern | Baton Rouge, LA | Internship | 2026-12-03 ~5:43 PM | [Apply](https://jobright.ai/jobs/info/6b11dc49cb4e76ecee63bbbc) |
 | **Freeport LNG** | HSE Intern | Freeport, TX | Internship | 2026-12-03 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6b11b3093a8d78505c9be6e1) |
 | **Triumvirate Environmental** | Environmental Specialist | Groton, CT | Entry-level job | 2026-12-03 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6ad7a66d67bec1d0d9c77819) |
-| **Hillmann Consulting, LLC** | Industrial Hygienist | Union, NJ | Entry-level job | 2026-12-03 ~3:35 PM | [Apply](https://jobright.ai/jobs/info/6b11bb12ffcc4a68edc51f96) |
 | **Volvo Construction Equipment** | Intern: Environmental, Health and Safety (Summer 2027) | Shippensburg, PA | Internship | 2026-12-03 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6b11a80cffcc4a68edc51151) |
 | **Jabil** | EHS Intern | Claremont, NH | Internship | 2026-12-03 ~2:38 PM | [Apply](https://jobright.ai/jobs/info/6b0dcf0ef91499900ee5999e) |
 | **DSV - Global Transport and Logistics** | Coordinator, HSE (A2 6p-4:30a M-TH) | Dallas, Texas | Entry-level job | 2026-12-03 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b11a03b2334ce8f253bf892) |

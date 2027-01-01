@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,503 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,506 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Ursa Major** | 2027 Summer Design Engineering Intern | Berthoud, CO | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad6546d54bbabbab06f6dfc) |
+| **ATCS** | Transportation Design Engineering Intern | Altoona, PA | Internship | 2026-10-19 ~3:18 PM | [Apply](https://jobright.ai/jobs/info/6ad6519152aa6152bb693d68) |
+| **Westinghouse Electric Company** | Summer Intern - Product Engineer | Cranberry Township, PA | Internship | 2026-10-19 ~2:07 PM | [Apply](https://jobright.ai/jobs/info/6ad63a4154bbabbab06f58ca) |
 | **Enercon** | Transmission Line Drafter/Designer | Tampa, FL | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6ad63def950ef68d51837642) |
 | **Electric Machinery Company - WEG Group** | Design Drafter | Minneapolis, MN | Entry-level job | 2026-10-19 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a6b625fca1f9338465fa035) |
 | **Leidos** | Electrical Hardware Design Engineering Intern | Huntsville, AL | Internship | 2026-10-19 ~12:56 PM | [Apply](https://jobright.ai/jobs/info/6ad62d80950ef68d51836da6) |

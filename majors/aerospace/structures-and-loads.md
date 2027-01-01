@@ -6,13 +6,13 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
+| ↳ | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Hermeus** | Structures Engineering Intern - Spring/Fall 2027 | Los Angeles, CA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a97755fe4e60e4b8da5e1d0) |
 | **Intuitive Machines** | Loads and Dynamics Intern | Houston, TX | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6afc6cbd7df9c4ceafeb9fba) |
 | ↳ | Stress Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b12726416fb26a9adf31330) |
 | **DRMP** | Structures Intern | Orlando, FL | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b2ad3e30f76006e96e0cf8d) |
 | **Rocket Lab** | Spacecraft Structural Analysis Engineer I | Long Beach, CA | Entry-level job | 2026-12-28 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6ae8fe45777c336eb6d68903) |
-| **Divergent** | Structures Engineer, Aerospace & Defense (All Levels) | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6a6dffa0ad0fe2053db9d216) |
-| ↳ | Structural Analyst - Aerospace & Defense | Torrance, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ae1f594de23f466ec8c1162) |
 | **Relativity Space** | Vehicle Structures Engineer I | Long Beach, CA | Entry-level job | 2026-12-26 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/6af766d7c7349029d709552e) |
 | ↳ | Vehicle Structures Engineer I (Thrust Structure) | Long Beach, CA | Entry-level job | 2026-12-26 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6b133dc527e95e21ac7185ef) |
 | **SpaceX** | Structures and Composites Engineer | Hawthorne, CA | Entry-level job | 2026-12-25 | [Apply](https://jobright.ai/jobs/info/6b2b439ff7e7f735c23b3146) |

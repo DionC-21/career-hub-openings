@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Tetra Tech** | Structural Engineering Intern | Louisville, KY | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b0f2b4c3537ca63765f4a15) |
+| ↳ | Structural Engineering Intern | Seattle, Washington | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b9675b6738bbb62cf63) |
+| **NJ TRANSIT** | Structural Engineer I | Newark, NJ | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aed3b33ab48a70793821f43) |
 | **Encorus Group** | Structural Engineering Intern | Depew, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2434ed155d4348d2e2d16f) |
 | **KPFF Consulting Engineers** | Entry-Level Structural Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bbd12b2a00ec06fcd7e2) |
 | ↳ | Structural Engineer (0-3 years experience) | Seattle, WA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b0f70a0a82a4233599bafd3) |
@@ -231,7 +234,6 @@
 | ↳ | Structural Graduate Engineer | Denver, CO | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b106974311724ec505f9491) |
 | ↳ | Structural Graduate Engineer | Washington, D.C. | Entry-level job | 2026-12-24 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6b1061af2359c0f0a54eb345) |
 | **HDR** | Substation Structural Intern | Houston, TX | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b2ceb9e1ed0bb053506fb55) |
-| **NJ TRANSIT** | Structural Engineer I | Newark, NJ | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6aed3b33ab48a70793821f43) |
 | **Maffei Structural Engineering** | Structural Intern | San Francisco, CA | Internship | 2026-12-23 ~11:13 PM | [Apply](https://jobright.ai/jobs/info/6b2c73d77906d2159fe4b35c) |
 | **BAE Systems** | Civil/Structural Engineering Co-Op 2027 | Kingsport, TN | Internship | 2026-12-23 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6b2c45783e6a59afa76ccda6) |
 | **CannonDesign** | Structural - Entry Level | San Diego, CA | Entry-level job | 2026-12-23 ~5:34 PM | [Apply](https://jobright.ai/jobs/info/6abc2680b23c6fb2b81a582e) |
@@ -324,8 +326,6 @@
 | ↳ | Substation Structural EIT/Coordinator | Milwaukee, WI | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6af04d180fe787d00ed1dbbf) |
 | ↳ | Substation Structural EIT/Coordinator | St. Louis Park, MN | Entry-level job | 2026-12-21 | [Apply](https://jobright.ai/jobs/info/6af048c28022f8ddd31a0ed6) |
 | **Kiewit** | Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027) | Seattle, WA | Internship | 2026-12-20 ~5:05 PM | [Apply](https://jobright.ai/jobs/info/6a9b7eb02cdc5958f53ec792) |
-| **Tetra Tech** | Structural Engineering Intern | Louisville, KY | Internship | 2026-12-20 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6b0f2b4c3537ca63765f4a15) |
-| ↳ | Structural Engineering Intern | Seattle, Washington | Internship | 2026-12-20 ~3:58 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b9675b6738bbb62cf63) |
 | **Black & Veatch** | Structural Engineer Intern, Transmission Line (West Region) | Denver, CO | Internship | 2026-12-20 ~2:54 PM | [Apply](https://jobright.ai/jobs/info/6b21015db85f755e22170744) |
 | ↳ | Structural Engineer Intern, Transmission Line (Central Region) | Overland Park, KS | Internship | 2026-12-20 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6b21016a0f54700d33890cb9) |
 | **Barr Engineering Co.** | Internship – Structural Engineer (Hybrid) | Ann Arbor, MI | Internship | 2026-12-20 ~1:49 PM | [Apply](https://jobright.ai/jobs/info/6a99e159ad752e2ad5502a8d) |

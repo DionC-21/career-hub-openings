@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Integra** | Intern - Quality Manufacturing (Electrical) | Houston, TX | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b36ee866887318a209d1d59) |
+| **Stuller, Inc.** | Electrical Engineering Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de806887318a209d1b68) |
 | **Averro** | Electrical Engineer | Horseheads, NY | Entry-level job | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6b36d5e96887318a209d18fc) |
 | **BAE Systems** | Electrical Engineering Internship Summer 2027 | Northern New Jersey | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b0713cffbcb892eea5e01e2) |
 | **Kenworth Truck Co.** | Electrical Design Engineer | Kirkland, WA | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b1a2b1ab93830dd54935d3a) |
@@ -811,7 +813,6 @@
 | **Ampirical** | Electrical Engineer Intern | Duluth, GA | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b0463fe21f0a1e0c849a698) |
 | **ASML** | Internship - Electrical Engineer | Wilton Center, CT | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6b217b403313803f2057db03) |
 | **RTX** | Electrical Design Engineer – Traffic Surveillance (ONSITE) | Melbourne, FL | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b216f3b3e9ec7da8310a330) |
-| **Vantage MedTech** | Medical Device Electrical Engineer Intern | Olathe, KS | Internship | 2026-12-15 2:12 PM | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | **Guidon** | Electrical Intern - Summer 2027 | Indianapolis, IN | Internship | 2026-12-15 ~1:38 PM | [Apply](https://jobright.ai/jobs/info/6b216f3df16ddea9fb4beae2) |
 | **OGE Energy Corp.** | Electrical Engineer Job Details / OG&E | Oklahoma City, OK | Entry-level job | 2026-12-15 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6afb6d49b2e06df257974181) |
 | **EVS, Inc.** | Electrical Engineer - Entry Level | Minnesota | Entry-level job | 2026-12-15 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6a7a458167a1ad0bc53d2a3e) |
@@ -1505,4 +1506,3 @@
 | ↳ | Drexel Electrical Engineering Co-op (Spring/Summer 2027) - Eddystone | Kennett Square, PA | Internship | 2026-11-23 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6ad05be4fe4980b99fedc410) |
 | ↳ | Drexel Electrical Engineering Co-op (Spring/Summer 2027) - Eddystone | Eddystone, Pennsylvania | Internship | 2026-11-23 ~12:13 PM | [Apply](https://jobright.ai/jobs/info/6ad05bb11db1f75ea469fdcd) |
 | **Hydromenta Systems** | Engineering Electrical | Mequon, WI | Entry-level job | 2026-11-23 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b04581021f0a1e0c849a1f5) |
-| **General Dynamics - Bath Iron Works** | Electrical Engineer I, Life Cycle Engineering | Brunswick, ME | Entry-level job | 2026-11-23 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b045b11c8533c23e3c35031) |

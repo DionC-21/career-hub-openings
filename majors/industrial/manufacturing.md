@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Wawa, Inc.** | Manufacturing Internship | Media, PA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36df71d5e448a481eb93a9) |
+| **Stuller, Inc.** | Manufacturing Engineer Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de824d43cd23618cfa36) |
 | **Mortenson** | Safety Engineer I & II - Bluvera Manufacturing | Indianapolis, IN | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b1896656e492f1d10aaad66) |
 | ↳ | Safety Engineer I & II - Bluvera Manufacturing | Rayville, Louisiana | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b36c4816887318a209d1683) |
 | **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
@@ -1504,5 +1506,3 @@
 | **Tremco CPG Inc.** | Process Engineer | Cleveland, OH | Entry-level job | 2026-11-25 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a588b669838a11e5d839134) |
 | **HMH** | Manufacturing Shop Operations Intern | Houston, TX | Internship | 2026-11-25 ~4:58 PM | [Apply](https://jobright.ai/jobs/info/6ae248c76679108488c49a27) |
 | **Astrolab** | Production Engineering Intern | Hawthorne, CA | Internship | 2026-11-25 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6b071ceb08b131a5c6577d34) |
-| **MasTec Communications Group** | Outside Plant Engineer | Spring Lake, North Carolina | Entry-level job | 2026-11-25 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b0728aa6c5083822fdc7442) |
-| **Danfoss** | Manufacturing Engineering Automation Intern, summer 2027 | Milwaukee, WI | Internship | 2026-11-25 ~1:43 PM | [Apply](https://jobright.ai/jobs/info/6b07149c2c2b1d2eebe11dff) |

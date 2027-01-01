@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-288 postings from the last 90 days, newest first. Updated 2026-12-31.
+291 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Zoox** | Process Improvement - Customer Support [Summer 2027] | Foster City, CA | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6aff3195b88323bd981bcae8) |
+| **Stuller, Inc.** | Lean Management Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de826887318a209d1b69) |
+| **AffirmedRx, a Public Benefit Corporation** | Intern, Quality and Continuous Improvement | Louisville, KY | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36dec9d5e448a481eb9395) |
 | **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
 | **Simpson Strong-Tie** | Continuous Improvement - Intern | West Chicago, IL | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6b0fac2a30338aab090aca37) |
 | **Martin Marietta** | Intern, Continuous Improvement/Industrial Engineering (Summer 2027) | Salisbury, NC | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ae255f3829a3bada1603b26) |

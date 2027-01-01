@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e7ee6887318a209d1c8d) |
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a99a33a90a313642c651b74) |
 | **SpaceX** | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Redmond, WA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b2c7d95a09435ffa5772f4c) |
@@ -97,8 +98,7 @@
 | **Boeing** | Mission Operations Engineer (Entry-Level or Associate) - Millennium Space Systems | El Segundo, CA | Entry-level job | 2026-12-17 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b22e255714c4b0694ceffe5) |
 | **The Aerospace Corporation** | 2027 Space Vehicle Concepts Design Engineer | El Segundo, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6a9f08de2c964816f65ef294) |
 | **Metis Technology Solutions, Inc.** | Satellite Operations Analyst | Monrovia, CA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b1ba43217f3802e865b1812) |
-| **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24acbbdd3113ef3f1a8425) |
-| ↳ | Engineer I - Simulator Software &amp; Model Development - Space Vehicle Systems | Boulder, CO | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b12306bcb4e76ecee63e95b) |
+| **BAE Systems** | Engineer I - Simulator Software &amp; Model Development - Space Vehicle Systems | Boulder, CO | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b12306bcb4e76ecee63e95b) |
 | **Anduril Industries** | Mission Systems Engineer, Early Career | Costa Mesa, CA | Entry-level job | 2026-12-16 ~11:36 PM | [Apply](https://jobright.ai/jobs/info/6b0078693a9a0230ab0277c0) |
 | **Cowboy Space Corporation** | Intern, Launch & Satellite 2027 | Kent, Washington | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b231e22714c4b0694cf233a) |
 | **Anduril Industries** | 2027 Mission Operations Engineer Intern | Honolulu, HI | Internship | 2026-12-16 ~4:48 PM | [Apply](https://jobright.ai/jobs/info/6afb94ecbe8589f0b74bf6bf) |

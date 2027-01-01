@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-307 postings from the last 90 days, newest first. Updated 2026-12-31.
+308 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Energy Resources Integration, LLC** | Energy Efficiency Engineer | San Ramon, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e3c458d1f6812415429c) |
 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | Santa Clara, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a6120135524ca72b0ff) |
 | **Bloom Energy** | Energy Transition Solutions Intern (MBA) | San Jose, CA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b184720cba916cb1a635639) |
 | **We Energies** | IT Systems Administrator - Energy Management and Market Solutions | Green Bay, WI | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b341bb28c97ce6de2978347) |

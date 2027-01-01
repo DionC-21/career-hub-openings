@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Vertafore** | DevOps Engineer I | East Lansing, MI | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae8d833fb2cd420ace69579) |
 | **Punch Through** | Cloud Software Engineer Intern | Greater Minneapolis–St. Paul Area | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b99a2b2a00ec06fcd76e) |
 | **Amazon** | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b6a36887318a209d1142) |
 | **Onyx Point, LLC.** | Cloud Software Engineer 1-KR6290 | Hanover, MD | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b36bd096887318a209d12fc) |
@@ -306,7 +307,6 @@
 | **Tesla** | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | Internship | 2026-12-15 2:57 PM | [Apply](https://www.tesla.com/careers/search/job/293013) |
 | **Pilot Company** | Program Intern, Network Operations | Knoxville, TN | Internship | 2026-12-15 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6aa19ccd500b01124c77de4b) |
 | **Tripoint Solutions** | Cloud Engineer | Alabama | Entry-level job | 2026-12-15 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b2186577f1a1669054d0528) |
-| **Vertafore** | DevOps Engineer I | East Lansing, MI | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6ae8d833fb2cd420ace69579) |
 | **TAP Engineering** | Network Engineer I | Annapolis Junction, MD | Entry-level job | 2026-12-15 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b2180823e9ec7da8310afd2) |
 | **Gibson Dunn** | Platform Engineering Specialist | Washington, D.C. | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6aff871b1126e09fee09113f) |
 | **Culper Technology** | Jr. Cloud Software Engineer | Annapolis Junction, MD | Entry-level job | 2026-12-15 ~12:35 PM | [Apply](https://jobright.ai/jobs/info/6b216c82f16ddea9fb4be5d3) |

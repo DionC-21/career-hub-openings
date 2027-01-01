@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-835 postings from the last 90 days, newest first. Updated 2026-12-31.
+836 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA; Yorktown Heights, NY | Internship | 2026-12-31 6:41 PM | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) |
 | **Amazon** | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b6a36887318a209d1142) |
 | ↳ | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA; Denver, CO | Internship | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
 | ↳ | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX; Cupertino, CA; Denver, CO | Entry-level job | 2026-12-31 2:41 PM | [Apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) |

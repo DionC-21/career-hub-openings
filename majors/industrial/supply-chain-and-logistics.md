@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,035 postings from the last 90 days, newest first. Updated 2026-12-31.
+1,036 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Huel** | Materials Planner | Brooklyn, NY | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36eeb76887318a209d1d67) |
 | **Allegiant** | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b201ff5999440b862fdab9d) |
 | **MechNova** | Graduate Industrial Engineer/Supply Chain Intern | Jonestown, Pennsylvania | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368c822b2a00ec06fccdc5) |
 | **QTS Data Centers** | Summer 2027 Internship: Construction Procurement | Irving, TX | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6adf942e5dc7953215a4072d) |

@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Intel** | AI-Driven Physical Design Engineering (PhD Intern) | Santa Clara, CA | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ac956186355f8776ff18a87) |
+| **Autodesk** | PhD Researcher, AI Research | San Francisco, CA | Research | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6ac649978ff3fb9b3bc8c4c3) |
 | **Artefact** | AI Applied Engineer | New York, NY | Internship | 2026-12-14 ~8:19 AM | [Apply](https://jobright.ai/jobs/info/6b038894ba759e898387a61b) |
 | **ByteDance** | Research Scientist (Seed Model - Vision) | San Jose, CA | Research | 2026-12-14 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fc7e2e8907145b65b4223) |
 | **New York University** | Junior Research Scientist (Prof. Luneva and Prof. Jung) | New York, NY | Research | 2026-12-14 ~6:35 AM | [Apply](https://jobright.ai/jobs/info/6b1fc59c22255db1d5b28d8f) |
@@ -1112,7 +1114,6 @@
 | **Baseten** | Base Labs Foundation Post-Training Research Scientist | San Francisco; United States | Research | 2026-11-20 6:51 PM | [Apply](https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3) |
 | **SWJ TECHNOLOGY** | Junior AI Vision & Automation Engineer - Automotive Manufacturing | Vance, AL | Entry-level job | 2026-11-20 6:43 PM | [Apply](https://swjtechnology.applytojob.com/apply/sdXb4mCfYl/Junior-AI-Vision-Automation-Engineer-Automotive-Manufacturing) |
 | **Milliman** | AI Product Engineer | Brookfield, WI; Remote in USA | Entry-level job | 2026-11-20 6:39 PM | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |
-| **EP Wealth Advisors** | Data AI Engineer Intern | Austin, TX; Torrance, CA | Internship | 2026-11-20 6:38 PM | [Apply](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply) |
 | **Kuikco** | US - LLM Gemini Rater (Students or Recent Graduates) | United States | Entry-level job | 2026-11-20 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b00c0f289d8ca1e84959486) |
 | **Werner Electric Supply** | AI Intern | Appleton, WI | Internship | 2026-11-20 6:34 PM | [Apply](https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d) |
 | **Microsoft** | Research Intern - AI /Machine Learning Numerics & Efficiency | Redmond, WA; Mountain View, CA | Research | 2026-11-20 6:20 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076215) |
@@ -1162,7 +1163,6 @@
 | **UMB** | Artificial Intelligence Intern | Kansas City, MO | Internship | 2026-11-20 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796) |
 | **Rivian** | ML Engineer, Acceleration and Performance (All Levels) | Palo Alto, CA | Entry-level job | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6aee6b93bd2f33eea72dc085) |
 | **Plains All American Pipeline** | Operations Management System Intern - Digital & AI Innovation | Houston, TX | Internship | 2026-11-20 | [Apply](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) |
-| **GlobalFoundries** | AI-Enabled Device Modeling Intern | Malta, NY | Internship | 2026-11-20 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) |
 | **Cruze** | AI UGC Intern | San Antonio, TX | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b012c91af6fea8c089b6a4d) |
 | **Cisco** | AI Cybersecurity Engineer I (Intern) – United States | Research Triangle Park, NC | Internship | 2026-11-20 | [Apply](https://jobright.ai/jobs/info/6b00ea170ae14188d58c25fd) |
 | **OpusClip** | AI Research Intern | Mountain View, CA | Research | 2026-11-19 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6affbbb76f4ca73dfeb466e6) |

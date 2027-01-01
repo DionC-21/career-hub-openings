@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-391 postings from the last 90 days, newest first. Updated 2026-12-31.
+392 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Precision Castparts** | Metallurgy Intern (Co-Op) | South Gate, CA | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b24709b155d4348d2e2efae) |
 | **StructaLink Group** | Materials Engineering Intern | Milwaukee, WI | Internship | 2026-12-31 ~5:40 PM | [Apply](https://jobright.ai/jobs/info/6b36c5472b2a00ec06fcdc43) |
 | **SpaceX** | Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b3415bb8c97ce6de2978105) |
 | ↳ | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | Entry-level job | 2026-12-31 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6b25ac1e14df4cb6e63c6501) |

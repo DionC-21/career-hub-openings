@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Orano USA** | Mechanical / Structural Engineer I-II | Federal Way, WA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6afc3dda1e98d304ea7ef96e) |
+| **Northrop Grumman** | 2027 Associate Mechanical Engineer / Mechanical Engineer - Roy UT | Roy, UT | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b03a6a33482807223d84dd6) |
+| **Leidos** | Mechanical Analysis Intern | Huntsville, AL | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b04a463b4933fb9f435ffaa) |
 | **KION Group** | Mechanical Engineer (New Graduate / Early Career) | Salt Lake City, UT | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b05f58f45a65b5da366d058) |
 | **Collins Aerospace** | Mechanical Engineer I (Onsite) | Richardson, TX | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b06456d71c8f4e3660ec968) |
 | ↳ | Mechanical Engineer I (Onsite) | Sterling, VA | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b06825c67bccf421e6f98a7) |
@@ -2639,7 +2642,6 @@
 | **Freeport-McMoRan** | Mechanical Engineer I Job Details / Freeport McMoRan | Morenci, AZ | Entry-level job | 2026-08-27 ~2:39 PM | [Apply](https://jobright.ai/jobs/info/6a906e70d96ad228f1261371) |
 | **Persistent Systems, LLC** | Intern - Mechanical Engineer (Fall 2026) | New York, NY | Internship | 2026-08-27 ~2:01 PM | [Apply](https://jobright.ai/jobs/info/6a9068ed2e254e06fb9f0b26) |
 | **Hunter Agriculture** | Associate Mechanical Engineer (R&D) | Clermont, FL | Entry-level job | 2026-08-27 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a905c20d96ad228f1260c17) |
-| **General Matter** | Mechanical Engineer (New Grad) | Los Angeles, CA | Entry-level job | 2026-08-27 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a7cef5ad77e8156a8e3528f) |
 | **IMEG** | Mechanical Engineering Intern / Rogers, AR | Rogers, AR | Internship | 2026-08-27 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6a836e7cb5a0ac0e84a25b67) |
 | **Haag, a Salas O'Brien Company** | Entry-level Mechanical Engineer | Chicago, IL | Entry-level job | 2026-08-27 ~12:41 PM | [Apply](https://jobright.ai/jobs/info/6a90550e8ffa38557e6cc39f) |
 | **General Matter** | Summer 2027 Internship - Mechanical Engineering | South Bay, CA | Internship | 2026-08-27 ~12:02 PM | [Apply](https://jobright.ai/jobs/info/6a88c977d34f700f87fca862) |
@@ -3004,5 +3006,3 @@
 | **RTX** | Mechanical Engineering, I (Harness & Interconnect) | Tucson, AZ | Entry-level job | 2026-08-03 ~7:42 PM | [Apply](https://jobright.ai/jobs/info/6a710ded71acd469eeda175f) |
 | **dbHMS** | Entry Level Mechanical Engineer | Philadelphia, PA | Entry-level job | 2026-08-03 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a52732b8576ec69c014c068) |
 | **Applied Technical Services, LLC** | Entry-Level Mechanical Engineer (57201) | Cincinnati, OH | Entry-level job | 2026-08-03 ~6:44 PM | [Apply](https://jobright.ai/jobs/info/6a5e6d6867b2850e77df11e2) |
-| **Mission Technologies, a division of HII** | Mechanical Engineer Job Details / HII's Mission Technologies division | Syracuse, NY | Entry-level job | 2026-08-03 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6a56a14910c4d945d864af55) |
-| ↳ | Mechanical Engineer (Engineer Mechanical 2)- 29510 | Eglin AFB, Florida | Entry-level job | 2026-08-03 ~3:44 PM | [Apply](https://jobright.ai/jobs/info/6a623449f805ef6ff423169e) |

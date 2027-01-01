@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-559 postings from the last 90 days, newest first. Updated 2026-12-31.
+558 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Northwestern Mutual** | Data Engineer I | Milwaukee, WI | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b369f5adc2f7ffbf87d88c6) |
+| **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **Dev10** | Entry Level Data Engineer | Minneapolis, MN | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7) |
 | ↳ | Entry Level Data Engineer | Dallas, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b065f3e570bcd0c9dcb4af5) |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b36317758d1f68124151f93) |
@@ -14,9 +16,7 @@
 | **Procter & Gamble** | Hair Care Technical Methods Data Engineer- PhD | Mason, OH | Entry-level job | 2026-12-30 ~3:33 PM | [Apply](https://jobright.ai/jobs/info/6b1879906e492f1d10aa9f99) |
 | **Takeda** | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA | Internship | 2026-12-30 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b17893eb9f85466568f6847) |
 | **Genuine Parts Company** | Microsoft SQL Server DBA Intern | Birmingham, AL | Internship | 2026-12-30 ~10:46 AM | [Apply](https://jobright.ai/jobs/info/6adfd7009e3e874dbfbb0c7c) |
-| **Northwestern Mutual** | Data Engineer I | Milwaukee, WI | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b369f5adc2f7ffbf87d88c6) |
 | **AAA Auto Club Enterprises** | D & A Associate Data Engineer | Costa Mesa, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36a2446887318a209d0d83) |
-| **Booz Allen Hamilton** | Data Engineer | Arlington, VA | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3413f5cf95b79b8de65062) |
 | **TAIRC** | Data Engineer | Indiana | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b342b318a2fac6e2201d434) |
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Internship | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Amazon** | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, TN | Entry-level job | 2026-12-29 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6b334ecdc9f6180057495c47) |
@@ -67,7 +67,6 @@
 | **FTI** | Data Engineering Internships -Summer 2027 | Menasha, WI | Internship | 2026-12-22 | [Apply](https://jobright.ai/jobs/info/6b2b2b5790afa188b0bd0d38) |
 | **Atlassian** | Data Engineer Intern, 2027 Summer U.S. | Seattle, WA | Internship | 2026-12-21 ~11:26 PM | [Apply](https://jobright.ai/jobs/info/6ac3cfae8ff3fb9b3bc824a7) |
 | ↳ | Data Engineer, 2027 Graduate U.S | Seattle, WA | Entry-level job | 2026-12-21 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6ac3cfb1372c01f6cd732355) |
-| **Yunex Traffic** | Graduate Production Data Engineer | Dorset, UK | Entry-level job | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors) |
 | **Medpace** | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6a7a7e3967a1ad0bc53d3979) |
 | ↳ | Data Engineer Intern - Summer 2027 | Cincinnati, OH | Internship | 2026-12-21 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b2002898c0267a49446210d) |
 | **Tesla** | Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027) | Palo Alto, CA | Internship | 2026-12-21 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b260ede6b78cb63837091e1) |

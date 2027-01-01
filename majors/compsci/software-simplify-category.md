@@ -2,12 +2,14 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-801 postings from the last 90 days, newest first. Updated 2026-12-31.
+802 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **S&P Global** | Data Researcher - Data Research | Cardiff, UK | Research | 2027-01-01 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cardiff-UK/Specialist--Data-Research_333330-2) |
+| **Stuller** | Design Technologist Intern | Lafayette, LA | Internship | 2026-12-31 7:12 PM | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | **Microsoft** | Research Intern - Azure Research, Systems | United States | Research | 2026-12-31 3:04 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
 | **Samsung Research America** | Information-Theoretic Foundations of On-Device Intelligence Intern | Plano, TX | Internship | 2026-12-31 10:34 AM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002) |
 | **Betty** | Junior Insights Analyst | London, UK | Entry-level job | 2026-12-31 4:51 AM | [Apply](https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007) |
@@ -553,7 +555,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Toyota Research Institute** | Research Intern - Spatial Intelligence for Robotics | Cambridge, MA | Research | 2026-11-16 10:49 AM | [Apply](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply) |
 | **Robert Bosch Venture Capital** | Research Intern: Multimodal Foundation Models for Healthcare | Pittsburgh, PA | Research | 2026-11-16 10:29 AM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161844052) |
 | ↳ | Research Intern: Multimodal Sensor Foundation Models | Pittsburgh, PA | Research | 2026-11-16 10:28 AM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161841434) |
-| **The Federal Reserve System** | Quantitative Fellow | Boston, MA; Washington, DC; SF; Cleveland, OH; Philadelphia, PA; Richmond, VA; Charlotte, NC; St. Louis, MO; NYC; Minneapolis, MN; Atlanta, GA | Research | 2026-11-16 | [Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088) |
 | **SAS** | Optimization Intern | Cary, NC | Internship | 2026-11-16 | [Apply](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false) |
 | **GlobalFoundries** | Tapeout Engineering Business Products & Engineer Intern | Austin, TX | Internship | 2026-11-16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) |
 | **Blizzard Entertainment** | Applied Science Intern - PhD | Irvine, CA | Internship | 2026-11-16 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Applied-Science_R028347) |

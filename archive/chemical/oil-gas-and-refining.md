@@ -34,21 +34,21 @@
 | ↳ | 2026-2027 Petroleum Engineer Intern (previous intern) | Houston, Texas | Internship | 2026-07-10 | [Apply](https://jobright.ai/jobs/info/6a5134538d7d3e6cf1cbfc97) |
 | **Marathon Petroleum Corporation** | Intern/Co-op – Midstream Natural Gas and NGL Services Mechanical/Chemical/Petroleum/Civil/Electrical Engineering (Fall 2026) | Kingfisher, OK | Internship | 2026-07-07 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/696adb675fc86241853a0888) |
 | ↳ | Intern/Co-op – Midstream Natural Gas and NGL Services Mechanical/Chemical/Petroleum/Civil/Electrical Engineering (Fall 2026) | Midland, TX | Internship | 2026-07-07 ~11:33 AM | [Apply](https://jobright.ai/jobs/info/696adc1a5fc86241853a0a65) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Mandan, North Dakota, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a204) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Canonsburg, Pennsylvania, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a208) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Robinson, Illinois, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7611fc0644749054a20e) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Canton, Ohio, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760dfc0644749054a1ff) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Salt Lake City, Utah, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a20a) |
 | ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Kenai, Alaska, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a207) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Texas City, Texas, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7610fc0644749054a20b) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Detroit, Michigan, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7612fc0644749054a20f) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Wilmington, California, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a205) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | San Antonio, Texas, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760dfc0644749054a1fe) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Catlettsburg, Kentucky, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a202) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Dickinson, North Dakota, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7619fc0644749054a211) |
 | ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | El Paso, Texas, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a203) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Canonsburg, Pennsylvania, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a208) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Detroit, Michigan, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7612fc0644749054a20f) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Robinson, Illinois, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7611fc0644749054a20e) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Catlettsburg, Kentucky, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a202) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Texas City, Texas, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7610fc0644749054a20b) |
 | ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | St Paul Park, Minnesota, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a200) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Garyville, Louisiana, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7611fc0644749054a20c) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Martinez, California, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a201) |
-| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Anacortes, Washington, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a209) |
 | ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Owensboro, Kentucky, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a206) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Wilmington, California, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a205) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Garyville, Louisiana, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7611fc0644749054a20c) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Dickinson, North Dakota, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c7619fc0644749054a211) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Anacortes, Washington, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a209) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Mandan, North Dakota, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a204) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | San Antonio, Texas, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760dfc0644749054a1fe) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Martinez, California, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760efc0644749054a201) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Salt Lake City, Utah, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760ffc0644749054a20a) |
+| ↳ | Intern/Co-op - Refining Chemical Engineering Fall 2026 | Canton, Ohio, US | Internship | 2026-07-05 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6a2c760dfc0644749054a1ff) |

@@ -6,9 +6,9 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Civil (general)](civil-general.md) | 1,500 | 218 | [1,438](../../archive/civil/civil-general.md) |
-| [Construction](construction.md) | 1,500 | 233 | [1,384](../../archive/civil/construction.md) |
-| [Structural](structural.md) | 1,500 | 226 | [1,220](../../archive/civil/structural.md) |
+| [Civil (general)](civil-general.md) | 1,500 | 222 | [1,439](../../archive/civil/civil-general.md) |
+| [Construction](construction.md) | 1,500 | 233 | [1,383](../../archive/civil/construction.md) |
+| [Structural](structural.md) | 1,500 | 228 | [1,220](../../archive/civil/structural.md) |
 | [Transportation](transportation.md) | 1,230 | 167 | [730](../../archive/civil/transportation.md) |
 | [Water](water.md) | 860 | 119 | [494](../../archive/civil/water.md) |
 | [Geotechnical](geotechnical.md) | 569 | 102 | [243](../../archive/civil/geotechnical.md) |

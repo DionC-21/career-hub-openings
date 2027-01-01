@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-1,384 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,383 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1388,5 +1388,4 @@
 | **The Boldt Company** | Project Engineer - Healthcare Construction Project | Lawton, OK, USA | Entry-level job | 2026-07-06 ~1:54 PM | [Apply](https://jobright.ai/jobs/info/6a4bd244971cd25b06f986a1) |
 | **CMTA, Inc.** | Construction Management Intern/Co-op Fall 2026 - Energy Solutions* | Louisville, KY | Internship | 2026-07-06 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6a4b94645d7b097d2df3d929) |
 | **Delve Underground** | Construction Inspector/Field Engineer | New York,NY,US | Entry-level job | 2026-07-06 ~5:56 AM | [Apply](https://jobright.ai/jobs/info/69fe4eb67714cd50b910047d) |
-| **Interlaken, Inc. PDX** | Heavy Civil Construction Project Engineer | Gresham,OR,US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a48fdc4971cd25b06f94d41) |
 | **FlatironDragados** | Preconstruction Intern | San Diego, CA, US | Internship | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/699fce51ce78e77b4fe5b902) |

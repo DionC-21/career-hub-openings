@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36e7ee6887318a209d1c8d) |
 | **Packaging Corporation of America** | Plant Optimization Engineer (New Oxford, PA) | New Oxford, PA | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6ae280f6829a3bada16059b6) |
 | ↳ | Plant Optimization Engineer (Wallula, WA) | Wallula, WA | Entry-level job | 2026-12-31 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b1ae73ec4310730532529b4) |
 | **Samsung Semiconductor** | Photo Reticle Equipment/Operations Engineer | Taylor, TX | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b1890f9125a56f8b6ca48c7) |
@@ -120,7 +121,6 @@
 | **Los Alamos National Laboratory** | Operations Engineer 1 | Los Alamos, New Mexico | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b244d6a426e365208325bb6) |
 | **Genmab** | Computational Biology & Genomic Operations Intern | Princeton, NJ | Internship | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b249c52865930248073620a) |
 | **Gemini, Inc.** | Engineering and Operations Leadership Development Program | Decorah, IA | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b127014cb4e76ecee63fcc0) |
-| **BAE Systems** | Space Operations Specialist I – Space Systems Ops &amp; Sustainment | Las Cruces, New Mexico | Entry-level job | 2026-12-17 | [Apply](https://jobright.ai/jobs/info/6b24acbbdd3113ef3f1a8425) |
 | **Terrestrial** | QA Operations Specialist | Woburn, MA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6b1b41cb5eb9f35750a9aaea) |
 | **Anduril Industries** | 2027 Early Career Test & Evaluation Operations Analyst | Costa Mesa, CA | Entry-level job | 2026-12-16 ~8:37 PM | [Apply](https://jobright.ai/jobs/info/6afb6ab706c0aac84dd9553c) |
 | **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22c1d293b485be54340976) |

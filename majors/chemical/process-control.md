@@ -6,8 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **DC Water** | 815009-027:Summer Intern, SCADA and Process Control | Washington, DC | Internship | 2026-12-29 | [Apply](https://jobright.ai/jobs/info/6b34a33115592f2f616f6bfb) |
-| **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-28 ~3:32 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **HLBMA LLC** | Process Control Intern | Savannah, Georgia | Internship | 2026-12-23 ~1:10 PM | [Apply](https://jobright.ai/jobs/info/6b2be96ca09435ffa576eaa3) |
 | **ATI** | Summer 2027 Intern - Process Controls and Automation | Vandergrift, PA | Internship | 2026-12-20 ~9:24 AM | [Apply](https://jobright.ai/jobs/info/6ad12efae2d41540d4a6edb7) |
 | ↳ | Summer 2027 Intern - Process Controls and Automation | Washington, PA | Internship | 2026-12-20 ~9:24 AM | [Apply](https://jobright.ai/jobs/info/6ad13629e2d41540d4a6f103) |

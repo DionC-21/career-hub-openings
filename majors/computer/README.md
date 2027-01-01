@@ -2,14 +2,14 @@
 
 [All majors](../../README.md)
 
-3,443 open postings in 10 career types. Updated 2026-12-31.
+3,442 open postings in 10 career types. Updated 2026-12-31.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Hardware engineering](hardware-engineering.md) | 835 | 114 | [404](../../archive/computer/hardware-engineering.md) |
-| [Embedded and firmware](embedded-and-firmware.md) | 787 | 94 | [402](../../archive/computer/embedded-and-firmware.md) |
+| [Hardware engineering](hardware-engineering.md) | 836 | 115 | [404](../../archive/computer/hardware-engineering.md) |
+| [Embedded and firmware](embedded-and-firmware.md) | 787 | 94 | [403](../../archive/computer/embedded-and-firmware.md) |
 | [FPGA, ASIC and digital design](fpga-asic-and-digital-design.md) | 660 | 74 | [421](../../archive/computer/fpga-asic-and-digital-design.md) |
-| [Hardware (Simplify category)](hardware-simplify-category.md) | 631 | 140 | [194](../../archive/computer/hardware-simplify-category.md) |
+| [Hardware (Simplify category)](hardware-simplify-category.md) | 629 | 140 | [194](../../archive/computer/hardware-simplify-category.md) |
 | [Robotics and autonomy hardware](robotics-and-autonomy-hardware.md) | 132 | 26 | [165](../../archive/computer/robotics-and-autonomy-hardware.md) |
 | [Validation and test](validation-and-test.md) | 141 | 17 | [69](../../archive/computer/validation-and-test.md) |
 | [Systems software](systems-software.md) | 101 | 14 | [95](../../archive/computer/systems-software.md) |

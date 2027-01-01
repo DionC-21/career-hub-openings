@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Divergent** | Product Reliability Engineer | Torrance, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6adfd3b49a8c91d5c3589a8d) |
 | **Amazon** | System Development Engineer, Region Reliability Engineering | Denver, CO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6aab2ff24be87a72913a3a3d) |
 | **Intel** | Advanced Packaging Quality and Reliability Engineer | Albuquerque, NM | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a277d63a63eb5748eca8a) |
 | **Dynareon** | Reliability Engineering Intern | Andover, MA | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6b35be77dc2f7ffbf87d69ad) |
@@ -43,7 +44,6 @@
 | **FirstEnergy** | Reliability Engineer - Distribution Engineering (NJ) | Morristown, NJ | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6abb4f2fd2914e9273ef1677) |
 | **BioSpace** | Reliability Engineer | Rensselaer, NY | Entry-level job | 2026-12-24 | [Apply](https://jobright.ai/jobs/info/6b2e02edc470f06583e49f2e) |
 | **Intel** | Silicon Photonics TD Quality and Reliability Engineer | Albuquerque, NM | Entry-level job | 2026-12-23 ~7:35 PM | [Apply](https://jobright.ai/jobs/info/6b2c52728933287d373397dc) |
-| **Divergent** | Product Reliability Engineer | Torrance, CA | Entry-level job | 2026-12-22 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6adfd3b49a8c91d5c3589a8d) |
 | **General Atomics** | Intern - Mechanical Test Engineer | Huntsville, AL | Internship | 2026-12-22 ~5:04 PM | [Apply](https://jobright.ai/jobs/info/6b05e89d3e56157448ed1bb4) |
 | **General Atomics Aeronautical Systems** | Intern - Mechanical Test Engineer | Huntsville, AL | Internship | 2026-12-22 ~3:59 PM | [Apply](https://jobright.ai/jobs/info/6b2acb1efa9450e2fd07bea0) |
 | **Regeneron** | Reliability Engineer | Rensselaer, NY | Entry-level job | 2026-12-22 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b2ab65882ee6486b0b52926) |

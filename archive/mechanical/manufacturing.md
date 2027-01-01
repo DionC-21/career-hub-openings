@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-1,956 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,958 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Apogee Enterprises, Inc.** | Manufacturing Internships Summer 2027 | Owatonna, MN | Internship | 2026-11-04 ~4:41 PM | [Apply](https://jobright.ai/jobs/info/6ace7018bb78de94580d608a) |
+| **somafina** | Manufacturing Engineer (overnight shift) | Lindon, UT | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb854f82f0ac077443a95c) |
 | **Rocket Lab** | Manufacturing Engineer I | Middle River, MD | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6a546cdad007ee02d95fec36) |
 | **Quest Global** | Associate Modelling and Manufacturing Engineer | Phoenix, AZ | Entry-level job | 2026-11-04 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6aeb51c2fbe13dfb53df2920) |
 | **Celanese** | Electrical Engineering Manufacturing Intern | Bishop, TX | Internship | 2026-11-04 ~3:30 PM | [Apply](https://jobright.ai/jobs/info/6aeb6deea0b134121d99a99d) |

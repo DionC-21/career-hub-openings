@@ -104,7 +104,7 @@
 | **Divergent** | Structural Analyst - Aerospace & Defense | Torrance, California | Entry-level job | 2026-07-08 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6a32fe9a649fdf16292f0289) |
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 | Pocasset, MA | Entry-level job | 2026-07-07 | [Apply](https://jobright.ai/jobs/info/6a35c8b129c90c607e4e3655) |
 | **The Applied Research Laboratory at Penn State University** | Undersea Systems Modeling and Simulation Engineer | University Park, PA | Entry-level job | 2026-07-06 ~4:56 PM | [Apply](https://jobright.ai/jobs/info/6a4815bfc2d11a6a46673b41) |
-| **Sargent & Lundy** | Piping Stress Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN, US | Entry-level job | 2026-07-04 ~8:55 PM | [Apply](https://jobright.ai/jobs/info/6a279f61fd37e62bb47a5383) |
+| **Sargent & Lundy** | Piping Stress Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN, US | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a279f61fd37e62bb47a5383) |
 | **Mission Technologies, a division of HII** | Modeling & Simulation Engineer 1 - 150028978 Job Details / HII's Mission Technologies division | Pocasset, MA, Massachusetts | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a49023d3dbab558e29ad7a5) |
 | **John Deere** | Structural Analysis Engineer Job Details / John Deere | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a33e9147f3fdd180d4c7d05) |
 | ↳ | Structural Analysis Engineer | Dubuque, Iowa, US, 52001 | Entry-level job | 2026-07-04 | [Apply](https://jobright.ai/jobs/info/6a2bfffbfc06447490547c12) |

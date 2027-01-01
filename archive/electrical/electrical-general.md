@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **General Dynamics - Bath Iron Works** | Electrical Engineer I, Life Cycle Engineering | Brunswick, ME | Entry-level job | 2026-11-23 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6b045b11c8533c23e3c35031) |
 | **Trio Electric** | Project Engineer - Commercial Construction (Electrical) | Houston, TX | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b052fe559529b1a42d3f98b) |
 | **Sleep Number Corporation** | Associate Electrical Design Engineer | Minneapolis, MN | Entry-level job | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b061ad8dbad4c4bd25045e1) |
 | **Mercury Systems** | 2027 Hardware Electrical Engineering Intern | Hudson, NH | Internship | 2026-11-23 | [Apply](https://jobright.ai/jobs/info/6b0506217bec27df08f95945) |
@@ -3005,4 +3006,3 @@
 | **Raytheon** | Full Time Raytheon 2026 - Power & Digital Electrical Engineer I | Fort Wayne, IN | Entry-level job | 2026-08-13 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6a7de16eb56bea5779c02323) |
 | **The Horton Group, a Marsh & McLennan Agency LLC Company** | Electrical Engineer | Roseville, MN | Entry-level job | 2026-08-13 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6a7d9d0019ce4e6e9d92f012) |
 | **Specter Aerospace** | Electrical Design Engineer 1/2 | Boston, MA | Entry-level job | 2026-08-13 2:23 AM | [Apply](https://specteraerospace.bamboohr.com/careers/125/) |
-| **Swisslog Healthcare** | Electrical Test Engineer | Broomfield, CO | Entry-level job | 2026-08-13 | [Apply](https://jobright.ai/jobs/info/6a7ef3d3e51a1e18a240f9a6) |

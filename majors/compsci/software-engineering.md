@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Craig Hospital** | Rehab Engineering Tech Intern l Summer 2027 | Englewood, CO | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b36ef494d43cd23618cfc3b) |
+| **Amazon** | Software Development Engineer Intern, AWS Database - 2027 (US) | Austin, TX | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6abd4fd1d9621c5b2838b807) |
+| **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b36c003dc2f7ffbf87d9052) |
+| **Medical Mutual of Ohio** | Software Developer 1 | Brooklyn, OH | Entry-level job | 2026-12-31 7:12 PM | [Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42) |
 | **Twitch** | Software Engineer I, Creator Monetization | San Francisco, CA | Entry-level job | 2026-12-31 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b245414d32cd76f641e7ebf) |
 | **Dev10** | Entry Level Software Developer | Atlanta, GA | Entry-level job | 2026-12-31 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6b233c5e665b591caac41141) |
 | **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Entry-level job | 2026-12-31 6:14 PM | [Apply](https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors) |
@@ -180,7 +184,6 @@
 | **Arcticom LLC, a BSNC Company** | Junior Software Engineer | Dayton, OH | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b3624a64d43cd23618cd5cf) |
 | **Agiliti** | Associate Software Engineer | Eden Prairie, MN | Entry-level job | 2026-12-30 | [Apply](https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226) |
 | ↳ | Associate Software Engineer | Minneapolis, MN | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35e1b8d57a28677af897bb) |
-| **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36c003dc2f7ffbf87d9052) |
 | **Lilac** | Chemistry & Process Technology Intern, Summer 2027 | Berkeley, CA | Internship | 2026-12-29 ~10:52 PM | [Apply](https://jobright.ai/jobs/info/6b346bf3266ae79a6dd83aea) |
 | **Lyft** | Software Engineer | San Francisco, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b345c148c97ce6de2979487) |
 | **Appian** | Software Engineering Intern | McLean, VA | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6a626309846162391c935914) |
@@ -894,7 +897,6 @@
 | **John Deere** | Software Engineer Job Details / John Deere | Moline, IL | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afc85983786d28f21459c37) |
 | ↳ | Software Engineer | Urbandale, IA | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b0da36639539c788e6da816) |
 | **Everlaw** | Software Engineer I | Oakland, CA | Entry-level job | 2026-12-21 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b29b66714df4cb6e63d3bdb) |
-| **Yunex Traffic** | Software Engineer Apprentice | England, UK | Internship | 2026-12-21 6:57 PM | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors) |
 | **Highmark Health** | Associate Software Engineer | Alabama | Entry-level job | 2026-12-21 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b29633a095adb91852910a1) |
 | **BAE Systems** | Engineer I – Ground Software | Fairborn, OH | Entry-level job | 2026-12-21 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b172bb3846376c5e53c9066) |
 | **Astera Labs** | Platform Software Diagnostics Engineer NCG | San Jose, CA | Entry-level job | 2026-12-21 ~6:38 PM | [Apply](https://jobright.ai/jobs/info/6b16fbcc0e5f00f17d069cc7) |
@@ -1504,5 +1506,3 @@
 | **AMETEK** | Software Engineer Intern | Leicester, UK | Internship | 2026-12-14 9:53 PM | [Apply](https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors) |
 | **BAE Systems** | Software Anst I | Hudson, New Hampshire | Entry-level job | 2026-12-14 ~9:37 PM | [Apply](https://jobright.ai/jobs/info/6b208b1d0f54700d3388fb16) |
 | **OpenAI** | Software Engineer, API SDK | San Francisco; United States | Entry-level job | 2026-12-14 8:44 PM | [Apply](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
-| **Procore Technologies** | Software Engineer | Austin, TX | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b207f08e336e7f922a2d577) |
-| **BAE Systems** | Software Analyst I | Hudson, New Hampshire | Entry-level job | 2026-12-14 ~8:36 PM | [Apply](https://jobright.ai/jobs/info/6b2082164ae9a950287bdbf5) |

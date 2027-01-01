@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-286 postings from the last 90 days, newest first. Updated 2026-12-31.
+285 postings from the last 90 days, newest first. Updated 2026-12-31.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -141,7 +141,6 @@
 | **GlobalFoundries** | AI-Enabled Device Modeling Intern (Summer 2027) | Malta, New York | Internship | 2026-11-20 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b007ea889d8ca1e84956afa) |
 | **Seagate Technology** | Semiconductor Memory Characterization Engineer Intern | Shakopee, MN | Internship | 2026-11-20 ~10:26 AM | [Apply](https://jobright.ai/jobs/info/6afba58cb2e06df2579765f8) |
 | **Honeywell Aerospace** | Semiconductor Engineer Intern | United States | Internship | 2026-11-20 2:28 AM | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
-| **GlobalFoundries** | AI-Enabled Device Modeling Intern | Malta, NY | Internship | 2026-11-20 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) |
 | **The Aerospace Corporation** | 2027 Electro Optical Engineer | Chantilly, VA | Entry-level job | 2026-11-19 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6afe27d80324c008a17e4cc8) |
 | **Skyworks Solutions, Inc.** | High-Speed Optoelectronics Co-Design PhD Intern - Summer 2027 | Irvine, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff79a4dd029d798066c827) |
 | ↳ | Semiconductor Packaging Summer Intern (May - Aug '27) | Irvine, CA | Internship | 2026-11-19 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6aff799ab47661ae4a62cfdb) |
