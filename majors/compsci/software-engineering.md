@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Standard Solar** | Platform Developer | Rockville, MD | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa3b7184238ea18d430da74) |
 | **Sage** | Software Engineering Intern - San Jose | San Jose, CA | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b1732dabacfefb9f725d6f1) |
 | **Los Alamos National Laboratory** | RFID Software Developer - Undergraduate Student | Los Alamos, New Mexico | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6ae1ab9d05a39c3e2c7139a3) |
 | **Booz Allen Hamilton** | CNO Analyst and Programmer | Aurora, CO | Entry-level job | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b1a73a5c43107305325021e) |
@@ -160,6 +161,7 @@
 | **Jacobs** | Entry Level Software Engineer | Nashua, NH | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ae21568eb7e8f715a609e30) |
 | **David McDavid Automotive Group** | Software Development Intern | Sandy Springs, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37fa37d5e448a481ebc10d) |
 | **Ciena** | WaveLogic Software Intern (Summer 2027) | Atlanta, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ab53551634ec6aa7c0cd96e) |
+| **Asbury Automotive Group** | Software Development Intern | Sandy Springs, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b382801d5e448a481ebc72c) |
 | **Amazon** | Software Development Engineer, Amazon Leo, Early Career - 2026 | Redmond, WA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3781d6d5e448a481eba82b) |
 | **Ambarella Inc** | Software Architecture Engineer Intern | United States | Internship | 2026-12-30 ~11:43 PM | [Apply](https://jobright.ai/jobs/info/6a9050fb0bd89e205d249947) |
 | **B4Corp** | 812350 Software Engineer $300,000.00 | Herndon, VA | Entry-level job | 2026-12-30 ~10:34 PM | [Apply](https://jobright.ai/jobs/info/6b35be0cdc2f7ffbf87d699f) |
@@ -1504,5 +1506,3 @@
 | **Capgemini** | Junior SQL Data Lineage Analyst / Teradata SQL Developer | New York, NY | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b2144ecf16ddea9fb4bd2ab) |
 | **Akima** | Junior SharePoint and Power Platform Developer | Herndon, VA | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6afdb5a0758942b6422b3473) |
 | **Acuity Insurance** | CCM Engineer I (OpenText Exstream Programmer or Specialist) | United States | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b04cd7058147eafa2996638) |
-| **Shield** | 2027 Summer Intern - Software Engineering - 5815 | Dallas, TX | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b048ed57fd2e33bde094fe5) |
-| **Benchling** | Software Engineer, Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b044f61a72582cade08c5cd) |

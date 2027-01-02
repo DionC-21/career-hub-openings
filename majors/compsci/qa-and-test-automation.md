@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Dassault Systèmes** | INTERNSHIP - CFD QA Software Engineer | Waltham, MA | Internship | 2027-01-01 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6b25927c8c05d77f41266179) |
 | **Bonduelle Americas** | QA Tech, 2nd shift | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a051ed422395b6dc6da41b3) |
 | ↳ | QA Tech 1 (1st shift) | 4401 Foxdale St, Irwindale, CA 91706, USA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a069af0f3d6cc51d6394a07) |
 | ↳ | QA Tech, 2nd shift | Irwindale, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6a57e8b768d16a30e241059d) |
@@ -118,7 +119,6 @@
 | **McKesson** | System Design / QA Intern - Summer 2027 | Irving, TX | Internship | 2026-12-11 ~10:29 AM | [Apply](https://jobright.ai/jobs/info/6b1b01c1c431073053253900) |
 | **Wisepath Financial Group** | QA Associate | United States | Entry-level job | 2026-12-11 ~6:36 AM | [Apply](https://jobright.ai/jobs/info/6b107ddd311724ec505f9de6) |
 | **IBM** | QA/Test Automation Developer Intern - Tucson, AZ | Tucson, AZ | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cdaa1be37db81c2bc9618) |
-| **Dassault Systèmes** | INTERNSHIP - CFD QA Software Engineer | Waltham, MA | Internship | 2026-12-10 ~5:39 PM | [Apply](https://jobright.ai/jobs/info/6ae240be829a3bada1602e61) |
 | **York Space Systems** | Junior Software Test Automation Engineer | Greenwood Village, CO | Entry-level job | 2026-12-10 ~4:37 PM | [Apply](https://jobright.ai/jobs/info/6ad039bb2e97b63aee7246d2) |
 | **The Marzetti Company** | Analyst QA I | College Park, GA | Entry-level job | 2026-12-10 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b1afbb8b24cbc6d6832b7f3) |
 | **Vexra Engineering** | Firmware and Software Test Intern | Mequon, WI | Internship | 2026-12-10 ~3:26 PM | [Apply](https://jobright.ai/jobs/info/6b1ae9704bab701e690c9840) |

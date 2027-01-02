@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-33 postings from the last 90 days, newest first. Updated 2027-01-01.
+34 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Jacobs** | Radiation Health Physicist - Environmental Remediation | Salt Lake City, UT | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37ff6ddc2f7ffbf87dc401) |
+| **Jacobs** | Radiation Health Physicist - Environmental Remediation | Portland, OR | Entry-level job | 2027-01-01 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b381b9a58d1f68124157467) |
+| ↳ | Radiation Health Physicist - Environmental Remediation | Salt Lake City, UT | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37ff6ddc2f7ffbf87dc401) |
 | ↳ | Radiation Health Physicist - Environmental Remediation | Redding, CA | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6b37c4aedc2f7ffbf87db5b9) |
 | **HDR** | Civil (Solid Waste) Intern/Co-Op | Raleigh, NC | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ae1ec67829a3bada15ff3f0) |
 | **Jacobs** | Hydrogeologist | Orlando, FL | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b367e9ed5e448a481eb7bbd) |

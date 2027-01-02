@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-421 postings from the last 90 days, newest first. Updated 2027-01-01.
+422 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP** | Industrial Hygienist Intern – Summer 2027 | Jacksonville, FL | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6aff51e8aea17e3f50eafa03) |
+| **Boehringer Ingelheim** | Environmental Health and Safety, Summer Internship | Ridgefield, CT | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6afdda4e8cffea7c97c8d8f6) |
 | **Prysmian** | HSE Intern (Williamsport) | Williamsport, PA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6afe52a0758942b6422b937c) |
 | **LanzaTech** | EHS Professional | Skokie, IL | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b1c37184818b9566e319033) |
 | **Vulcan Materials Company** | 2027 Summer Internship- Safety, Health, and Environmental (SHE) | Birmingham, AL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6ac4fa570e027c0f3b3ac212) |
@@ -286,7 +288,6 @@
 | **Eaton** | EHS Analyst | Waukesha, WI | Entry-level job | 2026-12-12 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6a58811c72fe7a7b98dcf09d) |
 | ↳ | EHS Analyst | South Milwaukee, WI | Entry-level job | 2026-12-12 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6ae39dd9fb2cd420ace52917) |
 | **Textron Aviation** | 2027 Intern- EHS - Williamsport, PA | Williamsport, PA | Internship | 2026-12-11 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6a966526455eaf6a08c1728f) |
-| **WSP** | Industrial Hygienist Intern – Summer 2027 | Jacksonville, FL | Internship | 2026-12-11 ~1:48 PM | [Apply](https://jobright.ai/jobs/info/6aff51e8aea17e3f50eafa03) |
 | **Parker Hannifin** | EHS Intern - Summer 2027 | Woburn, MA | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aff7899c1c02a9acd80c37a) |
 | **Foot Locker** | Supply Chain EHS Intern | Junction City, KS | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6aa966343387a3d9b67d4e61) |
 | **Flex** | EHS Co-Op - Spring 2027 | Orangeburg, SC | Internship | 2026-12-11 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6ac52d610e027c0f3b3ad510) |

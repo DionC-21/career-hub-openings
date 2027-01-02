@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-569 postings from the last 90 days, newest first. Updated 2027-01-01.
+570 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Cell Signaling Technology (CST)** | Data & Information Technology Internship | Danvers, MA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3817eb4d43cd23618d2c14) |
+| **Health Care Service Corporation** | Early Careers - Systems Analyst Intern | Chicago, IL | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b354bb323c9935090aec121) |
 | **EliseAI** | Associate Solutions Engineer / Healthcare | New York, NY | Entry-level job | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6b38109c2b2a00ec06fd108c) |
 | **SAP** | SAP iXp Intern - Site Speed Performance [Newtown Square, PA] | Newtown Square, Pennsylvania | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6af5450a9144106c56a249bb) |
 | **Siemens** | Solutions Engineer, Field Service | Milwaukee, WI | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b37e4f56887318a209d460e) |
@@ -514,7 +516,6 @@
 | **Lucid Motors** | Software Support Engineer | Newark, CA | Entry-level job | 2026-12-03 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6b122c5e085aa0770a932cc6) |
 | **Capstone Energy+** | IT Systems Analyst I | Van Nuys, CA | Entry-level job | 2026-12-03 ~11:34 PM | [Apply](https://jobright.ai/jobs/info/6b122a9359467c9f3c099dd6) |
 | **Kokusai Semiconductor Equipment Corporation** | Customer Support Engineer | Boise, ID | Entry-level job | 2026-12-03 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6b121b8659467c9f3c0998f3) |
-| **Cell Signaling Technology (CST)** | Data & Information Technology Internship | Danvers, MA | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6b11c1c11ea92104b5f85560) |
 | **L3Harris Technologies** | Associate, Instrumentation and Controls Test Integration Engineer | Orange, VA | Entry-level job | 2026-12-03 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6b11ca5fa7230599b17dc537) |
 | **Waters Corporation** | IT Intern, Integration Center Of Excellence | Milford, MA | Internship | 2026-12-03 ~3:40 PM | [Apply](https://jobright.ai/jobs/info/6b11ba4fffcc4a68edc51f01) |
 | **Databricks** | Associate Forward Deployed Engineer | Remote - Brazil; Sao Paulo, Brazil | Entry-level job | 2026-12-03 3:35 PM | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002) |

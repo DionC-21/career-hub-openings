@@ -31,6 +31,7 @@
 | **Amazon** | Robotics - Embedded Software Development Engineer | North Reading, MA | Entry-level job | 2026-12-31 ~9:33 AM | [Apply](https://jobright.ai/jobs/info/6a95fbc4cabc9f6703e1b604) |
 | **Intuitive Machines** | Simulation Software Engineer | San Jose, CA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6ad64c903dc655658d8e4483) |
 | **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6b3418888a2fac6e2201cdfb) |
+| **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA | Internship | 2026-12-30 ~9:30 PM | [Apply](https://jobright.ai/jobs/info/6b35abbf23c9935090aede7d) |
 | ↳ | Embedded Software Engineer Intern | Mountain View, CA | Internship | 2026-12-30 8:01 PM | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 | **Idaho National Laboratory** | Embedded Software Engineer Intern | Idaho Falls, ID | Internship | 2026-12-30 6:38 PM | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
@@ -43,7 +44,6 @@
 | **ENGIE North America Inc.** | Intern_Utility Performance Engineer | Iowa City, IA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b34599b266ae79a6dd8389a) |
 | **We Energies** | Intern- Gas Storage Engineering | Fisher, IL | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b341bbe7705faf5cbe8cfdf) |
 | **BAE Systems** | Embedded Software Engineer I | Maple Grove, MN | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b21c0307f1a1669054d2e34) |
-| **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78) |
 | **Redwire** | Summer Simulation Software Engineering Intern | Denver, CO | Internship | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6b34017429124bfbce9bc484) |
 | **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL | Internship | 2026-12-29 3:12 PM | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) |
 | **Redwire** | Simulation Software Engineer Intern | Denver, CO | Internship | 2026-12-29 2:07 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |

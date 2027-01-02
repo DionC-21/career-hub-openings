@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-748 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+750 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **HERE Technologies** | Intern - Physical-AI Research | Chicago, IL | Research | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203273e8907145b65b5950) |
+| **Futurixe LLC** | Agentic AI & AI Deployment Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20339a5db7d5b78193b0c5) |
 | **City of Greeley** | Intern (II-III) - AI Development and Testing | Greeley, CO | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2015e74ae9a950287bb6ae) |
 | **Visa** | Associate Data Engineer, AI Studio | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b06da2ec739c3ea3097d19e) |
 | **Enormous Enterprise LLC** | Project Coordinator - AI Transformation | United States | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20312d5db7d5b78193afcf) |

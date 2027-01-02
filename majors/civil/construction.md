@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP in the U.S.** | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc) |
 | **Skanska** | 2027 Summer Internship (Heavy Civil Construction) | Riverside, CA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aab12968e1bf0f764af84de) |
 | ↳ | 2027 Summer Internship (Heavy Civil Construction) | Seattle, Washington | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aab12384be87a72913a31b6) |
 | **McKinstry** | Construction Project Engineer Intern | Dallas, TX | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aff50b91c42ea8f6b9ff5c5) |
@@ -208,7 +209,6 @@
 | ↳ | Construction Intern, Summer 2027 | Moon Township, PA | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6aecd0ad3a3fa7f03ea89781) |
 | ↳ | Construction Intern, Summer 2027 | Harrisburg, PA | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6af495c72278454e18c364fd) |
 | **Egan Company** | Electrical Estimator Intern (Electrical Construction) - Summer 2027 | Champlin, MN | Internship | 2026-12-26 ~11:29 AM | [Apply](https://jobright.ai/jobs/info/6b11bd183e3468f6f3dbaa86) |
-| **WSP in the U.S.** | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc) |
 | **Middleburg Communities** | Construction Project Engineer Intern | Richmond, VA | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b2fc6a5253dbcd7bb022f82) |
 | **D.R. Horton** | Summer 2027 Construction Intern | Itasca, IL | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6af5db6480054650a5e7964a) |
 | **Burns & McDonnell** | Project Controls Intern - Construction (Wallingford) | Wallingford, CT | Internship | 2026-12-26 ~10:25 AM | [Apply](https://jobright.ai/jobs/info/6b2fc722253dbcd7bb022f8c) |

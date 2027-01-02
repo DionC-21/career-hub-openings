@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-744 postings from the last 90 days, newest first. Updated 2027-01-01.
+745 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b07633420135524ca72c30e) |
 | **Littelfuse** | R&D Engineering Intern | Rapid City, SD | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b007e043a9a0230ab027c5e) |
 | **Sandia National Laboratories** | Intern, R&D Undergraduate Year-Round - Mechanical Design, Model & Analysis, Remote | United States | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6afde3348cffea7c97c8dddd) |
 | **NYC Department of Environmental Protection (NYC DEP)** | DESIGN ENGINEER INTERN | Queens, NY | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b37eb6b2b2a00ec06fd0ca5) |

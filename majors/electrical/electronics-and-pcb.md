@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Rocket Lab** | Harness Engineer I | Long Beach, CA | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae2802deb7e8f715a60ea9f) |
 | **SpaceX** | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b379faf4d43cd23618d1142) |
 | **Google** | Hardware Engineering Intern, PhD, Summer 2027 | Mountain View, CA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa8053b82e82a31997c33dc) |
@@ -246,7 +247,6 @@
 | **Airborne Maintenance and Engineering Services** | AVIONICS ENG INTERN - Airborne ILN | Wilmington, OH | Internship | 2026-12-11 ~4:59 PM | [Apply](https://jobright.ai/jobs/info/6b1c54472e69ff207dfbb15b) |
 | **Komatsu** | Hardware Intern | Warrendale, PA | Internship | 2026-12-11 5:52 AM | [Apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
 | **Atlas Copco Group** | Electronic Engineer Apprentice | Eastbourne, UK | Internship | 2026-12-11 5:17 AM | [Apply](https://www.jobs.atlascopcogroup.com/job/Eastbourne-Electronic-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464186133/?ats=successfactors) |
-| **Rocket Lab** | Harness Engineer I | Long Beach, CA | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6ae2802deb7e8f715a60ea9f) |
 | **Base Power Company** | Hardware Engineering Intern | Austin, TX | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a0f83b572b52f7225f3ea5b) |
 | ↳ | Hardware Engineering Intern | Austin, TX | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6a570bf7efb06a45240d8ef0) |
 | **Base Power** | Hardware Engineer Intern | San Carlos, CA | Internship | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |

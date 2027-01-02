@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-271 postings from the last 90 days, newest first. Updated 2027-01-01.
+272 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b07633420135524ca72c30e) |
 | **Samsung Research America (SRA)** | 2027 Spring Intern, Memory Subsystem, SoC Architecture | Mountain View, CA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aff6a29c1c02a9acd80bd24) |
 | **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Austin, TX | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1b798cfbb32daf57ac4c3b) |
 | **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |

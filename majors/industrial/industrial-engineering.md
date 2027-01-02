@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-191 postings from the last 90 days, newest first. Updated 2027-01-01.
+192 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Boulder Connect** | Industrial Electrical Engineer Intern | English, Indiana | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3812724d43cd23618d29f4) |
 | **Kansas City National Security Campus** | Safey and Industrial Engineer Intenship | Kansas City, MO | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6b1aeb624bab701e690c9a14) |
 | **HII** | 2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING | Pascagoula, MS | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b13299627e95e21ac717b30) |
 | **Anduril Industries** | 2027 Early Career Industrial Engineer | Ashville, OH | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6aa898fa82e82a31997c6a1b) |

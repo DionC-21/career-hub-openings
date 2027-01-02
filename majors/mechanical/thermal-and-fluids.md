@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-247 postings from the last 90 days, newest first. Updated 2027-01-01.
+249 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chick-fil-A Western Center Blvd** | Intern - Mechanical/HVAC Engineering | Conneaut, OH | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3813ea6887318a209d4b5a) |
+| ↳ | Intern - Mechanical/HVAC Engineering | Johnstown, Pennsylvania | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3813d758d1f68124157193) |
 | **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
 | ↳ | Thermal Power Engineering Intern Job Details / Hatch | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1c9c462e69ff207dfbc599) |
 | **Microsoft** | Thermal Engineer - XBOX | Mountain View, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b2574e5095adb918528512f) |

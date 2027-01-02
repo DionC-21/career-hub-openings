@@ -6,6 +6,10 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | PhD Research Intern, Efficient Deep Learning - 2027 | Santa Clara, CA | Research | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b1c37bc5ce7b69084d9cd8c) |
+| ↳ | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b07633420135524ca72c30e) |
+| ↳ | PhD Research Intern, Efficient Deep Learning - 2027 | California | Research | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b0735e520135524ca72ad07) |
+| **IncForm** | Junior Applied AI Engineer | Santa Monica, CA | Entry-level job | 2027-01-01 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b381257d5e448a481ebc35b) |
 | **Honeywell Technologies** | Artificial Intelligence/Machine Learning - Summer 2027 Intern | United States | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6a8dd22347679c68bf5e4f34) |
 | **Element Biosciences** | AI Intern | San Diego, California | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b253e46b389ac6326abf54b) |
 | **Infineon Technologies** | International Graduate Program – System Application Engineer for AI Power | San Jose, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6af243cb62fb9f5fcd896459) |
@@ -86,8 +90,6 @@
 | **Amazon** | Software Development Engineer - Gen AI, Amazon Connect | Seattle, WA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6adf97e29a8c91d5c3586fff) |
 | **TerraPower** | AI Developer Intern | Bellevue, WA | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b22fc58d650a1260a429a18) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, AI Wireless Research | Plano, TX | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b368ac22b2a00ec06fccd1c) |
-| **NVIDIA** | PhD Research Intern, Efficient Deep Learning - 2027 | Santa Clara, CA | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1c37bc5ce7b69084d9cd8c) |
-| ↳ | PhD Research Intern, Efficient Deep Learning - 2027 | California | Research | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b0735e520135524ca72ad07) |
 | **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI | Internship | 2026-12-31 ~1:29 PM | [Apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949) |
 | **Amazon** | Applied Scientist, Amazon Robotics | Sunnyvale, CA | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ae3c446d45dc30fb7d2c6b9) |
 | **Keyfactor** | Software Development Intern, Analytics & AI | United States | Internship | 2026-12-31 ~12:26 PM | [Apply](https://jobright.ai/jobs/info/6b2058d70f54700d3388eb2e) |
@@ -220,6 +222,7 @@
 | **Miyamoto International** | AI and Business Systems Specialist | San Jose, CA | Entry-level job | 2026-12-30 ~4:37 AM | [Apply](https://jobright.ai/jobs/info/6b34be1529124bfbce9beb5b) |
 | **Pocket FM** | PhD Research Intern - Human-AI Interaction & Creativity Support | San Francisco Bay Area | Research | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b3607fdd5e448a481eb6e83) |
 | **Liqid** | Performance Engineer, AI Database & Memory Systems | Westminster, CO | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b36f4b74d43cd23618cfcc0) |
+| **Celonis** | Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program | New York City metropolitan area | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6ad3a7f525289a0b3bf5b24d) |
 | **ByteDance** | Research Scientist Graduate (Seed Model - LLM) - 2027 Start | San Jose, CA | Research | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f92154de026ba79fd6de) |
 | ↳ | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | San Jose, CA | Research | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35f91bdc2f7ffbf87d703d) |
 | **Parsons Corporation** | Electro-Optical Systems / Computer Vision Intern – Summer 2027 | Westminster, CO | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b34269629124bfbce9bd078) |
@@ -379,7 +382,6 @@
 | **Lockheed Martin** | IT Health Digital Solutions / AI Intern | Fort Worth, TX | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b1a0d6604b7a4c0cd6a23f8) |
 | **Health Research, Inc.** | Assistant Research Scientist | Albany, NY | Research | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b34230e29124bfbce9bcfb0) |
 | **Flagship Pioneering** | Flagship Pioneering ML Internship | Cambridge, MA | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ae8ea2403f4a1104b257a94) |
-| **Celonis** | Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program | New York City metropolitan area | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6ad3a7f525289a0b3bf5b24d) |
 | **Teos Technology** | AI Software Engineer Intern | United States | Internship | 2026-12-27 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b3198782b2cc6cccfe77a56) |
 | **TransTech Group** | Business Data Analyst Intern - AI & Fabric | Chagrin Falls, OH | Internship | 2026-12-27 6:47 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1) |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Entry-level job | 2026-12-27 6:40 PM | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200) |
@@ -1504,5 +1506,3 @@
 | **Keyfactor** | Software Development Intern - Analytics & AI | Remote in USA | Internship | 2026-12-14 3:41 PM | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b201f47e336e7f922a2b548) |
 | **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI | Austin, TX | Internship | 2026-12-14 3:10 PM | [Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) |
-| **HERE Technologies** | Intern - Physical-AI Research | Chicago, IL | Research | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203273e8907145b65b5950) |
-| **Futurixe LLC** | Agentic AI & AI Deployment Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20339a5db7d5b78193b0c5) |

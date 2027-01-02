@@ -2,10 +2,13 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,355 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,358 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Chick-fil-A Western Center Blvd** | Intern - Electrical Engineering | Pittsburgh, PA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b381441dc2f7ffbf87dc603) |
+| ↳ | Intern - Electrical Engineering | Conneaut, OH | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3813de2b2a00ec06fd10e6) |
+| **Boulder Connect** | Industrial Electrical Engineer Intern | English, Indiana | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3812724d43cd23618d29f4) |
 | **WSP in the U.S.** | Early Career Electrical Engineer (ESSP) | Phoenix, AZ | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6a8efab03ac3a34f92d7eda4) |
 | **McKinstry** | Electrical Engineering Intern | Seattle, WA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6afe20e90324c008a17e4804) |
 | **Austin Brockenbrough & Associates, LLC** | Electrical Engineering Intern | Richmond, Virginia | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6ac9f3a5e904689b0e01718c) |

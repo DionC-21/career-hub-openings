@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Family Dollar** | Analyst, Systems - Supply Chain | Chesapeake, VA | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae912a86c51033758f46024) |
 | **Hub Group** | Capacity Planner | Oak Brook, IL | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a96edc1246d697dcee020e7) |
 | ↳ | Capacity Planner | Atlanta, GA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ad10d6518608b6f36f80f86) |
 | **Parker Hannifin** | Supply Chain Intern - Aerospace | Kent, WA | Internship | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aff4063b88323bd981bd3b5) |
@@ -248,8 +249,7 @@
 | ↳ | Summer Intern - Technical Supply Chain & Procurement | Cranberry Township, PA | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6af1fc5c62fb9f5fcd89279a) |
 | ↳ | Summer Intern - Technical Supply Chain & Procurement | Rock Hill, SC | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6af1fc5f0cb834dad9321c29) |
 | ↳ | Summer Intern - APX Supply Chain | Cranberry Township, PA | Internship | 2026-12-16 ~8:38 AM | [Apply](https://jobright.ai/jobs/info/6b06320a460ce5352ae3f091) |
-| **Family Dollar** | Analyst, Systems - Supply Chain | Chesapeake, VA | Entry-level job | 2026-12-16 ~7:36 AM | [Apply](https://jobright.ai/jobs/info/6ae912a86c51033758f46024) |
-| **Westinghouse Electric Company** | Summer Intern - Inventory Management | Blairsville, Pennsylvania | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b05c12fd43f730eab595ca9) |
+| ↳ | Summer Intern - Inventory Management | Blairsville, Pennsylvania | Internship | 2026-12-16 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b05c12fd43f730eab595ca9) |
 | **Bobcat Company** | Supply Chain Student Experience - Summer 2027 Job Details / Doosan Corp | Bismarck, ND | Internship | 2026-12-16 ~6:21 AM | [Apply](https://jobright.ai/jobs/info/6af904d21465de0d45f839b5) |
 | **Tokyo Electron US** | Supply Chain Solutions Procurement Summer 2027 Intern | North Chelmsford, MA | Internship | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b2337d8a6f00505d4e66ff9) |
 | **Teledyne Technologies Incorporated** | Materials Planner | Rancho Cordova, CA | Entry-level job | 2026-12-16 | [Apply](https://jobright.ai/jobs/info/6b241fdee1324869ae9fd2b5) |

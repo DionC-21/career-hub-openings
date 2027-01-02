@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Los Alamos National Laboratory** | Post-Bachelor's Internship - Earth and Environmental Science | Los Alamos, NM | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b1bbbc89423f19b53a054b3) |
 | **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **WSP in the U.S.** | Early Career Environmental Scientist | Honolulu, HI | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf711f3e7976cc610aa80) |
 | ↳ | Early Career Environmental Scientist | San Francisco, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b2efa8f241a73c892d43caa) |
@@ -198,7 +199,6 @@
 | **HDR** | Environmental Scientist I | Seattle, WA | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c07295ce7b69084d9bf6c) |
 | ↳ | Environmental Scientist I | Bellevue, WA | Entry-level job | 2026-12-11 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b1c042375a7562d0085b06c) |
 | **Arcadis** | Geologist Intern | Highlands Ranch, CO | Internship | 2026-12-11 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6b1b0d92b24cbc6d6832beb0) |
-| **Los Alamos National Laboratory** | Post-Bachelor's Internship - Earth and Environmental Science | Los Alamos, NM | Internship | 2026-12-11 ~5:42 AM | [Apply](https://jobright.ai/jobs/info/6b1bbbc89423f19b53a054b3) |
 | **GEI Consultants, Inc.** | Waterfront/Coastal Engineering Intern or Co-Op | Franklin, MA | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cc356c556152b4092338c) |
 | ↳ | Waterfront/Coastal Engineering Intern or Co-Op | Newport, RI | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cc365ca2a1f46a5945e95) |
 | **Environmental Works, Inc.** | Associate Environmental Scientist | Springfield, MO | Entry-level job | 2026-12-10 ~9:38 PM | [Apply](https://jobright.ai/jobs/info/6b188137a54f2b9c74e680ca) |

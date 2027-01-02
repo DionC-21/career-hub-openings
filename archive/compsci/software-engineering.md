@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,005 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,007 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shield** | 2027 Summer Intern - Software Engineering - 5815 | Dallas, TX | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b048ed57fd2e33bde094fe5) |
+| **Benchling** | Software Engineer, Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b044f61a72582cade08c5cd) |
 | **Areté** | Science & Software Development Intern | Northridge, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b12712c085aa0770a934287) |
 | **Siemens** | Graduate Research and Software Development Intern - Ops-Sw | Livonia, MI | Research | 2026-12-15 10:12 AM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
 | **RFA Engineering** | Software Engineer Intern | Dubuque, IA | Internship | 2026-12-15 10:06 AM | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) |

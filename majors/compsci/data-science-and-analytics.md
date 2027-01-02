@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-376 postings from the last 90 days, newest first. Updated 2027-01-01.
+377 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **JANSON** | Junior Data Analyst/Developer | Fort Cavazos, TX | Entry-level job | 2027-01-01 6:15 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768) |
 | **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
 | **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Internship | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
 | ↳ | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | Internship | 2027-01-01 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |

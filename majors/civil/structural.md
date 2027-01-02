@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **WSP** | Structural Engineering Intern - Summer 2027 | Denver, CO | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6aaaf47276707040fb08340f) |
+| **GBA** | Bridge Inspection Intern | Round Rock, TX | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b2578ee095adb918528539f) |
 | **WSP in the U.S.** | Early Career Structural Engineer - Transportation | Valhalla, NY | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf768f170d82b396700ba) |
 | ↳ | Early Career Structural Engineer - Transportation | Troy, NY | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6afdf760f3e7976cc610aacb) |
 | **Burns & McDonnell** | Assistant Structural Designer (Chicago) | Chicago, IL | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b374d092b2a00ec06fcefb9) |
@@ -389,7 +391,6 @@
 | **SSOE Group** | Structural Engineering Intern - Summer 2027 | Nashville, TN | Internship | 2026-12-18 ~2:44 PM | [Apply](https://jobright.ai/jobs/info/6acfe1d7c9f40bec907fe958) |
 | **Kiewit** | Field/Office Engineer - Kiewit Bridge and Marine | Vancouver, WA | Entry-level job | 2026-12-18 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6af8228b34e2d29dcb7531c0) |
 | **City of New York** | Assistant Structural Engineer | Queens, NY | Entry-level job | 2026-12-18 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b2576c1095adb9185285237) |
-| **GBA** | Bridge Inspection Intern | Round Rock, TX | Internship | 2026-12-18 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6b2564e78adab3bec5608c9b) |
 | **Walter P Moore** | Structural Intern | New York, NY | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aea1665fc85f3a394330249) |
 | **Michael Baker International** | Structural Intern, Summer 2027 | Harrisburg, PA | Internship | 2026-12-18 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aecb51dab48a7079381d955) |
 | **BKV Group** | Structural Engineer in Training | Washington, DC | Entry-level job | 2026-12-18 ~11:36 AM | [Apply](https://jobright.ai/jobs/info/6b2550b314df4cb6e63c3466) |
@@ -544,7 +545,6 @@
 | ↳ | Transmission Line Intern- Civil/Structural WG | Austin, TX | Internship | 2026-12-14 ~7:14 AM | [Apply](https://jobright.ai/jobs/info/6ac96066af788e6ad3b5b4d7) |
 | ↳ | Structural EIT/Designer | Columbus, OH | Entry-level job | 2026-12-14 ~5:35 AM | [Apply](https://jobright.ai/jobs/info/6ae3b047d45dc30fb7d2bb28) |
 | **TYLin** | Structural Engineer, Entry-Level (Buildings) | Austin, TX 78756 | Entry-level job | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b21d75c232bf49fe2e760e7) |
-| **WSP** | Structural Engineering Intern - Summer 2027 | Denver, CO | Internship | 2026-12-13 ~4:57 PM | [Apply](https://jobright.ai/jobs/info/6aaaf47276707040fb08340f) |
 | **HDR** | Bridge Designer/EIT | Fulton, MD | Entry-level job | 2026-12-13 ~4:34 PM | [Apply](https://jobright.ai/jobs/info/6aad16412e757fcb5c8b6e1e) |
 | **Black & Veatch** | Structural Engineer Intern, Substation (Central Region) Job Details / Black & Veatch Family of Companies | Overland Park, KS | Internship | 2026-12-13 ~1:42 PM | [Apply](https://jobright.ai/jobs/info/6adbcc730a4cc7090f975312) |
 | **WSP** | Early Professional Structural Engineer-Boston | Boston, MA | Entry-level job | 2026-12-13 ~1:36 PM | [Apply](https://jobright.ai/jobs/info/6ae3c601d45dc30fb7d2c781) |

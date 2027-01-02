@@ -46,7 +46,7 @@ Openings is how many postings from that company are in this repository now. A bl
 | Medical device industry |  | [MD&M West 2027](https://www.mdmwest.com) | 2027-02-09 to 2027-02-11 | Anaheim, CA | Check the site | Biomedical, Mechanical, Industrial | Medical design and manufacturing show with about 1,500 exhibitors |
 | Microsoft | 89 | [Microsoft Build 2027](https://build.microsoft.com/) | 2027-06-09 to 2027-06-10 | San Francisco, CA | Check the site | Computer science, Computer | Developer conference |
 | Microsoft | 89 | [Microsoft Ignite 2027](https://ignite.microsoft.com/en-US/home) | 2027-11-16 to 2027-11-19 | San Francisco, CA | Check the site | Computer science | Cloud and security |
-| NVIDIA | 101 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
+| NVIDIA | 102 | [NVIDIA GTC 2027](https://www.nvidia.com/gtc/) | 2027-03-15 to 2027-03-18 | San Jose, CA and online | Paid; check for student and virtual options | Computer science, Computer, Electrical | AI, robotics and accelerated computing |
 | Oracle | 21 | [Oracle AI World 2027](https://www.oracle.com/ai-world/) | 2027-10-18 to 2027-10-21 | Las Vegas, NV | Paid | Computer science | Cloud and databases |
 | Procore |  | [Groundbreak 2027](https://www.procore.com/groundbreak) | 2027-09-15 to 2027-09-16 | Anaheim, CA | Paid | Civil, Industrial | Construction technology |
 | Red Hat |  | [Red Hat Summit 2027](https://www.redhat.com/en/blog/red-hat-summit-2027-call-proposals-now-open) | 2027-05-24 to 2027-05-27 | Boston, MA | Paid | Computer science, Computer | Open source and Linux |

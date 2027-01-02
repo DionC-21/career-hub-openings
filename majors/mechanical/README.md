@@ -2,15 +2,15 @@
 
 [All majors](../../README.md)
 
-4,353 open postings in 11 career types. Updated 2027-01-01.
+4,357 open postings in 11 career types. Updated 2027-01-01.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Mechanical (general)](mechanical-general.md) | 1,317 | 317 | [1](../../archive/mechanical/mechanical-general.md) |
-| [Manufacturing](manufacturing.md) | 964 | 256 | [4](../../archive/mechanical/manufacturing.md) |
-| [Design and product](design-and-product.md) | 744 | 171 | [2](../../archive/mechanical/design-and-product.md) |
+| [Mechanical (general)](mechanical-general.md) | 1,317 | 318 | [1](../../archive/mechanical/mechanical-general.md) |
+| [Manufacturing](manufacturing.md) | 965 | 258 | [4](../../archive/mechanical/manufacturing.md) |
+| [Design and product](design-and-product.md) | 745 | 172 | [2](../../archive/mechanical/design-and-product.md) |
 | [Facilities and maintenance](facilities-and-maintenance.md) | 437 | 160 | [2](../../archive/mechanical/facilities-and-maintenance.md) |
-| [Thermal and fluids](thermal-and-fluids.md) | 247 | 71 |  |
+| [Thermal and fluids](thermal-and-fluids.md) | 249 | 73 |  |
 | [Robotics and mechatronics](robotics-and-mechatronics.md) | 170 | 51 | [1](../../archive/mechanical/robotics-and-mechatronics.md) |
 | [Materials and welding](materials-and-welding.md) | 164 | 38 |  |
 | [Test and reliability](test-and-reliability.md) | 115 | 31 |  |

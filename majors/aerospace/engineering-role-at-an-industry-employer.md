@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Leonardo DRS** | Systems Engineer I | Bridgeton, MO | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae8fa26a2a252e21942b93f) |
+| ↳ | Systems Engineer I Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6af62a6ea4a5218a07e83eb4) |
 | **Raytheon** | Systems Engineer I - Lifecycle Engineering- Onsite | Andover, MA | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6ad9286967bec1d0d9c83f35) |
 | **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b072d202c2b1d2eebe12ac6) |
 | **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
@@ -1241,8 +1243,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Mission Technologies, a division of HII** | Junior Mechanical Engineer (Engineer Mechanical 1) - 30761 | Alexandria, VA | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af825f034e2d29dcb753457) |
 | **Lockheed Martin** | Systems Engineer (Modeling & Simulation) - Early Career | Camden, NJ | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b0ef9dcee8438c63c017331) |
 | ↳ | Radar Systems Engineer - Early Career | Liverpool, New York | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b0efa25b92357529f91f8ce) |
-| **Leonardo DRS** | Systems Engineer I | Bridgeton, MO | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6ae8fa26a2a252e21942b93f) |
-| ↳ | Systems Engineer I Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6af62a6ea4a5218a07e83eb4) |
 | **SpaceX** | Production Reliability Engineer (Starship Electronics) | Hawthorne, CA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6a42eb7dff87fd527f986063) |
 | ↳ | ASIC Design Engineer (Silicon Engineering) | Palo Alto, CA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6ac98547c3a8af9c54a0b04a) |
 | ↳ | Test Engineer (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6b10690d2359c0f0a54eb8fd) |

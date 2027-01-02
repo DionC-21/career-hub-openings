@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-964 postings from the last 90 days, newest first. Updated 2027-01-01.
+965 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
+| **JARP Industries, Inc.** | Manufacturing Design Internship - Onsite Only | Schofield, WI | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6af487341b2c5dcbbcd619ff) |
 | **Hader Solutions** | Manufacturing Engineering Intern | Manlius, NY | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b37f7dadc2f7ffbf87dc32b) |
 | **Blue Ventis** | Manufacturing Process Engineering Co-op | Decatur, AL | Internship | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37f70ad5e448a481ebc086) |
 | **SpaceX** | Manufacturing Engineer (Machining) | Hawthorne, CA | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6b356fa223c9935090aecf6a) |
@@ -33,7 +35,6 @@
 | **Louisiana Economic Development** | 2027 Intern - Manufacturing Engineer (Marine) - New Orleans, LA | New Orleans, LA | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6b376ccb58d1f68124155428) |
 | **Wawa, Inc.** | Manufacturing Internship | Media, PA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36df71d5e448a481eb93a9) |
 | **Stuller, Inc.** | Manufacturing Engineer Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de824d43cd23618cfa36) |
-| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Sanford, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a91a2b2a00ec06fcd4aa) |
 | ↳ | Intern, CNC Programming | Rochester, NH | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a0d458d1f6812415336d) |
 | ↳ | Intern, Manufacturing Engineering (Ammunition) | Jacksonville, Arkansas | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369fdf2b2a00ec06fcd223) |
@@ -70,6 +71,7 @@
 | **Oshkosh Corporation** | Lean Manufacturing Engineer | Murfreesboro, TN | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f811dc2f7ffbf87dc343) |
 | ↳ | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ac8ffa7fe8f33a85d501a09) |
 | **JLG Industries** | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7b3d5e448a481ebc0bc) |
+| **Hunter Douglas Architectural Belgium** | Associate Manufacturing Engineer | Broomfield, CO | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3814d458d1f68124157201) |
 | **AAF International (American Air Filter)** | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da11b22f636c81413fef) |
 | ↳ | Manufacturing Engineering Intern - Washington NC | Washington, NC | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da13d13b4819f39dd38a) |
 | ↳ | Manufacturing Engineer INTERN - Columbia, Missouri | Columbia, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96de8e246d697dcee01a85) |
@@ -724,7 +726,6 @@
 | **Micron Technology** | New College Grad - Area Manufacturing Engineer | Manassas, VA | Entry-level job | 2026-12-11 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b1accc933da2cbc90ec2d9e) |
 | **Aptiv** | Mechanical Engineering Intern - Tooling | Warren, OH | Internship | 2026-12-11 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6ac741004ac55253f5d7d7d4) |
 | **Northrop Grumman** | 2027 Associate Manufacturing Engineer - Elkton MD | Elkton, MD | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1b00845eb9f35750a98e86) |
-| **Hunter Douglas Architectural Belgium** | Associate Manufacturing Engineer | Broomfield, CO | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1d153abe37db81c2bc9bb7) |
 | **Applied Engineering** | Manufacturing Engineer | West Fargo, ND | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b62be8a4d453428b01edf) |
 | ↳ | Manufacturing Engineer | Horace, ND | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b6089cff1146cbfb4b9a8) |
 | ↳ | Manufacturing Engineer | Dilworth, MN | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b62c262673928271bdce0) |

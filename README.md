@@ -4,16 +4,16 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,003 | 507 | 2 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,003 | 509 | 2 |
 | [Biomedical engineering](majors/biomedical/README.md) | 248 | 44 | 0 |
 | [Chemical engineering](majors/chemical/README.md) | 775 | 189 | 2 |
-| [Civil engineering](majors/civil/README.md) | 4,231 | 1,184 | 16 |
-| [Computer engineering](majors/computer/README.md) | 1,592 | 500 | 2 |
-| [Computer science](majors/compsci/README.md) | 6,680 | 2,215 | 1,755 |
-| [Electrical engineering](majors/electrical/README.md) | 3,396 | 926 | 4 |
-| [Environmental engineering](majors/environmental/README.md) | 1,588 | 419 | 4 |
-| [Industrial engineering](majors/industrial/README.md) | 3,451 | 891 | 6 |
-| [Mechanical engineering](majors/mechanical/README.md) | 4,353 | 1,133 | 10 |
+| [Civil engineering](majors/civil/README.md) | 4,231 | 1,186 | 16 |
+| [Computer engineering](majors/computer/README.md) | 1,593 | 501 | 2 |
+| [Computer science](majors/compsci/README.md) | 6,683 | 2,224 | 1,759 |
+| [Electrical engineering](majors/electrical/README.md) | 3,399 | 930 | 4 |
+| [Environmental engineering](majors/environmental/README.md) | 1,590 | 424 | 4 |
+| [Industrial engineering](majors/industrial/README.md) | 3,454 | 896 | 6 |
+| [Mechanical engineering](majors/mechanical/README.md) | 4,357 | 1,139 | 10 |
 
 Past years: [2026](archive/2026/README.md)
 
@@ -91,7 +91,7 @@ Past years: [2026](archive/2026/README.md)
 - [Hardware engineering](majors/computer/hardware-engineering.md) (382)
 - [Embedded and firmware](majors/computer/embedded-and-firmware.md) (356)
 - [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (353)
-- [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (271)
+- [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (272)
 - [Validation and test](majors/computer/validation-and-test.md) (65)
 - [Robotics and autonomy hardware](majors/computer/robotics-and-autonomy-hardware.md) (56)
 - [Systems software](majors/computer/systems-software.md) (44)
@@ -103,12 +103,12 @@ Past years: [2026](archive/2026/README.md)
 
 - [Software engineering](majors/compsci/software-engineering.md) (1,500)
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
-- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (569)
-- [Security](majors/compsci/security.md) (563)
+- [IT and support engineering](majors/compsci/it-and-support-engineering.md) (570)
+- [Security](majors/compsci/security.md) (564)
 - [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (552)
 - [Software (Simplify category)](majors/compsci/software-simplify-category.md) (420)
+- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (377)
 - [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (376)
-- [Data science and analytics](majors/compsci/data-science-and-analytics.md) (376)
 - [Systems and low-level](majors/compsci/systems-and-low-level.md) (322)
 - [Data engineering](majors/compsci/data-engineering.md) (236)
 - [QA and test automation](majors/compsci/qa-and-test-automation.md) (175)
@@ -117,7 +117,7 @@ Past years: [2026](archive/2026/README.md)
 
 ### Electrical engineering
 
-- [Electrical (general)](majors/electrical/electrical-general.md) (1,355)
+- [Electrical (general)](majors/electrical/electrical-general.md) (1,358)
 - [Controls and automation](majors/electrical/controls-and-automation.md) (564)
 - [Power systems](majors/electrical/power-systems.md) (467)
 - [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (335)
@@ -129,21 +129,21 @@ Past years: [2026](archive/2026/README.md)
 
 ### Environmental engineering
 
-- [EHS and compliance](majors/environmental/ehs-and-compliance.md) (421)
+- [EHS and compliance](majors/environmental/ehs-and-compliance.md) (422)
 - [Water and wastewater](majors/environmental/water-and-wastewater.md) (375)
 - [Environmental engineering](majors/environmental/environmental-engineering.md) (326)
 - [Environmental science and planning](majors/environmental/environmental-science-and-planning.md) (269)
 - [Sustainability and energy](majors/environmental/sustainability-and-energy.md) (130)
+- [Remediation and waste](majors/environmental/remediation-and-waste.md) (34)
 - [Air quality and climate](majors/environmental/air-quality-and-climate.md) (34)
-- [Remediation and waste](majors/environmental/remediation-and-waste.md) (33)
 
 ### Industrial engineering
 
-- [Manufacturing](majors/industrial/manufacturing.md) (1,424)
-- [Quality](majors/industrial/quality.md) (986)
+- [Manufacturing](majors/industrial/manufacturing.md) (1,425)
+- [Quality](majors/industrial/quality.md) (987)
 - [Supply chain and logistics](majors/industrial/supply-chain-and-logistics.md) (431)
 - [Operations and analytics](majors/industrial/operations-and-analytics.md) (237)
-- [Industrial engineering](majors/industrial/industrial-engineering.md) (191)
+- [Industrial engineering](majors/industrial/industrial-engineering.md) (192)
 - [Continuous improvement and lean](majors/industrial/continuous-improvement-and-lean.md) (134)
 - [Facilities and project planning](majors/industrial/facilities-and-project-planning.md) (36)
 - [Ergonomics and human factors](majors/industrial/ergonomics-and-human-factors.md) (12)
@@ -151,10 +151,10 @@ Past years: [2026](archive/2026/README.md)
 ### Mechanical engineering
 
 - [Mechanical (general)](majors/mechanical/mechanical-general.md) (1,317)
-- [Manufacturing](majors/mechanical/manufacturing.md) (964)
-- [Design and product](majors/mechanical/design-and-product.md) (744)
+- [Manufacturing](majors/mechanical/manufacturing.md) (965)
+- [Design and product](majors/mechanical/design-and-product.md) (745)
 - [Facilities and maintenance](majors/mechanical/facilities-and-maintenance.md) (437)
-- [Thermal and fluids](majors/mechanical/thermal-and-fluids.md) (247)
+- [Thermal and fluids](majors/mechanical/thermal-and-fluids.md) (249)
 - [Robotics and mechatronics](majors/mechanical/robotics-and-mechatronics.md) (170)
 - [Materials and welding](majors/mechanical/materials-and-welding.md) (164)
 - [Test and reliability](majors/mechanical/test-and-reliability.md) (115)

@@ -122,7 +122,8 @@
 | ↳ | Mechanical Engineering Intern (Available Summer 2027) | Austin, TX | Internship | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afaf43d5305ed998d918d51) |
 | **Tutor** | Mechanical Engineer, Robotics (Early Career) | Watertown, MA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b35d957d91bf26d64d4744c) |
 | **Franklin Electric** | Fall 2027 Lab Engineering Co-op (Mechanical/Electrical) | Fort Wayne, IN | Internship | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6ab3e9f7ef911c35dffa21a7) |
-| ↳ | Mechanical Engineering Intern (Summer 2027) | Madison, WI | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b0f4a031878ab7c82034773) |
+| **ARCO a Family of Construction Companies** | Mechanical BIM Modeler | Downers Grove, IL | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b18296af28a70c909495c54) |
+| **Franklin Electric** | Mechanical Engineering Intern (Summer 2027) | Madison, WI | Internship | 2026-12-29 ~11:55 PM | [Apply](https://jobright.ai/jobs/info/6b0f4a031878ab7c82034773) |
 | **Haag, a Salas O'Brien Company** | Mechanical Engineer Intern | Charlotte, NC | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b3453517705faf5cbe8dfb4) |
 | **DLR Group** | Mechanical Engineering Intern / Summer 2027 | Dallas, TX | Internship | 2026-12-29 ~9:47 PM | [Apply](https://jobright.ai/jobs/info/6b215bda3e9ec7da8310961f) |
 | **Re:Build** | Mechanical Engineering Co-op (Summer-Fall 2027) | Rochester, NY | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f5468adb1c9c7ace6c59f) |
@@ -1093,7 +1094,6 @@
 | ↳ | Mechanical Engineer - Early Career | San Luis Obispo, CA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b16f694846376c5e53c6a3c) |
 | **Constellation** | Mechanical Engineer | Middletown, PA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6afb690f04af1c9f075c7bbe) |
 | **Alutiiq, LLC** | Mechanical Engineer | San Diego, CA | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b182e07a9b2dca430aefe59) |
-| **ARCO a Family of Construction Companies** | Mechanical BIM Modeler | Downers Grove, IL | Entry-level job | 2026-12-08 ~12:38 PM | [Apply](https://jobright.ai/jobs/info/6b18296af28a70c909495c54) |
 | **Pond & Company** | Mechanical Intern | Mobile, AL | Internship | 2026-12-08 ~12:17 PM | [Apply](https://jobright.ai/jobs/info/6afb947cc5917ce34b5dc787) |
 | **Arup** | Graduate Mechanical Engineer (Available 2027) | Seattle, WA | Entry-level job | 2026-12-08 ~7:35 AM | [Apply](https://jobright.ai/jobs/info/6b17e4d5752291562189feea) |
 | **Springs Window Fashions** | Mechanical Engineering Internship - Summer 2027 | Long Island City, NY | Internship | 2026-12-08 ~7:13 AM | [Apply](https://jobright.ai/jobs/info/6a89b3dad34f700f87fcbdb2) |

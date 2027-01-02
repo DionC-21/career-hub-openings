@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-986 postings from the last 90 days, newest first. Updated 2027-01-01.
+987 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Strategies to Empower People** | Quality Assurance Specialist for disabled adults | Roseville, CA | Entry-level job | 2027-01-01 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6ac9859efe8f33a85d50429c) |
 | **PACCAR** | Reman Quality System Intern Summer 2027 | Columbus, MS | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aff6db6b47661ae4a62c87f) |
 | **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b072d202c2b1d2eebe12ac6) |
 | **Georg Fischer** | Supplier Quality Engineer | Lakeville, MN | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6adf8e82c5c64fa3d9cbce55) |

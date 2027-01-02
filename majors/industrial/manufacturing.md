@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,424 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,425 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
+| **JARP Industries, Inc.** | Manufacturing Design Internship - Onsite Only | Schofield, WI | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6af487341b2c5dcbbcd619ff) |
 | **Hader Solutions** | Manufacturing Engineering Intern | Manlius, NY | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b37f7dadc2f7ffbf87dc32b) |
 | **Apogee Enterprises, Inc.** | Summer Intern - Process Engineer | Cincinnati, OH | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6ae277a905a39c3e2c71aaf1) |
 | **Blue Ventis** | Manufacturing Process Engineering Co-op | Decatur, AL | Internship | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37f70ad5e448a481ebc086) |
@@ -49,7 +51,6 @@
 | **Stuller, Inc.** | Manufacturing Engineer Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de824d43cd23618cfa36) |
 | **Mortenson** | Safety Engineer I & II - Bluvera Manufacturing | Indianapolis, IN | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b1896656e492f1d10aaad66) |
 | ↳ | Safety Engineer I & II - Bluvera Manufacturing | Rayville, Louisiana | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b36c4816887318a209d1683) |
-| **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **SIG SAUER, Inc.** | Intern, Manufacturing Engineering | Sanford, NC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b36a91a2b2a00ec06fcd4aa) |
 | ↳ | Intern, Manufacturing Engineering (Ammunition) | Jacksonville, Arkansas | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369fdf2b2a00ec06fcd223) |
 | **Mechronix** | Manufacturing Digital Systems Intern | Tysons Corner, VA | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b369b6b6887318a209d0b18) |
@@ -96,6 +97,7 @@
 | **Oshkosh Corporation** | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ac8ffa7fe8f33a85d501a09) |
 | **Niagara Bottling** | Plant Process Engineer | California | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b372e6f58d1f68124154be6) |
 | **JLG Industries** | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7b3d5e448a481ebc0bc) |
+| **Hunter Douglas Architectural Belgium** | Associate Manufacturing Engineer | Broomfield, CO | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3814d458d1f68124157201) |
 | **AAF International (American Air Filter)** | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da11b22f636c81413fef) |
 | ↳ | Manufacturing Engineering Intern - Washington NC | Washington, NC | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da13d13b4819f39dd38a) |
 | ↳ | Manufacturing Engineer INTERN - Columbia, Missouri | Columbia, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96de8e246d697dcee01a85) |
@@ -1068,7 +1070,6 @@
 | **TTM Technologies** | Process Engineering Intern (May-Aug 2027) | Syracuse, NY | Internship | 2026-12-11 ~7:55 AM | [Apply](https://jobright.ai/jobs/info/6aa9e0e43387a3d9b67d79f3) |
 | **Lam Research** | Summer 2027 - Process Engineering Intern - MS/PhD | Albany, NY | Internship | 2026-12-11 ~6:49 AM | [Apply](https://jobright.ai/jobs/info/6b0739942c2b1d2eebe134bc) |
 | **Northrop Grumman** | 2027 Associate Manufacturing Engineer - Elkton MD | Elkton, MD | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1b00845eb9f35750a98e86) |
-| **Hunter Douglas Architectural Belgium** | Associate Manufacturing Engineer | Broomfield, CO | Entry-level job | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1d153abe37db81c2bc9bb7) |
 | **Consolidated Precision Products Corp** | Engineering Intern - Aerospace / Manufacturing (Rancho Cucamonga, CA) | Rancho Cucamonga, CA | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cf3c82e69ff207dfbd0db) |
 | **Baker Hughes** | Intern/Co-op - Manufacturing - Spring 2027 Opportunities | Pasadena, TX | Internship | 2026-12-11 | [Apply](https://jobright.ai/jobs/info/6b1cda0dbe37db81c2bc9608) |
 | **Applied Engineering** | Manufacturing Engineer | West Fargo, ND | Entry-level job | 2026-12-10 ~11:38 PM | [Apply](https://jobright.ai/jobs/info/6b1b62be8a4d453428b01edf) |
