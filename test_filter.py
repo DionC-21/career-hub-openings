@@ -52,3 +52,18 @@ MORE_CASES = [
 bad = [(m, t) for m, t, c, keep in MORE_CASES if bool(classify(t, c, m)) != keep]
 assert not bad, bad
 print(f"ok: {len(MORE_CASES)} more cases across 8 majors")
+
+
+# ---- computer science: game development is its own field, apart from graphics and XR
+GAME_CASES = [
+ ("Gameplay Engineer - 2027 Summer Internship", "game development"), ("Engine Programmer Intern", "game development"),
+ ("Unreal Gameplay Developer - Mobile Game", "game development"), ("Game Software Engineer Intern", "game development"),
+ ("Tools Programmer Intern (Graphics)", "game development"), ("Rendering VFX Software Engineer", "graphics and XR"),
+ ("AR/VR Software Engineer - Spatial System UI", "graphics and XR"), ("Junior 3D Graphics Software Engineer", "graphics and XR"),
+]
+GAME_NOT = ["Game Producer Intern, Teamfight Tactics", "University - 2027 Summer Games Systems Engineer Intern", "Game Mathematician Intern",
+            "Video Game Playtester / Intern", "Building Automation System Graphics Engineer Intern"]
+bad = [(t, classify(t, major="compsci"), want) for t, want in GAME_CASES if (classify(t, major="compsci") or [None])[0] != want]
+bad += [(t, classify(t, major="compsci"), None) for t in GAME_NOT if (classify(t, major="compsci") or [None])[0] in ("game development", "graphics and XR")]
+print("FAILED game cases" if bad else f"ok: {len(GAME_CASES)} game and graphics titles sorted, {len(GAME_NOT)} kept out"); [print(" ", b) for b in bad]
+assert not bad

@@ -979,6 +979,62 @@
    "majors": [
     "all"
    ]
+  },
+  {
+   "name": "Epic Games: free professional Unreal Engine courses",
+   "area": "Game development",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "More than 20 self-paced courses on the Epic Developer Community: Unreal Engine basics, Blueprints, animation, game development and C++ programming",
+   "url": "https://www.unrealengine.com/news/free-professional-unreal-engine-courses-now-available-on-the-epic-developer-community",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "name": "Unity Learn: Junior Programmer pathway",
+   "area": "Game development",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "About 12 weeks, beginner level, with a shareable badge at the end; prepares for the Unity Certified User: Programmer exam",
+   "url": "https://learn.unity.com/pathway/junior-programmer",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "name": "CS50's Introduction to 2D Game Development (Harvard)",
+   "area": "Game development",
+   "cost": "Free",
+   "free": true,
+   "best_paid": false,
+   "notes": "Eight weeks of lectures and projects, open to anyone; a free CS50 certificate for scoring 70% or more on every assignment and the final project",
+   "url": "https://cs50.harvard.edu/games",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "name": "Unity Certified User: Programmer",
+   "area": "Game development",
+   "cost": "Paid exam; price set by Certiport",
+   "free": false,
+   "best_paid": false,
+   "notes": "Entry-level Unity certification in C# scripting; the free Junior Programmer pathway covers the material",
+   "url": "https://unity.com/products/unity-certifications/user-programmer",
+   "cost_source": "",
+   "majors": [
+    "compsci"
+   ],
+   "checked": "2027-01-02"
   }
  ]
 }

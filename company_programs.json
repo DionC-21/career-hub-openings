@@ -6765,6 +6765,95 @@
    "checked_how": "listed",
    "free": true,
    "checked": "2027-01-02"
+  },
+  {
+   "company": "Global Game Jam",
+   "type": "hackathon",
+   "name": "Global Game Jam 2027",
+   "url": "https://globalgamejam.org/",
+   "cost": "Free to register",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Game jam: teams build a game around a shared theme at hundreds of local sites and online. No experience needed; find a site near you on the website",
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "location": "Local sites worldwide and online",
+   "checked_how": "read",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Brackeys",
+   "type": "hackathon",
+   "name": "Brackeys Game Jam 2027.1",
+   "url": "https://itch.io/jam/brackeys-17",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Game jam: one week to make a game, any engine; beginner friendly and runs twice a year",
+   "start": "2027-02-14",
+   "end": "2027-02-21",
+   "location": "Online",
+   "checked_how": "read",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Game Maker's Toolkit",
+   "type": "hackathon",
+   "name": "GMTK Game Jam 2027",
+   "url": "https://itch.io/jam/gmtk-2027",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Game jam: the largest jam on itch.io, four days around one theme; no AI-made art or audio",
+   "start": "2027-08-11",
+   "end": "2027-08-15",
+   "location": "Online",
+   "checked_how": "read",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Ludum Dare",
+   "type": "hackathon",
+   "name": "Ludum Dare",
+   "url": "https://ldjam.com/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Game jam: a weekend to make a game alone or in a team, each April and October; the organizer plans the last scheduled one for October 2028",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "itch.io",
+   "type": "hackathon",
+   "name": "itch.io game jam calendar",
+   "url": "https://itch.io/jams",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Game jam: hundreds of community jams every month, from weekend to month-long",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
   }
  ]
 }
