@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Industrial engineering certificates](README.md)
 
-49 courses collected on 2027-01-01. The links come from public lists and were not opened one by one, so a few may be dead.
+49 courses collected on 2027-01-02. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Business Analytics
 

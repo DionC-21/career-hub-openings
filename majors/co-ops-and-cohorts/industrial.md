@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Industrial engineering](../industrial/README.md)
 
-202 open co-ops, newest first. Updated 2027-01-01.
+202 open co-ops, newest first. Updated 2027-01-02.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -11,12 +11,14 @@
 | **Blue Ventis** | Manufacturing Process Engineering Co-op |  | Decatur, AL | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6b37f70ad5e448a481ebc086) |
 | **Imprivata** | Quality Engineering Co-op (January-June) |  | Waltham, Massachusetts | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b069649662caa721af5b8) |
 | **Textron** | Spring Co-Op - Quality Assurance Engineer | Spring | Wichita, KS | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b3758e4dc2f7ffbf87da64f) |
+| **UPS** | Summer 2027 Industrial Engineering Co-Op | Summer 2027 | Louisville, KY | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b3892fd4d43cd23618d368b) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | 2027 | Arlington, VA | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
 | **Eaton** | Manufacturing Engineer Co-op - Fall 2027 | Fall 2027 | Sumter, SC | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6aadbf94de327d3e210d43f9) |
 | **Eaton** | Co-op: Manufacturing Engineer |  | Sherman, TX | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6af790aad0eefb7d11b8ddfe) |
 | **Eaton** | Manufacturing Quality Engineer Co-op |  | Rumford, RI | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b18682a2577beec1bc16c20) |
 | **Eaton** | Manufacturing Engineer Co-op |  | Rumford, RI | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18687a9ba6f7c1231d4efd) |
+| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Summer 2027 | Rochester, NY | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **HP Hood LLC** | Food Safety & Quality 2027 Intern/Co-Op | 2027 | Wilmington, MA | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6afdd6688cffea7c97c8d5aa) |
 | **Crane Company** | Manufacturing Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Crane Company** | Quality Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab7d57a28677af88a95) |
@@ -28,7 +30,6 @@
 | **American Trim** | Engineering/Manufacturing Co-Op Summer 2027 | Summer 2027 | Sidney, OH | 2026-12-30 ~9:42 AM | [Apply](https://jobright.ai/jobs/info/6adf4981065c4e77efaf648c) |
 | **Ingevity** | Process Engineering Co-op, Spring | Spring | Covington, VA | 2026-12-30 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6ae137f367c31ab3489a1967) |
 | **Boston Dynamics** | Manufacturing Test Engineer Co-Op |  | Waltham, MA | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3437068a2fac6e2201d875) |
-| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Summer 2027 | Rochester, NY | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Summer 2027 | Andover, MA | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
 | **Precision Castparts** | Manufacturing Engineer Co-Op, Fall 2027 | Fall 2027 | Niskayuna, NY | 2026-12-29 ~2:10 PM | [Apply](https://jobright.ai/jobs/info/6b33e72e7705faf5cbe8bc3c) |
 | **Rennscot MFG** | Subtractive Manufacturing Engineering Co-Op - Summer 2027 | Summer 2027 | Woburn, MA | 2026-12-28 ~5:38 PM | [Apply](https://jobright.ai/jobs/info/6b32ce86253dbcd7bb02bafe) |
@@ -181,7 +182,6 @@
 | **Bosch** | Quality Engineering Co-op 2027 | 2027 | Pineville, NC | 2026-12-07 ~12:39 PM | [Apply](https://jobright.ai/jobs/info/6b16d91e1b008128d0cd2e76) |
 | **Philips** | Co-op-Industrial Engineering-Reedsville, PA-(January to June 2027) | 2027 | Reedsville, Pennsylvania | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6abcfd89d9621c5b28389907) |
 | **STERIS** | Manufacturing Engineering Co-op - Spring 2027 | Spring 2027 | Mentor, OH | 2026-12-06 ~12:15 PM | [Apply](https://jobright.ai/jobs/info/6abffc894ac55253f5d66ead) |
-| **UPS** | Summer 2027 Industrial Engineering Co-Op | Summer 2027 | Louisville, KY | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
 | **Axcelis Technologies** | New Product Introduction (NPI) Engineering Co-op |  | Beverly, MA | 2026-12-05 ~4:14 PM | [Apply](https://jobright.ai/jobs/info/6b1210e159467c9f3c0994b5) |
 | **Graco** | Manufacturing Engineering (Operational Technology) Co-op (January - August 2027) | 2027 | Rogers, MN | 2026-12-05 ~11:08 AM | [Apply](https://jobright.ai/jobs/info/6aa190152f936e4a53dac706) |
 | **Boston Dynamics** | Advanced Manufacturing Engineering Co-Op |  | Waltham, MA | 2026-12-05 ~8:34 AM | [Apply](https://jobright.ai/jobs/info/6af792013ba46d7b6c168426) |

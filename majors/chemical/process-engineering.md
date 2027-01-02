@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Chemical engineering](README.md)
 
-384 postings from the last 90 days, newest first. Updated 2027-01-01.
+384 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |

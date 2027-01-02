@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-1,358 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,358 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,8 @@
 | ↳ | Entry Level Electrical Engineer - Spokane, WA | Spokane, WA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b3768196887318a209d2c66) |
 | ↳ | Entry Level Electrical Engineer - Seattle, WA | Seattle, WA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b37683a4d43cd23618d0acb) |
 | ↳ | Entry Level Electrical Engineer - Denver, CO | Denver, CO | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b37682ed5e448a481eba3e3) |
+| ↳ | Entry-Level Electrical Engineer | Portland, OR | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6aab8dbc8e1bf0f764af9bc8) |
+| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027) | Cleveland, OH | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5) |
 | **Salas O'Brien** | Electrical Engineer Intern (Summer 2027) | Irvine, CA | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6b35386a4aff1da020ca3ea5) |
 | ↳ | Electrical Engineering Intern (Summer 2027) | Eau Claire, WI | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6aa1a6e5dbc0e60e37e12cdc) |
 | ↳ | Electrical Engineering Intern (Summer 2027) | Bloomfield, CT | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6aa184e42f936e4a53dac0d4) |
@@ -107,7 +109,6 @@
 | **Eaton** | Electrical Engineer | South Milwaukee, WI | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18855da54f2b9c74e68271) |
 | **DLR Group** | Electrical Engineering Intern / Summer 2027 | Chicago, IL | Internship | 2026-12-31 ~4:59 AM | [Apply](https://jobright.ai/jobs/info/6afdc9b08cffea7c97c8cbe0) |
 | **Vantage MedTech** | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373da42b2a00ec06fced8c) |
-| **PAE** | Entry-Level Electrical Engineer | Portland, OR | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6aab8dbc8e1bf0f764af9bc8) |
 | **Northrop Grumman** | 2027 Electrical Engineer Intern - Linthicum MD | Linthicum, MD | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3736a14d43cd23618d0545) |
 | **Naval Nuclear Laboratory (FMP)** | Electrical Engineer, Associate (Entry Level) | West Mifflin, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b17501ed3076a5cf9a9b9dd) |
 | ↳ | Electrical Engineer, Associate (Entry Level) | West Milton, NY | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6af2982fd622b1b75451a781) |
@@ -1359,7 +1360,6 @@
 | ↳ | Research Specialist: Global Computing Lab, Department of Electrical Engineering and Computer Science - UTK | Knoxville, TN | Research | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b105fd8311724ec505f8da4) |
 | **UT Health Sciences** | Research Specialist: Global Computing Lab, Department of Electrical Engineering and Computer Science - UTK | Knoxville, TN | Research | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b1123ef3cc7346fb0b2b1c3) |
 | **Sealed Air Corporation** | Electrical/Mechanical Designer | Duncan, SC | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b104b0d2359c0f0a54ea035) |
-| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027) | Cleveland, OH | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5) |
 | **Fives** | Electrical Engineering Job Details / fives | Hebron, KY | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6af6ce626bdddd8ae9671155) |
 | **Applied Engineering** | Electrical Test Engineer | Dilworth, MN | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0fe66f9889c88010515dba) |
 | ↳ | Electrical Test Engineer | Horace, ND | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b0fe57a9889c88010515d03) |

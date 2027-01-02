@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/civil/README.md) · [Certificates and courses](../learning/civil/README.md)
 
-20 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
+20 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-02.
 
 ## Society, career and company conferences
 

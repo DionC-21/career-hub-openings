@@ -2,16 +2,16 @@
 
 [All majors](../../README.md)
 
-3,400 open postings in 9 career types. Updated 2027-01-01.
+3,400 open postings in 9 career types. Updated 2027-01-02.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Electrical (general)](electrical-general.md) | 1,358 | 414 | [1](../../archive/electrical/electrical-general.md) |
-| [Controls and automation](controls-and-automation.md) | 564 | 115 |  |
-| [Power systems](power-systems.md) | 467 | 122 | [1](../../archive/electrical/power-systems.md) |
-| [Electronics and PCB](electronics-and-pcb.md) | 336 | 90 | [1](../../archive/electrical/electronics-and-pcb.md) |
-| [Analog and RF](analog-and-rf.md) | 305 | 81 | [1](../../archive/electrical/analog-and-rf.md) |
-| [Semiconductor devices and photonics](semiconductor-devices-and-photonics.md) | 115 | 43 |  |
-| [Buildings and facilities](buildings-and-facilities.md) | 106 | 34 |  |
-| [Signal processing and communications](signal-processing-and-communications.md) | 99 | 23 |  |
-| [Power electronics](power-electronics.md) | 50 | 11 |  |
+| [Electrical (general)](electrical-general.md) | 1,358 | 360 | [1](../../archive/electrical/electrical-general.md) |
+| [Controls and automation](controls-and-automation.md) | 564 | 101 |  |
+| [Power systems](power-systems.md) | 467 | 104 | [1](../../archive/electrical/power-systems.md) |
+| [Electronics and PCB](electronics-and-pcb.md) | 336 | 81 | [1](../../archive/electrical/electronics-and-pcb.md) |
+| [Analog and RF](analog-and-rf.md) | 305 | 72 | [1](../../archive/electrical/analog-and-rf.md) |
+| [Semiconductor devices and photonics](semiconductor-devices-and-photonics.md) | 115 | 33 |  |
+| [Buildings and facilities](buildings-and-facilities.md) | 106 | 25 |  |
+| [Signal processing and communications](signal-processing-and-communications.md) | 99 | 21 |  |
+| [Power electronics](power-electronics.md) | 50 | 8 |  |

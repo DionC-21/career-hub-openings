@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-548 postings from the last 90 days, newest first. Updated 2027-01-01.
+548 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,14 @@
 | **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Sioux Falls, SD | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa86c373a9f0a4fe6f19388) |
 | **Mark Thomas** | Transportation Engineering Intern | Walnut Creek, CA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6aff403b72b9be368528ff17) |
 | **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Greenwood Village, CO | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac5596a0e027c0f3b3ae7d6) |
+| **Ardurra** | Transportation Engineering Intern | Albuquerque, NM | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a273f28891320e85cd89) |
+| ↳ | Transportation Engineering Intern | Wenatchee, WA | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95aff9f28891320e85d3d6) |
+| ↳ | Transportation Engineering Intern | Orlando, FL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a7f5c8763a3a87ffb1e2) |
+| ↳ | Transportation Engineering Intern | Knoxville, TN | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a7edc8763a3a87ffb1dc) |
+| ↳ | Transportation Engineering Intern | Meridian, ID | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e64) |
+| ↳ | Transportation Engineering Intern | Phoenix, AZ | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a8d9f28891320e85cfe1) |
+| ↳ | Transportation Engineering Intern | Mesa, AZ | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a7edcabc9f6703e18efe) |
+| ↳ | Transportation Engineering Intern | Miami, FL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6afcca6ae0cdcfc91142fcab) |
 | **Farnsworth Group, Inc.** | Transportation Engineering Intern - Summer 2027 | Nashville, TN | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6ac6fe11d9621c5b283ab698) |
 | **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2) | San Francisco, CA | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b36b4a158d1f6812415372d) |
 | **RK&K** | College Intern - Highways | North Charleston, SC | Internship | 2026-12-31 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6ac5295a372c01f6cd737f33) |
@@ -25,14 +33,6 @@
 | **City of Baltimore** | Engineer I - Department of Transportation | United States | Entry-level job | 2026-12-31 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6ac41aa00e027c0f3b3a94ad) |
 | **RK&K** | College Intern - Highways | King of Prussia, PA | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b3672dcd5e448a481eb7971) |
 | **Mark Thomas** | Transportation Engineering Intern | Roseville, CA | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b1a92cd33da2cbc90ec1b31) |
-| **Ardurra** | Transportation Engineering Intern | Albuquerque, NM | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a273f28891320e85cd89) |
-| ↳ | Transportation Engineering Intern | Wenatchee, WA | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95aff9f28891320e85d3d6) |
-| ↳ | Transportation Engineering Intern | Orlando, FL | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e66) |
-| ↳ | Transportation Engineering Intern | Knoxville, TN | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e65) |
-| ↳ | Transportation Engineering Intern | Meridian, ID | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a7ed4c22023a07934def) |
-| ↳ | Transportation Engineering Intern | Phoenix, AZ | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a7edf28891320e85cf65) |
-| ↳ | Transportation Engineering Intern | Mesa, AZ | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6a95a7edcabc9f6703e18efe) |
-| ↳ | Transportation Engineering Intern | Miami, FL | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6afcca6ae0cdcfc91142fcab) |
 | **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Detroit Lakes, MN | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6ac559718ff3fb9b3bc89383) |
 | **Nelson\Nygaard Consulting Associates** | Transportation Planning Intern | Portland, OR | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b19fdf28eda238cfd980e2e) |
 | **Consertus** | Intern - Transportation | Chicago, IL | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6afde7db8cffea7c97c8e337) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-377 postings from the last 90 days, newest first. Updated 2027-01-01.
+377 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |

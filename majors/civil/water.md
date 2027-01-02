@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-386 postings from the last 90 days, newest first. Updated 2027-01-01.
+386 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,16 @@
 | ↳ | Water/Wastewater Engineering Intern | Madison, WI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b11d68459467c9f3c096d47) |
 | **Pentagon Technologies** | Wastewater Technician I (31234) | Hayward, CA | Entry-level job | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6aff982b6f4ca73dfeb45c71) |
 | **SEH** | Wastewater Treatment Engineer - Entry Level | Wisconsin | Entry-level job | 2027-01-01 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6aa9dc273387a3d9b67d77d6) |
+| **Ardurra** | Water/Wastewater Engineering Intern | Huntsville, AL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b5c2c8763a3a87ffb935) |
+| ↳ | Water/Wastewater Engineering Intern | Buford, GA | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b002f28891320e85d3e0) |
+| ↳ | Water/Wastewater Engineering Intern | Charlotte, NC | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95affa3843db015990688c) |
+| ↳ | Water/Wastewater Engineering Intern | Dallas, TX | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95aff5f28891320e85d3d1) |
+| ↳ | Water/Wastewater Engineering Intern | Miami, FL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b6ff4c22023a0793551e) |
+| ↳ | Water/Wastewater Engineering Intern | Ocala, FL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95bcc8c8763a3a87ffbb8d) |
+| ↳ | Water/Wastewater Engineering Intern | Nampa, ID | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b5c89fcec5442372e9cf) |
+| ↳ | Water/Wastewater Engineering Intern | Birmingham, AL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b6f4c8763a3a87ffb982) |
+| ↳ | Water/Wastewater Engineering Intern | Knoxville, TN | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b6ea4c22023a0793550d) |
+| ↳ | Water/Wastewater Intern | Cherry Hill, NJ | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95bdebcabc9f6703e198a6) |
 | **Hazen and Sawyer** | Water/Wastewater Engineering Internship | Independence, OH | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b1273cc59467c9f3c09b5ca) |
 | ↳ | Water / Wastewater Engineering Internship | Saratoga Springs, NY | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b127391ceef8eadd2d74dcc) |
 | ↳ | Water/Wastewater Engineering Internship | Cincinnati, OH | Internship | 2026-12-31 ~4:40 PM | [Apply](https://jobright.ai/jobs/info/6b1273a216fb26a9adf31442) |
@@ -147,17 +157,7 @@
 | **Ardurra** | Entry Level Water Engineer | Cherry Hill, NJ | Entry-level job | 2026-12-23 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b0dee2e4ecd54c2a7ecc4ff) |
 | **Westwood Professional Services** | Civil Engineering Intern, Water Resources | Baton Rouge, LA | Internship | 2026-12-23 ~8:42 AM | [Apply](https://jobright.ai/jobs/info/6b0f2fdde67c242f7793f460) |
 | **HDR** | Water/Wastewater Civil Coordinator/EIT | Honolulu, HI | Entry-level job | 2026-12-23 ~6:32 AM | [Apply](https://jobright.ai/jobs/info/6a7384641ce9647cdbca8a3a) |
-| **Ardurra** | Water/Wastewater Engineering Intern | Huntsville, AL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b0613843db01599068bf) |
-| ↳ | Water/Wastewater Engineering Intern | Buford, GA | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b002f28891320e85d3e0) |
-| ↳ | Water/Wastewater Engineering Intern | Charlotte, NC | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95affa3843db015990688c) |
-| ↳ | Water/Wastewater Engineering Intern | Dallas, TX | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95aff5f28891320e85d3d1) |
-| ↳ | Water/Wastewater Engineering Intern | Miami, FL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6ff4c22023a0793551e) |
-| ↳ | Water/Wastewater Engineering Intern | Ocala, FL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6fcc8763a3a87ffb986) |
-| ↳ | Water/Wastewater Engineering Intern | St. Augustine, FL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6f1f28891320e85d70d) |
-| ↳ | Water/Wastewater Engineering Intern | Nampa, ID | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6e6cabc9f6703e1960a) |
-| ↳ | Water/Wastewater Engineering Intern | Birmingham, AL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b5ca3843db0159906b60) |
-| ↳ | Water/Wastewater Engineering Intern | Knoxville, TN | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6ea4c22023a0793550d) |
-| ↳ | Water/Wastewater Intern | Cherry Hill, NJ | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95bcc94c22023a07935707) |
+| **Ardurra** | Water/Wastewater Engineering Intern | St. Augustine, FL | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95b6f1f28891320e85d70d) |
 | **GPD Group** | Civil Engineering Water Resources Co-op | Columbus, OH | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6aa89aac930bff471a2a8053) |
 | **Artheon** | Entry Level Water Resources Engineer | Berlin, NJ | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b063c0b3e56157448ed4675) |
 | **Apex Companies** | Landscape Technician (Stormwater) | Denver, CO | Entry-level job | 2026-12-22 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/69f26a13ecbc8c2f7320a69e) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-564 postings from the last 90 days, newest first. Updated 2027-01-01.
+564 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,8 @@
 | **Westinghouse Electric Company** | Summer Intern - I&C Field Services | New Stanton, PA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1b10c9cff1146cbfb497d0) |
 | **Carrier** | Associate Controls Engineer - Building Automation Systems - Automated Logic | Glen Allen, VA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b22da841088b4cc18e4487f) |
 | **Integrated Packaging Machinery** | Controls Engineer Intern/Co-Op 2027 | Rockford, MI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a906c6bd96ad228f1261286) |
+| **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027) | Maumee, OH | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a958a743843db015990596f) |
+| **HealthFitness** | Process Innovation & Automation Intern | Lake Forest, IL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201) |
 | **Cushman & Wakefield** | Automation Engineer | Sacramento, CA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6ae22b90de23f466ec8c3945) |
 | **ACE Technologies, LLC** | Process Controls Engineer - Entry-Level I | Richmond, VA | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) |
 | **Charter Steel** | Automation and Controls Engineer Intern - Year Round | Saukville, WI | Internship | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6aa8641182e82a31997c5b22) |
@@ -24,7 +26,6 @@
 | **UBS** | AI & Automation Intern | Birmingham, MI | Internship | 2026-12-31 10:57 AM | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
 | **Amazon** | Automation Engineer Intern, (Nationwide) - Summer 2027 | Dupont, Washington | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6a8ca4abcde3717f9e9be61a) |
 | ↳ | Automation Engineer Apprentice | Wilmington, North Carolina | Internship | 2026-12-31 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b186439125a56f8b6ca2c08) |
-| **HealthFitness** | Process Innovation & Automation Intern | Lake Forest, IL | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201) |
 | **ImageSFX** | Controls Engineering Intern – CA | Valencia, CA | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b21a4c09c305ccd9405b) |
 | ↳ | Controls Engineering Intern | Baltimore, MD | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b213d57a28677af89109) |
 | **Jacobs** | Junior Instrument & Controls Engineer-Semiconductor | Portland, OR | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) |
@@ -567,6 +568,5 @@
 | **Worley** | Instrumentation and Controls Undergraduate Intern | Monrovia, CA | Internship | 2026-12-01 ~4:30 PM | [Apply](https://jobright.ai/jobs/info/6b0dde7c4ecd54c2a7ecba33) |
 | **Anton Paar USA** | Application Engineer Analytical Instrumentation | Vernon Hills, IL | Entry-level job | 2026-12-01 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6abaec053db4ca81fc7c5462) |
 | **Scanlan International, Inc.** | Instrumentation Artisan - Level I | St. Paul, MN | Entry-level job | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6ac697390e027c0f3b3b3517) |
-| **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027) | Maumee, OH | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a958a743843db015990596f) |
 | **NCR Atleos** | Robotics & Automation Intern | Dundee, UK | Internship | 2026-12-01 | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) |
 | **Greenheck** | Controls Engineer Co-op | Schofield, WI | Internship | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b1080349889c8801051aa41) |

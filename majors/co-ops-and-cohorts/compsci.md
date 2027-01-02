@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Computer science](../compsci/README.md)
 
-169 open co-ops, newest first. Updated 2027-01-01.
+167 open co-ops, newest first. Updated 2027-01-02.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -28,7 +28,6 @@
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op |  | Jackson, MS | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
 | **Teradyne** | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | Spring 2027 | North Reading, MA | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b342bb129124bfbce9bd22b) |
 | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Summer/Fall 2027 | Rochester, NY | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1) |
-| **Teradyne** | Software Engineering Co-op |  | North Reading, MA | 2026-12-29 6:03 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | **Found Energy** | Data Engineer Co-op |  | Cambridge, MA | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Kita** | AI Engineer Co-op Intern |  | San Francisco, CA | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b338c1329124bfbce9ba5a2) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op |  | New Bremen, OH | 2026-12-28 3:20 PM | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
@@ -58,7 +57,6 @@
 | **London Computer Systems** | Software Development Co-op Intern |  | Cincinnati, OH | 2026-12-26 5:39 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22) |
 | **Getinge** | Co-Op, Production Engineering |  | Wayne, NJ | 2026-12-26 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6b12f3f264a918e3999f6b53) |
 | **MIT Lincoln Laboratory** | Student-Applied AI Engineer Co-op - Group |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
-| **MIT Lincoln Laboratory** | Biomedical Image Processing & Machine Learning Co-op |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors) |
 | **MIT Lincoln Laboratory** | Tactical Autonomy Co-op - Group |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors) |
 | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op - Group |  | Lexington, MA | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors) |
 | **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 | Fall 2027 | Marysville, OH | 2026-12-25 ~11:39 PM | [Apply](https://jobright.ai/jobs/info/6b2f32f0a1c613142a3b2c8c) |

@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Aerospace engineering](README.md)
 
-47 postings from the last 90 days, newest first. Updated 2027-01-01.
+46 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -16,8 +16,7 @@
 | ↳ | Manufacturing Process Engineer Weekend Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b21d2d53313803f205816b9) |
 | ↳ | Production Test Engineer (ATE) Missile Assembly (Second Shift) - troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6ad12efb18608b6f36f82233) |
 | ↳ | Production Test Engineer (ATE) Missile Assembly - Troy, Alabama | Troy, AL | Entry-level job | 2026-12-27 | [Apply](https://jobright.ai/jobs/info/6b229be9a6f00505d4e60717) |
-| **MIT Lincoln Laboratory** | Research Program Graduate Intern - Integrated Missile Defense Technology Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) |
-| **Lockheed Martin** | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
+| ↳ | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
 | **Solakair** | Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time) | Fremont, CA | Internship | 2026-12-24 ~5:58 AM | [Apply](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60) |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | Internship | 2026-12-23 ~7:30 AM | [Apply](https://jobright.ai/jobs/info/6b299e3e8c05d77f41273053) |
 | **Garmin** | Aircraft Systems Intern | New Century, KS | Internship | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b2ca886a09435ffa5773a95) |

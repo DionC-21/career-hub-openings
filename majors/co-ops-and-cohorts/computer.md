@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Computer engineering](../computer/README.md)
 
-75 open co-ops, newest first. Updated 2027-01-01.
+75 open co-ops, newest first. Updated 2027-01-02.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 

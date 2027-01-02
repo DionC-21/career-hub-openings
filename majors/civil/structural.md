@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-792 postings from the last 90 days, newest first. Updated 2027-01-01.
+794 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -46,6 +46,8 @@
 | ↳ | 2027 Bridge Intern | Doral, Florida | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6adb822346a8cabdc1ff327a) |
 | ↳ | Bridge Intern - Summer 2027 | Cleveland, OH | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b04fe527fd2e33bde098782) |
 | ↳ | Bridge Intern | Philadelphia, PA | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b2bddaac59bb841665f99c6) |
+| **BGE, Inc.** | FRISCO - Structural Engineering - Transportation, Internship | Frisco, TX | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b258922b389ac6326ac1b03) |
+| ↳ | DALLAS - Structural Engineering - Transportation, Internship | Dallas, TX | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0) |
 | **Burgess & Niple** | Bridge Inspection Engineer, EI/EIT | Boise, ID | Entry-level job | 2026-12-31 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6ac66bb28ff3fb9b3bc8cfc0) |
 | **AHBL Inc.** | Intern - Structural Engineering | Tacoma, WA | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6ac7fb7c0e573df8adc7567b) |
 | **Tetra Tech** | Structural Engineering Intern | Louisville, KY | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b0f2b4c3537ca63765f4a15) |

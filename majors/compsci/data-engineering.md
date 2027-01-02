@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-235 postings from the last 90 days, newest first. Updated 2027-01-01.
+234 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,6 @@
 | **FedWriters** | Data Engineer | Arlington County, Arlington, VA | Entry-level job | 2026-12-24 10:14 AM | [Apply](https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009) |
 | **PatientPoint®** | Data Engineer Intern | Cincinnati, OH | Internship | 2026-12-24 ~8:26 AM | [Apply](https://jobright.ai/jobs/info/6b062413dbad4c4bd2504af9) |
 | **ByteDance** | Site Reliability Engineer - Intern (Data Platform, Computer Platform) - 2027 Start | San Jose, CA | Internship | 2026-12-24 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6afd2c6fc287c018be3aa129) |
-| **CHS** | Data Engineer - Associate | Inver Grove Heights, MN | Entry-level job | 2026-12-23 9:25 PM | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
 | **Neurocrine Biosciences** | Data Platform Intern | San Diego, CA | Internship | 2026-12-23 ~7:50 PM | [Apply](https://jobright.ai/jobs/info/6b2c1b9b8933287d37337b06) |
 | **Weave** | Data Engineer Intern | Lehi, UT | Internship | 2026-12-23 ~6:42 PM | [Apply](https://jobright.ai/jobs/info/6b2c40103e6a59afa76ccb4c) |
 | **Esri** | Spatial Data Engineer I | Redlands, CA | Entry-level job | 2026-12-23 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b2c42e4a09435ffa577194f) |

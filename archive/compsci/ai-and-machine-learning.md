@@ -2,12 +2,10 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-750 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+747 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
-| **HERE Technologies** | Intern - Physical-AI Research | Chicago, IL | Research | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203273e8907145b65b5950) |
-| **Futurixe LLC** | Agentic AI & AI Deployment Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20339a5db7d5b78193b0c5) |
 | **City of Greeley** | Intern (II-III) - AI Development and Testing | Greeley, CO | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b2015e74ae9a950287bb6ae) |
 | **Visa** | Associate Data Engineer, AI Studio | Austin, TX | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b06da2ec739c3ea3097d19e) |
 | **Enormous Enterprise LLC** | Project Coordinator - AI Transformation | United States | Entry-level job | 2026-12-14 ~2:35 PM | [Apply](https://jobright.ai/jobs/info/6b20312d5db7d5b78193afcf) |
@@ -528,7 +526,6 @@
 | **Keysight Technologies** | Machine Learning Engineer Intern | Santa Rosa, CA | Internship | 2026-12-03 7:18 PM | [Apply](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) |
 | **Microsoft** | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | Research | 2026-12-03 6:53 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
 | **Henkel** | AI Strategy & Enablement Intern – Summer 2027 | Culver City, CA | Internship | 2026-12-03 ~6:45 PM | [Apply](https://jobright.ai/jobs/info/6b11e92c59467c9f3c0979e0) |
-| **PayPal** | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA | Entry-level job | 2026-12-03 6:31 PM | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
 | **iAdeptive Technologies** | Associate AI/ML Engineer | United States | Entry-level job | 2026-12-03 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b11d82cceef8eadd2d70663) |
 | **Myriad360** | Junior AI and Automation Engineer | United States | Entry-level job | 2026-12-03 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6aeb6a9082f0ac0774439850) |
 | **NewsBreak** | Nearby AI Internship Program - Engineering Track | Mountain View, CA | Internship | 2026-12-03 ~4:42 PM | [Apply](https://jobright.ai/jobs/info/6ab47a6064816213f2d99478) |

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "major": "industrial",
  "coops": [
   {
@@ -34,6 +34,15 @@
    "at_approx": true,
    "subfield": "quality",
    "term": "Spring"
+  },
+  {
+   "title": "Summer 2027 Industrial Engineering Co-Op",
+   "company": "UPS",
+   "location": "Louisville, KY, United States",
+   "url": "https://jobright.ai/jobs/info/6b3892fd4d43cd23618d368b",
+   "posted": "2027-01-01",
+   "subfield": "industrial engineering",
+   "term": "Summer 2027"
   },
   {
    "title": "2027 Co-Op – Manufacturing Controls Engineer",
@@ -101,6 +110,15 @@
    "at_approx": true,
    "subfield": "manufacturing",
    "term": ""
+  },
+  {
+   "title": "2027 Summer Manufacturing Engineer Co-op (R20195)",
+   "company": "MKS Inc.",
+   "location": "Rochester, NY, United States",
+   "url": "https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036",
+   "posted": "2026-12-31",
+   "subfield": "manufacturing",
+   "term": "Summer 2027"
   },
   {
    "title": "Food Safety & Quality 2027 Intern/Co-Op",
@@ -224,17 +242,6 @@
    "at_approx": true,
    "subfield": "manufacturing",
    "term": ""
-  },
-  {
-   "title": "2027 Summer Manufacturing Engineer Co-op (R20195)",
-   "company": "MKS Inc.",
-   "location": "Rochester, NY, United States",
-   "url": "https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036",
-   "posted": "2026-12-29",
-   "at": "2026-12-29T23:33Z",
-   "at_approx": true,
-   "subfield": "manufacturing",
-   "term": "Summer 2027"
   },
   {
    "title": "2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094)",
@@ -1916,17 +1923,6 @@
    "at_approx": true,
    "subfield": "manufacturing",
    "term": "Spring 2027"
-  },
-  {
-   "title": "Summer 2027 Industrial Engineering Co-Op",
-   "company": "UPS",
-   "location": "Louisville, KY, United States",
-   "url": "https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5",
-   "posted": "2026-12-05",
-   "at": "2026-12-06T03:35Z",
-   "at_approx": true,
-   "subfield": "industrial engineering",
-   "term": "Summer 2027"
   },
   {
    "title": "New Product Introduction (NPI) Engineering Co-op",

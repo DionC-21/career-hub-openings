@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Chemical engineering certificates](README.md)
 
-46 courses collected on 2027-01-01. The links come from public lists and were not opened one by one, so a few may be dead.
+46 courses collected on 2027-01-02. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Chemical Kinetics & Reactor Engineering/Design
 

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,500 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **JB Mobility** | Software Engineer (Java) - Korean-English Bilingual | Costa Mesa, CA | Entry-level job | 2027-01-01 ~11:32 PM | [Apply](https://jobright.ai/jobs/info/6b3865b76887318a209d542f) |
 | **Standard Solar** | Platform Developer | Rockville, MD | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa3b7184238ea18d430da74) |
 | **Sage** | Software Engineering Intern - San Jose | San Jose, CA | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b1732dabacfefb9f725d6f1) |
 | **Los Alamos National Laboratory** | RFID Software Developer - Undergraduate Student | Los Alamos, New Mexico | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6ae1ab9d05a39c3e2c7139a3) |
@@ -71,6 +72,8 @@
 | ↳ | Software Engineer, New Grad - Defense | Washington, D.C. | Entry-level job | 2027-01-01 ~4:30 AM | [Apply](https://jobright.ai/jobs/info/6a57938ea791c6211befedb5) |
 | ↳ | Software Engineer, New Grad | New York, NY | Entry-level job | 2027-01-01 ~4:30 AM | [Apply](https://jobright.ai/jobs/info/6a427c4d6a9c2774b3fa628c) |
 | **Asbury Automotive Group** | Software Development Intern | Sandy Springs, GA | Internship | 2027-01-01 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
+| **WoodmenLife** | 2027 Summer Software Engineer Intern | Omaha, NE | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b38a692dc2f7ffbf87dd39c) |
+| **Torentify** | Software Engineer (Scientific Computing) | Northridge, CA | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b387bf52b2a00ec06fd1adc) |
 | **Palantir Technologies** | Software Engineer, Internship - Privacy & Civil Liberties Engineering | New York, NY | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6a42d0df6a9c2774b3fa7686) |
 | **Relativity Space** | Software Engineer I | Long Beach, CA | Entry-level job | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b11f8c8d9699dd7c0d90ff9) |
 | **Craig Hospital** | Rehab Engineering Tech Intern l Summer 2027 | Englewood, CO | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b36ef494d43cd23618cfc3b) |
@@ -264,7 +267,6 @@
 | **Minitab** | Software Engineering Intern | State College, PA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6afba7b106c0aac84dd97e17) |
 | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Rochester, NY | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1) |
 | **Fireworks AI** | Workplace Technology Associate (Contract) | New York; United States | Entry-level job | 2026-12-29 6:10 PM | [Apply](https://jobs.ashbyhq.com/fireworks/8df82b0e-2a47-468c-a8a6-e9fee3f1592f) |
-| **Teradyne** | Software Engineering Co-op | North Reading, MA | Internship | 2026-12-29 6:03 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | **PEMCO** | Software Engineer | Seattle, WA | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac) |
 | **Crossway** | Software Developer | Wheaton, IL | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6a50cba15165966a1161bc63) |
 | **Together AI** | Software Engineer, New Grad (2027) | San Francisco, CA | Entry-level job | 2026-12-29 ~4:32 PM | [Apply](https://jobright.ai/jobs/info/6b3419c78c97ce6de297824f) |
@@ -680,7 +682,6 @@
 | ↳ | Application Software Engineer | Palo Alto, CA | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6a50f292ae4052672fe9581d) |
 | **Kratos Defense and Security Solutions** | Software Engineer | Colorado Springs, CO | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b10582a0e58d1ef57a4196d) |
 | **CGI** | Rendezvous and Proximity Operations Oversight Software Engineer | Houston, TX | Entry-level job | 2026-12-24 ~12:32 PM | [Apply](https://jobright.ai/jobs/info/6b2d4935236dc79e96dee4a2) |
-| **WoodmenLife** | 2027 Summer Software Engineer Intern | Omaha, NE | Internship | 2026-12-24 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6b110c9b54b2ba99e32ce117) |
 | **Summit Credit Union** | Summer 2027 - Software Engineer Internship | Cottage Grove, WI 53527 | Internship | 2026-12-24 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6b2d38f57dc005e5d7574a62) |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Internship | 2026-12-24 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6af360f67c81de7a524bee15) |
 | ↳ | Middleware Software Engineer Intern - Summer 2027 | San Mateo, CA | Internship | 2026-12-24 ~11:42 AM | [Apply](https://jobright.ai/jobs/info/6af392047c81de7a524c0f79) |
@@ -1505,4 +1506,3 @@
 | **Peraton** | Physical Scientist/Software Developer | Stennis Space Center, Mississippi | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b214f6df16ddea9fb4bd612) |
 | **Capgemini** | Junior SQL Data Lineage Analyst / Teradata SQL Developer | New York, NY | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b2144ecf16ddea9fb4bd2ab) |
 | **Akima** | Junior SharePoint and Power Platform Developer | Herndon, VA | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6afdb5a0758942b6422b3473) |
-| **Acuity Insurance** | CCM Engineer I (OpenText Exstream Programmer or Specialist) | United States | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b04cd7058147eafa2996638) |

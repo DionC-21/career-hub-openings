@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Mechanical engineering](../mechanical/README.md)
 
-239 open co-ops, newest first. Updated 2027-01-01.
+239 open co-ops, newest first. Updated 2027-01-02.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -29,6 +29,7 @@
 | **Eaton** | Co-op: Manufacturing Engineer |  | Sherman, TX | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6af790aad0eefb7d11b8ddfe) |
 | **Eaton** | Manufacturing Quality Engineer Co-op |  | Rumford, RI | 2026-12-31 ~6:06 AM | [Apply](https://jobright.ai/jobs/info/6b18682a2577beec1bc16c20) |
 | **Eaton** | Manufacturing Engineer Co-op |  | Rumford, RI | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b18687a9ba6f7c1231d4efd) |
+| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Summer 2027 | Rochester, NY | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **Crane Company** | Manufacturing Engineering Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Crane Company** | Design Engineer Co-op |  | Spartanburg, SC | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab654de026ba79fc5e4) |
 | **Berkshire Grey** | Spring 2027 Mechanical Engineering Co-op | Spring 2027 | Bedford, MA | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35894c4c09c305ccd9396c) |
@@ -42,7 +43,6 @@
 | **Franklin Electric** | Fall 2027 Lab Engineering Co-op (Mechanical/Electrical) | Fall 2027 | Fort Wayne, IN | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6ab3e9f7ef911c35dffa21a7) |
 | **Re:Build** | Mechanical Engineering Co-op (Summer-Fall 2027) | Summer/Fall 2027 | Rochester, NY | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6b0f5468adb1c9c7ace6c59f) |
 | **Boston Dynamics** | Manufacturing Test Engineer Co-Op |  | Waltham, MA | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3437068a2fac6e2201d875) |
-| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Summer 2027 | Rochester, NY | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **MKS Inc.** | 2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094) | Summer 2027 | Andover, MA | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b173d66d3076a5cf9a9b050) |
 | **The Foth Companies** | Mechanical Engineering Co-op (Summer/Fall 2027) | Summer/Fall 2027 | Green Bay, WI | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6a99b7d090a313642c65246e) |
 | **Boehringer Ingelheim** | Automation, Material and Analytical Sciences - Co-Op |  | Ridgefield, CT | 2026-12-29 ~3:15 PM | [Apply](https://jobright.ai/jobs/info/6af7ec4a35427cce9bb2ae6c) |

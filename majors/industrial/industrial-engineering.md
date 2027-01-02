@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-192 postings from the last 90 days, newest first. Updated 2027-01-01.
+192 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | **HII** | 2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING | Pascagoula, MS | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b13299627e95e21ac717b30) |
 | **Anduril Industries** | 2027 Early Career Industrial Engineer | Ashville, OH | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6aa898fa82e82a31997c6a1b) |
 | **Zurn Elkay Water Solutions** | Industrial Engineering Intern (Summer 2027) | Freeport, IL | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6aa878b03a9f0a4fe6f1987d) |
+| **UPS** | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b3892fd4d43cd23618d368b) |
 | **Archer Meat Snacks** | Industrial Engineer I | Vernon, CA | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6b243024e1324869ae9fdda2) |
 | **Harris Teeter** | Industrial Engineering Intern | Matthews, NC | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6b3674044d43cd23618cdfa6) |
 | **Amazon** | Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027 | Arlington, VA | Internship | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6aa406e3c1928370a285c195) |
@@ -166,7 +167,6 @@
 | **Philips** | Co-op-Industrial Engineering-Reedsville, PA-(January to June 2027) | Reedsville, Pennsylvania | Internship | 2026-12-07 ~8:17 AM | [Apply](https://jobright.ai/jobs/info/6abcfd89d9621c5b28389907) |
 | **Boeing** | Next Generation Air Dominance Composite Industrial Engineer – Entry level/ Associate | Berkeley, Missouri | Entry-level job | 2026-12-07 | [Apply](https://jobright.ai/jobs/info/6b1b36f762673928271bceba) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Portland, OR | Portland, OR | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a98650483fc63335763143b) |
-| ↳ | Summer 2027 Industrial Engineering Co-Op | Louisville, KY | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a920912a27a2d3c9848b0e5) |
 | ↳ | 2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA | Los Angeles, CA | Internship | 2026-12-05 ~10:35 PM | [Apply](https://jobright.ai/jobs/info/6a983944af954907d6572036) |
 | ↳ | 2027 Industrial Engineering Summer Intern - Salt Lake City, UT | Salt Lake City, UT | Internship | 2026-12-05 ~2:12 PM | [Apply](https://jobright.ai/jobs/info/6ae0acc7de23f466ec8b7745) |
 | **TTM Technologies** | Mechanical / Industrial Engineering Internship 2027 | Farmingdale, NY | Internship | 2026-12-05 ~5:45 AM | [Apply](https://jobright.ai/jobs/info/6aa1fca43272060a8e3f3199) |

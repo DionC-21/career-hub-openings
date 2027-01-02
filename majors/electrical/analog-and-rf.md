@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-305 postings from the last 90 days, newest first. Updated 2027-01-01.
+305 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -23,8 +23,9 @@
 | **Astranis Space Technologies** | RF Test Engineer | San Francisco, CA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6afe4234f3e7976cc610d708) |
 | **Amazon** | Electromagnetic Effects (EMI/EMC) Test Engineer, Amazon Leo | Redmond, WA | Entry-level job | 2026-12-31 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6ac7f8ae51a1b3e4219ef9a5) |
 | **NXP Semiconductors** | UWB Radar Signal Processing & Algorithms Intern - Summer 2027 | Irvine, CA | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6adfe05b5dc7953215a43d6a) |
-| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
-| ↳ | RFIC Layout Designer (Starshield Silicon) | Irvine, CA | Entry-level job | 2026-12-30 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b35ac104c09c305ccd93fb3) |
+| **SpaceX** | RFIC Layout Designer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a568cbae9b77f668bd6421a) |
+| ↳ | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b356fbd4aff1da020ca52e7) |
+| ↳ | RFIC Layout Designer (Starshield Silicon) | Irvine, CA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b35ac104c09c305ccd93fb3) |
 | **Intuitive Machines** | RF Communication Systems Engineer | Palo Alto, CA | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6aff93a21126e09fee09174e) |
 | **Skyworks Solutions, Inc.** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA | Internship | 2026-12-30 ~4:33 PM | [Apply](https://jobright.ai/jobs/info/6b04c45c7bec27df08f944eb) |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a) |
@@ -296,7 +297,6 @@
 | ↳ | Antenna Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6b0e6585bfbd3c7230fb2028) |
 | ↳ | RF Systems Analysis Engineer, Regulatory (Starlink) | Washington, DC | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a75fbf04817aa43070460e0) |
 | ↳ | RF Engineer (Starship) | Hawthorne, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a51b78c8d7d3e6cf1cc19df) |
-| ↳ | RFIC Layout Designer (Starshield Silicon) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a568cbae9b77f668bd6421a) |
 | ↳ | Electromagnetic Effects Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8887fc680f314a29d3c782) |
 | ↳ | AMS Verification Engineer (RFIC Engineering) | Redmond, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a8c682d2f736c304f2a56e5) |
 | ↳ | RF/Microwave Engineer, Satellites (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aeb963582f0ac077443b341) |

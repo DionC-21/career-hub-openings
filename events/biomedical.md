@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/biomedical/README.md) · [Certificates and courses](../learning/biomedical/README.md)
 
-15 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
+15 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-02.
 
 ## Society, career and company conferences
 

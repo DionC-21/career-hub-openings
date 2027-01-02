@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "major": "mechanical",
  "coops": [
   {
@@ -234,6 +234,15 @@
    "term": ""
   },
   {
+   "title": "2027 Summer Manufacturing Engineer Co-op (R20195)",
+   "company": "MKS Inc.",
+   "location": "Rochester, NY, United States",
+   "url": "https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036",
+   "posted": "2026-12-31",
+   "subfield": "manufacturing",
+   "term": "Summer 2027"
+  },
+  {
    "title": "Manufacturing Engineering Co-op",
    "company": "Crane Company",
    "location": "Spartanburg, SC, United States",
@@ -373,17 +382,6 @@
    "at_approx": true,
    "subfield": "manufacturing",
    "term": ""
-  },
-  {
-   "title": "2027 Summer Manufacturing Engineer Co-op (R20195)",
-   "company": "MKS Inc.",
-   "location": "Rochester, NY, United States",
-   "url": "https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036",
-   "posted": "2026-12-29",
-   "at": "2026-12-29T23:33Z",
-   "at_approx": true,
-   "subfield": "manufacturing",
-   "term": "Summer 2027"
   },
   {
    "title": "2027 Summer Reliability Engineering Undergraduate Intern/Co-op (R20094)",

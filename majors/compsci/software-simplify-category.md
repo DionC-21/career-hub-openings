@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-420 postings from the last 90 days, newest first. Updated 2027-01-01.
+417 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -162,7 +162,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
 | ↳ | Student Technical Assistant Intern - Computational Scientist/Engineer | Lexington, MA | Internship | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors) |
 | ↳ | Summer Research Program Intern - Tactical Autonomy Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors) |
-| ↳ | Research Program Graduate Intern - Integrated Missile Defense Technology Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) |
 | ↳ | Human Health and Performance Systems Co-op - Group | Lexington, MA | Internship | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors) |
 | ↳ | Summer Research Program Intern - Multiple Teams | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors) |
 | ↳ | Research Program Intern - Multiple Teams | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors) |
@@ -196,7 +195,6 @@ The title of these roles does not name the field, so read the posting before you
 | **Deaconess Health System** | Practice Coordinator - Benefit Solutions | Evansville, IN | Entry-level job | 2026-12-25 6:19 AM | [Apply](https://deaconess.rec.pro.ukg.net/DEA1005DEAC/JobBoard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/OpportunityDetail?opportunityId=f51d2eb2-53f5-4c7e-8a38-92e412e064c8) |
 | **Stanford University** | Predoctoral Research Fellow | Stanford, CA | Research | 2026-12-25 6:16 AM | [Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190) |
 | **Boise Cascade** | Data Integration Intern | Boise, ID | Internship | 2026-12-24 10:10 PM | [Apply](https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad) |
-| **Gainwell Technologies** | Associate Professional Application Designer | Gold River, CA | Entry-level job | 2026-12-24 2:30 PM | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Application-Designer-(Hybrid-Gold-River,-CA)-CA-99999/1447619000/?ats=successfactors) |
 | **Microsoft** | Research Intern - Robotics and Control | Cambridge, UK | Research | 2026-12-24 10:53 AM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557158988) |
 | **Hewlett Packard Enterprise** | Technology Solutions Intern | Sunnyvale, CA | Internship | 2026-12-24 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | **GlobalFoundries** | Data Systems and Automation Analyst | Austin, TX | Entry-level job | 2026-12-24 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457) |
@@ -323,8 +321,7 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Field Data Researcher | Detroit, MI | Research | 2026-12-11 7:32 AM | [Apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply) |
 | **Mott MacDonald** | GIS Intern | Charleston, WV | Internship | 2026-12-11 6:22 AM | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
 | **Komatsu** | Robotics Intern | Warrendale, PA | Internship | 2026-12-11 5:52 AM | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
-| **Allianz** | Performance Analyst Intern | Richmond, VA | Internship | 2026-12-11 5:43 AM | [Apply](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) |
-| ↳ | TechSTART Associate | Minneapolis, MN | Entry-level job | 2026-12-11 5:43 AM | [Apply](https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors) |
+| **Allianz** | TechSTART Associate | Minneapolis, MN | Entry-level job | 2026-12-11 5:43 AM | [Apply](https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors) |
 | **BNSF Railway** | Technology Trainee | Remote in USA | Entry-level job | 2026-12-11 3:02 AM | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) |
 | **The Clearing House** | Real-Time Payments Intern | Winston-Salem, NC; NYC | Internship | 2026-12-11 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
 | **Haleon** | Supply Chain & Logistics Industrial Placement Intern | Weybridge, UK | Internship | 2026-12-11 | [Apply](https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606) |

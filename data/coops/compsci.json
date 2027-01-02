@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "major": "compsci",
  "coops": [
   {
@@ -218,16 +218,6 @@
    "subfield": "software engineering",
    "term": "Summer/Fall 2027",
    "intern": true
-  },
-  {
-   "title": "Software Engineering Co-op",
-   "company": "Teradyne",
-   "location": "North Reading, MA",
-   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
-   "posted": "2026-12-29",
-   "at": "2026-12-29T23:03Z",
-   "subfield": "software engineering",
-   "term": ""
   },
   {
    "title": "Data Engineer Co-op",
@@ -534,16 +524,6 @@
    "company": "MIT Lincoln Laboratory",
    "location": "Lexington, MA",
    "url": "https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors",
-   "posted": "2026-12-26",
-   "at": "2026-12-26T10:23Z",
-   "subfield": "AI and machine learning",
-   "term": ""
-  },
-  {
-   "title": "Biomedical Image Processing & Machine Learning Co-op",
-   "company": "MIT Lincoln Laboratory",
-   "location": "Lexington, MA",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
    "posted": "2026-12-26",
    "at": "2026-12-26T10:23Z",
    "subfield": "AI and machine learning",

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,426 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,428 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AAF International (American Air Filter)** | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | Internship | 2027-01-01 ~10:09 PM | [Apply](https://jobright.ai/jobs/info/6a96de8d246d697dcee01a84) |
 | **MechNova** | Manufacturing Digital Systems Intern | Boston, MA | Internship | 2027-01-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6b382d9558d1f6812415764c) |
 | **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **JARP Industries, Inc.** | Manufacturing Design Internship - Onsite Only | Schofield, WI | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6af487341b2c5dcbbcd619ff) |
@@ -48,6 +49,8 @@
 | **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
 | ↳ | Additive Manufacturing Materials Data Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | ↳ | Intern, Additive Manufacturing Materials Data | West Conshohocken, PA | Internship | 2027-01-01 ~5:25 AM | [Apply](https://jobright.ai/jobs/info/6b3755f14d43cd23618d08f0) |
+| **Relling** | Manufacturing Engineering Intern | San Francisco, CA | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b38a31bdc2f7ffbf87dd35f) |
+| **BioSpace** | Production Engineering Intern | Kankakee, IL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b388ce94d43cd23618d3612) |
 | **Wawa, Inc.** | Manufacturing Internship | Media, PA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36df71d5e448a481eb93a9) |
 | **Stuller, Inc.** | Manufacturing Engineer Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de824d43cd23618cfa36) |
 | **Mortenson** | Safety Engineer I & II - Bluvera Manufacturing | Indianapolis, IN | Entry-level job | 2026-12-31 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6b1896656e492f1d10aaad66) |
@@ -97,12 +100,12 @@
 | **Textron** | 2027 Intern - Manufacturing Engineer (Marine) - New Orleans, LA | New Orleans, LA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b373c516887318a209d27bf) |
 | **Oshkosh Corporation** | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ac8ffa7fe8f33a85d501a09) |
 | **Niagara Bottling** | Plant Process Engineer | California | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b372e6f58d1f68124154be6) |
+| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Rochester, NY | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **JLG Industries** | Manufacturing Engineer - Welding | McConnellsburg, PA | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7b3d5e448a481ebc0bc) |
 | **Hunter Douglas Architectural Belgium** | Associate Manufacturing Engineer | Broomfield, CO | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3814d458d1f68124157201) |
 | **AAF International (American Air Filter)** | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da11b22f636c81413fef) |
 | ↳ | Manufacturing Engineering Intern - Washington NC | Washington, NC | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96da13d13b4819f39dd38a) |
 | ↳ | Manufacturing Engineer INTERN - Columbia, Missouri | Columbia, MO | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96de8e246d697dcee01a85) |
-| ↳ | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6a96de8d246d697dcee01a84) |
 | **Vortexion Labs** | Manufacturing Engineering Intern | Broomfield, CO | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b35b88a4c09c305ccd9420d) |
 | **Crane Company** | Manufacturing Engineering Co-op | Spartanburg, SC | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ac154de026ba79fc5e6) |
 | **Chobani** | Intern: Process Engineering | Twin Falls, ID | Internship | 2026-12-30 ~9:29 PM | [Apply](https://jobright.ai/jobs/info/6b35a65f4aff1da020ca612c) |
@@ -161,7 +164,6 @@
 | **Boston Dynamics** | Manufacturing Test Engineer Co-Op | Waltham, MA | Internship | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b3437068a2fac6e2201d875) |
 | **Agilent Technologies** | Manufacturing Engineer | Folsom, CA | Entry-level job | 2026-12-29 ~7:34 PM | [Apply](https://jobright.ai/jobs/info/6b331efc253dbcd7bb02cfa5) |
 | **Meta** | Data Center Production Operations Engineer | Atlanta, GA | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6ac0fca7d9621c5b28398878) |
-| **MKS Inc.** | 2027 Summer Manufacturing Engineer Co-op (R20195) | Rochester, NY | Internship | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b173d56d3076a5cf9a9b036) |
 | **Microbiologics** | Manufacturing Engineer - Molecular Science | Saint Cloud, MN | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6b3420cc7705faf5cbe8d220) |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL | Internship | 2026-12-29 ~5:24 PM | [Apply](https://jobright.ai/jobs/info/6b1840649ba6f7c1231d331c) |
 | **StructaLink Group** | Manufacturing Engineering Intern | United States | Internship | 2026-12-29 ~4:20 PM | [Apply](https://jobright.ai/jobs/info/6b340a927705faf5cbe8cacb) |

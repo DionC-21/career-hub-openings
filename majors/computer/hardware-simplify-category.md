@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-353 postings from the last 90 days, newest first. Updated 2027-01-01.
+352 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 The title of these roles does not name the field, so read the posting before you apply.
 
@@ -120,7 +120,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Entry-Level Test Engineer - Missile/Sensor Systems | Orlando, FL | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477565007) |
 | ↳ | Systems Integration & Test Engineer | Chelmsford, MA | Entry-level job | 2026-12-25 2:58 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477757847) |
 | ↳ | Engineering Aide Specialist | Ocala, FL | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478037617) |
-| ↳ | Component Engineer Associate | Orlando, FL | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477701621) |
 | ↳ | System Integration and Test Associate Engineer | Orlando, FL | Entry-level job | 2026-12-25 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477828957) |
 | ↳ | Software Engineer Intern | Archbald, PA | Internship | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
 | ↳ | Electrical Engineer Level 2 | Orlando, FL | Entry-level job | 2026-12-25 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478263162) |

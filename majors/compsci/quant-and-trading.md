@@ -2,11 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-68 postings from the last 90 days, newest first. Updated 2027-01-01.
+68 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
 | **IBM** | Quantum Algorithm Engineer | Research Triangle Park | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b37ced6d5e448a481ebb377) |
+| **Anderon** | Quantum Foundry Software Engineer Intern 2027 | Albany, NY | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b35b8f24c09c305ccd94227) |
 | **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50d1b93830dd549367c4) |
 | ↳ | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | North Chicago, IL | Internship | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a50da251d77672327ec13) |
 | **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY | Internship | 2026-12-29 ~8:41 PM | [Apply](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1) |
@@ -53,7 +54,6 @@
 | **Infleqtion** | Summer 2027 Quantum Physicist Intern | Madison, WI | Internship | 2026-12-14 | [Apply](https://jobright.ai/jobs/info/6b20c46ea3e8a71b2c7e186f) |
 | **Piper Sandler** | 2027 Summer Internship Program – Equities Trading Technology | Greenwich, CT | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6aff569e1c42ea8f6b9ff80a) |
 | **Akuna Capital** | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | Internship | 2026-12-11 ~6:05 PM | [Apply](https://jobright.ai/jobs/info/6b1c657ebe37db81c2bc7fc7) |
-| **Anderon** | Quantum Foundry Software Engineer Intern 2027 | Albany, NY | Internship | 2026-12-10 ~11:08 PM | [Apply](https://jobright.ai/jobs/info/6b1b598a8a4d453428b01a71) |
 | **Ralliant** | Quantum Sensing Engineer Intern - Summer 2027 | Beaverton, OR; Boulder, CO | Internship | 2026-12-10 7:05 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) |
 | **Gauntlet Networks** | Quant Developer – Early Career | SF; LA; Remote in USA; NYC; Remote in Canada; United States | Entry-level job | 2026-12-10 6:32 PM | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
 | **Nokia** | Quantum Information Research Intern | New Providence, NJ | Research | 2026-12-10 6:15 AM | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |

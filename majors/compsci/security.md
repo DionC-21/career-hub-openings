@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-565 postings from the last 90 days, newest first. Updated 2027-01-01.
+566 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b37882c58d1f681241556c2) |
 | ↳ | Cloud Cybersecurity Engineer | Rome, NY | Entry-level job | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b11016221c4a2a667e9545d) |
 | **Nintendo** | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac) |
+| **MANTECH** | Cyber Incident Response Analyst | McLean, VA | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b2608d614df4cb6e63c84a3) |
+| **HUB International** | Security Vulnerability Intern | Chicago, IL | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b108be46429fb42eecf9986) |
 | **SBM Management Services, LP** | IT Security Analyst | Saint Louis, MO | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b36b8184d43cd23618cf09d) |
 | **Render** | Software Engineer, Application Security (all levels) | San Francisco, CA | Entry-level job | 2026-12-31 ~9:33 PM | [Apply](https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf) |
 | **Stuller, Inc.** | Information Security Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de7c4d43cd23618cfa31) |
@@ -525,7 +527,6 @@
 | **Impulse Space** | Information Security Intern (Summer 2027) | Redondo Beach, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6aa3dc8ff3aa936e2cdae47e) |
 | **Booz Allen Hamilton** | Cybersecurity Firmware Engineer, Junior | Rome, NY | Entry-level job | 2026-12-02 ~9:35 PM | [Apply](https://jobright.ai/jobs/info/6b106fbb2359c0f0a54ebc78) |
 | **Accenture** | Trust & Safety Cyber Security Analyst | San Antonio, Texas | Entry-level job | 2026-12-02 ~8:35 PM | [Apply](https://jobright.ai/jobs/info/6b10b5073cc7346fb0b2925f) |
-| **HUB International** | Security Vulnerability Intern | Chicago, IL | Internship | 2026-12-02 ~8:22 PM | [Apply](https://jobright.ai/jobs/info/6b108be46429fb42eecf9986) |
 | **Deutsch Family Wine & Spirits** | Cybersecurity Intern | Stamford, CT | Internship | 2026-12-02 ~7:15 PM | [Apply](https://jobright.ai/jobs/info/6b1085d66aaa284d4e2030df) |
 | **Air Transport Services Group, Inc.** | ATG INTERN CYBERSECURITY | Wilmington, OH | Internship | 2026-12-02 ~7:15 PM | [Apply](https://jobright.ai/jobs/info/6b10825b0e58d1ef57a436ab) |
 | **Meritore Technologies** | Associate Security Engineer | United States | Entry-level job | 2026-12-02 ~6:34 PM | [Apply](https://jobright.ai/jobs/info/6b109504ff5c11daedfe413e) |

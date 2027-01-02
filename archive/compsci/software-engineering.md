@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,007 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
+1,006 older postings, up to 180 days old, or for a season that has started. Many of these have closed.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Acuity Insurance** | CCM Engineer I (OpenText Exstream Programmer or Specialist) | United States | Entry-level job | 2026-12-15 ~10:36 AM | [Apply](https://jobright.ai/jobs/info/6b04cd7058147eafa2996638) |
 | **Shield** | 2027 Summer Intern - Software Engineering - 5815 | Dallas, TX | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b048ed57fd2e33bde094fe5) |
 | **Benchling** | Software Engineer, Intern (Summer 2027) | San Francisco, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b044f61a72582cade08c5cd) |
 | **Areté** | Science & Software Development Intern | Northridge, CA | Internship | 2026-12-15 ~10:15 AM | [Apply](https://jobright.ai/jobs/info/6b12712c085aa0770a934287) |
@@ -476,7 +477,6 @@
 | **Life Fitness  / Hammer Strength** | Software Engineer I | Schaumburg, IL | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b6324c431073053256366) |
 | **Lanteris Space Systems** | Flight Software Integrated Computer Unit Intern - ICU | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) |
 | **JB Mobility** | Software Engineer (Java) - Recent graduate | Costa Mesa, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b9db362673928271beb7d) |
-| ↳ | Software Engineer (Java) - Korean-English Bilingual | Costa Mesa, CA | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b9db362673928271beb7d) |
 | **JASINT Innovative Solutions** | Software Engineer (Levels I - VI) | Annapolis Junction, MD | Entry-level job | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1b91d2fc693377edf14a22) |
 | **Intuitive Machines** | Intern, 300 Flight Software Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a0358ba4cadcc5a6afd38) |
 | ↳ | Intern, Flight Software Engineering | Palo Alto, CA | Internship | 2026-12-09 | [Apply](https://jobright.ai/jobs/info/6b1a1617e7b99e06befc3fa7) |
@@ -814,7 +814,6 @@
 | **Computershare** | Software Engineer | Edinburgh, UK | Entry-level job | 2026-12-03 6:24 AM | [Apply](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13619) |
 | **Lightpath** | Intern - Application Developer | Bethpage, NY | Internship | 2026-12-03 ~6:10 AM | [Apply](https://jobright.ai/jobs/info/6b112f3a277b2b5c22f4b23a) |
 | **Comscore, Inc.** | Software Engineer | Portland, OR | Entry-level job | 2026-12-03 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6ad8f6c6950ef68d5184bee2) |
-| **WoodmenLife** | Software Engineer Intern | Omaha, NE | Internship | 2026-12-03 1:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007) |
 | **TikTok** | Software Engineer Intern (TikTok-Agentic Creation-AIGC) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a7019f3f5953013637f7268) |
 | ↳ | Software Engineer Intern (TikTok - Effects Performance) - 2027 Summer | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6a714fdbcb96192a36848656) |
 | ↳ | Client Security & Data Foundation Software Engineer - Intern (TikTok BRIC) - 2027 Start | San Jose, CA | Internship | 2026-12-03 | [Apply](https://jobright.ai/jobs/info/6b03a6016300701fae1ae2b5) |

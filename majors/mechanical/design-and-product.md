@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Mechanical engineering](README.md)
 
-745 postings from the last 90 days, newest first. Updated 2027-01-01.
+745 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | **MatX** | Bluespec Design Engineer (Haskell) | Mountain View, CA | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6ab6ae0dd85922de20ce6272) |
 | **City of New York** | ASSISTANT DESIGN ENGINEER 1 | Queens, NY | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b3793b82b2a00ec06fcf73a) |
 | **Eaton** | Custom Products Design Engineer | South Milwaukee, WI | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6ae11833829a3bada15fa875) |
+| **NiSource** | Gas Systems Design Engineer Job Family | Columbus, OH | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b1b32aeb24cbc6d6832cd2e) |
 | **Precision Castpart** | Product Engineering Co-Op | San Leandro, CA | Internship | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36f54d58d1f68124154453) |
 | **Stuller, Inc.** | Jewelry CAD Design Intern | Lafayette, LA | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36de806887318a209d1b67) |
 | **Pareto Labs** | Design Engineer Intern (UI & Prototyping) | United States | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36e3654d43cd23618cfaf7) |
@@ -48,7 +49,6 @@
 | **Rehlko** | Switchgear Design Engineer | Kohler, WI | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afe46f30cde47528ec136c7) |
 | **Micron Technology** | Semiconductor Design Engineer | Folsom, CA | Entry-level job | 2026-12-31 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afb88e9c2bd7db01b882a7a) |
 | **Pratt Miller** | Design Engineer I | New Hudson, MI | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f786d5e448a481ebc09a) |
-| **NiSource** | Gas Systems Design Engineer Job Family | Columbus, OH | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b1b32aeb24cbc6d6832cd2e) |
 | **Crane Company** | Design Engineer Co-op | Spartanburg, SC | Internship | 2026-12-30 ~10:38 PM | [Apply](https://jobright.ai/jobs/info/6b358ab654de026ba79fc5e4) |
 | **Bolton & Menk, Inc.** | Design Engineer - Water Resources | Burnsville, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6af735c88242286400642b2a) |
 | ↳ | Design Engineer - Water Resources | Eden Prairie, MN | Entry-level job | 2026-12-30 ~8:34 PM | [Apply](https://jobright.ai/jobs/info/6b0dd7b62899ca384738aa9a) |

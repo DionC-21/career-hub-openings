@@ -2,7 +2,7 @@
 
 [All majors](../README.md) · [Biomedical engineering certificates](README.md)
 
-124 courses collected on 2027-01-01. The links come from public lists and were not opened one by one, so a few may be dead.
+124 courses collected on 2027-01-02. The links come from public lists and were not opened one by one, so a few may be dead.
 
 ## Bioinformatics curriculum
 

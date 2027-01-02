@@ -2,7 +2,7 @@
 
 [All events](README.md) · [Openings](../majors/computer/README.md) · [Certificates and courses](../learning/computer/README.md)
 
-54 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-01.
+54 upcoming conferences in the United States, Canada or online, soonest first. Collected on 2027-01-02.
 
 Hackathons are on [their own page](hackathons.md).
 

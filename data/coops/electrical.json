@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "major": "electrical",
  "coops": [
   {
@@ -93,6 +93,26 @@
    "at_approx": true,
    "subfield": "controls and automation",
    "term": "2027",
+   "intern": true
+  },
+  {
+   "title": "Electrical Engineering Internship or Co-Op (Fall 2027)",
+   "company": "Nexus Engineering Group",
+   "location": "Cleveland, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5",
+   "posted": "2027-01-01",
+   "subfield": "electrical (general)",
+   "term": "Fall 2027",
+   "intern": true
+  },
+  {
+   "title": "Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027)",
+   "company": "Nexus Engineering Group",
+   "location": "Maumee, OH, United States",
+   "url": "https://jobright.ai/jobs/info/6a958a743843db015990596f",
+   "posted": "2027-01-01",
+   "subfield": "controls and automation",
+   "term": "Spring 2027",
    "intern": true
   },
   {
@@ -1663,26 +1683,6 @@
    "posted": "2026-12-01",
    "subfield": "electrical (general)",
    "term": "2027"
-  },
-  {
-   "title": "Electrical Engineering Internship or Co-Op (Fall 2027)",
-   "company": "Nexus Engineering Group",
-   "location": "Cleveland, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5",
-   "posted": "2026-12-01",
-   "subfield": "electrical (general)",
-   "term": "Fall 2027",
-   "intern": true
-  },
-  {
-   "title": "Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027)",
-   "company": "Nexus Engineering Group",
-   "location": "Maumee, OH, United States",
-   "url": "https://jobright.ai/jobs/info/6a958a743843db015990596f",
-   "posted": "2026-12-01",
-   "subfield": "controls and automation",
-   "term": "Spring 2027",
-   "intern": true
   },
   {
    "title": "Substation Engineering Internship or Co-Op (Fall 2027)",

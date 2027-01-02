@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-987 postings from the last 90 days, newest first. Updated 2027-01-01.
+988 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Shamrock Foods Company** | Summer 2027 - Dairy Food Safety and Quality Assurance Intern | Phoenix, AZ | Internship | 2027-01-01 ~10:09 PM | [Apply](https://jobright.ai/jobs/info/6b240e4e426e365208323503) |
 | **Strategies to Empower People** | Quality Assurance Specialist for disabled adults | Roseville, CA | Entry-level job | 2027-01-01 ~5:31 PM | [Apply](https://jobright.ai/jobs/info/6ac9859efe8f33a85d50429c) |
 | **PACCAR** | Reman Quality System Intern Summer 2027 | Columbus, MS | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aff6db6b47661ae4a62c87f) |
 | **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b072d202c2b1d2eebe12ac6) |
@@ -34,8 +35,9 @@
 | ↳ | Quality Engineer Intern (Summer 2027) | Chippewa Falls, WI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac3e2ca4ac55253f5d6fa82) |
 | **The Toro Company** | Manufacturing Quality Engineer - The Toro Company | Shakopee, MN | Entry-level job | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6afc87677df9c4ceafebaafa) |
 | **Johnson Controls** | Quality Engineer | York, Pennsylvania | Entry-level job | 2027-01-01 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6abd5103d9621c5b2838b890) |
+| **WoodmenLife** | 2027 Summer Quality Assurance Intern | Omaha, NE | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b38a66c2b2a00ec06fd1d9e) |
+| **BioSpace** | Quality Assurance Associate I - 2nd Shift | Irvine, CA | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b388ce8d5e448a481ebcef6) |
 | **DEL REY Systems & Technology, Inc.** | Maritime EW Reliability Engineer I | Bedford, IN | Entry-level job | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b370a1958d1f68124154799) |
-| **Shamrock Foods Company** | Summer 2027 - Dairy Food Safety and Quality Assurance Intern | Phoenix, AZ | Internship | 2026-12-31 ~9:58 PM | [Apply](https://jobright.ai/jobs/info/6b240e4e426e365208323503) |
 | **Integra** | Intern - Quality Manufacturing (Pump Skids) | Houston, TX | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b36ee92d5e448a481eb9525) |
 | ↳ | Intern - Quality Manufacturing (Electrical) | Houston, TX | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b36ee866887318a209d1d59) |
 | **Visionworks of America** | Quality Assurance Inspection I - PM | Schertz, TX | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36d2e36887318a209d187c) |
@@ -114,6 +116,7 @@
 | **Intel** | Transistor Reliability and Quality Engineer | Hillsboro, OR | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b37498b4d43cd23618d0756) |
 | **Ferguson** | Quality Assurance Associate I | Upper Marlboro, MD | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b356de8d57a28677af88138) |
 | **Dsc International** | Copy of Manufacturing Quality Engineer - Korean Language Required | Indianapolis, IN | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6b365c364d43cd23618cdbc0) |
+| **Capstone Logistics, LLC** | Warehouse Quality Assurance Auditor | Poway, CA | Entry-level job | 2026-12-30 | [Apply](https://jobright.ai/jobs/info/6adf4d079a8c91d5c35842e5) |
 | **SambaNova** | Post-Silicon Validation Engineer, New Grad | San Jose, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6aea1ab8fc85f3a39433059f) |
 | **HB Specialty Foods** | Quality Assurance Lab Assistant -- Nampa | Nampa, ID | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b21e1b71622c669628ff42a) |
 | **Foster Farms** | Quality Assurance Representative - Cherry (Days) | Fresno, CA | Entry-level job | 2026-12-29 ~9:34 PM | [Apply](https://jobright.ai/jobs/info/6b1caef3be37db81c2bc8ffb) |
@@ -272,7 +275,6 @@
 | **FirstEnergy** | Reliability Engineer - Distribution Engineering (NJ) | Morristown, NJ | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6abb4f2fd2914e9273ef1677) |
 | **Benchmark** | Quality Engineer I | Winona, Minnesota | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6ace5c9e4f3229123da3b927) |
 | ↳ | Quality Engineer I | Rochester, MN | Entry-level job | 2026-12-24 ~9:34 AM | [Apply](https://jobright.ai/jobs/info/6b1063d1311724ec505f9010) |
-| **WoodmenLife** | 2027 Summer Quality Assurance Intern | Omaha, NE | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b110c9354b2ba99e32ce115) |
 | **Fluor Corporation** | Quality Assurance - Summer Internship - Greenville (Centrus) | Greenville, SC | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b2ca50fb9c5ea21ace0e5c8) |
 | **Flex** | Quality Engineering Co-Op - Spring 2027 | Orangeburg, SC | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6aebb848765815f7d746335e) |
 | **Excelitas Technologies Corp.** | Quality Intern Job Details / Excelitas Technologies | Billerica, MA | Internship | 2026-12-24 ~9:32 AM | [Apply](https://jobright.ai/jobs/info/6b0355ce4e3d6ecd7d5e4a98) |
@@ -764,7 +766,6 @@
 | **Foot Locker** | Supply Chain Quality Assurance Intern | Junction City, KS | Internship | 2026-12-08 ~7:57 PM | [Apply](https://jobright.ai/jobs/info/6aa966376d0edc2d91b09796) |
 | **Post Holdings** | Reliability Engineer Internship | Gaylord, MN | Internship | 2026-12-08 ~6:50 PM | [Apply](https://jobright.ai/jobs/info/6b18807f2577beec1bc17b48) |
 | **Senior Bird Bellows** | Quality Assurance Associate I | Oceanside, CA | Entry-level job | 2026-12-08 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6b187962cba916cb1a637d40) |
-| **Capstone Logistics, LLC** | Warehouse Quality Assurance Auditor | Poway, CA | Entry-level job | 2026-12-08 ~6:36 PM | [Apply](https://jobright.ai/jobs/info/6adf4d079a8c91d5c35842e5) |
 | **Gemphere** | Quality Assurance Intern | San Francisco, CA | Internship | 2026-12-08 ~5:42 PM | [Apply](https://jobright.ai/jobs/info/6b186fc69ba6f7c1231d559a) |
 | **MP Biomedicals** | Quality Assurance Engineer | Solon, Ohio | Entry-level job | 2026-12-08 ~5:36 PM | [Apply](https://jobright.ai/jobs/info/6b1878d4125a56f8b6ca3bb9) |
 | **Velosity** | Quality Specialist I | Forest Lake, MN | Entry-level job | 2026-12-08 ~3:37 PM | [Apply](https://jobright.ai/jobs/info/6b04a26b13646880439e3df0) |

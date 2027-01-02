@@ -2,7 +2,7 @@
 
 [Openings by major](../README.md)
 
-Certificates were checked by hand on 2026-12-26. Course lists were collected on 2027-01-01.
+Certificates were checked by hand on 2026-12-26. Course lists were collected on 2027-01-02.
 
 > **Before you start:** A certificate shows interest and can get a resume past a keyword filter. It does not replace projects, internships or research. Pick two or three that match the company or role you want, and list them below your projects.
 

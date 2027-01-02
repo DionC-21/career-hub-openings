@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-1,500 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,500 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,8 @@
 | ↳ | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | San Jose, CA | Research | 2027-01-01 ~6:31 AM | [Apply](https://jobright.ai/jobs/info/6b3782ee6887318a209d30a0) |
 | **Proofpoint** | AI Intern — Education | Draper, UT | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6b2e34534eb7c84abdda7ebb) |
 | **Adidas** | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Internship | 2027-01-01 5:20 AM | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| **Vent Now** | AI Creative Intern [Remote, Paid] | United States | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b38756b4d43cd23618d342a) |
+| **BCG X** | Forward Deployed AI Engineer, United States - BCG X | Dallas, TX | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b08792b03dd5bd15ba477e5) |
 | **ByteDance** | Research Intern (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, WA | Research | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6b11f052cb4e76ecee63cbdb) |
 | **SambaNova** | AI Performance Engineer Intern | Austin, TX | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b070e976c5083822fdc647c) |
 | **Pulsewave** | AI Software Engineer Intern | San Francisco Bay Area | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b36e2d0d5e448a481eb9422) |
@@ -301,7 +303,6 @@
 | **Progress Rail** | AI Intern 3 - Student Support | Southlake, TX | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
 | ↳ | AI Intern 3 - Student Support | La Grange, IL | Internship | 2026-12-28 8:45 PM | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
 | **ALTREN AI** | AI Data Science Intern | London, UK | Internship | 2026-12-28 8:45 PM | [Apply](https://apply.workable.com/altrenai/j/1206BF981C/apply) |
-| ↳ | AI Data Science Intern | Santa Monica, CA | Internship | 2026-12-28 8:45 PM | [Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) |
 | ↳ | AI Data Science Intern - Simulation Optimization and Reinforcement Learning | Santa Monica, CA | Internship | 2026-12-28 8:45 PM | [Apply](https://apply.workable.com/altrenai/j/263B34D737/apply) |
 | **Infosys** | Generative AI Engineer | Houston, TX; Dallas, TX; Raleigh, NC; Charlotte, NC; Richardson, TX | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
 | ↳ | Enterprise AI/Business Analyst - Data & Analytics-Business Consulting | Houston, TX; Dallas, TX; Charlotte, NC; Atlanta, GA | Entry-level job | 2026-12-28 8:44 PM | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134) |
@@ -542,8 +543,6 @@
 | **Chiesi** | AI Analyst Intern | Cary, NC | Internship | 2026-12-26 5:39 AM | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors) |
 | **MIT Lincoln Laboratory** | Student-Applied AI Engineer Co-op - Group | Lexington, MA | Internship | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | ↳ | Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) |
-| ↳ | Biomedical Image Processing & Machine Learning Co-op | Lexington, MA | Internship | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors) |
-| ↳ | Summer Research Program Intern - AI & Machine Learning Researcher, Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors) |
 | ↳ | Summer Research Program Intern - Embedded and AI Systems Group | Lexington, MA | Research | 2026-12-26 5:23 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors) |
 | **Babcock International Group** | AI and Data Science Graduate Apprenticeship - Data Analytics | Rosyth, Dunfermline, UK | Internship | 2026-12-26 5:20 AM | [Apply](https://jobs.babcockinternational.com/Babcock/job/Rosyth,-Dunfermline,-Kirkcaldy-AI-and-Data-Science-Graduate-Apprenticeship-Data-Analytics-KY11-2YD/1443026933/?ats=successfactors) |
 | **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Internship | 2026-12-26 5:16 AM | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
@@ -1189,7 +1188,6 @@
 | **Molex** | Software Engineer (AI Agents) | Fremont, CA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b26242314df4cb6e63c897e) |
 | **Deloitte** | Project - Analyst, AI Tool Adoption Strategy, Growth, and Transformation | Rosslyn, VA | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b244212e1324869ae9fe621) |
 | **Capgemini** | Junior Data & AI Engineer | New York, NY | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b2413614f423626a864c2d4) |
-| **BCG X** | Forward Deployed AI Engineer, United States - BCG X | Dallas, TX | Entry-level job | 2026-12-18 | [Apply](https://jobright.ai/jobs/info/6b08792b03dd5bd15ba477e5) |
 | **Accenture** | AI/ML Computational Scientist Intern | Boston, MA; Seattle, WA; Orlando, FL; Houston, TX; Nashville, TN; SF; Austin, TX; Detroit, MI; Cleveland, OH; LA; Miami, FL; Morristown, NJ; Dallas, TX; Raleigh, NC; Redmond, WA; Philadelphia, PA; Chicago, IL; Charlotte, NC; Arlington County, Arlington, VA; St. Louis, MO; Milwaukee, WI; Carmel, IN; Pittsburgh, PA; Sacramento, CA; Walnut Creek, CA; Kirkland, WA; Albany, NY; Scottsdale, AZ; Columbus, OH; Hartford, CT; Oklahoma City, OK; NYC; Minneapolis, MN; Denver, CO; Mountain View, CA; Atlanta, GA; San Diego, CA; St. Petersburg, FL; Cincinnati, OH; Overland Park, KS | Internship | 2026-12-18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
 | **Acme Residential** | AI Automation & IT Specialist | Bloomfield Hills, MI | Entry-level job | 2026-12-17 ~11:35 PM | [Apply](https://jobright.ai/jobs/info/6b11f209ceef8eadd2d71cea) |
 | **Palantir Technologies** | Software Engineer, Internship - Sovereign AI Systems | New York, NY | Internship | 2026-12-17 ~11:09 PM | [Apply](https://jobright.ai/jobs/info/6aecd7aaa2661405dc2c6d61) |
@@ -1506,3 +1504,5 @@
 | **Keyfactor** | Software Development Intern - Analytics & AI | Remote in USA | Internship | 2026-12-14 3:41 PM | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY | Entry-level job | 2026-12-14 ~3:38 PM | [Apply](https://jobright.ai/jobs/info/6b201f47e336e7f922a2b548) |
 | **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI | Austin, TX | Internship | 2026-12-14 3:10 PM | [Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) |
+| **HERE Technologies** | Intern - Physical-AI Research | Chicago, IL | Research | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b203273e8907145b65b5950) |
+| **Futurixe LLC** | Agentic AI & AI Deployment Intern | United States | Internship | 2026-12-14 ~3:04 PM | [Apply](https://jobright.ai/jobs/info/6b20339a5db7d5b78193b0c5) |

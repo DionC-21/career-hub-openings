@@ -1,54 +1,54 @@
 {
- "updated": "2027-01-01",
- "since": "2026-12-02",
+ "updated": "2027-01-02",
+ "since": "2026-12-03",
  "majors": {
   "Mechanical": {
-   "kept": 1139,
-   "found": 4710
+   "kept": 1138,
+   "found": 4503
   },
   "Biomedical": {
-   "kept": 85,
-   "found": 85
+   "kept": 80,
+   "found": 80
   },
   "Chemical": {
-   "kept": 496,
-   "found": 496
+   "kept": 487,
+   "found": 487
   },
   "Civil": {
    "kept": 1088,
-   "found": 4101
+   "found": 4003
   },
   "Computer": {
    "kept": 1235,
-   "found": 8468
+   "found": 8131
   },
   "Electrical": {
-   "kept": 1146,
-   "found": 3270
+   "kept": 1144,
+   "found": 3114
   },
   "Environmental": {
    "kept": 1098,
-   "found": 1533
+   "found": 1498
   },
   "Industrial": {
    "kept": 1103,
-   "found": 3322
+   "found": 3192
   },
   "Computer Science": {
    "kept": 1235,
-   "found": 7252
+   "found": 6968
   }
  },
  "scanned": {
-  "aerospace": 8162,
+  "aerospace": 8159,
   "biomedical": 1283,
-  "chemical": 3139,
-  "civil": 14105,
-  "compsci": 42670,
-  "computer": 8398,
-  "electrical": 13350,
-  "environmental": 5793,
-  "industrial": 13391,
-  "mechanical": 16882
+  "chemical": 3115,
+  "civil": 14091,
+  "compsci": 42604,
+  "computer": 8392,
+  "electrical": 13335,
+  "environmental": 5780,
+  "industrial": 13372,
+  "mechanical": 16860
  }
 }

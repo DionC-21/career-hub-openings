@@ -2,7 +2,7 @@
 
 [Co-ops and cohorts](README.md) · [Electrical engineering](../electrical/README.md)
 
-155 open co-ops, newest first. Updated 2027-01-01.
+155 open co-ops, newest first. Updated 2027-01-02.
 
 > **Before you accept:** A co-op or a full-time cohort can change your graduation date, housing and financial aid. Before you accept, ask your academic advisor, the career center and the financial aid office three things: do I stay enrolled, what happens to my grants, waivers and scholarships, and which classes will I need to move.
 
@@ -16,6 +16,8 @@
 | **Koch** | Georgia-Pacific Electrical Engineering Co-op |  | Green Bay, WI | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa6fb41930bff471a2a2c9d) |
 | **ASML** | Co-op - Optical Engineer (Internship) |  | Wilton, CT | 2027-01-01 ~10:38 AM | [Apply](https://jobright.ai/jobs/info/6ae27b2d1f9d9308370b2863) |
 | **Integrated Packaging Machinery** | Controls Engineer Intern/Co-Op 2027 | 2027 | Rockford, MI | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6a906c6bd96ad228f1261286) |
+| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027) | Fall 2027 | Cleveland, OH | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5) |
+| **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027) | Spring 2027 | Maumee, OH | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a958a743843db015990596f) |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | 2027 | Buffalo, NY | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6b1a278582dc2339512e3a53) |
 | **Anduril Industries** | Winter 2027 Electrical Engineer Co-op | Winter 2027 | Costa Mesa, CA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6aa9d74e09ae03adcacdfaac) |
 | **WSP in the U.S.** | Transmission Engineering Co-op - Spring/Summer 2027 | Spring/Summer 2027 | Mount Laurel, NJ | 2026-12-30 ~5:11 PM | [Apply](https://jobright.ai/jobs/info/6afccde994232f5ac42d2042) |
@@ -159,7 +161,5 @@
 | **Skyworks Solutions, Inc.** | RF Module Design Engineer Co-op (Summer/Fall 2027) | Summer/Fall 2027 | Cedar Rapids, IA | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6b1059da311724ec505f870c) |
 | **Shield AI** | Electrical Engineering Co-op - Electrical Engineering - Hardware Test |  | Seattle, WA | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
 | **Winchester Ammunition** | Winchester Electrical Engineer 6-Month Co-Op - 2027 | 2027 | East Alton, IL | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6af19c9d9cd5f643bc50087c) |
-| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027) | Fall 2027 | Cleveland, OH | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5) |
-| **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027) | Spring 2027 | Maumee, OH | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a958a743843db015990596f) |
 | **Nexus Engineering Group** | Substation Engineering Internship or Co-Op (Fall 2027) | Fall 2027 | Cleveland, OH | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6a95a9f3c8763a3a87ffb2b6) |
 | **Greenheck** | Controls Engineer Co-op |  | Schofield, WI | 2026-12-01 | [Apply](https://jobright.ai/jobs/info/6b1080349889c8801051aa41) |

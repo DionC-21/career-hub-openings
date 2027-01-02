@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-467 postings from the last 90 days, newest first. Updated 2027-01-01.
+467 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | **Westwood Professional Services** | Substation Intern, P&C | Raleigh, NC | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac561b1372c01f6cd73974e) |
 | ↳ | Substation Intern, P&C | Middleton, WI | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ac561b00e027c0f3b3aec35) |
 | **SMUD** | 2027 Summer College Internship: Distribution Operations Engineering Intern | Sacramento, CA | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6b377fdbdc2f7ffbf87daae1) |
+| **Burns & McDonnell** | Assistant Substation Engineer, Electrical - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b1b3f221cfd1407e7fe1b29) |
 | **Clearway Energy Group** | Analyst, Resource Planning & Grid Integration | San Diego, CA | Entry-level job | 2026-12-31 ~10:32 PM | [Apply](https://jobright.ai/jobs/info/6b21bc30f16ddea9fb4c225a) |
 | **WSP in the U.S.** | Early Career Substation Electrical Engineer | Saint Louis, MO | Entry-level job | 2026-12-31 ~2:31 PM | [Apply](https://jobright.ai/jobs/info/6ab45dc77bd08137133176f1) |
 | **Energy Vault** | Intern, Power Electronics Engineering – Power Systems | United States | Internship | 2026-12-31 ~12:25 PM | [Apply](https://jobright.ai/jobs/info/6afe1e88f3e7976cc610c11e) |
@@ -117,7 +118,6 @@
 | **ERCOT** | Engineer – Dynamic Studies, Large Load Batch Interconnection | Taylor, TX | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6acd1e17002e496d4bef09fc) |
 | **Atwell, LLC** | Gas Distribution Designer | Green Bay, WI | Entry-level job | 2026-12-25 ~10:34 AM | [Apply](https://jobright.ai/jobs/info/6b12cad727e95e21ac7137c3) |
 | **Burns & McDonnell** | Energy & Utilities Analyst, 1898 & Co.- Grid Modernization & Distribution (Denver) | Denver, CO | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a6d253dbcd7bb0212ff) |
-| ↳ | Assistant Substation Engineer, Electrical - Transmission & Distribution (Minneapolis) | Minneapolis, MN | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4abe253dbcd7bb0213df) |
 | ↳ | Energy & Utilities Analyst- Transmission Planning (Newton, MA, Wallingford, CT or Conshohocken, PA) | Newton, Massachusetts | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4a67241a73c892d42d2b) |
 | ↳ | Energy & Utilities Analyst, 1898 & Co. - Grid Modernization & Distribution (Wallingford, CT, Morristown, NJ, or Conshohocken, PA)) | Wallingford, CT | Entry-level job | 2026-12-25 ~7:34 AM | [Apply](https://jobright.ai/jobs/info/6b2e4aac2b2cc6cccfe73e7c) |
 | ↳ | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Phoenix) | Phoenix, AZ | Internship | 2026-12-25 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6b2e4abd241a73c892d42de9) |

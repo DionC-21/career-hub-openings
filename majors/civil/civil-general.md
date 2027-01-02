@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-980 postings from the last 90 days, newest first. Updated 2027-01-01.
+980 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,11 @@
 | **HDR** | Civil EIT/Designer | Billings, MT | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6b1b2cacc431073053255116) |
 | ↳ | Civil (Solid Waste) Intern/Co-Op | Raleigh, NC | Internship | 2027-01-01 ~7:28 AM | [Apply](https://jobright.ai/jobs/info/6ae1ec67829a3bada15ff3f0) |
 | **TRC Companies, Inc.** | Civil Engineering Intern | Manassas, VA | Internship | 2027-01-01 ~6:27 AM | [Apply](https://jobright.ai/jobs/info/6b3779032b2a00ec06fcf4dc) |
+| **RailPros** | Traffic & Signals Civil Engineer Intern | Irvine, CA | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b389d842b2a00ec06fd1d44) |
+| **Ardurra** | Civil Engineering Intern | Knoxville, TN | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95affff28891320e85d3dd) |
+| ↳ | Civil Engineering Intern | Nampa, ID | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b6fecabc9f6703e19616) |
+| ↳ | Civil Engineering Intern | Mesa, AZ | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95b6f39fcec5442372ea22) |
+| ↳ | Civil Engineering Intern | King of Prussia, PA | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6a95a8d8f28891320e85cfdf) |
 | **Farnsworth Group, Inc.** | Civil Engineering Intern - Summer 2027 | Tinley Park, IL | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6ac6fe080e027c0f3b3b50b3) |
 | **Tetra Tech** | Spring Civil Engineering Internship | Toledo, OH | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6afe23d40324c008a17e4a15) |
 | ↳ | Civil Engineer Intern | Lexington, KY | Internship | 2026-12-31 ~7:48 PM | [Apply](https://jobright.ai/jobs/info/6b1c05c14818b9566e3182b9) |
@@ -226,7 +231,6 @@
 | **GeoTek** | Civil Staff Professional | Hayden, ID | Entry-level job | 2026-12-26 ~4:32 AM | [Apply](https://jobright.ai/jobs/info/6b2f7c3d4eb7c84abdda973f) |
 | **NYS Department of Transportation** | Engineer Trainee/Assistant Engineer (Civil), NY HELPS, Region 3 | Syracuse, NY | Entry-level job | 2026-12-26 | [Apply](https://jobright.ai/jobs/info/6af65e79a4a5218a07e85a7c) |
 | **STV** | Civil Engineering Specialist | Philadelphia, PA | Entry-level job | 2026-12-25 ~11:35 AM | [Apply](https://jobright.ai/jobs/info/6a51efa902522b5b722ed660) |
-| **RailPros** | Traffic & Signals Civil Engineer Intern | Irvine, CA | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b120ef3085aa0770a93224b) |
 | **Novo Nordisk** | Civil Engineering Internship - 2027 Job Details / Mott MacDonald | New Orleans, LA | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b2805b48c05d77f4126cfba) |
 | **Mott MacDonald** | Civil Engineering Internship - 2027 Job Details / Mott MacDonald | Los Angeles, CA | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b139adb94d171c12f0e27a5) |
 | ↳ | Civil Engineering Internship - 2027 Job Details / Mott MacDonald | Houston, TX | Internship | 2026-12-25 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b139ae919a2251d9057decb) |
@@ -308,8 +312,7 @@
 | ↳ | Civil Engineering Intern – Aviation | Charlotte, NC | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a970523b22f636c814154de) |
 | **SEH** | Civil Engineering Intern | Virginia, Minnesota | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6b0f240fe67c242f7793e804) |
 | **IMEG** | Student - Civil Projects Assistant | Hardin, MT | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6af2254f905985ccaa409e98) |
-| **Ardurra** | Civil Engineering Intern | King of Prussia, PA | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95a8d8f28891320e85cfdf) |
-| ↳ | Civil Engineering Intern | Secaucus, NJ | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95bdf4c8763a3a87ffbbf4) |
+| **Ardurra** | Civil Engineering Intern | Secaucus, NJ | Internship | 2026-12-23 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6a95bdf4c8763a3a87ffbbf4) |
 | ↳ | Entry-Level Civil Engineer | Pittsburgh, PA | Entry-level job | 2026-12-23 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a95a27ff28891320e85cd8d) |
 | ↳ | Civil Engineer-Entry Level | Egg Harbor Township, NJ | Entry-level job | 2026-12-23 ~5:34 AM | [Apply](https://jobright.ai/jobs/info/6a595f53856af468ab0039e4) |
 | **Westinghouse Electric Company** | Engineer (EARLY CAREER) (Mechanical, Nuclear, Chemical, or Civil) | Cranberry Township, PA | Entry-level job | 2026-12-23 | [Apply](https://jobright.ai/jobs/info/6b06322745a65b5da366f16e) |
@@ -671,9 +674,6 @@
 | **Jacobs** | Entry-level Airport Design Engineer (Civil Engineer) | Bedford, NH | Entry-level job | 2026-12-12 ~10:33 AM | [Apply](https://jobright.ai/jobs/info/6ae3bc67fb2cd420ace53b06) |
 | **Saiia Construction Company LLC, a MasTec Company** | Intern-Civil | Birmingham, AL | Internship | 2026-12-12 ~9:28 AM | [Apply](https://jobright.ai/jobs/info/6ac63dd0372c01f6cd73c197) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineer - Entry Level | Frisco, TX | Entry-level job | 2026-12-11 ~10:36 PM | [Apply](https://jobright.ai/jobs/info/6ae209de829a3bada16005f9) |
-| **Ardurra** | Civil Engineering Intern | Knoxville, TN | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6a95affff28891320e85d3dd) |
-| ↳ | Civil Engineering Intern | Nampa, ID | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6a95b5c19fcec5442372e9c9) |
-| ↳ | Civil Engineering Intern | Mesa, AZ | Internship | 2026-12-11 ~10:33 PM | [Apply](https://jobright.ai/jobs/info/6a95b6f39fcec5442372ea22) |
 | **Brown and Caldwell** | Civil Engineering Intern - Summer 2027 (Portland, OR) | Portland, OR | Internship | 2026-12-11 ~9:25 PM | [Apply](https://jobright.ai/jobs/info/6b1c5d99f37a0e9d31bf733b) |
 | **Impulse Space** | Mission Integration Engineer (Commercial & Civil) | Redondo Beach, CA | Entry-level job | 2026-12-11 ~7:36 PM | [Apply](https://jobright.ai/jobs/info/6b1c83894818b9566e31a662) |
 | **North Carolina Department of Agriculture and Consumer Services** | Summer 2027 Civil Engineering Internship | Urbandale, IA | Internship | 2026-12-11 ~7:10 PM | [Apply](https://jobright.ai/jobs/info/6b1c79e4be37db81c2bc8401) |

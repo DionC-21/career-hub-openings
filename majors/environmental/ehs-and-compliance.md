@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Environmental engineering](README.md)
 
-422 postings from the last 90 days, newest first. Updated 2027-01-01.
+423 postings from the last 90 days, newest first. Updated 2027-01-02.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | **Victaulic** | 2027 Summer Internship – Occupational Safety (EH&S) | Easton, PA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6aa1b0822f936e4a53dad80e) |
 | **The Hershey Company** | Future Opportunity Intern Environmental Health & Safety | Hershey, PA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6ac528aa4ac55253f5d74e00) |
 | **State of Arkansas** | ENVIRONMENTAL HEALTH INSPECTOR I | Texarkana, AR | Entry-level job | 2027-01-01 ~8:31 AM | [Apply](https://jobright.ai/jobs/info/6b379c942b2a00ec06fcf80a) |
+| **Greater St. Cloud** | Environmental Health and Safety (EHS)/Evironmental Social and Governance (ESG) Intern | St. Cloud, MN | Internship | 2027-01-01 | [Apply](https://jobright.ai/jobs/info/6b389731d5e448a481ebcf72) |
 | **General Matter** | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | Internship | 2026-12-31 ~11:00 PM | [Apply](https://jobright.ai/jobs/info/6a8f499a309e5f224870b427) |
 | **Giampaolo Group Inc.** | EHS Coordinator (Environmental Health & Safety & Quality) | Niagara Falls, NY | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b36821b6887318a209d03cf) |
 | **Hillmann Consulting, LLC** | Industrial Hygienist | Union, NJ | Entry-level job | 2026-12-31 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6b11bb12ffcc4a68edc51f96) |
