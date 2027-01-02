@@ -6584,6 +6584,187 @@
    "checked": "2026-12-31",
    "checked_how": "opened",
    "deadline": "2027-01-20"
+  },
+  {
+   "company": "MIT",
+   "type": "hackathon",
+   "name": "MIT Battlecode 2027",
+   "url": "https://battlecode.org/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: teams write a bot that plays a strategy game. Student teams from any school can reach the finals; prize pool over $40,000. Sprint tournaments January 11 and 18",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "location": "Online; finals at MIT",
+   "checked_how": "read",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "ICPC Foundation",
+   "type": "hackathon",
+   "name": "ICPC Southeast USA Regional",
+   "url": "https://se.na.icpc.global/",
+   "cost": "Fee set by each site",
+   "free": false,
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: teams of three solve algorithm problems, entered through a faculty coach. Covers Alabama, Florida, Georgia, Mississippi and South Carolina. Held each November; registration opens in September",
+   "checked_how": "read",
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "NYU",
+   "type": "hackathon",
+   "name": "CSAW Capture the Flag",
+   "url": "https://csaw.io/ctf",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Security contest for students breaking into the field: 48-hour online qualifier each September, finals in November",
+   "checked_how": "read",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Carnegie Mellon University",
+   "type": "hackathon",
+   "name": "picoCTF",
+   "url": "https://picoctf.org/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Beginner-friendly security contest, usually about ten days in March; practice problems are open all year",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "MITRE",
+   "type": "hackathon",
+   "name": "MITRE eCTF (Embedded Capture the Flag)",
+   "url": "https://ectf.mitre.org/",
+   "cost": "Free",
+   "majors": [
+    "computer",
+    "electrical",
+    "compsci"
+   ],
+   "sector": "Aerospace and defense",
+   "note": "Embedded security contest: student teams design a secure system on real microcontroller boards, then attack other teams' designs. Runs each spring semester",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "National Security Agency",
+   "type": "hackathon",
+   "name": "NSA Codebreaker Challenge",
+   "url": "https://nsa-codebreaker.org",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Public agencies and utilities",
+   "note": "Security contest for U.S. students with a school email: reverse engineering and cryptography tasks released each fall",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "IEEE",
+   "type": "hackathon",
+   "name": "IEEEXtreme",
+   "url": "https://ieeextreme.org/",
+   "cost": "Free for IEEE student members",
+   "majors": [
+    "compsci",
+    "computer",
+    "electrical"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: 24 hours of programming problems for teams of up to three IEEE student members, each October",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Meta",
+   "type": "hackathon",
+   "name": "Meta Hacker Cup",
+   "url": "https://www.facebook.com/codingcompetitions/hacker-cup/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: individual algorithm rounds online, usually late summer through fall; cash prizes for finalists",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Advent of Code",
+   "type": "hackathon",
+   "name": "Advent of Code",
+   "url": "https://adventofcode.com/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: daily programming puzzles each December, in any language; private leaderboards for clubs",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "Codeforces",
+   "type": "hackathon",
+   "name": "Codeforces rounds",
+   "url": "https://codeforces.com/contests",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: rated two-hour algorithm rounds several times a month",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
+  },
+  {
+   "company": "LeetCode",
+   "type": "hackathon",
+   "name": "LeetCode weekly and biweekly contests",
+   "url": "https://leetcode.com/contest/",
+   "cost": "Free",
+   "majors": [
+    "compsci",
+    "computer"
+   ],
+   "sector": "Software and tech",
+   "note": "Coding contest: 90-minute rounds of four interview-style problems every weekend",
+   "checked_how": "listed",
+   "free": true,
+   "checked": "2027-01-02"
   }
  ]
 }
