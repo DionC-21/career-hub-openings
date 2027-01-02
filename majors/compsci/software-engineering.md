@@ -157,7 +157,8 @@
 | **Eaton** | Software Engineer | Davenport, IA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b1ad6cc4bab701e690c8e01) |
 | **ByteDance** | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | San Jose, CA | Internship | 2026-12-31 ~4:59 AM | [Apply](https://jobright.ai/jobs/info/6b36154658d1f68124151d0d) |
 | **The Church of Jesus Christ of Latter-day Saints** | 2027 Software Engineer Technical Intern (May and August hires) | Riverton, UT | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7) |
-| **MKS Inc.** | Software Engineering Intern (R20747) | Beaverton, OR | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b33f5d029124bfbce9bbf34) |
+| **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Rochester, NY | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b) |
+| ↳ | Software Engineering Intern (R20747) | Beaverton, OR | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b33f5d029124bfbce9bbf34) |
 | **Jacobs** | Entry Level Software Engineer | Nashua, NH | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ae21568eb7e8f715a609e30) |
 | **David McDavid Automotive Group** | Software Development Intern | Sandy Springs, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37fa37d5e448a481ebc10d) |
 | **Ciena** | WaveLogic Software Intern (Summer 2027) | Atlanta, GA | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6ab53551634ec6aa7c0cd96e) |
@@ -262,7 +263,6 @@
 | **BAE Systems** | Entry Level Software Engineer (Hybrid) | Durham, NC | Entry-level job | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b21b8f63e9ec7da8310d91c) |
 | **Minitab** | Software Engineering Intern | State College, PA | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6afba7b106c0aac84dd97e17) |
 | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Rochester, NY | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1) |
-| ↳ | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Rochester, NY | Internship | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b) |
 | **Fireworks AI** | Workplace Technology Associate (Contract) | New York; United States | Entry-level job | 2026-12-29 6:10 PM | [Apply](https://jobs.ashbyhq.com/fireworks/8df82b0e-2a47-468c-a8a6-e9fee3f1592f) |
 | **Teradyne** | Software Engineering Co-op | North Reading, MA | Internship | 2026-12-29 6:03 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | **PEMCO** | Software Engineer | Seattle, WA | Entry-level job | 2026-12-29 ~5:33 PM | [Apply](https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac) |

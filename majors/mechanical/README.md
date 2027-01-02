@@ -2,12 +2,12 @@
 
 [All majors](../../README.md)
 
-4,357 open postings in 11 career types. Updated 2027-01-01.
+4,359 open postings in 11 career types. Updated 2027-01-01.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
 | [Mechanical (general)](mechanical-general.md) | 1,317 | 318 | [1](../../archive/mechanical/mechanical-general.md) |
-| [Manufacturing](manufacturing.md) | 965 | 258 | [4](../../archive/mechanical/manufacturing.md) |
+| [Manufacturing](manufacturing.md) | 967 | 260 | [4](../../archive/mechanical/manufacturing.md) |
 | [Design and product](design-and-product.md) | 745 | 172 | [2](../../archive/mechanical/design-and-product.md) |
 | [Facilities and maintenance](facilities-and-maintenance.md) | 437 | 160 | [2](../../archive/mechanical/facilities-and-maintenance.md) |
 | [Thermal and fluids](thermal-and-fluids.md) | 249 | 73 |  |

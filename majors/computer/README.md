@@ -2,14 +2,14 @@
 
 [All majors](../../README.md)
 
-1,593 open postings in 10 career types. Updated 2027-01-01.
+1,594 open postings in 10 career types. Updated 2027-01-01.
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Hardware engineering](hardware-engineering.md) | 382 | 105 | [2](../../archive/computer/hardware-engineering.md) |
+| [Hardware engineering](hardware-engineering.md) | 383 | 106 | [2](../../archive/computer/hardware-engineering.md) |
 | [Embedded and firmware](embedded-and-firmware.md) | 356 | 94 |  |
 | [Hardware (Simplify category)](hardware-simplify-category.md) | 353 | 135 |  |
-| [FPGA, ASIC and digital design](fpga-asic-and-digital-design.md) | 272 | 86 |  |
+| [FPGA, ASIC and digital design](fpga-asic-and-digital-design.md) | 272 | 88 |  |
 | [Validation and test](validation-and-test.md) | 65 | 18 |  |
 | [Robotics and autonomy hardware](robotics-and-autonomy-hardware.md) | 56 | 24 |  |
 | [Systems software](systems-software.md) | 44 | 12 |  |

@@ -15,6 +15,7 @@
 | **AbbVie** | 2027 Automation & Process Analytics Technology Co-Op (June - Dec) | 2027 | Worcester, MA | 2026-12-31 ~11:23 AM | [Apply](https://jobright.ai/jobs/info/6adfb14f9e3e874dbfbaf254) |
 | **Amazon** | Software Development Engineer Intern/Co-Op, ROBOTICS - 2027 | 2027 | Austin, TX | 2026-12-31 ~10:19 AM | [Apply](https://jobright.ai/jobs/info/6a9a2881551435518ebf3188) |
 | **Emerson** | Software Engineering Co-Op (Jan-Aug 2027) | 2027 | Eden Prairie, MN | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afd80a4806cd61967ea4306) |
+| **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Summer/Fall 2027 | Rochester, NY | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b) |
 | **Kinetic Vision** | Engineering Applications Development Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) |
 | **Kinetic Vision** | Interactive Applications Development Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) |
 | **Kinetic Vision** | Machine Learning and Data Engineering Co-op |  | Cincinnati, OH | 2026-12-30 6:19 PM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) |
@@ -27,7 +28,6 @@
 | **Southern Farm Bureau Life Insurance Company** | Cyber Security Co-Op |  | Jackson, MS | 2026-12-30 ~6:24 AM | [Apply](https://jobright.ai/jobs/info/6afb3a507f9ead6668e9fc66) |
 | **Teradyne** | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | Spring 2027 | North Reading, MA | 2026-12-29 ~6:33 PM | [Apply](https://jobright.ai/jobs/info/6b342bb129124bfbce9bd22b) |
 | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Summer/Fall 2027 | Rochester, NY | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1) |
-| **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Summer/Fall 2027 | Rochester, NY | 2026-12-29 ~6:28 PM | [Apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b) |
 | **Teradyne** | Software Engineering Co-op |  | North Reading, MA | 2026-12-29 6:03 PM | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | **Found Energy** | Data Engineer Co-op |  | Cambridge, MA | 2026-12-29 ~1:02 PM | [Apply](https://jobright.ai/jobs/info/6ac529db372c01f6cd737f72) |
 | **Kita** | AI Engineer Co-op Intern |  | San Francisco, CA | 2026-12-29 ~7:37 AM | [Apply](https://jobright.ai/jobs/info/6b338c1329124bfbce9ba5a2) |

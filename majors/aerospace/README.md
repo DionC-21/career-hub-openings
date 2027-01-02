@@ -6,7 +6,7 @@
 
 | Career type | Open | New this week | Archive |
 | --- | --- | --- | --- |
-| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 1,367 | 359 | [2](../../archive/aerospace/engineering-role-at-an-industry-employer.md) |
+| [Engineering role at an industry employer](engineering-role-at-an-industry-employer.md) | 1,367 | 361 | [2](../../archive/aerospace/engineering-role-at-an-industry-employer.md) |
 | [Guidance, navigation and control](guidance-navigation-and-control.md) | 220 | 57 |  |
 | [Space systems](space-systems.md) | 166 | 41 |  |
 | [Propulsion](propulsion.md) | 86 | 18 |  |

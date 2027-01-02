@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer engineering](README.md)
 
-382 postings from the last 90 days, newest first. Updated 2027-01-01.
+383 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **BAE Systems** | 2027 Entry Level Software Engineer - Hardware | California | Entry-level job | 2027-01-01 ~1:32 PM | [Apply](https://jobright.ai/jobs/info/6aa81b483a9f0a4fe6f171f2) |
 | **RTX** | Analog & Power Electronics Engineer I | Tucson, AZ | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) |
 | ↳ | Electrical Engineer - Test Hardware | McKinney, TX | Entry-level job | 2027-01-01 ~11:31 AM | [Apply](https://jobright.ai/jobs/info/6b1b08d8cff1146cbfb4936b) |
@@ -34,7 +35,6 @@
 | **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) |
 | **ABB** | Associate Hardware Project Engineer | Cleveland, OH | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35596fd57a28677af87a86) |
 | ↳ | Associate Hardware Project Engineer | Cleveland, OH 44122 | Entry-level job | 2026-12-30 ~7:33 PM | [Apply](https://jobright.ai/jobs/info/6b35559423c9935090aec4d0) |
-| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-12-30 4:48 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4739321006) |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) | Broadview Heights, OH | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b18877e2577beec1bc17eff) |
 | **Boston Dynamics** | Mechanical Engineer Co-op, Atlas Hardware- Head | Waltham, MA | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b1888ed2577beec1bc180d0) |
@@ -59,6 +59,7 @@
 | **Shield** | Engineer I, PCB - New Grad (R6065) | Seattle, Washington | Entry-level job | 2026-12-28 ~8:33 AM | [Apply](https://jobright.ai/jobs/info/6afa63e0a68705504bebbb39) |
 | **Astranis Space Technologies** | Electrical Engineer- SDR Hardware | San Francisco, CA | Entry-level job | 2026-12-28 ~5:33 AM | [Apply](https://jobright.ai/jobs/info/6ae527d177c09cb3bd4b235e) |
 | **Yazaki North America** | Intern, Electric Engineer, Electronic Hardware | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0de085c5b0bc482623f841) |
+| **TSC** | Electronics Design Engineer | Huntsville, AL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aee07e3caf8e660b87d9dbc) |
 | **SIMA** | Engineer, Hardware Design (AI2573) | San Jose, CA | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b33fc1f8c97ce6de297786f) |
 | **BAE Systems** | Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid) | Nashua, NH | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Verification | Santa Clara, CA | Internship | 2026-12-27 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b073a3d2c2b1d2eebe1354f) |

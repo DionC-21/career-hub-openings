@@ -3,6 +3,18 @@
  "major": "civil",
  "coops": [
   {
+   "title": "Geotechnical Engineer Intern or Co-Op",
+   "company": "Atlas",
+   "location": "Louisville, KY, United States",
+   "url": "https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16",
+   "posted": "2027-01-01",
+   "at": "2027-01-02T02:03Z",
+   "at_approx": true,
+   "subfield": "geotechnical",
+   "term": "",
+   "intern": true
+  },
+  {
    "title": "Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027)",
    "company": "Marathon Petroleum Corporation",
    "location": "Findlay, OH, United States",
@@ -924,18 +936,6 @@
    "at": "2026-12-19T02:19Z",
    "at_approx": true,
    "subfield": "construction",
-   "term": "",
-   "intern": true
-  },
-  {
-   "title": "Geotechnical Engineer Intern or Co-Op",
-   "company": "Atlas",
-   "location": "Louisville, KY, United States",
-   "url": "https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16",
-   "posted": "2026-12-18",
-   "at": "2026-12-19T00:03Z",
-   "at_approx": true,
-   "subfield": "geotechnical",
    "term": "",
    "intern": true
   },

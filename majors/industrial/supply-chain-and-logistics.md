@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-431 postings from the last 90 days, newest first. Updated 2027-01-01.
+432 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Reviora** | Integrated Supply Chain & Manufacturing Intern | Mayfield Heights, OH | Internship | 2027-01-01 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6b381e02d5e448a481ebc639) |
 | **Family Dollar** | Analyst, Systems - Supply Chain | Chesapeake, VA | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae912a86c51033758f46024) |
 | **Hub Group** | Capacity Planner | Oak Brook, IL | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a96edc1246d697dcee020e7) |
 | ↳ | Capacity Planner | Atlanta, GA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6ad10d6518608b6f36f80f86) |

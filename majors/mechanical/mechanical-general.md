@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Naval Nuclear Laboratory (FMP)** | Mechanical Engineer, Entry Level | West Mifflin, PA | Entry-level job | 2027-01-01 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b22f816d650a1260a4296a5) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineer - Entry Level | Lisle, IL | Entry-level job | 2027-01-01 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ae205041f9d9308370ad29c) |
 | **Tencent** | Mechanical Engineering Intern | Bellevue, WA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b0001b53a9a0230ab025548) |
 | **WSP in the U.S.** | Data Center Mechanical Engineer, Assistant Consultant | Troy, NY | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6aa951b328e24cb385139afd) |
@@ -37,8 +38,7 @@
 | **Salas O'Brien** | Mechanical Engineering Intern (Summer 2027) | Greenwood Village, CO 80112 | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6aa1a8002f936e4a53dad498) |
 | ↳ | Mechanical Engineering Intern (Summer 2027) | Madison, WI 53717 | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6aa185d1ef23570cae2443b3) |
 | ↳ | Mechanical Engineer Intern | Charlotte, NC | Internship | 2026-12-31 ~8:53 PM | [Apply](https://jobright.ai/jobs/info/6b34578529124bfbce9bddaa) |
-| **Naval Nuclear Laboratory (FMP)** | Mechanical Engineer, Entry Level | West Mifflin, PA | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6b22f816d650a1260a4296a5) |
-| **Salas O'Brien** | Mechanical Engineer Intern | Monroe Township, New Jersey | Internship | 2026-12-31 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b36d6a54d43cd23618cf823) |
+| ↳ | Mechanical Engineer Intern | Monroe Township, New Jersey | Internship | 2026-12-31 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b36d6a54d43cd23618cf823) |
 | **Haag, a Salas O'Brien Company** | Mechanical Engineer Intern | Monroe Township, NJ | Internship | 2026-12-31 ~6:43 PM | [Apply](https://jobright.ai/jobs/info/6b36d56b6887318a209d18e3) |
 | **MKS Inc.** | 2027 Spring Mechanical Engineer Undergraduate Co-op (R20616) | Andover, MA | Internship | 2026-12-31 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6aa1c71d2f936e4a53dae0cf) |
 | **Farnsworth Group, Inc.** | Civil or Mechanical Engineer Entry Level | Charlotte, NC | Entry-level job | 2026-12-31 ~4:31 PM | [Apply](https://jobright.ai/jobs/info/6ae2009a6679108488c465de) |

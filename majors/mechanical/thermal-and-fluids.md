@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Chick-fil-A Western Center Blvd** | Intern - Mechanical/HVAC Engineering | Conneaut, OH | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3813ea6887318a209d4b5a) |
 | ↳ | Intern - Mechanical/HVAC Engineering | Johnstown, Pennsylvania | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b3813d758d1f68124157193) |
 | **Hatch** | Thermal Power Engineering Intern | Tampa, FL | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aa83da1930bff471a2a5f66) |
@@ -18,7 +19,6 @@
 | **PAE** | Plumbing Design Engineer Internship Summer 2027 - Los Angeles, CA | Los Angeles, CA | Internship | 2027-01-01 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b3455ed29124bfbce9bdd64) |
 | **The Chemours Company** | Process Engineer – Thermal Oxidizer and Water Recycle Systems | Fayetteville, NC | Entry-level job | 2027-01-01 ~7:31 AM | [Apply](https://jobright.ai/jobs/info/6ac5605e0e027c0f3b3aeb86) |
 | **PAE** | Entry Level Plumbing Design Engineer - Boston, MA | Boston, MA | Entry-level job | 2027-01-01 ~4:31 AM | [Apply](https://jobright.ai/jobs/info/6b3768164d43cd23618d0abf) |
-| **Fluor Corporation** | HVAC Designer I | Greenville, SC | Entry-level job | 2026-12-31 ~8:32 PM | [Apply](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc4) |
 | **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | Redmond, WA | Research | 2026-12-31 ~2:32 PM | [Apply](https://jobright.ai/jobs/info/6b368d30dc2f7ffbf87d84df) |
 | **Intuitive Machines** | Thermal Analysis Intern | Houston, TX | Internship | 2026-12-31 ~9:16 AM | [Apply](https://jobright.ai/jobs/info/6b3650712b2a00ec06fcc0cf) |
 | **Rivian** | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, IL | Research | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6aedeaa4c7498922fe0c58fc) |

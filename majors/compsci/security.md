@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-564 postings from the last 90 days, newest first. Updated 2027-01-01.
+565 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **AffirmedRx, a Public Benefit Corporation** | Intern, Information Security | Louisville, KY | Internship | 2027-01-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6b3834ded5e448a481ebc84d) |
 | **Americo Financial Life and Annuity** | 2027 Cybersecurity Intern | Kansas City, MO | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b12e7558871bada0e27d4e0) |
 | **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | San Antonio, TX | Entry-level job | 2027-01-01 ~2:30 PM | [Apply](https://jobright.ai/jobs/info/6afe06a1f3e7976cc610b386) |
 | **Knights of Columbus** | Information Security Analyst GRC | New Haven, Connecticut | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b21a6ae232bf49fe2e7442c) |

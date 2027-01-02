@@ -6,6 +6,9 @@
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SambaNova** | Physical Design Engineer Intern | Austin, TX | Internship | 2027-01-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6b071dc36c5083822fdc6ee7) |
+| **SpaceX** | FPGA/ASIC Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6abd98f7d9621c5b2838d2b6) |
+| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Redmond, WA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6abd98f48ff3fb9b3bc71945) |
 | **NVIDIA** | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b07633420135524ca72c30e) |
 | **Samsung Research America (SRA)** | 2027 Spring Intern, Memory Subsystem, SoC Architecture | Mountain View, CA | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6aff6a29c1c02a9acd80bd24) |
 | **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Austin, TX | Internship | 2027-01-01 ~2:47 PM | [Apply](https://jobright.ai/jobs/info/6b1b798cfbb32daf57ac4c3b) |
@@ -45,7 +48,6 @@
 | ↳ | Design Verification Engineer - SoC | Mountain View, CA | Entry-level job | 2026-12-31 ~8:32 AM | [Apply](https://jobright.ai/jobs/info/6b1a2d943f510bd6ac4e8918) |
 | **AMETEK** | FPGA Engineering Intern | San Diego, CA | Internship | 2026-12-31 ~7:08 AM | [Apply](https://jobright.ai/jobs/info/6b1a4d16857c8513ea4d468d) |
 | **SambaNova** | DFT Engineer Intern | Austin, TX | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b072165fbcb892eea5e08f0) |
-| ↳ | Physical Design Engineer Intern | Austin, TX | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b071dc36c5083822fdc6ee7) |
 | ↳ | Design Verification Engineer Intern | Austin, TX | Internship | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b071ac72c2b1d2eebe12181) |
 | **MITRE** | Associate FPGA / ASIC Design Engineer | Bedford, MA | Entry-level job | 2026-12-30 6:18 PM | [Apply](https://careers.mitre.org/us/en/job/R117605) |
 | **Ambiq** | Physical Design Summer Intern | Austin, TX | Internship | 2026-12-30 ~4:06 PM | [Apply](https://jobright.ai/jobs/info/6b1881c76e492f1d10aaa203) |
@@ -264,8 +266,6 @@
 | **Intel** | Design Verification Engineer Intern | Santa Clara, CA | Internship | 2026-12-03 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 | **Emerson Electric** | Digital Hardware Engineer Intern | Austin, TX | Internship | 2026-12-02 6:52 PM | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
 | **SpaceX** | ASIC Design Engineer (Silicon Engineering) | Palo Alto, CA | Entry-level job | 2026-12-02 ~5:37 PM | [Apply](https://jobright.ai/jobs/info/6ac98547c3a8af9c54a0b04a) |
-| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abd98f7d9621c5b2838d2b6) |
-| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abd98f48ff3fb9b3bc71945) |
 | ↳ | ASIC/SOC DFT Engineer (Silicon Engineering) | Palo Alto, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a7500857b3417772ade2d96) |
 | ↳ | Physical Design Engineer (Silicon Engineering) | Palo Alto, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa48ac4c1928370a285e5c1) |
 | ↳ | Physical Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6aa4a3a8422289703bd67656) |

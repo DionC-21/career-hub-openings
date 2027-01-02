@@ -8,6 +8,8 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | FPGA/ASIC Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6abd98f7d9621c5b2838d2b6) |
+| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Redmond, WA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6abd98f48ff3fb9b3bc71945) |
 | **Leonardo DRS** | Systems Engineer I | Bridgeton, MO | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae8fa26a2a252e21942b93f) |
 | ↳ | Systems Engineer I Job Details / Leonardo DRS, Inc. | Bridgeton, MO | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6af62a6ea4a5218a07e83eb4) |
 | **Raytheon** | Systems Engineer I - Lifecycle Engineering- Onsite | Andover, MA | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6ad9286967bec1d0d9c83f35) |
@@ -1256,8 +1258,6 @@ The title of these roles does not name the field, so read the posting before you
 | ↳ | Electrical Engineer, Radiation Effects | Hawthorne, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6a848c392f4f0014cae214e3) |
 | ↳ | Manufacturing Engineer, PCBA (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6aac36792e757fcb5c8b466b) |
 | ↳ | Electrical Integration Engineer (Starlink Aviation) | Woodinville, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6ab1b30d32552369083e3edf) |
-| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Irvine, CA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abd98f7d9621c5b2838d2b6) |
-| ↳ | FPGA/ASIC Design Engineer (Silicon Engineering) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6abd98f48ff3fb9b3bc71945) |
 | ↳ | Integration & Test Engineer (Starlink) | Redmond, WA | Entry-level job | 2026-12-02 ~3:36 PM | [Apply](https://jobright.ai/jobs/info/6afb9bb0c2bd7db01b883449) |
 | **Kratos Defense and Security Solutions** | Engineering Intern - SPY-1 - Summer 2027 | Crane, IN | Internship | 2026-12-02 ~2:46 PM | [Apply](https://jobright.ai/jobs/info/6af3a9bb4ac248020e8d3b06) |
 | **SpaceX** | Site Reliability Engineer, Kubernetes Platform (Starshield) | Hawthorne, CA | Entry-level job | 2026-12-02 ~2:33 PM | [Apply](https://jobright.ai/jobs/info/6a3319b229c90c607e4da31a) |

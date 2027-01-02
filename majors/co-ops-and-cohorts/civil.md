@@ -8,6 +8,7 @@
 
 | Company | Role | Term | Location | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Atlas** | Geotechnical Engineer Intern or Co-Op |  | Louisville, KY | 2027-01-01 ~9:03 PM | [Apply](https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Logistics and Storage Mechanical/Civil/Electrical Engineering (Summer 2027) | Summer 2027 | Findlay, OH | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa875fa654b2a9424cfcf1d) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027) | Summer 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eae2eff87f571fc980c2) |
 | **Marathon Petroleum Corporation** | Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Fall 2027) | Fall 2027 | Canonsburg, PA | 2027-01-01 ~11:40 AM | [Apply](https://jobright.ai/jobs/info/6aa8eaef17ddad6a8a47d84c) |
@@ -87,7 +88,6 @@
 | **Simpson Gumpertz & Heger (SGH)** | Technical Co-Op, Civil Engineering Winter/Spring 2027 | Winter/Spring 2027 | Waltham, MA | 2026-12-19 ~10:32 AM | [Apply](https://jobright.ai/jobs/info/6aecdc83ab48a7079381f267) |
 | **Ameren** | Civil Engineering Fall Co-Op | Fall | St. Louis, MO | 2026-12-19 ~6:11 AM | [Apply](https://jobright.ai/jobs/info/6a7b8ba7bc05d77f2bddfe20) |
 | **SOCOTEC US** | Construction Materials Engineering Technician Co-Op/Internship |  | Hamptonburgh, NY | 2026-12-18 ~9:19 PM | [Apply](https://jobright.ai/jobs/info/6b25cf9a8adab3bec560c4d2) |
-| **Atlas** | Geotechnical Engineer Intern or Co-Op |  | Louisville, KY | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16) |
 | **Braun Intertec Corporation** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Mankato) | 2027 | Mankato, MN | 2026-12-18 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a96f7fa455eaf6a08c19930) |
 | **Braun Intertec Corporation** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Cedar Rapids) | 2027 | Cedar Rapids, IA | 2026-12-18 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a96f7fee4e60e4b8da5afcf) |
 | **Braun Intertec Corporation** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Dickinson) | 2027 | Dickinson, ND | 2026-12-18 ~1:39 PM | [Apply](https://jobright.ai/jobs/info/6a96f7f6b22f636c81414c4e) |

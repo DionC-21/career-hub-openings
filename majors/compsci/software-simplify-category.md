@@ -8,6 +8,7 @@ The title of these roles does not name the field, so read the posting before you
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **CLO Virtual Fashion** | R&D Intern | United States | Internship | 2027-01-01 6:31 PM | [Apply](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) |
 | **Stuller** | Product Data Specialist | Lafayette, LA | Entry-level job | 2027-01-01 7:10 AM | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1074024209&lang=en-US) |
 | **ASTM International** | Additive Manufacturing Materials Data Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | ↳ | Publishing Analyst Intern | West Conshohocken, PA; United States | Internship | 2027-01-01 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
@@ -201,7 +202,6 @@ The title of these roles does not name the field, so read the posting before you
 | **GlobalFoundries** | Data Systems and Automation Analyst | Austin, TX | Entry-level job | 2026-12-24 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457) |
 | **CareBridge** | Engineer 1 | Norfolk, VA | Entry-level job | 2026-12-24 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326) |
 | **Consumers Credit Union** | Enterprise Data Solutions Intern | Lake Forest, IL | Internship | 2026-12-23 9:08 PM | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
-| **CLO Virtual Fashion** | R&D Intern | United States | Internship | 2026-12-23 9:03 PM | [Apply](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) |
 | **Penta Group** | Media Intelligence Intern | Remote in USA | Internship | 2026-12-23 3:07 PM | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
 | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | Internship | 2026-12-23 2:43 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | **Samsung Research America** | Research Intern - Agentic Browser Research Engineer | Mountain View, CA | Research | 2026-12-23 12:14 PM | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |

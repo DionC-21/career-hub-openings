@@ -4,16 +4,16 @@ Internships, entry-level jobs and research openings for engineering students, so
 
 | Major | Open postings | New this week | Archived |
 | --- | --- | --- | --- |
-| [Aerospace engineering](majors/aerospace/README.md) | 2,003 | 509 | 2 |
-| [Biomedical engineering](majors/biomedical/README.md) | 248 | 44 | 0 |
+| [Aerospace engineering](majors/aerospace/README.md) | 2,003 | 511 | 2 |
+| [Biomedical engineering](majors/biomedical/README.md) | 248 | 45 | 0 |
 | [Chemical engineering](majors/chemical/README.md) | 775 | 189 | 2 |
-| [Civil engineering](majors/civil/README.md) | 4,231 | 1,186 | 16 |
-| [Computer engineering](majors/computer/README.md) | 1,593 | 501 | 2 |
-| [Computer science](majors/compsci/README.md) | 6,683 | 2,224 | 1,759 |
-| [Electrical engineering](majors/electrical/README.md) | 3,399 | 930 | 4 |
+| [Civil engineering](majors/civil/README.md) | 4,233 | 1,189 | 16 |
+| [Computer engineering](majors/computer/README.md) | 1,594 | 504 | 2 |
+| [Computer science](majors/compsci/README.md) | 6,685 | 2,228 | 1,759 |
+| [Electrical engineering](majors/electrical/README.md) | 3,400 | 933 | 4 |
 | [Environmental engineering](majors/environmental/README.md) | 1,590 | 424 | 4 |
-| [Industrial engineering](majors/industrial/README.md) | 3,454 | 896 | 6 |
-| [Mechanical engineering](majors/mechanical/README.md) | 4,357 | 1,139 | 10 |
+| [Industrial engineering](majors/industrial/README.md) | 3,456 | 898 | 6 |
+| [Mechanical engineering](majors/mechanical/README.md) | 4,359 | 1,141 | 10 |
 
 Past years: [2026](archive/2026/README.md)
 
@@ -53,8 +53,8 @@ Past years: [2026](archive/2026/README.md)
 - [Medical devices](majors/biomedical/medical-devices.md) (16)
 - [Diagnostics and biosensors](majors/biomedical/diagnostics-and-biosensors.md) (12)
 - [Medical imaging](majors/biomedical/medical-imaging.md) (8)
-- [Biomechanics and orthopedics](majors/biomedical/biomechanics-and-orthopedics.md) (7)
 - [Neural and biosignals](majors/biomedical/neural-and-biosignals.md) (7)
+- [Biomechanics and orthopedics](majors/biomedical/biomechanics-and-orthopedics.md) (7)
 - [Tissue, cell and gene](majors/biomedical/tissue-cell-and-gene.md) (4)
 - [Clinical engineering](majors/biomedical/clinical-engineering.md) (3)
 
@@ -76,11 +76,11 @@ Past years: [2026](archive/2026/README.md)
 ### Civil engineering
 
 - [Civil (general)](majors/civil/civil-general.md) (980)
-- [Construction](majors/civil/construction.md) (818)
+- [Construction](majors/civil/construction.md) (819)
 - [Structural](majors/civil/structural.md) (792)
 - [Transportation](majors/civil/transportation.md) (548)
 - [Water](majors/civil/water.md) (386)
-- [Geotechnical](majors/civil/geotechnical.md) (322)
+- [Geotechnical](majors/civil/geotechnical.md) (323)
 - [Environmental](majors/civil/environmental.md) (171)
 - [Land development](majors/civil/land-development.md) (158)
 - [Surveying](majors/civil/surveying.md) (49)
@@ -88,7 +88,7 @@ Past years: [2026](archive/2026/README.md)
 
 ### Computer engineering
 
-- [Hardware engineering](majors/computer/hardware-engineering.md) (382)
+- [Hardware engineering](majors/computer/hardware-engineering.md) (383)
 - [Embedded and firmware](majors/computer/embedded-and-firmware.md) (356)
 - [Hardware (Simplify category)](majors/computer/hardware-simplify-category.md) (353)
 - [FPGA, ASIC and digital design](majors/computer/fpga-asic-and-digital-design.md) (272)
@@ -104,13 +104,13 @@ Past years: [2026](archive/2026/README.md)
 - [Software engineering](majors/compsci/software-engineering.md) (1,500)
 - [AI and machine learning](majors/compsci/ai-and-machine-learning.md) (1,500)
 - [IT and support engineering](majors/compsci/it-and-support-engineering.md) (570)
-- [Security](majors/compsci/security.md) (564)
+- [Security](majors/compsci/security.md) (565)
 - [Cloud, DevOps and SRE](majors/compsci/cloud-devops-and-sre.md) (552)
 - [Software (Simplify category)](majors/compsci/software-simplify-category.md) (420)
+- [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (378)
 - [Data science and analytics](majors/compsci/data-science-and-analytics.md) (377)
-- [Web, mobile and full stack](majors/compsci/web-mobile-and-full-stack.md) (376)
 - [Systems and low-level](majors/compsci/systems-and-low-level.md) (322)
-- [Data engineering](majors/compsci/data-engineering.md) (236)
+- [Data engineering](majors/compsci/data-engineering.md) (235)
 - [QA and test automation](majors/compsci/qa-and-test-automation.md) (175)
 - [Quant and trading](majors/compsci/quant-and-trading.md) (68)
 - [Games and graphics](majors/compsci/games-and-graphics.md) (23)
@@ -120,7 +120,7 @@ Past years: [2026](archive/2026/README.md)
 - [Electrical (general)](majors/electrical/electrical-general.md) (1,358)
 - [Controls and automation](majors/electrical/controls-and-automation.md) (564)
 - [Power systems](majors/electrical/power-systems.md) (467)
-- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (335)
+- [Electronics and PCB](majors/electrical/electronics-and-pcb.md) (336)
 - [Analog and RF](majors/electrical/analog-and-rf.md) (305)
 - [Semiconductor devices and photonics](majors/electrical/semiconductor-devices-and-photonics.md) (115)
 - [Buildings and facilities](majors/electrical/buildings-and-facilities.md) (106)
@@ -139,9 +139,9 @@ Past years: [2026](archive/2026/README.md)
 
 ### Industrial engineering
 
-- [Manufacturing](majors/industrial/manufacturing.md) (1,425)
+- [Manufacturing](majors/industrial/manufacturing.md) (1,426)
 - [Quality](majors/industrial/quality.md) (987)
-- [Supply chain and logistics](majors/industrial/supply-chain-and-logistics.md) (431)
+- [Supply chain and logistics](majors/industrial/supply-chain-and-logistics.md) (432)
 - [Operations and analytics](majors/industrial/operations-and-analytics.md) (237)
 - [Industrial engineering](majors/industrial/industrial-engineering.md) (192)
 - [Continuous improvement and lean](majors/industrial/continuous-improvement-and-lean.md) (134)
@@ -151,7 +151,7 @@ Past years: [2026](archive/2026/README.md)
 ### Mechanical engineering
 
 - [Mechanical (general)](majors/mechanical/mechanical-general.md) (1,317)
-- [Manufacturing](majors/mechanical/manufacturing.md) (965)
+- [Manufacturing](majors/mechanical/manufacturing.md) (967)
 - [Design and product](majors/mechanical/design-and-product.md) (745)
 - [Facilities and maintenance](majors/mechanical/facilities-and-maintenance.md) (437)
 - [Thermal and fluids](majors/mechanical/thermal-and-fluids.md) (249)

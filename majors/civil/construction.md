@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-818 postings from the last 90 days, newest first. Updated 2027-01-01.
+819 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **ARCO Design/Build** | Construction Superintendent Intern (Summer 2027) | Columbia, MD | Internship | 2027-01-01 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6a8d948f581f2d7bfdfe7b73) |
 | **WSP in the U.S.** | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc) |
 | **Skanska** | 2027 Summer Internship (Heavy Civil Construction) | Riverside, CA | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aab12968e1bf0f764af84de) |
 | ↳ | 2027 Summer Internship (Heavy Civil Construction) | Seattle, Washington | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6aab12384be87a72913a31b6) |

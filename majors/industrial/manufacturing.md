@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Industrial engineering](README.md)
 
-1,425 postings from the last 90 days, newest first. Updated 2027-01-01.
+1,426 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **MechNova** | Manufacturing Digital Systems Intern | Boston, MA | Internship | 2027-01-01 ~7:58 PM | [Apply](https://jobright.ai/jobs/info/6b382d9558d1f6812415764c) |
 | **Shamrock Foods Company** | Summer 2027 - Meat Plant Manufacturing Intern | Phoenix, AZ | Internship | 2027-01-01 ~5:54 PM | [Apply](https://jobright.ai/jobs/info/6b2ab9e92c400b47be4a2762) |
 | **JARP Industries, Inc.** | Manufacturing Design Internship - Onsite Only | Schofield, WI | Internship | 2027-01-01 ~4:52 PM | [Apply](https://jobright.ai/jobs/info/6af487341b2c5dcbbcd619ff) |
 | **Hader Solutions** | Manufacturing Engineering Intern | Manlius, NY | Internship | 2027-01-01 ~3:50 PM | [Apply](https://jobright.ai/jobs/info/6b37f7dadc2f7ffbf87dc32b) |

@@ -2,10 +2,11 @@
 
 [All majors](../../README.md) · [Electrical engineering](README.md)
 
-335 postings from the last 90 days, newest first. Updated 2027-01-01.
+336 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~7:31 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Rocket Lab** | Harness Engineer I | Long Beach, CA | Entry-level job | 2027-01-01 ~6:31 PM | [Apply](https://jobright.ai/jobs/info/6ae2802deb7e8f715a60ea9f) |
 | **SpaceX** | Electrical Hardware Engineer - Optical, Satellites (Starlink) | Redmond, WA | Entry-level job | 2027-01-01 ~10:30 AM | [Apply](https://jobright.ai/jobs/info/6b17930a752291562189e79b) |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | Internship | 2027-01-01 ~9:35 AM | [Apply](https://jobright.ai/jobs/info/6b379faf4d43cd23618d1142) |
@@ -35,7 +36,6 @@
 | **Intuitive Machines** | Avionics Engineer – Test Engineer Intern | Houston, TX | Internship | 2026-12-31 ~8:12 AM | [Apply](https://jobright.ai/jobs/info/6afb891dc2bd7db01b882ab0) |
 | **Johnson Controls** | NextGen Hardware Engineer- HVACR | New Freedom, PA | Entry-level job | 2026-12-31 ~5:32 AM | [Apply](https://jobright.ai/jobs/info/6b0edca59494bbeafd9ae04c) |
 | **Pratt Miller** | Electronics Engineer - Entry Level | New Hudson, MI | Entry-level job | 2026-12-31 | [Apply](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) |
-| **SpaceX** | Hardware Development Engineer, Failure Analysis (Starlink) | Redmond, WA | Entry-level job | 2026-12-30 ~6:32 PM | [Apply](https://jobright.ai/jobs/info/6a7cb82183621355407ab741) |
 | **Figure** | PCB Layout Designer | San Jose, CA | Entry-level job | 2026-12-30 4:48 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4739321006) |
 | **Analog Devices** | PCB Design Co-Op (Jan-June) | Chelmsford, Massachusetts | Internship | 2026-12-30 ~11:51 AM | [Apply](https://jobright.ai/jobs/info/6b176421752291562189dbe6) |
 | **SpaceX** | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | Entry-level job | 2026-12-30 ~11:34 AM | [Apply](https://jobright.ai/jobs/info/6b12250616fb26a9adf2fa24) |
@@ -62,6 +62,7 @@
 | **RTX** | Avionics Test Engineering -Systems Engineer Intern (Onsite) | Cedar Rapids, Iowa | Internship | 2026-12-28 ~6:46 AM | [Apply](https://jobright.ai/jobs/info/6ac1a7cd0e027c0f3b3a2fb8) |
 | **Astrolab** | Avionics Systems Engineer (All Levels) | Hawthorne, CA | Entry-level job | 2026-12-28 ~6:34 AM | [Apply](https://jobright.ai/jobs/info/6aa4a7708275e3a21176130a) |
 | **Yazaki North America** | Intern, Electric Engineer, Electronic Hardware | Canton, MI | Internship | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6b0de085c5b0bc482623f841) |
+| **TSC** | Electronics Design Engineer | Huntsville, AL | Entry-level job | 2026-12-28 | [Apply](https://jobright.ai/jobs/info/6aee07e3caf8e660b87d9dbc) |
 | **Vast** | Integration Engineer, Avionics Test | Long Beach, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6b21c4251622c669628fe461) |
 | **Applied Materials** | Superconducting Circuit Quantum Engineer | Santa Clara, CA | Entry-level job | 2026-12-27 ~1:33 PM | [Apply](https://jobright.ai/jobs/info/6ad00199c0dd9da253cf5cf8) |
 | **Mach Industries** | May 2027 New Graduate Engineer, Electrical / Avionics | Huntington Beach, CA | Entry-level job | 2026-12-27 ~7:33 AM | [Apply](https://jobright.ai/jobs/info/6aa3ac4e4238ea18d430d571) |

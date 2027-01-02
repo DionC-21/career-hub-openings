@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-376 postings from the last 90 days, newest first. Updated 2027-01-01.
+378 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Flexi Software** | Junior Full-Stack Software Engineer | Atlanta, GA | Entry-level job | 2027-01-01 9:20 PM | [Apply](https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer) |
+| **WingSwept** | Full Stack Web Developer Intern | Garner, NC | Internship | 2027-01-01 7:07 PM | [Apply](https://wingswept.bamboohr.com/careers/10/) |
 | **Gauss Management Research & Engineering (GMRE Inc.)** | Web Application Developer Intern | South Ogden, UT | Internship | 2027-01-01 ~1:46 PM | [Apply](https://jobright.ai/jobs/info/6b1b00a11cfd1407e7fdfaee) |
 | **SpaceX** | Full Stack Engineer (Application Software) | Hawthorne, CA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6a72950702d93145bf895467) |
 | ↳ | Full Stack Engineer (Application Software) | Redmond, WA | Entry-level job | 2027-01-01 ~12:31 PM | [Apply](https://jobright.ai/jobs/info/6b17551a846376c5e53cadcb) |

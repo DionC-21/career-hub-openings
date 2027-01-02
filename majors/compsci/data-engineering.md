@@ -2,7 +2,7 @@
 
 [All majors](../../README.md) · [Computer science](README.md)
 
-236 postings from the last 90 days, newest first. Updated 2027-01-01.
+235 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -132,7 +132,6 @@
 | **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Internship | 2026-12-16 ~9:28 PM | [Apply](https://jobright.ai/jobs/info/6b22ffb91088b4cc18e463cd) |
 | **University of Phoenix** | Data Engineer Summer 2027 Internship | Phoenix, AZ | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b23169dd650a1260a42aa27) |
 | **Cisco** | Data Engineer I (Intern) - United States | Research Triangle Park, NC | Internship | 2026-12-16 ~8:18 PM | [Apply](https://jobright.ai/jobs/info/6b22c0f3714c4b0694cedf6c) |
-| **University of Phoenix** | Data Engineer Intern | Remote in USA | Internship | 2026-12-16 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | **Barracuda** | Data Engineer Intern | Campbell, California | Internship | 2026-12-16 ~3:43 PM | [Apply](https://jobright.ai/jobs/info/6b22b720d650a1260a425e73) |
 | **Sierra Controls, LLC** | Data Engineer / SCADA Developer | Reno, NV | Entry-level job | 2026-12-16 ~2:36 PM | [Apply](https://jobright.ai/jobs/info/6b22cf6dd650a1260a42728f) |
 | **Leidos** | Data Engineer | Gaithersburg, MD | Entry-level job | 2026-12-16 ~1:37 PM | [Apply](https://jobright.ai/jobs/info/6b1aba7a4bab701e690c7eb2) |

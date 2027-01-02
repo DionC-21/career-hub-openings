@@ -2,10 +2,12 @@
 
 [All majors](../../README.md) · [Civil engineering](README.md)
 
-322 postings from the last 90 days, newest first. Updated 2027-01-01.
+323 postings from the last 90 days, newest first. Updated 2027-01-01.
 
 | Company | Role | Location | Type | Posted (Eastern) | Link |
 | --- | --- | --- | --- | --- | --- |
+| **Atlas** | Geotechnical Engineer Intern or Co-Op | Louisville, KY | Internship | 2027-01-01 ~9:03 PM | [Apply](https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16) |
+| **Terracon** | Materials Testing Intern | Savannah, GA | Internship | 2027-01-01 ~6:54 PM | [Apply](https://jobright.ai/jobs/info/6adb95aec5c64fa3d9cb02f0) |
 | **Fisher Industries** | Civil Engineering Construction Materials Testing Technician | Tempe, AZ | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6aa3b20a626f9945308b27b7) |
 | **Barr Engineering Co.** | Geologist/Geological Engineer – Entry Level (Hybrid) | Jefferson City, MO | Entry-level job | 2027-01-01 ~3:31 PM | [Apply](https://jobright.ai/jobs/info/6a8d97e825fc4e7ae3dbc70d) |
 | **WSP in the U.S.** | Geotechnical Engineering Intern- Summer 2027 | New York, NY | Internship | 2027-01-01 ~12:43 PM | [Apply](https://jobright.ai/jobs/info/6afca4ede0cdcfc91142e4eb) |
@@ -173,7 +175,6 @@
 | ↳ | Geotechnical Engineering Intern | Appleton, WI | Internship | 2026-12-19 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6a987bdfaf954907d6573962) |
 | ↳ | Geotechnical Engineering Intern | Westminster, CO | Internship | 2026-12-19 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6a9890dd83fc63335763250d) |
 | ↳ | Geotechnical Engineering Intern | Raleigh, NC | Internship | 2026-12-19 ~7:12 AM | [Apply](https://jobright.ai/jobs/info/6a9890d811f73b6462c8f692) |
-| **Atlas** | Geotechnical Engineer Intern or Co-Op | Louisville, KY | Internship | 2026-12-18 ~7:03 PM | [Apply](https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16) |
 | **Delve Underground** | Staff Geotechnical Engineer | Sacramento, CA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6afb5428317abe715a263490) |
 | ↳ | Staff Geotechnical Engineer | Pittsburgh, PA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6b0734bfb624dcc57de78675) |
 | ↳ | Staff Geotechnical Engineer | Irvine, CA | Entry-level job | 2026-12-18 ~3:34 PM | [Apply](https://jobright.ai/jobs/info/6afccc562ac165125e4ccb4b) |
